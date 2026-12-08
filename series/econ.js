@@ -1,6 +1,34 @@
 // Series economy (Choices-style), fully on the device: tickets for episodes, crystals for premium choices, VIP.
 // Ads and purchases are stubs here; in the Unity app they go to the ad network and the store.
 'use strict';
+// Inside the store app (Unity shell, page opened from a local file) stories come from the static content host.
+const CONTENT_BASE = location.protocol === 'file:' ? 'https://dmorozov-collab.github.io/games-play/series/' : '';
+// Android WebView's fetch() refuses file:// URLs; local files (catalog.json) are read with XHR instead.
+if (location.protocol === 'file:') {
+  const nativeFetch = window.fetch.bind(window);
+  window.fetch = (url, opts) => {
+    const abs = new URL(String(url), location.href);
+    if (abs.protocol !== 'file:') return nativeFetch(url, opts);
+    return new Promise((res, rej) => {
+      const x = new XMLHttpRequest();
+      x.open('GET', abs.href); x.responseType = 'blob';
+      x.onload = () => (x.status === 0 || x.status === 200) && x.response ? res(new Response(x.response, { status: 200 })) : rej(new TypeError('Failed to load ' + abs.href));
+      x.onerror = () => rej(new TypeError('Failed to load ' + abs.href));
+      x.send();
+    });
+  };
+}
+
+// Bridge to the native shell (Unity + WebView): ads and store purchases. Absent in the browser -> stubs below.
+const Native = (() => {
+  const pend = {}; let n = 0;
+  window.NativeDone = (id, result) => { const f = pend[id]; delete pend[id]; if (f) f(result); };
+  return {
+    has: () => typeof window.Unity !== 'undefined' && typeof window.Unity.call === 'function',
+    call(cmd, args = {}) { return new Promise(res => { const id = 'r' + (++n); pend[id] = res; window.Unity.call(JSON.stringify({ id, cmd, ...args })); }); },
+  };
+})();
+
 const Econ = (() => {
   const KEY = 'series:econ', MAX_T = 3, REGEN_MS = 2 * 3600e3, AD_CRYSTALS = 3, ADS_PER_DAY = 5, EP_REWARD = 2,
     DAILY_GIFT = 5, PREMIUM_PRICE = 20, START = { t: MAX_T, c: 30 };
@@ -9,6 +37,11 @@ const Econ = (() => {
   try { s = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
   if (!s) s = { t: START.t, tAt: Date.now(), c: START.c, vip: 0, adDay: '', adN: 0, gift: '', done: {}, bought: {} };
   const subs = [];
+  // Launch parameters from the native shell: returning=1 (old Series player found on the device), vip=<expiry ms>
+  const qp = new URLSearchParams(location.search);
+  if (qp.get('vip')) s.vip = Math.max(s.vip, +qp.get('vip') || 0);
+  if (qp.get('returning') === '1' && !s.comp) { s.comp = 1; s.vip = Math.max(Date.now(), s.vip) + 30 * 864e5; s.c += 500; s.compNew = 1; }
+  localStorage.setItem(KEY, JSON.stringify(s));
   function save() { localStorage.setItem(KEY, JSON.stringify(s)); subs.forEach(f => f()); }
   function regen() {
     if (s.t >= MAX_T) { s.tAt = Date.now(); return; }
@@ -44,6 +77,8 @@ const Econ = (() => {
     useAd() { E.adsLeft(); s.adN++; save(); },
     giftReady() { return s.gift !== today(); },
     takeGift() { if (!E.giftReady()) return 0; s.gift = today(); s.c += DAILY_GIFT; save(); return DAILY_GIFT; },
+    // one-time gift for players of the old Series, shown once on the home screen
+    takeCompNotice() { if (!s.compNew) return false; s.compNew = 0; save(); return true; },
     setVip(days) { s.vip = Math.max(Date.now(), s.vip) + days * 864e5; save(); },
     reset() { localStorage.removeItem(KEY); location.reload(); },
   };
@@ -85,6 +120,7 @@ const UI = (() => {
   }
   // Placeholder for the real ad SDK: a black screen with a countdown.
   function showAd(rewarded) {
+    if (Native.has()) return Native.call('ad', { rewarded: !!rewarded }).then(r => r === true || r === 'true' || !rewarded);
     return new Promise(res => {
       const a = document.createElement('div'); a.className = 'adstub'; let n = rewarded ? 5 : 3;
       a.innerHTML = `<b>Реклама</b><div id="adn">${n}</div><small>заглушка: здесь будет ролик рекламной сети</small>`;
@@ -97,8 +133,14 @@ const UI = (() => {
   async function rewardCrystals() { if (Econ.adsLeft() <= 0) { await modal('На сегодня всё', 'Бесплатные кристаллы за рекламу снова будут завтра.', [['Ок', 'sec']]); return false; } await showAd(true); Econ.useAd(); Econ.add(Econ.AD_CRYSTALS); return true; }
   // Placeholder for App Store / Google Play purchase.
   async function buy(product) {
+    if (Native.has()) {
+      const r = await Native.call('buy', { product: product.id });
+      if (r === 'unavailable') { await modal('Покупки недоступны', 'Магазин Google Play / App Store сейчас недоступен. Проверь интернет и аккаунт магазина и попробуй ещё раз.', [['Ок', 'sec']]); return false; }
+      if (r !== true && r !== 'true') return false;
+    } else {
     const ok = await modal('Тестовая покупка', `${product.title} за ${product.price}. Это заглушка: деньги не списываются.`, [['Купить', '', true], ['Отмена', 'sec', false]]);
     if (!ok) return false;
+    }
     if (product.crystals) Econ.add(product.crystals);
     if (product.tickets) Econ.addTickets(product.tickets);
     if (product.vipDays) Econ.setVip(product.vipDays);
@@ -128,3 +170,18 @@ const Prog = {
   set(id, n) { localStorage.setItem('series:prog:' + id, String(Math.max(n, Prog.get(id)))); },
   save(id) { try { return JSON.parse(localStorage.getItem('series:' + id)); } catch (e) { return null; } },
 };
+
+// Favourites and episode likes: kept on the device (no server needed).
+const Social = (() => {
+  const K = 'series:social';
+  let s; try { s = JSON.parse(localStorage.getItem(K)); } catch (e) {}
+  s = s || { fav: {}, likes: {} };
+  const save = () => localStorage.setItem(K, JSON.stringify(s));
+  return {
+    isFav: id => !!s.fav[id],
+    toggleFav(id) { if (s.fav[id]) delete s.fav[id]; else s.fav[id] = Date.now(); save(); return !!s.fav[id]; },
+    favs: () => Object.keys(s.fav).sort((a, b) => s.fav[b] - s.fav[a]),
+    like: (story, ep) => s.likes[story + ':' + ep] || 0,
+    setLike(story, ep, v) { const k = story + ':' + ep; if (s.likes[k] === v) delete s.likes[k]; else s.likes[k] = v; save(); return s.likes[k] || 0; },
+  };
+})();
