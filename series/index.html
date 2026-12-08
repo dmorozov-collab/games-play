@@ -14,7 +14,7 @@
   #app { max-width:520px; margin:0 auto; min-height:100vh; background:#14111c; padding-bottom:calc(70px + env(safe-area-inset-bottom)); position:relative; }
   .top { position:sticky; top:0; z-index:5; display:flex; justify-content:space-between; align-items:center; padding:calc(10px + env(safe-area-inset-top)) 14px 10px; background:linear-gradient(#14111c,#14111ce0); }
   .logo { font-weight:800; font-size:24px; } .logo b { color:var(--accent); }
-  .hero { margin:4px 12px 0; border-radius:20px; overflow:hidden; position:relative; aspect-ratio:4/5; background:#2a2535 center/cover; }
+  .hero { margin:4px 12px 0; border-radius:20px; overflow:hidden; position:relative; aspect-ratio:1/1; background:#2a2535 center 20%/cover; }
   .hero .t { position:absolute; left:0; right:0; bottom:0; padding:60px 16px 16px; background:linear-gradient(transparent,rgba(0,0,0,.9)); }
   .hero .t b { display:block; font-size:24px; } .hero .t span { opacity:.8; font-size:13px; }
   .dots { display:flex; gap:6px; justify-content:center; margin:8px 0 0; } .dots i { width:6px; height:6px; border-radius:3px; background:rgba(255,255,255,.25); } .dots i.on { background:var(--accent); width:16px; }
@@ -106,7 +106,6 @@ function home() {
     <div class="dots">${feat.map((_, k) => `<i class="${k === heroIdx % feat.length ? 'on' : ''}"></i>`).join('')}</div>
     ${Econ.giftReady() ? `<div class="gift"><div><b>Ежедневный подарок</b><br><span style="opacity:.75;font-size:13px">Забери 💎 5 бесплатно</span></div><button class="btn" id="gift">Забрать</button></div>` : ''}
     ${reading.length ? `<div class="sh">Продолжить чтение</div><div class="strip">${reading.map(i => cover(i, 'bar')).join('')}</div>` : ''}
-    ${SHELVES.map(([name, tags]) => { const l = items.filter(i => i.tags.some(t => tags.includes(t))); return l.length ? `<div class="sh">${name}<span>${l.length}</span></div><div class="strip">${l.map(i => cover(i)).join('')}</div>` : ''; }).join('')}
     <div class="sh">Все истории<span>${items.length}</span></div><div class="grid">${items.map(i => cover(i)).join('')}</div>`;
   const g = document.getElementById('gift'); if (g) g.onclick = () => { const n = Econ.takeGift(); UI.modal('Подарок получен', `+${n} 💎`, [['Отлично', '']]).then(route); };
   clearInterval(heroTimer); heroTimer = setInterval(() => { heroIdx++; const v = location.hash; if (!v || v === '#') home(); }, 6000);
