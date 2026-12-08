@@ -2,49 +2,192 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Series: истории</title>
+<meta name="claude:search" content="Series interactive stories app: home screen with featured story banner, continue reading row and genre shelves, story page with episode list, shop with VIP subscription and crystal packs, tickets and crystals counters. Choices / Romance Club style.">
+<script src="econ.js"></script>
 <style>
   :root { --accent:#ff5c8a; }
   * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
-  body { margin:0; background:#15121d; color:#fff; font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
-  header { padding:calc(18px + env(safe-area-inset-top)) 18px 8px; display:flex; align-items:center; justify-content:space-between; }
-  h1 { margin:0; font-size:28px; }
-  #lang { border:0; border-radius:12px; padding:8px 12px; background:rgba(255,255,255,.12); color:#fff; font:600 14px inherit; font-family:inherit; }
-  p.sub { margin:0 18px 14px; opacity:.6; font-size:14px; }
-  #grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:14px; padding:0 14px calc(24px + env(safe-area-inset-bottom)); }
-  a.card { position:relative; display:block; aspect-ratio:2/3; border-radius:16px; overflow:hidden; color:#fff; text-decoration:none; background:#2a2535 center/cover no-repeat; box-shadow:0 6px 20px rgba(0,0,0,.4); }
-  a.card .info { position:absolute; left:0; right:0; bottom:0; padding:30px 10px 10px; background:linear-gradient(transparent,rgba(0,0,0,.85)); }
-  a.card b { display:block; font-size:15px; line-height:1.2; }
-  a.card span { font-size:12px; opacity:.75; }
-  a.card .prog { position:absolute; top:8px; right:8px; padding:3px 8px; border-radius:10px; background:var(--accent); font-size:11px; font-weight:700; }
+  html,body { margin:0; background:#0f0c16; color:#fff; font:15px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  #app { max-width:520px; margin:0 auto; min-height:100vh; background:#14111c; padding-bottom:calc(70px + env(safe-area-inset-bottom)); position:relative; }
+  .top { position:sticky; top:0; z-index:5; display:flex; justify-content:space-between; align-items:center; padding:calc(10px + env(safe-area-inset-top)) 14px 10px; background:linear-gradient(#14111c,#14111ce0); }
+  .logo { font-weight:800; font-size:24px; } .logo b { color:var(--accent); }
+  .hero { margin:4px 12px 0; border-radius:20px; overflow:hidden; position:relative; aspect-ratio:4/5; background:#2a2535 center/cover; }
+  .hero .t { position:absolute; left:0; right:0; bottom:0; padding:60px 16px 16px; background:linear-gradient(transparent,rgba(0,0,0,.9)); }
+  .hero .t b { display:block; font-size:24px; } .hero .t span { opacity:.8; font-size:13px; }
+  .dots { display:flex; gap:6px; justify-content:center; margin:8px 0 0; } .dots i { width:6px; height:6px; border-radius:3px; background:rgba(255,255,255,.25); } .dots i.on { background:var(--accent); width:16px; }
+  .btn { display:inline-block; border:0; background:var(--accent); color:#fff; border-radius:14px; padding:11px 18px; font:800 15px inherit; font-family:inherit; margin-top:10px; }
+  .btn.sec { background:rgba(255,255,255,.14); } .btn.vip { background:linear-gradient(135deg,#7b3cff,#ff5c8a); }
+  .sh { display:flex; justify-content:space-between; align-items:baseline; padding:18px 14px 8px; font-weight:800; font-size:17px; } .sh span { font-size:13px; opacity:.5; font-weight:600; }
+  .strip { display:flex; gap:10px; padding:0 14px; overflow-x:auto; scrollbar-width:none; } .strip::-webkit-scrollbar { display:none; }
+  .cv { flex:none; width:118px; color:#fff; text-decoration:none; }
+  .cv .im { aspect-ratio:2/3; border-radius:14px; background:#2a2535 center/cover; position:relative; box-shadow:0 4px 14px rgba(0,0,0,.4); }
+  .cv p { margin:6px 0 0; font-size:12.5px; font-weight:600; line-height:1.2; }
+  .bar { height:4px; border-radius:2px; background:rgba(255,255,255,.18); margin-top:5px; } .bar i { display:block; height:100%; border-radius:2px; background:var(--accent); }
+  .badge { position:absolute; top:7px; left:7px; background:#ffcf3b; color:#000; font-weight:800; font-size:10px; border-radius:6px; padding:2px 6px; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:0 14px; } .grid .cv { width:auto; }
+  .gift { margin:14px 14px 0; padding:14px; border-radius:16px; background:linear-gradient(135deg,#3a2a64,#6b2b55); display:flex; align-items:center; justify-content:space-between; gap:10px; }
+  .gift .btn { margin:0; padding:9px 14px; }
+  nav { position:fixed; bottom:0; left:50%; transform:translateX(-50%); width:100%; max-width:520px; display:flex; justify-content:space-around; padding:8px 0 calc(10px + env(safe-area-inset-bottom)); background:#0d0b14; z-index:6; }
+  nav a { color:#fff; opacity:.55; text-decoration:none; text-align:center; font-size:11px; } nav a div { font-size:20px; } nav a.on { opacity:1; color:var(--accent); }
+  /* story page */
+  .sp-hero { position:relative; aspect-ratio:1/1; background:#2a2535 center 20%/cover; }
+  .sp-hero .back { position:absolute; top:calc(10px + env(safe-area-inset-top)); left:12px; border:0; border-radius:12px; padding:7px 12px; background:rgba(0,0,0,.5); color:#fff; font:700 15px inherit; font-family:inherit; }
+  .sp-hero .hudw { position:absolute; top:calc(10px + env(safe-area-inset-top)); right:12px; }
+  .sp-hero .t { position:absolute; left:0; right:0; bottom:0; padding:70px 16px 14px; background:linear-gradient(transparent,#14111c); }
+  .sp-hero h1 { margin:0; font-size:26px; } .tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; } .tags span { font-size:11px; padding:3px 8px; border-radius:8px; background:rgba(255,255,255,.12); }
+  .acts { display:flex; gap:8px; padding:4px 14px 10px; } .acts .btn { flex:1; text-align:center; }
+  .ep { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:12px 16px; border-top:1px solid rgba(255,255,255,.06); }
+  .ep b { font-size:14px; display:block; } .ep span { font-size:12px; opacity:.55; } .ep.lock { opacity:.45; } .ep .ic { font-size:18px; }
+  /* shop */
+  .vipc { margin:6px 14px; padding:18px; border-radius:20px; background:linear-gradient(135deg,#7b3cff,#ff5c8a); }
+  .vipc b { font-size:20px; } .vipc ul { margin:8px 0 4px; padding-left:18px; } .vipc .btn { background:#fff; color:#7b3cff; width:100%; }
+  .pk { display:flex; align-items:center; justify-content:space-between; margin:8px 14px; padding:14px; border-radius:16px; background:rgba(255,255,255,.07); }
+  .pk b { font-size:17px; } .pk small { display:block; opacity:.55; font-size:12px; }
+  .pk .btn { margin:0; padding:9px 14px; min-width:92px; text-align:center; } .pk .btn.ad { background:#2e8b57; }
+  .note { margin:14px; font-size:12px; opacity:.5; }
+  .row { display:flex; justify-content:space-between; align-items:center; padding:14px 16px; border-top:1px solid rgba(255,255,255,.06); }
+  .row button { border:0; border-radius:10px; padding:8px 12px; background:rgba(255,255,255,.12); color:#fff; font:700 14px inherit; font-family:inherit; }
+  .empty { padding:30px 20px; text-align:center; opacity:.6; }
 </style>
 </head>
 <body>
-<header><h1>Series</h1><button id="lang">RU</button></header>
-<p class="sub" id="sub"></p>
-<div id="grid"></div>
+<div id="app"></div>
+<nav id="nav">
+  <a href="#" data-v="home"><div>🏠</div>Главная</a>
+  <a href="#my" data-v="my"><div>📚</div>Мои</a>
+  <a href="#shop" data-v="shop"><div>🛍</div>Магазин</a>
+  <a href="#more" data-v="more"><div>⚙️</div>Ещё</a>
+</nav>
 <script>
-{
-  let lang = localStorage.getItem('series:lang') || 'ru', items = [];
-  const grid = document.getElementById('grid');
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const epWord = n => lang === 'en' ? (n === 1 ? 'episode' : 'episodes') : (n % 10 === 1 && n % 100 !== 11 ? 'эпизод' : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? 'эпизода' : 'эпизодов'));
-  function render() {
-    document.getElementById('lang').textContent = lang.toUpperCase();
-    const list = items.filter(i => i.languages.includes(lang));
-    document.getElementById('sub').textContent = lang === 'en' ? `${list.length} stories · Series Original` : `${list.length} историй · Series Original`;
-    grid.innerHTML = list.map(i => {
-      const saved = localStorage.getItem('series:' + i.id);
-      return `<a class="card" href="read.html#${esc(i.id)}" style="background-image:url('${esc(i.cover)}')">
-        ${saved ? `<div class="prog">${lang === 'en' ? 'Continue' : 'Продолжить'}</div>` : ''}
-        <div class="info"><b>${esc(i.title[lang] || i.title.ru)}</b><span>${i.episodes} ${epWord(i.episodes)}</span></div></a>`;
-    }).join('');
-  }
-  document.getElementById('lang').onclick = () => { lang = lang === 'ru' ? 'en' : 'ru'; localStorage.setItem('series:lang', lang); render(); };
-  fetch('catalog.json').then(r => r.json()).then(j => { items = j; render(); });
+'use strict';
+let lang = localStorage.getItem('series:lang') || 'ru', items = [], heroIdx = 0, heroTimer = null;
+const app = document.getElementById('app');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const T = i => i.title[lang] || i.title.ru;
+const TAG_RU = { Romance: 'Романтика', Fantasy: 'Фэнтези', Paranormal: 'Мистика', Drama: 'Драма', Thriller: 'Триллер', Mystery: 'Тайна', Action: 'Экшен', Detective: 'Детектив', Hot: '18+', Horror: 'Хоррор', Teen: 'Подростки', 'Slice of Life': 'Повседневность', Celebrity: 'Звёзды', Comedy: 'Комедия', Historical: 'История', Survival: 'Выживание', Boss: 'Босс', Criminal: 'Криминал', Family: 'Семья', Adventure: 'Приключения' };
+const tag = t => lang === 'ru' ? (TAG_RU[t] || t) : t;
+const SHELVES = [
+  ['Романтика', ['Romance', 'Hot', 'Celebrity']],
+  ['Фэнтези и мистика', ['Fantasy', 'Paranormal']],
+  ['Триллеры и ужасы', ['Thriller', 'Horror', 'Mystery', 'Detective', 'Criminal']],
+  ['Приключения', ['Adventure', 'Action', 'Survival']],
+  ['Драма и жизнь', ['Drama', 'Slice of Life', 'Family', 'Comedy', 'Teen']],
+];
+const FEATURED = ['Dragons', 'Nebesa', 'teststory', 'Contract'];
+const NEW = ['CatchStar', 'SummerDoor', 'NightLibrary'];
+const HIT = ['Dragons', 'Contract', 'teststory'];
+const epWord = n => n % 10 === 1 && n % 100 !== 11 ? 'эпизод' : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? 'эпизода' : 'эпизодов');
+const byId = id => items.find(i => i.id === id);
+
+function status(i) {    // reading state of a story
+  const done = Prog.get(i.id), sv = Prog.save(i.id);
+  if (sv && sv.done) return { state: 'done', done: i.episodes, ep: i.episodes - 1 };
+  if (sv && sv.started) return { state: 'reading', done, ep: sv.ep ?? done };
+  if (done > 0) return { state: 'reading', done, ep: Math.min(done, i.episodes - 1) };
+  return { state: 'new', done: 0, ep: 0 };
 }
+function cover(i, extra = '') {
+  const st = status(i), b = HIT.includes(i.id) ? 'ХИТ' : NEW.includes(i.id) ? 'NEW' : '';
+  return `<a class="cv" href="#story=${esc(i.id)}"><div class="im" style="background-image:url('${esc(i.cover)}')">${b ? `<span class="badge">${b}</span>` : ''}</div>
+    <p>${esc(T(i))}</p>${st.state !== 'new' && extra === 'bar' ? `<div class="bar"><i style="width:${Math.round(st.done / i.episodes * 100)}%"></i></div>` : ''}</a>`;
+}
+function topBar(title) { return `<div class="top">${title}<div id="hud"></div></div>`; }
+
+function home() {
+  const reading = items.filter(i => status(i).state === 'reading');
+  const feat = FEATURED.map(byId).filter(Boolean);
+  const h = feat[heroIdx % feat.length];
+  app.innerHTML = topBar('<div class="logo">Series<b>.</b></div>') + `
+    <a href="#story=${esc(h.id)}" style="color:#fff;text-decoration:none"><div class="hero" style="background-image:url('${esc(h.cover)}')"><div class="t">
+      <b>${esc(T(h))}</b><span>${[...h.tags.slice(0, 3).map(tag), h.episodes + ' ' + epWord(h.episodes)].join(' · ')}</span><br><span class="btn">${status(h).state === 'new' ? 'Читать' : 'Продолжить'}</span></div></div></a>
+    <div class="dots">${feat.map((_, k) => `<i class="${k === heroIdx % feat.length ? 'on' : ''}"></i>`).join('')}</div>
+    ${Econ.giftReady() ? `<div class="gift"><div><b>Ежедневный подарок</b><br><span style="opacity:.75;font-size:13px">Забери 💎 5 бесплатно</span></div><button class="btn" id="gift">Забрать</button></div>` : ''}
+    ${reading.length ? `<div class="sh">Продолжить чтение</div><div class="strip">${reading.map(i => cover(i, 'bar')).join('')}</div>` : ''}
+    ${SHELVES.map(([name, tags]) => { const l = items.filter(i => i.tags.some(t => tags.includes(t))); return l.length ? `<div class="sh">${name}<span>${l.length}</span></div><div class="strip">${l.map(i => cover(i)).join('')}</div>` : ''; }).join('')}
+    <div class="sh">Все истории<span>${items.length}</span></div><div class="grid">${items.map(i => cover(i)).join('')}</div>`;
+  const g = document.getElementById('gift'); if (g) g.onclick = () => { const n = Econ.takeGift(); UI.modal('Подарок получен', `+${n} 💎`, [['Отлично', '']]).then(route); };
+  clearInterval(heroTimer); heroTimer = setInterval(() => { heroIdx++; const v = location.hash; if (!v || v === '#') home(); }, 6000);
+}
+
+function my() {
+  const reading = items.filter(i => status(i).state === 'reading'), done = items.filter(i => status(i).state === 'done');
+  app.innerHTML = topBar('<div class="logo">Мои истории</div>') +
+    (reading.length || done.length ? '' : '<div class="empty">Здесь появятся истории, которые ты начнёшь читать.</div>') +
+    (reading.length ? `<div class="sh">Читаю</div><div class="grid">${reading.map(i => cover(i, 'bar')).join('')}</div>` : '') +
+    (done.length ? `<div class="sh">Прочитано</div><div class="grid">${done.map(i => cover(i)).join('')}</div>` : '');
+}
+
+async function readStory(i, ep) {
+  const st = status(i);
+  const resuming = st.state === 'reading' && (Prog.save(i.id) || {}).started && ep === st.ep;
+  if (!resuming && !Econ.canRead(ep) && !(await UI.noTickets())) return;
+  location.href = `read.html?ep=${ep}#${encodeURIComponent(i.id)}`;
+}
+function story(id) {
+  const i = byId(id); if (!i) return home();
+  const st = status(i), sv = Prog.save(i.id);
+  const resuming = st.state === 'reading' && sv && sv.started;
+  const cost = resuming ? '' : Econ.isFree(st.ep) ? ' · бесплатно' : ' · 🎫 1';
+  const label = st.state === 'new' ? 'Читать' + cost : st.state === 'done' ? 'Пройти заново' : (resuming ? 'Продолжить эп. ' + (st.ep + 1) : 'Читать эп. ' + (st.ep + 1) + cost);
+  const eps = (i.eps || Array.from({ length: i.episodes }, (_, k) => 'Эпизод ' + (k + 1)));
+  app.innerHTML = `<div class="sp-hero" style="background-image:url('${esc(i.cover)}')"><button class="back" onclick="history.length > 1 ? history.back() : (location.hash = '')">‹ Назад</button><div class="hudw" id="hud"></div>
+    <div class="t"><h1>${esc(T(i))}</h1><div class="tags">${i.tags.map(t => `<span>${esc(tag(t))}</span>`).join('')}<span>${i.episodes} ${epWord(i.episodes)}</span></div></div></div>
+    <div class="acts"><button class="btn" id="read">${label}</button></div>
+    ${eps.map((t, k) => { const done = k < st.done, cur = k === st.ep && st.state !== 'done', lock = k > st.ep;
+      return `<div class="ep ${lock ? 'lock' : ''}"><div><b>${esc(t.replace(/^Эпизод\s*\d+\.?\s*/i, (k + 1) + '. ') || 'Эпизод ' + (k + 1))}</b><span>${done ? 'прочитан' : cur ? (resuming ? 'читаешь сейчас' : 'следующий') : k === 0 ? 'бесплатно' : ''}</span></div><div class="ic">${done ? '✓' : cur ? '▶' : '🔒'}</div></div>`; }).join('')}
+    <div class="note">Первый эпизод каждой истории бесплатный. Остальные открываются билетами: 🎫 восстанавливаются сами, VIP читает без ограничений.</div>`;
+  document.getElementById('read').onclick = () => {
+    if (st.state === 'done') { localStorage.removeItem('series:prog:' + i.id); localStorage.removeItem('series:' + i.id); return readStory(i, 0); }
+    readStory(i, st.ep);
+  };
+}
+
+const PRODUCTS = [
+  { id: 'vip_week', title: 'VIP на неделю', price: '599 ₽', vipDays: 7 },
+  { id: 'cr_50', title: '💎 50', price: '149 ₽', crystals: 50, sub: 'мини' },
+  { id: 'cr_160', title: '💎 160', price: '399 ₽', crystals: 160, sub: 'популярный', badge: '+20%' },
+  { id: 'cr_400', title: '💎 400 + 🎫 10', price: '899 ₽', crystals: 400, tickets: 10, sub: 'выгодно', badge: 'лучшая цена' },
+  { id: 'tk_5', title: '🎫 5 билетов', price: '199 ₽', tickets: 5, sub: 'сразу читать дальше' },
+];
+function shop() {
+  const vip = Econ.vip();
+  app.innerHTML = topBar('<div class="logo">Магазин</div>') + `
+    <div class="vipc"><b>VIP Series</b>${vip ? ' — активен' : ''}<ul><li>Безлимитные билеты</li><li>Без рекламы</li><li>Все первые эпизоды и новинки сразу</li></ul>
+      <button class="btn" data-p="vip_week">${vip ? 'Продлить на неделю · 599 ₽' : '3 дня бесплатно, далее 599 ₽/нед'}</button></div>
+    ${PRODUCTS.filter(p => !p.vipDays).map(p => `<div class="pk"><div><b>${p.title}</b> ${p.badge ? `<span class="badge" style="position:static">${p.badge}</span>` : ''}<small>${p.sub}</small></div><button class="btn" data-p="${p.id}">${p.price}</button></div>`).join('')}
+    <div class="pk"><div><b>Бесплатно: +${Econ.AD_CRYSTALS} 💎</b><small>за рекламу · осталось ${Econ.adsLeft()} сегодня</small></div><button class="btn ad" id="adc">▶ Смотреть</button></div>
+    <div class="note">Тестовая версия: покупки и реклама — заглушки, деньги не списываются. В приложении здесь будут App Store / Google Play и рекламная сеть.</div>`;
+  app.querySelectorAll('[data-p]').forEach(b => b.onclick = async () => { const p = PRODUCTS.find(x => x.id === b.dataset.p); if (await UI.buy(p)) shop(); });
+  document.getElementById('adc').onclick = async () => { await UI.rewardCrystals(); shop(); };
+}
+
+function more() {
+  app.innerHTML = topBar('<div class="logo">Ещё</div>') + `
+    <div class="row"><span>Язык историй</span><button id="lang">${lang === 'ru' ? 'Русский' : 'English'}</button></div>
+    <div class="row"><span>Восстановить покупки</span><button id="rest">Восстановить</button></div>
+    <div class="row"><span>Сбросить прогресс (тест)</span><button id="reset">Сбросить</button></div>
+    <div class="note">Series Original · ${items.length} историй. Прогресс хранится на этом устройстве.</div>`;
+  document.getElementById('lang').onclick = () => { lang = lang === 'ru' ? 'en' : 'ru'; localStorage.setItem('series:lang', lang); more(); };
+  document.getElementById('rest').onclick = () => UI.modal('Покупки', 'В тестовой версии восстанавливать нечего.', [['Ок', 'sec']]);
+  document.getElementById('reset').onclick = async () => { if (await UI.modal('Сбросить всё?', 'Прогресс историй, билеты и кристаллы вернутся к началу.', [['Сбросить', '', true], ['Отмена', 'sec', false]])) { Object.keys(localStorage).filter(k => k.startsWith('series:')).forEach(k => localStorage.removeItem(k)); location.hash = ''; location.reload(); } };
+}
+
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  let v = 'home';
+  if (h.startsWith('story=')) { v = 'story'; story(h.slice(6)); }
+  else if (h === 'shop') { v = 'shop'; shop(); } else if (h === 'my') { v = 'my'; my(); } else if (h === 'more') { v = 'more'; more(); } else home();
+  if (v !== 'home') clearInterval(heroTimer);
+  document.querySelectorAll('nav a').forEach(a => a.classList.toggle('on', a.dataset.v === v));
+  document.getElementById('nav').style.display = v === 'story' ? 'none' : '';
+  const hd = document.getElementById('hud'); if (hd) UI.hud(hd, () => { location.hash = 'shop'; });
+  if (v !== 'home') window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', route);
+fetch('catalog.json').then(r => r.json()).then(j => { items = j; route(); });
 </script>
 </body>
 </html>

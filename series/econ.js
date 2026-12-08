@@ -1,0 +1,130 @@
+// Series economy (Choices-style), fully on the device: tickets for episodes, crystals for premium choices, VIP.
+// Ads and purchases are stubs here; in the Unity app they go to the ad network and the store.
+'use strict';
+const Econ = (() => {
+  const KEY = 'series:econ', MAX_T = 3, REGEN_MS = 2 * 3600e3, AD_CRYSTALS = 3, ADS_PER_DAY = 5, EP_REWARD = 2,
+    DAILY_GIFT = 5, PREMIUM_PRICE = 20, START = { t: MAX_T, c: 30 };
+  const today = () => new Date().toISOString().slice(0, 10);
+  let s = null;
+  try { s = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
+  if (!s) s = { t: START.t, tAt: Date.now(), c: START.c, vip: 0, adDay: '', adN: 0, gift: '', done: {}, bought: {} };
+  const subs = [];
+  function save() { localStorage.setItem(KEY, JSON.stringify(s)); subs.forEach(f => f()); }
+  function regen() {
+    if (s.t >= MAX_T) { s.tAt = Date.now(); return; }
+    const n = Math.floor((Date.now() - s.tAt) / REGEN_MS);
+    if (n > 0) { s.t = Math.min(MAX_T, s.t + n); s.tAt += n * REGEN_MS; if (s.t >= MAX_T) s.tAt = Date.now(); localStorage.setItem(KEY, JSON.stringify(s)); }
+  }
+  const vip = () => s.vip > Date.now();
+  const E = {
+    MAX_T, PREMIUM_PRICE, EP_REWARD, AD_CRYSTALS,
+    onChange(f) { subs.push(f); },
+    vip,
+    tickets() { regen(); return s.t; },
+    crystals() { return s.c; },
+    nextTicketMs() { regen(); return s.t >= MAX_T ? 0 : Math.max(0, s.tAt + REGEN_MS - Date.now()); },
+    // the first episode of every story is free, so a new player can always start reading
+    isFree(ep) { return ep === 0 || vip(); },
+    canRead(ep) { return E.isFree(ep) || E.tickets() > 0; },
+    spendRead(ep) {
+      if (E.isFree(ep)) return true;
+      regen(); if (s.t <= 0) return false;
+      if (s.t >= MAX_T) s.tAt = Date.now();
+      s.t--; save(); return true;
+    },
+    addTickets(n) { regen(); s.t += n; save(); },
+    canSpend(n) { return s.c >= n; },
+    spend(n) { if (s.c < n) return false; s.c -= n; save(); return true; },
+    add(n) { s.c += n; save(); },
+    premiumOwned(key) { return !!s.bought[key]; },
+    buyPremium(key, price) { if (s.bought[key]) return true; if (!E.spend(price)) return false; s.bought[key] = 1; save(); return true; },
+    // reward once per episode
+    episodeDone(story, ep) { const k = story + ':' + ep; if (s.done[k]) return 0; s.done[k] = 1; s.c += EP_REWARD; save(); return EP_REWARD; },
+    adsLeft() { if (s.adDay !== today()) { s.adDay = today(); s.adN = 0; } return ADS_PER_DAY - s.adN; },
+    useAd() { E.adsLeft(); s.adN++; save(); },
+    giftReady() { return s.gift !== today(); },
+    takeGift() { if (!E.giftReady()) return 0; s.gift = today(); s.c += DAILY_GIFT; save(); return DAILY_GIFT; },
+    setVip(days) { s.vip = Math.max(Date.now(), s.vip) + days * 864e5; save(); },
+    reset() { localStorage.removeItem(KEY); location.reload(); },
+  };
+  return E;
+})();
+
+// ---- shared UI bits: HUD, modal, ad and purchase stubs ----
+const UI = (() => {
+  const css = `
+  .hud{display:flex;gap:6px}.hud .pill{border:0;background:rgba(0,0,0,.45);color:#fff;border-radius:14px;padding:6px 10px;font:700 13px -apple-system,system-ui,sans-serif;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+  .mdl{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:22px}
+  .mdl .box{width:100%;max-width:340px;background:#1f1a2b;color:#fff;border-radius:22px;padding:22px 18px;text-align:center;font:15px/1.4 -apple-system,system-ui,sans-serif}
+  .mdl h3{margin:0 0 8px;font-size:20px}.mdl p{margin:0 0 14px;opacity:.75}
+  .mdl button{display:block;width:100%;border:0;border-radius:14px;padding:13px;margin-top:9px;font:800 16px -apple-system,system-ui,sans-serif;background:#ff5c8a;color:#fff}
+  .mdl button.sec{background:rgba(255,255,255,.12)}.mdl button.vip{background:linear-gradient(135deg,#7b3cff,#ff5c8a)}.mdl button.ad{background:#2e8b57}
+  .adstub{position:fixed;inset:0;z-index:200;background:#000;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font:16px -apple-system,system-ui,sans-serif}
+  .adstub b{font-size:22px}.adstub small{opacity:.5}`;
+  const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+  const fmt = ms => { const m = Math.ceil(ms / 60000); return m >= 60 ? `${Math.floor(m / 60)} ч ${m % 60} мин` : `${m} мин`; };
+  function hud(el, onTap) {
+    const draw = () => {
+      const t = Econ.vip() ? '∞' : `${Econ.tickets()}/${Econ.MAX_T}`;
+      el.innerHTML = `<div class="hud"><button class="pill" data-k="t">🎫 ${t}</button><button class="pill" data-k="c">💎 ${Econ.crystals()}</button></div>`;
+      el.querySelectorAll('button').forEach(b => b.onclick = ev => { ev.stopPropagation(); onTap ? onTap(b.dataset.k) : (location.href = 'index.html#shop'); });
+    };
+    draw(); Econ.onChange(draw); setInterval(draw, 30000);
+  }
+  function modal(title, text, buttons) {
+    return new Promise(res => {
+      const m = document.createElement('div'); m.className = 'mdl';
+      m.innerHTML = `<div class="box"><h3>${title}</h3>${text ? `<p>${text}</p>` : ''}</div>`;
+      for (const [label, cls, val] of buttons) {
+        const b = document.createElement('button'); b.textContent = label; if (cls) b.className = cls;
+        b.onclick = ev => { ev.stopPropagation(); m.remove(); res(val); }; m.firstChild.appendChild(b);
+      }
+      m.onclick = ev => ev.stopPropagation();
+      document.body.appendChild(m);
+    });
+  }
+  // Placeholder for the real ad SDK: a black screen with a countdown.
+  function showAd(rewarded) {
+    return new Promise(res => {
+      const a = document.createElement('div'); a.className = 'adstub'; let n = rewarded ? 5 : 3;
+      a.innerHTML = `<b>Реклама</b><div id="adn">${n}</div><small>заглушка: здесь будет ролик рекламной сети</small>`;
+      a.onclick = ev => ev.stopPropagation();
+      document.body.appendChild(a);
+      const iv = setInterval(() => { n--; a.querySelector('#adn').textContent = n; if (n <= 0) { clearInterval(iv); a.remove(); res(true); } }, 1000);
+    });
+  }
+  async function rewardTicket() { await showAd(true); Econ.addTickets(1); }
+  async function rewardCrystals() { if (Econ.adsLeft() <= 0) { await modal('На сегодня всё', 'Бесплатные кристаллы за рекламу снова будут завтра.', [['Ок', 'sec']]); return false; } await showAd(true); Econ.useAd(); Econ.add(Econ.AD_CRYSTALS); return true; }
+  // Placeholder for App Store / Google Play purchase.
+  async function buy(product) {
+    const ok = await modal('Тестовая покупка', `${product.title} за ${product.price}. Это заглушка: деньги не списываются.`, [['Купить', '', true], ['Отмена', 'sec', false]]);
+    if (!ok) return false;
+    if (product.crystals) Econ.add(product.crystals);
+    if (product.tickets) Econ.addTickets(product.tickets);
+    if (product.vipDays) Econ.setVip(product.vipDays);
+    return true;
+  }
+  async function noTickets() {
+    const ms = Econ.nextTicketMs();
+    const r = await modal('Билеты закончились', `Новый билет через ${fmt(ms)}. Билет нужен, чтобы открыть следующий эпизод.`,
+      [['▶ Посмотреть рекламу: +1 🎫', 'ad', 'ad'], ['VIP: читать без ограничений', 'vip', 'vip'], ['Подождать', 'sec', null]]);
+    if (r === 'ad') { await rewardTicket(); return true; }
+    if (r === 'vip') location.href = 'index.html#shop';
+    return false;
+  }
+  async function noCrystals(need) {
+    const r = await modal('Не хватает кристаллов', `Нужно 💎 ${need}, у тебя 💎 ${Econ.crystals()}.`,
+      [[`▶ Реклама: +${Econ.AD_CRYSTALS} 💎`, 'ad', 'ad'], ['В магазин', '', 'shop'], ['Выбрать другой вариант', 'sec', null]]);
+    if (r === 'ad') return rewardCrystals();
+    if (r === 'shop') location.href = 'index.html#shop';
+    return false;
+  }
+  return { hud, modal, showAd, rewardTicket, rewardCrystals, buy, noTickets, noCrystals, fmt };
+})();
+
+// Reading progress per story (episodes finished), shared by the catalog and the reader.
+const Prog = {
+  get(id) { return +(localStorage.getItem('series:prog:' + id) || 0); },
+  set(id, n) { localStorage.setItem('series:prog:' + id, String(Math.max(n, Prog.get(id)))); },
+  save(id) { try { return JSON.parse(localStorage.getItem('series:' + id)); } catch (e) { return null; } },
+};

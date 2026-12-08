@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Series: история</title>
+<script src="econ.js"></script>
 <meta name="claude:search" content="Interactive story reader for the Series visual novel: tap to read dialogue over illustrated backgrounds, see character sprites with emotions and pick choices that branch the plot. Portrait phone layout with a dialogue box, choice buttons and fullscreen cutscene images. Similar to Episode or Choices style story games.">
 <style>
   :root { --accent:#ff5c8a; --ink:#1d1b26; }
@@ -29,12 +30,19 @@
   #choices button { border:0; border-radius:14px; padding:14px 16px; font:600 16px/1.3 inherit; font-family:inherit; background:rgba(255,255,255,.96); color:var(--ink); text-align:left; box-shadow:0 3px 14px rgba(0,0,0,.3); }
   #choices button.prem { background:linear-gradient(90deg,#ffd76a,#ffb13b); }
   #choices button .gem { float:right; }
+  #choices .look { display:flex; align-items:center; gap:10px; }
+  #choices .look .lbl { flex:1; text-align:center; background:rgba(0,0,0,.55); border-radius:14px; padding:10px; font-weight:700; }
+  #choices .look .lbl small { display:block; opacity:.6; font-weight:500; font-size:12px; }
+  #choices .look .arr { width:52px; height:52px; padding:0; text-align:center; font-size:30px; border-radius:26px; }
   #cut { position:absolute; inset:0; background:#000 center/contain no-repeat; display:none; }
   #top { position:absolute; top:calc(8px + env(safe-area-inset-top)); left:8px; right:8px; display:flex; justify-content:space-between; z-index:5; }
   #top button { border:0; border-radius:12px; padding:7px 12px; background:rgba(0,0,0,.45); color:#fff; font:600 13px inherit; font-family:inherit; }
   #menu { position:absolute; inset:0; background:linear-gradient(#1d1b26ee,#000e); z-index:10; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; padding:24px; text-align:center; }
   #menu h1 { margin:0 0 6px; font-size:28px; }
   #menu p { margin:0; opacity:.75; }
+  #menu p.small { font-size:13px; opacity:.6; }
+  #menu .stat { display:flex; gap:28px; margin:6px 0 10px; } #menu .stat b { display:block; font-size:22px; color:#ffcf3b; }
+  #menu button.ad { background:#2e8b57; }
   #menu button { width:80%; border:0; border-radius:14px; padding:14px; font:700 17px inherit; font-family:inherit; background:var(--accent); color:#fff; }
   #menu button.sec { background:rgba(255,255,255,.14); }
   #toast { position:absolute; top:18%; left:10%; right:10%; padding:14px; border-radius:14px; background:rgba(0,0,0,.72); text-align:center; font-weight:600; display:none; }
@@ -49,8 +57,8 @@
   <div id="choices"></div>
   <div id="cut"></div>
   <div id="toast"></div>
-  <div id="top"><button id="btnMenu">☰</button><button id="btnLang">RU</button></div>
-  <div id="menu"></div>
+  <div id="top"><button id="btnMenu">☰</button><div id="hud"></div></div>
+  <div id="menu" class="hide"></div>
   <div id="load" class="hide"><div>Загрузка эпизода…</div><div class="bar"><i id="loadBar"></i></div></div>
 </div>
 <script>
@@ -123,13 +131,13 @@ function lookOf(c, emo) {
   const img = c.sprites[String(emo)] || c.sprites['0'] || Object.values(c.sprites)[0];
   return img ? { layers: [[img, 0, 0, 0]], h: c.h } : null;
 }
-let chrKey = '', chrToken = 0;
+let chrKey = '', chrShown = '', chrToken = 0;
 function loadImg(src) { return new Promise(res => { const im = new Image(); im.onload = () => (im.decode ? im.decode().catch(()=>{}) : Promise.resolve()).then(() => res(im)); im.onerror = () => res(null); im.src = BASE + src; }); }
 async function showChar(c, emo) {
   const look = lookOf(c, emo); if (!look || !look.layers.length) { hideChar(); return; }
   const key = look.layers.map(l => l[0]).join('|'); const el = $('chr');
   el.style.height = Math.min(95, Math.max(60, look.h || 80)) + '%';
-  if (key === chrKey) { el.classList.remove('hidden'); return; }
+  if (key === chrKey && chrShown === key) { el.classList.remove('hidden'); return; }
   const tok = ++chrToken; chrKey = key;
   const imgs = await Promise.all(look.layers.map(l => loadImg(l[0])));   // wait for EVERY layer before showing
   if (tok !== chrToken) return;
@@ -140,6 +148,7 @@ async function showChar(c, emo) {
     const w = (l[2] || im.naturalWidth) / W * 100, h = (l[3] || im.naturalHeight) / H * 100;
     im.style.width = w + '%'; im.style.height = h + '%';
     im.style.left = (l.length > 4 ? l[4] / W * 100 : (100 - w) / 2) + '%'; im.style.top = (l.length > 5 ? l[5] / H * 100 : (100 - h) / 2) + '%'; return im; }));
+  chrShown = key;
   el.classList.remove('hidden');
 }
 function hideChar() { chrToken++; $('chr').classList.add('hidden'); }
@@ -185,7 +194,7 @@ function pickNext(ids) {
   return null;
 }
 
-function save() { localStorage.setItem(SAVE_KEY, JSON.stringify({ cur, V, scene: curScene })); }
+function save() { localStorage.setItem(SAVE_KEY, JSON.stringify({ cur, V, scene: curScene, ep: curEpisodeIndex(), started: true })); }
 
 async function play(id) { const sc = S.scenes[String(id).split(':')[0]]; if (sc) await preloadEpisode(sc.episode); step(id); }
 async function step(id) {
@@ -196,12 +205,14 @@ async function step(id) {
     switch (n.k) {
       case 'speech': case 'notice': case 'epname': case 'item':
         if (n.do) run(n.do);
+        if (!tx(n.t).trim()) { id = pickNext(n.n); continue; }   // empty system lines are skipped
         if (n.k === 'notice') { await toast(tx(n.t)); id = pickNext(n.n); continue; }
         showLine(n); save(); await tap(); id = pickNext(n.n); continue;
       case 'choice': {
         showLine(n); save();
         const opts = n.n.map(o => [o, S.nodes[o]]).filter(([, o]) => o && test(o.if));
-        id = await choose(opts); continue;
+        const wd = wardrobeOf(opts);
+        id = await (wd ? chooseLook(opts, wd) : choose(opts)); continue;
       }
       case 'cutscene': {
         if (n.do) run(n.do);
@@ -223,12 +234,54 @@ function choose(opts) {
   return new Promise(r => {
     const box = $('choices'); box.innerHTML = '';
     for (const [oid, o] of opts) {
-      const b = document.createElement('button');
-      b.innerHTML = html(tx(o.t)) + (o.premium ? '<span class="gem">💎</span>' : '');
+      const b = document.createElement('button'), pkey = STORY + ':' + oid, owned = o.premium && Econ.premiumOwned(pkey);
+      b.innerHTML = html(optLabel(o, opts.findIndex(x => x[0] === oid))) + (o.premium ? `<span class="gem">${owned ? '✓' : '💎 ' + Econ.PREMIUM_PRICE}</span>` : '');
       if (o.premium) b.className = 'prem';
-      b.onclick = ev => { ev.stopPropagation(); box.innerHTML = ''; if (o.do) run(o.do); r(pickNext(o.n)); };
+      b.onclick = async ev => {
+        ev.stopPropagation();
+        if (o.premium && !Econ.premiumOwned(pkey)) {
+          if (!Econ.canSpend(Econ.PREMIUM_PRICE) && !(await UI.noCrystals(Econ.PREMIUM_PRICE))) return;
+          if (!Econ.buyPremium(pkey, Econ.PREMIUM_PRICE)) return;
+        }
+        box.innerHTML = ''; if (o.do) run(o.do); r(pickNext(o.n));
+      };
       box.appendChild(b);
     }
+  });
+}
+
+// Appearance picks (race, hair, outfit): the options set a Wardrobe.* variable. Show the hero wearing each option.
+function wardrobeVal(id, depth = 0) {
+  const n = S.nodes[id]; if (!n || depth > 5) return null;
+  const m = /V\["(Wardrobe\.[^"]+)"\]\s*=\s*(\d+)/.exec(n.do || '');
+  if (m) return { v: m[1], val: +m[2] };
+  if (n.k === 'option' && n.do) return null;
+  return n.n && n.n.length === 1 ? wardrobeVal(n.n[0], depth + 1) : null;
+}
+function wardrobeOf(opts) {
+  const ws = opts.map(([oid]) => wardrobeVal(oid));
+  if (!ws.length || ws.some(w => !w) || ws.some(w => w.v !== ws[0].v)) return null;
+  const who = Object.keys(S.characters).find(k => { const c = S.characters[k]; return c.skin && Object.values(c.skin.vars).includes(ws[0].v); });
+  return who ? { who, ws } : null;
+}
+function optLabel(o, k) { const t = o && o.t ? tx(o.t).replace(/^\[premium\]/i, '').trim() : ''; return t || `Вариант ${k + 1}`; }
+function chooseLook(opts, wd) {
+  return new Promise(r => {
+    const box = $('choices'), c = S.characters[wd.who]; let k = 0;
+    const draw = () => {
+      const [oid, o] = opts[k], w = wd.ws[k], pkey = STORY + ':' + oid, prem = o.premium && !Econ.premiumOwned(pkey);
+      const old = V[w.v]; V[w.v] = w.val; showChar(c, 0); V[w.v] = old;
+      box.innerHTML = `<div class="look"><button class="arr" id="lkL">‹</button><div class="lbl">${html(optLabel(o, k))}<small>${k + 1} из ${opts.length}</small></div><button class="arr" id="lkR">›</button></div>
+        <button id="lkOk" class="${prem ? 'prem' : ''}" style="text-align:center">Выбрать${prem ? ` <span class="gem">💎 ${Econ.PREMIUM_PRICE}</span>` : ''}</button>`;
+      $('lkL').onclick = ev => { ev.stopPropagation(); k = (k + opts.length - 1) % opts.length; draw(); };
+      $('lkR').onclick = ev => { ev.stopPropagation(); k = (k + 1) % opts.length; draw(); };
+      $('lkOk').onclick = async ev => {
+        ev.stopPropagation();
+        if (prem) { if (!Econ.canSpend(Econ.PREMIUM_PRICE) && !(await UI.noCrystals(Econ.PREMIUM_PRICE))) return; if (!Econ.buyPremium(pkey, Econ.PREMIUM_PRICE)) return; }
+        box.innerHTML = ''; if (o.do) run(o.do); r(o.k === 'option' ? pickNext(o.n) : oid);
+      };
+    };
+    draw();
   });
 }
 function showCut(src) {
@@ -241,40 +294,68 @@ function toast(t) {
 $('stage').addEventListener('click', () => { if (waiting) { const w = waiting; waiting = null; w(); } });
 
 function menu(html_) { const m = $('menu'); m.innerHTML = html_; m.classList.remove('hide'); }
+function closeMenu() { $('menu').classList.add('hide'); }
 function title() { return tx(S.title) || S.id; }
+const toStory = () => { location.href = 'index.html#story=' + encodeURIComponent(STORY); };
 function showMenu() {
-  const saved = localStorage.getItem(SAVE_KEY);
-  menu(`<h1>${title()}</h1><p>${S.episodes.length} эп. · ${lang.toUpperCase()}</p>
-    ${saved ? '<button id="mCont">Продолжить</button>' : ''}
-    <button id="mNew" class="${saved ? 'sec' : ''}">Начать сначала</button>
+  menu(`<h1>${title()}</h1><p>Эпизод ${curEpisodeIndex() + 1} из ${S.episodes.length}</p>
+    <button id="mCont">Продолжить</button>
+    <button id="mLang" class="sec">Язык: ${lang.toUpperCase()}</button>
+    <button id="mStory" class="sec">К истории</button>
     <button id="mCat" class="sec">Все истории</button>`);
+  $('mCont').onclick = closeMenu;
+  $('mStory').onclick = toStory;
   $('mCat').onclick = () => { location.href = 'index.html'; };
-  if (saved) $('mCont').onclick = () => { const s = JSON.parse(saved); V = s.V; $('menu').classList.add('hide'); curScene = null; play(s.cur); };
-  $('mNew').onclick = () => start(0);
+  $('mLang').onclick = () => { const ls = S.languages; lang = ls[(ls.indexOf(lang) + 1) % ls.length]; localStorage.setItem('series:lang', lang); if (cur && S.nodes[cur].t) showLine(S.nodes[cur]); showMenu(); };
 }
-function start(epIndex) {
-  V = JSON.parse(JSON.stringify(S.vars)); CP = {}; $('menu').classList.add('hide'); curScene = null; $('choices').innerHTML='';
-  play(S.episodes[epIndex].start);
+// Start an episode: costs a ticket (the first episode is free, VIP is unlimited).
+async function startEpisode(ep, vars) {
+  closeMenu();
+  if (!Econ.canRead(ep) && !(await UI.noTickets())) { toStory(); return; }
+  if (!Econ.spendRead(ep)) { toStory(); return; }
+  V = vars ? JSON.parse(JSON.stringify(vars)) : JSON.parse(JSON.stringify(S.vars)); CP = {}; curScene = null; $('choices').innerHTML = '';
+  localStorage.setItem(SAVE_KEY, JSON.stringify({ cur: S.episodes[ep].start, V, scene: null, ep, started: true }));
+  play(S.episodes[ep].start);
 }
 function curEpisodeIndex() { const sc = S.scenes[curScene]; const id = sc ? sc.episode : 0; const i = S.episodes.findIndex(e => e.id === id); return i < 0 ? 0 : i; }
-function finishEpisode() {
+async function finishEpisode() {
   if (music) music.pause();
+  hideChar(); $('box').classList.add('hide');
   const i = curEpisodeIndex(), next = i + 1 < S.episodes.length ? i + 1 : -1;
+  Prog.set(STORY, i + 1);
+  const reward = Econ.episodeDone(STORY, i);
+  localStorage.setItem(SAVE_KEY, JSON.stringify(next >= 0 ? { cur: S.episodes[next].start, V, scene: null, ep: next, started: false } : { done: true, V }));
+  if (!Econ.vip()) await UI.showAd(false);   // interstitial between episodes
+  const stats = `<div class="stat"><div><b>${reward ? '+' + reward + ' 💎' : '✓'}</b>награда</div><div><b>${i + 1}/${S.episodes.length}</b>эпизодов</div></div>`;
   if (next >= 0) {
-    localStorage.setItem(SAVE_KEY, JSON.stringify({ cur: S.episodes[next].start, V, scene: null }));
-    menu(`<h1>Эпизод ${i + 1} пройден</h1><p>${title()}</p><button id="mNext">Эпизод ${next + 1}</button><button id="mMenu" class="sec">В меню</button>`);
-    $('mNext').onclick = () => { $('menu').classList.add('hide'); curScene = null; play(S.episodes[next].start); };
-    $('mMenu').onclick = showMenu;
+    const cost = Econ.isFree(next) ? (Econ.vip() ? 'VIP' : 'бесплатно') : '🎫 1';
+    menu(`<p>${title()}</p><h1>Эпизод ${i + 1} пройден!</h1>${stats}
+      <button id="mNext">Эпизод ${next + 1} · ${cost}</button>
+      ${!Econ.isFree(next) && Econ.tickets() === 0 ? '<button id="mAd" class="ad">▶ Реклама: +1 🎫 сейчас</button>' : ''}
+      <button id="mStory" class="sec">К истории</button>
+      ${!Econ.vip() && !Econ.isFree(next) ? `<p class="small">${Econ.tickets() ? 'Билетов: ' + Econ.tickets() : 'Новый билет через ' + UI.fmt(Econ.nextTicketMs())} · VIP — без ожидания</p>` : ''}`);
+    $('mNext').onclick = () => startEpisode(next, V);
+    if ($('mAd')) $('mAd').onclick = async () => { await UI.rewardTicket(); finishCardRefresh(); };
+    $('mStory').onclick = toStory;
   } else {
-    localStorage.removeItem(SAVE_KEY);
-    menu(`<h1>История пройдена</h1><p>${title()}</p><button id="mAgain">Сыграть ещё раз</button>`);
-    $('mAgain').onclick = () => start(0);
+    menu(`<p>${title()}</p><h1>История пройдена!</h1>${stats}<button id="mCat">Выбрать новую историю</button><button id="mAgain" class="sec">Пройти заново</button>`);
+    $('mCat').onclick = () => { location.href = 'index.html'; };
+    $('mAgain').onclick = () => { localStorage.removeItem('series:prog:' + STORY); startEpisode(0); };
   }
+  function finishCardRefresh() { $('mAd') && $('mAd').remove(); }
 }
 $('btnMenu').onclick = ev => { ev.stopPropagation(); showMenu(); };
-$('btnLang').onclick = ev => { ev.stopPropagation(); const ls = S.languages; lang = ls[(ls.indexOf(lang) + 1) % ls.length]; localStorage.setItem('series:lang', lang); $('btnLang').textContent = lang.toUpperCase(); if (cur && S.nodes[cur].t) showLine(S.nodes[cur]); };
+UI.hud($('hud'));
 
-fetch(BASE + 'story.json').then(r => r.json()).then(j => { S = j; document.title = title(); if (!S.languages.includes(lang)) lang = S.languages[0]; $('btnLang').textContent = lang.toUpperCase(); showMenu(); });
+fetch(BASE + 'story.json').then(r => r.json()).then(j => {
+  S = j; document.title = title(); if (!S.languages.includes(lang)) lang = S.languages[0];
+  const qep = qs.get('ep'), sv = Prog.save(STORY);
+  const want = qep !== null ? Math.min(+qep, S.episodes.length - 1) : null;
+  if (sv && !sv.done && sv.started && (want === null || want === sv.ep)) {      // resume inside an episode, free
+    V = sv.V; curScene = null; play(sv.cur);
+  } else if (want === 0 || !sv || sv.done) startEpisode(want ?? 0);
+  else startEpisode(want ?? sv.ep ?? Prog.get(STORY), sv.V);
+});
 </script>
 </body>
 </html>
