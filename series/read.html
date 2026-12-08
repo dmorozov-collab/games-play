@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Series: история</title>
+<meta name="claude:search" content="Interactive story reader for the Series visual novel: tap to read dialogue over illustrated backgrounds, see character sprites with emotions and pick choices that branch the plot. Portrait phone layout with a dialogue box, choice buttons and fullscreen cutscene images. Similar to Episode or Choices style story games.">
+<style>
+  :root { --accent:#ff5c8a; --ink:#1d1b26; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body { margin:0; height:100%; background:#000; color:#fff; font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; overflow:hidden; }
+  #stage { position:relative; margin:0 auto; height:100%; max-width:calc(100vh * 0.5625); overflow:hidden; background:#111; user-select:none; -webkit-user-select:none; }
+  .bg { position:absolute; inset:0; background:center/cover no-repeat; transition:opacity .45s; }
+  #chr { position:absolute; left:50%; bottom:0; height:80%; transform:translateX(-50%); transition:opacity .25s, transform .25s; pointer-events:none; }
+  #chr.hidden { opacity:0; transform:translateX(-50%) translateY(12px); }
+  #box { position:absolute; left:4%; right:4%; bottom:calc(3% + env(safe-area-inset-bottom)); min-height:22%; padding:18px 18px 22px; border-radius:18px; background:rgba(255,255,255,.95); color:var(--ink); box-shadow:0 6px 30px rgba(0,0,0,.35); }
+  #box.narr { background:rgba(20,18,30,.86); color:#fff; }
+  #box.hint { background:rgba(255,236,190,.97); }
+  #name { position:absolute; top:-15px; left:16px; padding:4px 14px; border-radius:12px; background:var(--accent); color:#fff; font-weight:700; font-size:14px; }
+  #name:empty { display:none; }
+  #text { font-size:17px; white-space:pre-wrap; }
+  #tap { position:absolute; right:14px; bottom:8px; font-size:12px; opacity:.45; }
+  #choices { position:absolute; left:6%; right:6%; bottom:calc(27% + env(safe-area-inset-bottom)); display:flex; flex-direction:column; gap:10px; }
+  #choices button { border:0; border-radius:14px; padding:14px 16px; font:600 16px/1.3 inherit; font-family:inherit; background:rgba(255,255,255,.96); color:var(--ink); text-align:left; box-shadow:0 3px 14px rgba(0,0,0,.3); }
+  #choices button.prem { background:linear-gradient(90deg,#ffd76a,#ffb13b); }
+  #choices button .gem { float:right; }
+  #cut { position:absolute; inset:0; background:#000 center/contain no-repeat; display:none; }
+  #top { position:absolute; top:calc(8px + env(safe-area-inset-top)); left:8px; right:8px; display:flex; justify-content:space-between; z-index:5; }
+  #top button { border:0; border-radius:12px; padding:7px 12px; background:rgba(0,0,0,.45); color:#fff; font:600 13px inherit; font-family:inherit; }
+  #menu { position:absolute; inset:0; background:linear-gradient(#1d1b26ee,#000e); z-index:10; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; padding:24px; text-align:center; }
+  #menu h1 { margin:0 0 6px; font-size:28px; }
+  #menu p { margin:0; opacity:.75; }
+  #menu button { width:80%; border:0; border-radius:14px; padding:14px; font:700 17px inherit; font-family:inherit; background:var(--accent); color:#fff; }
+  #menu button.sec { background:rgba(255,255,255,.14); }
+  #toast { position:absolute; top:18%; left:10%; right:10%; padding:14px; border-radius:14px; background:rgba(0,0,0,.72); text-align:center; font-weight:600; display:none; }
+  .hide { display:none !important; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="bg" id="bgA"></div><div class="bg" id="bgB" style="opacity:0"></div>
+  <img id="chr" class="hidden" alt="">
+  <div id="box" class="hide"><div id="name"></div><div id="text"></div><div id="tap">▼</div></div>
+  <div id="choices"></div>
+  <div id="cut"></div>
+  <div id="toast"></div>
+  <div id="top"><button id="btnMenu">☰</button><button id="btnLang">RU</button></div>
+  <div id="menu"></div>
+</div>
+<script>
+'use strict';
+const qs = new URLSearchParams(location.search);
+const STORY = decodeURIComponent(location.hash.slice(1)) || qs.get('story') || 'SummerDoor';
+const BASE = `stories/${STORY}/`;
+const SAVE_KEY = `series:${STORY}`;
+let S, lang = localStorage.getItem('series:lang') || 'ru';
+let V = {}, CP = {}, BACK = null, cur = null, curScene = null, curBg = 'A', music = null, waiting = null, history = 0;
+const $ = id => document.getElementById(id);
+const NARRATOR_NAMES = ['Автор','Author','Информация','Подсказка','Tutorial','Выбор пути','Отношения','Эпизод','Игрок'];
+
+function tx(t) { if (!t) return ''; return (t[lang] ?? t.ru ?? t.en ?? Object.values(t)[0] ?? '').replace(/\{([\w.]+)\}/g, (_, k) => V[k] ?? ''); }
+function html(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/&lt;(\/?)i&gt;/g,'<$1i>').replace(/&lt;(\/?)b&gt;/g,'<$1b>'); }
+
+function api() {
+  return {
+    PlayMusic: n => { const src = S.music[n]; if (music) { music.pause(); music = null; } if (src) { music = new Audio(BASE + src); music.loop = true; music.volume = .5; music.play().catch(()=>{}); } },
+    PlaySound: n => { const src = S.sounds[n]; if (src) { const a = new Audio(BASE + src); a.play().catch(()=>{}); } },
+    StopMusic: () => { if (music) music.pause(); music = null; },
+    StartSlideshow: n => {},
+    StartVideo: n => {},
+    Checkpoint: n => { if (BACK === n && CP[n]) { for (const k of Object.keys(V)) delete V[k]; Object.assign(V, JSON.parse(CP[n])); } else CP[n] = JSON.stringify(V); },
+  };
+}
+function run(code) { if (!code) return; try { const f = api(); new Function('V', ...Object.keys(f), code)(V, ...Object.values(f)); } catch (e) { console.warn('script', code, e); } }
+function test(code) { if (!code) return true; try { const f = api(); return !!new Function('V', ...Object.keys(f), 'return (' + code + ');')(V, ...Object.values(f)); } catch (e) { console.warn('cond', code, e); return false; } }
+
+function setBg(src) {
+  const next = curBg === 'A' ? 'B' : 'A', el = $('bg' + next), old = $('bg' + curBg);
+  el.style.backgroundImage = src ? `url(${BASE + src})` : 'none';
+  el.style.opacity = 1; old.style.opacity = 0; curBg = next;
+}
+function enterScene(sid) {
+  if (sid === curScene) return; curScene = sid;
+  const sc = S.scenes[sid]; if (sc && S.locations[sc.location] !== undefined) setBg(S.locations[sc.location]);
+}
+function speakerName(who) { const c = S.characters[who]; return c ? tx(c.name) : ''; }
+function isNarr(who) { return NARRATOR_NAMES.includes(speakerName(who)) || !S.characters[who] || !Object.keys(S.characters[who].sprites).length; }
+
+function showLine(n) {
+  const who = n.who, nm = speakerName(who), narr = isNarr(who);
+  $('box').classList.remove('hide','narr','hint');
+  if (narr) $('box').classList.add(nm === 'Подсказка' || nm === 'Tutorial' ? 'hint' : 'narr');
+  $('name').textContent = narr ? '' : nm;
+  $('text').innerHTML = html(tx(n.t));
+  $('text').style.fontStyle = n.i ? 'italic' : '';
+  const c = S.characters[who];
+  if (!narr && c) {
+    const img = c.sprites[String(n.emo ?? 0)] || c.sprites['0'] || Object.values(c.sprites)[0];
+    if (img) { const chr = $('chr'); if (!chr.src.endsWith(img)) chr.src = BASE + img; chr.style.height = Math.min(95, Math.max(60, c.h || 80)) + '%'; chr.classList.remove('hidden'); }
+  } else $('chr').classList.add('hidden');
+}
+
+function pickNext(ids) {
+  for (const id of ids) { const t = S.nodes[id]; if (!t) continue; if (t.k === 'cond' || t.if) { if (test(t.if)) return id; } else return id; }
+  return null;
+}
+
+function save() { localStorage.setItem(SAVE_KEY, JSON.stringify({ cur, V, scene: curScene })); }
+
+async function step(id) {
+  let guard = 0;
+  while (id && guard++ < 5000) {
+    const n = S.nodes[id]; if (!n) { console.warn('missing', id); break; }
+    BACK = (S.nodes[cur] || {}).back || null; cur = id; enterScene(id.split(':')[0]);
+    switch (n.k) {
+      case 'speech': case 'notice': case 'epname': case 'item':
+        if (n.do) run(n.do);
+        if (n.k === 'notice') { await toast(tx(n.t)); id = pickNext(n.n); continue; }
+        showLine(n); save(); await tap(); id = pickNext(n.n); continue;
+      case 'choice': {
+        showLine(n); save();
+        const opts = n.n.map(o => [o, S.nodes[o]]).filter(([, o]) => o && test(o.if));
+        id = await choose(opts); continue;
+      }
+      case 'cutscene': {
+        if (n.do) run(n.do);
+        const imgs = S.cutscenes[n.cut] || [];
+        for (const im of imgs) { await showCut(im); }
+        id = pickNext(n.n); continue;
+      }
+      case 'branch': id = pickNext(n.n); continue;
+      default:
+        if (n.do) run(n.do);
+        id = pickNext(n.n);
+    }
+  }
+  finishEpisode();
+}
+
+function tap() { return new Promise(r => { waiting = r; }); }
+function choose(opts) {
+  return new Promise(r => {
+    const box = $('choices'); box.innerHTML = '';
+    for (const [oid, o] of opts) {
+      const b = document.createElement('button');
+      b.innerHTML = html(tx(o.t)) + (o.premium ? '<span class="gem">💎</span>' : '');
+      if (o.premium) b.className = 'prem';
+      b.onclick = ev => { ev.stopPropagation(); box.innerHTML = ''; if (o.do) run(o.do); r(pickNext(o.n)); };
+      box.appendChild(b);
+    }
+  });
+}
+function showCut(src) {
+  return new Promise(r => { const c = $('cut'); c.style.backgroundImage = `url(${BASE + src})`; c.style.display = 'block';
+    c.onclick = ev => { ev.stopPropagation(); c.style.display = 'none'; r(); }; });
+}
+function toast(t) {
+  return new Promise(r => { const el = $('toast'); el.textContent = t; el.style.display = 'block'; setTimeout(() => { el.style.display = 'none'; r(); }, 1800); });
+}
+$('stage').addEventListener('click', () => { if (waiting) { const w = waiting; waiting = null; w(); } });
+
+function menu(html_) { const m = $('menu'); m.innerHTML = html_; m.classList.remove('hide'); }
+function title() { return tx(S.title) || S.id; }
+function showMenu() {
+  const saved = localStorage.getItem(SAVE_KEY);
+  menu(`<h1>${title()}</h1><p>${S.episodes.length} эп. · ${lang.toUpperCase()}</p>
+    ${saved ? '<button id="mCont">Продолжить</button>' : ''}
+    <button id="mNew" class="${saved ? 'sec' : ''}">Начать сначала</button>
+    <button id="mCat" class="sec">Все истории</button>`);
+  $('mCat').onclick = () => { location.href = 'index.html'; };
+  if (saved) $('mCont').onclick = () => { const s = JSON.parse(saved); V = s.V; $('menu').classList.add('hide'); curScene = null; step(s.cur); };
+  $('mNew').onclick = () => start(0);
+}
+function start(epIndex) {
+  V = JSON.parse(JSON.stringify(S.vars)); CP = {}; $('menu').classList.add('hide'); curScene = null; $('choices').innerHTML='';
+  step(S.episodes[epIndex].start);
+}
+function curEpisodeIndex() { const sc = S.scenes[curScene]; const id = sc ? sc.episode : 0; const i = S.episodes.findIndex(e => e.id === id); return i < 0 ? 0 : i; }
+function finishEpisode() {
+  if (music) music.pause();
+  const i = curEpisodeIndex(), next = i + 1 < S.episodes.length ? i + 1 : -1;
+  if (next >= 0) {
+    localStorage.setItem(SAVE_KEY, JSON.stringify({ cur: S.episodes[next].start, V, scene: null }));
+    menu(`<h1>Эпизод ${i + 1} пройден</h1><p>${title()}</p><button id="mNext">Эпизод ${next + 1}</button><button id="mMenu" class="sec">В меню</button>`);
+    $('mNext').onclick = () => { $('menu').classList.add('hide'); curScene = null; step(S.episodes[next].start); };
+    $('mMenu').onclick = showMenu;
+  } else {
+    localStorage.removeItem(SAVE_KEY);
+    menu(`<h1>История пройдена</h1><p>${title()}</p><button id="mAgain">Сыграть ещё раз</button>`);
+    $('mAgain').onclick = () => start(0);
+  }
+}
+$('btnMenu').onclick = ev => { ev.stopPropagation(); showMenu(); };
+$('btnLang').onclick = ev => { ev.stopPropagation(); const ls = S.languages; lang = ls[(ls.indexOf(lang) + 1) % ls.length]; localStorage.setItem('series:lang', lang); $('btnLang').textContent = lang.toUpperCase(); if (cur && S.nodes[cur].t) showLine(S.nodes[cur]); };
+
+fetch(BASE + 'story.json').then(r => r.json()).then(j => { S = j; document.title = title(); if (!S.languages.includes(lang)) lang = S.languages[0]; $('btnLang').textContent = lang.toUpperCase(); showMenu(); });
+</script>
+</body>
+</html>
