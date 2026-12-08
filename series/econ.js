@@ -100,7 +100,7 @@ const UI = (() => {
   const fmt = ms => { const m = Math.ceil(ms / 60000); return m >= 60 ? `${Math.floor(m / 60)} ч ${m % 60} мин` : `${m} мин`; };
   function hud(el, onTap) {
     const draw = () => {
-      const t = Econ.vip() ? '∞' : `${Econ.tickets()}/${Econ.MAX_T}`;
+      const t = Econ.vip() ? '∞' : (Econ.tickets() >= Econ.MAX_T ? `${Econ.tickets()}` : `${Econ.tickets()}/${Econ.MAX_T}`);
       el.innerHTML = `<div class="hud"><button class="pill" data-k="t">🎫 ${t}</button><button class="pill" data-k="c">💎 ${Econ.crystals()}</button></div>`;
       el.querySelectorAll('button').forEach(b => b.onclick = ev => { ev.stopPropagation(); onTap ? onTap(b.dataset.k) : (location.href = 'index.html#shop'); });
     };
