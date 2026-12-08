@@ -27,6 +27,9 @@
   .cv p { margin:6px 0 0; font-size:12.5px; font-weight:600; line-height:1.2; }
   .bar { height:4px; border-radius:2px; background:rgba(255,255,255,.18); margin-top:5px; } .bar i { display:block; height:100%; border-radius:2px; background:var(--accent); }
   .badge { position:absolute; top:7px; left:7px; background:#ffcf3b; color:#000; font-weight:800; font-size:10px; border-radius:6px; padding:2px 6px; }
+  .heart { position:absolute; top:6px; right:7px; color:#ff5c8a; font-size:18px; text-shadow:0 1px 4px rgba(0,0,0,.6); }
+  .acts .fav { flex:0 0 52px; font-size:20px; padding:9px 0; } .acts .fav.on { color:#ff5c8a; }
+  .ep .lk { font-size:13px; margin-right:8px; opacity:.8; }
   .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:0 14px; } .grid .cv { width:auto; }
   .gift { margin:14px 14px 0; padding:14px; border-radius:16px; background:linear-gradient(135deg,#3a2a64,#6b2b55); display:flex; align-items:center; justify-content:space-between; gap:10px; }
   .gift .btn { margin:0; padding:9px 14px; }
@@ -38,6 +41,7 @@
   .sp-hero .hudw { position:absolute; top:calc(10px + env(safe-area-inset-top)); right:12px; }
   .sp-hero .t { position:absolute; left:0; right:0; bottom:0; padding:70px 16px 14px; background:linear-gradient(transparent,#14111c); }
   .sp-hero h1 { margin:0; font-size:26px; } .tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; } .tags span { font-size:11px; padding:3px 8px; border-radius:8px; background:rgba(255,255,255,.12); }
+  .desc { margin:0; padding:2px 16px 10px; font-size:14px; opacity:.8; }
   .acts { display:flex; gap:8px; padding:4px 14px 10px; } .acts .btn { flex:1; text-align:center; }
   .ep { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:12px 16px; border-top:1px solid rgba(255,255,255,.06); }
   .ep b { font-size:14px; display:block; } .ep span { font-size:12px; opacity:.55; } .ep.lock { opacity:.45; } .ep .ic { font-size:18px; }
@@ -91,7 +95,7 @@ function status(i) {    // reading state of a story
 }
 function cover(i, extra = '') {
   const st = status(i), b = HIT.includes(i.id) ? 'ХИТ' : NEW.includes(i.id) ? 'NEW' : '';
-  return `<a class="cv" href="#story=${esc(i.id)}"><div class="im" style="background-image:url('${esc(i.cover)}')">${b ? `<span class="badge">${b}</span>` : ''}</div>
+  return `<a class="cv" href="#story=${esc(i.id)}"><div class="im" style="background-image:url('${esc(i.cover)}')">${b ? `<span class="badge">${b}</span>` : ''}${Social.isFav(i.id) ? '<span class="heart">♥</span>' : ''}</div>
     <p>${esc(T(i))}</p>${st.state !== 'new' && extra === 'bar' ? `<div class="bar"><i style="width:${Math.round(st.done / i.episodes * 100)}%"></i></div>` : ''}</a>`;
 }
 function topBar(title) { return `<div class="top">${title}<div id="hud"></div></div>`; }
@@ -107,14 +111,17 @@ function home() {
     ${Econ.giftReady() ? `<div class="gift"><div><b>Ежедневный подарок</b><br><span style="opacity:.75;font-size:13px">Забери 💎 5 бесплатно</span></div><button class="btn" id="gift">Забрать</button></div>` : ''}
     ${reading.length ? `<div class="sh">Продолжить чтение</div><div class="strip">${reading.map(i => cover(i, 'bar')).join('')}</div>` : ''}
     <div class="sh">Все истории<span>${items.length}</span></div><div class="grid">${items.map(i => cover(i)).join('')}</div>`;
+  if (Econ.takeCompNotice()) UI.modal('С возвращением!', 'Спасибо, что играли в Series. Мы обновили игру и дарим тебе 30 дней VIP и 💎 500.', [['Спасибо!', '']]);
   const g = document.getElementById('gift'); if (g) g.onclick = () => { const n = Econ.takeGift(); UI.modal('Подарок получен', `+${n} 💎`, [['Отлично', '']]).then(route); };
   clearInterval(heroTimer); heroTimer = setInterval(() => { heroIdx++; const v = location.hash; if (!v || v === '#') home(); }, 6000);
 }
 
 function my() {
   const reading = items.filter(i => status(i).state === 'reading'), done = items.filter(i => status(i).state === 'done');
+  const favs = Social.favs().map(byId).filter(Boolean);
   app.innerHTML = topBar('<div class="logo">Мои истории</div>') +
-    (reading.length || done.length ? '' : '<div class="empty">Здесь появятся истории, которые ты начнёшь читать.</div>') +
+    (favs.length ? `<div class="sh">Избранное ♥</div><div class="grid">${favs.map(i => cover(i)).join('')}</div>` : '') +
+    (reading.length || done.length || favs.length ? '' : '<div class="empty">Здесь появятся истории, которые ты начнёшь читать или отметишь сердечком.</div>') +
     (reading.length ? `<div class="sh">Читаю</div><div class="grid">${reading.map(i => cover(i, 'bar')).join('')}</div>` : '') +
     (done.length ? `<div class="sh">Прочитано</div><div class="grid">${done.map(i => cover(i)).join('')}</div>` : '');
 }
@@ -131,13 +138,15 @@ function story(id) {
   const resuming = st.state === 'reading' && sv && sv.started;
   const cost = resuming ? '' : Econ.isFree(st.ep) ? ' · бесплатно' : ' · 🎫 1';
   const label = st.state === 'new' ? 'Читать' + cost : st.state === 'done' ? 'Пройти заново' : (resuming ? 'Продолжить эп. ' + (st.ep + 1) : 'Читать эп. ' + (st.ep + 1) + cost);
-  const eps = (i.eps || Array.from({ length: i.episodes }, (_, k) => 'Эпизод ' + (k + 1)));
+  const eps = (i.eps || Array.from({ length: i.episodes }, (_, k) => 'Эпизод ' + (k + 1))).map(e => typeof e === 'string' ? e : (e[lang] || e.ru || ''));
   app.innerHTML = `<div class="sp-hero" style="background-image:url('${esc(i.cover)}')"><button class="back" onclick="history.length > 1 ? history.back() : (location.hash = '')">‹ Назад</button><div class="hudw" id="hud"></div>
     <div class="t"><h1>${esc(T(i))}</h1><div class="tags">${i.tags.map(t => `<span>${esc(tag(t))}</span>`).join('')}<span>${i.episodes} ${epWord(i.episodes)}</span></div></div></div>
-    <div class="acts"><button class="btn" id="read">${label}</button></div>
+    ${i.desc && (i.desc[lang] || i.desc.ru) ? `<p class="desc">${esc(i.desc[lang] || i.desc.ru)}</p>` : ''}
+    <div class="acts"><button class="btn" id="read">${label}</button><button class="btn sec fav ${Social.isFav(i.id) ? 'on' : ''}" id="fav" aria-label="В избранное">${Social.isFav(i.id) ? '♥' : '♡'}</button></div>
     ${eps.map((t, k) => { const done = k < st.done, cur = k === st.ep && st.state !== 'done', lock = k > st.ep;
-      return `<div class="ep ${lock ? 'lock' : ''}"><div><b>${esc(t.replace(/^Эпизод\s*\d+\.?\s*/i, (k + 1) + '. ') || 'Эпизод ' + (k + 1))}</b><span>${done ? 'прочитан' : cur ? (resuming ? 'читаешь сейчас' : 'следующий') : k === 0 ? 'бесплатно' : ''}</span></div><div class="ic">${done ? '✓' : cur ? '▶' : '🔒'}</div></div>`; }).join('')}
+      return `<div class="ep ${lock ? 'lock' : ''}"><div><b>${k + 1}. ${esc(t.replace(/^(Эпизод|Episode)\s*\d+\.?\s*/i, '') || 'Эпизод ' + (k + 1))}</b><span>${done ? 'прочитан' : cur ? (resuming ? 'читаешь сейчас' : 'следующий') : k === 0 ? 'бесплатно' : ''}</span></div><div class="ic">${{ 1: '<span class="lk">👍</span>', '-1': '<span class="lk">👎</span>' }[Social.like(i.id, k)] || ''}${done ? '✓' : cur ? '▶' : '🔒'}</div></div>`; }).join('')}
     <div class="note">Первый эпизод каждой истории бесплатный. Остальные открываются билетами: 🎫 восстанавливаются сами, VIP читает без ограничений.</div>`;
+  document.getElementById('fav').onclick = ev => { const on = Social.toggleFav(i.id); ev.currentTarget.classList.toggle('on', on); ev.currentTarget.textContent = on ? '♥' : '♡'; };
   document.getElementById('read').onclick = () => {
     if (st.state === 'done') { localStorage.removeItem('series:prog:' + i.id); localStorage.removeItem('series:' + i.id); return readStory(i, 0); }
     readStory(i, st.ep);
@@ -158,7 +167,9 @@ function shop() {
       <button class="btn" data-p="vip_week">${vip ? 'Продлить на неделю · 599 ₽' : '3 дня бесплатно, далее 599 ₽/нед'}</button></div>
     ${PRODUCTS.filter(p => !p.vipDays).map(p => `<div class="pk"><div><b>${p.title}</b> ${p.badge ? `<span class="badge" style="position:static">${p.badge}</span>` : ''}<small>${p.sub}</small></div><button class="btn" data-p="${p.id}">${p.price}</button></div>`).join('')}
     <div class="pk"><div><b>Бесплатно: +${Econ.AD_CRYSTALS} 💎</b><small>за рекламу · осталось ${Econ.adsLeft()} сегодня</small></div><button class="btn ad" id="adc">▶ Смотреть</button></div>
-    <div class="note">Тестовая версия: покупки и реклама — заглушки, деньги не списываются. В приложении здесь будут App Store / Google Play и рекламная сеть.</div>`;
+    ${Native.has() ? '' : '<div class="note">Тестовая версия: покупки и реклама — заглушки, деньги не списываются. В приложении здесь будут App Store / Google Play и рекламная сеть.</div>'}`;
+  // re-rendering replaces #hud, so attach the balance pills again
+  const hd = document.getElementById('hud'); if (hd) UI.hud(hd, () => {});
   app.querySelectorAll('[data-p]').forEach(b => b.onclick = async () => { const p = PRODUCTS.find(x => x.id === b.dataset.p); if (await UI.buy(p)) shop(); });
   document.getElementById('adc').onclick = async () => { await UI.rewardCrystals(); shop(); };
 }

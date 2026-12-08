@@ -40,6 +40,8 @@
   #menu { position:absolute; inset:0; background:linear-gradient(#1d1b26ee,#000e); z-index:10; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; padding:24px; text-align:center; }
   #menu h1 { margin:0 0 6px; font-size:28px; }
   #menu p { margin:0; opacity:.75; }
+  #menu .rate { display:flex; align-items:center; gap:8px; margin:2px 0 8px; } #menu .rate span { opacity:.75; font-size:14px; margin-right:4px; }
+  #menu .rate button { width:auto; padding:8px 14px; font-size:20px; background:rgba(255,255,255,.12); } #menu .rate button.on { background:#ff5c8a; }
   #menu p.small { font-size:13px; opacity:.6; }
   #menu .stat { display:flex; gap:28px; margin:6px 0 10px; } #menu .stat b { display:block; font-size:22px; color:#ffcf3b; }
   #menu button.ad { background:#2e8b57; }
@@ -65,7 +67,7 @@
 'use strict';
 const qs = new URLSearchParams(location.search);
 const STORY = decodeURIComponent(location.hash.slice(1)) || qs.get('story') || 'SummerDoor';
-const BASE = `stories/${STORY}/`;
+const BASE = CONTENT_BASE + `stories/${STORY}/`;
 const SAVE_KEY = `series:${STORY}`;
 let S, lang = localStorage.getItem('series:lang') || 'ru';
 let V = {}, CP = {}, BACK = null, cur = null, curScene = null, curBg = 'A', music = null, waiting = null, history = 0;
@@ -172,6 +174,7 @@ function episodeAssets(epId) {
 async function preloadEpisode(epId) {
   const list = episodeAssets(epId); if (!list.length) return;
   const ld = $('load'), bar = $('loadBar'); let done = 0; ld.classList.remove('hide'); bar.style.width = '0';
+  const ei = S.episodes.findIndex(e => e.id === epId); if (ei >= 0) ld.firstElementChild.textContent = `Эпизод ${ei + 1}. ${tx(S.episodes[ei].title).replace(/^(Эпизод|Episode)\s*\d+\.?\s*/i, '')}`;
   const queue = list.slice();
   async function worker() { while (queue.length) { const src = queue.shift(); try { await fetch(BASE + src, { cache: 'force-cache' }).then(r => r.blob()); } catch (e) {} bar.style.width = (++done / list.length * 100) + '%'; } }
   await Promise.all(Array.from({ length: 6 }, worker));
@@ -327,10 +330,11 @@ async function finishEpisode() {
   const reward = Econ.episodeDone(STORY, i);
   localStorage.setItem(SAVE_KEY, JSON.stringify(next >= 0 ? { cur: S.episodes[next].start, V, scene: null, ep: next, started: false } : { done: true, V }));
   if (!Econ.vip()) await UI.showAd(false);   // interstitial between episodes
+  const rate = `<div class="rate"><span>Как тебе эпизод?</span><button id="lkUp" class="${Social.like(STORY, i) === 1 ? 'on' : ''}">👍</button><button id="lkDn" class="${Social.like(STORY, i) === -1 ? 'on' : ''}">👎</button><button id="lkFav" class="${Social.isFav(STORY) ? 'on' : ''}">${Social.isFav(STORY) ? '♥' : '♡'}</button></div>`;
   const stats = `<div class="stat"><div><b>${reward ? '+' + reward + ' 💎' : '✓'}</b>награда</div><div><b>${i + 1}/${S.episodes.length}</b>эпизодов</div></div>`;
   if (next >= 0) {
     const cost = Econ.isFree(next) ? (Econ.vip() ? 'VIP' : 'бесплатно') : '🎫 1';
-    menu(`<p>${title()}</p><h1>Эпизод ${i + 1} пройден!</h1>${stats}
+    menu(`<p>${title()}</p><h1>Эпизод ${i + 1} пройден!</h1>${stats}${rate}
       <button id="mNext">Эпизод ${next + 1} · ${cost}</button>
       ${!Econ.isFree(next) && Econ.tickets() === 0 ? '<button id="mAd" class="ad">▶ Реклама: +1 🎫 сейчас</button>' : ''}
       <button id="mStory" class="sec">К истории</button>
@@ -339,10 +343,16 @@ async function finishEpisode() {
     if ($('mAd')) $('mAd').onclick = async () => { await UI.rewardTicket(); finishCardRefresh(); };
     $('mStory').onclick = toStory;
   } else {
-    menu(`<p>${title()}</p><h1>История пройдена!</h1>${stats}<button id="mCat">Выбрать новую историю</button><button id="mAgain" class="sec">Пройти заново</button>`);
+    menu(`<p>${title()}</p><h1>История пройдена!</h1>${stats}${rate}<button id="mCat">Выбрать новую историю</button><button id="mAgain" class="sec">Пройти заново</button>`);
     $('mCat').onclick = () => { location.href = 'index.html'; };
     $('mAgain').onclick = () => { localStorage.removeItem('series:prog:' + STORY); startEpisode(0); };
   }
+  const bindRate = () => {
+    $('lkUp').onclick = () => { const v = Social.setLike(STORY, i, 1); $('lkUp').classList.toggle('on', v === 1); $('lkDn').classList.remove('on'); };
+    $('lkDn').onclick = () => { const v = Social.setLike(STORY, i, -1); $('lkDn').classList.toggle('on', v === -1); $('lkUp').classList.remove('on'); };
+    $('lkFav').onclick = () => { const on = Social.toggleFav(STORY); $('lkFav').classList.toggle('on', on); $('lkFav').textContent = on ? '♥' : '♡'; };
+  };
+  bindRate();
   function finishCardRefresh() { $('mAd') && $('mAd').remove(); }
 }
 $('btnMenu').onclick = ev => { ev.stopPropagation(); showMenu(); };
