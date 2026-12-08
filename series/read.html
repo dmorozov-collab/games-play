@@ -14,6 +14,10 @@
   .bg { position:absolute; inset:0; background:center/cover no-repeat; transition:opacity .45s; }
   #chr { position:absolute; left:50%; bottom:0; height:80%; transform:translateX(-50%); transition:opacity .25s, transform .25s; pointer-events:none; }
   #chr.hidden { opacity:0; transform:translateX(-50%) translateY(12px); }
+  #chr img { position:absolute; display:block; }
+  #load { position:absolute; inset:0; z-index:20; background:#0d0b14; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; }
+  #load .bar { width:60%; height:6px; border-radius:3px; background:rgba(255,255,255,.15); overflow:hidden; }
+  #load .bar i { display:block; height:100%; width:0; background:var(--accent); transition:width .2s; }
   #box { position:absolute; left:4%; right:4%; bottom:calc(3% + env(safe-area-inset-bottom)); min-height:22%; padding:18px 18px 22px; border-radius:18px; background:rgba(255,255,255,.95); color:var(--ink); box-shadow:0 6px 30px rgba(0,0,0,.35); }
   #box.narr { background:rgba(20,18,30,.86); color:#fff; }
   #box.hint { background:rgba(255,236,190,.97); }
@@ -40,13 +44,14 @@
 <body>
 <div id="stage">
   <div class="bg" id="bgA"></div><div class="bg" id="bgB" style="opacity:0"></div>
-  <img id="chr" class="hidden" alt="">
+  <div id="chr" class="hidden"></div>
   <div id="box" class="hide"><div id="name"></div><div id="text"></div><div id="tap">▼</div></div>
   <div id="choices"></div>
   <div id="cut"></div>
   <div id="toast"></div>
   <div id="top"><button id="btnMenu">☰</button><button id="btnLang">RU</button></div>
   <div id="menu"></div>
+  <div id="load" class="hide"><div>Загрузка эпизода…</div><div class="bar"><i id="loadBar"></i></div></div>
 </div>
 <script>
 'use strict';
@@ -60,7 +65,7 @@ const $ = id => document.getElementById(id);
 const NARRATOR_NAMES = ['Автор','Author','Информация','Подсказка','Tutorial','Выбор пути','Отношения','Эпизод','Игрок'];
 
 function tx(t) { if (!t) return ''; return (t[lang] ?? t.ru ?? t.en ?? Object.values(t)[0] ?? '').replace(/\{([\w.]+)\}/g, (_, k) => V[k] ?? ''); }
-function html(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/&lt;(\/?)i&gt;/g,'<$1i>').replace(/&lt;(\/?)b&gt;/g,'<$1b>'); }
+function html(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/&lt;(\/?)([ib])>/g,'<$1$2>'); }
 
 function api() {
   return {
@@ -85,7 +90,84 @@ function enterScene(sid) {
   const sc = S.scenes[sid]; if (sc && S.locations[sc.location] !== undefined) setBg(S.locations[sc.location]);
 }
 function speakerName(who) { const c = S.characters[who]; return c ? tx(c.name) : ''; }
-function isNarr(who) { return NARRATOR_NAMES.includes(speakerName(who)) || !S.characters[who] || !Object.keys(S.characters[who].sprites).length; }
+function hasLook(c) { return c && (Object.keys(c.sprites).length || (c.skin && c.skin.slots.length)); }
+function isNarr(who) { return NARRATOR_NAMES.includes(speakerName(who)) || !hasLook(S.characters[who]); }
+
+// Character look: layered skins (body + hair + clothes + outfit + emotion), same rules as the old client.
+// Categories: 1 default, 2 race, 3 hair, 4 clothes, 5 full outfit, 6 emotion, 7 gender.
+function skinState(c, emo) {
+  const st = { 1: 0, 6: emo }; const vars = (c.skin && c.skin.vars) || {};
+  for (const t of ['2','3','4','5','7']) st[t] = vars[t] ? (Number(V[vars[t]]) || 0) : 0;
+  return st;
+}
+function findSlot(slots, t, st) {
+  const pick = f => slots.find(s => s.t === t && f(s));
+  const exact = s => s.k === st[t] && (t === 7 || s.g === st[7]) && ((t !== 6 && t !== 3) || s.r === st[2]);
+  return pick(exact) || pick(s => s.k === st[t]) || (t === 6 ? pick(s => s.k === 0) || pick(() => true) : null);
+}
+function lookOf(c, emo) {
+  if (c.skin && c.skin.slots.length) {
+    const st = skinState(c, emo), layers = []; let h = c.h;
+    // a slot nested inside another variant (e.g. hair inside an outfit) only counts when that variant is chosen
+    const live = c.skin.slots.filter(s => !s.p || s.p.every(([t, k]) => (st[t] ?? 0) === k || (t === 6 && !c.skin.slots.some(x => x.t === 6 && x.k === st[6]) && k === 0)));
+    const groups = {};
+    for (const s of live) (groups[s.t + '|' + JSON.stringify(s.p || [])] ||= []).push(s);
+    for (const [g, ss] of Object.entries(groups)) {
+      const t = ss[0].t;
+      const chosen = t === 1 ? ss : [findSlot(ss, t, st)].filter(Boolean);
+      for (const sl of chosen) { if (sl.h) h = sl.h; layers.push(...sl.l); }
+    }
+    layers.sort((a, b) => a[1] - b[1]);
+    return { layers, h, canvas: c.skin.canvas };
+  }
+  const img = c.sprites[String(emo)] || c.sprites['0'] || Object.values(c.sprites)[0];
+  return img ? { layers: [[img, 0, 0, 0]], h: c.h } : null;
+}
+let chrKey = '', chrToken = 0;
+function loadImg(src) { return new Promise(res => { const im = new Image(); im.onload = () => (im.decode ? im.decode().catch(()=>{}) : Promise.resolve()).then(() => res(im)); im.onerror = () => res(null); im.src = BASE + src; }); }
+async function showChar(c, emo) {
+  const look = lookOf(c, emo); if (!look || !look.layers.length) { hideChar(); return; }
+  const key = look.layers.map(l => l[0]).join('|'); const el = $('chr');
+  el.style.height = Math.min(95, Math.max(60, look.h || 80)) + '%';
+  if (key === chrKey) { el.classList.remove('hidden'); return; }
+  const tok = ++chrToken; chrKey = key;
+  const imgs = await Promise.all(look.layers.map(l => loadImg(l[0])));   // wait for EVERY layer before showing
+  if (tok !== chrToken) return;
+  const W = look.canvas ? look.canvas[0] : Math.max(...look.layers.map((l, i) => l[2] || (imgs[i] ? imgs[i].naturalWidth : 1)));
+  const H = look.canvas ? look.canvas[1] : Math.max(...look.layers.map((l, i) => l[3] || (imgs[i] ? imgs[i].naturalHeight : 1)));
+  el.style.aspectRatio = W + ' / ' + H; el.style.width = 'auto';
+  el.replaceChildren(...imgs.map((im, i) => { if (!im) return document.createComment('x'); const l = look.layers[i];
+    const w = (l[2] || im.naturalWidth) / W * 100, h = (l[3] || im.naturalHeight) / H * 100;
+    im.style.width = w + '%'; im.style.height = h + '%';
+    im.style.left = (l.length > 4 ? l[4] / W * 100 : (100 - w) / 2) + '%'; im.style.top = (l.length > 5 ? l[5] / H * 100 : (100 - h) / 2) + '%'; return im; }));
+  el.classList.remove('hidden');
+}
+function hideChar() { chrToken++; $('chr').classList.add('hidden'); }
+
+// Preload every picture an episode can show, so nothing pops in half-drawn.
+function episodeAssets(epId) {
+  const out = new Set(), emos = {};
+  for (const [id, n] of Object.entries(S.nodes)) {
+    const sc = S.scenes[id.split(':')[0]]; if (!sc || sc.episode !== epId) continue;
+    if (S.locations[sc.location]) out.add(S.locations[sc.location]);
+    if (n.cut) (S.cutscenes[n.cut] || []).forEach(x => out.add(x));
+    if (n.who != null && S.characters[n.who]) (emos[n.who] ||= new Set()).add(n.emo ?? 0);
+  }
+  for (const [who, es] of Object.entries(emos)) {
+    const c = S.characters[who];
+    if (c.skin) c.skin.slots.forEach(sl => { if (sl.t !== 6 || es.has(sl.k)) sl.l.forEach(l => out.add(l[0])); });
+    else es.forEach(e => { const im = c.sprites[String(e)] || c.sprites['0']; if (im) out.add(im); });
+  }
+  return [...out];
+}
+async function preloadEpisode(epId) {
+  const list = episodeAssets(epId); if (!list.length) return;
+  const ld = $('load'), bar = $('loadBar'); let done = 0; ld.classList.remove('hide'); bar.style.width = '0';
+  const queue = list.slice();
+  async function worker() { while (queue.length) { const src = queue.shift(); try { await fetch(BASE + src, { cache: 'force-cache' }).then(r => r.blob()); } catch (e) {} bar.style.width = (++done / list.length * 100) + '%'; } }
+  await Promise.all(Array.from({ length: 6 }, worker));
+  ld.classList.add('hide');
+}
 
 function showLine(n) {
   const who = n.who, nm = speakerName(who), narr = isNarr(who);
@@ -95,10 +177,7 @@ function showLine(n) {
   $('text').innerHTML = html(tx(n.t));
   $('text').style.fontStyle = n.i ? 'italic' : '';
   const c = S.characters[who];
-  if (!narr && c) {
-    const img = c.sprites[String(n.emo ?? 0)] || c.sprites['0'] || Object.values(c.sprites)[0];
-    if (img) { const chr = $('chr'); if (!chr.src.endsWith(img)) chr.src = BASE + img; chr.style.height = Math.min(95, Math.max(60, c.h || 80)) + '%'; chr.classList.remove('hidden'); }
-  } else $('chr').classList.add('hidden');
+  if (!narr && c) showChar(c, n.emo ?? 0); else hideChar();
 }
 
 function pickNext(ids) {
@@ -108,6 +187,7 @@ function pickNext(ids) {
 
 function save() { localStorage.setItem(SAVE_KEY, JSON.stringify({ cur, V, scene: curScene })); }
 
+async function play(id) { const sc = S.scenes[String(id).split(':')[0]]; if (sc) await preloadEpisode(sc.episode); step(id); }
 async function step(id) {
   let guard = 0;
   while (id && guard++ < 5000) {
@@ -169,12 +249,12 @@ function showMenu() {
     <button id="mNew" class="${saved ? 'sec' : ''}">Начать сначала</button>
     <button id="mCat" class="sec">Все истории</button>`);
   $('mCat').onclick = () => { location.href = 'index.html'; };
-  if (saved) $('mCont').onclick = () => { const s = JSON.parse(saved); V = s.V; $('menu').classList.add('hide'); curScene = null; step(s.cur); };
+  if (saved) $('mCont').onclick = () => { const s = JSON.parse(saved); V = s.V; $('menu').classList.add('hide'); curScene = null; play(s.cur); };
   $('mNew').onclick = () => start(0);
 }
 function start(epIndex) {
   V = JSON.parse(JSON.stringify(S.vars)); CP = {}; $('menu').classList.add('hide'); curScene = null; $('choices').innerHTML='';
-  step(S.episodes[epIndex].start);
+  play(S.episodes[epIndex].start);
 }
 function curEpisodeIndex() { const sc = S.scenes[curScene]; const id = sc ? sc.episode : 0; const i = S.episodes.findIndex(e => e.id === id); return i < 0 ? 0 : i; }
 function finishEpisode() {
@@ -183,7 +263,7 @@ function finishEpisode() {
   if (next >= 0) {
     localStorage.setItem(SAVE_KEY, JSON.stringify({ cur: S.episodes[next].start, V, scene: null }));
     menu(`<h1>Эпизод ${i + 1} пройден</h1><p>${title()}</p><button id="mNext">Эпизод ${next + 1}</button><button id="mMenu" class="sec">В меню</button>`);
-    $('mNext').onclick = () => { $('menu').classList.add('hide'); curScene = null; step(S.episodes[next].start); };
+    $('mNext').onclick = () => { $('menu').classList.add('hide'); curScene = null; play(S.episodes[next].start); };
     $('mMenu').onclick = showMenu;
   } else {
     localStorage.removeItem(SAVE_KEY);
