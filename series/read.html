@@ -72,7 +72,7 @@ let V = {}, CP = {}, BACK = null, cur = null, curScene = null, curBg = 'A', musi
 const $ = id => document.getElementById(id);
 const NARRATOR_NAMES = ['Автор','Author','Информация','Подсказка','Tutorial','Выбор пути','Отношения','Эпизод','Игрок'];
 
-function tx(t) { if (!t) return ''; return (t[lang] ?? t.ru ?? t.en ?? Object.values(t)[0] ?? '').replace(/\{([\w.]+)\}/g, (_, k) => V[k] ?? ''); }
+function tx(t) { if (!t) return ''; return (t[lang] ?? t.ru ?? t.en ?? Object.values(t)[0] ?? '').replace(/\[\/?[a-z]+(=[^\]]*)?\]/gi, '').replace(/\{([\w.]+)\}/g, (_, k) => V[k] ?? ''); }
 function html(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/&lt;(\/?)([ib])>/g,'<$1$2>'); }
 
 function api() {
@@ -243,6 +243,7 @@ function choose(opts) {
           if (!Econ.canSpend(Econ.PREMIUM_PRICE) && !(await UI.noCrystals(Econ.PREMIUM_PRICE))) return;
           if (!Econ.buyPremium(pkey, Econ.PREMIUM_PRICE)) return;
         }
+        if (o.exit) { location.href = 'index.html'; return; }   // e.g. "No" on the 18+ question leaves the story
         box.innerHTML = ''; if (o.do) run(o.do); r(pickNext(o.n));
       };
       box.appendChild(b);
