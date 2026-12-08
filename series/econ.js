@@ -31,7 +31,7 @@ const Native = (() => {
 
 const Econ = (() => {
   const KEY = 'series:econ', MAX_T = 3, REGEN_MS = 2 * 3600e3, AD_CRYSTALS = 3, ADS_PER_DAY = 5, EP_REWARD = 2,
-    DAILY_GIFT = 5, PREMIUM_PRICE = 20, START = { t: MAX_T, c: 30 };
+    DAILY_GIFT = 5, PREMIUM_PRICE = 20, SKIP_PRICE = 10, START = { t: MAX_T, c: 30 };
   const today = () => new Date().toISOString().slice(0, 10);
   let s = null;
   try { s = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
@@ -50,7 +50,7 @@ const Econ = (() => {
   }
   const vip = () => s.vip > Date.now();
   const E = {
-    MAX_T, PREMIUM_PRICE, EP_REWARD, AD_CRYSTALS,
+    MAX_T, PREMIUM_PRICE, EP_REWARD, AD_CRYSTALS, SKIP_PRICE,
     onChange(f) { subs.push(f); },
     vip,
     tickets() { regen(); return s.t; },
@@ -98,6 +98,14 @@ const UI = (() => {
   .adstub b{font-size:22px}.adstub small{opacity:.5}`;
   const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
   const fmt = ms => { const m = Math.ceil(ms / 60000); return m >= 60 ? `${Math.floor(m / 60)} ч ${m % 60} мин` : `${m} мин`; };
+  // live countdown h:mm:ss for the episode wait timer
+  const clock = ms => { const t = Math.max(0, Math.ceil(ms / 1000)); return `${Math.floor(t / 3600)}:${String(Math.floor(t / 60) % 60).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}`; };
+  function liveTimer(el) { const tick = () => { if (!document.body.contains(el)) return clearInterval(iv); el.textContent = clock(Econ.nextTicketMs()); }; const iv = setInterval(tick, 1000); tick(); }
+  // skip the wait: spend crystals for a ticket right now
+  async function skipWithCrystals() {
+    if (!Econ.canSpend(Econ.SKIP_PRICE) && !(await noCrystals(Econ.SKIP_PRICE))) return false;
+    if (!Econ.spend(Econ.SKIP_PRICE)) return false; Econ.addTickets(1); return true;
+  }
   function hud(el, onTap) {
     const draw = () => {
       const t = Econ.vip() ? '∞' : (Econ.tickets() >= Econ.MAX_T ? `${Econ.tickets()}` : `${Econ.tickets()}/${Econ.MAX_T}`);
@@ -148,9 +156,12 @@ const UI = (() => {
   }
   async function noTickets() {
     const ms = Econ.nextTicketMs();
-    const r = await modal('Билеты закончились', `Новый билет через ${fmt(ms)}. Билет нужен, чтобы открыть следующий эпизод.`,
-      [['▶ Посмотреть рекламу: +1 🎫', 'ad', 'ad'], ['VIP: читать без ограничений', 'vip', 'vip'], ['Подождать', 'sec', null]]);
+    const p = modal('Эпизод откроется через', `<b class="tk-timer" style="font-size:30px;color:#ffcf3b;opacity:1">${clock(ms)}</b><br>или открой прямо сейчас:`,
+      [['▶ Реклама: открыть сейчас', 'ad', 'ad'], [`💎 ${Econ.SKIP_PRICE}: открыть сейчас`, '', 'cr'], ['VIP: читать без ограничений', 'vip', 'vip'], ['Подождать', 'sec', null]]);
+    const te = document.querySelector('.mdl .tk-timer'); if (te) liveTimer(te);
+    const r = await p;
     if (r === 'ad') { await rewardTicket(); return true; }
+    if (r === 'cr') return skipWithCrystals();
     if (r === 'vip') location.href = 'index.html#shop';
     return false;
   }
@@ -161,7 +172,7 @@ const UI = (() => {
     if (r === 'shop') location.href = 'index.html#shop';
     return false;
   }
-  return { hud, modal, showAd, rewardTicket, rewardCrystals, buy, noTickets, noCrystals, fmt };
+  return { hud, modal, showAd, rewardTicket, rewardCrystals, buy, noTickets, noCrystals, fmt, clock, liveTimer, skipWithCrystals };
 })();
 
 // Reading progress per story (episodes finished), shared by the catalog and the reader.

@@ -6,6 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Series: история</title>
 <script src="econ.js"></script>
+<script src="meta.js"></script>
 <meta name="claude:search" content="Interactive story reader for the Series visual novel: tap to read dialogue over illustrated backgrounds, see character sprites with emotions and pick choices that branch the plot. Portrait phone layout with a dialogue box, choice buttons and fullscreen cutscene images. Similar to Episode or Choices style story games.">
 <style>
   :root { --accent:#ff5c8a; --ink:#1d1b26; }
@@ -48,6 +49,12 @@
   #menu button { width:80%; border:0; border-radius:14px; padding:14px; font:700 17px inherit; font-family:inherit; background:var(--accent); color:#fff; }
   #menu button.sec { background:rgba(255,255,255,.14); }
   #toast { position:absolute; top:18%; left:10%; right:10%; padding:14px; border-radius:14px; background:rgba(0,0,0,.72); text-align:center; font-weight:600; display:none; }
+  #chips { position:absolute; top:calc(56px + env(safe-area-inset-top)); left:0; right:0; display:flex; flex-direction:column; align-items:center; gap:6px; z-index:8; pointer-events:none; }
+  #chips div { background:rgba(20,16,32,.88); border:1px solid rgba(255,255,255,.18); color:#fff; border-radius:16px; padding:7px 14px; font-weight:700; font-size:14px; animation:chipIn .3s ease-out; }
+  #chips div.sh { background:linear-gradient(135deg,#6a3cff,#ff5c8a); }
+  @keyframes chipIn { from { opacity:0; transform:translateY(-8px); } to { opacity:1; transform:none; } }
+  #menu .ach { display:flex; flex-direction:column; gap:6px; width:84%; } #menu .ach div { background:rgba(255,207,59,.14); border-radius:12px; padding:8px 12px; text-align:left; font-size:14px; }
+  #menu .rels { width:84%; display:flex; flex-direction:column; gap:5px; font-size:13px; text-align:left; } #menu .rels i { display:inline-block; height:6px; border-radius:3px; background:#ff5c8a; vertical-align:middle; margin-left:6px; }
   .hide { display:none !important; }
 </style>
 </head>
@@ -59,6 +66,7 @@
   <div id="choices"></div>
   <div id="cut"></div>
   <div id="toast"></div>
+  <div id="chips"></div>
   <div id="top"><button id="btnMenu">☰</button><div id="hud"></div></div>
   <div id="menu" class="hide"></div>
   <div id="load" class="hide"><div>Загрузка эпизода…</div><div class="bar"><i id="loadBar"></i></div></div>
@@ -87,12 +95,26 @@ function api() {
     Checkpoint: n => { if (BACK === n && CP[n]) { for (const k of Object.keys(V)) delete V[k]; Object.assign(V, JSON.parse(CP[n])); } else CP[n] = JSON.stringify(V); },
   };
 }
-function run(code) { if (!code) return; try { const f = api(); new Function('V', ...Object.keys(f), code)(V, ...Object.values(f)); } catch (e) { console.warn('script', code, e); } }
+function run(code) {
+  if (!code) return;
+  const relBefore = /Rel|Trust/.test(code) ? Meta.rels(STORY, V, S) : null;
+  try { const f = api(); new Function('V', ...Object.keys(f), code)(V, ...Object.values(f)); } catch (e) { console.warn('script', code, e); }
+  if (relBefore) for (const r of Meta.rels(STORY, V, S)) { const b = relBefore.find(x => x.key === r.key); const d = r.v - (b ? b.v : 0); if (d) chip(`${d > 0 ? '♥' : '💔'} ${r.name} ${d > 0 ? '+' : ''}${d}`); }
+}
+// ---- meta-game hooks: gallery, shards, chips ----
+function chip(text, cls) { const el = document.createElement('div'); el.textContent = text; if (cls) el.className = cls; $('chips').appendChild(el); setTimeout(() => el.remove(), 2200); }
+function galleryMark(src) { if (src && S && S.meta && S.meta.gallery.includes(src) && Meta.seen(STORY, src)) { /* silent: the album fills up */ } }
+function shardCheck(key) {
+  if (!S.meta || !S.meta.shards.includes(key)) return;
+  const n = Meta.addShard(STORY, key); if (n) chip(`✦ Осколок найден! ${n}/${S.meta.shards.length}`, 'sh');
+}
+function achChips() { for (const a of Meta.takeFresh()) chip(`${a.icon} Достижение: ${a.title}`); }
 function test(code) { if (!code) return true; try { const f = api(); return !!new Function('V', ...Object.keys(f), 'return (' + code + ');')(V, ...Object.values(f)); } catch (e) { console.warn('cond', code, e); return false; } }
 
 function setBg(src) {
   const next = curBg === 'A' ? 'B' : 'A', el = $('bg' + next), old = $('bg' + curBg);
   el.style.backgroundImage = src ? `url(${BASE + src})` : 'none';
+  galleryMark(src);
   el.style.opacity = 1; old.style.opacity = 0; curBg = next;
 }
 function enterScene(sid) {
@@ -247,6 +269,7 @@ function choose(opts) {
           if (!Econ.buyPremium(pkey, Econ.PREMIUM_PRICE)) return;
         }
         if (o.exit) { location.href = 'index.html'; return; }   // e.g. "No" on the 18+ question leaves the story
+        Meta.choice(!!o.premium); shardCheck(oid); achChips();
         box.innerHTML = ''; if (o.do) run(o.do); r(pickNext(o.n));
       };
       box.appendChild(b);
@@ -282,6 +305,7 @@ function chooseLook(opts, wd) {
       $('lkOk').onclick = async ev => {
         ev.stopPropagation();
         if (prem) { if (!Econ.canSpend(Econ.PREMIUM_PRICE) && !(await UI.noCrystals(Econ.PREMIUM_PRICE))) return; if (!Econ.buyPremium(pkey, Econ.PREMIUM_PRICE)) return; }
+        Meta.choice(!!o.premium); Meta.look(STORY, wd.who, speakerName(wd.who), tx(o.t) ? optLabel(o, k) : (speakerName(wd.who) + ': образ ' + (k + 1))); achChips();
         box.innerHTML = ''; if (o.do) run(o.do); r(o.k === 'option' ? pickNext(o.n) : oid);
       };
     };
@@ -289,6 +313,7 @@ function chooseLook(opts, wd) {
   });
 }
 function showCut(src) {
+  galleryMark(src);
   return new Promise(r => { const c = $('cut'); c.style.backgroundImage = `url(${BASE + src})`; c.style.display = 'block';
     c.onclick = ev => { ev.stopPropagation(); c.style.display = 'none'; r(); }; });
 }
@@ -328,22 +353,29 @@ async function finishEpisode() {
   const i = curEpisodeIndex(), next = i + 1 < S.episodes.length ? i + 1 : -1;
   Prog.set(STORY, i + 1);
   const reward = Econ.episodeDone(STORY, i);
+  Meta.episodeDone(STORY, i, next < 0); if (next < 0) shardCheck('end');
+  const fresh = Meta.takeFresh(), shN = S.meta ? S.meta.shards.length : 0;
+  const achHtml = fresh.length ? `<div class="ach">${fresh.map(a => `<div>${a.icon} <b>${a.title}</b> · ${a.desc}</div>`).join('')}</div>` : '';
+  const relList = Meta.rels(STORY, V, S).filter(r => r.v > 0).sort((a, b) => b.v - a.v).slice(0, 3);
+  const relHtml = relList.length ? `<div class="rels">${relList.map(r => `<div>♥ ${r.name}<i style="width:${Math.min(100, r.v * 12)}px"></i> ${r.v}</div>`).join('')}</div>` : '';
   localStorage.setItem(SAVE_KEY, JSON.stringify(next >= 0 ? { cur: S.episodes[next].start, V, scene: null, ep: next, started: false } : { done: true, V }));
   if (!Econ.vip()) await UI.showAd(false);   // interstitial between episodes
   const rate = `<div class="rate"><span>Как тебе эпизод?</span><button id="lkUp" class="${Social.like(STORY, i) === 1 ? 'on' : ''}">👍</button><button id="lkDn" class="${Social.like(STORY, i) === -1 ? 'on' : ''}">👎</button><button id="lkFav" class="${Social.isFav(STORY) ? 'on' : ''}">${Social.isFav(STORY) ? '♥' : '♡'}</button></div>`;
-  const stats = `<div class="stat"><div><b>${reward ? '+' + reward + ' 💎' : '✓'}</b>награда</div><div><b>${i + 1}/${S.episodes.length}</b>эпизодов</div></div>`;
+  const stats = `<div class="stat"><div><b>${reward ? '+' + reward + ' 💎' : '✓'}</b>награда</div><div><b>${i + 1}/${S.episodes.length}</b>эпизодов</div>${shN ? `<div><b>✦ ${Meta.shardCount(STORY)}/${shN}</b>осколков</div>` : ''}</div>`;
   if (next >= 0) {
     const cost = Econ.isFree(next) ? (Econ.vip() ? 'VIP' : 'бесплатно') : '🎫 1';
-    menu(`<p>${title()}</p><h1>Эпизод ${i + 1} пройден!</h1>${stats}${rate}
+    menu(`<p>${title()}</p><h1>Эпизод ${i + 1} пройден!</h1>${stats}${achHtml}${relHtml}${rate}
       <button id="mNext">Эпизод ${next + 1} · ${cost}</button>
-      ${!Econ.isFree(next) && Econ.tickets() === 0 ? '<button id="mAd" class="ad">▶ Реклама: +1 🎫 сейчас</button>' : ''}
+      ${!Econ.isFree(next) && Econ.tickets() === 0 ? `<p class="small" id="mWait">Следующий эпизод откроется через <b id="mTimer"></b></p><button id="mAd" class="ad">▶ Реклама: открыть сейчас</button><button id="mCr">💎 ${Econ.SKIP_PRICE}: открыть сейчас</button>` : ''}
       <button id="mStory" class="sec">К истории</button>
-      ${!Econ.vip() && !Econ.isFree(next) ? `<p class="small">${Econ.tickets() ? 'Билетов: ' + Econ.tickets() : 'Новый билет через ' + UI.fmt(Econ.nextTicketMs())} · VIP — без ожидания</p>` : ''}`);
+      ${!Econ.vip() && !Econ.isFree(next) && Econ.tickets() ? `<p class="small">Билетов: ${Econ.tickets()} · VIP — без ожидания</p>` : ''}`);
+    if ($('mTimer')) UI.liveTimer($('mTimer'));
+    if ($('mCr')) $('mCr').onclick = async () => { if (await UI.skipWithCrystals()) finishCardRefresh(); };
     $('mNext').onclick = () => startEpisode(next, V);
     if ($('mAd')) $('mAd').onclick = async () => { await UI.rewardTicket(); finishCardRefresh(); };
     $('mStory').onclick = toStory;
   } else {
-    menu(`<p>${title()}</p><h1>История пройдена!</h1>${stats}${rate}<button id="mCat">Выбрать новую историю</button><button id="mAgain" class="sec">Пройти заново</button>`);
+    menu(`<p>${title()}</p><h1>История пройдена!</h1>${stats}${achHtml}${relHtml}${rate}<button id="mCat">Выбрать новую историю</button><button id="mAgain" class="sec">Пройти заново</button>`);
     $('mCat').onclick = () => { location.href = 'index.html'; };
     $('mAgain').onclick = () => { localStorage.removeItem('series:prog:' + STORY); startEpisode(0); };
   }
@@ -353,13 +385,14 @@ async function finishEpisode() {
     $('lkFav').onclick = () => { const on = Social.toggleFav(STORY); $('lkFav').classList.toggle('on', on); $('lkFav').textContent = on ? '♥' : '♡'; };
   };
   bindRate();
-  function finishCardRefresh() { $('mAd') && $('mAd').remove(); }
+  function finishCardRefresh() { ['mAd', 'mCr', 'mWait'].forEach(k => $(k) && $(k).remove()); }
 }
 $('btnMenu').onclick = ev => { ev.stopPropagation(); showMenu(); };
 UI.hud($('hud'));
 
 fetch(BASE + 'story.json').then(r => r.json()).then(j => {
   S = j; document.title = title(); if (!S.languages.includes(lang)) lang = S.languages[0];
+  Meta.startStory(STORY); setTimeout(achChips, 800);
   const qep = qs.get('ep'), sv = Prog.save(STORY);
   const want = qep !== null ? Math.min(+qep, S.episodes.length - 1) : null;
   if (sv && !sv.done && sv.started && (want === null || want === sv.ep)) {      // resume inside an episode, free

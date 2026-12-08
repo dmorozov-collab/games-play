@@ -7,6 +7,7 @@
 <title>Series: истории</title>
 <meta name="claude:search" content="Series interactive stories app: home screen with featured story banner, continue reading row and genre shelves, story page with episode list, shop with VIP subscription and crystal packs, tickets and crystals counters. Choices / Romance Club style.">
 <script src="econ.js"></script>
+<script src="meta.js"></script>
 <style>
   :root { --accent:#ff5c8a; }
   * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
@@ -55,6 +56,30 @@
   .row { display:flex; justify-content:space-between; align-items:center; padding:14px 16px; border-top:1px solid rgba(255,255,255,.06); }
   .row button { border:0; border-radius:10px; padding:8px 12px; background:rgba(255,255,255,.12); color:#fff; font:700 14px inherit; font-family:inherit; }
   .empty { padding:30px 20px; text-align:center; opacity:.6; }
+  /* meta-game */
+  .daily { margin:14px 14px 0; padding:14px; border-radius:16px; background:linear-gradient(135deg,#3a2a64,#6b2b55); }
+  .daily .hd { display:flex; justify-content:space-between; align-items:center; gap:10px; } .daily .btn { margin:0; padding:9px 14px; }
+  .days { display:flex; gap:5px; margin-top:10px; } .days div { flex:1; text-align:center; border-radius:10px; padding:6px 0; background:rgba(255,255,255,.08); font-size:10.5px; line-height:1.25; }
+  .days div.got { background:rgba(255,207,59,.25); } .days div.now { outline:2px solid #ffcf3b; } .days div b { display:block; font-size:12px; }
+  .quizb { margin:14px 14px 0; padding:14px; border-radius:16px; background:rgba(255,255,255,.07); display:flex; justify-content:space-between; align-items:center; gap:10px; }
+  .quizb .btn { margin:0; padding:9px 14px; white-space:nowrap; }
+  .qz { padding:24px 18px; text-align:center; } .qz h2 { margin:6px 0 18px; } .qz .btn { display:block; width:100%; margin:10px 0 0; }
+  .qz small { opacity:.5; }
+  .card { margin:10px 14px; padding:14px; border-radius:16px; background:rgba(255,255,255,.07); }
+  .card h4 { margin:0 0 10px; font-size:15px; } .card .sub { opacity:.55; font-size:12px; font-weight:600; }
+  .lvl { display:flex; align-items:center; gap:14px; } .lvl .n { width:58px; height:58px; border-radius:29px; background:linear-gradient(135deg,#7b3cff,#ff5c8a); display:flex; align-items:center; justify-content:center; font-size:24px; font-weight:800; flex:none; }
+  .xp { height:6px; border-radius:3px; background:rgba(255,255,255,.15); margin-top:7px; } .xp i { display:block; height:100%; border-radius:3px; background:#ffcf3b; }
+  .q { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:8px 0; border-top:1px solid rgba(255,255,255,.06); font-size:14px; } .q:first-of-type { border-top:0; }
+  .q .btn { margin:0; padding:7px 12px; font-size:13px; } .q .btn.off { background:rgba(255,255,255,.1); color:rgba(255,255,255,.5); }
+  .achg { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; } .achg div { padding:10px; border-radius:12px; background:rgba(255,255,255,.06); font-size:12px; }
+  .achg div b { display:block; font-size:13px; } .achg div.no { opacity:.35; } .achg div .ic { font-size:22px; float:right; }
+  .colrow { display:flex; align-items:center; gap:10px; padding:7px 0; color:#fff; text-decoration:none; font-size:14px; } .colrow img { width:36px; height:54px; object-fit:cover; border-radius:6px; }
+  .colrow span { margin-left:auto; color:#ffcf3b; font-weight:700; }
+  .gal { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; } .gal div { aspect-ratio:9/16; border-radius:8px; background:#2a2535 center/cover; display:flex; align-items:center; justify-content:center; font-size:18px; }
+  .gal div.lock { background:rgba(255,255,255,.06) !important; opacity:.6; }
+  .viewer { position:fixed; inset:0; z-index:150; background:#000 center/contain no-repeat; }
+  .relb { display:flex; align-items:center; gap:8px; font-size:13px; padding:4px 0; } .relb i { flex:1; height:6px; border-radius:3px; background:rgba(255,255,255,.12); position:relative; overflow:hidden; } .relb i u { position:absolute; inset:0 auto 0 0; background:#ff5c8a; }
+  .secret { margin:14px 14px 0; padding:14px; border-radius:16px; background:linear-gradient(135deg,#1f3a5f,#5b2a7a); }
 </style>
 </head>
 <body>
@@ -62,6 +87,7 @@
 <nav id="nav">
   <a href="#" data-v="home"><div>🏠</div>Главная</a>
   <a href="#my" data-v="my"><div>📚</div>Мои</a>
+  <a href="#me" data-v="me"><div>👤</div>Профиль</a>
   <a href="#shop" data-v="shop"><div>🛍</div>Магазин</a>
   <a href="#more" data-v="more"><div>⚙️</div>Ещё</a>
 </nav>
@@ -85,6 +111,8 @@ const NEW = ['RavenAcademy', 'NightShift', 'Boss30', 'LastFlight', 'BrideForAMon
 const HIT = ['Dragons', 'Contract', 'teststory'];
 const epWord = n => n % 10 === 1 && n % 100 !== 11 ? 'эпизод' : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? 'эпизода' : 'эпизодов');
 const byId = id => items.find(i => i.id === id);
+let allItems = [];
+const visibleItems = () => allItems.filter(i => !i.secret || Meta.secretOpen());
 
 function status(i) {    // reading state of a story
   const done = Prog.get(i.id), sv = Prog.save(i.id);
@@ -108,11 +136,13 @@ function home() {
     <a href="#story=${esc(h.id)}" style="color:#fff;text-decoration:none"><div class="hero" style="background-image:url('${esc(h.cover)}')"><div class="t">
       <b>${esc(T(h))}</b><span>${[...h.tags.slice(0, 3).map(tag), h.episodes + ' ' + epWord(h.episodes)].join(' · ')}</span><br><span class="btn">${status(h).state === 'new' ? 'Читать' : 'Продолжить'}</span></div></div></a>
     <div class="dots">${feat.map((_, k) => `<i class="${k === heroIdx % feat.length ? 'on' : ''}"></i>`).join('')}</div>
-    ${Econ.giftReady() ? `<div class="gift"><div><b>Ежедневный подарок</b><br><span style="opacity:.75;font-size:13px">Забери 💎 5 бесплатно</span></div><button class="btn" id="gift">Забрать</button></div>` : ''}
+    ${dailyCard()}
+    ${Meta.quizTaken() ? '' : `<div class="quizb"><div><b>Не знаешь, что почитать?</b><br><span style="opacity:.7;font-size:13px">3 вопроса, и подберём историю</span></div><a class="btn" href="#quiz">Подобрать</a></div>`}
+    ${secretCard()}
     ${reading.length ? `<div class="sh">Продолжить чтение</div><div class="strip">${reading.map(i => cover(i, 'bar')).join('')}</div>` : ''}
     <div class="sh">Все истории<span>${items.length}</span></div><div class="grid">${items.map(i => cover(i)).join('')}</div>`;
   if (Econ.takeCompNotice()) UI.modal('С возвращением!', 'Спасибо, что играли в Series. Мы обновили игру и дарим тебе 30 дней VIP и 💎 500.', [['Спасибо!', '']]);
-  const g = document.getElementById('gift'); if (g) g.onclick = () => { const n = Econ.takeGift(); UI.modal('Подарок получен', `+${n} 💎`, [['Отлично', '']]).then(route); };
+  const g = document.getElementById('login'); if (g) g.onclick = () => { const st = Meta.takeLogin(); if (st) UI.modal(`День ${st.dayN} подряд!`, `+${Meta.rewardText(st.reward)}. Заходи завтра, награда будет больше.`, [['Отлично', '']]).then(() => { route(); showFreshAch(); }); };
   clearInterval(heroTimer); heroTimer = setInterval(() => { heroIdx++; const v = location.hash; if (!v || v === '#') home(); }, 6000);
 }
 
@@ -124,6 +154,68 @@ function my() {
     (reading.length || done.length || favs.length ? '' : '<div class="empty">Здесь появятся истории, которые ты начнёшь читать или отметишь сердечком.</div>') +
     (reading.length ? `<div class="sh">Читаю</div><div class="grid">${reading.map(i => cover(i, 'bar')).join('')}</div>` : '') +
     (done.length ? `<div class="sh">Прочитано</div><div class="grid">${done.map(i => cover(i)).join('')}</div>` : '');
+}
+
+function dailyCard() {
+  const st = Meta.loginState(), cyc = Math.floor((st.dayN - 1) / 7) * 7;
+  const days = Meta.LOGIN.map((r, k) => { const n = cyc + k + 1, got = n < st.dayN || (!st.ready && n === st.dayN), now = st.ready && n === st.dayN;
+    return `<div class="${got ? 'got' : ''} ${now ? 'now' : ''}"><b>${got ? '✓' : 'Д' + (k + 1)}</b>${Meta.rewardText(r).replace(' + ', '<br>')}</div>`; }).join('');
+  return `<div class="daily"><div class="hd"><div><b>${st.ready ? 'Ежедневная награда' : 'Награда получена'}</b><br><span style="opacity:.75;font-size:13px">${st.ready ? 'День ' + st.dayN + ': ' + Meta.rewardText(st.reward) : 'Серия: ' + st.dayN + ' дн. подряд · завтра будет ещё'}</span></div>${st.ready ? '<button class="btn" id="login">Забрать</button>' : '<a class="btn sec" href="#me">Задания</a>'}</div><div class="days">${days}</div></div>`;
+}
+function secretCard() {
+  const n = Meta.shardCount(), sec = allItems.find(i => i.secret);
+  if (!sec) return '';
+  if (Meta.secretOpen()) return `<a href="#story=${esc(sec.id)}" style="color:#fff;text-decoration:none"><div class="secret"><b>✦ Тайная история открыта!</b><br><span style="opacity:.8;font-size:13px">${esc(T(sec))}: герои разных историй встречаются вместе</span></div></a>`;
+  return n ? `<a href="#me" style="color:#fff;text-decoration:none"><div class="secret"><b>✦ Осколки: ${n}/${Meta.SECRET_AT}</b><br><span style="opacity:.8;font-size:13px">Собери ${Meta.SECRET_AT}, чтобы открыть тайную историю</span></div></a>` : '';
+}
+function showFreshAch() { const f = Meta.takeFresh(); if (f.length) UI.modal('Новое достижение!', f.map(a => `${a.icon} <b>${a.title}</b><br><small>${a.desc}</small>`).join('<br><br>'), [['Ура!', '']]); }
+
+let quizAns = [];
+function quiz() {
+  const k = quizAns.length;
+  if (k >= Meta.QUIZ.length) {
+    const recs = Meta.recommend(items.filter(i => !i.secret), quizAns); Meta.quizDone(recs.map(i => i.id)); quizAns = [];
+    app.innerHTML = topBar('<div class="logo">Для тебя</div>') + `<div class="qz"><h2>Тебе подойдут</h2></div><div class="grid">${recs.map(i => cover(i)).join('')}</div><div class="qz"><a class="btn sec" href="#">На главную</a></div>`;
+    return;
+  }
+  const q = Meta.QUIZ[k];
+  app.innerHTML = topBar('<div class="logo">Подбор истории</div>') + `<div class="qz"><small>Вопрос ${k + 1} из ${Meta.QUIZ.length}</small><h2>${q.q}</h2>${q.a.map((a, j) => `<button class="btn ${j % 2 ? 'sec' : ''}" data-j="${j}">${a[0]}</button>`).join('')}</div>`;
+  app.querySelectorAll('[data-j]').forEach(b => b.onclick = () => { quizAns.push(q.a[+b.dataset.j][1]); quiz(); });
+}
+
+const plural = (n, a, b, c) => n + ' ' + (n % 10 === 1 && n % 100 !== 11 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? b : c);
+function profile() {
+  const lv = Meta.level(), qs = Meta.quests(), ach = Meta.achievements(), st = Meta.state();
+  const looks = Meta.looks(), withShards = items.filter(i => i.sh && Meta.shardCount(i.id));
+  const qr = r => Meta.rewardText(r);
+  app.innerHTML = topBar('<div class="logo">Профиль</div>') + `
+    <div class="card"><div class="lvl"><div class="n">${lv.lv}</div><div style="flex:1"><b>${lv.title}</b><div class="sub">Уровень ${lv.lv} · ${lv.into}/${lv.need} опыта</div><div class="xp"><i style="width:${Math.round(lv.into / lv.need * 100)}%"></i></div></div></div>
+      <div class="sub" style="margin-top:10px">📖 ${plural(st.eps, 'эпизод', 'эпизода', 'эпизодов')} · 🏁 ${plural(Object.keys(st.finished).length, 'история', 'истории', 'историй')} · 🔥 ${plural(st.streak, 'день', 'дня', 'дней')} подряд · ✦ ${plural(Meta.shardCount(), 'осколок', 'осколка', 'осколков')}</div></div>
+    <div class="card"><h4>Задания на сегодня <span class="sub">обновятся завтра</span></h4>
+      ${qs.map(q => `<div class="q"><div>${q.title}<div class="sub">${q.p}/${q.need} · награда ${qr(q.r)}</div></div>${q.taken ? '<span class="sub">✓ получено</span>' : `<button class="btn ${q.done ? '' : 'off'}" data-q="${q.id}">${q.done ? 'Забрать' : 'В процессе'}</button>`}</div>`).join('')}
+      ${Meta.allQuestsTaken() && !st.q.all ? `<div class="q"><div><b>Все задания выполнены!</b><div class="sub">бонус ${qr(Meta.ALL_DONE)}</div></div><button class="btn" id="qall">Забрать</button></div>` : ''}</div>
+    <div class="card"><h4>Осколки и тайная история <span class="sub">${Meta.shardCount()}/${Meta.SECRET_AT}</span></h4>
+      <div class="sub" style="margin-bottom:6px">Осколки спрятаны в редких выборах и финалах историй. ${Meta.secretOpen() ? 'Тайная история открыта!' : `Собери ${Meta.SECRET_AT}, и откроется тайная история, где встречаются герои разных историй.`}</div>
+      <div class="xp"><i style="width:${Math.min(100, Math.round(Meta.shardCount() / Meta.SECRET_AT * 100))}%"></i></div>
+      ${withShards.map(i => `<a class="colrow" href="#story=${esc(i.id)}"><img src="${esc(i.cover)}" alt="">${esc(T(i))}<span>✦ ${Meta.shardCount(i.id)}/${i.sh}</span></a>`).join('')}</div>
+    <div class="card"><h4>Достижения <span class="sub">${ach.filter(a => a.got).length}/${ach.length}</span></h4><div class="achg">${ach.map(a => `<div class="${a.got ? '' : 'no'}"><span class="ic">${a.icon}</span><b>${a.title}</b>${a.desc}</div>`).join('')}</div></div>
+    <div class="card"><h4>Гардероб <span class="sub">${looks.length} образов</span></h4>${looks.length ? looks.slice(0, 30).map(l => { const i = byId(l.story); return `<div class="q"><div>👗 ${esc(l.label)}<div class="sub">${esc(i ? T(i) : l.story)}</div></div></div>`; }).join('') : '<div class="sub">Образы, которые ты выбираешь героям в историях, собираются здесь.</div>'}</div>
+    <div class="card"><h4>Галерея сцен <span class="sub">${Meta.seenCount()}/${items.reduce((a, i) => a + (i.gal || 0), 0)}</span></h4><div class="sub">Каждая увиденная сцена открывается в альбоме истории. Альбом — на странице истории.</div></div>`;
+  app.querySelectorAll('[data-q]').forEach(b => b.onclick = () => { const r = Meta.takeQuest(b.dataset.q); if (r) UI.modal('Задание выполнено', '+' + qr(r), [['Отлично', '']]).then(() => { profile(); attachHud(); showFreshAch(); }); });
+  const qa = document.getElementById('qall'); if (qa) qa.onclick = () => { const r = Meta.takeAllBonus(); if (r) UI.modal('Все задания дня!', '+' + qr(r), [['Отлично', '']]).then(() => { profile(); attachHud(); }); };
+}
+
+async function storyExtras(i) {
+  const box = document.getElementById('extras'); if (!box) return;
+  const sv = Prog.save(i.id), rels = Meta.rels(i.id, sv && sv.V).filter(r => r.v !== 0).sort((a, b) => b.v - a.v);
+  let gallery = [];
+  try { gallery = (await fetch(CONTENT_BASE + 'stories/' + i.id + '/meta.json').then(r => r.json())).gallery || []; } catch (e) {}
+  const seen = new Set(Meta.seenList(i.id)), base = CONTENT_BASE + 'stories/' + i.id + '/';
+  box.innerHTML = `
+    ${i.sh ? `<div class="card"><h4>✦ Осколки <span class="sub">${Meta.shardCount(i.id)}/${i.sh}</span></h4><div class="sub">Спрятаны в редких выборах и в финале истории.</div></div>` : ''}
+    ${rels.length ? `<div class="card"><h4>Отношения</h4>${rels.slice(0, 6).map(r => `<div class="relb"><span style="min-width:92px">${r.v > 0 ? '♥' : '💔'} ${esc(r.name)}</span><i><u style="width:${Math.min(100, Math.abs(r.v) * 10)}%"></u></i><b>${r.v}</b></div>`).join('')}</div>` : ''}
+    ${gallery.length ? `<div class="card"><h4>Галерея <span class="sub">${gallery.filter(g => seen.has(g)).length}/${gallery.length}</span></h4><div class="gal">${gallery.map(g => seen.has(g) ? `<div data-g="${esc(g)}" style="background-image:url('${esc(base + g)}')"></div>` : '<div class="lock">🔒</div>').join('')}</div></div>` : ''}`;
+  box.querySelectorAll('[data-g]').forEach(d => d.onclick = () => { const v = document.createElement('div'); v.className = 'viewer'; v.style.backgroundImage = `url('${base + d.dataset.g}')`; v.onclick = () => v.remove(); document.body.appendChild(v); });
 }
 
 async function readStory(i, ep) {
@@ -145,7 +237,9 @@ function story(id) {
     <div class="acts"><button class="btn" id="read">${label}</button><button class="btn sec fav ${Social.isFav(i.id) ? 'on' : ''}" id="fav" aria-label="В избранное">${Social.isFav(i.id) ? '♥' : '♡'}</button></div>
     ${eps.map((t, k) => { const done = k < st.done, cur = k === st.ep && st.state !== 'done', lock = k > st.ep;
       return `<div class="ep ${lock ? 'lock' : ''}"><div><b>${k + 1}. ${esc(t.replace(/^(Эпизод|Episode)\s*\d+\.?\s*/i, '') || 'Эпизод ' + (k + 1))}</b><span>${done ? 'прочитан' : cur ? (resuming ? 'читаешь сейчас' : 'следующий') : k === 0 ? 'бесплатно' : ''}</span></div><div class="ic">${{ 1: '<span class="lk">👍</span>', '-1': '<span class="lk">👎</span>' }[Social.like(i.id, k)] || ''}${done ? '✓' : cur ? '▶' : '🔒'}</div></div>`; }).join('')}
+    <div id="extras"></div>
     <div class="note">Первый эпизод каждой истории бесплатный. Остальные открываются билетами: 🎫 восстанавливаются сами, VIP читает без ограничений.</div>`;
+  storyExtras(i);
   document.getElementById('fav').onclick = ev => { const on = Social.toggleFav(i.id); ev.currentTarget.classList.toggle('on', on); ev.currentTarget.textContent = on ? '♥' : '♡'; };
   document.getElementById('read').onclick = () => {
     if (st.state === 'done') { localStorage.removeItem('series:prog:' + i.id); localStorage.removeItem('series:' + i.id); return readStory(i, 0); }
@@ -189,15 +283,17 @@ function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   let v = 'home';
   if (h.startsWith('story=')) { v = 'story'; story(h.slice(6)); }
-  else if (h === 'shop') { v = 'shop'; shop(); } else if (h === 'my') { v = 'my'; my(); } else if (h === 'more') { v = 'more'; more(); } else home();
+  else if (h === 'shop') { v = 'shop'; shop(); } else if (h === 'my') { v = 'my'; my(); } else if (h === 'more') { v = 'more'; more(); }
+  else if (h === 'me') { v = 'me'; profile(); } else if (h === 'quiz') { v = 'quiz'; quizAns = []; quiz(); } else home();
   if (v !== 'home') clearInterval(heroTimer);
   document.querySelectorAll('nav a').forEach(a => a.classList.toggle('on', a.dataset.v === v));
   document.getElementById('nav').style.display = v === 'story' ? 'none' : '';
-  const hd = document.getElementById('hud'); if (hd) UI.hud(hd, () => { location.hash = 'shop'; });
+  attachHud();
   if (v !== 'home') window.scrollTo(0, 0);
 }
+function attachHud() { const hd = document.getElementById('hud'); if (hd) UI.hud(hd, () => { location.hash = 'shop'; }); }
 window.addEventListener('hashchange', route);
-fetch('catalog.json').then(r => r.json()).then(j => { items = j; route(); });
+fetch('catalog.json').then(r => r.json()).then(j => { allItems = j; items = visibleItems(); route(); });
 </script>
 </body>
 </html>
