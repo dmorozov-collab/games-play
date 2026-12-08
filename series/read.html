@@ -74,7 +74,7 @@ let V = {}, CP = {}, BACK = null, cur = null, curScene = null, curBg = 'A', musi
 const $ = id => document.getElementById(id);
 const NARRATOR_NAMES = ['Автор','Author','Информация','Подсказка','Tutorial','Выбор пути','Отношения','Эпизод','Игрок'];
 
-function tx(t) { if (!t) return ''; return (t[lang] ?? t.ru ?? t.en ?? Object.values(t)[0] ?? '').replace(/\[\/?[a-z]+(=[^\]]*)?\]/gi, '').replace(/\{([\w.]+)\}/g, (_, k) => V[k] ?? ''); }
+function tx(t) { if (!t) return ''; if (typeof t === 'string') t = { ru: t }; return (t[lang] ?? t.ru ?? t.en ?? Object.values(t)[0] ?? '').replace(/\[\/?[a-z]+(=[^\]]*)?\]/gi, '').replace(/\{([\w.]+)\}/g, (_, k) => V[k] ?? ''); }
 function html(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/&lt;(\/?)([ib])>/g,'<$1$2>'); }
 
 function api() {
