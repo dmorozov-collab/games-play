@@ -205,7 +205,7 @@ function loadImg(src) { return new Promise(res => { const im = new Image(); im.o
 async function showChar(c, emo) {
   const look = lookOf(c, emo); if (!look || !look.layers.length) { hideChar(); return; }
   const key = look.layers.map(l => l[0]).join('|'); const el = $('chr');
-  el.style.height = Math.min(95, Math.max(60, look.h || 80)) + '%';
+  el.style.height = Math.min(95, Math.max(30, look.h || 80)) + '%';
   if (key === chrKey && chrShown === key) { el.classList.remove('hidden'); return; }
   const tok = ++chrToken; chrKey = key;
   const imgs = await Promise.all(look.layers.map(l => loadImg(l[0])));   // wait for EVERY layer before showing
@@ -426,7 +426,9 @@ async function finishEpisode() {
     if ($('mAd')) $('mAd').onclick = async () => { await UI.rewardTicket(); finishCardRefresh(); };
     $('mStory').onclick = toStory;
   } else {
-    menu(`<p>${title()}</p><h1>${L('История пройдена!')}</h1>${stats}${achHtml}${relHtml}${rate}<button id="mCat">${L('Выбрать новую историю')}</button><button id="mAgain" class="sec">${L('Пройти заново')}</button><button id="mHome" class="sec">🏠 ${L('На главную')}</button>`);
+    const endFlag = await fetch('catalog.json').then(r => r.json()).then(c => ((Array.isArray(c) ? c : c.stories || []).find(x => x.id === STORY) || {}).end).catch(() => null);
+    const endTitle = endFlag === 'cont' ? L('Продолжение следует') : endFlag === 'season' ? L('Сезон 1 завершён') : L('История пройдена!');
+    menu(`<p>${title()}</p><h1>${endTitle}</h1>${stats}${achHtml}${relHtml}${rate}<button id="mCat">${L('Выбрать новую историю')}</button><button id="mAgain" class="sec">${L('Пройти заново')}</button><button id="mHome" class="sec">🏠 ${L('На главную')}</button>`);
     $('mCat').onclick = () => { location.href = 'index.html'; };
     $('mAgain').onclick = () => { localStorage.removeItem('series:prog:' + STORY); startEpisode(0); };
   }
