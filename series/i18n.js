@@ -3,7 +3,7 @@
 // P(n, 'эпизод|эпизода|эпизодов') -> "n episodes" using the language's plural rules.
 // Dictionaries: i18n/ui.<lang>.js (window.I18N_UI = { "<ru key>": "text" | { one, few, many, other } }), made by tools/apply_i18n.py.
 (function () {
-  const LANGS = ['ru', 'en', 'es', 'pt', 'fr', 'de', 'it', 'tr', 'pl', 'id', 'ja', 'ko', 'zh'];
+  const LANGS = ['ru', 'en', 'es', 'pt', 'fr', 'de'];  // it, tr, pl, id, ja, ko, zh: later (user 2026-12-09)
   const NAMES = { ru: 'Русский', en: 'English', es: 'Español', pt: 'Português', fr: 'Français', de: 'Deutsch', it: 'Italiano', tr: 'Türkçe',
     pl: 'Polski', id: 'Bahasa Indonesia', ja: '日本語', ko: '한국어', zh: '简体中文' };
   function detect() {
