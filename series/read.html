@@ -90,7 +90,7 @@ function tx(t) { if (!t) return ''; if (typeof t === 'string') t = { ru: t }; re
 // Player-entered names: _cname_, _pname_, _blogTitle_... -> V["Enter._x_"], else V["Names.x"], else a default.
 function nameVar(tok) {
   const low = tok.replace(/е/g, 'e').toLowerCase(), ok = v => v != null && String(v).trim() && v !== '...';
-  const ek = Object.keys(V).find(k => k.toLowerCase() === 'enter._' + low + '_'); if (ek && ok(V[ek])) return V[ek];
+  const ek = Object.keys(V).find(k => k.toLowerCase() === 'enter._' + low + '_'); if (ek && ok(V[ek])) return lang !== 'ru' && OV[V[ek]] ? OV[V[ek]] : V[ek];
   const nk = Object.keys(V).find(k => k.toLowerCase() === 'names.' + low || (low === 'blogtitle' && k === 'Names.Blog')); if (nk && ok(V[nk])) return lang !== 'ru' && OV[V[nk]] ? OV[V[nk]] : V[nk];
   const me = localStorage.getItem('series:name') || L('Алекс');
   return { cname: me, pseudonym: me, nik: me, blogtitle: L('Мой блог') }[low] ?? '';
@@ -154,9 +154,14 @@ function speakerName(who) {
   if (typeof nv === 'string' && nv.trim()) {
     if (lang === 'ru' || !/[А-Яа-яЁё]/.test(nv)) return nv;
     if (OV[nv]) return OV[nv];
-    return /[А-Яа-яЁё]/.test(n) ? n : /_Shadow$/.test(n) ? '???' : n.replace(/^Main(?=[A-Z])/, '').replace(/_\d+$/, '').replace(/_/g, ' ');
+    return /[А-Яа-яЁё]/.test(n) ? (OV[n] || translit(n)) : /_Shadow$/.test(n) ? '???' : n.replace(/^Main(?=[A-Z])/, '').replace(/_\d+$/, '').replace(/_/g, ' ');
   }
-  return n;
+  return lang !== 'ru' && /[А-Яа-яЁё]/.test(n) && !NARRATOR_NAMES.includes(n) ? (OV[n] || translit(n)) : n;
+}
+// Last resort for a Russian name with no translation: Latin letters instead of Cyrillic.
+function translit(t) {
+  const m = { а:'a',б:'b',в:'v',г:'g',д:'d',е:'e',ё:'yo',ж:'zh',з:'z',и:'i',й:'y',к:'k',л:'l',м:'m',н:'n',о:'o',п:'p',р:'r',с:'s',т:'t',у:'u',ф:'f',х:'kh',ц:'ts',ч:'ch',ш:'sh',щ:'shch',ъ:'',ы:'y',ь:'',э:'e',ю:'yu',я:'ya' };
+  return t.replace(/[А-Яа-яЁё]/g, ch => { const lo = ch.toLowerCase(), r = m[lo] ?? ''; return ch === lo ? r : r.charAt(0).toUpperCase() + r.slice(1); });
 }
 function hasLook(c) { return c && (Object.keys(c.sprites).length || (c.skin && c.skin.slots.length)); }
 function isNarr(who) { return NARRATOR_NAMES.includes(speakerName(who)) || !hasLook(S.characters[who]); }
@@ -380,13 +385,14 @@ const toStory = () => { location.href = 'index.html#story=' + encodeURIComponent
 function showMenu() {
   menu(`<h1>${title()}</h1><p>${L('Эпизод {0} из {1}', curEpisodeIndex() + 1, S.episodes.length)}</p>
     <button id="mCont">${L('Продолжить')}</button>
-    <button id="mLang" class="sec">${L('Язык истории')}: ${I18N.NAMES[lang] || lang.toUpperCase()}</button>
+    <div id="mLang" style="margin:6px 0 10px"><div style="opacity:.75;font-size:14px;margin-bottom:6px">${L('Язык истории')}</div>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:6px">${I18N.LANGS.filter(l => S.languages.includes(l)).map(l => `<button data-l="${l}" class="sec" style="margin:0;padding:10px 4px;font-size:14px${l === lang ? ';background:#ff5a8a;color:#fff' : ''}">${I18N.NAMES[l] || l.toUpperCase()}</button>`).join('')}</div></div>
     <button id="mStory" class="sec">${L('К истории')}</button>
     <button id="mCat" class="sec">🏠 ${L('На главную')}</button>`);
   $('mCont').onclick = closeMenu;
   $('mStory').onclick = toStory;
   $('mCat').onclick = () => { location.href = 'index.html'; };
-  $('mLang').onclick = async () => { const ls = S.languages; await setLang(ls[(ls.indexOf(lang) + 1) % ls.length]); localStorage.setItem('series:storylang:' + STORY, lang); if (cur && S.nodes[cur].t) showLine(S.nodes[cur]); showMenu(); };
+  $('mLang').querySelectorAll('button[data-l]').forEach(b => b.onclick = async () => { await setLang(b.dataset.l); localStorage.setItem('series:storylang:' + STORY, lang); if (cur && S.nodes[cur].t) showLine(S.nodes[cur]); showMenu(); });
 }
 // Start an episode: costs a ticket (the first episode is free, VIP is unlimited).
 async function startEpisode(ep, vars) {
