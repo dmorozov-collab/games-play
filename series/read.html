@@ -91,7 +91,7 @@ function tx(t) { if (!t) return ''; if (typeof t === 'string') t = { ru: t }; re
 function nameVar(tok) {
   const low = tok.replace(/е/g, 'e').toLowerCase(), ok = v => v != null && String(v).trim() && v !== '...';
   const ek = Object.keys(V).find(k => k.toLowerCase() === 'enter._' + low + '_'); if (ek && ok(V[ek])) return V[ek];
-  const nk = Object.keys(V).find(k => k.toLowerCase() === 'names.' + low || (low === 'blogtitle' && k === 'Names.Blog')); if (nk && ok(V[nk])) return V[nk];
+  const nk = Object.keys(V).find(k => k.toLowerCase() === 'names.' + low || (low === 'blogtitle' && k === 'Names.Blog')); if (nk && ok(V[nk])) return lang !== 'ru' && OV[V[nk]] ? OV[V[nk]] : V[nk];
   const me = localStorage.getItem('series:name') || L('Алекс');
   return { cname: me, pseudonym: me, nik: me, blogtitle: L('Мой блог') }[low] ?? '';
 }
@@ -145,7 +145,19 @@ function enterScene(sid) {
   if (sid === curScene) return; curScene = sid;
   const sc = S.scenes[sid]; if (sc && S.locations[sc.location] !== undefined) setBg(S.locations[sc.location]);
 }
-function speakerName(who) { const c = S.characters[who]; const n = c ? tx(c.name) : ''; return n === 'Главный герой' || n === 'Main character' ? nameVar('cname') : n; }
+// Old stories keep the shown name in vars Names.<key> (changes as the story reveals who is who); the key is only a fallback.
+function speakerName(who) {
+  const c = S.characters[who]; const n = c ? tx(c.name) : '';
+  if (n === 'Главный герой' || n === 'Main character') return nameVar('cname');
+  const key = c && c.name && (typeof c.name === 'string' ? c.name : (c.name.ru ?? c.name.en));
+  const nv = key != null ? V['Names.' + key] : undefined;
+  if (typeof nv === 'string' && nv.trim()) {
+    if (lang === 'ru' || !/[А-Яа-яЁё]/.test(nv)) return nv;
+    if (OV[nv]) return OV[nv];
+    return /[А-Яа-яЁё]/.test(n) ? n : /_Shadow$/.test(n) ? '???' : n.replace(/^Main(?=[A-Z])/, '').replace(/_\d+$/, '').replace(/_/g, ' ');
+  }
+  return n;
+}
 function hasLook(c) { return c && (Object.keys(c.sprites).length || (c.skin && c.skin.slots.length)); }
 function isNarr(who) { return NARRATOR_NAMES.includes(speakerName(who)) || !hasLook(S.characters[who]); }
 
