@@ -41,6 +41,22 @@
   .heart { position:absolute; top:6px; right:7px; color:#ff5c8a; font-size:18px; text-shadow:0 1px 4px rgba(0,0,0,.6); }
   .acts .fav { flex:0 0 52px; font-size:20px; padding:9px 0; } .acts .fav.on { color:#ff5c8a; }
   .ep .lk { font-size:13px; margin-right:8px; opacity:.8; }
+  .nyc { position:relative; margin:10px 14px; padding:18px; border-radius:20px; background:linear-gradient(135deg,#b3122e,#6b0f3a 55%,#1d3b2a); box-shadow:0 0 0 1px rgba(255,215,120,.35) inset; overflow:hidden; }
+  .nyc::after { content:'❄'; position:absolute; right:14px; top:30px; font-size:56px; opacity:.18; }
+  .nyc b { display:block; font-size:20px; } .nyc div { margin:6px 0 2px; } .nyc small { opacity:.7; font-size:12px; } .nyc .badge { position:absolute; left:auto; bottom:auto; width:auto; right:12px; top:12px; background:#ffd36b; color:#5a0f1f; }
+  .nyc .btn { display:block; width:100%; margin-top:12px; background:#ffd36b; color:#5a0f1f; } .nyc .btn s { opacity:.55; margin-right:6px; font-weight:600; }
+  body.ny .logo::after { content:'❄'; font-size:18px; margin-left:4px; color:#cfe8ff; vertical-align:super; }
+  body.ny .hero { box-shadow:0 0 0 2px rgba(255,211,107,.45); }
+  #snow { position:fixed; inset:0; pointer-events:none; z-index:5; overflow:hidden; } #snow i { position:absolute; top:-12px; color:#fff; opacity:.75; animation:fall linear infinite; font-style:normal; }
+  @keyframes fall { to { transform:translate3d(var(--dx),105vh,0) rotate(200deg); } }
+  .nytop { margin:10px 12px 0; }
+  .bnr { display:block; grid-column:1/-1; position:relative; height:104px; margin:4px 0; border-radius:16px; overflow:hidden; color:#fff; text-decoration:none; background:#2a2535 center 35%/cover; }
+  .bnr::before { content:''; position:absolute; inset:0; background:linear-gradient(90deg,rgba(12,8,24,.92) 0%,rgba(12,8,24,.7) 48%,rgba(12,8,24,.05) 100%); }
+  .bnr .bt { position:absolute; z-index:2; left:14px; top:12px; right:44%; text-shadow:0 1px 4px rgba(0,0,0,.6); } .bnr .bt b { display:block; font-size:16px; line-height:1.15; } .bnr .bt span { display:block; margin-top:3px; font-size:12px; opacity:.8; line-height:1.25; }
+  .bnr .bc { position:absolute; z-index:2; left:14px; bottom:10px; font-size:12px; font-weight:800; background:#ff4f8b; border-radius:999px; padding:4px 12px; }
+  .bnr .bf { position:absolute; z-index:1; right:4px; bottom:-40px; height:168px; max-width:46%; display:flex; justify-content:flex-end; } .bnr .bf img { height:100%; margin-left:-40px; filter:drop-shadow(0 4px 8px rgba(0,0,0,.5)); }
+  .bnr.ny { background-color:#3a0f22; } .bnr.ny::before { background:linear-gradient(90deg,rgba(90,10,40,.95) 0%,rgba(60,10,40,.75) 50%,rgba(20,10,40,.2) 100%); }
+  .bnr.ny::after { content:'❄ ✦ ❄'; position:absolute; left:58%; top:6px; font-size:12px; letter-spacing:8px; color:#ffe9a8; opacity:.85; }
   .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:0 14px; } .grid .cv { width:auto; }
   .gift { margin:14px 14px 0; padding:14px; border-radius:16px; background:linear-gradient(135deg,#3a2a64,#6b2b55); display:flex; align-items:center; justify-content:space-between; gap:10px; }
   .gift .btn { margin:0; padding:9px 14px; }
@@ -144,6 +160,12 @@ function cover(i, extra = '') {
 }
 function topBar(title) { return `<div class="top">${title}<div id="hud"></div></div>`; }
 
+// Promo banners between rows of the story grid (banners.json: bg, figs, title/sub/cta per language, href, from/to dates).
+let BANNERS = [];
+function activeBanners() { const d = new Date().toISOString().slice(0, 10); return BANNERS.filter(b => (!b.from || b.from <= d) && (!b.to || d <= b.to)); }
+function bt(t) { return !t ? '' : typeof t === 'string' ? t : (t[I18N.lang] ?? t.en ?? t.ru ?? ''); }
+function banner(b) { return `<a class="bnr ${esc(b.theme || '')}" href="${esc(b.href || '#')}" style="background-image:url('${esc(b.bg || '')}')"><div class="bt"><b>${esc(bt(b.title))}</b><span>${esc(bt(b.sub))}</span></div>${b.cta ? `<span class="bc">${esc(bt(b.cta))}</span>` : ''}${(b.figs || []).length ? `<div class="bf">${b.figs.map(f => `<img src="${esc(f)}" alt="">`).join('')}</div>` : ''}</a>`; }
+function withBanners(cells) { const bs = activeBanners().filter(b => !b.top), out = []; cells.forEach((c, k) => { out.push(c); const n = (k + 1) / 6; if (Number.isInteger(n) && bs[n - 1] && k < cells.length - 1) out.push(banner(bs[n - 1])); }); return out.join(''); }
 function home() {
   const reading = items.filter(i => status(i).state === 'reading');
   const feat = FEATURED.map(byId).filter(Boolean);
@@ -152,11 +174,12 @@ function home() {
     <a href="#story=${esc(h.id)}" style="color:#fff;text-decoration:none"><div class="hero" style="background-image:url('${esc(h.cover)}')"><div class="t">
       <b>${esc(T(h))}</b><span>${[...h.tags.slice(0, 3).map(tag), epCount(h.episodes)].join(' · ')}</span><br><span class="btn">${status(h).state === 'new' ? L('Читать') : L('Продолжить')}</span></div></div></a>
     <div class="dots">${feat.map((_, k) => `<i class="${k === heroIdx % feat.length ? 'on' : ''}"></i>`).join('')}</div>
+    ${activeBanners().filter(b => b.top).slice(0, 1).map(b => `<div class="nytop">${banner(b)}</div>`).join('')}
     ${dailyCard()}
     ${Meta.quizTaken() ? '' : `<div class="quizb"><div><b>${L('Не знаешь, что почитать?')}</b><br><span style="opacity:.7;font-size:13px">${L('3 вопроса, и подберём историю')}</span></div><a class="btn" href="#quiz">${L('Подобрать')}</a></div>`}
     ${secretCard()}
     ${reading.length ? `<div class="sh">${L('Продолжить чтение')}</div><div class="strip">${reading.map(i => cover(i, 'bar')).join('')}</div>` : ''}
-    <div class="sh">${L('Все истории')}<span>${items.length}</span></div><div class="grid">${items.map(i => cover(i)).join('')}</div>`;
+    <div class="sh">${L('Все истории')}<span>${items.length}</span></div><div class="grid">${withBanners(items.map(i => cover(i)))}</div>`;
   if (Econ.takeCompNotice()) UI.modal(L('С возвращением!'), L('Спасибо, что играли в Series. Мы обновили игру и дарим тебе 30 дней VIP и 💎 500.'), [[L('Спасибо!'), '']]);
   const g = document.getElementById('login'); if (g) g.onclick = () => { const st = Meta.takeLogin(); if (st) UI.modal(L('День {0} подряд!', st.dayN), '+' + Meta.rewardText(st.reward) + '. ' + L('Заходи завтра, награда будет больше.'), [[L('Отлично'), '']]).then(() => { route(); showFreshAch(); }); };
   clearInterval(heroTimer); heroTimer = setInterval(() => { heroIdx++; const v = location.hash; if (!v || v === '#') home(); }, 6000);
@@ -263,24 +286,30 @@ function story(id) {
   };
 }
 
+// Season: New Year look of the app (snow, festive logo) + the one-time New Year pack, shown only between these dates.
+const NY = { from: '2026-12-09', to: '2027-01-14' };
+function nyOn() { const d = new Date().toISOString().slice(0, 10); return d >= NY.from && d <= NY.to; }
+const nyBought = () => localStorage.getItem('series:ny_2027') === '1';
 const PRODUCTS = [
   { id: 'vip_week', title: L('VIP на неделю'), price: '599 ₽', vipDays: 7 },
   { id: 'cr_50', title: '💎 50', price: '149 ₽', crystals: 50, sub: L('мини') },
   { id: 'cr_160', title: '💎 160', price: '399 ₽', crystals: 160, sub: L('популярный'), badge: '+20%' },
   { id: 'cr_400', title: '💎 400 + 🎫 10', price: '899 ₽', crystals: 400, tickets: 10, sub: L('выгодно'), badge: L('лучшая цена') },
+  { id: 'ny_2027', title: L('Новогодний набор'), price: '499 ₽', crystals: 300, tickets: 10, vipDays: 7, once: true, from: NY.from, to: NY.to, sub: L('VIP на 7 дней, 💎 300 и 🎫 10') },
   { id: 'tk_5', title: '🎫 ' + P(5, 'билет|билета|билетов'), price: '199 ₽', tickets: 5, sub: L('сразу читать дальше') },
 ];
 function shop() {
   const vip = Econ.vip();
   app.innerHTML = topBar(`<div class="logo">${L('Магазин')}</div>`) + `
+    ${nyOn() ? `<div class="nyc"><span class="badge">${L('выгода 70%')}</span><b>🎄 ${L('Новогодний набор')}</b><div>${L('VIP на 7 дней, 💎 300 и 🎫 10')}</div><small>${L('Один раз, до 14 января')}</small>${nyBought() ? `<button class="btn" disabled>✓ ${L('Набор получен')}</button>` : `<button class="btn" data-p="ny_2027"><s>1 749 ₽</s> 499 ₽</button>`}</div>` : ''}
     <div class="vipc"><b>VIP Series</b>${vip ? ' — ' + L('активен') : ''}<ul><li>${L('Безлимитные билеты')}</li><li>${L('Без рекламы')}</li><li>${L('Все первые эпизоды и новинки сразу')}</li></ul>
       <button class="btn" data-p="vip_week">${vip ? L('Продлить на неделю') + ' · 599 ₽' : L('3 дня бесплатно, далее {0}/нед', '599 ₽')}</button></div>
-    ${PRODUCTS.filter(p => !p.vipDays).map(p => `<div class="pk"><div><b>${p.title}</b> ${p.badge ? `<span class="badge" style="position:static">${p.badge}</span>` : ''}<small>${p.sub}</small></div><button class="btn" data-p="${p.id}">${p.price}</button></div>`).join('')}
+    ${PRODUCTS.filter(p => !p.vipDays && !p.once).map(p => `<div class="pk"><div><b>${p.title}</b> ${p.badge ? `<span class="badge" style="position:static">${p.badge}</span>` : ''}<small>${p.sub}</small></div><button class="btn" data-p="${p.id}">${p.price}</button></div>`).join('')}
     <div class="pk"><div><b>${L('Бесплатно')}: +${Econ.AD_CRYSTALS} 💎</b><small>${L('за рекламу · осталось {0} сегодня', Econ.adsLeft())}</small></div><button class="btn ad" id="adc">▶ ${L('Смотреть')}</button></div>
     ${Native.has() ? '' : `<div class="note">${L('Тестовая версия: покупки и реклама — заглушки, деньги не списываются. В приложении здесь будут App Store / Google Play и рекламная сеть.')}</div>`}`;
   // re-rendering replaces #hud, so attach the balance pills again
   const hd = document.getElementById('hud'); if (hd) UI.hud(hd, () => {});
-  app.querySelectorAll('[data-p]').forEach(b => b.onclick = async () => { const p = PRODUCTS.find(x => x.id === b.dataset.p); if (await UI.buy(p)) shop(); });
+  app.querySelectorAll('[data-p]').forEach(b => b.onclick = async () => { const p = PRODUCTS.find(x => x.id === b.dataset.p); if (p.once && nyBought()) return; if (await UI.buy(p)) { if (p.once) localStorage.setItem('series:ny_2027', '1'); shop(); } });
   document.getElementById('adc').onclick = async () => { await UI.rewardCrystals(); shop(); };
 }
 
@@ -309,7 +338,8 @@ function route() {
 }
 function attachHud() { const hd = document.getElementById('hud'); if (hd) UI.hud(hd, () => { location.hash = 'shop'; }); }
 window.addEventListener('hashchange', route);
-fetch('catalog.json').then(r => r.json()).then(j => { allItems = j; items = visibleItems(); route(); });
+if (nyOn()) { document.body.classList.add('ny'); const sn = document.createElement('div'); sn.id = 'snow'; sn.innerHTML = Array.from({ length: 22 }, () => `<i style="left:${Math.random() * 100}%;font-size:${8 + Math.random() * 10}px;animation-duration:${9 + Math.random() * 12}s;animation-delay:-${Math.random() * 20}s;--dx:${Math.round(Math.random() * 60 - 30)}px">❄</i>`).join(''); document.body.appendChild(sn); }
+Promise.all([fetch('catalog.json').then(r => r.json()), fetch('banners.json').then(r => r.ok ? r.json() : []).catch(() => [])]).then(([j, bn]) => { allItems = j; BANNERS = bn; items = visibleItems(); route(); });
 </script>
 </body>
 </html>
