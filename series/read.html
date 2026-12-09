@@ -90,9 +90,9 @@ function tx(t) { if (!t) return ''; if (typeof t === 'string') t = { ru: t }; re
 // Player-entered names: _cname_, _pname_, _blogTitle_... -> V["Enter._x_"], else V["Names.x"], else a default.
 function nameVar(tok) {
   const low = tok.replace(/е/g, 'e').toLowerCase(), ok = v => v != null && String(v).trim() && v !== '...';
-  const ek = Object.keys(V).find(k => k.toLowerCase() === 'enter._' + low + '_'); if (ek && ok(V[ek])) return lang !== 'ru' && OV[V[ek]] ? OV[V[ek]] : V[ek];
-  const nk = Object.keys(V).find(k => k.toLowerCase() === 'names.' + low || (low === 'blogtitle' && k === 'Names.Blog')); if (nk && ok(V[nk])) return lang !== 'ru' && OV[V[nk]] ? OV[V[nk]] : V[nk];
-  const me = localStorage.getItem('series:name') || L('Алекс');
+  const ek = Object.keys(V).find(k => k.toLowerCase() === 'enter._' + low + '_'); if (ek && ok(V[ek])) return latinName(V[ek]);
+  const nk = Object.keys(V).find(k => k.toLowerCase() === 'names.' + low || (low === 'blogtitle' && k === 'Names.Blog')); if (nk && ok(V[nk])) return latinName(V[nk]);
+  const me = latinName(localStorage.getItem('series:name') || L('Алекс'));
   return { cname: me, pseudonym: me, nik: me, blogtitle: L('Мой блог') }[low] ?? '';
 }
 const NAME_ASK = { cname: 'Как тебя зовут?', pseudonym: 'Твой псевдоним', nik: 'Твой ник', blogtitle: 'Название блога' };
@@ -146,10 +146,13 @@ function enterScene(sid) {
   const sc = S.scenes[sid]; if (sc && S.locations[sc.location] !== undefined) setBg(S.locations[sc.location]);
 }
 // Old stories keep the shown name in vars Names.<key> (changes as the story reveals who is who); the key is only a fallback.
-function speakerName(who) {
+function speakerName(who) { const n = speakerName0(who); return NARRATOR_NAMES.includes(n) ? n : latinName(n); }
+// Outside Russian a name must never show in Cyrillic (saved/entered names too): default name -> UI translation, else overlay, else transliteration.
+function latinName(v) { if (lang === 'ru' || !v || !/[А-Яа-яЁё]/.test(v)) return v; if (v.trim() === 'Алекс') return L('Алекс'); return OV[v] || translit(v); }
+function speakerName0(who) {
   const c = S.characters[who]; const n = c ? tx(c.name) : '';
-  if (n === 'Главный герой' || n === 'Main character') return nameVar('cname');
   const key = c && c.name && (typeof c.name === 'string' ? c.name : (c.name.ru ?? c.name.en));
+  if (n === 'Главный герой' || n === 'Main character' || key === 'Главный герой') return nameVar('cname');
   const nv = key != null ? V['Names.' + key] : undefined;
   if (typeof nv === 'string' && nv.trim()) {
     if (lang === 'ru' || !/[А-Яа-яЁё]/.test(nv)) return nv;
