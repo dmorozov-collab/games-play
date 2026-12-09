@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Series: история</title>
+<script src="i18n.js"></script>
 <script src="econ.js"></script>
 <script src="meta.js"></script>
 <meta name="claude:search" content="Interactive story reader for the Series visual novel: tap to read dialogue over illustrated backgrounds, see character sprites with emotions and pick choices that branch the plot. Portrait phone layout with a dialogue box, choice buttons and fullscreen cutscene images. Similar to Episode or Choices style story games.">
@@ -31,6 +32,8 @@
   #choices button { border:0; border-radius:14px; padding:14px 16px; font:600 16px/1.3 inherit; font-family:inherit; background:rgba(255,255,255,.96); color:var(--ink); text-align:left; box-shadow:0 3px 14px rgba(0,0,0,.3); }
   #choices button.prem { background:linear-gradient(90deg,#ffd76a,#ffb13b); }
   #choices button .gem { float:right; }
+  #choices .ask { background:rgba(0,0,0,.6); border-radius:14px; padding:14px; display:flex; flex-direction:column; gap:10px; text-align:center; }
+  #choices .ask input { font:600 18px/1.3 inherit; font-family:inherit; padding:12px; border-radius:12px; border:0; text-align:center; }
   #choices .look { display:flex; align-items:center; gap:10px; }
   #choices .look .lbl { flex:1; text-align:center; background:rgba(0,0,0,.55); border-radius:14px; padding:10px; font-weight:700; }
   #choices .look .lbl small { display:block; opacity:.6; font-weight:500; font-size:12px; }
@@ -41,6 +44,7 @@
   #menu { position:absolute; inset:0; background:linear-gradient(#1d1b26ee,#000e); z-index:10; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; padding:24px; text-align:center; }
   #menu h1 { margin:0 0 6px; font-size:28px; }
   #menu p { margin:0; opacity:.75; }
+  #menu .row2 { display:flex; gap:10px; width:80%; } #menu .row2 button { flex:1; min-width:0; width:auto; padding:14px 8px; }
   #menu .rate { display:flex; align-items:center; gap:8px; margin:2px 0 8px; } #menu .rate span { opacity:.75; font-size:14px; margin-right:4px; }
   #menu .rate button { width:auto; padding:8px 14px; font-size:20px; background:rgba(255,255,255,.12); } #menu .rate button.on { background:#ff5c8a; }
   #menu p.small { font-size:13px; opacity:.6; }
@@ -69,7 +73,7 @@
   <div id="chips"></div>
   <div id="top"><button id="btnMenu">☰</button><div id="hud"></div></div>
   <div id="menu" class="hide"></div>
-  <div id="load" class="hide"><div>Загрузка эпизода…</div><div class="bar"><i id="loadBar"></i></div></div>
+  <div id="load" class="hide"><div data-i18n>Загрузка эпизода…</div><div class="bar"><i id="loadBar"></i></div></div>
 </div>
 <script>
 'use strict';
@@ -77,12 +81,32 @@ const qs = new URLSearchParams(location.search);
 const STORY = decodeURIComponent(location.hash.slice(1)) || qs.get('story') || 'SummerDoor';
 const BASE = CONTENT_BASE + `stories/${STORY}/`;
 const SAVE_KEY = `series:${STORY}`;
-let S, lang = localStorage.getItem('series:lang') || 'ru';
+let S, OV = {}, lang = localStorage.getItem('series:storylang:' + new URLSearchParams(location.search).get('story')) || I18N.lang;
 let V = {}, CP = {}, BACK = null, cur = null, curScene = null, curBg = 'A', music = null, waiting = null, history = 0;
 const $ = id => document.getElementById(id);
 const NARRATOR_NAMES = ['Автор','Author','Информация','Подсказка','Tutorial','Выбор пути','Отношения','Эпизод','Игрок'];
 
-function tx(t) { if (!t) return ''; if (typeof t === 'string') t = { ru: t }; return (t[lang] ?? t.ru ?? t.en ?? Object.values(t)[0] ?? '').replace(/\[\/?[a-z]+(=[^\]]*)?\]/gi, '').replace(/\{([\w.]+)\}/g, (_, k) => V[k] ?? ''); }
+function tx(t) { if (!t) return ''; if (typeof t === 'string') t = { ru: t }; return (t[lang] ?? (t.ru != null ? OV[t.ru] : null) ?? (lang === 'ru' ? null : t.en) ?? t.ru ?? t.en ?? Object.values(t)[0] ?? '').replace(/\[\/?[a-z]+(=[^\]]*)?\]/gi, '').replace(/\{([\w.]+)\}/g, (_, k) => V[k] ?? '').replace(/_([A-Za-zЕе]{2,}?)_/g, (m, k) => nameVar(k) || ''); }
+// Player-entered names: _cname_, _pname_, _blogTitle_... -> V["Enter._x_"], else V["Names.x"], else a default.
+function nameVar(tok) {
+  const low = tok.replace(/е/g, 'e').toLowerCase(), ok = v => v != null && String(v).trim() && v !== '...';
+  const ek = Object.keys(V).find(k => k.toLowerCase() === 'enter._' + low + '_'); if (ek && ok(V[ek])) return V[ek];
+  const nk = Object.keys(V).find(k => k.toLowerCase() === 'names.' + low || (low === 'blogtitle' && k === 'Names.Blog')); if (nk && ok(V[nk])) return V[nk];
+  const me = localStorage.getItem('series:name') || L('Алекс');
+  return { cname: me, pseudonym: me, nik: me, blogtitle: L('Мой блог') }[low] ?? '';
+}
+const NAME_ASK = { cname: 'Как тебя зовут?', pseudonym: 'Твой псевдоним', nik: 'Твой ник', blogtitle: 'Название блога' };
+function askName(key) {
+  const low = key.replace(/_/g, '').replace(/е/g, 'e').toLowerCase();
+  return new Promise(r => {
+    const box = $('choices');
+    box.innerHTML = `<div class="ask"><b>${html(L(NAME_ASK[low] || 'Придумай имя'))}</b><input id="askIn" maxlength="18" autocomplete="off" value="${html(nameVar(low)).replace(/"/g, '&quot;')}"></div><button id="askOk" style="text-align:center">${L('Готово')}</button>`;
+    const inp = $('askIn'), done = ev => { if (ev) ev.stopPropagation(); const v = inp.value.trim().replace(/[<>{}\[\]_]/g, '') || nameVar(low); box.innerHTML = ''; r(v); };
+    inp.onclick = ev => ev.stopPropagation();
+    inp.onkeydown = ev => { if (ev.key === 'Enter') done(ev); };
+    $('askOk').onclick = done;
+  });
+}
 function html(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/&lt;(\/?)([ib])>/g,'<$1$2>'); }
 
 function api() {
@@ -106,9 +130,9 @@ function chip(text, cls) { const el = document.createElement('div'); el.textCont
 function galleryMark(src) { if (src && S && S.meta && S.meta.gallery.includes(src) && Meta.seen(STORY, src)) { /* silent: the album fills up */ } }
 function shardCheck(key) {
   if (!S.meta || !S.meta.shards.includes(key)) return;
-  const n = Meta.addShard(STORY, key); if (n) chip(`✦ Осколок найден! ${n}/${S.meta.shards.length}`, 'sh');
+  const n = Meta.addShard(STORY, key); if (n) chip(`✦ ${L('Осколок найден!')} ${n}/${S.meta.shards.length}`, 'sh');
 }
-function achChips() { for (const a of Meta.takeFresh()) chip(`${a.icon} Достижение: ${a.title}`); }
+function achChips() { for (const a of Meta.takeFresh()) chip(`${a.icon} ${L('Достижение')}: ${a.title}`); }
 function test(code) { if (!code) return true; try { const f = api(); return !!new Function('V', ...Object.keys(f), 'return (' + code + ');')(V, ...Object.values(f)); } catch (e) { console.warn('cond', code, e); return false; } }
 
 function setBg(src) {
@@ -121,7 +145,7 @@ function enterScene(sid) {
   if (sid === curScene) return; curScene = sid;
   const sc = S.scenes[sid]; if (sc && S.locations[sc.location] !== undefined) setBg(S.locations[sc.location]);
 }
-function speakerName(who) { const c = S.characters[who]; return c ? tx(c.name) : ''; }
+function speakerName(who) { const c = S.characters[who]; const n = c ? tx(c.name) : ''; return n === 'Главный герой' || n === 'Main character' ? nameVar('cname') : n; }
 function hasLook(c) { return c && (Object.keys(c.sprites).length || (c.skin && c.skin.slots.length)); }
 function isNarr(who) { return NARRATOR_NAMES.includes(speakerName(who)) || !hasLook(S.characters[who]); }
 
@@ -139,20 +163,29 @@ function findSlot(slots, t, st) {
 }
 function lookOf(c, emo) {
   if (c.skin && c.skin.slots.length) {
-    const st = skinState(c, emo), layers = []; let h = c.h;
+    const st = skinState(c, emo), layers = [], used = new Set(); let h = c.h;
     // a slot nested inside another variant (e.g. hair inside an outfit) only counts when that variant is chosen
     const live = c.skin.slots.filter(s => !s.p || s.p.every(([t, k]) => (st[t] ?? 0) === k || (t === 6 && !c.skin.slots.some(x => x.t === 6 && x.k === st[6]) && k === 0)));
     const groups = {};
     for (const s of live) (groups[s.t + '|' + JSON.stringify(s.p || [])] ||= []).push(s);
     for (const [g, ss] of Object.entries(groups)) {
       const t = ss[0].t;
-      const chosen = t === 1 ? ss : [findSlot(ss, t, st)].filter(Boolean);
-      for (const sl of chosen) { if (sl.h) h = sl.h; layers.push(...sl.l); }
+      // base body: all its parts, but only of the chosen gender (and race) when the character has several bodies
+      const body = () => { let b = ss; if (new Set(b.map(s => s.g)).size > 1) b = b.filter(s => s.g === st[7]).length ? b.filter(s => s.g === st[7]) : b;
+        if (new Set(b.map(s => s.r)).size > 1) b = b.filter(s => s.r === st[2]).length ? b.filter(s => s.r === st[2]) : b.filter(s => s.r === Math.min(...b.map(x => x.r))); return b; };
+      const chosen = t === 1 ? body() : [findSlot(ss, t, st)].filter(Boolean);
+      for (const sl of chosen) { if (sl.h) h = sl.h; layers.push(...sl.l); used.add(t); }
     }
+    // never show a character without clothes or hair: if the Wardrobe value has no matching variant, use the default one
+    const fallback = ts => { if (ts.some(x => used.has(x))) return; for (const x of ts) { const top = live.filter(s => s.t === x && !s.p).sort((a, b) => a.k - b.k);
+      if (top.length) { const sl = top.find(s => s.g === st[7]) || top[0]; if (sl.h) h = sl.h; layers.push(...sl.l); used.add(x); return; } } };
+    fallback([4, 5]); fallback([3]);
     layers.sort((a, b) => a[1] - b[1]);
     return { layers, h, canvas: c.skin.canvas };
   }
-  const img = c.sprites[String(emo)] || c.sprites['0'] || Object.values(c.sprites)[0];
+  // Spine characters with outfits: frames per Wardrobe.<Name> value (base skin + outfit skin)
+  const sp = (c.wv && c.wv.map[String(Math.round(+V[c.wv.var] || 0))]) || c.sprites;
+  const img = sp[String(emo)] || sp['0'] || c.sprites[String(emo)] || c.sprites['0'] || Object.values(sp)[0] || Object.values(c.sprites)[0];
   return img ? { layers: [[img, 0, 0, 0]], h: c.h } : null;
 }
 let chrKey = '', chrShown = '', chrToken = 0;
@@ -189,14 +222,14 @@ function episodeAssets(epId) {
   for (const [who, es] of Object.entries(emos)) {
     const c = S.characters[who];
     if (c.skin) c.skin.slots.forEach(sl => { if (sl.t !== 6 || es.has(sl.k)) sl.l.forEach(l => out.add(l[0])); });
-    else es.forEach(e => { const im = c.sprites[String(e)] || c.sprites['0']; if (im) out.add(im); });
+    else for (const sp of [c.sprites, ...Object.values((c.wv || {}).map || {})]) es.forEach(e => { const im = sp[String(e)] || sp['0']; if (im) out.add(im); });
   }
   return [...out];
 }
 async function preloadEpisode(epId) {
   const list = episodeAssets(epId); if (!list.length) return;
   const ld = $('load'), bar = $('loadBar'); let done = 0; ld.classList.remove('hide'); bar.style.width = '0';
-  const ei = S.episodes.findIndex(e => e.id === epId); if (ei >= 0) ld.firstElementChild.textContent = `Эпизод ${ei + 1}. ${tx(S.episodes[ei].title).replace(/^(Эпизод|Episode)\s*\d+\.?\s*/i, '')}`;
+  const ei = S.episodes.findIndex(e => e.id === epId); if (ei >= 0) ld.firstElementChild.textContent = `${L('Эпизод {0}', ei + 1)}. ${tx(S.episodes[ei].title).replace(/^(Эпизод|Episode)\s*\d+\.?\s*/i, '')}`;
   const queue = list.slice();
   async function worker() { while (queue.length) { const src = queue.shift(); try { await fetch(BASE + src, { cache: 'force-cache' }).then(r => r.blob()); } catch (e) {} bar.style.width = (++done / list.length * 100) + '%'; } }
   await Promise.all(Array.from({ length: 6 }, worker));
@@ -246,6 +279,12 @@ async function step(id) {
         id = pickNext(n.n); continue;
       }
       case 'branch': id = pickNext(n.n); continue;
+      case 'enter': {          // the player types a name (hero, pet, blog...)
+        if (n.do) run(n.do);
+        const key = ((n.do || '').match(/Enter\.(_\w+_)/) || [])[1];
+        if (key) { const v = await askName(key); V['Enter.' + key] = v; if (/^_cname_$/i.test(key)) localStorage.setItem('series:name', v); save(); }
+        id = pickNext(n.n); continue;
+      }
       default:
         if (n.do) run(n.do);
         id = pickNext(n.n);
@@ -291,21 +330,21 @@ function wardrobeOf(opts) {
   const who = Object.keys(S.characters).find(k => { const c = S.characters[k]; return c.skin && Object.values(c.skin.vars).includes(ws[0].v); });
   return who ? { who, ws } : null;
 }
-function optLabel(o, k) { const t = o && o.t ? tx(o.t).replace(/^\[premium\]/i, '').trim() : ''; return t || `Вариант ${k + 1}`; }
+function optLabel(o, k) { const t = o && o.t ? tx(o.t).replace(/^\[premium\]/i, '').trim() : ''; return t || L('Вариант {0}', k + 1); }
 function chooseLook(opts, wd) {
   return new Promise(r => {
     const box = $('choices'), c = S.characters[wd.who]; let k = 0;
     const draw = () => {
       const [oid, o] = opts[k], w = wd.ws[k], pkey = STORY + ':' + oid, prem = o.premium && !Econ.premiumOwned(pkey);
       const old = V[w.v]; V[w.v] = w.val; showChar(c, 0); V[w.v] = old;
-      box.innerHTML = `<div class="look"><button class="arr" id="lkL">‹</button><div class="lbl">${html(optLabel(o, k))}<small>${k + 1} из ${opts.length}</small></div><button class="arr" id="lkR">›</button></div>
-        <button id="lkOk" class="${prem ? 'prem' : ''}" style="text-align:center">Выбрать${prem ? ` <span class="gem">💎 ${Econ.PREMIUM_PRICE}</span>` : ''}</button>`;
+      box.innerHTML = `<div class="look"><button class="arr" id="lkL">‹</button><div class="lbl">${html(optLabel(o, k))}<small>${L('{0} из {1}', k + 1, opts.length)}</small></div><button class="arr" id="lkR">›</button></div>
+        <button id="lkOk" class="${prem ? 'prem' : ''}" style="text-align:center">${L('Выбрать')}${prem ? ` <span class="gem">💎 ${Econ.PREMIUM_PRICE}</span>` : ''}</button>`;
       $('lkL').onclick = ev => { ev.stopPropagation(); k = (k + opts.length - 1) % opts.length; draw(); };
       $('lkR').onclick = ev => { ev.stopPropagation(); k = (k + 1) % opts.length; draw(); };
       $('lkOk').onclick = async ev => {
         ev.stopPropagation();
         if (prem) { if (!Econ.canSpend(Econ.PREMIUM_PRICE) && !(await UI.noCrystals(Econ.PREMIUM_PRICE))) return; if (!Econ.buyPremium(pkey, Econ.PREMIUM_PRICE)) return; }
-        Meta.choice(!!o.premium); Meta.look(STORY, wd.who, speakerName(wd.who), tx(o.t) ? optLabel(o, k) : (speakerName(wd.who) + ': образ ' + (k + 1))); achChips();
+        Meta.choice(!!o.premium); Meta.look(STORY, wd.who, speakerName(wd.who), tx(o.t) ? optLabel(o, k) : (speakerName(wd.who) + ': ' + L('образ {0}', k + 1))); achChips();
         box.innerHTML = ''; if (o.do) run(o.do); r(o.k === 'option' ? pickNext(o.n) : oid);
       };
     };
@@ -327,15 +366,15 @@ function closeMenu() { $('menu').classList.add('hide'); }
 function title() { return tx(S.title) || S.id; }
 const toStory = () => { location.href = 'index.html#story=' + encodeURIComponent(STORY); };
 function showMenu() {
-  menu(`<h1>${title()}</h1><p>Эпизод ${curEpisodeIndex() + 1} из ${S.episodes.length}</p>
-    <button id="mCont">Продолжить</button>
-    <button id="mLang" class="sec">Язык: ${lang.toUpperCase()}</button>
-    <button id="mStory" class="sec">К истории</button>
-    <button id="mCat" class="sec">Все истории</button>`);
+  menu(`<h1>${title()}</h1><p>${L('Эпизод {0} из {1}', curEpisodeIndex() + 1, S.episodes.length)}</p>
+    <button id="mCont">${L('Продолжить')}</button>
+    <button id="mLang" class="sec">${L('Язык истории')}: ${I18N.NAMES[lang] || lang.toUpperCase()}</button>
+    <button id="mStory" class="sec">${L('К истории')}</button>
+    <button id="mCat" class="sec">🏠 ${L('На главную')}</button>`);
   $('mCont').onclick = closeMenu;
   $('mStory').onclick = toStory;
   $('mCat').onclick = () => { location.href = 'index.html'; };
-  $('mLang').onclick = () => { const ls = S.languages; lang = ls[(ls.indexOf(lang) + 1) % ls.length]; localStorage.setItem('series:lang', lang); if (cur && S.nodes[cur].t) showLine(S.nodes[cur]); showMenu(); };
+  $('mLang').onclick = async () => { const ls = S.languages; await setLang(ls[(ls.indexOf(lang) + 1) % ls.length]); localStorage.setItem('series:storylang:' + STORY, lang); if (cur && S.nodes[cur].t) showLine(S.nodes[cur]); showMenu(); };
 }
 // Start an episode: costs a ticket (the first episode is free, VIP is unlimited).
 async function startEpisode(ep, vars) {
@@ -360,25 +399,26 @@ async function finishEpisode() {
   const relHtml = relList.length ? `<div class="rels">${relList.map(r => `<div>♥ ${r.name}<i style="width:${Math.min(100, r.v * 12)}px"></i> ${r.v}</div>`).join('')}</div>` : '';
   localStorage.setItem(SAVE_KEY, JSON.stringify(next >= 0 ? { cur: S.episodes[next].start, V, scene: null, ep: next, started: false } : { done: true, V }));
   if (!Econ.vip()) await UI.showAd(false);   // interstitial between episodes
-  const rate = `<div class="rate"><span>Как тебе эпизод?</span><button id="lkUp" class="${Social.like(STORY, i) === 1 ? 'on' : ''}">👍</button><button id="lkDn" class="${Social.like(STORY, i) === -1 ? 'on' : ''}">👎</button><button id="lkFav" class="${Social.isFav(STORY) ? 'on' : ''}">${Social.isFav(STORY) ? '♥' : '♡'}</button></div>`;
-  const stats = `<div class="stat"><div><b>${reward ? '+' + reward + ' 💎' : '✓'}</b>награда</div><div><b>${i + 1}/${S.episodes.length}</b>эпизодов</div>${shN ? `<div><b>✦ ${Meta.shardCount(STORY)}/${shN}</b>осколков</div>` : ''}</div>`;
+  const rate = `<div class="rate"><span>${L('Как тебе эпизод?')}</span><button id="lkUp" class="${Social.like(STORY, i) === 1 ? 'on' : ''}">👍</button><button id="lkDn" class="${Social.like(STORY, i) === -1 ? 'on' : ''}">👎</button><button id="lkFav" class="${Social.isFav(STORY) ? 'on' : ''}">${Social.isFav(STORY) ? '♥' : '♡'}</button></div>`;
+  const stats = `<div class="stat"><div><b>${reward ? '+' + reward + ' 💎' : '✓'}</b>${L('награда')}</div><div><b>${i + 1}/${S.episodes.length}</b>${L('эпизодов')}</div>${shN ? `<div><b>✦ ${Meta.shardCount(STORY)}/${shN}</b>${L('осколков')}</div>` : ''}</div>`;
   if (next >= 0) {
-    const cost = Econ.isFree(next) ? (Econ.vip() ? 'VIP' : 'бесплатно') : '🎫 1';
-    menu(`<p>${title()}</p><h1>Эпизод ${i + 1} пройден!</h1>${stats}${achHtml}${relHtml}${rate}
-      <button id="mNext">Эпизод ${next + 1} · ${cost}</button>
-      ${!Econ.isFree(next) && Econ.tickets() === 0 ? `<p class="small" id="mWait">Следующий эпизод откроется через <b id="mTimer"></b></p><button id="mAd" class="ad">▶ Реклама: открыть сейчас</button><button id="mCr">💎 ${Econ.SKIP_PRICE}: открыть сейчас</button>` : ''}
-      <button id="mStory" class="sec">К истории</button>
-      ${!Econ.vip() && !Econ.isFree(next) && Econ.tickets() ? `<p class="small">Билетов: ${Econ.tickets()} · VIP — без ожидания</p>` : ''}`);
+    const cost = Econ.isFree(next) ? (Econ.vip() ? 'VIP' : L('бесплатно')) : '🎫 1';
+    menu(`<p>${title()}</p><h1>${L('Эпизод {0} пройден!', i + 1)}</h1>${stats}${achHtml}${relHtml}${rate}
+      <button id="mNext">${L('Эпизод {0}', next + 1)} · ${cost}</button>
+      ${!Econ.isFree(next) && Econ.tickets() === 0 ? `<p class="small" id="mWait">${L('Следующий эпизод откроется через')} <b id="mTimer"></b></p><button id="mAd" class="ad">▶ ${L('Реклама: открыть сейчас')}</button><button id="mCr">💎 ${Econ.SKIP_PRICE}: ${L('открыть сейчас')}</button>` : ''}
+      <div class="row2"><button id="mStory" class="sec">${L('К истории')}</button><button id="mHome" class="sec">🏠 ${L('На главную')}</button></div>
+      ${!Econ.vip() && !Econ.isFree(next) && Econ.tickets() ? `<p class="small">${L('Билетов: {0} · VIP — без ожидания', Econ.tickets())}</p>` : ''}`);
     if ($('mTimer')) UI.liveTimer($('mTimer'));
     if ($('mCr')) $('mCr').onclick = async () => { if (await UI.skipWithCrystals()) finishCardRefresh(); };
     $('mNext').onclick = () => startEpisode(next, V);
     if ($('mAd')) $('mAd').onclick = async () => { await UI.rewardTicket(); finishCardRefresh(); };
     $('mStory').onclick = toStory;
   } else {
-    menu(`<p>${title()}</p><h1>История пройдена!</h1>${stats}${achHtml}${relHtml}${rate}<button id="mCat">Выбрать новую историю</button><button id="mAgain" class="sec">Пройти заново</button>`);
+    menu(`<p>${title()}</p><h1>${L('История пройдена!')}</h1>${stats}${achHtml}${relHtml}${rate}<button id="mCat">${L('Выбрать новую историю')}</button><button id="mAgain" class="sec">${L('Пройти заново')}</button><button id="mHome" class="sec">🏠 ${L('На главную')}</button>`);
     $('mCat').onclick = () => { location.href = 'index.html'; };
     $('mAgain').onclick = () => { localStorage.removeItem('series:prog:' + STORY); startEpisode(0); };
   }
+  if ($('mHome')) $('mHome').onclick = () => { location.href = 'index.html'; };
   const bindRate = () => {
     $('lkUp').onclick = () => { const v = Social.setLike(STORY, i, 1); $('lkUp').classList.toggle('on', v === 1); $('lkDn').classList.remove('on'); };
     $('lkDn').onclick = () => { const v = Social.setLike(STORY, i, -1); $('lkDn').classList.toggle('on', v === -1); $('lkUp').classList.remove('on'); };
@@ -390,8 +430,12 @@ async function finishEpisode() {
 $('btnMenu').onclick = ev => { ev.stopPropagation(); showMenu(); };
 UI.hud($('hud'));
 
-fetch(BASE + 'story.json').then(r => r.json()).then(j => {
-  S = j; document.title = title(); if (!S.languages.includes(lang)) lang = S.languages[0];
+// Story text in another language: inline t[lang], else overlay stories/<id>/lang/<lang>.json (ru text -> translation).
+async function setLang(l) { lang = l; OV = {}; if (l !== 'ru' && (S.overlays || []).includes(l)) { try { OV = await fetch(BASE + 'lang/' + l + '.json').then(r => r.ok ? r.json() : {}); } catch (e) { OV = {}; } } }
+fetch(BASE + 'story.json').then(r => r.json()).then(async j => {
+  S = j; S.languages = S.languages || ['ru'];
+  const want_ = S.languages.includes(lang) ? lang : S.languages.includes(I18N.lang) ? I18N.lang : S.languages.includes('en') && I18N.lang !== 'ru' ? 'en' : S.languages[0];
+  await setLang(want_); document.title = title();
   Meta.startStory(STORY); setTimeout(achChips, 800);
   const qep = qs.get('ep'), sv = Prog.save(STORY);
   const want = qep !== null ? Math.min(+qep, S.episodes.length - 1) : null;

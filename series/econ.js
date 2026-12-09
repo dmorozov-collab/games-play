@@ -97,7 +97,7 @@ const UI = (() => {
   .adstub{position:fixed;inset:0;z-index:200;background:#000;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font:16px -apple-system,system-ui,sans-serif}
   .adstub b{font-size:22px}.adstub small{opacity:.5}`;
   const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
-  const fmt = ms => { const m = Math.ceil(ms / 60000); return m >= 60 ? `${Math.floor(m / 60)} ч ${m % 60} мин` : `${m} мин`; };
+  const fmt = ms => { const m = Math.ceil(ms / 60000); return m >= 60 ? L('{0} ч {1} мин', Math.floor(m / 60), m % 60) : L('{0} мин', m); };
   // live countdown h:mm:ss for the episode wait timer
   const clock = ms => { const t = Math.max(0, Math.ceil(ms / 1000)); return `${Math.floor(t / 3600)}:${String(Math.floor(t / 60) % 60).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}`; };
   function liveTimer(el) { const tick = () => { if (!document.body.contains(el)) return clearInterval(iv); el.textContent = clock(Econ.nextTicketMs()); }; const iv = setInterval(tick, 1000); tick(); }
@@ -131,22 +131,22 @@ const UI = (() => {
     if (Native.has()) return Native.call('ad', { rewarded: !!rewarded }).then(r => r === true || r === 'true' || !rewarded);
     return new Promise(res => {
       const a = document.createElement('div'); a.className = 'adstub'; let n = rewarded ? 5 : 3;
-      a.innerHTML = `<b>Реклама</b><div id="adn">${n}</div><small>заглушка: здесь будет ролик рекламной сети</small>`;
+      a.innerHTML = `<b>${L('Реклама')}</b><div id="adn">${n}</div><small>${L('заглушка: здесь будет ролик рекламной сети')}</small>`;
       a.onclick = ev => ev.stopPropagation();
       document.body.appendChild(a);
       const iv = setInterval(() => { n--; a.querySelector('#adn').textContent = n; if (n <= 0) { clearInterval(iv); a.remove(); res(true); } }, 1000);
     });
   }
   async function rewardTicket() { await showAd(true); Econ.addTickets(1); }
-  async function rewardCrystals() { if (Econ.adsLeft() <= 0) { await modal('На сегодня всё', 'Бесплатные кристаллы за рекламу снова будут завтра.', [['Ок', 'sec']]); return false; } await showAd(true); Econ.useAd(); Econ.add(Econ.AD_CRYSTALS); return true; }
+  async function rewardCrystals() { if (Econ.adsLeft() <= 0) { await modal(L('На сегодня всё'), L('Бесплатные кристаллы за рекламу снова будут завтра.'), [[L('Ок'), 'sec']]); return false; } await showAd(true); Econ.useAd(); Econ.add(Econ.AD_CRYSTALS); return true; }
   // Placeholder for App Store / Google Play purchase.
   async function buy(product) {
     if (Native.has()) {
       const r = await Native.call('buy', { product: product.id });
-      if (r === 'unavailable') { await modal('Покупки недоступны', 'Магазин Google Play / App Store сейчас недоступен. Проверь интернет и аккаунт магазина и попробуй ещё раз.', [['Ок', 'sec']]); return false; }
+      if (r === 'unavailable') { await modal(L('Покупки недоступны'), L('Магазин Google Play / App Store сейчас недоступен. Проверь интернет и аккаунт магазина и попробуй ещё раз.'), [[L('Ок'), 'sec']]); return false; }
       if (r !== true && r !== 'true') return false;
     } else {
-    const ok = await modal('Тестовая покупка', `${product.title} за ${product.price}. Это заглушка: деньги не списываются.`, [['Купить', '', true], ['Отмена', 'sec', false]]);
+    const ok = await modal(L('Тестовая покупка'), L('{0} за {1}. Это заглушка: деньги не списываются.', product.title, product.price), [[L('Купить'), '', true], [L('Отмена'), 'sec', false]]);
     if (!ok) return false;
     }
     if (product.crystals) Econ.add(product.crystals);
@@ -156,8 +156,8 @@ const UI = (() => {
   }
   async function noTickets() {
     const ms = Econ.nextTicketMs();
-    const p = modal('Эпизод откроется через', `<b class="tk-timer" style="font-size:30px;color:#ffcf3b;opacity:1">${clock(ms)}</b><br>или открой прямо сейчас:`,
-      [['▶ Реклама: открыть сейчас', 'ad', 'ad'], [`💎 ${Econ.SKIP_PRICE}: открыть сейчас`, '', 'cr'], ['VIP: читать без ограничений', 'vip', 'vip'], ['Подождать', 'sec', null]]);
+    const p = modal(L('Эпизод откроется через'), `<b class="tk-timer" style="font-size:30px;color:#ffcf3b;opacity:1">${clock(ms)}</b><br>${L('или открой прямо сейчас:')}`,
+      [['▶ ' + L('Реклама: открыть сейчас'), 'ad', 'ad'], [`💎 ${Econ.SKIP_PRICE}: ${L('открыть сейчас')}`, '', 'cr'], [L('VIP: читать без ограничений'), 'vip', 'vip'], [L('Подождать'), 'sec', null]]);
     const te = document.querySelector('.mdl .tk-timer'); if (te) liveTimer(te);
     const r = await p;
     if (r === 'ad') { await rewardTicket(); return true; }
@@ -166,8 +166,8 @@ const UI = (() => {
     return false;
   }
   async function noCrystals(need) {
-    const r = await modal('Не хватает кристаллов', `Нужно 💎 ${need}, у тебя 💎 ${Econ.crystals()}.`,
-      [[`▶ Реклама: +${Econ.AD_CRYSTALS} 💎`, 'ad', 'ad'], ['В магазин', '', 'shop'], ['Выбрать другой вариант', 'sec', null]]);
+    const r = await modal(L('Не хватает кристаллов'), L('Нужно 💎 {0}, у тебя 💎 {1}.', need, Econ.crystals()),
+      [[`▶ ${L('Реклама')}: +${Econ.AD_CRYSTALS} 💎`, 'ad', 'ad'], [L('В магазин'), '', 'shop'], [L('Выбрать другой вариант'), 'sec', null]]);
     if (r === 'ad') return rewardCrystals();
     if (r === 'shop') location.href = 'index.html#shop';
     return false;

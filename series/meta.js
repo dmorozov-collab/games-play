@@ -34,9 +34,9 @@ const Meta = (() => {
 
   // ---------- daily quests ----------
   const QUESTS = [
-    { id: 'ep', title: 'Прочитай 1 эпизод', need: 1, r: { c: 3 } },
-    { id: 'choice', title: 'Сделай 10 выборов', need: 10, r: { c: 2 } },
-    { id: 'other', title: 'Загляни в историю, которую ещё не читал(а)', need: 1, r: { t: 1 } },
+    { id: 'ep', title: L('Прочитай 1 эпизод'), need: 1, r: { c: 3 } },
+    { id: 'choice', title: L('Сделай 10 выборов'), need: 10, r: { c: 2 } },
+    { id: 'other', title: L('Загляни в историю, которую ещё не читал(а)'), need: 1, r: { t: 1 } },
   ];
   const ALL_DONE = { c: 5 };
   function quests() {
@@ -85,27 +85,27 @@ const Meta = (() => {
           JSON.stringify(c.skin || c.sprites || {}).toLowerCase().includes('img/' + key + '_'));
         if (c && c.name) name = names[k] = c.name.ru || c.name.en;
       }
-      out.push({ key: k, name: name || m[2].replace(/_/g, ' и '), v });
+      out.push({ key: k, name: name || m[2].replace(/_/g, ' ' + L('и') + ' '), v });
     }
     return out;
   }
 
   // ---------- achievements ----------
   const ACH = [
-    { id: 'ep1', icon: '📖', title: 'Первые страницы', desc: 'Прочитай первый эпизод', ok: () => s.eps >= 1 },
-    { id: 'ep10', icon: '📚', title: 'Книжный червь', desc: 'Прочитай 10 эпизодов', ok: () => s.eps >= 10 },
-    { id: 'ep50', icon: '🏛', title: 'Библиотекарь', desc: 'Прочитай 50 эпизодов', ok: () => s.eps >= 50 },
-    { id: 'fin1', icon: '🏁', title: 'До последней строчки', desc: 'Пройди историю до конца', ok: () => Object.keys(s.finished).length >= 1 },
-    { id: 'fin5', icon: '🏆', title: 'Марафонец', desc: 'Пройди 5 историй до конца', ok: () => Object.keys(s.finished).length >= 5 },
-    { id: 'st3', icon: '🧭', title: 'Исследователь', desc: 'Начни 3 разные истории', ok: () => Object.keys(s.stories).length >= 3 },
-    { id: 'st10', icon: '🗺', title: 'Путешественник', desc: 'Начни 10 разных историй', ok: () => Object.keys(s.stories).length >= 10 },
-    { id: 'ch100', icon: '🔀', title: 'Решала', desc: 'Сделай 100 выборов', ok: () => s.choices >= 100 },
-    { id: 'prem', icon: '💎', title: 'Особый путь', desc: 'Сделай премиум-выбор', ok: () => s.prem >= 1 },
-    { id: 'sh1', icon: '✦', title: 'Первый осколок', desc: 'Найди осколок в истории', ok: () => shardCount() >= 1 },
-    { id: 'sh12', icon: '🌟', title: 'Хранитель осколков', desc: `Собери ${SECRET_AT} осколков и открой тайную историю`, ok: () => shardCount() >= SECRET_AT },
-    { id: 'gal30', icon: '🖼', title: 'Коллекционер сцен', desc: 'Открой 30 сцен в галерее', ok: () => seenCount() >= 30 },
-    { id: 'look5', icon: '👗', title: 'Модная икона', desc: 'Собери 5 образов в гардеробе', ok: () => Object.keys(s.looks).length >= 5 },
-    { id: 'login7', icon: '🔥', title: 'Неделя с Series', desc: 'Заходи 7 дней подряд', ok: () => s.streak >= 7 },
+    { id: 'ep1', icon: '📖', title: L('Первые страницы'), desc: L('Прочитай первый эпизод'), ok: () => s.eps >= 1 },
+    { id: 'ep10', icon: '📚', title: L('Книжный червь'), desc: L('Прочитай 10 эпизодов'), ok: () => s.eps >= 10 },
+    { id: 'ep50', icon: '🏛', title: L('Библиотекарь'), desc: L('Прочитай 50 эпизодов'), ok: () => s.eps >= 50 },
+    { id: 'fin1', icon: '🏁', title: L('До последней строчки'), desc: L('Пройди историю до конца'), ok: () => Object.keys(s.finished).length >= 1 },
+    { id: 'fin5', icon: '🏆', title: L('Марафонец'), desc: L('Пройди 5 историй до конца'), ok: () => Object.keys(s.finished).length >= 5 },
+    { id: 'st3', icon: '🧭', title: L('Исследователь'), desc: L('Начни 3 разные истории'), ok: () => Object.keys(s.stories).length >= 3 },
+    { id: 'st10', icon: '🗺', title: L('Путешественник'), desc: L('Начни 10 разных историй'), ok: () => Object.keys(s.stories).length >= 10 },
+    { id: 'ch100', icon: '🔀', title: L('Решала'), desc: L('Сделай 100 выборов'), ok: () => s.choices >= 100 },
+    { id: 'prem', icon: '💎', title: L('Особый путь'), desc: L('Сделай премиум-выбор'), ok: () => s.prem >= 1 },
+    { id: 'sh1', icon: '✦', title: L('Первый осколок'), desc: L('Найди осколок в истории'), ok: () => shardCount() >= 1 },
+    { id: 'sh12', icon: '🌟', title: L('Хранитель осколков'), desc: L('Собери {0} осколков и открой тайную историю', SECRET_AT), ok: () => shardCount() >= SECRET_AT },
+    { id: 'gal30', icon: '🖼', title: L('Коллекционер сцен'), desc: L('Открой 30 сцен в галерее'), ok: () => seenCount() >= 30 },
+    { id: 'look5', icon: '👗', title: L('Модная икона'), desc: L('Собери 5 образов в гардеробе'), ok: () => Object.keys(s.looks).length >= 5 },
+    { id: 'login7', icon: '🔥', title: L('Неделя с Series'), desc: L('Заходи 7 дней подряд'), ok: () => s.streak >= 7 },
   ];
   let fresh = [];
   function check() { for (const a of ACH) if (!s.ach[a.id] && a.ok()) { s.ach[a.id] = Date.now(); fresh.push(a); } }
@@ -113,7 +113,7 @@ const Meta = (() => {
   const achievements = () => ACH.map(a => ({ ...a, got: !!s.ach[a.id] }));
 
   // ---------- level ----------
-  const LEVELS = ['Новичок', 'Читатель', 'Книголюб', 'Знаток сюжетов', 'Мастер выбора', 'Хранитель историй', 'Легенда Series'];
+  const LEVELS = ['Новичок', 'Читатель', 'Книголюб', 'Знаток сюжетов', 'Мастер выбора', 'Хранитель историй', 'Легенда Series'].map(s => L(s));
   function level() {
     const xp = s.eps * 10 + Object.keys(s.ach).length * 25 + shardCount() * 5 + Object.keys(s.finished).length * 30;
     let lv = 1, need = 50, acc = 0;
@@ -124,9 +124,9 @@ const Meta = (() => {
   // ---------- quiz ----------
   const GENRE = { Dragons: ['Fantasy', 'Adventure', 'Drama'], Hotline911: ['Drama', 'Thriller', 'Slice of Life'] };
   const QUIZ = [
-    { q: 'Что тебе хочется сегодня?', a: [['Любовь и страсть', ['Romance', 'Hot', 'Celebrity']], ['Магия и мистика', ['Fantasy', 'Paranormal']], ['Тайна или расследование', ['Mystery', 'Detective', 'Criminal', 'Thriller']], ['Приключения', ['Adventure', 'Action', 'Survival']]] },
-    { q: 'Какое настроение?', a: [['Лёгкое и смешное', ['Comedy', 'Slice of Life', 'Teen', 'Celebrity']], ['Драма и чувства', ['Drama', 'Family', 'Romance']], ['Мрачное, чтобы мурашки', ['Horror', 'Thriller', 'Paranormal']]] },
-    { q: 'Сколько времени на чтение?', a: [['Коротко, на один вечер', 'short'], ['Большая история надолго', 'long'], ['Без разницы', 'any']] },
+    { q: L('Что тебе хочется сегодня?'), a: [[L('Любовь и страсть'), ['Romance', 'Hot', 'Celebrity']], [L('Магия и мистика'), ['Fantasy', 'Paranormal']], [L('Тайна или расследование'), ['Mystery', 'Detective', 'Criminal', 'Thriller']], [L('Приключения'), ['Adventure', 'Action', 'Survival']]] },
+    { q: L('Какое настроение?'), a: [[L('Лёгкое и смешное'), ['Comedy', 'Slice of Life', 'Teen', 'Celebrity']], [L('Драма и чувства'), ['Drama', 'Family', 'Romance']], [L('Мрачное, чтобы мурашки'), ['Horror', 'Thriller', 'Paranormal']]] },
+    { q: L('Сколько времени на чтение?'), a: [[L('Коротко, на один вечер'), 'short'], [L('Большая история надолго'), 'long'], [L('Без разницы'), 'any']] },
   ];
   function recommend(items, answers) {
     const want = [...answers[0], ...answers[1]], len = answers[2];
