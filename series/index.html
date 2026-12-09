@@ -32,6 +32,11 @@
   .endb { position:absolute; left:0; right:0; bottom:0; padding:18px 6px 6px; height:48px; display:flex; align-items:flex-end; justify-content:center; font-size:10px; line-height:1.2; font-weight:700; text-align:center; color:#fff; background:linear-gradient(transparent,rgba(0,0,0,.85)); letter-spacing:0; overflow:hidden; border-radius:0 0 14px 14px; }
   .endb.cont { color:#ffcf3b; }
   .endl { display:inline-block; margin-top:8px; padding:4px 10px; border-radius:10px; font-size:12px; font-weight:700; background:rgba(255,255,255,.16); color:#fff; } .endl.cont { background:#ffcf3b; color:#000; } .endl.done { background:#2e8b57; }
+  .pl { height:20px; margin-top:6px; display:flex; align-items:center; gap:6px; } .pl .bar { flex:1; margin:0; } .pl small { font-size:10.5px; font-weight:700; opacity:.7; white-space:nowrap; }
+  .pl.rd { color:#5ee08a; font-size:12px; font-weight:800; }
+  .badge.rd { background:#2fbf6a; color:#fff; } .badge.nw { background:var(--accent); color:#fff; }
+  .tags .rdt { background:#2fbf6a; color:#fff; font-weight:800; } .tags .rdt.nw { background:var(--accent); }
+  .cv.isdone .im { filter:saturate(.75); }
   .badge { position:absolute; top:7px; left:7px; background:#ffcf3b; color:#000; font-weight:800; font-size:10px; border-radius:6px; padding:2px 6px; }
   .heart { position:absolute; top:6px; right:7px; color:#ff5c8a; font-size:18px; text-shadow:0 1px 4px rgba(0,0,0,.6); }
   .acts .fav { flex:0 0 52px; font-size:20px; padding:9px 0; } .acts .fav.on { color:#ff5c8a; }
@@ -123,15 +128,19 @@ const visibleItems = () => allItems.filter(i => !i.secret || Meta.secretOpen());
 
 function status(i) {    // reading state of a story
   const done = Prog.get(i.id), sv = Prog.save(i.id);
-  if (sv && sv.done) return { state: 'done', done: i.episodes, ep: i.episodes - 1 };
+  if (sv && sv.done && done >= i.episodes) return { state: 'done', done: i.episodes, ep: i.episodes - 1 };
+  if (sv && sv.done) return { state: 'reading', done, ep: Math.min(done, i.episodes - 1), fresh: true };   // finished earlier, new episodes came out
   if (sv && sv.started) return { state: 'reading', done, ep: sv.ep ?? done };
   if (done > 0) return { state: 'reading', done, ep: Math.min(done, i.episodes - 1) };
   return { state: 'new', done: 0, ep: 0 };
 }
 function cover(i, extra = '') {
-  const st = status(i), b = HIT.includes(i.id) ? L('ХИТ') : NEW.includes(i.id) ? 'NEW' : '';
-  return `<a class="cv" href="#story=${esc(i.id)}"><div class="im" style="background-image:url('${esc(i.cover)}')">${b ? `<span class="badge">${b}</span>` : ''}${Social.isFav(i.id) ? '<span class="heart">♥</span>' : ''}${endBadge(i)}</div>
-    <p>${esc(T(i))}</p>${st.state !== 'new' && extra === 'bar' ? `<div class="bar"><i style="width:${Math.round(st.done / i.episodes * 100)}%"></i></div>` : ''}</a>`;
+  const st = status(i), b = st.state === 'done' ? `<span class="badge rd">✓ ${L('Прочитана')}</span>` : st.fresh ? `<span class="badge nw">${L('Новые эпизоды')}</span>`
+    : HIT.includes(i.id) ? `<span class="badge">${L('ХИТ')}</span>` : NEW.includes(i.id) ? '<span class="badge">NEW</span>' : '';
+  const line = extra !== 'bar' ? '' : st.state === 'done' ? `<div class="pl rd">✓ ${L('Прочитана')}</div>`
+    : `<div class="pl"><div class="bar"><i style="width:${Math.round(st.done / i.episodes * 100)}%"></i></div><small>${L('{0} из {1}', st.done, i.episodes)}</small></div>`;
+  return `<a class="cv${st.state === 'done' ? ' isdone' : ''}" href="#story=${esc(i.id)}"><div class="im" style="background-image:url('${esc(i.cover)}')">${b}${Social.isFav(i.id) ? '<span class="heart">♥</span>' : ''}${endBadge(i)}</div>
+    <p>${esc(T(i))}</p>${line}</a>`;
 }
 function topBar(title) { return `<div class="top">${title}<div id="hud"></div></div>`; }
 
@@ -239,7 +248,7 @@ function story(id) {
   const label = st.state === 'new' ? L('Читать') + cost : st.state === 'done' ? L('Пройти заново') : (resuming ? L('Продолжить эп. {0}', st.ep + 1) : L('Читать эп. {0}', st.ep + 1) + cost);
   const eps = (i.eps || Array.from({ length: i.episodes }, (_, k) => L('Эпизод {0}', k + 1))).map(e => typeof e === 'string' ? e : I18N.pick(e));
   app.innerHTML = `<div class="sp-hero" style="background-image:url('${esc(i.cover)}')"><button class="back" onclick="history.length > 1 ? history.back() : (location.hash = '')">‹ ${L('Назад')}</button><div class="hudw" id="hud"></div>
-    <div class="t"><h1>${esc(T(i))}</h1><div class="tags">${i.tags.map(t => `<span>${esc(tag(t))}</span>`).join('')}<span>${epCount(i.episodes)}</span></div>${endBadge(i, 'endl')}</div></div>
+    <div class="t"><h1>${esc(T(i))}</h1><div class="tags">${i.tags.map(t => `<span>${esc(tag(t))}</span>`).join('')}<span>${epCount(i.episodes)}</span>${st.state === 'done' ? `<span class="rdt">✓ ${L('Прочитана')}</span>` : st.fresh ? `<span class="rdt nw">${L('Новые эпизоды')}</span>` : ''}</div>${endBadge(i, 'endl')}</div></div>
     ${i.desc && I18N.pick(i.desc) ? `<p class="desc">${esc(I18N.pick(i.desc))}</p>` : ''}
     <div class="acts"><button class="btn" id="read">${label}</button><button class="btn sec fav ${Social.isFav(i.id) ? 'on' : ''}" id="fav" aria-label="${L('В избранное')}">${Social.isFav(i.id) ? '♥' : '♡'}</button></div>
     ${eps.map((t, k) => { const done = k < st.done, cur = k === st.ep && st.state !== 'done', lock = k > st.ep;

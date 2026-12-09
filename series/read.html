@@ -461,8 +461,8 @@ fetch(BASE + 'story.json').then(r => r.json()).then(async j => {
   const want = qep !== null ? Math.min(+qep, S.episodes.length - 1) : null;
   if (sv && !sv.done && sv.started && (want === null || want === sv.ep)) {      // resume inside an episode, free
     V = sv.V; curScene = null; play(sv.cur);
-  } else if (want === 0 || !sv || sv.done) startEpisode(want ?? 0);
-  else startEpisode(want ?? sv.ep ?? Prog.get(STORY), sv.V);
+  } else if (want === 0 || !sv || (sv.done && (want ?? Prog.get(STORY)) >= S.episodes.length)) startEpisode(want ?? 0);
+  else startEpisode(Math.min(want ?? sv.ep ?? Prog.get(STORY), S.episodes.length - 1), sv.V);   // also continues a finished story when new episodes came out
 });
 </script>
 </body>
