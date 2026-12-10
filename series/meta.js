@@ -85,7 +85,11 @@ const Meta = (() => {
           JSON.stringify(c.skin || c.sprites || {}).toLowerCase().includes('img/' + key + '_'));
         if (c && c.name) name = names[k] = c.name.ru || c.name.en;
       }
-      out.push({ key: k, name: name || m[2].replace(/_/g, ' ' + L('и') + ' '), v });
+      const ru = name && /[А-Яа-яЁё]/.test(name) ? name : null;
+      const lg = (window.I18N && I18N.lang) || 'ru';
+      if (lg !== 'ru' && name && /[А-Яа-яЁё]/.test(name)) name = m[2].replace(/_/g, ' ').replace(/([a-z])([A-Z])/g, '$1 $2');
+      if (lg !== 'ru' && !name) name = m[2].replace(/_/g, ' & ');
+      out.push({ key: k, ru, name: name || m[2].replace(/_/g, ' ' + L('и') + ' '), v });
     }
     return out;
   }

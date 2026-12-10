@@ -123,7 +123,7 @@ function run(code) {
   if (!code) return;
   const relBefore = /Rel|Trust/.test(code) ? Meta.rels(STORY, V, S) : null;
   try { const f = api(); new Function('V', ...Object.keys(f), code)(V, ...Object.values(f)); } catch (e) { console.warn('script', code, e); }
-  if (relBefore) for (const r of Meta.rels(STORY, V, S)) { const b = relBefore.find(x => x.key === r.key); const d = r.v - (b ? b.v : 0); if (d) chip(`${d > 0 ? '♥' : '💔'} ${r.name} ${d > 0 ? '+' : ''}${d}`); }
+  if (relBefore) for (const r of Meta.rels(STORY, V, S)) { const b = relBefore.find(x => x.key === r.key); const d = r.v - (b ? b.v : 0); if (d) chip(`${d > 0 ? '♥' : '💔'} ${(r.ru ? latinName(r.ru) : r.name)} ${d > 0 ? '+' : ''}${d}`); }
 }
 // ---- meta-game hooks: gallery, shards, chips ----
 function chip(text, cls) { const el = document.createElement('div'); el.textContent = text; if (cls) el.className = cls; $('chips').appendChild(el); setTimeout(() => el.remove(), 2200); }
@@ -417,7 +417,7 @@ async function finishEpisode() {
   const fresh = Meta.takeFresh(), shN = S.meta ? S.meta.shards.length : 0;
   const achHtml = fresh.length ? `<div class="ach">${fresh.map(a => `<div>${a.icon} <b>${a.title}</b> · ${a.desc}</div>`).join('')}</div>` : '';
   const relList = Meta.rels(STORY, V, S).filter(r => r.v > 0).sort((a, b) => b.v - a.v).slice(0, 3);
-  const relHtml = relList.length ? `<div class="rels">${relList.map(r => `<div>♥ ${r.name}<i style="width:${Math.min(100, r.v * 12)}px"></i> ${r.v}</div>`).join('')}</div>` : '';
+  const relHtml = relList.length ? `<div class="rels">${relList.map(r => `<div>♥ ${(r.ru ? latinName(r.ru) : r.name)}<i style="width:${Math.min(100, r.v * 12)}px"></i> ${r.v}</div>`).join('')}</div>` : '';
   localStorage.setItem(SAVE_KEY, JSON.stringify(next >= 0 ? { cur: S.episodes[next].start, V, scene: null, ep: next, started: false } : { done: true, V }));
   if (!Econ.vip()) await UI.showAd(false);   // interstitial between episodes
   const rate = `<div class="rate"><span>${L('Как тебе эпизод?')}</span><button id="lkUp" class="${Social.like(STORY, i) === 1 ? 'on' : ''}">👍</button><button id="lkDn" class="${Social.like(STORY, i) === -1 ? 'on' : ''}">👎</button><button id="lkFav" class="${Social.isFav(STORY) ? 'on' : ''}">${Social.isFav(STORY) ? '♥' : '♡'}</button></div>`;
