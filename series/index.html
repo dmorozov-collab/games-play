@@ -164,7 +164,7 @@ function topBar(title) { return `<div class="top">${title}<div id="hud"></div></
 let BANNERS = [];
 function activeBanners() { const d = new Date().toISOString().slice(0, 10); return BANNERS.filter(b => (!b.from || b.from <= d) && (!b.to || d <= b.to)); }
 function bt(t) { return !t ? '' : typeof t === 'string' ? t : (t[I18N.lang] ?? t.en ?? t.ru ?? ''); }
-function banner(b) { return `<a class="bnr ${esc(b.theme || '')}" href="${esc(b.href || '#')}" style="background-image:url('${esc(b.bg || '')}')"><div class="bt"><b>${esc(bt(b.title))}</b><span>${esc(bt(b.sub))}</span></div>${b.cta ? `<span class="bc">${esc(bt(b.cta))}</span>` : ''}${(b.figs || []).length ? `<div class="bf">${b.figs.map(f => `<img src="${esc(f)}" alt="">`).join('')}</div>` : ''}</a>`; }
+function banner(b) { return `<a class="bnr ${esc(b.theme || '')}" href="${esc(b.href || '#')}" style="background-image:url('${b.bg ? CONTENT_BASE + esc(b.bg) : ''}')"><div class="bt"><b>${esc(bt(b.title))}</b><span>${esc(bt(b.sub))}</span></div>${b.cta ? `<span class="bc">${esc(bt(b.cta))}</span>` : ''}${(b.figs || []).length ? `<div class="bf">${b.figs.map(f => `<img src="${CONTENT_BASE + esc(f)}" alt="">`).join('')}</div>` : ''}</a>`; }
 function withBanners(cells) { const bs = activeBanners().filter(b => !b.top), out = []; cells.forEach((c, k) => { out.push(c); const n = (k + 1) / 6; if (Number.isInteger(n) && bs[n - 1] && k < cells.length - 1) out.push(banner(bs[n - 1])); }); return out.join(''); }
 function home() {
   const reading = items.filter(i => status(i).state === 'reading');
@@ -298,13 +298,19 @@ const PRODUCTS = [
   { id: 'ny_2027', title: L('Новогодний набор'), price: '499 ₽', crystals: 300, tickets: 10, vipDays: 7, once: true, from: NY.from, to: NY.to, sub: L('VIP на 7 дней, 💎 300 и 🎫 10') },
   { id: 'tk_5', title: '🎫 ' + P(5, 'билет|билета|билетов'), price: '199 ₽', tickets: 5, sub: L('сразу читать дальше') },
 ];
+const LEGAL = { ru: ['Политика конфиденциальности', 'Условия использования'], en: ['Privacy Policy', 'Terms of Use'], es: ['Política de privacidad', 'Términos de uso'], pt: ['Política de Privacidade', 'Termos de Uso'], fr: ['Politique de confidentialité', "Conditions d'utilisation"], de: ['Datenschutzerklärung', 'Nutzungsbedingungen'] };
+const legal = () => ['privacy', 'terms'].map((p, k) => `<a style="color:inherit" href="${CONTENT_BASE}${p}.html?lang=${I18N.lang}">${(LEGAL[I18N.lang] || LEGAL.en)[k]}</a>`).join(' · ');
+let PRICES = null;
+const priceOf = p => Native.has() ? (PRICES && PRICES[p.id]) || L('Купить') : p.price;
+async function loadPrices() { if (!Native.has() || PRICES) return; const r = await Native.call('prices'); if (r && Object.keys(r).length) { PRICES = r; if (location.hash === '#shop') shop(); } }
 function shop() {
+  loadPrices();
   const vip = Econ.vip();
   app.innerHTML = topBar(`<div class="logo">${L('Магазин')}</div>`) + `
-    ${nyOn() ? `<div class="nyc"><span class="badge">${L('выгода 70%')}</span><b>🎄 ${L('Новогодний набор')}</b><div>${L('VIP на 7 дней, 💎 300 и 🎫 10')}</div><small>${L('Один раз, до 14 января')}</small>${nyBought() ? `<button class="btn" disabled>✓ ${L('Набор получен')}</button>` : `<button class="btn" data-p="ny_2027"><s>1 749 ₽</s> 499 ₽</button>`}</div>` : ''}
+    ${nyOn() ? `<div class="nyc"><span class="badge">${L('выгода 70%')}</span><b>🎄 ${L('Новогодний набор')}</b><div>${L('VIP на 7 дней, 💎 300 и 🎫 10')}</div><small>${L('Один раз, до 14 января')}</small>${nyBought() ? `<button class="btn" disabled>✓ ${L('Набор получен')}</button>` : `<button class="btn" data-p="ny_2027">${Native.has() ? priceOf({ id: 'ny_2027' }) : '<s>1 749 ₽</s> 499 ₽'}</button>`}</div>` : ''}
     <div class="vipc"><b>VIP Series</b>${vip ? ' — ' + L('активен') : ''}<ul><li>${L('Безлимитные билеты')}</li><li>${L('Без рекламы')}</li><li>${L('Все первые эпизоды и новинки сразу')}</li></ul>
-      <button class="btn" data-p="vip_week">${vip ? L('Продлить на неделю') + ' · 599 ₽' : L('3 дня бесплатно, далее {0}/нед', '599 ₽')}</button></div>
-    ${PRODUCTS.filter(p => !p.vipDays && !p.once).map(p => `<div class="pk"><div><b>${p.title}</b> ${p.badge ? `<span class="badge" style="position:static">${p.badge}</span>` : ''}<small>${p.sub}</small></div><button class="btn" data-p="${p.id}">${p.price}</button></div>`).join('')}
+      <button class="btn" data-p="vip_week">${Native.has() && (vip || !PRICES || !PRICES.vip_trial) ? L('VIP на неделю') + ' · ' + priceOf({ id: 'vip_week' }) : Native.has() ? L('3 дня бесплатно, далее {0}/нед', PRICES.vip_week) : vip ? L('Продлить на неделю') + ' · 599 ₽' : L('3 дня бесплатно, далее {0}/нед', '599 ₽')}</button><div style="margin-top:10px;font-size:11px;line-height:1.35;opacity:.8">${L('Подписка продлевается автоматически. Отменить её можно в настройках магазина не позже чем за 24 часа до продления.')}<br>${legal()}</div></div>
+    ${PRODUCTS.filter(p => !p.vipDays && !p.once).map(p => `<div class="pk"><div><b>${p.title}</b> ${p.badge ? `<span class="badge" style="position:static">${p.badge}</span>` : ''}<small>${p.sub}</small></div><button class="btn" data-p="${p.id}">${priceOf(p)}</button></div>`).join('')}
     <div class="pk"><div><b>${L('Бесплатно')}: +${Econ.AD_CRYSTALS} 💎</b><small>${L('за рекламу · осталось {0} сегодня', Econ.adsLeft())}</small></div><button class="btn ad" id="adc">▶ ${L('Смотреть')}</button></div>
     ${Native.has() ? '' : `<div class="note">${L('Тестовая версия: покупки и реклама — заглушки, деньги не списываются. В приложении здесь будут App Store / Google Play и рекламная сеть.')}</div>`}`;
   // re-rendering replaces #hud, so attach the balance pills again
@@ -317,11 +323,13 @@ function more() {
   app.innerHTML = topBar(`<div class="logo">${L('Ещё')}</div>`) + `
     <div class="row"><span>${L('Язык')}</span><select id="lang" style="font:inherit;padding:6px 10px;border-radius:10px;background:#2a2340;color:#fff;border:1px solid #4a3f6b">${I18N.LANGS.map(l => `<option value="${l}"${l === lang ? ' selected' : ''}>${I18N.NAMES[l]}</option>`).join('')}</select></div>
     <div class="row"><span>${L('Восстановить покупки')}</span><button id="rest">${L('Восстановить')}</button></div>
-    <div class="row"><span>${L('Сбросить прогресс (тест)')}</span><button id="reset">${L('Сбросить')}</button></div>
-    <div class="note">Series Original · ${plural(items.length, 'история', 'истории', 'историй')}. ${L('Прогресс хранится на этом устройстве.')}</div>`;
+    ${Native.has() ? '' : `<div class="row"><span>${L('Сбросить прогресс (тест)')}</span><button id="reset">${L('Сбросить')}</button></div>`}
+    <div class="note">Series Original · ${plural(items.length, 'история', 'истории', 'историй')}. ${L('Прогресс хранится на этом устройстве.')}</div><div class="note" style="opacity:.8">${legal()}</div>`;
   document.getElementById('lang').onchange = e => I18N.set(e.target.value);
-  document.getElementById('rest').onclick = () => UI.modal(L('Покупки'), L('В тестовой версии восстанавливать нечего.'), [[L('Ок'), 'sec']]);
-  document.getElementById('reset').onclick = async () => { if (await UI.modal(L('Сбросить всё?'), L('Прогресс историй, билеты и кристаллы вернутся к началу.'), [[L('Сбросить'), '', true], [L('Отмена'), 'sec', false]])) { Object.keys(localStorage).filter(k => k.startsWith('series:')).forEach(k => localStorage.removeItem(k)); location.hash = ''; location.reload(); } };
+  document.getElementById('rest').onclick = async () => {
+    if (Native.has()) { const r = await Native.call('restore'); if (r === 'unavailable') return UI.modal(L('Покупки недоступны'), L('Магазин Google Play / App Store сейчас недоступен. Проверь интернет и аккаунт магазина и попробуй ещё раз.'), [[L('Ок'), 'sec']]); if (+r > Date.now()) { location.href = 'index.html?vip=' + r; return; } return UI.modal(L('Покупки'), SM(NOREST), [[L('Ок'), 'sec']]); }
+    return UI.modal(L('Покупки'), L('В тестовой версии восстанавливать нечего.'), [[L('Ок'), 'sec']]); };
+  if (document.getElementById('reset')) document.getElementById('reset').onclick = async () => { if (await UI.modal(L('Сбросить всё?'), L('Прогресс историй, билеты и кристаллы вернутся к началу.'), [[L('Сбросить'), '', true], [L('Отмена'), 'sec', false]])) { Object.keys(localStorage).filter(k => k.startsWith('series:')).forEach(k => localStorage.removeItem(k)); location.hash = ''; location.reload(); } };
 }
 
 function route() {

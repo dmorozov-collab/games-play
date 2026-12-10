@@ -29,6 +29,9 @@ const Native = (() => {
   };
 })();
 
+const SM = t => t[I18N.lang] || t.en;
+const NOAD = { ru: ['Реклама не загрузилась', 'Попробуй ещё раз чуть позже.'], en: ['No ad available', 'Please try again a little later.'], es: ['No hay anuncios disponibles', 'Inténtalo de nuevo más tarde.'], pt: ['Nenhum anúncio disponível', 'Tente novamente mais tarde.'], fr: ['Aucune publicité disponible', 'Réessaie un peu plus tard.'], de: ['Keine Werbung verfügbar', 'Versuche es später noch einmal.'] };
+const NOREST = { ru: 'Активных подписок не найдено.', en: 'No active subscription found.', es: 'No se encontró ninguna suscripción activa.', pt: 'Nenhuma assinatura ativa encontrada.', fr: 'Aucun abonnement actif trouvé.', de: 'Kein aktives Abo gefunden.' };
 const Econ = (() => {
   const KEY = 'series:econ', MAX_T = 3, REGEN_MS = 2 * 3600e3, AD_CRYSTALS = 3, ADS_PER_DAY = 5, EP_REWARD = 2,
     DAILY_GIFT = 5, PREMIUM_PRICE = 20, SKIP_PRICE = 10, START = { t: MAX_T, c: 30 };
@@ -137,8 +140,9 @@ const UI = (() => {
       const iv = setInterval(() => { n--; a.querySelector('#adn').textContent = n; if (n <= 0) { clearInterval(iv); a.remove(); res(true); } }, 1000);
     });
   }
-  async function rewardTicket() { await showAd(true); Econ.addTickets(1); }
-  async function rewardCrystals() { if (Econ.adsLeft() <= 0) { await modal(L('На сегодня всё'), L('Бесплатные кристаллы за рекламу снова будут завтра.'), [[L('Ок'), 'sec']]); return false; } await showAd(true); Econ.useAd(); Econ.add(Econ.AD_CRYSTALS); return true; }
+  async function watched() { if (await showAd(true)) return true; await modal(...SM(NOAD), [[L('Ок'), 'sec']]); return false; }
+  async function rewardTicket() { if (!await watched()) return false; Econ.addTickets(1); return true; }
+  async function rewardCrystals() { if (Econ.adsLeft() <= 0) { await modal(L('На сегодня всё'), L('Бесплатные кристаллы за рекламу снова будут завтра.'), [[L('Ок'), 'sec']]); return false; } if (!await watched()) return false; Econ.useAd(); Econ.add(Econ.AD_CRYSTALS); return true; }
   // Placeholder for App Store / Google Play purchase.
   async function buy(product) {
     if (Native.has()) {
@@ -160,7 +164,7 @@ const UI = (() => {
       [['▶ ' + L('Реклама: открыть сейчас'), 'ad', 'ad'], [`💎 ${Econ.SKIP_PRICE}: ${L('открыть сейчас')}`, '', 'cr'], [L('VIP: читать без ограничений'), 'vip', 'vip'], [L('Подождать'), 'sec', null]]);
     const te = document.querySelector('.mdl .tk-timer'); if (te) liveTimer(te);
     const r = await p;
-    if (r === 'ad') { await rewardTicket(); return true; }
+    if (r === 'ad') return rewardTicket();
     if (r === 'cr') return skipWithCrystals();
     if (r === 'vip') location.href = 'index.html#shop';
     return false;
