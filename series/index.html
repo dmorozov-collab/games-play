@@ -334,7 +334,7 @@ function more() {
     <div class="note">Series Original · ${plural(items.length, 'история', 'истории', 'историй')}. ${L('Прогресс хранится на этом устройстве.')}</div><div class="note" style="opacity:.8">${legal()}</div>`;
   document.getElementById('lang').onchange = e => I18N.set(e.target.value);
   document.getElementById('rest').onclick = async () => {
-    if (Native.has()) { const r = await Native.call('restore'); if (r === 'unavailable') return UI.modal(L('Покупки недоступны'), L('Магазин Google Play / App Store сейчас недоступен. Проверь интернет и аккаунт магазина и попробуй ещё раз.'), [[L('Ок'), 'sec']]); if (+r > Date.now()) { location.href = 'index.html?vip=' + r; return; } return UI.modal(L('Покупки'), SM(NOREST), [[L('Ок'), 'sec']]); }
+    if (Native.has()) { const r = await Native.call('restore'); if (r === 'unavailable') return UI.modal(L('Покупки недоступны'), L('Магазин приложений сейчас недоступен. Проверь интернет и аккаунт магазина и попробуй ещё раз.'), [[L('Ок'), 'sec']]); if (+r > Date.now()) { location.href = 'index.html?vip=' + r; return; } return UI.modal(L('Покупки'), SM(NOREST), [[L('Ок'), 'sec']]); }
     return UI.modal(L('Покупки'), L('В тестовой версии восстанавливать нечего.'), [[L('Ок'), 'sec']]); };
   if (document.getElementById('reset')) document.getElementById('reset').onclick = async () => { if (await UI.modal(L('Сбросить всё?'), L('Прогресс историй, билеты и кристаллы вернутся к началу.'), [[L('Сбросить'), '', true], [L('Отмена'), 'sec', false]])) { Object.keys(localStorage).filter(k => k.startsWith('series:')).forEach(k => localStorage.removeItem(k)); location.hash = ''; location.reload(); } };
 }

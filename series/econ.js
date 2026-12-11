@@ -42,6 +42,13 @@ const Econ = (() => {
   const subs = [];
   // Launch parameters from the native shell: returning=1 (old Series player found on the device), vip=<expiry ms>
   const qp = new URLSearchParams(location.search);
+  // ads=0: build without an ad network (RuStore): hide every "watch an ad" button. The shell passes it on the
+  // first page load; later pages keep it from localStorage.
+  if (qp.has('returning')) localStorage.setItem('series:noads', qp.get('ads') === '0' ? '1' : '');
+  if (localStorage.getItem('series:noads') === '1') {
+    const st = document.createElement('style'); st.textContent = '.ad,.pk:has(#adc){display:none!important}';
+    (document.head || document.documentElement).appendChild(st);
+  }
   if (qp.get('vip')) s.vip = Math.max(s.vip, +qp.get('vip') || 0);
   if (qp.get('returning') === '1' && !s.comp) { s.comp = 1; s.vip = Math.max(Date.now(), s.vip) + 30 * 864e5; s.c += 500; s.compNew = 1; }
   localStorage.setItem(KEY, JSON.stringify(s));
@@ -147,7 +154,7 @@ const UI = (() => {
   async function buy(product) {
     if (Native.has()) {
       const r = await Native.call('buy', { product: product.id });
-      if (r === 'unavailable') { await modal(L('Покупки недоступны'), L('Магазин Google Play / App Store сейчас недоступен. Проверь интернет и аккаунт магазина и попробуй ещё раз.'), [[L('Ок'), 'sec']]); return false; }
+      if (r === 'unavailable') { await modal(L('Покупки недоступны'), L('Магазин приложений сейчас недоступен. Проверь интернет и аккаунт магазина и попробуй ещё раз.'), [[L('Ок'), 'sec']]); return false; }
       if (r !== true && r !== 'true') return false;
     } else {
     const ok = await modal(L('Тестовая покупка'), L('{0} за {1}. Это заглушка: деньги не списываются.', product.title, product.price), [[L('Купить'), '', true], [L('Отмена'), 'sec', false]]);
