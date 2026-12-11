@@ -60,6 +60,7 @@
   #menu .ach { display:flex; flex-direction:column; gap:6px; width:84%; } #menu .ach div { background:rgba(255,207,59,.14); border-radius:12px; padding:8px 12px; text-align:left; font-size:14px; }
   #menu .rels { width:84%; display:flex; flex-direction:column; gap:5px; font-size:13px; text-align:left; } #menu .rels i { display:inline-block; height:6px; border-radius:3px; background:#ff5c8a; vertical-align:middle; margin-left:6px; }
   .hide { display:none !important; }
+  #choices .tip { background:rgba(20,12,40,.92); color:#fff; border:1px solid #ffcf3b; border-radius:14px; padding:10px 12px; font-size:13px; line-height:1.35; margin-bottom:8px; }
 </style>
 </head>
 <body>
@@ -317,6 +318,12 @@ function tap() { return new Promise(r => { waiting = r; }); }
 function choose(opts) {
   return new Promise(r => {
     const box = $('choices'); box.innerHTML = '';
+    if (opts.some(([, o]) => o.premium) && !localStorage.getItem('series:tip:prem')) {
+      localStorage.setItem('series:tip:prem', '1');
+      const t = document.createElement('div'); t.className = 'tip';
+      t.innerHTML = '💎 ' + L('Золотой вариант — особый выбор за кристаллы: он открывает редкие сцены. У тебя {0} 💎.', Econ.crystals());
+      box.appendChild(t);
+    }
     for (const [oid, o] of opts) {
       const b = document.createElement('button'), pkey = STORY + ':' + oid, owned = o.premium && Econ.premiumOwned(pkey);
       b.innerHTML = html(optLabel(o, opts.findIndex(x => x[0] === oid))) + (o.premium ? `<span class="gem">${owned ? '✓' : '💎 ' + Econ.PREMIUM_PRICE}</span>` : '');

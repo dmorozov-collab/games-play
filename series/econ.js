@@ -160,7 +160,9 @@ const UI = (() => {
   }
   async function noTickets() {
     const ms = Econ.nextTicketMs();
-    const p = modal(L('Эпизод откроется через'), `<b class="tk-timer" style="font-size:30px;color:#ffcf3b;opacity:1">${clock(ms)}</b><br>${L('или открой прямо сейчас:')}`,
+    const first = !localStorage.getItem('series:tip:tk'); localStorage.setItem('series:tip:tk', '1');
+    const intro = first ? `<div style="margin-bottom:10px;opacity:.85">${L('Каждый новый эпизод открывается за 🎫 билет. Билеты восстанавливаются сами, а ещё их дают за рекламу и за ежедневную награду.')}</div>` : '';
+    const p = modal(L('Эпизод откроется через'), `${intro}<b class="tk-timer" style="font-size:30px;color:#ffcf3b;opacity:1">${clock(ms)}</b><br>${L('или открой прямо сейчас:')}`,
       [['▶ ' + L('Реклама: открыть сейчас'), 'ad', 'ad'], [`💎 ${Econ.SKIP_PRICE}: ${L('открыть сейчас')}`, '', 'cr'], [L('VIP: читать без ограничений'), 'vip', 'vip'], [L('Подождать'), 'sec', null]]);
     const te = document.querySelector('.mdl .tk-timer'); if (te) liveTimer(te);
     const r = await p;

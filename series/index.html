@@ -106,6 +106,13 @@
   .viewer { position:fixed; inset:0; z-index:150; background:#000 center/contain no-repeat; }
   .relb { display:flex; align-items:center; gap:8px; font-size:13px; padding:4px 0; } .relb i { flex:1; height:6px; border-radius:3px; background:rgba(255,255,255,.12); position:relative; overflow:hidden; } .relb i u { position:absolute; inset:0 auto 0 0; background:#ff5c8a; }
   .secret { margin:14px 14px 0; padding:14px; border-radius:16px; background:linear-gradient(135deg,#1f3a5f,#5b2a7a); }
+  .onb { padding:22px 16px 30px; text-align:center; }
+  .onb h1 { font-size:26px; margin:18px 0 6px; } .onb p { opacity:.75; margin:0 0 18px; font-size:15px; }
+  .onb .g { display:block; position:relative; height:150px; margin:0 0 14px; border-radius:20px; overflow:hidden; background-size:cover; background-position:center 25%; color:#fff; text-decoration:none; text-align:left; box-shadow:0 6px 18px rgba(0,0,0,.35); }
+  .onb .g::after { content:''; position:absolute; inset:0; background:linear-gradient(90deg,rgba(15,8,30,.88),rgba(15,8,30,.2)); }
+  .onb .g div { position:absolute; left:18px; top:50%; transform:translateY(-50%); z-index:1; max-width:65%; }
+  .onb .g b { font-size:22px; display:block; } .onb .g span { font-size:13px; opacity:.85; }
+  .onb .skip { color:#fff; opacity:.6; font-size:14px; background:none; border:0; margin-top:6px; font-family:inherit; }
 </style>
 </head>
 <body>
@@ -332,12 +339,27 @@ function more() {
   if (document.getElementById('reset')) document.getElementById('reset').onclick = async () => { if (await UI.modal(L('Сбросить всё?'), L('Прогресс историй, билеты и кристаллы вернутся к началу.'), [[L('Сбросить'), '', true], [L('Отмена'), 'sec', false]])) { Object.keys(localStorage).filter(k => k.startsWith('series:')).forEach(k => localStorage.removeItem(k)); location.hash = ''; location.reload(); } };
 }
 
+// First launch: pick a genre, then go straight into episode 1 of a matching story (catalog opens after it).
+const ONB = () => [[L('Романтика'), L('Любовь, интриги и тайны семьи'), 'BrideForAMonth'], [L('Мистика'), L('Магия, загадки и опасные секреты'), 'RavenAcademy'], [L('Драма'), L('Дворцовые интриги и борьба за жизнь'), 'Palace']];
+function needOnboarding() {
+  if (localStorage.getItem('series:onb')) return false;
+  return !items.some(i => localStorage.getItem('series:' + i.id));
+}
+function onboarding() {
+  app.innerHTML = `<div class="onb"><div class="logo" style="justify-content:center">Series<span style="color:#ff4f8b">.</span></div><h1>${L('Что тебе ближе?')}</h1><p>${L('Выбери настроение, и мы сразу начнём историю')}</p>
+    ${ONB().map(([g, d, id], k) => { const i = allItems.find(x => x.id === id); return i ? `<a class="g" href="read.html#${encodeURIComponent(id)}" data-k="${k}" style="background-image:url('${CONTENT_BASE + (i.cover || 'covers/' + id + '.webp')}')"><div><b>${g}</b><span>${d}</span></div></a>` : ''; }).join('')}
+    <button class="skip" id="onbSkip">${L('Посмотреть все истории')}</button></div>`;
+  app.querySelectorAll('.g').forEach(a => a.onclick = () => localStorage.setItem('series:onb', ONB()[+a.dataset.k][2]));
+  document.getElementById('nav').style.display = 'none'; clearInterval(heroTimer);
+  document.getElementById('onbSkip').onclick = () => { localStorage.setItem('series:onb', 'skip'); route(); };
+}
+
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   let v = 'home';
   if (h.startsWith('story=')) { v = 'story'; story(h.slice(6)); }
   else if (h === 'shop') { v = 'shop'; shop(); } else if (h === 'my') { v = 'my'; my(); } else if (h === 'more') { v = 'more'; more(); }
-  else if (h === 'me') { v = 'me'; profile(); } else if (h === 'quiz') { v = 'quiz'; quizAns = []; quiz(); } else home();
+  else if (h === 'me') { v = 'me'; profile(); } else if (h === 'quiz') { v = 'quiz'; quizAns = []; quiz(); } else if (needOnboarding()) { onboarding(); return; } else home();
   if (v !== 'home') clearInterval(heroTimer);
   document.querySelectorAll('nav a').forEach(a => a.classList.toggle('on', a.dataset.v === v));
   document.getElementById('nav').style.display = v === 'story' ? 'none' : '';
