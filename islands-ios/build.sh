@@ -14,10 +14,10 @@ ICON_URL="${ICON_URL:-https://d8j0ntlcm91z4.cloudfront.net/user_3MltbGSERLLEunCB
 rm -rf web && mkdir web
 rsync -a --exclude tools --exclude '*.md' ../islands/ web/
 mkdir -p web/art
-curl -sfL -o web/art/map.webp "$REMOTE/f14aac6e-805a-41a0-9c62-6435c807459d.webp"
-curl -sfL -o web/art/sky.webp "$REMOTE/be4b4a4b-7a6c-4dff-86bd-86250aae8bd0.webp"
-curl -sfL -o web/art/owl.webp "$REMOTE/4a721e32-b2f8-4725-a444-e8e7b91cb2d2.webp"
-curl -sfL -o web/art/map2.webp "$REMOTE/1745fb08-df09-4db6-90aa-276aec3c966e.webp"
+# every art file the game references: lines like `name: REMOTE + 'file.webp',` in app.js
+grep -oE "^ +[a-z0-9_]+: REMOTE \+ '[^']+'" ../islands/app.js | sed -E "s/^ +([a-z0-9_]+): REMOTE \+ '([^']+)'/\1 \2/" | while read -r name file; do
+  curl -sfL -o "web/art/$name.webp" "$REMOTE/$file"
+done
 # extra art listed in web/art-manifest.txt (name url per line), if any
 if [ -f ../islands/art-manifest.txt ]; then
   while read -r name url; do [ -n "$name" ] && curl -sfL -o "web/art/$name" "$url"; done < ../islands/art-manifest.txt

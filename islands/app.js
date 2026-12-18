@@ -10,6 +10,10 @@
     map2: REMOTE + '1745fb08-df09-4db6-90aa-276aec3c966e.webp',
     sky: REMOTE + 'be4b4a4b-7a6c-4dff-86bd-86250aae8bd0.webp',
     owl: REMOTE + '4a721e32-b2f8-4725-a444-e8e7b91cb2d2.webp',
+    arch_geo: REMOTE + 'cb5d1ebc-f003-4495-8339-c2fbca429d83.webp',
+    arch_nature: REMOTE + 'f4920fe2-fadf-4f03-84b1-f00c50bd8190.webp',
+    arch_space: REMOTE + '65210790-4cf8-4a6e-83fc-b399de360971.webp',
+    arch_humboldt: REMOTE + '6e58f991-3425-4e02-93e3-7bb45f2d9e85.webp',
   };
   const ART = {};
   const LOCAL_ART = !!window.ISLANDS_NATIVE; // iOS shell bundles art/*.webp next to index.html
@@ -705,7 +709,7 @@
     { id: 'hist', name: 'История', decks: [], who: 'Геродот', e: '🏛️' },
     { id: 'art', name: 'Искусство', decks: [], who: 'Леонардо', e: '🎨' },
   ];
-  const ARCH_ART = {}; // sphere id -> image url (filled when the costumes are drawn)
+  const ARCH_ART = {}; // archetype id -> image url, filled from ART at boot
   function sphereScore(sp) {
     // learned cards count 1, each SRS box adds 0.5 (so mastered cards weigh 3x)
     return Object.keys(state.srs).filter((k) => sp.decks.includes(k.split(':')[0]) && validKey(k)).reduce((s, k) => s + 1 + state.srs[k].box * 0.5, 0);
@@ -769,7 +773,13 @@
     const img = ARCH_ART[a.id] ? '<img class="arch-img" alt="" src="' + ARCH_ART[a.id] + '">' : '<div class="arch-img empty">' + a.e + '</div>';
     const nextName = (a.tier === 0 ? '' : 'Великий ') + (a.id === 'humboldt' ? 'Гумбольдт' : a.sphere.who);
     const nxt = a.next ? 'До образа «' + esc(nextName) + '» осталось ' + a.next + ' очков знаний.' : 'Это высшая ступень!';
-    return '<div class="card arch">' + img + '<div><div class="sub" style="text-align:left">Твой образ</div><div class="arch-name">' + esc(a.name) + '</div><div class="sub" style="text-align:left;font-size:13px">Сильнее всего: ' + esc(a.sphere.name.toLowerCase()) + '. ' + nxt + '</div></div></div><div class="card">' + radarSvg() + '</div>';
+    const coll = [['geo', 'Магеллан'], ['nature', 'Дарвин'], ['space', 'Коперник'], ['humboldt', 'Гумбольдт']].map(([k, n]) => {
+      const sp = SPHERES.find((x) => x.id === k);
+      const got = k === 'humboldt' ? a.id === 'humboldt' || state.ach['arch_humboldt'] : sphereScore(sp) >= 10;
+      if (got && k === 'humboldt') state.ach['arch_humboldt'] = state.ach['arch_humboldt'] || Date.now();
+      return '<div class="coll ' + (got ? 'on' : '') + '"><img alt="" src="' + ARCH_ART[k] + '"><small>' + n + '</small></div>';
+    }).join('') + ['Пифагор', 'Пушкин', 'Леонардо'].map((n) => '<div class="coll soon"><span>?</span><small>скоро</small></div>').join('');
+    return '<div class="card arch">' + img + '<div><div class="sub" style="text-align:left">Твой образ</div><div class="arch-name">' + esc(a.name) + '</div><div class="sub" style="text-align:left;font-size:13px">Сильнее всего: ' + esc(a.sphere.name.toLowerCase()) + '. ' + nxt + '</div></div></div><div class="card"><div class="sub" style="text-align:left">Коллекция образов</div><div class="colls">' + coll + '</div></div><div class="card">' + radarSvg() + '</div>';
   }
   function renderProfile() {
     const lv = level(state.xp);
@@ -820,6 +830,7 @@
     if (/reset/.test(location.hash)) { state = fresh(); save(); }
     const m = location.hash.match(/lvl(\d+)/);
     if (m) { let xp = 0; for (let i = 1; i < +m[1]; i++) xp += 100 + (i - 1) * 50; state.xp = Math.max(state.xp, xp); save(); }
+    Object.keys(ART).forEach((k) => { if (k.startsWith('arch_')) ARCH_ART[k.slice(5)] = ART[k]; });
     checkAchievements();
     renderMap();
   }
