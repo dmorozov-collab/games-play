@@ -8,12 +8,20 @@
   const ART_REMOTE = {
     map: REMOTE + 'f14aac6e-805a-41a0-9c62-6435c807459d.webp',
     map2: REMOTE + '1745fb08-df09-4db6-90aa-276aec3c966e.webp',
+    map3: REMOTE + '14161a4c-ba7e-40c5-b935-c850a5016b74.webp',
     sky: REMOTE + 'be4b4a4b-7a6c-4dff-86bd-86250aae8bd0.webp',
     owl: REMOTE + '4a721e32-b2f8-4725-a444-e8e7b91cb2d2.webp',
     arch_geo: REMOTE + 'cb5d1ebc-f003-4495-8339-c2fbca429d83.webp',
     arch_nature: REMOTE + 'f4920fe2-fadf-4f03-84b1-f00c50bd8190.webp',
     arch_space: REMOTE + '65210790-4cf8-4a6e-83fc-b399de360971.webp',
     arch_humboldt: REMOTE + '6e58f991-3425-4e02-93e3-7bb45f2d9e85.webp',
+    cards_space: REMOTE + 'f6dacffb-63e8-44cb-8129-5fa9f0958146.webp',
+    cards_animals: REMOTE + 'b01a51ba-1d0c-472a-9351-eb4218606f71.webp',
+    cards_lit: REMOTE + 'c2ebe013-f69a-4a2f-9c00-3cfad53f660c.webp',
+    cards_hist: REMOTE + '1f01a7dd-7b3c-4642-b3f7-6b436c1f8278.webp',
+    arch_math: REMOTE + '7557491a-422e-44ea-8007-cb74b6f72a8a.webp',
+    arch_lit: REMOTE + '95bfb985-6657-4bb0-b0e2-be2475ab7717.webp',
+    arch_hist: REMOTE + '74bec58a-38cf-48f0-85c5-332f291d2643.webp',
   };
   const ART = {};
   const LOCAL_ART = !!window.ISLANDS_NATIVE; // iOS shell bundles art/*.webp next to index.html
@@ -21,6 +29,9 @@
   // ---------- islands ----------
   // page 1 = lower map art, page 2 = upper map art. x/y in percent of the 9:16 page.
   const ISLANDS = [
+    { id: 'hist',     name: 'История',    page: 3, x: 33, y: 22, unlock: 6, kind: 'facts' },
+    { id: 'lit',      name: 'Литература', page: 3, x: 70, y: 40, unlock: 5, kind: 'facts' },
+    { id: 'math',     name: 'Математика', page: 3, x: 32, y: 66, unlock: 4, kind: 'math' },
     { id: 'ladder',   name: 'Лестница',   page: 2, x: 35, y: 33, unlock: 3, mode: 'ladder' },
     { id: 'bigger',   name: 'Что больше?', page: 2, x: 68, y: 50, unlock: 4, kind: 'country' },
     { id: 'money',    name: 'Валюты',     page: 2, x: 31, y: 66, unlock: 5, kind: 'country' },
@@ -32,7 +43,7 @@
     { id: 'review',   name: 'Повторение', page: 1, x: 42, y: 80, unlock: 1, mode: 'review' },
   ];
   const ISL = {}; ISLANDS.forEach((i) => (ISL[i.id] = i));
-  const DECKS = ['flags', 'capitals', 'animals', 'geo', 'space', 'bigger', 'money'];
+  const DECKS = ['flags', 'capitals', 'animals', 'geo', 'space', 'bigger', 'money', 'math', 'lit', 'hist'];
 
   const XP_CORRECT = 10, XP_COMBO = 5, XP_LESSON = 20, XP_DAILY = 50;
   const SRS_DAYS = [1, 3, 7, 14, 30];
@@ -98,7 +109,8 @@
   function preload(url) { return new Promise((res) => { const i = new Image(); i.onload = () => res(true); i.onerror = () => res(false); i.src = url; }); }
   async function resolveArt() {
     for (const k of Object.keys(ART_REMOTE)) ART[k] = LOCAL_ART ? 'art/' + k + '.webp' : ART_REMOTE[k];
-    await Promise.all(Object.values(ART).map(preload));
+    await Promise.all(Object.keys(ART).filter((k) => !k.startsWith('cards_')).map((k) => preload(ART[k])));
+    Object.keys(ART).filter((k) => k.startsWith('cards_')).forEach((k) => preload(ART[k])); // warm up, don't block
     app.style.backgroundImage = 'url(' + ART.sky + ')';
   }
 
@@ -213,23 +225,106 @@
     },
   };
   // fact decks (space, animals)
+  // card pictures: one sprite sheet per fact deck (cells in data order)
+  const SPRITES = { space: { key: 'cards_space', cols: 6, rows: 6 }, animals: { key: 'cards_animals', cols: 7, rows: 7 }, lit: { key: 'cards_lit', cols: 6, rows: 6 }, hist: { key: 'cards_hist', cols: 6, rows: 6 } };
+  const FIDX = {};
+  function pic(deck, id, cls, emo) {
+    const sp = SPRITES[deck], i = FIDX[deck + ':' + id];
+    if (!sp || !ART[sp.key] || i === undefined) return emo;
+    const x = (i % sp.cols) / (sp.cols - 1) * 100, y = Math.floor(i / sp.cols) / (sp.rows - 1) * 100;
+    return '<span class="pic ' + cls + '" style="background-image:url(' + ART[sp.key] + ');background-size:' + sp.cols * 100 + '% ' + sp.rows * 100 + '%;background-position:' + x + '% ' + y + '%"></span>';
+  }
   function factDeck(deck) {
     const F = (id) => FACTS[deck + ':' + id];
+    const P = (id, cls, emo) => pic(deck, id, cls, emo);
     return {
-      learn: (id) => ({ img: '<div class="big-emoji">' + F(id).e + '</div>', title: F(id).name, lines: [esc(F(id).fact)] }),
-      icon: (id) => '<span class="emo">' + F(id).e + '</span>',
-      q1: (id) => { const q = F(id).qs[0]; return choice(deck + ':' + id, '<div class="big-emoji sm">' + F(id).e + '</div><div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w)); },
-      q2: (id) => { const q = F(id).qs[1] || F(id).qs[0]; return choice(deck + ':' + id, '<div class="big-emoji sm">' + F(id).e + '</div><div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w)); },
+      learn: (id) => ({ img: P(id, 'lg', '<div class="big-emoji">' + F(id).e + '</div>'), title: F(id).name, lines: [esc(F(id).fact)] }),
+      icon: (id) => P(id, 'xs', '<span class="emo">' + F(id).e + '</span>'),
+      q1: (id) => { const q = F(id).qs[0]; return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w)); },
+      q2: (id) => { const q = F(id).qs[1] || F(id).qs[0]; return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w)); },
       tf: (id) => {
         const q = one(F(id).qs); const truth = Math.random() < 0.5; const ans = truth ? q.a : one(q.w);
-        return { kind: 'tf', item: deck + ':' + id, q: '<div class="big-emoji sm">' + F(id).e + '</div><div class="q-text" style="font-size:18px">' + esc(q.q) + '</div><div class="q-text">— ' + esc(ans) + '</div>', truth, right: q.a };
+        return { kind: 'tf', item: deck + ':' + id, q: P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text" style="font-size:18px">' + esc(q.q) + '</div><div class="q-text">— ' + esc(ans) + '</div>', truth, right: q.a };
       },
-      pairs: (ids) => ({ kind: 'pairs', title: 'Соедини пары', sub: 'картинка — название', pairs: ids.map((id) => ({ l: '<span class="emo big">' + F(id).e + '</span>', r: esc(F(id).name) })) }),
+      pairs: (ids) => ({ kind: 'pairs', title: 'Соедини пары', sub: 'картинка — название', pairs: ids.map((id) => ({ l: P(id, 'sm', '<span class="emo big">' + F(id).e + '</span>'), r: esc(F(id).name) })) }),
     };
   }
 
+  // ---------- math deck: procedural tasks by topic ----------
+  const R = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+  const ROMAN = (n) => { const m = [[1000,'M'],[900,'CM'],[500,'D'],[400,'CD'],[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']]; let s = ''; for (const [v, r] of m) while (n >= v) { s += r; n -= v; } return s; };
+  const isPrime = (n) => { if (n < 2) return false; for (let i = 2; i * i <= n; i++) if (n % i === 0) return false; return true; };
+  // each topic: gen() -> { q, a, w:[3 wrong] } with numeric answers turned to strings
+  function near(a, spread, n) { const s = new Set(); let g = 0; while (s.size < n && g++ < 200) { const v = a + R(-spread, spread); if (v !== a && v >= 0) s.add(v); } return [...s].map(String); }
+  const MATH = [
+    { id: 'add20', e: '➕', name: 'Сложение до 20', learn: ['Складывай через десяток: 8 + 5 = 8 + 2 + 3 = 13.', 'От перестановки слагаемых сумма не меняется: 3 + 9 = 9 + 3.'], gen: () => { const a = R(2, 12), b = R(2, 20 - a); return { q: a + ' + ' + b, a: a + b }; } },
+    { id: 'sub20', e: '➖', name: 'Вычитание до 20', learn: ['Вычитай через десяток: 14 − 6 = 14 − 4 − 2 = 8.', 'Проверка: 8 + 6 = 14, значит, ответ верный.'], gen: () => { const a = R(8, 20), b = R(2, a - 1); return { q: a + ' − ' + b, a: a - b }; } },
+    { id: 'add100', e: '💯', name: 'Сложение и вычитание до 100', learn: ['Считай отдельно десятки и единицы: 47 + 25 = 60 + 12 = 72.', 'Вычитание: 83 − 27 = 83 − 30 + 3 = 56.'], gen: () => { if (Math.random() < 0.5) { const a = R(11, 70), b = R(11, 99 - a); return { q: a + ' + ' + b, a: a + b }; } const a = R(30, 99), b = R(11, a - 5); return { q: a + ' − ' + b, a: a - b }; } },
+    { id: 'mul25', e: '✖️', name: 'Таблица умножения на 2–5', learn: ['Умножение — это сложение одинаковых чисел: 4 × 3 = 4 + 4 + 4 = 12.', 'Умножение на 5 — половина умножения на 10: 5 × 7 = 70 : 2 = 35.'], gen: () => { const a = R(2, 5), b = R(2, 10); return { q: a + ' × ' + b, a: a * b, spread: a }; } },
+    { id: 'mul69', e: '🔢', name: 'Таблица умножения на 6–9', learn: ['Умножение на 9: 9 × 7 = 70 − 7 = 63.', 'Знай пары: 6 × 7 = 42, 7 × 8 = 56, 8 × 8 = 64.'], gen: () => { const a = R(6, 9), b = R(2, 10); return { q: a + ' × ' + b, a: a * b, spread: a }; } },
+    { id: 'div', e: '➗', name: 'Деление', learn: ['Деление — обратное умножению: 56 : 8 = 7, потому что 7 × 8 = 56.', 'На ноль делить нельзя!'], gen: () => { const b = R(2, 9), c = R(2, 10); return { q: b * c + ' : ' + b, a: c, spread: 3 }; } },
+    { id: 'order', e: '🧮', name: 'Порядок действий', learn: ['Сначала умножение и деление, потом сложение и вычитание.', 'Скобки решаются первыми: (2 + 3) × 4 = 20, а 2 + 3 × 4 = 14.'], gen: () => { const a = R(2, 9), b = R(2, 9), c = R(2, 9); if (Math.random() < 0.5) return { q: a + ' + ' + b + ' × ' + c, a: a + b * c, w: [String((a + b) * c)] }; return { q: '(' + a + ' + ' + b + ') × ' + c, a: (a + b) * c, w: [String(a + b * c)] }; } },
+    { id: 'seq', e: '🔁', name: 'Продолжи ряд', learn: ['Найди правило: на сколько или во сколько раз меняется каждое число.', '2, 4, 8, 16… каждое вдвое больше, дальше 32.'], gen: () => { const t = R(0, 2); if (t === 0) { const s = R(1, 20), d = R(2, 9); return { q: [0, 1, 2, 3].map((i) => s + d * i).join(', ') + ', …', a: s + d * 4, spread: d }; } if (t === 1) { const s = R(1, 4), k = R(2, 3); return { q: [0, 1, 2, 3].map((i) => s * Math.pow(k, i)).join(', ') + ', …', a: s * Math.pow(k, 4), spread: s * k * 2 }; } const s = R(60, 99), d = R(3, 9); return { q: [0, 1, 2, 3].map((i) => s - d * i).join(', ') + ', …', a: s - d * 4, spread: d }; } },
+    { id: 'roman', e: '🏛️', name: 'Римские цифры', learn: ['I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000.', 'Меньшая цифра перед большей вычитается: IV = 4, IX = 9, XL = 40.'], gen: () => { const n = R(4, 120); if (Math.random() < 0.5) return { q: 'Сколько это: ' + ROMAN(n) + '?', a: n, spread: 6, raw: true }; const w = near(n, 4, 3).map((x) => ROMAN(+x)); return { q: 'Запиши римскими: ' + n, a: ROMAN(n), w, raw: true }; } },
+    { id: 'pct', e: '％', name: 'Проценты', learn: ['Процент — сотая часть: 1% от 300 = 3.', '50% — половина, 25% — четверть, 10% — десятая часть.'], gen: () => { const p = [10, 20, 25, 50, 75][R(0, 4)], base = [40, 60, 80, 100, 120, 200, 400][R(0, 6)]; return { q: p + '% от ' + base, a: base * p / 100, spread: 10 }; } },
+    { id: 'sq', e: '²', name: 'Квадраты и степени', learn: ['Квадрат числа — число, умноженное на себя: 7² = 49.', 'Степень: 2³ = 2 × 2 × 2 = 8.'], gen: () => { if (Math.random() < 0.6) { const a = R(2, 15); return { q: a + '²', a: a * a, spread: a }; } const a = R(2, 3), n = R(2, 5); return { q: a + (n === 2 ? '²' : n === 3 ? '³' : n === 4 ? '⁴' : '⁵'), a: Math.pow(a, n), spread: 5 }; } },
+    { id: 'prime', e: '🔍', name: 'Простые числа', learn: ['Простое число делится только на 1 и на себя: 2, 3, 5, 7, 11, 13…', '1 — не простое число. 2 — единственное чётное простое.'], gen: () => { const pr = []; for (let i = 2; i < 60; i++) if (isPrime(i)) pr.push(i); const np = []; for (let i = 4; i < 60; i++) if (!isPrime(i)) np.push(i); const a = one(pr); return { q: 'Какое из чисел простое?', a: String(a), w: pick(np.filter((x) => x % 2 === 1 || Math.random() < 0.3), 3).map(String), raw: true }; } },
+    { id: 'geom', e: '📐', name: 'Геометрия', learn: ['Сумма углов треугольника — 180°.', 'Периметр прямоугольника: (a + b) × 2. Площадь: a × b.'], gen: () => { const t = R(0, 2); if (t === 0) { const a = R(30, 90), b = R(20, 150 - a); return { q: 'Два угла треугольника: ' + a + '° и ' + b + '°. Чему равен третий?', a: 180 - a - b, spread: 15, unit: '°', raw: true }; } const a = R(2, 12), b = R(2, 12); if (t === 1) return { q: 'Периметр прямоугольника ' + a + ' × ' + b, a: 2 * (a + b), w: [String(a * b), String(a + b)], raw: true }; return { q: 'Площадь прямоугольника ' + a + ' × ' + b, a: a * b, w: [String(2 * (a + b)), String(a + b)], raw: true }; } },
+  ];
+  // math deck: topics are cards, every question is generated (never runs out)
+  const MT = {}; MATH.forEach((m) => (MT[m.id] = m));
+  function mathQ(id) {
+    const m = MT[id];
+    for (let g = 0; g < 20; g++) {
+      const r = m.gen();
+      const unit = r.unit || '';
+      const a = String(r.a) + unit;
+      const wrong = [];
+      (r.w || []).concat(near(+r.a, r.spread || 5, 8)).forEach((w) => { w = String(w); if (!/°$/.test(w) && unit) w += unit; if (w !== a && !w.startsWith('NaN') && !wrong.includes(w)) wrong.push(w); });
+      if (wrong.length >= 3) return { q: r.raw ? r.q : r.q + ' = ?', a, w: wrong.slice(0, 3), expr: r.raw ? null : r.q };
+    }
+    return { q: '2 + 2 = ?', a: '4', w: ['3', '5', '22'] };
+  }
+  const mathQhtml = (id, q) => '<div class="big-emoji sm">' + MT[id].e + '</div><div class="sub">' + esc(MT[id].name) + '</div><div class="q-text math' + (q.q.length > 26 ? ' long' : '') + '">' + esc(q.q) + '</div>';
+  T.math = {
+    learn: (id) => { const ex = mathQ(id); return { img: '<div class="big-emoji">' + MT[id].e + '</div>', title: MT[id].name, lines: MT[id].learn.map(esc).concat(['Пример: ' + esc(ex.q.replace(' = ?', '')) + (ex.q.endsWith('?') && !ex.q.endsWith(' = ?') ? ' Ответ: ' : ' = ') + '<b>' + esc(ex.a) + '</b>']) }; },
+    icon: (id) => '<span class="emo">' + MT[id].e + '</span>',
+    q1: (id) => { const q = mathQ(id); return choice('math:' + id, mathQhtml(id, q), q.a, q.w); },
+    q2: (id) => { const q = mathQ(id); return choice('math:' + id, mathQhtml(id, q), q.a, q.w); },
+    tf: (id) => {
+      const q = mathQ(id); const truth = Math.random() < 0.5; const shown = truth ? q.a : q.w[0];
+      const text = q.expr ? q.expr + ' = ' + shown : q.q + ' — ' + shown;
+      return { kind: 'tf', item: 'math:' + id, q: '<div class="big-emoji sm">' + MT[id].e + '</div><div class="q-text math' + (text.length > 26 ? ' long' : '') + '">' + esc(text) + '</div>', truth, right: q.a };
+    },
+    pairs: (ids) => {
+      const used = new Set(), pairs = [];
+      for (let g = 0; g < 40 && pairs.length < 4; g++) {
+        const id = ids[g % ids.length]; const q = mathQ(id);
+        if (!q.expr || used.has(q.a) || used.has(q.expr)) continue;
+        used.add(q.a); used.add(q.expr); pairs.push({ l: esc(q.expr), r: '<b>' + esc(q.a) + '</b>' });
+      }
+      return pairs.length >= 3 ? { kind: 'pairs', title: 'Соедини пары', sub: 'пример — ответ', pairs } : null;
+    },
+    build: (ids) => {
+      const out = [];
+      for (let i = 0; i < 7; i++) out.push(T.math.q1(ids[i % ids.length]));
+      pick(ids, 1).forEach((id) => out.push(T.math.tf(id)));
+      out.push(T.math.tf(one(ids)));
+      const p = T.math.pairs(ids); if (p) out.push(p);
+      return shuffle(out);
+    },
+  };
+  const MATH_LESSONS = [
+    ['Сложение до 20', ['add20']], ['Вычитание до 20', ['sub20', 'add20']], ['До ста', ['add100']],
+    ['Умножение на 2–5', ['mul25']], ['Умножение на 6–9', ['mul69']], ['Деление', ['div', 'mul25']],
+    ['Вся таблица', ['mul25', 'mul69', 'div']], ['Порядок действий', ['order']], ['Ряды чисел', ['seq']],
+    ['Римские цифры', ['roman']], ['Проценты', ['pct']], ['Степени', ['sq']],
+    ['Простые числа', ['prime']], ['Геометрия', ['geom']], ['Экзамен', ['order', 'pct', 'sq', 'geom']],
+  ];
+
   function buildTasks(deck, ids) {
     const D = T[deck];
+    if (D.build) return D.build(ids);
     const out = [];
     shuffle(ids).forEach((id) => out.push(D.q1(id)));
     pick(ids, 2).forEach((id) => out.push(D.q2(id)));
@@ -248,10 +343,11 @@
   // ---------- map ----------
   function renderMap() {
     const lv = level(state.xp);
-    const map = $('<div class="map"><div class="map-col"><div class="map-inner p2"></div><div class="map-inner p1"></div></div></div>');
+    const map = $('<div class="map"><div class="map-col"><div class="map-inner p3"></div><div class="map-inner p2"></div><div class="map-inner p1"></div></div></div>');
+    map.querySelector('.p3').style.backgroundImage = 'url(' + ART.map3 + ')';
     map.querySelector('.p2').style.backgroundImage = 'url(' + ART.map2 + ')';
     map.querySelector('.p1').style.backgroundImage = 'url(' + ART.map + ')';
-    ISLANDS.forEach((isl) => {
+    ISLANDS.filter((isl) => isl.mode || LESSONS[isl.id]).forEach((isl) => {
       const open = lv.l >= isl.unlock;
       let label = esc(isl.name);
       if (isl.mode === 'review') { const due = dueReview().length; label += due ? ' <small class="badge">' + due + '</small>' : ''; }
@@ -266,7 +362,7 @@
         if (isl.mode === 'ladder') return renderLadderIntro();
         renderIsland(isl);
       };
-      map.querySelector(isl.page === 2 ? '.p2' : '.p1').appendChild(b);
+      map.querySelector('.p' + isl.page).appendChild(b);
     });
     show(map);
     app.appendChild(hud());
@@ -304,6 +400,7 @@
     if (dueReview().length >= 3) return 'На острове «Повторение» ждут ' + dueReview().length + ' карточек. Повторять полезно!';
     if (!state.daily[today()] && state.lessonsDone >= 2) return 'Загляни в «Задание дня»: 10 вопросов и бонус опыта!';
     if (lv < 2) return 'Ещё немного, и откроются «Столицы» и «Животные».';
+    if (lv === 4 && !state.stars['math:0']) return 'Наверху открылся остров «Математика». Задачи там не кончаются!';
     if (lv >= 3 && !state.ladderBest) return 'Наверху карты открылась башня «Лестница». Сможешь подняться на 15 ступеней?';
     return null;
   }
@@ -521,7 +618,7 @@
     state.srs[key] = r;
     save();
   }
-  function validKey(k) { const [d, id] = k.split(':'); return T[d] && (FACTS[k] || (COUNTRIES[id] && (d !== 'capitals' || cap(id)) && (d !== 'money' || curw(id)))); }
+  function validKey(k) { const [d, id] = k.split(':'); if (d === 'math') return !!MT[id]; return T[d] && (FACTS[k] || (COUNTRIES[id] && (d !== 'capitals' || cap(id)) && (d !== 'money' || curw(id)))); }
   function dueReview() { const now = Date.now(); return Object.keys(state.srs).filter((k) => state.srs[k].due <= now && validKey(k)); }
   function startReview() {
     const due = dueReview().sort((a, b) => state.srs[a].due - state.srs[b].due);
@@ -532,7 +629,7 @@
   }
 
   // ---------- daily task ----------
-  function openDecks() { return DECKS.filter((d) => level(state.xp).l >= ISL[d].unlock); }
+  function openDecks() { return DECKS.filter((d) => ISL[d] && LESSONS[d] && level(state.xp).l >= ISL[d].unlock); }
   function randomKeys(n, maxDiff) {
     const keys = [];
     const decks = openDecks();
@@ -675,10 +772,10 @@
   }
 
   // ---------- my knowledge ----------
-  function deckTotal(d) { return LESSONS[d].reduce((s, l) => s + l.items.length, 0); }
+  function deckTotal(d) { return new Set([].concat(...LESSONS[d].map((l) => l.items))).size; }
   function deckLearned(d) { return Object.keys(state.srs).filter((k) => k.startsWith(d + ':')); }
   function renderWords(deckSel) {
-    const decks = DECKS.filter((d) => LESSONS[d]);
+    const decks = DECKS.filter((d) => LESSONS[d] && ISL[d]);
     const d = deckSel || decks.find((x) => deckLearned(x).length) || 'flags';
     const tabs = decks.map((x) => '<button data-d="' + x + '" class="' + (x === d ? 'on' : '') + '">' + esc(ISL[x].name) + ' <small>' + deckLearned(x).length + '</small></button>').join('');
     const keys = deckLearned(d).sort((a, b) => state.srs[b].box - state.srs[a].box);
@@ -701,19 +798,22 @@
 
   // ---------- knowledge spheres & archetypes ----------
   const SPHERES = [
-    { id: 'geo', name: 'География', decks: ['flags', 'capitals', 'geo', 'money', 'bigger'], who: 'Магеллан', e: '🧭' },
-    { id: 'nature', name: 'Природа', decks: ['animals'], who: 'Дарвин', e: '🦜' },
-    { id: 'space', name: 'Космос', decks: ['space'], who: 'Коперник', e: '🔭' },
-    { id: 'math', name: 'Математика', decks: [], who: 'Пифагор', e: '📐' },
-    { id: 'lit', name: 'Литература', decks: [], who: 'Пушкин', e: '🪶' },
-    { id: 'hist', name: 'История', decks: [], who: 'Геродот', e: '🏛️' },
-    { id: 'art', name: 'Искусство', decks: [], who: 'Леонардо', e: '🎨' },
+    { id: 'geo', w: 1, name: 'География', decks: ['flags', 'capitals', 'geo', 'money', 'bigger'], who: 'Магеллан', e: '🧭' },
+    { id: 'nature', w: 2.5, name: 'Природа', decks: ['animals'], who: 'Дарвин', e: '🦜' },
+    { id: 'space', w: 3, name: 'Космос', decks: ['space'], who: 'Коперник', e: '🔭' },
+    { id: 'math', w: 8, name: 'Математика', decks: ['math'], who: 'Пифагор', e: '📐' },
+    { id: 'lit', w: 3, name: 'Литература', decks: ['lit'], who: 'Пушкин', e: '🪶' },
+    { id: 'hist', w: 3, name: 'История', decks: ['hist'], who: 'Геродот', e: '🏛️' },
+    { id: 'art', w: 3, name: 'Искусство', decks: [], who: 'Леонардо', e: '🎨' },
   ];
   const ARCH_ART = {}; // archetype id -> image url, filled from ART at boot
   function sphereScore(sp) {
     // learned cards count 1, each SRS box adds 0.5 (so mastered cards weigh 3x)
-    return Object.keys(state.srs).filter((k) => sp.decks.includes(k.split(':')[0]) && validKey(k)).reduce((s, k) => s + 1 + state.srs[k].box * 0.5, 0);
+    // smaller spheres weigh more (sp.w), so every sphere can reach the top tier
+    return Object.keys(state.srs).filter((k) => sp.decks.includes(k.split(':')[0]) && validKey(k)).reduce((s, k) => s + 1 + state.srs[k].box * 0.5, 0) * sphereWeight(sp);
   }
+  function sphereTotal(sp) { return sp.decks.filter((d) => LESSONS[d]).reduce((s, d) => s + (d === 'math' ? MATH.length : deckTotal(d)), 0); }
+  function sphereWeight(sp) { return sphereTotal(sp) ? sp.w : 0; }
   function archetype() {
     const sc = SPHERES.map((sp) => ({ sp, v: sphereScore(sp) })).sort((a, b) => b.v - a.v);
     const top = sc[0];
@@ -731,9 +831,9 @@
     const pt = (i, r) => { const a = -Math.PI / 2 + (2 * Math.PI * i) / n; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };
     let grid = '';
     [0.33, 0.66, 1].forEach((f) => { grid += '<polygon class="rg" points="' + SPHERES.map((_, i) => pt(i, R * f).join(',')).join(' ') + '"/>'; });
-    const vals = SPHERES.map((sp) => (sp.decks.length ? Math.max(0.04, Math.min(1, Math.sqrt(sphereScore(sp) / 300))) : 0));
+    const vals = SPHERES.map((sp) => (sphereTotal(sp) ? Math.max(0.04, Math.min(1, Math.sqrt(sphereScore(sp) / 300))) : 0));
     const poly = '<polygon class="rv" points="' + vals.map((v, i) => pt(i, R * v).join(',')).join(' ') + '"/>';
-    const labels = SPHERES.map((sp, i) => { const [x, y] = pt(i, R + 16); return '<text x="' + x + '" y="' + (y + 4) + '" class="' + (sp.decks.length ? '' : 'off') + '">' + esc(sp.name) + '</text>'; }).join('');
+    const labels = SPHERES.map((sp, i) => { const [x, y] = pt(i, R + 16); return '<text x="' + x + '" y="' + (y + 4) + '" class="' + (sphereTotal(sp) ? '' : 'off') + '">' + esc(sp.name) + '</text>'; }).join('');
     return '<svg viewBox="0 0 200 190" class="radar">' + grid + poly + labels + '</svg>';
   }
 
@@ -759,6 +859,9 @@
     { id: 'capsAll', e: '🏛️', name: 'Все столицы', d: 'Пройди все уроки острова «Столицы»', ok: () => islandDone('capitals') },
     { id: 'spaceAll', e: '🚀', name: 'Космонавт', d: 'Пройди весь остров «Космос»', ok: () => islandDone('space') },
     { id: 'animalsAll', e: '🦁', name: 'Натуралист', d: 'Пройди весь остров «Животные»', ok: () => islandDone('animals') },
+    { id: 'mathAll', e: '📐', name: 'Математик', d: 'Пройди весь остров «Математика»', ok: () => islandDone('math') },
+    { id: 'litAll', e: '🪶', name: 'Книгочей', d: 'Пройди весь остров «Литература»', ok: () => islandDone('lit') },
+    { id: 'histAll', e: '🏛️', name: 'Летописец', d: 'Пройди весь остров «История»', ok: () => islandDone('hist') },
   ];
   function islandDone(d) { return LESSONS[d] && LESSONS[d].every((_, i) => (state.stars[d + ':' + i] || 0) > 0); }
   function checkAchievements() {
@@ -773,12 +876,12 @@
     const img = ARCH_ART[a.id] ? '<img class="arch-img" alt="" src="' + ARCH_ART[a.id] + '">' : '<div class="arch-img empty">' + a.e + '</div>';
     const nextName = (a.tier === 0 ? '' : 'Великий ') + (a.id === 'humboldt' ? 'Гумбольдт' : a.sphere.who);
     const nxt = a.next ? 'До образа «' + esc(nextName) + '» осталось ' + a.next + ' очков знаний.' : 'Это высшая ступень!';
-    const coll = [['geo', 'Магеллан'], ['nature', 'Дарвин'], ['space', 'Коперник'], ['humboldt', 'Гумбольдт']].map(([k, n]) => {
+    const coll = [['geo', 'Магеллан'], ['nature', 'Дарвин'], ['space', 'Коперник'], ['math', 'Пифагор'], ['lit', 'Пушкин'], ['hist', 'Геродот'], ['humboldt', 'Гумбольдт']].map(([k, n]) => {
       const sp = SPHERES.find((x) => x.id === k);
       const got = k === 'humboldt' ? a.id === 'humboldt' || state.humb : sphereScore(sp) >= 10;
       if (got && k === 'humboldt') state.humb = state.humb || Date.now();
       return '<div class="coll ' + (got ? 'on' : '') + '"><img alt="" src="' + ARCH_ART[k] + '"><small>' + n + '</small></div>';
-    }).join('') + ['Пифагор', 'Пушкин', 'Леонардо'].map((n) => '<div class="coll soon"><span>?</span><small>скоро</small></div>').join('');
+    }).join('') + ['Леонардо'].map((n) => '<div class="coll soon"><span>?</span><small>скоро</small></div>').join('');
     return '<div class="card arch">' + img + '<div><div class="sub" style="text-align:left">Твой образ</div><div class="arch-name">' + esc(a.name) + '</div><div class="sub" style="text-align:left;font-size:13px">Сильнее всего: ' + esc(a.sphere.name.toLowerCase()) + '. ' + nxt + '</div></div></div><div class="card"><div class="sub" style="text-align:left">Коллекция образов</div><div class="colls">' + coll + '</div></div><div class="card">' + radarSvg() + '</div>';
   }
   function renderProfile() {
@@ -817,14 +920,16 @@
   async function boot() {
     app.innerHTML = '<div class="screen" style="justify-content:center;align-items:center"><div class="title">Острова знаний</div><div class="sub">загрузка…</div></div>';
     const get = (u) => fetch(u).then((r) => r.json());
-    const [c, l, sp, an] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get('data/space.json'), get('data/animals.json'), resolveArt()]);
+    const [c, l, sp, an, li, hi] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get('data/space.json'), get('data/animals.json'), get('data/lit.json').catch(() => null), get('data/hist.json').catch(() => null), resolveArt()]);
     LIST = c.countries; LIST.forEach((x) => (COUNTRIES[x.id] = x));
     l.islands.forEach((i) => (LESSONS[i.id] = i.lessons.map((x) => ({ items: x.countries, difficulty: x.difficulty }))));
-    [['space', sp], ['animals', an]].forEach(([d, data]) => {
+    [['space', sp], ['animals', an], ['lit', li], ['hist', hi]].forEach(([d, data]) => {
+      if (!data) return;
       LESSONS[d] = data.lessons.map((les, i) => ({ title: les.title, items: les.items.map((it) => it.id), difficulty: i < 2 ? 1 : i < 4 ? 2 : 3 }));
-      data.lessons.forEach((les) => les.items.forEach((it) => (FACTS[d + ':' + it.id] = it)));
+      let n = 0; data.lessons.forEach((les) => les.items.forEach((it) => { FACTS[d + ':' + it.id] = it; FIDX[d + ':' + it.id] = n++; }));
       T[d] = factDeck(d);
     });
+    LESSONS.math = MATH_LESSONS.map(([title, items], i) => ({ title, items, difficulty: i < 5 ? 1 : i < 10 ? 2 : 3 }));
     // old saves (iteration 1) used bare country ids as SRS keys
     Object.keys(state.srs).forEach((k) => { if (!k.includes(':')) { state.srs['flags:' + k] = state.srs[k]; delete state.srs[k]; } });
     if (/reset/.test(location.hash)) { state = fresh(); save(); }
