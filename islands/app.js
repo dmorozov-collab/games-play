@@ -11,7 +11,7 @@
     owl: REMOTE + '4a721e32-b2f8-4725-a444-e8e7b91cb2d2.webp',
   };
   const ART = {};
-  const LOCAL_ART = false; // set true once art/*.webp are copied next to index.html
+  const LOCAL_ART = !!window.ISLANDS_NATIVE; // iOS shell bundles art/*.webp next to index.html
 
   // Island hotspots, in percent of the 9:16 map art.
   const ISLANDS = [
