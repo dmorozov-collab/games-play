@@ -15,7 +15,20 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Северная Европа",
+"area": 338424,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"no",
+"se",
+"ru"
+]
 },
 {
 "id": "fr",
@@ -32,7 +45,25 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Западная Европа",
+"area": 551695,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"ad",
+"be",
+"de",
+"it",
+"lu",
+"mc",
+"es",
+"ch"
+]
 },
 {
 "id": "de",
@@ -49,7 +80,26 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Западная Европа",
+"area": 357114,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"at",
+"be",
+"cz",
+"dk",
+"fr",
+"lu",
+"nl",
+"pl",
+"ch"
+]
 },
 {
 "id": "gr",
@@ -66,7 +116,21 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Южная Европа",
+"area": 131990,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"al",
+"bg",
+"tr",
+"mk"
+]
 },
 {
 "id": "ie",
@@ -83,7 +147,18 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Северная Европа",
+"area": 70273,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"gb"
+]
 },
 {
 "id": "it",
@@ -100,7 +175,23 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Южная Европа",
+"area": 301336,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"at",
+"fr",
+"sm",
+"si",
+"ch",
+"va"
+]
 },
 {
 "id": "nl",
@@ -117,7 +208,19 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Западная Европа",
+"area": 41850,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"be",
+"de"
+]
 },
 {
 "id": "no",
@@ -134,7 +237,20 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Северная Европа",
+"area": 323802,
+"landlocked": false,
+"currency": {
+"code": "NOK",
+"ru": "крона"
+},
+"borders": [
+"fi",
+"se",
+"ru"
+]
 },
 {
 "id": "pl",
@@ -151,7 +267,24 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Центральная Европа",
+"area": 312679,
+"landlocked": false,
+"currency": {
+"code": "PLN",
+"ru": "злотый"
+},
+"borders": [
+"by",
+"cz",
+"de",
+"lt",
+"ru",
+"sk",
+"ua"
+]
 },
 {
 "id": "pt",
@@ -168,7 +301,18 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Южная Европа",
+"area": 92090,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"es"
+]
 },
 {
 "id": "ru",
@@ -185,7 +329,31 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Восточная Европа",
+"area": 17098242,
+"landlocked": false,
+"currency": {
+"code": "RUB",
+"ru": "рубль"
+},
+"borders": [
+"az",
+"by",
+"cn",
+"ee",
+"fi",
+"ge",
+"kz",
+"kp",
+"lv",
+"lt",
+"mn",
+"no",
+"pl",
+"ua"
+]
 },
 {
 "id": "es",
@@ -202,7 +370,21 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Южная Европа",
+"area": 505992,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"ad",
+"fr",
+"pt",
+"ma"
+]
 },
 {
 "id": "se",
@@ -219,7 +401,19 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Северная Европа",
+"area": 450295,
+"landlocked": false,
+"currency": {
+"code": "SEK",
+"ru": "крона"
+},
+"borders": [
+"fi",
+"no"
+]
 },
 {
 "id": "ch",
@@ -236,7 +430,22 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Западная Европа",
+"area": 41284,
+"landlocked": true,
+"currency": {
+"code": "CHF",
+"ru": "швейцарский франк"
+},
+"borders": [
+"at",
+"fr",
+"it",
+"li",
+"de"
+]
 },
 {
 "id": "ua",
@@ -253,7 +462,24 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Восточная Европа",
+"area": 603500,
+"landlocked": false,
+"currency": {
+"code": "UAH",
+"ru": "гривна"
+},
+"borders": [
+"by",
+"hu",
+"md",
+"pl",
+"ro",
+"ru",
+"sk"
+]
 },
 {
 "id": "gb",
@@ -270,7 +496,18 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Северная Европа",
+"area": 242900,
+"landlocked": false,
+"currency": {
+"code": "GBP",
+"ru": "фунт стерлингов"
+},
+"borders": [
+"ie"
+]
 },
 {
 "id": "ar",
@@ -287,7 +524,22 @@
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Южная Америка",
+"sub": "Южная Америка",
+"area": 2780400,
+"landlocked": false,
+"currency": {
+"code": "ARS",
+"ru": "песо"
+},
+"borders": [
+"bo",
+"br",
+"cl",
+"py",
+"uy"
+]
 },
 {
 "id": "br",
@@ -304,7 +556,26 @@
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Южная Америка",
+"sub": "Южная Америка",
+"area": 8515767,
+"landlocked": false,
+"currency": {
+"code": "BRL",
+"ru": "реал"
+},
+"borders": [
+"ar",
+"bo",
+"co",
+"gy",
+"py",
+"pe",
+"sr",
+"uy",
+"ve"
+]
 },
 {
 "id": "ca",
@@ -321,7 +592,18 @@
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Северная Америка",
+"area": 9984670,
+"landlocked": false,
+"currency": {
+"code": "CAD",
+"ru": "доллар"
+},
+"borders": [
+"us"
+]
 },
 {
 "id": "mx",
@@ -338,7 +620,20 @@
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Северная Америка",
+"area": 1964375,
+"landlocked": false,
+"currency": {
+"code": "MXN",
+"ru": "песо"
+},
+"borders": [
+"bz",
+"gt",
+"us"
+]
 },
 {
 "id": "us",
@@ -355,7 +650,19 @@
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Северная Америка",
+"area": 9372610,
+"landlocked": false,
+"currency": {
+"code": "USD",
+"ru": "доллар США"
+},
+"borders": [
+"ca",
+"mx"
+]
 },
 {
 "id": "cn",
@@ -372,7 +679,31 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Восточная Азия",
+"area": 9706961,
+"landlocked": false,
+"currency": {
+"code": "CNY",
+"ru": "юань"
+},
+"borders": [
+"af",
+"bt",
+"mm",
+"in",
+"kz",
+"np",
+"kp",
+"kg",
+"la",
+"mn",
+"pk",
+"ru",
+"tj",
+"vn"
+]
 },
 {
 "id": "in",
@@ -389,7 +720,23 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Южная Азия",
+"area": 3287590,
+"landlocked": false,
+"currency": {
+"code": "INR",
+"ru": "рупия"
+},
+"borders": [
+"bd",
+"bt",
+"mm",
+"cn",
+"np",
+"pk"
+]
 },
 {
 "id": "jp",
@@ -406,7 +753,16 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Восточная Азия",
+"area": 377930,
+"landlocked": false,
+"currency": {
+"code": "JPY",
+"ru": "иена"
+},
+"borders": []
 },
 {
 "id": "kr",
@@ -423,7 +779,18 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Восточная Азия",
+"area": 100210,
+"landlocked": false,
+"currency": {
+"code": "KRW",
+"ru": "вона"
+},
+"borders": [
+"kp"
+]
 },
 {
 "id": "tr",
@@ -440,7 +807,25 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Западная Азия",
+"area": 783562,
+"landlocked": false,
+"currency": {
+"code": "TRY",
+"ru": "лира"
+},
+"borders": [
+"am",
+"az",
+"bg",
+"ge",
+"gr",
+"ir",
+"iq",
+"sy"
+]
 },
 {
 "id": "eg",
@@ -457,7 +842,20 @@
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Северная Африка",
+"area": 1002450,
+"landlocked": false,
+"currency": {
+"code": "EGP",
+"ru": "фунт"
+},
+"borders": [
+"il",
+"ly",
+"sd"
+]
 },
 {
 "id": "au",
@@ -474,7 +872,16 @@
 "regionName": {
 "ru": "Океания",
 "en": "Oceania"
-}
+},
+"continent": "Океания",
+"sub": "Австралия и Новая Зеландия",
+"area": 7692024,
+"landlocked": false,
+"currency": {
+"code": "AUD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "at",
@@ -491,7 +898,25 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Центральная Европа",
+"area": 83871,
+"landlocked": true,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"cz",
+"de",
+"hu",
+"it",
+"li",
+"sk",
+"si",
+"ch"
+]
 },
 {
 "id": "by",
@@ -508,7 +933,22 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Восточная Европа",
+"area": 207600,
+"landlocked": true,
+"currency": {
+"code": "BYN",
+"ru": "рубль"
+},
+"borders": [
+"lv",
+"lt",
+"pl",
+"ru",
+"ua"
+]
 },
 {
 "id": "be",
@@ -525,7 +965,21 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Западная Европа",
+"area": 30528,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"fr",
+"de",
+"lu",
+"nl"
+]
 },
 {
 "id": "bg",
@@ -542,7 +996,22 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Юго-Восточная Европа",
+"area": 110879,
+"landlocked": false,
+"currency": {
+"code": "BGN",
+"ru": "лев"
+},
+"borders": [
+"gr",
+"mk",
+"ro",
+"rs",
+"tr"
+]
 },
 {
 "id": "hr",
@@ -559,7 +1028,22 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Юго-Восточная Европа",
+"area": 56594,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"ba",
+"hu",
+"me",
+"rs",
+"si"
+]
 },
 {
 "id": "cy",
@@ -576,7 +1060,16 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Южная Европа",
+"area": 9251,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": []
 },
 {
 "id": "cz",
@@ -593,7 +1086,21 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Центральная Европа",
+"area": 78865,
+"landlocked": true,
+"currency": {
+"code": "CZK",
+"ru": "крона"
+},
+"borders": [
+"at",
+"de",
+"pl",
+"sk"
+]
 },
 {
 "id": "dk",
@@ -610,7 +1117,18 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Северная Европа",
+"area": 43094,
+"landlocked": false,
+"currency": {
+"code": "DKK",
+"ru": "крона"
+},
+"borders": [
+"de"
+]
 },
 {
 "id": "ee",
@@ -627,7 +1145,19 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Северная Европа",
+"area": 45227,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"lv",
+"ru"
+]
 },
 {
 "id": "hu",
@@ -644,7 +1174,24 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Центральная Европа",
+"area": 93028,
+"landlocked": true,
+"currency": {
+"code": "HUF",
+"ru": "форинт"
+},
+"borders": [
+"at",
+"hr",
+"ro",
+"rs",
+"sk",
+"si",
+"ua"
+]
 },
 {
 "id": "is",
@@ -661,7 +1208,16 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Северная Европа",
+"area": 103000,
+"landlocked": false,
+"currency": {
+"code": "ISK",
+"ru": "крона"
+},
+"borders": []
 },
 {
 "id": "lv",
@@ -678,7 +1234,21 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Северная Европа",
+"area": 64559,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"by",
+"ee",
+"lt",
+"ru"
+]
 },
 {
 "id": "lt",
@@ -695,7 +1265,21 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Северная Европа",
+"area": 65300,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"by",
+"lv",
+"pl",
+"ru"
+]
 },
 {
 "id": "lu",
@@ -712,7 +1296,20 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Западная Европа",
+"area": 2586,
+"landlocked": true,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"be",
+"fr",
+"de"
+]
 },
 {
 "id": "mt",
@@ -729,7 +1326,16 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Южная Европа",
+"area": 316,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": []
 },
 {
 "id": "mc",
@@ -746,7 +1352,18 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Западная Европа",
+"area": 2,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"fr"
+]
 },
 {
 "id": "ro",
@@ -763,7 +1380,22 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Юго-Восточная Европа",
+"area": 238391,
+"landlocked": false,
+"currency": {
+"code": "RON",
+"ru": "лей"
+},
+"borders": [
+"bg",
+"hu",
+"md",
+"rs",
+"ua"
+]
 },
 {
 "id": "rs",
@@ -780,7 +1412,24 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Юго-Восточная Европа",
+"area": 88361,
+"landlocked": true,
+"currency": {
+"code": "RSD",
+"ru": "динар"
+},
+"borders": [
+"ba",
+"bg",
+"hr",
+"hu",
+"mk",
+"me",
+"ro"
+]
 },
 {
 "id": "sk",
@@ -797,7 +1446,22 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Центральная Европа",
+"area": 49037,
+"landlocked": true,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"at",
+"cz",
+"hu",
+"pl",
+"ua"
+]
 },
 {
 "id": "si",
@@ -814,7 +1478,21 @@
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Центральная Европа",
+"area": 20273,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"at",
+"hr",
+"it",
+"hu"
+]
 },
 {
 "id": "bo",
@@ -831,7 +1509,22 @@
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Южная Америка",
+"sub": "Южная Америка",
+"area": 1098581,
+"landlocked": true,
+"currency": {
+"code": "BOB",
+"ru": "боливиано"
+},
+"borders": [
+"ar",
+"br",
+"cl",
+"py",
+"pe"
+]
 },
 {
 "id": "cl",
@@ -848,7 +1541,20 @@
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Южная Америка",
+"sub": "Южная Америка",
+"area": 756102,
+"landlocked": false,
+"currency": {
+"code": "CLP",
+"ru": "песо"
+},
+"borders": [
+"ar",
+"bo",
+"pe"
+]
 },
 {
 "id": "co",
@@ -865,7 +1571,22 @@
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Южная Америка",
+"sub": "Южная Америка",
+"area": 1141748,
+"landlocked": false,
+"currency": {
+"code": "COP",
+"ru": "песо"
+},
+"borders": [
+"br",
+"ec",
+"pa",
+"pe",
+"ve"
+]
 },
 {
 "id": "cu",
@@ -882,7 +1603,13 @@
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Карибы",
+"area": 109884,
+"landlocked": false,
+"currency": null,
+"borders": []
 },
 {
 "id": "ec",
@@ -899,7 +1626,19 @@
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Южная Америка",
+"sub": "Южная Америка",
+"area": 276841,
+"landlocked": false,
+"currency": {
+"code": "USD",
+"ru": "доллар США"
+},
+"borders": [
+"co",
+"pe"
+]
 },
 {
 "id": "py",
@@ -916,7 +1655,20 @@
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Южная Америка",
+"sub": "Южная Америка",
+"area": 406752,
+"landlocked": true,
+"currency": {
+"code": "PYG",
+"ru": "гуарани"
+},
+"borders": [
+"ar",
+"bo",
+"br"
+]
 },
 {
 "id": "pe",
@@ -933,7 +1685,22 @@
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Южная Америка",
+"sub": "Южная Америка",
+"area": 1285216,
+"landlocked": false,
+"currency": {
+"code": "PEN",
+"ru": "соль"
+},
+"borders": [
+"bo",
+"br",
+"cl",
+"co",
+"ec"
+]
 },
 {
 "id": "uy",
@@ -950,7 +1717,19 @@
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Южная Америка",
+"sub": "Южная Америка",
+"area": 181034,
+"landlocked": false,
+"currency": {
+"code": "UYU",
+"ru": "песо"
+},
+"borders": [
+"ar",
+"br"
+]
 },
 {
 "id": "ve",
@@ -967,7 +1746,20 @@
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Южная Америка",
+"sub": "Южная Америка",
+"area": 916445,
+"landlocked": false,
+"currency": {
+"code": "VES",
+"ru": "боливар"
+},
+"borders": [
+"br",
+"co",
+"gy"
+]
 },
 {
 "id": "am",
@@ -984,7 +1776,21 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Западная Азия",
+"area": 29743,
+"landlocked": true,
+"currency": {
+"code": "AMD",
+"ru": "драм"
+},
+"borders": [
+"az",
+"ge",
+"ir",
+"tr"
+]
 },
 {
 "id": "az",
@@ -1001,7 +1807,22 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Западная Азия",
+"area": 86600,
+"landlocked": true,
+"currency": {
+"code": "AZN",
+"ru": "манат"
+},
+"borders": [
+"am",
+"ge",
+"ir",
+"ru",
+"tr"
+]
 },
 {
 "id": "ge",
@@ -1018,7 +1839,21 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Западная Азия",
+"area": 69700,
+"landlocked": false,
+"currency": {
+"code": "GEL",
+"ru": "лари"
+},
+"borders": [
+"am",
+"az",
+"ru",
+"tr"
+]
 },
 {
 "id": "id",
@@ -1035,7 +1870,20 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Юго-Восточная Азия",
+"area": 1904569,
+"landlocked": false,
+"currency": {
+"code": "IDR",
+"ru": "рупия"
+},
+"borders": [
+"tl",
+"my",
+"pg"
+]
 },
 {
 "id": "ir",
@@ -1052,7 +1900,24 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Южная Азия",
+"area": 1648195,
+"landlocked": false,
+"currency": {
+"code": "IRR",
+"ru": "риал"
+},
+"borders": [
+"af",
+"am",
+"az",
+"iq",
+"pk",
+"tr",
+"tm"
+]
 },
 {
 "id": "iq",
@@ -1069,7 +1934,23 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Западная Азия",
+"area": 438317,
+"landlocked": false,
+"currency": {
+"code": "IQD",
+"ru": "динар"
+},
+"borders": [
+"ir",
+"jo",
+"kw",
+"sa",
+"sy",
+"tr"
+]
 },
 {
 "id": "il",
@@ -1086,7 +1967,21 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Западная Азия",
+"area": 20770,
+"landlocked": false,
+"currency": {
+"code": "ILS",
+"ru": "шекель"
+},
+"borders": [
+"eg",
+"jo",
+"lb",
+"sy"
+]
 },
 {
 "id": "kz",
@@ -1103,7 +1998,22 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Центральная Азия",
+"area": 2724900,
+"landlocked": true,
+"currency": {
+"code": "KZT",
+"ru": "тенге"
+},
+"borders": [
+"cn",
+"kg",
+"ru",
+"tm",
+"uz"
+]
 },
 {
 "id": "my",
@@ -1120,7 +2030,20 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Юго-Восточная Азия",
+"area": 330803,
+"landlocked": false,
+"currency": {
+"code": "MYR",
+"ru": "ринггит"
+},
+"borders": [
+"bn",
+"id",
+"th"
+]
 },
 {
 "id": "mn",
@@ -1137,7 +2060,19 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Восточная Азия",
+"area": 1564110,
+"landlocked": true,
+"currency": {
+"code": "MNT",
+"ru": "тугрик"
+},
+"borders": [
+"cn",
+"ru"
+]
 },
 {
 "id": "kp",
@@ -1154,7 +2089,20 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Восточная Азия",
+"area": 120538,
+"landlocked": false,
+"currency": {
+"code": "KPW",
+"ru": "вона"
+},
+"borders": [
+"cn",
+"kr",
+"ru"
+]
 },
 {
 "id": "pk",
@@ -1171,7 +2119,21 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Южная Азия",
+"area": 881912,
+"landlocked": false,
+"currency": {
+"code": "PKR",
+"ru": "рупия"
+},
+"borders": [
+"af",
+"cn",
+"in",
+"ir"
+]
 },
 {
 "id": "ph",
@@ -1188,7 +2150,16 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Юго-Восточная Азия",
+"area": 342353,
+"landlocked": false,
+"currency": {
+"code": "PHP",
+"ru": "песо"
+},
+"borders": []
 },
 {
 "id": "sa",
@@ -1205,7 +2176,24 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Западная Азия",
+"area": 2149690,
+"landlocked": false,
+"currency": {
+"code": "SAR",
+"ru": "риял"
+},
+"borders": [
+"iq",
+"jo",
+"kw",
+"om",
+"qa",
+"ae",
+"ye"
+]
 },
 {
 "id": "sg",
@@ -1222,7 +2210,16 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Юго-Восточная Азия",
+"area": 710,
+"landlocked": false,
+"currency": {
+"code": "SGD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "th",
@@ -1239,7 +2236,21 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Юго-Восточная Азия",
+"area": 513120,
+"landlocked": false,
+"currency": {
+"code": "THB",
+"ru": "бат"
+},
+"borders": [
+"mm",
+"kh",
+"la",
+"my"
+]
 },
 {
 "id": "ae",
@@ -1256,7 +2267,19 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Западная Азия",
+"area": 83600,
+"landlocked": false,
+"currency": {
+"code": "AED",
+"ru": "дирхам"
+},
+"borders": [
+"om",
+"sa"
+]
 },
 {
 "id": "vn",
@@ -1273,7 +2296,20 @@
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Юго-Восточная Азия",
+"area": 331212,
+"landlocked": false,
+"currency": {
+"code": "VND",
+"ru": "донг"
+},
+"borders": [
+"kh",
+"cn",
+"la"
+]
 },
 {
 "id": "dz",
@@ -1290,7 +2326,23 @@
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Северная Африка",
+"area": 2381741,
+"landlocked": false,
+"currency": {
+"code": "DZD",
+"ru": "динар"
+},
+"borders": [
+"tn",
+"ly",
+"ne",
+"mr",
+"ml",
+"ma"
+]
 },
 {
 "id": "ke",
@@ -1307,7 +2359,22 @@
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 580367,
+"landlocked": false,
+"currency": {
+"code": "KES",
+"ru": "шиллинг"
+},
+"borders": [
+"et",
+"so",
+"ss",
+"tz",
+"ug"
+]
 },
 {
 "id": "ma",
@@ -1324,7 +2391,19 @@
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Северная Африка",
+"area": 446550,
+"landlocked": false,
+"currency": {
+"code": "MAD",
+"ru": "дирхам"
+},
+"borders": [
+"dz",
+"es"
+]
 },
 {
 "id": "ng",
@@ -1341,7 +2420,21 @@
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Западная Африка",
+"area": 923768,
+"landlocked": false,
+"currency": {
+"code": "NGN",
+"ru": "найра"
+},
+"borders": [
+"bj",
+"cm",
+"td",
+"ne"
+]
 },
 {
 "id": "za",
@@ -1358,7 +2451,23 @@
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Южная Африка",
+"area": 1221037,
+"landlocked": false,
+"currency": {
+"code": "ZAR",
+"ru": "рэнд"
+},
+"borders": [
+"bw",
+"ls",
+"mz",
+"na",
+"sz",
+"zw"
+]
 },
 {
 "id": "tn",
@@ -1375,7 +2484,19 @@
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Северная Африка",
+"area": 163610,
+"landlocked": false,
+"currency": {
+"code": "TND",
+"ru": "динар"
+},
+"borders": [
+"dz",
+"ly"
+]
 },
 {
 "id": "nz",
@@ -1392,7 +2513,16 @@
 "regionName": {
 "ru": "Океания",
 "en": "Oceania"
-}
+},
+"continent": "Океания",
+"sub": "Австралия и Новая Зеландия",
+"area": 270467,
+"landlocked": false,
+"currency": {
+"code": "NZD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "al",
@@ -1403,13 +2533,26 @@
 "en": "Albania"
 },
 "capital": {
-"ru": null,
+"ru": "Тирана",
 "en": "Tirana"
 },
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Юго-Восточная Европа",
+"area": 28748,
+"landlocked": false,
+"currency": {
+"code": "ALL",
+"ru": "лек"
+},
+"borders": [
+"me",
+"gr",
+"mk"
+]
 },
 {
 "id": "ad",
@@ -1420,13 +2563,25 @@
 "en": "Andorra"
 },
 "capital": {
-"ru": null,
+"ru": "Андорра-ла-Велья",
 "en": "Andorra la Vella"
 },
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Южная Европа",
+"area": 468,
+"landlocked": true,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"fr",
+"es"
+]
 },
 {
 "id": "ba",
@@ -1437,13 +2592,23 @@
 "en": "Bosnia and Herzegovina"
 },
 "capital": {
-"ru": null,
+"ru": "Сараево",
 "en": "Sarajevo"
 },
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Юго-Восточная Европа",
+"area": 51209,
+"landlocked": false,
+"currency": null,
+"borders": [
+"hr",
+"me",
+"rs"
+]
 },
 {
 "id": "li",
@@ -1454,13 +2619,25 @@
 "en": "Liechtenstein"
 },
 "capital": {
-"ru": null,
+"ru": "Вадуц",
 "en": "Vaduz"
 },
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Западная Европа",
+"area": 160,
+"landlocked": true,
+"currency": {
+"code": "CHF",
+"ru": "швейцарский франк"
+},
+"borders": [
+"at",
+"ch"
+]
 },
 {
 "id": "md",
@@ -1471,13 +2648,25 @@
 "en": "Moldova"
 },
 "capital": {
-"ru": null,
+"ru": "Кишинёв",
 "en": "Chișinău"
 },
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Восточная Европа",
+"area": 33846,
+"landlocked": true,
+"currency": {
+"code": "MDL",
+"ru": "лей"
+},
+"borders": [
+"ro",
+"ua"
+]
 },
 {
 "id": "me",
@@ -1488,13 +2677,27 @@
 "en": "Montenegro"
 },
 "capital": {
-"ru": null,
+"ru": "Подгорица",
 "en": "Podgorica"
 },
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Юго-Восточная Европа",
+"area": 13812,
+"landlocked": false,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"al",
+"ba",
+"hr",
+"rs"
+]
 },
 {
 "id": "mk",
@@ -1505,13 +2708,27 @@
 "en": "North Macedonia"
 },
 "capital": {
-"ru": null,
+"ru": "Скопье",
 "en": "Skopje"
 },
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Юго-Восточная Европа",
+"area": 25713,
+"landlocked": true,
+"currency": {
+"code": "MKD",
+"ru": "денар"
+},
+"borders": [
+"al",
+"bg",
+"gr",
+"rs"
+]
 },
 {
 "id": "sm",
@@ -1522,13 +2739,24 @@
 "en": "San Marino"
 },
 "capital": {
-"ru": null,
+"ru": "Сан-Марино",
 "en": "City of San Marino"
 },
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Южная Европа",
+"area": 61,
+"landlocked": true,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"it"
+]
 },
 {
 "id": "va",
@@ -1539,13 +2767,24 @@
 "en": "Vatican City"
 },
 "capital": {
-"ru": null,
+"ru": "Ватикан",
 "en": "Vatican City"
 },
 "regionName": {
 "ru": "Европа",
 "en": "Europe"
-}
+},
+"continent": "Европа",
+"sub": "Южная Европа",
+"area": 0,
+"landlocked": true,
+"currency": {
+"code": "EUR",
+"ru": "евро"
+},
+"borders": [
+"it"
+]
 },
 {
 "id": "ag",
@@ -1556,13 +2795,22 @@
 "en": "Antigua and Barbuda"
 },
 "capital": {
-"ru": null,
+"ru": "Сент-Джонс",
 "en": "Saint John's"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Карибы",
+"area": 442,
+"landlocked": false,
+"currency": {
+"code": "XCD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "bs",
@@ -1573,13 +2821,22 @@
 "en": "Bahamas"
 },
 "capital": {
-"ru": null,
+"ru": "Нассау",
 "en": "Nassau"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Карибы",
+"area": 13943,
+"landlocked": false,
+"currency": {
+"code": "BSD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "bb",
@@ -1590,13 +2847,22 @@
 "en": "Barbados"
 },
 "capital": {
-"ru": null,
+"ru": "Бриджтаун",
 "en": "Bridgetown"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Карибы",
+"area": 430,
+"landlocked": false,
+"currency": {
+"code": "BBD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "bz",
@@ -1607,13 +2873,25 @@
 "en": "Belize"
 },
 "capital": {
-"ru": null,
+"ru": "Бельмопан",
 "en": "Belmopan"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Центральная Америка",
+"area": 22966,
+"landlocked": false,
+"currency": {
+"code": "BZD",
+"ru": "доллар"
+},
+"borders": [
+"gt",
+"mx"
+]
 },
 {
 "id": "cr",
@@ -1624,13 +2902,25 @@
 "en": "Costa Rica"
 },
 "capital": {
-"ru": null,
+"ru": "Сан-Хосе",
 "en": "San José"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Центральная Америка",
+"area": 51100,
+"landlocked": false,
+"currency": {
+"code": "CRC",
+"ru": "колон"
+},
+"borders": [
+"ni",
+"pa"
+]
 },
 {
 "id": "dm",
@@ -1641,13 +2931,22 @@
 "en": "Dominica"
 },
 "capital": {
-"ru": null,
+"ru": "Розо",
 "en": "Roseau"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Карибы",
+"area": 751,
+"landlocked": false,
+"currency": {
+"code": "XCD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "do",
@@ -1658,13 +2957,24 @@
 "en": "Dominican Republic"
 },
 "capital": {
-"ru": null,
+"ru": "Санто-Доминго",
 "en": "Santo Domingo"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Карибы",
+"area": 48671,
+"landlocked": false,
+"currency": {
+"code": "DOP",
+"ru": "песо"
+},
+"borders": [
+"ht"
+]
 },
 {
 "id": "sv",
@@ -1675,13 +2985,25 @@
 "en": "El Salvador"
 },
 "capital": {
-"ru": null,
+"ru": "Сан-Сальвадор",
 "en": "San Salvador"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Центральная Америка",
+"area": 21041,
+"landlocked": false,
+"currency": {
+"code": "USD",
+"ru": "доллар США"
+},
+"borders": [
+"gt",
+"hn"
+]
 },
 {
 "id": "gd",
@@ -1692,13 +3014,22 @@
 "en": "Grenada"
 },
 "capital": {
-"ru": null,
+"ru": "Сент-Джорджес",
 "en": "St. George's"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Карибы",
+"area": 344,
+"landlocked": false,
+"currency": {
+"code": "XCD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "gt",
@@ -1709,13 +3040,27 @@
 "en": "Guatemala"
 },
 "capital": {
-"ru": null,
+"ru": "Гватемала",
 "en": "Guatemala City"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Центральная Америка",
+"area": 108889,
+"landlocked": false,
+"currency": {
+"code": "GTQ",
+"ru": "кетсаль"
+},
+"borders": [
+"bz",
+"sv",
+"hn",
+"mx"
+]
 },
 {
 "id": "gy",
@@ -1726,13 +3071,26 @@
 "en": "Guyana"
 },
 "capital": {
-"ru": null,
+"ru": "Джорджтаун",
 "en": "Georgetown"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Южная Америка",
+"sub": "Южная Америка",
+"area": 214969,
+"landlocked": false,
+"currency": {
+"code": "GYD",
+"ru": "доллар"
+},
+"borders": [
+"br",
+"sr",
+"ve"
+]
 },
 {
 "id": "ht",
@@ -1743,13 +3101,24 @@
 "en": "Haiti"
 },
 "capital": {
-"ru": null,
+"ru": "Порт-о-Пренс",
 "en": "Port-au-Prince"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Карибы",
+"area": 27750,
+"landlocked": false,
+"currency": {
+"code": "HTG",
+"ru": "гурд"
+},
+"borders": [
+"do"
+]
 },
 {
 "id": "hn",
@@ -1760,13 +3129,26 @@
 "en": "Honduras"
 },
 "capital": {
-"ru": null,
+"ru": "Тегусигальпа",
 "en": "Tegucigalpa"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Центральная Америка",
+"area": 112492,
+"landlocked": false,
+"currency": {
+"code": "HNL",
+"ru": "лемпира"
+},
+"borders": [
+"gt",
+"sv",
+"ni"
+]
 },
 {
 "id": "jm",
@@ -1777,13 +3159,22 @@
 "en": "Jamaica"
 },
 "capital": {
-"ru": null,
+"ru": "Кингстон",
 "en": "Kingston"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Карибы",
+"area": 10991,
+"landlocked": false,
+"currency": {
+"code": "JMD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "ni",
@@ -1794,13 +3185,25 @@
 "en": "Nicaragua"
 },
 "capital": {
-"ru": null,
+"ru": "Манагуа",
 "en": "Managua"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Центральная Америка",
+"area": 130373,
+"landlocked": false,
+"currency": {
+"code": "NIO",
+"ru": "кордоба"
+},
+"borders": [
+"cr",
+"hn"
+]
 },
 {
 "id": "pa",
@@ -1811,13 +3214,25 @@
 "en": "Panama"
 },
 "capital": {
-"ru": null,
+"ru": "Панама",
 "en": "Panama City"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Центральная Америка",
+"area": 75417,
+"landlocked": false,
+"currency": {
+"code": "USD",
+"ru": "доллар США"
+},
+"borders": [
+"co",
+"cr"
+]
 },
 {
 "id": "kn",
@@ -1828,13 +3243,22 @@
 "en": "Saint Kitts and Nevis"
 },
 "capital": {
-"ru": null,
+"ru": "Бастер",
 "en": "Basseterre"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Карибы",
+"area": 261,
+"landlocked": false,
+"currency": {
+"code": "XCD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "lc",
@@ -1845,13 +3269,22 @@
 "en": "Saint Lucia"
 },
 "capital": {
-"ru": null,
+"ru": "Кастри",
 "en": "Castries"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Карибы",
+"area": 616,
+"landlocked": false,
+"currency": {
+"code": "XCD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "vc",
@@ -1862,13 +3295,22 @@
 "en": "Saint Vincent and the Grenadines"
 },
 "capital": {
-"ru": null,
+"ru": "Кингстаун",
 "en": "Kingstown"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Карибы",
+"area": 389,
+"landlocked": false,
+"currency": {
+"code": "XCD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "sr",
@@ -1879,13 +3321,25 @@
 "en": "Suriname"
 },
 "capital": {
-"ru": null,
+"ru": "Парамарибо",
 "en": "Paramaribo"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Южная Америка",
+"sub": "Южная Америка",
+"area": 163820,
+"landlocked": false,
+"currency": {
+"code": "SRD",
+"ru": "доллар"
+},
+"borders": [
+"br",
+"gy"
+]
 },
 {
 "id": "tt",
@@ -1896,13 +3350,22 @@
 "en": "Trinidad and Tobago"
 },
 "capital": {
-"ru": null,
+"ru": "Порт-оф-Спейн",
 "en": "Port of Spain"
 },
 "regionName": {
 "ru": "Америка",
 "en": "the Americas"
-}
+},
+"continent": "Северная Америка",
+"sub": "Карибы",
+"area": 5130,
+"landlocked": false,
+"currency": {
+"code": "TTD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "af",
@@ -1913,13 +3376,29 @@
 "en": "Afghanistan"
 },
 "capital": {
-"ru": null,
+"ru": "Кабул",
 "en": "Kabul"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Южная Азия",
+"area": 652230,
+"landlocked": true,
+"currency": {
+"code": "AFN",
+"ru": "афгани"
+},
+"borders": [
+"ir",
+"pk",
+"tm",
+"uz",
+"tj",
+"cn"
+]
 },
 {
 "id": "bh",
@@ -1930,13 +3409,22 @@
 "en": "Bahrain"
 },
 "capital": {
-"ru": null,
+"ru": "Манама",
 "en": "Manama"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Западная Азия",
+"area": 765,
+"landlocked": false,
+"currency": {
+"code": "BHD",
+"ru": "динар"
+},
+"borders": []
 },
 {
 "id": "bd",
@@ -1947,13 +3435,25 @@
 "en": "Bangladesh"
 },
 "capital": {
-"ru": null,
+"ru": "Дакка",
 "en": "Dhaka"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Южная Азия",
+"area": 147570,
+"landlocked": false,
+"currency": {
+"code": "BDT",
+"ru": "така"
+},
+"borders": [
+"mm",
+"in"
+]
 },
 {
 "id": "bt",
@@ -1964,13 +3464,25 @@
 "en": "Bhutan"
 },
 "capital": {
-"ru": null,
+"ru": "Тхимпху",
 "en": "Thimphu"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Южная Азия",
+"area": 38394,
+"landlocked": true,
+"currency": {
+"code": "INR",
+"ru": "рупия"
+},
+"borders": [
+"cn",
+"in"
+]
 },
 {
 "id": "bn",
@@ -1981,13 +3493,24 @@
 "en": "Brunei"
 },
 "capital": {
-"ru": null,
+"ru": "Бандар-Сери-Бегаван",
 "en": "Bandar Seri Begawan"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Юго-Восточная Азия",
+"area": 5765,
+"landlocked": false,
+"currency": {
+"code": "BND",
+"ru": "доллар"
+},
+"borders": [
+"my"
+]
 },
 {
 "id": "kh",
@@ -1998,13 +3521,26 @@
 "en": "Cambodia"
 },
 "capital": {
-"ru": null,
+"ru": "Пномпень",
 "en": "Phnom Penh"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Юго-Восточная Азия",
+"area": 181035,
+"landlocked": false,
+"currency": {
+"code": "KHR",
+"ru": "риель"
+},
+"borders": [
+"la",
+"th",
+"vn"
+]
 },
 {
 "id": "jo",
@@ -2015,13 +3551,27 @@
 "en": "Jordan"
 },
 "capital": {
-"ru": null,
+"ru": "Амман",
 "en": "Amman"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Западная Азия",
+"area": 89342,
+"landlocked": false,
+"currency": {
+"code": "JOD",
+"ru": "динар"
+},
+"borders": [
+"iq",
+"il",
+"sa",
+"sy"
+]
 },
 {
 "id": "kw",
@@ -2032,13 +3582,25 @@
 "en": "Kuwait"
 },
 "capital": {
-"ru": null,
+"ru": "Эль-Кувейт",
 "en": "Kuwait City"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Западная Азия",
+"area": 17818,
+"landlocked": false,
+"currency": {
+"code": "KWD",
+"ru": "динар"
+},
+"borders": [
+"iq",
+"sa"
+]
 },
 {
 "id": "kg",
@@ -2049,13 +3611,27 @@
 "en": "Kyrgyzstan"
 },
 "capital": {
-"ru": null,
+"ru": "Бишкек",
 "en": "Bishkek"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Центральная Азия",
+"area": 199951,
+"landlocked": true,
+"currency": {
+"code": "KGS",
+"ru": "сом"
+},
+"borders": [
+"cn",
+"kz",
+"tj",
+"uz"
+]
 },
 {
 "id": "la",
@@ -2066,13 +3642,28 @@
 "en": "Laos"
 },
 "capital": {
-"ru": null,
+"ru": "Вьентьян",
 "en": "Vientiane"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Юго-Восточная Азия",
+"area": 236800,
+"landlocked": true,
+"currency": {
+"code": "LAK",
+"ru": "кип"
+},
+"borders": [
+"mm",
+"kh",
+"cn",
+"th",
+"vn"
+]
 },
 {
 "id": "lb",
@@ -2083,13 +3674,25 @@
 "en": "Lebanon"
 },
 "capital": {
-"ru": null,
+"ru": "Бейрут",
 "en": "Beirut"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Западная Азия",
+"area": 10452,
+"landlocked": false,
+"currency": {
+"code": "LBP",
+"ru": "фунт"
+},
+"borders": [
+"il",
+"sy"
+]
 },
 {
 "id": "mv",
@@ -2100,13 +3703,22 @@
 "en": "Maldives"
 },
 "capital": {
-"ru": null,
+"ru": "Мале",
 "en": "Malé"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Южная Азия",
+"area": 300,
+"landlocked": false,
+"currency": {
+"code": "MVR",
+"ru": "руфия"
+},
+"borders": []
 },
 {
 "id": "mm",
@@ -2117,13 +3729,28 @@
 "en": "Myanmar"
 },
 "capital": {
-"ru": null,
+"ru": "Нейпьидо",
 "en": "Naypyidaw"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Юго-Восточная Азия",
+"area": 676578,
+"landlocked": false,
+"currency": {
+"code": "MMK",
+"ru": "кьят"
+},
+"borders": [
+"bd",
+"cn",
+"in",
+"la",
+"th"
+]
 },
 {
 "id": "np",
@@ -2134,13 +3761,25 @@
 "en": "Nepal"
 },
 "capital": {
-"ru": null,
+"ru": "Катманду",
 "en": "Kathmandu"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Южная Азия",
+"area": 147181,
+"landlocked": true,
+"currency": {
+"code": "NPR",
+"ru": "рупия"
+},
+"borders": [
+"cn",
+"in"
+]
 },
 {
 "id": "om",
@@ -2151,13 +3790,26 @@
 "en": "Oman"
 },
 "capital": {
-"ru": null,
+"ru": "Маскат",
 "en": "Muscat"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Западная Азия",
+"area": 309500,
+"landlocked": false,
+"currency": {
+"code": "OMR",
+"ru": "риал"
+},
+"borders": [
+"sa",
+"ae",
+"ye"
+]
 },
 {
 "id": "qa",
@@ -2168,13 +3820,24 @@
 "en": "Qatar"
 },
 "capital": {
-"ru": null,
+"ru": "Доха",
 "en": "Doha"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Западная Азия",
+"area": 11586,
+"landlocked": false,
+"currency": {
+"code": "QAR",
+"ru": "риал"
+},
+"borders": [
+"sa"
+]
 },
 {
 "id": "lk",
@@ -2185,13 +3848,24 @@
 "en": "Sri Lanka"
 },
 "capital": {
-"ru": null,
+"ru": "Коломбо",
 "en": "Colombo"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Южная Азия",
+"area": 65610,
+"landlocked": false,
+"currency": {
+"code": "LKR",
+"ru": "рупия"
+},
+"borders": [
+"in"
+]
 },
 {
 "id": "sy",
@@ -2202,13 +3876,28 @@
 "en": "Syria"
 },
 "capital": {
-"ru": null,
+"ru": "Дамаск",
 "en": "Damascus"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Западная Азия",
+"area": 185180,
+"landlocked": false,
+"currency": {
+"code": "SYP",
+"ru": "фунт"
+},
+"borders": [
+"iq",
+"il",
+"jo",
+"lb",
+"tr"
+]
 },
 {
 "id": "tj",
@@ -2219,13 +3908,27 @@
 "en": "Tajikistan"
 },
 "capital": {
-"ru": null,
+"ru": "Душанбе",
 "en": "Dushanbe"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Центральная Азия",
+"area": 143100,
+"landlocked": true,
+"currency": {
+"code": "TJS",
+"ru": "сомони"
+},
+"borders": [
+"af",
+"cn",
+"kg",
+"uz"
+]
 },
 {
 "id": "tl",
@@ -2236,13 +3939,24 @@
 "en": "Timor-Leste"
 },
 "capital": {
-"ru": null,
+"ru": "Дили",
 "en": "Dili"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Юго-Восточная Азия",
+"area": 14874,
+"landlocked": false,
+"currency": {
+"code": "USD",
+"ru": "доллар США"
+},
+"borders": [
+"id"
+]
 },
 {
 "id": "tm",
@@ -2253,13 +3967,27 @@
 "en": "Turkmenistan"
 },
 "capital": {
-"ru": null,
+"ru": "Ашхабад",
 "en": "Ashgabat"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Центральная Азия",
+"area": 488100,
+"landlocked": true,
+"currency": {
+"code": "TMT",
+"ru": "манат"
+},
+"borders": [
+"af",
+"ir",
+"kz",
+"uz"
+]
 },
 {
 "id": "uz",
@@ -2270,13 +3998,28 @@
 "en": "Uzbekistan"
 },
 "capital": {
-"ru": null,
+"ru": "Ташкент",
 "en": "Tashkent"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Центральная Азия",
+"area": 447400,
+"landlocked": true,
+"currency": {
+"code": "UZS",
+"ru": "сум"
+},
+"borders": [
+"af",
+"kz",
+"kg",
+"tj",
+"tm"
+]
 },
 {
 "id": "ye",
@@ -2287,13 +4030,25 @@
 "en": "Yemen"
 },
 "capital": {
-"ru": null,
+"ru": "Сана",
 "en": "Sana'a"
 },
 "regionName": {
 "ru": "Азия",
 "en": "Asia"
-}
+},
+"continent": "Азия",
+"sub": "Западная Азия",
+"area": 527968,
+"landlocked": false,
+"currency": {
+"code": "YER",
+"ru": "риал"
+},
+"borders": [
+"om",
+"sa"
+]
 },
 {
 "id": "ao",
@@ -2304,13 +4059,27 @@
 "en": "Angola"
 },
 "capital": {
-"ru": null,
+"ru": "Луанда",
 "en": "Luanda"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Центральная Африка",
+"area": 1246700,
+"landlocked": false,
+"currency": {
+"code": "AOA",
+"ru": "кванза"
+},
+"borders": [
+"cg",
+"cd",
+"zm",
+"na"
+]
 },
 {
 "id": "bj",
@@ -2321,13 +4090,27 @@
 "en": "Benin"
 },
 "capital": {
-"ru": null,
+"ru": "Порто-Ново",
 "en": "Porto-Novo"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Западная Африка",
+"area": 112622,
+"landlocked": false,
+"currency": {
+"code": "XOF",
+"ru": "франк КФА"
+},
+"borders": [
+"bf",
+"ne",
+"ng",
+"tg"
+]
 },
 {
 "id": "bw",
@@ -2338,13 +4121,27 @@
 "en": "Botswana"
 },
 "capital": {
-"ru": null,
+"ru": "Габороне",
 "en": "Gaborone"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Южная Африка",
+"area": 582000,
+"landlocked": true,
+"currency": {
+"code": "BWP",
+"ru": "пула"
+},
+"borders": [
+"na",
+"za",
+"zm",
+"zw"
+]
 },
 {
 "id": "bf",
@@ -2355,13 +4152,29 @@
 "en": "Burkina Faso"
 },
 "capital": {
-"ru": null,
+"ru": "Уагадугу",
 "en": "Ouagadougou"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Западная Африка",
+"area": 272967,
+"landlocked": true,
+"currency": {
+"code": "XOF",
+"ru": "франк КФА"
+},
+"borders": [
+"bj",
+"ci",
+"gh",
+"ml",
+"ne",
+"tg"
+]
 },
 {
 "id": "bi",
@@ -2372,13 +4185,26 @@
 "en": "Burundi"
 },
 "capital": {
-"ru": null,
+"ru": "Гитега",
 "en": "Gitega"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 27834,
+"landlocked": true,
+"currency": {
+"code": "BIF",
+"ru": "франк"
+},
+"borders": [
+"cd",
+"rw",
+"tz"
+]
 },
 {
 "id": "cm",
@@ -2389,13 +4215,29 @@
 "en": "Cameroon"
 },
 "capital": {
-"ru": null,
+"ru": "Яунде",
 "en": "Yaoundé"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Центральная Африка",
+"area": 475442,
+"landlocked": false,
+"currency": {
+"code": "XAF",
+"ru": "франк КФА"
+},
+"borders": [
+"cf",
+"td",
+"cg",
+"gq",
+"ga",
+"ng"
+]
 },
 {
 "id": "cv",
@@ -2406,13 +4248,22 @@
 "en": "Cape Verde"
 },
 "capital": {
-"ru": null,
+"ru": "Прая",
 "en": "Praia"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Западная Африка",
+"area": 4033,
+"landlocked": false,
+"currency": {
+"code": "CVE",
+"ru": "эскудо"
+},
+"borders": []
 },
 {
 "id": "cf",
@@ -2423,13 +4274,29 @@
 "en": "Central African Republic"
 },
 "capital": {
-"ru": null,
+"ru": "Банги",
 "en": "Bangui"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Центральная Африка",
+"area": 622984,
+"landlocked": true,
+"currency": {
+"code": "XAF",
+"ru": "франк КФА"
+},
+"borders": [
+"cm",
+"td",
+"cd",
+"cg",
+"ss",
+"sd"
+]
 },
 {
 "id": "td",
@@ -2440,13 +4307,29 @@
 "en": "Chad"
 },
 "capital": {
-"ru": null,
+"ru": "Нджамена",
 "en": "N'Djamena"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Центральная Африка",
+"area": 1284000,
+"landlocked": true,
+"currency": {
+"code": "XAF",
+"ru": "франк КФА"
+},
+"borders": [
+"cm",
+"cf",
+"ly",
+"ne",
+"ng",
+"sd"
+]
 },
 {
 "id": "km",
@@ -2457,13 +4340,22 @@
 "en": "Comoros"
 },
 "capital": {
-"ru": null,
+"ru": "Морони",
 "en": "Moroni"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 1862,
+"landlocked": false,
+"currency": {
+"code": "KMF",
+"ru": "франк"
+},
+"borders": []
 },
 {
 "id": "cd",
@@ -2474,13 +4366,32 @@
 "en": "DR Congo"
 },
 "capital": {
-"ru": null,
+"ru": "Киншаса",
 "en": "Kinshasa"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Центральная Африка",
+"area": 2344858,
+"landlocked": false,
+"currency": {
+"code": "CDF",
+"ru": "франк"
+},
+"borders": [
+"ao",
+"bi",
+"cf",
+"cg",
+"rw",
+"ss",
+"tz",
+"ug",
+"zm"
+]
 },
 {
 "id": "dj",
@@ -2491,13 +4402,26 @@
 "en": "Djibouti"
 },
 "capital": {
-"ru": null,
+"ru": "Джибути",
 "en": "Djibouti"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 23200,
+"landlocked": false,
+"currency": {
+"code": "DJF",
+"ru": "франк"
+},
+"borders": [
+"er",
+"et",
+"so"
+]
 },
 {
 "id": "gq",
@@ -2508,13 +4432,25 @@
 "en": "Equatorial Guinea"
 },
 "capital": {
-"ru": null,
+"ru": "Малабо",
 "en": "Malabo"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Центральная Африка",
+"area": 28051,
+"landlocked": false,
+"currency": {
+"code": "XAF",
+"ru": "франк КФА"
+},
+"borders": [
+"cm",
+"ga"
+]
 },
 {
 "id": "er",
@@ -2525,20 +4461,33 @@
 "en": "Eritrea"
 },
 "capital": {
-"ru": null,
+"ru": "Асмэра",
 "en": "Asmara"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 117600,
+"landlocked": false,
+"currency": {
+"code": "ERN",
+"ru": "накфа"
+},
+"borders": [
+"dj",
+"et",
+"sd"
+]
 },
 {
 "id": "sz",
 "tier": 3,
 "region": "Africa",
 "name": {
-"ru": "Свазиленд",
+"ru": "Эсватини",
 "en": "Eswatini"
 },
 "capital": {
@@ -2548,7 +4497,19 @@
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Южная Африка",
+"area": 17364,
+"landlocked": true,
+"currency": {
+"code": "ZAR",
+"ru": "рэнд"
+},
+"borders": [
+"mz",
+"za"
+]
 },
 {
 "id": "et",
@@ -2559,13 +4520,29 @@
 "en": "Ethiopia"
 },
 "capital": {
-"ru": null,
+"ru": "Аддис-Абеба",
 "en": "Addis Ababa"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 1104300,
+"landlocked": true,
+"currency": {
+"code": "ETB",
+"ru": "быр"
+},
+"borders": [
+"dj",
+"er",
+"ke",
+"so",
+"ss",
+"sd"
+]
 },
 {
 "id": "ga",
@@ -2576,13 +4553,26 @@
 "en": "Gabon"
 },
 "capital": {
-"ru": null,
+"ru": "Либревиль",
 "en": "Libreville"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Центральная Африка",
+"area": 267668,
+"landlocked": false,
+"currency": {
+"code": "XAF",
+"ru": "франк КФА"
+},
+"borders": [
+"cm",
+"cg",
+"gq"
+]
 },
 {
 "id": "gm",
@@ -2593,13 +4583,24 @@
 "en": "Gambia"
 },
 "capital": {
-"ru": null,
+"ru": "Банжул",
 "en": "Banjul"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Западная Африка",
+"area": 10689,
+"landlocked": false,
+"currency": {
+"code": "GMD",
+"ru": "даласи"
+},
+"borders": [
+"sn"
+]
 },
 {
 "id": "gh",
@@ -2610,13 +4611,26 @@
 "en": "Ghana"
 },
 "capital": {
-"ru": null,
+"ru": "Аккра",
 "en": "Accra"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Западная Африка",
+"area": 238533,
+"landlocked": false,
+"currency": {
+"code": "GHS",
+"ru": "седи"
+},
+"borders": [
+"bf",
+"ci",
+"tg"
+]
 },
 {
 "id": "gn",
@@ -2627,13 +4641,29 @@
 "en": "Guinea"
 },
 "capital": {
-"ru": null,
+"ru": "Конакри",
 "en": "Conakry"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Западная Африка",
+"area": 245857,
+"landlocked": false,
+"currency": {
+"code": "GNF",
+"ru": "франк"
+},
+"borders": [
+"ci",
+"gw",
+"lr",
+"ml",
+"sn",
+"sl"
+]
 },
 {
 "id": "gw",
@@ -2644,13 +4674,25 @@
 "en": "Guinea-Bissau"
 },
 "capital": {
-"ru": null,
+"ru": "Бисау",
 "en": "Bissau"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Западная Африка",
+"area": 36125,
+"landlocked": false,
+"currency": {
+"code": "XOF",
+"ru": "франк КФА"
+},
+"borders": [
+"gn",
+"sn"
+]
 },
 {
 "id": "ci",
@@ -2661,13 +4703,28 @@
 "en": "Ivory Coast"
 },
 "capital": {
-"ru": null,
+"ru": "Ямусукро",
 "en": "Yamoussoukro"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Западная Африка",
+"area": 322463,
+"landlocked": false,
+"currency": {
+"code": "XOF",
+"ru": "франк КФА"
+},
+"borders": [
+"bf",
+"gh",
+"gn",
+"lr",
+"ml"
+]
 },
 {
 "id": "ls",
@@ -2678,13 +4735,24 @@
 "en": "Lesotho"
 },
 "capital": {
-"ru": null,
+"ru": "Масеру",
 "en": "Maseru"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Южная Африка",
+"area": 30355,
+"landlocked": true,
+"currency": {
+"code": "ZAR",
+"ru": "рэнд"
+},
+"borders": [
+"za"
+]
 },
 {
 "id": "lr",
@@ -2695,13 +4763,26 @@
 "en": "Liberia"
 },
 "capital": {
-"ru": null,
+"ru": "Монровия",
 "en": "Monrovia"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Западная Африка",
+"area": 111369,
+"landlocked": false,
+"currency": {
+"code": "LRD",
+"ru": "доллар"
+},
+"borders": [
+"gn",
+"ci",
+"sl"
+]
 },
 {
 "id": "ly",
@@ -2712,13 +4793,29 @@
 "en": "Libya"
 },
 "capital": {
-"ru": null,
+"ru": "Триполи",
 "en": "Tripoli"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Северная Африка",
+"area": 1759540,
+"landlocked": false,
+"currency": {
+"code": "LYD",
+"ru": "динар"
+},
+"borders": [
+"dz",
+"td",
+"eg",
+"ne",
+"sd",
+"tn"
+]
 },
 {
 "id": "mg",
@@ -2729,13 +4826,22 @@
 "en": "Madagascar"
 },
 "capital": {
-"ru": null,
+"ru": "Антананариву",
 "en": "Antananarivo"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 587041,
+"landlocked": false,
+"currency": {
+"code": "MGA",
+"ru": "ариари"
+},
+"borders": []
 },
 {
 "id": "mw",
@@ -2746,13 +4852,26 @@
 "en": "Malawi"
 },
 "capital": {
-"ru": null,
+"ru": "Лилонгве",
 "en": "Lilongwe"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 118484,
+"landlocked": true,
+"currency": {
+"code": "MWK",
+"ru": "квача"
+},
+"borders": [
+"mz",
+"tz",
+"zm"
+]
 },
 {
 "id": "ml",
@@ -2763,13 +4882,30 @@
 "en": "Mali"
 },
 "capital": {
-"ru": null,
+"ru": "Бамако",
 "en": "Bamako"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Западная Африка",
+"area": 1240192,
+"landlocked": true,
+"currency": {
+"code": "XOF",
+"ru": "франк КФА"
+},
+"borders": [
+"dz",
+"bf",
+"gn",
+"ci",
+"mr",
+"ne",
+"sn"
+]
 },
 {
 "id": "mr",
@@ -2780,13 +4916,26 @@
 "en": "Mauritania"
 },
 "capital": {
-"ru": null,
+"ru": "Нуакшот",
 "en": "Nouakchott"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Западная Африка",
+"area": 1030700,
+"landlocked": false,
+"currency": {
+"code": "MRU",
+"ru": "угия"
+},
+"borders": [
+"dz",
+"ml",
+"sn"
+]
 },
 {
 "id": "mu",
@@ -2797,13 +4946,22 @@
 "en": "Mauritius"
 },
 "capital": {
-"ru": null,
+"ru": "Порт-Луи",
 "en": "Port Louis"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 2040,
+"landlocked": false,
+"currency": {
+"code": "MUR",
+"ru": "рупия"
+},
+"borders": []
 },
 {
 "id": "mz",
@@ -2814,13 +4972,29 @@
 "en": "Mozambique"
 },
 "capital": {
-"ru": null,
+"ru": "Мапуту",
 "en": "Maputo"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 801590,
+"landlocked": false,
+"currency": {
+"code": "MZN",
+"ru": "метикал"
+},
+"borders": [
+"mw",
+"za",
+"sz",
+"tz",
+"zm",
+"zw"
+]
 },
 {
 "id": "na",
@@ -2831,13 +5005,27 @@
 "en": "Namibia"
 },
 "capital": {
-"ru": null,
+"ru": "Виндхук",
 "en": "Windhoek"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Южная Африка",
+"area": 825615,
+"landlocked": false,
+"currency": {
+"code": "NAD",
+"ru": "доллар"
+},
+"borders": [
+"ao",
+"bw",
+"za",
+"zm"
+]
 },
 {
 "id": "ne",
@@ -2848,13 +5036,30 @@
 "en": "Niger"
 },
 "capital": {
-"ru": null,
+"ru": "Ниамей",
 "en": "Niamey"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Западная Африка",
+"area": 1267000,
+"landlocked": true,
+"currency": {
+"code": "XOF",
+"ru": "франк КФА"
+},
+"borders": [
+"dz",
+"bj",
+"bf",
+"td",
+"ly",
+"ml",
+"ng"
+]
 },
 {
 "id": "cg",
@@ -2865,13 +5070,28 @@
 "en": "Republic of the Congo"
 },
 "capital": {
-"ru": null,
+"ru": "Браззавиль",
 "en": "Brazzaville"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Центральная Африка",
+"area": 342000,
+"landlocked": false,
+"currency": {
+"code": "XAF",
+"ru": "франк КФА"
+},
+"borders": [
+"ao",
+"cm",
+"cf",
+"cd",
+"ga"
+]
 },
 {
 "id": "rw",
@@ -2882,13 +5102,27 @@
 "en": "Rwanda"
 },
 "capital": {
-"ru": null,
+"ru": "Кигали",
 "en": "Kigali"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 26338,
+"landlocked": true,
+"currency": {
+"code": "RWF",
+"ru": "франк"
+},
+"borders": [
+"bi",
+"cd",
+"tz",
+"ug"
+]
 },
 {
 "id": "sn",
@@ -2899,13 +5133,28 @@
 "en": "Senegal"
 },
 "capital": {
-"ru": null,
+"ru": "Дакар",
 "en": "Dakar"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Западная Африка",
+"area": 196722,
+"landlocked": false,
+"currency": {
+"code": "XOF",
+"ru": "франк КФА"
+},
+"borders": [
+"gm",
+"gn",
+"gw",
+"ml",
+"mr"
+]
 },
 {
 "id": "sc",
@@ -2916,13 +5165,22 @@
 "en": "Seychelles"
 },
 "capital": {
-"ru": null,
+"ru": "Виктория",
 "en": "Victoria"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 452,
+"landlocked": false,
+"currency": {
+"code": "SCR",
+"ru": "рупия"
+},
+"borders": []
 },
 {
 "id": "sl",
@@ -2933,13 +5191,25 @@
 "en": "Sierra Leone"
 },
 "capital": {
-"ru": null,
+"ru": "Фритаун",
 "en": "Freetown"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Западная Африка",
+"area": 71740,
+"landlocked": false,
+"currency": {
+"code": "SLL",
+"ru": "леоне"
+},
+"borders": [
+"gn",
+"lr"
+]
 },
 {
 "id": "so",
@@ -2950,13 +5220,26 @@
 "en": "Somalia"
 },
 "capital": {
-"ru": null,
+"ru": "Могадишо",
 "en": "Mogadishu"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 637657,
+"landlocked": false,
+"currency": {
+"code": "SOS",
+"ru": "шиллинг"
+},
+"borders": [
+"dj",
+"et",
+"ke"
+]
 },
 {
 "id": "ss",
@@ -2967,13 +5250,29 @@
 "en": "South Sudan"
 },
 "capital": {
-"ru": null,
+"ru": "Джуба",
 "en": "Juba"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Центральная Африка",
+"area": 619745,
+"landlocked": true,
+"currency": {
+"code": "SSP",
+"ru": "фунт"
+},
+"borders": [
+"cf",
+"cd",
+"et",
+"ke",
+"sd",
+"ug"
+]
 },
 {
 "id": "sd",
@@ -2984,13 +5283,30 @@
 "en": "Sudan"
 },
 "capital": {
-"ru": null,
+"ru": "Хартум",
 "en": "Khartoum"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Северная Африка",
+"area": 1886068,
+"landlocked": false,
+"currency": {
+"code": "SDG",
+"ru": "фунт"
+},
+"borders": [
+"cf",
+"td",
+"eg",
+"er",
+"et",
+"ly",
+"ss"
+]
 },
 {
 "id": "st",
@@ -3001,13 +5317,22 @@
 "en": "São Tomé and Príncipe"
 },
 "capital": {
-"ru": null,
+"ru": "Сан-Томе",
 "en": "São Tomé"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Центральная Африка",
+"area": 964,
+"landlocked": false,
+"currency": {
+"code": "STN",
+"ru": "добра"
+},
+"borders": []
 },
 {
 "id": "tz",
@@ -3018,13 +5343,31 @@
 "en": "Tanzania"
 },
 "capital": {
-"ru": null,
+"ru": "Додома",
 "en": "Dodoma"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 945087,
+"landlocked": false,
+"currency": {
+"code": "TZS",
+"ru": "шиллинг"
+},
+"borders": [
+"bi",
+"cd",
+"ke",
+"mw",
+"mz",
+"rw",
+"ug",
+"zm"
+]
 },
 {
 "id": "tg",
@@ -3035,13 +5378,26 @@
 "en": "Togo"
 },
 "capital": {
-"ru": null,
+"ru": "Ломе",
 "en": "Lomé"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Западная Африка",
+"area": 56785,
+"landlocked": false,
+"currency": {
+"code": "XOF",
+"ru": "франк КФА"
+},
+"borders": [
+"bj",
+"bf",
+"gh"
+]
 },
 {
 "id": "ug",
@@ -3052,13 +5408,28 @@
 "en": "Uganda"
 },
 "capital": {
-"ru": null,
+"ru": "Кампала",
 "en": "Kampala"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 241550,
+"landlocked": true,
+"currency": {
+"code": "UGX",
+"ru": "шиллинг"
+},
+"borders": [
+"cd",
+"ke",
+"rw",
+"ss",
+"tz"
+]
 },
 {
 "id": "zm",
@@ -3069,13 +5440,31 @@
 "en": "Zambia"
 },
 "capital": {
-"ru": null,
+"ru": "Лусака",
 "en": "Lusaka"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 752612,
+"landlocked": true,
+"currency": {
+"code": "ZMW",
+"ru": "квача"
+},
+"borders": [
+"ao",
+"bw",
+"cd",
+"mw",
+"mz",
+"na",
+"tz",
+"zw"
+]
 },
 {
 "id": "zw",
@@ -3086,13 +5475,27 @@
 "en": "Zimbabwe"
 },
 "capital": {
-"ru": null,
+"ru": "Хараре",
 "en": "Harare"
 },
 "regionName": {
 "ru": "Африка",
 "en": "Africa"
-}
+},
+"continent": "Африка",
+"sub": "Восточная Африка",
+"area": 390757,
+"landlocked": true,
+"currency": {
+"code": "BWP",
+"ru": "пула"
+},
+"borders": [
+"bw",
+"mz",
+"za",
+"zm"
+]
 },
 {
 "id": "fj",
@@ -3103,13 +5506,22 @@
 "en": "Fiji"
 },
 "capital": {
-"ru": null,
+"ru": "Сува",
 "en": "Suva"
 },
 "regionName": {
 "ru": "Океания",
 "en": "Oceania"
-}
+},
+"continent": "Океания",
+"sub": "Меланезия",
+"area": 18272,
+"landlocked": false,
+"currency": {
+"code": "FJD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "ki",
@@ -3120,13 +5532,22 @@
 "en": "Kiribati"
 },
 "capital": {
-"ru": null,
+"ru": "Южная Тарава",
 "en": "South Tarawa"
 },
 "regionName": {
 "ru": "Океания",
 "en": "Oceania"
-}
+},
+"continent": "Океания",
+"sub": "Микронезия",
+"area": 811,
+"landlocked": false,
+"currency": {
+"code": "AUD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "mh",
@@ -3137,13 +5558,22 @@
 "en": "Marshall Islands"
 },
 "capital": {
-"ru": null,
+"ru": "Маджуро",
 "en": "Majuro"
 },
 "regionName": {
 "ru": "Океания",
 "en": "Oceania"
-}
+},
+"continent": "Океания",
+"sub": "Микронезия",
+"area": 181,
+"landlocked": false,
+"currency": {
+"code": "USD",
+"ru": "доллар США"
+},
+"borders": []
 },
 {
 "id": "fm",
@@ -3154,13 +5584,19 @@
 "en": "Micronesia"
 },
 "capital": {
-"ru": null,
+"ru": "Паликир",
 "en": "Palikir"
 },
 "regionName": {
 "ru": "Океания",
 "en": "Oceania"
-}
+},
+"continent": "Океания",
+"sub": "Микронезия",
+"area": 702,
+"landlocked": false,
+"currency": null,
+"borders": []
 },
 {
 "id": "nr",
@@ -3177,7 +5613,16 @@
 "regionName": {
 "ru": "Океания",
 "en": "Oceania"
-}
+},
+"continent": "Океания",
+"sub": "Микронезия",
+"area": 21,
+"landlocked": false,
+"currency": {
+"code": "AUD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "pw",
@@ -3188,13 +5633,22 @@
 "en": "Palau"
 },
 "capital": {
-"ru": null,
+"ru": "Нгерулмуд",
 "en": "Ngerulmud"
 },
 "regionName": {
 "ru": "Океания",
 "en": "Oceania"
-}
+},
+"continent": "Океания",
+"sub": "Микронезия",
+"area": 459,
+"landlocked": false,
+"currency": {
+"code": "USD",
+"ru": "доллар США"
+},
+"borders": []
 },
 {
 "id": "pg",
@@ -3205,13 +5659,24 @@
 "en": "Papua New Guinea"
 },
 "capital": {
-"ru": null,
+"ru": "Порт-Морсби",
 "en": "Port Moresby"
 },
 "regionName": {
 "ru": "Океания",
 "en": "Oceania"
-}
+},
+"continent": "Океания",
+"sub": "Меланезия",
+"area": 462840,
+"landlocked": false,
+"currency": {
+"code": "PGK",
+"ru": "кина"
+},
+"borders": [
+"id"
+]
 },
 {
 "id": "ws",
@@ -3222,13 +5687,22 @@
 "en": "Samoa"
 },
 "capital": {
-"ru": null,
+"ru": "Апиа",
 "en": "Apia"
 },
 "regionName": {
 "ru": "Океания",
 "en": "Oceania"
-}
+},
+"continent": "Океания",
+"sub": "Полинезия",
+"area": 2842,
+"landlocked": false,
+"currency": {
+"code": "WST",
+"ru": "тала"
+},
+"borders": []
 },
 {
 "id": "sb",
@@ -3239,13 +5713,22 @@
 "en": "Solomon Islands"
 },
 "capital": {
-"ru": null,
+"ru": "Хониара",
 "en": "Honiara"
 },
 "regionName": {
 "ru": "Океания",
 "en": "Oceania"
-}
+},
+"continent": "Океания",
+"sub": "Меланезия",
+"area": 28896,
+"landlocked": false,
+"currency": {
+"code": "SBD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "to",
@@ -3256,13 +5739,22 @@
 "en": "Tonga"
 },
 "capital": {
-"ru": null,
+"ru": "Нукуалофа",
 "en": "Nuku'alofa"
 },
 "regionName": {
 "ru": "Океания",
 "en": "Oceania"
-}
+},
+"continent": "Океания",
+"sub": "Полинезия",
+"area": 747,
+"landlocked": false,
+"currency": {
+"code": "TOP",
+"ru": "паанга"
+},
+"borders": []
 },
 {
 "id": "tv",
@@ -3273,13 +5765,22 @@
 "en": "Tuvalu"
 },
 "capital": {
-"ru": null,
+"ru": "Фунафути",
 "en": "Funafuti"
 },
 "regionName": {
 "ru": "Океания",
 "en": "Oceania"
-}
+},
+"continent": "Океания",
+"sub": "Полинезия",
+"area": 26,
+"landlocked": false,
+"currency": {
+"code": "AUD",
+"ru": "доллар"
+},
+"borders": []
 },
 {
 "id": "vu",
@@ -3290,13 +5791,22 @@
 "en": "Vanuatu"
 },
 "capital": {
-"ru": null,
+"ru": "Порт-Вила",
 "en": "Port Vila"
 },
 "regionName": {
 "ru": "Океания",
 "en": "Oceania"
-}
+},
+"continent": "Океания",
+"sub": "Меланезия",
+"area": 12189,
+"landlocked": false,
+"currency": {
+"code": "VUV",
+"ru": "вату"
+},
+"borders": []
 }
 ]
 }
