@@ -11,6 +11,7 @@
     owl: REMOTE + '4a721e32-b2f8-4725-a444-e8e7b91cb2d2.webp',
   };
   const ART = {};
+  const LOCAL_ART = false; // set true once art/*.webp are copied next to index.html
 
   // Island hotspots, in percent of the 9:16 map art.
   const ISLANDS = [
@@ -18,7 +19,7 @@
     { id: 'capitals', name: 'Столицы',           x: 68, y: 34, unlock: 2 },
     { id: 'flags',    name: 'Флаги',             x: 34, y: 50, unlock: 1 },
     { id: 'animals',  name: 'Животные',          x: 68, y: 67, unlock: 4, soon: true },
-    { id: 'review',   name: 'Повторение',        x: 42, y: 86, unlock: 1, review: true },
+    { id: 'review',   name: 'Повторение',        x: 42, y: 80, unlock: 1, review: true },
   ];
 
   const XP_CORRECT = 10, XP_COMBO = 5, XP_LESSON = 20;
@@ -54,10 +55,8 @@
 
   function preload(url) { return new Promise((res) => { const i = new Image(); i.onload = () => res(true); i.onerror = () => res(false); i.src = url; }); }
   async function resolveArt() {
-    for (const k of Object.keys(ART_REMOTE)) {
-      const local = 'art/' + k + '.webp';
-      ART[k] = (await preload(local)) ? local : ART_REMOTE[k];
-    }
+    for (const k of Object.keys(ART_REMOTE)) ART[k] = LOCAL_ART ? 'art/' + k + '.webp' : ART_REMOTE[k];
+    await Promise.all(Object.values(ART).map(preload));
     app.style.backgroundImage = 'url(' + ART.sky + ')';
   }
 
@@ -207,7 +206,7 @@
     if (!t.retry) run.total++;
     if (correct) {
       if (!t.retry && !t.missed) { run.firstTry++; run.combo++; run.xp += XP_CORRECT + (run.combo >= 3 ? XP_COMBO : 0); }
-      if (!t.retry) srsHit(id, true);
+      if (!t.retry && run.review) srsHit(id, true);
     } else {
       run.combo = 0;
       t.missed = true;
