@@ -40,7 +40,7 @@
   const ISLANDS = [
     { id: 'dino',     name: 'Динозавры',  page: 6, x: 32, y: 24, unlock: 3, kind: 'facts' },
     { id: 'sport',    name: 'Спорт',      page: 6, x: 69, y: 40, unlock: 4, kind: 'facts' },
-    { id: 'riddle',   name: 'Загадки Фили', page: 6, x: 26, y: 57, unlock: 2, mode: 'riddle' },
+    { id: 'riddle',   name: 'Загадки Фили', page: 6, x: 30, y: 57, unlock: 2, mode: 'riddle' },
     { id: 'chrono',   name: 'Машина времени', page: 6, x: 70, y: 75, unlock: 5, mode: 'chrono' },
     { id: 'art',      name: 'Искусство',  page: 5, x: 35, y: 28, unlock: 5, kind: 'facts' },
     { id: 'science',  name: 'Человек и наука', page: 5, x: 66, y: 63, unlock: 6, kind: 'facts' },
