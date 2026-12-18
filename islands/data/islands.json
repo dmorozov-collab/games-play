@@ -1,0 +1,522 @@
+{
+ "islands": [
+  {
+   "id": "flags",
+   "lessons": [
+    {
+     "countries": [
+      "fi",
+      "fr",
+      "de",
+      "gr",
+      "ie",
+      "it"
+     ],
+     "difficulty": 1
+    },
+    {
+     "countries": [
+      "nl",
+      "no",
+      "pl",
+      "pt",
+      "ru",
+      "es"
+     ],
+     "difficulty": 1
+    },
+    {
+     "countries": [
+      "se",
+      "ch",
+      "ua",
+      "gb",
+      "ar",
+      "br"
+     ],
+     "difficulty": 1
+    },
+    {
+     "countries": [
+      "ca",
+      "mx",
+      "us",
+      "cn",
+      "in",
+      "jp"
+     ],
+     "difficulty": 1
+    },
+    {
+     "countries": [
+      "kr",
+      "tr",
+      "eg",
+      "au"
+     ],
+     "difficulty": 1
+    },
+    {
+     "countries": [
+      "at",
+      "by",
+      "be",
+      "bg",
+      "hr",
+      "cy"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "cz",
+      "dk",
+      "ee",
+      "hu",
+      "is",
+      "lv"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "lt",
+      "lu",
+      "mt",
+      "mc",
+      "ro",
+      "rs"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "sk",
+      "si",
+      "bo",
+      "cl",
+      "co",
+      "cu"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "ec",
+      "py",
+      "pe",
+      "uy",
+      "ve",
+      "am"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "az",
+      "ge",
+      "id",
+      "ir",
+      "iq",
+      "il"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "kz",
+      "my",
+      "mn",
+      "kp",
+      "pk",
+      "ph"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "sa",
+      "sg",
+      "th",
+      "ae",
+      "vn",
+      "dz"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "ke",
+      "ma",
+      "ng",
+      "za",
+      "tn",
+      "nz"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "al",
+      "ad",
+      "ba",
+      "li",
+      "md",
+      "me"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "mk",
+      "sm",
+      "va",
+      "ag",
+      "bs",
+      "bb"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "bz",
+      "cr",
+      "dm",
+      "do",
+      "sv",
+      "gd"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "gt",
+      "gy",
+      "ht",
+      "hn",
+      "jm",
+      "ni"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "pa",
+      "kn",
+      "lc",
+      "vc",
+      "sr",
+      "tt"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "af",
+      "bh",
+      "bd",
+      "bt",
+      "bn",
+      "kh"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "jo",
+      "kw",
+      "kg",
+      "la",
+      "lb",
+      "mv"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "mm",
+      "np",
+      "om",
+      "qa",
+      "lk",
+      "sy"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "tj",
+      "tl",
+      "tm",
+      "uz",
+      "ye",
+      "ao"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "bj",
+      "bw",
+      "bf",
+      "bi",
+      "cm",
+      "cv"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "cf",
+      "td",
+      "km",
+      "cd",
+      "dj",
+      "gq"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "er",
+      "sz",
+      "et",
+      "ga",
+      "gm",
+      "gh"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "gn",
+      "gw",
+      "ci",
+      "ls",
+      "lr",
+      "ly"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "mg",
+      "mw",
+      "ml",
+      "mr",
+      "mu",
+      "mz"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "na",
+      "ne",
+      "cg",
+      "rw",
+      "sn",
+      "sc"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "sl",
+      "so",
+      "ss",
+      "sd",
+      "st",
+      "tz"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "tg",
+      "ug",
+      "zm",
+      "zw",
+      "fj",
+      "ki"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "mh",
+      "fm",
+      "nr",
+      "pw",
+      "pg",
+      "ws"
+     ],
+     "difficulty": 3
+    },
+    {
+     "countries": [
+      "sb",
+      "to",
+      "tv",
+      "vu"
+     ],
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "id": "capitals",
+   "lessons": [
+    {
+     "countries": [
+      "fi",
+      "fr",
+      "de",
+      "gr",
+      "ie",
+      "it"
+     ],
+     "difficulty": 1
+    },
+    {
+     "countries": [
+      "nl",
+      "no",
+      "pl",
+      "pt",
+      "ru",
+      "es"
+     ],
+     "difficulty": 1
+    },
+    {
+     "countries": [
+      "se",
+      "ch",
+      "ua",
+      "gb",
+      "ar",
+      "br"
+     ],
+     "difficulty": 1
+    },
+    {
+     "countries": [
+      "ca",
+      "mx",
+      "us",
+      "cn",
+      "in",
+      "jp"
+     ],
+     "difficulty": 1
+    },
+    {
+     "countries": [
+      "kr",
+      "tr",
+      "eg",
+      "au",
+      "at",
+      "by"
+     ],
+     "difficulty": 1
+    },
+    {
+     "countries": [
+      "be",
+      "bg",
+      "hr",
+      "cy",
+      "cz",
+      "dk"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "ee",
+      "hu",
+      "is",
+      "lv",
+      "lt",
+      "lu"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "mt",
+      "mc",
+      "ro",
+      "rs",
+      "sk",
+      "si"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "cl",
+      "co",
+      "cu",
+      "ec",
+      "py",
+      "pe"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "uy",
+      "ve",
+      "am",
+      "az",
+      "ge",
+      "id"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "ir",
+      "iq",
+      "kz",
+      "my",
+      "mn",
+      "kp"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "pk",
+      "ph",
+      "sa",
+      "sg",
+      "th",
+      "ae"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "vn",
+      "dz",
+      "ke",
+      "ma",
+      "ng",
+      "tn"
+     ],
+     "difficulty": 2
+    },
+    {
+     "countries": [
+      "nz"
+     ],
+     "difficulty": 2
+    }
+   ]
+  }
+ ]
+}
