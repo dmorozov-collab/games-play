@@ -20,7 +20,7 @@
     { id: 'ladder',   name: 'Лестница',   page: 2, x: 35, y: 33, unlock: 3, mode: 'ladder' },
     { id: 'bigger',   name: 'Что больше?', page: 2, x: 68, y: 50, unlock: 4, kind: 'country' },
     { id: 'money',    name: 'Валюты',     page: 2, x: 31, y: 66, unlock: 5, kind: 'country' },
-    { id: 'geo',      name: 'География',  page: 2, x: 66, y: 87, unlock: 3, kind: 'country' },
+    { id: 'geo',      name: 'География',  page: 2, x: 66, y: 84, unlock: 3, kind: 'country' },
     { id: 'space',    name: 'Космос',     page: 1, x: 33, y: 18, unlock: 4, kind: 'facts' },
     { id: 'capitals', name: 'Столицы',    page: 1, x: 68, y: 34, unlock: 2, kind: 'country' },
     { id: 'flags',    name: 'Флаги',      page: 1, x: 34, y: 50, unlock: 1, kind: 'country' },
