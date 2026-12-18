@@ -198,3 +198,12 @@ button{font-family:inherit;color:inherit}
 .credits{font-size:11px;margin-top:6px}
 .owl-tip{transition:opacity .6s,transform .6s}
 .owl-tip.gone{opacity:0;transform:translateY(20px)}
+.arch{display:flex;gap:12px;align-items:center;padding:12px}
+.arch-img{width:96px;height:96px;flex:none;border-radius:50%;object-fit:cover}
+.arch-img.empty{display:grid;place-items:center;font-size:52px;background:var(--paper2)}
+.arch-name{font-size:22px;font-weight:900;margin:2px 0}
+.radar{width:100%;max-height:220px;display:block}
+.radar .rg{fill:none;stroke:var(--edge);stroke-width:1}
+.radar .rv{fill:rgba(242,193,78,.45);stroke:#d39a33;stroke-width:2}
+.radar text{font-size:9px;font-weight:800;fill:var(--ink);text-anchor:middle;font-family:var(--font)}
+.radar text.off{fill:#bba98d}

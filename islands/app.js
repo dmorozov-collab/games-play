@@ -694,6 +694,45 @@
     app.appendChild(navbar('words'));
   }
 
+
+  // ---------- knowledge spheres & archetypes ----------
+  const SPHERES = [
+    { id: 'geo', name: 'География', decks: ['flags', 'capitals', 'geo', 'money', 'bigger'], who: 'Магеллан', e: '🧭' },
+    { id: 'nature', name: 'Природа', decks: ['animals'], who: 'Дарвин', e: '🦜' },
+    { id: 'space', name: 'Космос', decks: ['space'], who: 'Коперник', e: '🔭' },
+    { id: 'math', name: 'Математика', decks: [], who: 'Пифагор', e: '📐' },
+    { id: 'lit', name: 'Литература', decks: [], who: 'Пушкин', e: '🪶' },
+    { id: 'hist', name: 'История', decks: [], who: 'Геродот', e: '🏛️' },
+    { id: 'art', name: 'Искусство', decks: [], who: 'Леонардо', e: '🎨' },
+  ];
+  const ARCH_ART = {}; // sphere id -> image url (filled when the costumes are drawn)
+  function sphereScore(sp) {
+    // learned cards count 1, each SRS box adds 0.5 (so mastered cards weigh 3x)
+    return Object.keys(state.srs).filter((k) => sp.decks.includes(k.split(':')[0]) && validKey(k)).reduce((s, k) => s + 1 + state.srs[k].box * 0.5, 0);
+  }
+  function archetype() {
+    const sc = SPHERES.map((sp) => ({ sp, v: sphereScore(sp) })).sort((a, b) => b.v - a.v);
+    const top = sc[0];
+    if (!top.v) return null;
+    const tier = top.v >= 200 ? 2 : top.v >= 60 ? 1 : 0;
+    let who = top.sp.who, id = top.sp.id;
+    const ids = [sc[0].sp.id, sc[1].sp.id].sort().join('+');
+    if (sc[1].v >= 20 && sc[1].v >= top.v * 0.7 && ids === 'geo+nature') { who = 'Гумбольдт'; id = 'humboldt'; }
+    const name = ['Юный ', '', 'Великий '][tier] + who;
+    const next = tier < 2 ? Math.ceil([60, 200][tier] - top.v) : 0;
+    return { id, name, sphere: top.sp, tier, next, e: top.sp.e };
+  }
+  function radarSvg() {
+    const n = SPHERES.length, R = 70, cx = 100, cy = 92;
+    const pt = (i, r) => { const a = -Math.PI / 2 + (2 * Math.PI * i) / n; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };
+    let grid = '';
+    [0.33, 0.66, 1].forEach((f) => { grid += '<polygon class="rg" points="' + SPHERES.map((_, i) => pt(i, R * f).join(',')).join(' ') + '"/>'; });
+    const vals = SPHERES.map((sp) => (sp.decks.length ? Math.max(0.04, Math.min(1, Math.sqrt(sphereScore(sp) / 300))) : 0));
+    const poly = '<polygon class="rv" points="' + vals.map((v, i) => pt(i, R * v).join(',')).join(' ') + '"/>';
+    const labels = SPHERES.map((sp, i) => { const [x, y] = pt(i, R + 16); return '<text x="' + x + '" y="' + (y + 4) + '" class="' + (sp.decks.length ? '' : 'off') + '">' + esc(sp.name) + '</text>'; }).join('');
+    return '<svg viewBox="0 0 200 190" class="radar">' + grid + poly + labels + '</svg>';
+  }
+
   // ---------- achievements & profile ----------
   const ACH = [
     { id: 'l1', e: '🎓', name: 'Первый урок', d: 'Пройди первый урок', ok: () => state.lessonsDone >= 1 },
@@ -724,12 +763,20 @@
     if (got.length) save();
     return got;
   }
+  function archCard() {
+    const a = archetype();
+    if (!a) return '<div class="card arch"><div class="arch-img empty">🦉</div><div><div class="arch-name">Кто ты?</div><div class="sub" style="text-align:left">Пройди пару уроков, и Филя покажет, на кого из великих ты похож.</div></div></div>' + '<div class="card">' + radarSvg() + '</div>';
+    const img = ARCH_ART[a.id] ? '<img class="arch-img" alt="" src="' + ARCH_ART[a.id] + '">' : '<div class="arch-img empty">' + a.e + '</div>';
+    const nextName = (a.tier === 0 ? '' : 'Великий ') + (a.id === 'humboldt' ? 'Гумбольдт' : a.sphere.who);
+    const nxt = a.next ? 'До образа «' + esc(nextName) + '» осталось ' + a.next + ' очков знаний.' : 'Это высшая ступень!';
+    return '<div class="card arch">' + img + '<div><div class="sub" style="text-align:left">Твой образ</div><div class="arch-name">' + esc(a.name) + '</div><div class="sub" style="text-align:left;font-size:13px">Сильнее всего: ' + esc(a.sphere.name.toLowerCase()) + '. ' + nxt + '</div></div></div><div class="card">' + radarSvg() + '</div>';
+  }
   function renderProfile() {
     const lv = level(state.xp);
     const goals = [30, 50, 100, 150];
     const ach = ACH.map((a) => '<div class="ach ' + (state.ach[a.id] ? 'on' : '') + '" title="' + esc(a.d) + '"><span>' + a.e + '</span><b>' + esc(a.name) + '</b><small>' + esc(a.d) + '</small></div>').join('');
     const week = [6, 5, 4, 3, 2, 1, 0].map((i) => { const x = state.days[dayKey(i)] || 0; return '<i style="height:' + Math.max(4, Math.min(100, Math.round(100 * x / Math.max(state.goal, 1)))) + '%" class="' + (x >= state.goal ? 'hit' : '') + '"></i>'; }).join('');
-    const scr = sky($('<div class="screen with-nav"><div class="title">Профиль</div><div class="profile"><div class="card statrow"><div><b>' + lv.l + '</b>уровень</div><div><b>' + state.xp + '</b>опыта</div><div><b>🔥 ' + streak() + '</b>серия</div><div><b>★ ' + totalStars() + '</b>звёзд</div></div><div class="card"><div class="sub" style="text-align:left">Опыт за неделю (цель ' + state.goal + ' в день)</div><div class="week">' + week + '</div><div class="sub" style="text-align:left;margin-top:10px">Цель дня</div><div class="goals">' + goals.map((g) => '<button data-g="' + g + '" class="' + (g === state.goal ? 'on' : '') + '">' + g + '</button>').join('') + '</div></div><div class="sub" style="text-align:left;margin:4px 4px 0">Достижения: ' + Object.keys(state.ach).length + ' из ' + ACH.length + '</div><div class="achs">' + ach + '</div><button class="btn c3" data-noads>' + (state.noAds ? 'Реклама отключена ✓' : 'Убрать рекламу') + '</button><button class="btn" data-reset>Сбросить прогресс</button><div class="sub credits">Флаги: flag-icons (MIT). Данные стран: world-countries (ODbL).</div></div></div>'));
+    const scr = sky($('<div class="screen with-nav"><div class="title">Профиль</div><div class="profile"><div class="card statrow"><div><b>' + lv.l + '</b>уровень</div><div><b>' + state.xp + '</b>опыта</div><div><b>🔥 ' + streak() + '</b>серия</div><div><b>★ ' + totalStars() + '</b>звёзд</div></div>' + archCard() + '<div class="card"><div class="sub" style="text-align:left">Опыт за неделю (цель ' + state.goal + ' в день)</div><div class="week">' + week + '</div><div class="sub" style="text-align:left;margin-top:10px">Цель дня</div><div class="goals">' + goals.map((g) => '<button data-g="' + g + '" class="' + (g === state.goal ? 'on' : '') + '">' + g + '</button>').join('') + '</div></div><div class="sub" style="text-align:left;margin:4px 4px 0">Достижения: ' + Object.keys(state.ach).length + ' из ' + ACH.length + '</div><div class="achs">' + ach + '</div><button class="btn c3" data-noads>' + (state.noAds ? 'Реклама отключена ✓' : 'Убрать рекламу') + '</button><button class="btn" data-reset>Сбросить прогресс</button><div class="sub credits">Флаги: flag-icons (MIT). Данные стран: world-countries (ODbL).</div></div></div>'));
     scr.querySelectorAll('.goals button').forEach((b) => (b.onclick = () => { state.goal = +b.dataset.g; save(); renderProfile(); }));
     scr.querySelector('[data-noads]').onclick = () => { if (state.noAds) return; const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Убрать рекламу</div><div class="sub">В игре здесь будет покупка через App Store. В прототипе — сразу.</div><button class="btn primary">Купить</button><button class="btn">Не сейчас</button></div></div>'); const [ok, no] = m.querySelectorAll('.btn'); ok.onclick = () => { state.noAds = true; save(); m.remove(); renderProfile(); }; no.onclick = () => m.remove(); app.appendChild(m); };
     scr.querySelector('[data-reset]').onclick = () => { const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Сбросить прогресс?</div><div class="sub">Уровень, звёзды и карточки удалятся.</div><button class="btn c1">Сбросить</button><button class="btn">Отмена</button></div></div>'); const [ok, no] = m.querySelectorAll('.btn'); ok.onclick = () => { state = fresh(); save(); m.remove(); mapScroll = null; renderMap(); }; no.onclick = () => m.remove(); app.appendChild(m); };
