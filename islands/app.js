@@ -11,6 +11,10 @@
     map3: REMOTE + '14161a4c-ba7e-40c5-b935-c850a5016b74.webp',
     map4: REMOTE + '05c827e4-26b2-49f9-b322-a4f36026c73b.webp',
     arch_art: REMOTE + '5a483f2e-46d1-4aa5-b142-640a2a4e45fb.webp',
+    map5: REMOTE + '03ab6d2f-d7c4-4ff6-8899-92a38ba4afdd.webp',
+    arch_science: REMOTE + 'f54ca990-d74d-471e-8b5c-7089d46b1819.webp',
+    cards_art: REMOTE + '952a2c9b-d970-4243-aaef-b3f108a4a1d0.webp',
+    cards_science: REMOTE + 'fc965467-232a-43d6-97d0-b92c7ec73deb.webp',
     sky: REMOTE + 'be4b4a4b-7a6c-4dff-86bd-86250aae8bd0.webp',
     owl: REMOTE + '4a721e32-b2f8-4725-a444-e8e7b91cb2d2.webp',
     arch_geo: REMOTE + 'cb5d1ebc-f003-4495-8339-c2fbca429d83.webp',
@@ -31,6 +35,8 @@
   // ---------- islands ----------
   // page 1 = lower map art, page 2 = upper map art. x/y in percent of the 9:16 page.
   const ISLANDS = [
+    { id: 'art',      name: 'Искусство',  page: 5, x: 35, y: 28, unlock: 5, kind: 'facts' },
+    { id: 'science',  name: 'Человек и наука', page: 5, x: 66, y: 63, unlock: 6, kind: 'facts' },
     { id: 'duel',     name: 'Дуэль',      page: 4, x: 63, y: 26, unlock: 3, mode: 'duel' },
     { id: 'blitz',    name: 'Блиц',       page: 4, x: 26, y: 45, unlock: 2, mode: 'blitz' },
     { id: 'surv',     name: 'Выживание',  page: 4, x: 64, y: 74, unlock: 4, mode: 'surv' },
@@ -48,7 +54,7 @@
     { id: 'review',   name: 'Повторение', page: 1, x: 42, y: 80, unlock: 1, mode: 'review' },
   ];
   const ISL = {}; ISLANDS.forEach((i) => (ISL[i.id] = i));
-  const DECKS = ['flags', 'capitals', 'animals', 'geo', 'space', 'bigger', 'money', 'math', 'lit', 'hist'];
+  const DECKS = ['flags', 'capitals', 'animals', 'geo', 'space', 'bigger', 'money', 'math', 'lit', 'hist', 'art', 'science'];
 
   const XP_CORRECT = 10, XP_COMBO = 5, XP_LESSON = 20, XP_DAILY = 50;
   const SRS_DAYS = [1, 3, 7, 14, 30];
@@ -231,7 +237,7 @@
   };
   // fact decks (space, animals)
   // card pictures: one sprite sheet per fact deck (cells in data order)
-  const SPRITES = { space: { key: 'cards_space', cols: 6, rows: 6 }, animals: { key: 'cards_animals', cols: 7, rows: 7 }, lit: { key: 'cards_lit', cols: 6, rows: 6 }, hist: { key: 'cards_hist', cols: 6, rows: 6 } };
+  const SPRITES = { space: { key: 'cards_space', cols: 6, rows: 6 }, animals: { key: 'cards_animals', cols: 7, rows: 7 }, lit: { key: 'cards_lit', cols: 6, rows: 6 }, hist: { key: 'cards_hist', cols: 6, rows: 6 }, art: { key: 'cards_art', cols: 6, rows: 6 }, science: { key: 'cards_science', cols: 6, rows: 6 } };
   const FIDX = {};
   function pic(deck, id, cls, emo) {
     const sp = SPRITES[deck], i = FIDX[deck + ':' + id];
@@ -349,7 +355,8 @@
   function renderMap() {
     const lv = level(state.xp);
     stopArena();
-    const map = $('<div class="map"><div class="map-col"><div class="map-inner p4"></div><div class="map-inner p3"></div><div class="map-inner p2"></div><div class="map-inner p1"></div></div></div>');
+    const map = $('<div class="map"><div class="map-col"><div class="map-inner p5"></div><div class="map-inner p4"></div><div class="map-inner p3"></div><div class="map-inner p2"></div><div class="map-inner p1"></div></div></div>');
+    map.querySelector('.p5').style.backgroundImage = 'url(' + ART.map5 + ')';
     map.querySelector('.p4').style.backgroundImage = 'url(' + ART.map4 + ')';
     map.querySelector('.p3').style.backgroundImage = 'url(' + ART.map3 + ')';
     map.querySelector('.p2').style.backgroundImage = 'url(' + ART.map2 + ')';
@@ -1091,7 +1098,8 @@
     { id: 'math', w: 8, name: 'Математика', decks: ['math'], who: 'Пифагор', e: '📐' },
     { id: 'lit', w: 3, name: 'Литература', decks: ['lit'], who: 'Пушкин', e: '🪶' },
     { id: 'hist', w: 3, name: 'История', decks: ['hist'], who: 'Геродот', e: '🏛️' },
-    { id: 'art', w: 3, name: 'Искусство', decks: [], who: 'Леонардо', e: '🎨' },
+    { id: 'art', w: 3, name: 'Искусство', decks: ['art'], who: 'Леонардо', e: '🎨' },
+    { id: 'science', w: 3, name: 'Наука', decks: ['science'], who: 'Ломоносов', e: '⚗️' },
   ];
   const ARCH_ART = {}; // archetype id -> image url, filled from ART at boot
   function sphereScore(sp) {
@@ -1156,6 +1164,8 @@
     { id: 'surv25', e: '🛡️', name: 'Несокрушимый', d: '25 верных ответов в Выживании', ok: () => (state.survBest || 0) >= 25 },
     { id: 'league1', e: '🥈', name: 'Повышение', d: 'Поднимись в Серебряную лигу', ok: () => ((state.league || {}).best || 0) >= 1 },
     { id: 'league3', e: '💎', name: 'Сапфир', d: 'Дойди до Сапфировой лиги', ok: () => ((state.league || {}).best || 0) >= 3 },
+    { id: 'artAll', e: '🎨', name: 'Ценитель прекрасного', d: 'Пройди весь остров «Искусство»', ok: () => islandDone('art') },
+    { id: 'sciAll', e: '⚗️', name: 'Юный учёный', d: 'Пройди весь остров «Человек и наука»', ok: () => islandDone('science') },
     { id: 'histAll', e: '🏛️', name: 'Летописец', d: 'Пройди весь остров «История»', ok: () => islandDone('hist') },
   ];
   function islandDone(d) { return LESSONS[d] && LESSONS[d].every((_, i) => (state.stars[d + ':' + i] || 0) > 0); }
@@ -1171,12 +1181,12 @@
     const img = ARCH_ART[a.id] ? '<img class="arch-img" alt="" src="' + ARCH_ART[a.id] + '">' : '<div class="arch-img empty">' + a.e + '</div>';
     const nextName = (a.tier === 0 ? '' : 'Великий ') + (a.id === 'humboldt' ? 'Гумбольдт' : a.sphere.who);
     const nxt = a.next ? 'До образа «' + esc(nextName) + '» осталось ' + a.next + ' очков знаний.' : 'Это высшая ступень!';
-    const coll = [['geo', 'Магеллан'], ['nature', 'Дарвин'], ['space', 'Коперник'], ['math', 'Пифагор'], ['lit', 'Пушкин'], ['hist', 'Геродот'], ['humboldt', 'Гумбольдт']].map(([k, n]) => {
+    const coll = [['geo', 'Магеллан'], ['nature', 'Дарвин'], ['space', 'Коперник'], ['math', 'Пифагор'], ['lit', 'Пушкин'], ['hist', 'Геродот'], ['art', 'Леонардо'], ['science', 'Ломоносов'], ['humboldt', 'Гумбольдт']].map(([k, n]) => {
       const sp = SPHERES.find((x) => x.id === k);
       const got = k === 'humboldt' ? a.id === 'humboldt' || state.humb : sphereScore(sp) >= 10;
       if (got && k === 'humboldt') state.humb = state.humb || Date.now();
       return '<div class="coll ' + (got ? 'on' : '') + '"><img alt="" src="' + ARCH_ART[k] + '"><small>' + n + '</small></div>';
-    }).join('') + ['Леонардо'].map((n) => '<div class="coll soon"><span>?</span><small>скоро</small></div>').join('');
+    }).join('');
     return '<div class="card arch">' + img + '<div><div class="sub" style="text-align:left">Твой образ</div><div class="arch-name">' + esc(a.name) + '</div><div class="sub" style="text-align:left;font-size:13px">Сильнее всего: ' + esc(a.sphere.name.toLowerCase()) + '. ' + nxt + '</div></div></div><div class="card"><div class="sub" style="text-align:left">Коллекция образов</div><div class="colls">' + coll + '</div></div><div class="card">' + radarSvg() + '</div>';
   }
   function renderProfile() {
@@ -1215,10 +1225,10 @@
   async function boot() {
     app.innerHTML = '<div class="screen" style="justify-content:center;align-items:center"><div class="title">Острова знаний</div><div class="sub">загрузка…</div></div>';
     const get = (u) => fetch(u).then((r) => r.json());
-    const [c, l, sp, an, li, hi] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get('data/space.json'), get('data/animals.json'), get('data/lit.json').catch(() => null), get('data/hist.json').catch(() => null), resolveArt()]);
+    const [c, l, sp, an, li, hi, ar, sc] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get('data/space.json'), get('data/animals.json'), get('data/lit.json').catch(() => null), get('data/hist.json').catch(() => null), get('data/art.json').catch(() => null), get('data/science.json').catch(() => null), resolveArt()]);
     LIST = c.countries; LIST.forEach((x) => (COUNTRIES[x.id] = x));
     l.islands.forEach((i) => (LESSONS[i.id] = i.lessons.map((x) => ({ items: x.countries, difficulty: x.difficulty }))));
-    [['space', sp], ['animals', an], ['lit', li], ['hist', hi]].forEach(([d, data]) => {
+    [['space', sp], ['animals', an], ['lit', li], ['hist', hi], ['art', ar], ['science', sc]].forEach(([d, data]) => {
       if (!data) return;
       LESSONS[d] = data.lessons.map((les, i) => ({ title: les.title, items: les.items.map((it) => it.id), difficulty: i < 2 ? 1 : i < 4 ? 2 : 3 }));
       let n = 0; data.lessons.forEach((les) => les.items.forEach((it) => { FACTS[d + ':' + it.id] = it; FIDX[d + ':' + it.id] = n++; }));
