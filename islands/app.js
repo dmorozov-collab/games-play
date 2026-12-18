@@ -775,8 +775,8 @@
     const nxt = a.next ? 'До образа «' + esc(nextName) + '» осталось ' + a.next + ' очков знаний.' : 'Это высшая ступень!';
     const coll = [['geo', 'Магеллан'], ['nature', 'Дарвин'], ['space', 'Коперник'], ['humboldt', 'Гумбольдт']].map(([k, n]) => {
       const sp = SPHERES.find((x) => x.id === k);
-      const got = k === 'humboldt' ? a.id === 'humboldt' || state.ach['arch_humboldt'] : sphereScore(sp) >= 10;
-      if (got && k === 'humboldt') state.ach['arch_humboldt'] = state.ach['arch_humboldt'] || Date.now();
+      const got = k === 'humboldt' ? a.id === 'humboldt' || state.humb : sphereScore(sp) >= 10;
+      if (got && k === 'humboldt') state.humb = state.humb || Date.now();
       return '<div class="coll ' + (got ? 'on' : '') + '"><img alt="" src="' + ARCH_ART[k] + '"><small>' + n + '</small></div>';
     }).join('') + ['Пифагор', 'Пушкин', 'Леонардо'].map((n) => '<div class="coll soon"><span>?</span><small>скоро</small></div>').join('');
     return '<div class="card arch">' + img + '<div><div class="sub" style="text-align:left">Твой образ</div><div class="arch-name">' + esc(a.name) + '</div><div class="sub" style="text-align:left;font-size:13px">Сильнее всего: ' + esc(a.sphere.name.toLowerCase()) + '. ' + nxt + '</div></div></div><div class="card"><div class="sub" style="text-align:left">Коллекция образов</div><div class="colls">' + coll + '</div></div><div class="card">' + radarSvg() + '</div>';
