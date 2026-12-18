@@ -25,6 +25,7 @@
   const SRS_DAYS = [1, 3, 7, 14, 30];
   const DAY = 86400000;
   const KEY = 'islands.v1';
+  const TEST = /test/.test(location.hash);
 
   let COUNTRIES = {}, LIST = [], LESSONS = {};
   let state = load();
@@ -186,7 +187,10 @@
     const scr = $('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button><div class="progress"><i style="width:' + pct + '%"></i></div></div><div class="task"></div><div class="feedback"></div></div>');
     scr.style.backgroundImage = 'url(' + ART.sky + ')';
     scr.querySelector('.iconbtn').onclick = () => { if (confirmLeave()) renderIsland(run.isl); };
-    scr.querySelector('.task').appendChild(inner);
+    const task = scr.querySelector('.task');
+    task.appendChild(inner);
+    const ans = task.querySelector('.answers,.flaggrid,.tf,.pairs');
+    if (ans) { const o = $('<img class="owl-mid" alt="" src="' + ART.owl + '">'); ans.parentNode.insertBefore(o, ans); }
     app.innerHTML = '';
     app.appendChild(scr);
     return scr;
@@ -246,7 +250,7 @@
     const ans = box.querySelector('.answers');
     let locked = false;
     const btns = opts.map((o, k) => {
-      const b = $('<button class="btn c' + k + '">' + esc(o.text) + '</button>');
+      const b = $('<button class="btn c' + k + '"' + (TEST && o.id === correct ? ' data-ok' : '') + '>' + esc(o.text) + '</button>');
       b.onclick = () => {
         if (locked) return; locked = true;
         const ok = o.id === correct;
@@ -264,7 +268,7 @@
       let n = 0; btns.forEach((x, j) => { if (opts[j].id !== correct && n < 2) { x.classList.add('dim'); x.disabled = true; n++; } });
       h.remove();
     });
-    scr.appendChild(h);
+    scr.querySelector('.topbar').appendChild(h);
   }
 
   function tFlagGrid(run, t) {
@@ -273,7 +277,7 @@
     const grid = box.querySelector('.flaggrid');
     let locked = false;
     const btns = opts.map((id) => {
-      const b = $('<button class="flagbtn"><img alt="" src="' + flag(id) + '"></button>');
+      const b = $('<button class="flagbtn"' + (TEST && id === t.id ? ' data-ok' : '') + '><img alt="" src="' + flag(id) + '"></button>');
       b.onclick = () => {
         if (locked) return; locked = true;
         const ok = id === t.id;
@@ -295,6 +299,7 @@
       : 'Это флаг страны <b>' + esc(nm(t.other)) + '</b>';
     const box = $('<div style="display:contents"><div class="card q-card"><div class="sub">Верно или нет?</div><img class="q-flag" alt="" src="' + flag(t.id) + '"><div class="q-text" style="font-weight:800">' + claim + '</div></div><div class="tf"><button class="btn c1">Неверно</button><button class="btn c2">Верно</button></div></div>');
     const [no, yes] = box.querySelectorAll('.tf .btn');
+    if (TEST) (t.truth ? yes : no).setAttribute('data-ok', '');
     let locked = false;
     const go = (say) => { if (locked) return; locked = true; const ok = say === t.truth; (say ? yes : no).classList.add(ok ? 'good' : 'bad'); answered(run, t, ok, t.id, scr); };
     no.onclick = () => go(false); yes.onclick = () => go(true);
@@ -408,7 +413,7 @@
     const [c, l] = await Promise.all([fetch('data/countries.json').then((r) => r.json()), fetch('data/islands.json').then((r) => r.json()), resolveArt()]);
     LIST = c.countries; LIST.forEach((x) => (COUNTRIES[x.id] = x));
     l.islands.forEach((i) => (LESSONS[i.id] = i.lessons));
-    if (location.hash === '#reset') { state = fresh(); save(); }
+    if (/reset/.test(location.hash)) { state = fresh(); save(); }
     if (location.hash === '#lvl5') { state.xp = 900; save(); }
     renderMap();
   }

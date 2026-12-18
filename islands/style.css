@@ -11,9 +11,9 @@ button{font-family:inherit;color:inherit}
 #app{position:relative;width:min(100vw, calc(100dvh * 9 / 16));height:100dvh;overflow:hidden;background:var(--sky) center/cover no-repeat}
 
 /* ---------- map ---------- */
-.map{position:absolute;inset:0;overflow:hidden;display:flex;align-items:center}
+.map{position:absolute;inset:0;overflow:hidden;display:flex;justify-content:center}
 .map::-webkit-scrollbar{display:none}
-.map-inner{position:relative;width:100%;aspect-ratio:9/16;background:center/100% 100% no-repeat}
+.map-inner{position:relative;height:100%;aspect-ratio:9/16;flex:none;background:center/100% 100% no-repeat}
 .hotspot{position:absolute;transform:translate(-50%,-50%);border:none;background:none;padding:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px}
 .hotspot .hit{width:36vmin;max-width:190px;aspect-ratio:1.3;border-radius:50%}
 .hotspot .label{background:var(--paper);border:2px solid var(--edge);border-radius:14px;padding:5px 12px;font-weight:800;font-size:15px;box-shadow:0 3px 0 var(--edge);white-space:nowrap;display:flex;align-items:center;gap:6px}
@@ -83,6 +83,8 @@ button{font-family:inherit;color:inherit}
 .q-flag{width:70%;max-height:28vh;object-fit:contain;border-radius:8px;box-shadow:0 0 0 2px rgba(0,0,0,.08),0 6px 14px rgba(90,60,30,.2)}
 .answers{display:flex;flex-direction:column;gap:11px;margin-top:auto}
 .flaggrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:auto}
+.flaggrid .flagbtn{aspect-ratio:auto}
+.flaggrid .flagbtn img{max-height:15vh;object-fit:contain}
 .flagbtn{padding:10px;border-radius:18px;background:var(--paper);border:3px solid var(--edge);box-shadow:0 4px 0 var(--edge);cursor:pointer;display:grid;place-items:center;aspect-ratio:4/3}
 .flagbtn img{width:100%;border-radius:6px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
 .flagbtn.good{border-color:var(--green2);background:#dff0d6}
@@ -99,7 +101,7 @@ button{font-family:inherit;color:inherit}
 .pair.done{visibility:hidden}
 .pair.bad{border-color:var(--red2);animation:shake .3s}
 
-.hintbtn{position:absolute;right:14px;top:calc(env(safe-area-inset-top) + 62px);width:50px;height:50px;border-radius:50%;background:var(--paper);border:2px solid var(--edge);box-shadow:0 3px 0 var(--edge);font-size:22px;cursor:pointer;display:grid;place-items:center}
+.hintbtn{position:relative;width:44px;height:44px;flex:none;border-radius:50%;background:var(--paper);border:2px solid var(--edge);box-shadow:0 3px 0 var(--edge);font-size:22px;cursor:pointer;display:grid;place-items:center}
 .hintbtn small{position:absolute;bottom:-6px;right:-6px;background:#6f4c9a;color:#fff;font-size:10px;font-weight:900;border-radius:8px;padding:1px 5px}
 
 .feedback{border-radius:18px;padding:12px 14px;font-weight:800;font-size:16px;display:none}
@@ -119,3 +121,5 @@ button{font-family:inherit;color:inherit}
 .toast{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);background:rgba(60,40,30,.88);color:#fff;padding:14px 18px;border-radius:16px;font-weight:800;z-index:50;text-align:center;max-width:80%}
 .modal-bg{position:absolute;inset:0;background:rgba(60,35,20,.35);display:flex;align-items:flex-end;z-index:40}
 .modal{width:100%;background:var(--paper);border-radius:26px 26px 0 0;padding:20px 18px calc(env(safe-area-inset-bottom) + 18px);border-top:3px solid var(--edge);display:flex;flex-direction:column;gap:12px}
+
+.owl-mid{flex:1 1 0;min-height:0;max-height:24vh;width:100%;object-fit:contain;object-position:center bottom;opacity:.95;animation:hop 2.4s ease-in-out infinite;pointer-events:none}
