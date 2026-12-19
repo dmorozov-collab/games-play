@@ -60,12 +60,12 @@
     { id: 'body',     name: 'Тело человека', page: 7, x: 33, y: 54, unlock: 5, kind: 'facts' },
     { id: 'truth',    name: 'Правда или выдумка', page: 7, x: 68, y: 64, unlock: 3, mode: 'truth' },
     { id: 'inv',      name: 'Изобретения', page: 7, x: 40, y: 84, unlock: 6, kind: 'facts' },
-    { id: 'dino',     name: 'Динозавры',  page: 6, x: 32, y: 24, unlock: 3, kind: 'facts' },
-    { id: 'sport',    name: 'Спорт',      page: 6, x: 69, y: 40, unlock: 4, kind: 'facts' },
-    { id: 'riddle',   name: 'Загадки Фили', page: 6, x: 30, y: 57, unlock: 2, mode: 'riddle' },
-    { id: 'chrono',   name: 'Машина времени', page: 6, x: 70, y: 75, unlock: 5, mode: 'chrono' },
-    { id: 'art',      name: 'Искусство',  page: 5, x: 35, y: 28, unlock: 5, kind: 'facts' },
-    { id: 'science',  name: 'Человек и наука', page: 5, x: 66, y: 63, unlock: 6, kind: 'facts' },
+    { id: 'dino',     name: 'Динозавры',  page: 6, x: 68, y: 24, old: [6, 32, 24], unlock: 3, kind: 'facts' },
+    { id: 'sport',    name: 'Спорт',      page: 6, x: 32, y: 52, old: [6, 69, 40], unlock: 4, kind: 'facts' },
+    { id: 'riddle',   name: 'Загадки Фили', page: 5, x: 32, y: 76, unlock: 2, mode: 'riddle', old: [6, 30, 57] },
+    { id: 'chrono',   name: 'Машина времени', page: 6, x: 68, y: 80, old: [6, 70, 75], unlock: 5, mode: 'chrono' },
+    { id: 'art',      name: 'Искусство',  page: 5, x: 31, y: 22, old: [5, 35, 28], unlock: 5, kind: 'facts' },
+    { id: 'science',  name: 'Человек и наука', page: 5, x: 68, y: 50, old: [5, 66, 63], unlock: 6, kind: 'facts' },
     { id: 'duel',     name: 'Дуэль',      page: 4, x: 63, y: 26, unlock: 3, mode: 'duel' },
     { id: 'blitz',    name: 'Блиц',       page: 4, x: 26, y: 45, unlock: 2, mode: 'blitz' },
     { id: 'surv',     name: 'Выживание',  page: 4, x: 64, y: 74, unlock: 4, mode: 'surv' },
@@ -88,7 +88,7 @@
   const ISL_ATLAS = [3200, 3999];
   const ISL_SPRITE = {"space":[0,0,597,700,0.527,0.015,0.998],"capitals":[0,2771,620,630,0.452,0.003,0.989],"flags":[624,3405,620,593,0.467,0.008,0.969],"animals":[1872,1408,620,677,0.43,0.032,0.989],"review":[2496,3405,620,516,0.419,0.0,0.998],"ladder":[601,0,505,700,0.659,0.018,0.962],"bigger":[1248,3405,620,593,0.474,0.002,0.998],"money":[1872,3405,620,583,0.491,0.006,0.997],"geo":[1248,2771,620,622,0.548,0.0,0.998],"hist":[0,3405,620,594,0.458,0.005,0.994],"lit":[1110,0,590,700,0.567,0.003,0.998],"math":[1872,2092,620,637,0.513,0.008,0.998],"duel":[1248,2092,620,648,0.461,0.008,0.987],"blitz":[1704,0,448,700,0.613,0.007,0.984],"surv":[2156,0,530,700,0.59,0.004,0.998],"art":[0,1408,620,680,0.465,0.027,0.995],"science":[0,704,580,700,0.546,0.0,0.981],"dino":[2496,1408,620,677,0.498,0.024,0.979],"sport":[1248,1408,620,678,0.497,0.003,0.998],"riddle":[584,704,509,700,0.614,0.008,0.998],"chrono":[2496,2092,620,637,0.488,0.002,0.997],"gallery":[1872,2771,620,618,0.435,0.008,0.994],"ocean":[1097,704,598,700,0.491,0.002,0.998],"body":[624,2771,620,626,0.482,0.003,0.998],"truth":[2318,704,620,691,0.443,0.002,0.976],"inv":[1699,704,615,700,0.57,0.008,0.995],"cinema":[624,1408,620,679,0.418,0.0,0.995],"music":[624,2092,620,650,0.492,0.003,0.998],"cook":[0,2092,620,675,0.459,0.013,0.985],"myth":[2496,2771,620,601,0.476,0.002,0.981]};
   // where an island stands on its map page, in % of the page: centre x, centre y, width
-  const ISL_PLACE = {"space":[38.8,18.6,41.1],"capitals":[66.0,34.4,38.5],"flags":[34.4,51.2,38.9],"animals":[67.8,67.0,37.1],"review":[42.0,85.3,43.9],"ladder":[34.9,17,34.1],"bigger":[68.4,38,43.5],"money":[31.9,58,45.9],"geo":[66.2,78,49.5],"hist":[33.4,22,46.8],"lit":[68.2,47,46.2],"math":[33.5,73,48.0],"duel":[66.0,24,51.0],"blitz":[32.4,50.5,48.6],"surv":[68.6,78,46.8],"art":[31,27,54.0],"science":[68,72,52],"dino":[32.0,22,45.7],"sport":[67.9,45.0,47.3],"riddle":[30.5,60.1,44.5],"chrono":[67.3,80,46.4],"gallery":[31.9,24,45.0],"ocean":[70.6,35.7,41.6],"body":[31.8,51.9,46.0],"truth":[73.0,62.6,38.9],"inv":[45.3,81,44.5],"cinema":[32.1,26.6,45.5],"music":[70.2,45.5,42.6],"cook":[31.7,63.2,46.2],"myth":[67.5,82,46.6]};
+  const ISL_PLACE = {"space":[38.8,18.6,41.1],"capitals":[66.0,34.4,38.5],"flags":[34.4,51.2,38.9],"animals":[67.8,67.0,37.1],"review":[42.0,85.3,43.9],"ladder":[34.9,17,34.1],"bigger":[68.4,38,43.5],"money":[31.9,58,45.9],"geo":[66.2,78,49.5],"hist":[33.4,22,46.8],"lit":[68.2,47,46.2],"math":[33.5,73,48.0],"duel":[66.0,24,51.0],"blitz":[32.4,50.5,48.6],"surv":[68.6,78,46.8],"art":[31,21,52],"science":[68,49,50],"dino":[68,22,44],"sport":[32,50,46],"riddle":[32,77,40],"chrono":[68,79,45],"gallery":[31.9,24,45.0],"ocean":[70.6,35.7,41.6],"body":[31.8,51.9,46.0],"truth":[73.0,62.6,38.9],"inv":[45.3,81,44.5],"cinema":[32.1,26.6,45.5],"music":[70.2,45.5,42.6],"cook":[31.7,63.2,46.2],"myth":[67.5,82,46.6]};
   const DECKS = ['flags', 'capitals', 'animals', 'geo', 'space', 'bigger', 'money', 'math', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth'];
   // fact decks loaded from data/<deck>.json (cook and myth: when their files appear)
   const FACT_FILES = ['space', 'animals', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth', 'newyear'];
@@ -641,7 +641,8 @@
       else if (!open) label = '🔒 ' + label + ' <small>ур. ' + isl.unlock + '</small>';
       else label = ((state.crowns || {})[isl.id] ? '👑 ' : '') + label + ' <small>' + islandStars(isl.id) + '★</small>';
       if (!open && isl.mode) label = '🔒 ' + esc(isl.name) + ' <small>ур. ' + isl.unlock + '</small>';
-      let hx = isl.x, hy = isl.y;
+      const SP = SPR && ISL_SPRITE[isl.id], page = !SP && isl.old ? isl.old[0] : isl.page;
+      let hx = !SP && isl.old ? isl.old[1] : isl.x, hy = !SP && isl.old ? isl.old[2] : isl.y;
       const sp = SPR && ISL_SPRITE[isl.id], pl = ISL_PLACE[isl.id];
       if (sp && pl) {
         const g = islandGrowth(isl, open), [cx, cy, w] = pl, h = w * 9 / 16 * sp[3] / sp[2];
@@ -670,7 +671,7 @@
         if (isl.mode === 'truth') return renderTruthIntro();
         renderIsland(isl);
       };
-      const pg = map.querySelector('.p' + isl.page); if (pg) pg.appendChild(b);
+      const pg = map.querySelector('.p' + page); if (pg) pg.appendChild(b);
     });
     if (placed.length) mapBridges(map, placed);
     show(map);
