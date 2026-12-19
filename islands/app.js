@@ -300,13 +300,16 @@
     return {
       learn: (id) => ({ img: P(id, 'lg', '<div class="big-emoji">' + F(id).e + '</div>'), title: F(id).name, lines: [esc(F(id).fact)] }),
       icon: (id) => P(id, 'xs', '<span class="emo">' + F(id).e + '</span>'),
-      q1: (id) => { const q = F(id).qs[0]; return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w), { why: qWhy(deck, id, q) }); },
-      q2: (id) => { const q = F(id).qs[1] || F(id).qs[0]; return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w), { why: qWhy(deck, id, q) }); },
-      q3: (id) => { const q = F(id).qh || F(id).qs[1] || F(id).qs[0]; const w = qWhy(deck, id, q); return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w), { why: w, deep: w !== F(id).fact }); },
+      // every question carries its level lv (1–4, see LEVELS.md) and a stable key qk for answer stats
+      ask: (id, qi) => { const it = F(id), q = qi === 'h' ? it.qh : it.qs[qi]; const w = qWhy(deck, id, q); return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + it.e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w), Object.assign({ why: w, lv: q.lv || (qi === 'h' ? 3 : 2), qk: deck + '|' + id + '|' + qi }, qi === 'h' ? { deep: w !== it.fact } : {})); },
+      q1: (id) => T[deck].ask(id, 0),
+      q2: (id) => T[deck].ask(id, F(id).qs[1] ? 1 : 0),
+      q3: (id) => T[deck].ask(id, F(id).qh ? 'h' : F(id).qs[1] ? 1 : 0),
       hasHard: (id) => !!F(id).qh,
+      vars: (id) => F(id).qs.map((q, i) => ({ lv: q.lv || 2, make: () => T[deck].ask(id, i) })).concat(F(id).qh ? [{ lv: F(id).qh.lv || 3, make: () => T[deck].ask(id, 'h') }] : []),
       tf: (id) => {
-        const q = one(F(id).qs); const truth = Math.random() < 0.5; const ans = truth ? q.a : one(q.w);
-        return { kind: 'tf', item: deck + ':' + id, why: qWhy(deck, id, q), q: P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text" style="font-size:18px">' + esc(q.q) + '</div><div class="q-text">— ' + esc(ans) + '</div>', truth, right: q.a };
+        const i = Math.floor(Math.random() * F(id).qs.length), q = F(id).qs[i]; const truth = Math.random() < 0.5; const ans = truth ? q.a : one(q.w);
+        return { kind: 'tf', item: deck + ':' + id, lv: q.lv || 2, qk: deck + '|' + id + '|' + i + 'tf', why: qWhy(deck, id, q), q: P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text" style="font-size:18px">' + esc(q.q) + '</div><div class="q-text">— ' + esc(ans) + '</div>', truth, right: q.a };
       },
       pairs: (ids) => ({ kind: 'pairs', title: 'Соедини пары', sub: 'картинка — название', pairs: ids.map((id) => ({ l: P(id, 'sm', '<span class="emo big">' + F(id).e + '</span>'), r: esc(F(id).name) })) }),
     };
@@ -386,7 +389,7 @@
 
   function buildTasks(deck, ids, hardLesson) {
     const D = T[deck];
-    if (D.build) return D.build(ids);
+    if (D.build) return byLevel(D.build(ids));
     const out = [];
     shuffle(ids).forEach((id) => out.push(D.q1(id)));
     pick(ids, 2).forEach((id) => out.push(D.q2(id)));
@@ -394,14 +397,88 @@
     if (D.hasHard && hardLesson) pick(ids.filter(D.hasHard), 1).forEach((id) => out.push(D.q3(id)));
     if (D.pairs) { const p = D.pairs(pick(ids, 4)); if (p) out.push(p); }
     else pick(ids, 1).forEach((id) => out.push(D.q2(id)));
+    // lesson goes from easy to hard: tasks sorted by question level (same level keeps the random order)
     const first = out.shift();
-    return [first].concat(shuffle(out));
+    return byLevel([first].concat(shuffle(out)));
   }
   function anyTask(key) {
-    const [deck, id] = key.split(':');
+    const [deck, id] = splitKey(key);
+    if (keyLv(key)) return taskLv(key, keyLv(key), keyLv(key)) || T[deck].q1(id);
     const D = T[deck];
     if (D.hasHard && D.hasHard(id) && Math.random() < 0.5) return D.q3(id);
     return one([D.q1, D.q2, D.q1])(id);
+  }
+
+  // ---------- question levels (1 лёгкий, 2 средний, 3 сложный, 4 ультра; criteria in LEVELS.md) ----------
+  // Fact decks: lv on every question in data/<deck>.json. Country decks: lv/clv of the country in countries.json.
+  // Math: level of the topic. A key may carry a level: «space:sun@3» means «the question of level 3 about the Sun».
+  const LV_NAMES = ['', 'Лёгкий', 'Средний', 'Сложный', 'Ультра'];
+  const MATH_LV = { add20: 1, sub20: 1, add100: 1, mul25: 1, mul69: 2, div: 2, order: 2, seq: 2, pct: 2, roman: 3, sq: 3, prime: 3, geom: 3 };
+  const EURO = (id) => (COUNTRIES[id].currency || {}).code === 'EUR';
+  const up = (n) => Math.min(4, n + 1);
+  // level of a generated question: deck, card id and variant (q1, q2, tf)
+  function genLv(deck, id, v) {
+    if (deck === 'math') return MATH_LV[id] || 2;
+    const c = COUNTRIES[id]; if (!c) return 2;
+    const lv = c.lv || 3;
+    if (deck === 'capitals') return c.clv || lv;
+    if (deck === 'geo') return v === 'q1' ? Math.max(1, lv - 1) : v === 'q2' ? up(lv) : lv;
+    if (deck === 'money') return id === 'us' || id === 'ru' || id === 'ua' ? 1 : EURO(id) ? lv : up(lv);
+    return lv; // flags, bigger
+  }
+  // wrap q1/q2/tf of generated decks: every task gets lv and qk
+  function stampLevels(deck) {
+    const D = T[deck];
+    ['q1', 'q2', 'tf'].forEach((v) => {
+      const f = D[v]; if (!f || f.stamped) return;
+      D[v] = (id) => { const t = f(id); if (t && t.lv == null) { t.lv = genLv(deck, id, v); t.qk = deck + '|' + id + '|' + v; } return t; };
+      D[v].stamped = true;
+    });
+    // variants a mode can ask at a chosen level (geo q2 needs land neighbours, otherwise it falls back to q1)
+    if (!D.vars) D.vars = (id) => (deck === 'math' || (deck === 'geo' && !(COUNTRIES[id] && COUNTRIES[id].borders.length)) ? ['q1'] : ['q1', 'q2']).map((v) => ({ lv: genLv(deck, id, v), make: () => D[v](id) }));
+  }
+  function splitKey(k) { const [d, rest] = String(k).split(':'); return [d, String(rest || '').split('@')[0]]; }
+  const keyLv = (k) => { const m = String(k).match(/@(\d)$/); return m ? +m[1] : 0; };
+  const baseKey = (k) => String(k).split('@')[0];
+  // levels available for a card
+  function cardLvs(key) { const [d, id] = splitKey(key); const D = T[d]; return D && D.vars ? [...new Set(D.vars(id).map((x) => x.lv))].sort() : []; }
+  // a choice/grid task of level lo..hi for this card, or null
+  function taskLv(key, lo, hi) {
+    const [d, id] = splitKey(key); const D = T[d];
+    if (!D || !D.vars) return null;
+    const vs = D.vars(id).filter((x) => x.lv >= lo && x.lv <= hi);
+    for (let g = 0; g < 4 && vs.length; g++) { const t = one(vs).make(); if (t && (t.kind === 'choice' || t.kind === 'grid') && t.lv >= lo && t.lv <= hi) return t; }
+    return null;
+  }
+  // all keys of the given decks that have a question of level lo..hi
+  function keysLv(decks, lo, hi) {
+    const out = [];
+    decks.forEach((d) => { if (!LESSONS[d] || !T[d]) return; new Set([].concat(...LESSONS[d].map((l) => l.items))).forEach((id) => { const k = d + ':' + id; if (validKey(k) && cardLvs(k).some((x) => x >= lo && x <= hi)) out.push(k); }); });
+    return out;
+  }
+  // stable sort of tasks by level, easy first (tasks without a level count as easy)
+  const byLevel = (tasks) => tasks.map((t, i) => [t, i]).sort((a, b) => ((a[0] && a[0].lv) || 1) - ((b[0] && b[0].lv) || 1) || a[1] - b[1]).map((x) => x[0]);
+  // tasks of levels lvs[i] from the given decks, no card twice. A missing level is taken from the next level up,
+  // then (only if the deck has nothing higher) from lower levels, but never below floor.
+  function tasksAt(lvs, decks, used, floor) {
+    used = used || new Set();
+    return lvs.map((lv) => {
+      const order = [];
+      for (let x = lv; x <= 4; x++) order.push(x);
+      for (let x = lv - 1; x >= (floor || lv); x--) order.push(x);
+      // first new cards only; if the decks ran out of them (math has few topics), a card may come again
+      for (const fresh of [true, false]) for (const want of order) {
+        const ks = shuffle(keysLv(decks, want, want)).filter((k) => !fresh || !used.has(k));
+        for (const k of ks.slice(0, 8)) { const t = taskLv(k, want, want); if (t) { used.add(k); return t; } }
+      }
+      return null;
+    }).filter(Boolean);
+  }
+  // answer stats for recalculating levels from real players (net.js queues and sends them, no personal data)
+  function statHit(t, ok) {
+    if (!t || !t.qk || t.statDone || t.retry) return;
+    t.statDone = true;
+    try { if (window.IslandsNet && window.IslandsNet.stat) window.IslandsNet.stat({ k: t.qk, ok: ok ? 1 : 0, lv: t.lv || 0 }); } catch (e) { /* stats never break the game */ }
   }
 
   // ---------- map ----------
@@ -539,7 +616,7 @@
         run.tasks = run.tasks.map((t) => (t.kind === 'choice' && t.item && D.hasHard(t.item.split(':')[1]) && Math.random() < 0.7 ? D.q3(t.item.split(':')[1]) : t));
         pick(ids.filter(D.hasHard), 2).forEach((id) => run.tasks.push(D.q3(id)));
       } else if (D.q2) pick(ids, 2).forEach((id) => run.tasks.push(D.q2(id)));
-      run.tasks = run.tasks.map(harden);
+      run.tasks = byLevel(run.tasks.map(harden));
       return renderMasterIntro(run);
     }
     renderLearn(run, 0);
@@ -570,20 +647,18 @@
   const RANKS = [[1, 'Юнга'], [3, 'Ученик'], [5, 'Следопыт'], [8, 'Знаток'], [12, 'Эрудит'], [16, 'Мудрец'], [20, 'Профессор'], [25, 'Академик'], [30, 'Великий мудрец']];
   function rank(l) { let r = RANKS[0], n = null; RANKS.forEach((x, i) => { if (l >= x[0]) { r = x; n = RANKS[i + 1] || null; } }); return { name: r[1], next: n }; }
   const crowns = () => state.crowns || (state.crowns = {});
-  function trialKeys(isl) {
-    const ids = [].concat(...LESSONS[isl.id].map((l) => l.items));
-    return shuffle(ids.map((id) => isl.id + ':' + id).filter(validKey)).slice(0, 12);
-  }
+  // island trial: 12 questions from medium to ultra, never easy ones
+  const TRIAL_LVS = [2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 4];
   function renderTrialIntro(isl) {
     const got = crowns()[isl.id];
-    const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:22px">👑 Испытание острова</div><div class="sub">12 вопросов по всему острову «' + esc(isl.name) + '». На каждый 15 секунд, подсказок нет. Можно ошибиться только 2 раза: третья ошибка заканчивает испытание.<br><br>Награда: ' + (got ? '50 опыта (корона уже твоя)' : 'золотая корона на карте и 150 опыта') + '.</div><button class="btn primary">Начать</button><button class="btn">Назад</button></div></div>');
+    const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:22px">👑 Испытание острова</div><div class="sub">12 вопросов по всему острову «' + esc(isl.name) + '», от средних до самых сложных. На каждый 15 секунд, подсказок нет. Можно ошибиться только 2 раза: третья ошибка заканчивает испытание.<br><br>Награда: ' + (got ? '50 опыта (корона уже твоя)' : 'золотая корона на карте и 150 опыта') + '.</div><button class="btn primary">Начать</button><button class="btn">Назад</button></div></div>');
     const [ok, no] = m.querySelectorAll('.btn');
     ok.onclick = () => { m.remove(); startTrial(isl); };
     no.onclick = () => m.remove();
     app.appendChild(m);
   }
   function startTrial(isl) {
-    const tasks = trialKeys(isl).map((k) => harden(anyTask(k)));
+    const tasks = byLevel(tasksAt(TRIAL_LVS, [isl.id], null, 2).map(harden));
     renderTask(newRun({ isl, idx: -1, ids: [], deck: isl.id, tasks, trial: true, lives: 3, back: () => renderIsland(isl) }));
   }
   function trialTop(run) {
@@ -670,6 +745,7 @@
   }
 
   function answered(run, t, correct, scr, why) {
+    statHit(t, correct);
     if (run.trial) return trialAnswered(run, t, correct, scr, why);
     if (run.tourn) return tournAnswered(run, t, correct, scr, why);
     if (run.ladder) return ladderAnswered(run, t, correct, scr);
@@ -828,7 +904,7 @@
     state.srs[key] = r;
     save();
   }
-  function validKey(k) { const [d, id] = k.split(':'); if (d === 'math') return !!MT[id]; return T[d] && (FACTS[k] || (COUNTRIES[id] && (d !== 'capitals' || cap(id)) && (d !== 'money' || curw(id)))); }
+  function validKey(k) { k = baseKey(k); const [d, id] = k.split(':'); if (d === 'math') return !!MT[id]; return T[d] && (FACTS[k] || (COUNTRIES[id] && (d !== 'capitals' || cap(id)) && (d !== 'money' || curw(id)))); }
   function dueReview() { const now = Date.now(); return Object.keys(state.srs).filter((k) => state.srs[k].due <= now && validKey(k)); }
   function startReview() {
     const due = dueReview().sort((a, b) => state.srs[a].due - state.srs[b].due);
@@ -928,11 +1004,12 @@
     };
   }
 
+  const DAILY_LVS = [1, 1, 2, 2, 2, 2, 3, 3, 3, 4];
   function renderDailyIntro() {
     const done = state.daily[today()];
     const scr = sky($('<div class="screen with-nav"><div class="title">Задание дня</div><div class="daily-col"><div class="card daily-card"><div class="big-emoji sm">🎯</div><div class="facts" style="text-align:center">' + (done !== undefined ? 'Сегодня уже выполнено, точность ' + done + '%.<br>Новое задание будет завтра.' : '10 вопросов со всех открытых островов.<br>Награда: <b>+' + XP_DAILY + ' опыта</b> сверху.') + '</div>' + (done === undefined ? '<button class="btn primary" data-start>Начать</button>' : '') + '<div class="sub">Серия дней: 🔥 ' + streak() + '</div></div>' + questsCard() + '</div></div>'));
     const b = scr.querySelector('[data-start]');
-    if (b) b.onclick = () => { const run = newRun({ isl: null, tasks: randomKeys(10).map(anyTask), daily: true, back: renderMap }); renderTask(run); };
+    if (b) b.onclick = () => { const run = newRun({ isl: null, tasks: byLevel(tasksAt(DAILY_LVS, openDecks())), daily: true, back: renderMap }); renderTask(run); };
     bindChest(scr, renderDailyIntro);
     show(scr);
     app.appendChild(navbar('daily'));
@@ -946,17 +1023,16 @@
     scr.querySelector('.btn.primary').onclick = startLadder;
     show(scr);
   }
+  const LADDER_LVS = [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4];
   function startLadder() {
     const tasks = [];
-    const diffs = [1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3];
+    // 15 steps, each not easier than the previous one: levels 1 → 4
     const used = new Set();
-    diffs.forEach((d) => {
+    LADDER_LVS.forEach((lv) => {
       let t = null, guard = 0;
-      while (!t && guard++ < 50) {
-        const k = randomKeys(1, d)[0];
-        if (!k || used.has(k)) continue;
-        const cand = anyTask(k);
-        if (cand.kind === 'choice' && cand.opts.length === 4) { used.add(k); t = cand; }
+      while (!t && guard++ < 30) {
+        const cand = tasksAt([lv], openDecks(), used)[0];
+        if (cand && cand.kind === 'choice' && cand.opts.length === 4) t = cand;
       }
       tasks.push(t || choice('', '<div class="q-text">Сколько планет в Солнечной системе?</div>', 'Восемь', ['Семь', 'Девять', 'Десять']));
     });
@@ -1033,7 +1109,7 @@
     if (run.second) {
       const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Второй шанс?</div><div class="sub">Посмотри рекламу и продолжи с этой же ступени с новым вопросом.</div><button class="btn primary">Второй шанс (AD)</button><button class="btn">Нет, закончить</button></div></div>');
       const [ok, no] = m.querySelectorAll('.btn');
-      ok.onclick = () => { m.remove(); run.second = false; rewardedFake(() => { const k = randomKeys(1, 3)[0]; const t = anyTask(k); run.tasks[run.pos] = t.kind === 'choice' ? t : run.tasks[run.pos]; renderTask(run); }); };
+      ok.onclick = () => { m.remove(); run.second = false; rewardedFake(() => { const t = tasksAt([run.tasks[run.pos].lv || LADDER_LVS[run.pos] || 3], openDecks())[0]; run.tasks[run.pos] = t && t.kind === 'choice' && t.opts.length === 4 ? t : run.tasks[run.pos]; renderTask(run); }); };
       no.onclick = () => { m.remove(); const x = safeXp(run.pos); ladderEnd(run, x, 'Подъём окончен на ступени ' + (run.pos + 1) + '. Несгораемый опыт: ' + x + '.'); };
       app.appendChild(m);
       return;
@@ -1075,16 +1151,16 @@
   };
   let arenaTimer = null;
   function stopArena() { if (arenaTimer) clearInterval(arenaTimer); arenaTimer = null; }
-  function arenaTask(run, maxDiff) {
+  // arena question of exactly level lv (a card is not repeated within a run)
+  function arenaTask(run, lv) {
     for (let g = 0; g < 30; g++) {
-      const k = randomKeys(1, maxDiff)[0];
-      if (!k || (run.used.has(k) && g < 25)) continue;
-      const t = anyTask(k);
-      if (t && (t.kind === 'choice' || t.kind === 'grid')) { run.used.add(k); return t; }
+      if (g === 25) run.used.clear();
+      const t = tasksAt([lv], openDecks(), run.used)[0];
+      if (t && (t.kind === 'choice' || t.kind === 'grid')) return t;
     }
     return choice('', '<div class="q-text">Сколько планет в Солнечной системе?</div>', 'Восемь', ['Семь', 'Девять', 'Десять']);
   }
-  function survDiff(run) { return run.score < 8 ? 1 : run.score < 18 ? 2 : 3; }
+  function survDiff(run) { return run.score < 6 ? 1 : run.score < 14 ? 2 : run.score < 24 ? 3 : 4; }
   function survTime(run) { return run.score < 8 ? 15 : run.score < 18 ? 12 : run.score < 30 ? 10 : 8; }
 
   function renderArenaIntro(mode) {
@@ -1117,7 +1193,7 @@
   function arenaPrepare(run) {
     // called by renderTask before a question is shown
     if (run.pos < run.tasks.length) return;
-    const d = run.arena === 'surv' ? survDiff(run) : run.arena === 'duel' ? (run.pos < 3 ? 1 : run.pos < 7 ? 2 : 3) : (run.score < 10 ? 1 : run.score < 20 ? 2 : 3);
+    const d = run.arena === 'surv' ? survDiff(run) : run.arena === 'duel' ? (run.pos < 3 ? 1 : run.pos < 6 ? 2 : run.pos < 9 ? 3 : 4) : (run.score < 10 ? 1 : run.score < 20 ? 2 : 3);
     run.tasks.push(arenaTask(run, d));
   }
   function arenaQStart(run) {
@@ -1174,6 +1250,7 @@
     arenaResolve(run, t, correct, false);
   }
   function arenaResolve(run, t, correct, timeout) {
+    statHit(t, correct);
     const fb = app.querySelector('.feedback');
     const now = Date.now();
     if (t.item) srsHit(t.item, correct);
@@ -1357,6 +1434,14 @@
   // ---------- weekly tournament (bots, offline) ----------
   const TOURN_THEMES = ['cinema', 'music', 'hist', 'space', 'capitals', 'animals', 'lit', 'sport', 'art', 'science', 'flags', 'ocean', 'inv', 'dino', 'body', 'geo', 'cook', 'myth'];
   const TOURN_N = 10, TOURN_SEC = 12, TOURN_TRIES = 3, TOURN_MAX = TOURN_N * (50 + TOURN_SEC * 5);
+  // level of the weekly tournament follows the league: bronze/silver medium, gold/sapphire hard, higher ultra.
+  // floor: no question below this level gets into the tournament.
+  const TOURN_LEVELS = [
+    { name: 'средний', lvs: [2, 2, 2, 2, 2, 3, 3, 3, 3, 3], floor: 2 },
+    { name: 'сложный', lvs: [3, 3, 3, 3, 3, 3, 3, 4, 4, 4], floor: 3 },
+    { name: 'ультрасложный', lvs: [4, 4, 4, 4, 4, 4, 4, 4, 4, 4], floor: 3 },
+  ];
+  const tournLevel = (tier) => TOURN_LEVELS[(tier || 0) < 2 ? 0 : (tier || 0) < 4 ? 1 : 2];
   const TOURN_PRIZE = [300, 200, 120, 60, 60, 30, 30, 30, 30, 30];
   const SEASON_PTS = [10, 7, 5, 3, 3, 1, 1, 1, 1, 1];
   const SEASON_TIERS = [[4, 'Участник сезона', '🎗️', 100], [12, 'Звезда сезона', '🌟', 250], [25, 'Легенда сезона', '🏅', 500]];
@@ -1433,7 +1518,7 @@
     const st = SEASON_TIERS.map((x) => '<span class="' + (g.season.pts >= x[0] ? 'on' : '') + '">' + x[2] + ' ' + x[0] + '</span>').join('');
     const cups = tournCups();
     const play = g.triesLeft > 0 ? '<button class="btn primary" data-play>Играть · попыток сегодня: ' + g.triesLeft + '</button>' : (S.extra === today() ? '<div class="sub">Попытки на сегодня кончились. Возвращайся завтра!</div>' : '<button class="btn c2" data-extra>Ещё попытка за рекламу <small>(AD)</small></button>');
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">🏟️ Турнир недели</div></div><div class="league"><div class="card facts" style="font-size:15px">Тема недели: <b>' + esc(themeName(g.theme)) + '</b>. ' + TOURN_N + ' вопросов, на каждый ' + TOURN_SEC + ' секунд: чем быстрее верный ответ, тем больше очков. В зачёт идёт лучшая попытка. До конца недели: ' + g.daysLeft + ' ' + plural(g.daysLeft, 'день', 'дня', 'дней') + '.<br><small>Призы: 🏆 300 опыта, 🥈 200, 🥉 120, 4–5 место 60, остальным 30.</small></div>' + play + '<div class="card ltable">' + rows + '</div><div class="card season"><div class="sub" style="text-align:left">Сезон «' + esc(seasonName(g.season.k)) + '»: <b>' + g.season.pts + '</b> очков</div><div class="tiers">' + st + '</div><div class="sub" style="text-align:left;font-size:12px">Очки сезона дают места в турнирах: 1 место 10, 2 место 7, 3 место 5. В конце месяца — звание сезона и опыт.<br>Твои кубки: 🏆 ' + cups[0] + ' · 🥈 ' + cups[1] + ' · 🥉 ' + cups[2] + '</div></div></div></div>'));
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">🏟️ Турнир недели</div></div><div class="league"><div class="card facts" style="font-size:15px">Тема недели: <b>' + esc(themeName(g.theme)) + '</b>. Уровень: <b>' + tournLevel(g.S.tier).name + '</b> (по твоей лиге). ' + TOURN_N + ' вопросов, на каждый ' + TOURN_SEC + ' секунд: чем быстрее верный ответ, тем больше очков. В зачёт идёт лучшая попытка. До конца недели: ' + g.daysLeft + ' ' + plural(g.daysLeft, 'день', 'дня', 'дней') + '.<br><small>Призы: 🏆 300 опыта, 🥈 200, 🥉 120, 4–5 место 60, остальным 30.</small></div>' + play + '<div class="card ltable">' + rows + '</div><div class="card season"><div class="sub" style="text-align:left">Сезон «' + esc(seasonName(g.season.k)) + '»: <b>' + g.season.pts + '</b> очков</div><div class="tiers">' + st + '</div><div class="sub" style="text-align:left;font-size:12px">Очки сезона дают места в турнирах: 1 место 10, 2 место 7, 3 место 5. В конце месяца — звание сезона и опыт.<br>Твои кубки: 🏆 ' + cups[0] + ' · 🥈 ' + cups[1] + ' · 🥉 ' + cups[2] + '</div></div></div></div>'));
     scr.querySelector('.iconbtn').onclick = () => (window.Compete ? window.Compete.hub() : renderLeague());
     const pb = scr.querySelector('[data-play]'); if (pb) pb.onclick = startTourn;
     const xb = scr.querySelector('[data-extra]'); if (xb) xb.onclick = () => rewarded('Ещё одна попытка в турнире', () => { S.extra = today(); save(); renderTourn(); });
@@ -1441,8 +1526,8 @@
   }
   function startTourn() {
     const g = tourn(), d = g.theme;
-    const ids = shuffle([].concat(...LESSONS[d].map((l) => l.items))).map((id) => d + ':' + id).filter(validKey).slice(0, TOURN_N);
-    const tasks = ids.map((k) => harden(anyTask(k)));
+    const L = tournLevel(g.S.tier);
+    const tasks = byLevel(tasksAt(L.lvs, [d], null, L.floor).map(harden));
     g.S.tries[today()] = (g.S.tries[today()] || 0) + 1; save();
     renderTask(newRun({ tourn: true, deck: d, ids: [], tasks, score: 0, back: renderTourn }));
   }
@@ -1461,6 +1546,7 @@
     }, TOURN_SEC * 1000);
   }
   function tournAnswered(run, t, correct, scr, why) {
+    statHit(t, correct);
     if (run.lock === run.pos) return;
     run.lock = run.pos; clearTimeout(run.tm);
     run.total++;
@@ -1522,7 +1608,9 @@
   }
   function modeTop(run, n) { return '<div class="ladder-top"><span>' + (run.pos + 1) + ' из ' + n + '</span><b>⭐ ' + run.score + '</b></div>'; }
 
-  function startRiddles() { renderRiddle({ pos: 0, score: 0, list: pick(RIDDLES, 8) }); }
+  // mini-games: a round goes from easy to hard by the lv of the item
+  const easyFirst = (list) => list.slice().sort((a, b) => (a.lv || 2) - (b.lv || 2));
+  function startRiddles() { renderRiddle({ pos: 0, score: 0, list: easyFirst(pick(RIDDLES, 8)) }); }
   function renderRiddle(run) {
     if (run.pos >= run.list.length) return modeEnd('riddle', run);
     const r = run.list[run.pos];
@@ -1637,7 +1725,7 @@
 
   // ---------- «Угадай год»: slider estimate ----------
   const YEAR_ERA = (y) => (y >= 1800 ? { lo: 1750, hi: 2025, tol: 40 } : y >= 1400 ? { lo: 1350, hi: 1850, tol: 120 } : y >= 0 ? { lo: 0, hi: 1500, tol: 300 } : { lo: -3500, hi: 500, tol: 1000 });
-  function startYear() { renderYear({ pos: 0, score: 0, n: 8, exact: 0, list: pick(EVENTS, 8) }); }
+  function startYear() { renderYear({ pos: 0, score: 0, n: 8, exact: 0, list: easyFirst(pick(EVENTS, 8)) }); }
   function renderYear(run) {
     if (run.pos >= run.n) return yearEnd(run);
     const ev = run.list[run.pos], E = YEAR_ERA(ev.y);
@@ -1685,7 +1773,7 @@
 
 
   // ---------- «Кто сказал?»: famous quotes ----------
-  function startQuotes() { renderQuote({ pos: 0, score: 0, streak: 0, right: 0, list: pick(QUOTES, 10) }); }
+  function startQuotes() { renderQuote({ pos: 0, score: 0, streak: 0, right: 0, list: easyFirst(pick(QUOTES, 10)) }); }
   function renderQuote(run) {
     if (run.pos >= run.list.length) return quoteEnd(run);
     const q = run.list[run.pos];
@@ -2131,6 +2219,7 @@
       T[d] = factDeck(d);
     });
     LESSONS.math = MATH_LESSONS.map(([title, items], i) => ({ title, items, difficulty: i < 5 ? 1 : i < 10 ? 2 : 3 }));
+    ['flags', 'capitals', 'geo', 'money', 'bigger', 'math'].forEach((d) => T[d] && stampLevels(d));
     // old saves (iteration 1) used bare country ids as SRS keys
     Object.keys(state.srs).forEach((k) => { if (!k.includes(':')) { state.srs['flags:' + k] = state.srs[k]; delete state.srs[k]; } });
     if (/reset/.test(location.hash)) { state = fresh(); save(); }
@@ -2146,6 +2235,7 @@
   window.ISL = {
     get state() { return state; }, save, addXp, level, checkAchievements, levelUp, toast, $, esc, shuffle, pick, one, show, sky, navbar,
     renderMap, renderLeague, leagueMini, anyTask, harden, choice, validKey, srsHit, questEvent, plural, stopArena, seeded, today, dayKey,
+    taskLv, keysLv, tasksAt, byLevel, cardLvs, keyLv, baseKey, splitKey, statHit, genLv, LV_NAMES, TOURN_LEVELS, TRIAL_LVS, DAILY_LVS, LADDER_LVS, buildTasks, openDecks,
     weekStartDate, dkey, maybeInterstitial, whyOf, renderTourn, tournRow, rewarded, flag, nm, TEST, LESSONS, DECKS, ISL, T, FACTS, RIVALS, ACH, MT,
     get ART() { return ART; },
   };

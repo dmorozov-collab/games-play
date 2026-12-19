@@ -25,28 +25,31 @@
     I.LESSONS[d].forEach((l) => { const df = l.difficulty || 1; if (df <= (maxDiff || 3) && df >= (minDiff || 1)) l.items.forEach((id) => { const k = d + ':' + id; if (I.validKey(k)) out.add(k); }); });
     return [...out];
   }
-  // n ключей по разным темам, без повторов; diffs — сложность каждого вопроса
-  function pickKeys(diffs, decks, used) {
+  // n ключей по разным темам, без повторов; lvs — уровень каждого вопроса (1 лёгкий … 4 ультра, см. LEVELS.md).
+  // Ключ несёт уровень: «space:sun@3». Если в темах нет вопроса нужного уровня, берётся следующий уровень вверх;
+  // ниже нужного уровня вопрос попадает, только когда в выбранных темах нет ничего выше.
+  function pickKeys(lvs, decks, used) {
     used = used || new Set();
     decks = decks || allDecks();
-    return diffs.map((df) => {
-      for (let g = 0; g < 60; g++) {
-        const d = one(decks);
-        let ks = deckKeys(d, df, df);
-        if (!ks.length) ks = deckKeys(d, df);
-        if (!ks.length) ks = deckKeys(d, 3);
-        const k = one(ks);
-        if (k && !used.has(k)) { used.add(k); return k; }
+    const from = (want) => {
+      for (const d of shuffle(decks.slice())) {
+        const ks = I.keysLv([d], want, want).filter((k) => !used.has(k));
+        if (ks.length) { const k = one(ks); used.add(k); return k + '@' + want; }
       }
-      return one(deckKeys('flags', 1));
+      return null;
+    };
+    return lvs.map((lv) => {
+      for (let w = lv; w <= 4; w++) { const k = from(w); if (k) return k; }
+      for (let w = lv - 1; w >= 1; w--) { const k = from(w); if (k) return k; }
+      return one(I.keysLv(['flags'], 1, 1)) + '@1';
     });
   }
   function taskFor(key, hard) {
     if (!key || !I.validKey(key)) return fallbackTask();
-    const [deck, id] = key.split(':');
-    const D = I.T[deck];
+    const [deck, id] = I.splitKey(key);
+    const D = I.T[deck], lv = I.keyLv(key);
     for (let g = 0; g < 6; g++) {
-      let t = hard && D.q3 && D.hasHard && D.hasHard(id) ? D.q3(id) : I.anyTask(key);
+      const t = lv ? I.taskLv(key, lv, lv) : hard && D.q3 && D.hasHard && D.hasHard(id) ? D.q3(id) : I.anyTask(key);
       if (t && (t.kind === 'choice' || t.kind === 'grid')) return hard ? I.harden(t) : t;
     }
     const t = D.q1(id);
@@ -89,6 +92,7 @@
       btns.forEach((b) => (b.disabled = true));
       if (!ok && btns[t.ok]) btns[t.ok].classList.add('good');
       if (t.item) I.srsHit(t.item, ok);
+      I.statHit(t, ok);
       cb(ok, Math.min(Date.now() - t0, (o.time || 999) * 1000), timeout, scr);
     };
     const btns = t.opts.map((op, k) => {
@@ -272,7 +276,7 @@
   }
 
   // ---------- 1. Вопросы дня для всех ----------
-  const QOTD_DIFFS = [1, 1, 1, 2, 2, 2, 2, 3, 3, 3];
+  const QOTD_DIFFS = [1, 1, 2, 2, 2, 3, 3, 3, 4, 4];
   function qotdSet(day) { return withSeed('qotd:' + day, () => ({ keys: pickKeys(QOTD_DIFFS), seed: 'qd' + day })); }
   const qotd = () => S().qotd || (S().qotd = {});
   function qotdStreak() { let s = 0; for (let i = 0; i < 400; i++) { if (qotd()[I.dayKey(i)]) s++; else if (i > 0) break; } return s; }
@@ -314,7 +318,7 @@
   }
 
   // ---------- 2. Дуэль по ссылке ----------
-  const DUEL_DIFFS = [1, 1, 2, 2, 2, 2, 3, 3, 3, 3];
+  const DUEL_DIFFS = [1, 1, 2, 2, 2, 3, 3, 3, 4, 4];
   const links = () => S().linkDuels || (S().linkDuels = []);
   function rememberDuel(p) {
     const L = links(), i = L.findIndex((x) => x.id === p.id);
@@ -412,7 +416,7 @@
     stopAll();
     const P = S().party || (S().party = { names: ['', ''], rounds: 5, diff: 2 });
     const draw = () => {
-      const scr = sky($('<div class="screen">' + topbar('<', titleBar('👨‍👩‍👧 Игра компанией')) + '<div class="arena-intro"><div class="card facts" style="font-size:15px">От 2 до 6 игроков, один телефон. Каждый по очереди отвечает на свой вопрос и передаёт телефон дальше. За верный ответ 10 очков и до 5 за скорость.</div><div class="card cmp-names">' + P.names.map((n, i) => '<div class="cmp-name"><span>' + (i + 1) + '</span><input class="cmp-input" maxlength="12" placeholder="Игрок ' + (i + 1) + '" value="' + esc(n) + '">' + (P.names.length > 2 ? '<button class="iconbtn" data-rm="' + i + '">✕</button>' : '') + '</div>').join('') + (P.names.length < 6 ? '<button class="btn c3" data-add>+ Добавить игрока</button>' : '') + '</div><div class="card"><div class="sub" style="text-align:left">Раундов</div><div class="goals" data-g="rounds">' + [3, 5, 8].map((x) => '<button data-v="' + x + '" class="' + (P.rounds === x ? 'on' : '') + '">' + x + '</button>').join('') + '</div><div class="sub" style="text-align:left;margin-top:8px">Вопросы</div><div class="goals" data-g="diff">' + [[1, 'Лёгкие'], [2, 'Средние'], [3, 'Сложные']].map(([v, t]) => '<button data-v="' + v + '" class="' + (P.diff === v ? 'on' : '') + '">' + t + '</button>').join('') + '</div></div><button class="btn primary" data-go>Играть</button></div></div>'));
+      const scr = sky($('<div class="screen">' + topbar('<', titleBar('👨‍👩‍👧 Игра компанией')) + '<div class="arena-intro"><div class="card facts" style="font-size:15px">От 2 до 6 игроков, один телефон. Каждый по очереди отвечает на свой вопрос и передаёт телефон дальше. За верный ответ 10 очков и до 5 за скорость.</div><div class="card cmp-names">' + P.names.map((n, i) => '<div class="cmp-name"><span>' + (i + 1) + '</span><input class="cmp-input" maxlength="12" placeholder="Игрок ' + (i + 1) + '" value="' + esc(n) + '">' + (P.names.length > 2 ? '<button class="iconbtn" data-rm="' + i + '">✕</button>' : '') + '</div>').join('') + (P.names.length < 6 ? '<button class="btn c3" data-add>+ Добавить игрока</button>' : '') + '</div><div class="card"><div class="sub" style="text-align:left">Раундов</div><div class="goals" data-g="rounds">' + [3, 5, 8].map((x) => '<button data-v="' + x + '" class="' + (P.rounds === x ? 'on' : '') + '">' + x + '</button>').join('') + '</div><div class="sub" style="text-align:left;margin-top:8px">Вопросы</div><div class="goals" data-g="diff">' + [[1, 'Лёгкие'], [2, 'Средние'], [3, 'Сложные'], [4, 'Ультра']].map(([v, t]) => '<button data-v="' + v + '" class="' + (P.diff === v ? 'on' : '') + '">' + t + '</button>').join('') + '</div></div><button class="btn primary" data-go>Играть</button></div></div>'));
       const sync = () => scr.querySelectorAll('.cmp-name input').forEach((x, i) => (P.names[i] = x.value.trim()));
       scr.querySelector('.iconbtn').onclick = () => { sync(); I.save(); hub(); };
       scr.querySelectorAll('[data-rm]').forEach((b) => (b.onclick = () => { sync(); P.names.splice(+b.dataset.rm, 1); draw(); }));
@@ -470,7 +474,7 @@
   const ROUND_NAMES = ['Четвертьфинал', 'Полуфинал', 'Финал'];
   function renderCupIntro() {
     stopAll();
-    const scr = sky($('<div class="screen">' + topbar('<', titleBar('🏆 Турнир', '🏆 ' + (S().cups || 0))) + '<div class="arena-intro"><div class="card facts" style="font-size:15px">8 участников: ты и 7 соперников Арены. <b>Четвертьфинал, полуфинал и финал</b>, в каждом матче 7 вопросов по 10 секунд. Проиграл матч — выбыл. С каждым кругом вопросы сложнее.<br>За победу <b>кубок в профиль</b> и 150 опыта.</div>' + I.leagueMini() + '<button class="btn primary">Начать турнир</button></div></div>'));
+    const scr = sky($('<div class="screen">' + topbar('<', titleBar('🏆 Турнир', '🏆 ' + (S().cups || 0))) + '<div class="arena-intro"><div class="card facts" style="font-size:15px">8 участников: ты и 7 соперников Арены. <b>Четвертьфинал, полуфинал и финал</b>, в каждом матче 7 вопросов по 10 секунд. Проиграл матч — выбыл. Вопросы по кругам: средние, сложные, в финале ультрасложные.<br>За победу <b>кубок в профиль</b> и 150 опыта.</div>' + I.leagueMini() + '<button class="btn primary">Начать турнир</button></div></div>'));
     scr.querySelector('.iconbtn').onclick = hub;
     scr.querySelector('.btn.primary').onclick = startCup;
     const lm = scr.querySelector('.league-mini'); if (lm) lm.onclick = I.renderLeague;
@@ -504,7 +508,7 @@
     const SEC = 10;
     const step = () => {
       if (i >= o.n) return done(me, bot);
-      const t = taskFor(pickKeys([o.diff], null, used)[0], o.diff >= 3 && Math.random() < 0.4);
+      const t = taskFor(pickKeys([o.diff], null, used)[0], o.diff >= 3);
       const botOk = Math.random() < o.rival.p, botAt = Math.min(9500, (2200 + Math.random() * 5200) / o.rival.spd);
       let botDone = false, botPts = 0;
       const top = '<div class="arena-top duel"><span>Ты <b class="ame">' + me + '</b></span><span class="cmp-qn">' + (i + 1) + '/' + o.n + '</span><span class="abot">' + o.rival.e + ' <b>' + bot + '</b><i class="bstat"></i></span></div>';
@@ -521,7 +525,7 @@
     step();
   }
   function cupMatch(cup, opp) {
-    botMatch({ rival: opp, n: 7, diff: cup.round + 1 }, (me, bot) => {
+    botMatch({ rival: opp, n: 7, diff: cup.round + 2 }, (me, bot) => {
       const pl = cup.rounds[cup.round];
       const meP = pl.find((x) => x.me);
       const win = me > bot || (me === bot && Math.random() < 0.5);
@@ -540,7 +544,7 @@
   }
 
   // ---------- 5. Ставка уверенности ----------
-  const BET_DIFFS = [1, 1, 1, 2, 2, 2, 2, 3, 3, 3];
+  const BET_DIFFS = [1, 1, 2, 2, 2, 3, 3, 3, 4, 4];
   function renderBetIntro() {
     stopAll();
     const scr = sky($('<div class="screen">' + topbar('<', titleBar('🎲 Ставка уверенности', 'рекорд ' + (S().betBest || 0))) + '<div class="arena-intro"><div class="card facts" style="font-size:15px">10 вопросов. Сначала видишь только <b>тему</b> и решаешь, насколько уверен: ставишь <b>1, 2 или 3</b>. Верный ответ даёт 10 × ставку, ошибка столько же отнимает. Максимум 300 очков.</div><button class="btn primary">Начать</button></div></div>'));
@@ -554,7 +558,7 @@
     const step = () => {
       if (i >= keys.length) return betEnd(score, right);
       const k = keys[i];
-      const scr = sky($('<div class="screen">' + topbar('x', '<div class="ladder-top"><span>' + (i + 1) + ' из 10</span><b>⭐ ' + score + '</b></div>') + '<div class="task"><div class="card q-card"><div class="sub">Следующая тема</div><div class="q-text">' + esc(deckName(k)) + '</div><div class="sub">Сложность: ' + '●'.repeat(BET_DIFFS[i]) + '<span style="opacity:.3">' + '●'.repeat(3 - BET_DIFFS[i]) + '</span></div></div><div class="sub">Насколько ты уверен(а)?</div><div class="answers"><button class="btn c3" data-b="1">Сомневаюсь · ставка 1</button><button class="btn c0" data-b="2">Скорее знаю · ставка 2</button><button class="btn c1" data-b="3">Точно знаю · ставка 3</button></div></div></div>'));
+      const scr = sky($('<div class="screen">' + topbar('x', '<div class="ladder-top"><span>' + (i + 1) + ' из 10</span><b>⭐ ' + score + '</b></div>') + '<div class="task"><div class="card q-card"><div class="sub">Следующая тема</div><div class="q-text">' + esc(deckName(k)) + '</div><div class="sub">Сложность: ' + '●'.repeat(BET_DIFFS[i]) + '<span style="opacity:.3">' + '●'.repeat(4 - BET_DIFFS[i]) + '</span> ' + I.LV_NAMES[BET_DIFFS[i]].toLowerCase() + '</div></div><div class="sub">Насколько ты уверен(а)?</div><div class="answers"><button class="btn c3" data-b="1">Сомневаюсь · ставка 1</button><button class="btn c0" data-b="2">Скорее знаю · ставка 2</button><button class="btn c1" data-b="3">Точно знаю · ставка 3</button></div></div></div>'));
       scr.querySelector('.iconbtn').onclick = () => confirmQuit('Результат не сохранится.', renderBetIntro);
       scr.querySelectorAll('[data-b]').forEach((b) => (b.onclick = () => {
         const bet = +b.dataset.b;
@@ -592,7 +596,8 @@
     show(scr);
   }
   function startBoard() {
-    const decks = pick(allDecks().filter((d) => deckKeys(d, 3).length >= 4), 4);
+    // только темы, где есть вопросы всех четырёх уровней: цена клетки = уровень вопроса
+    const decks = pick(allDecks().filter((d) => [1, 2, 3, 4].every((lv) => I.keysLv([d], lv, lv).length >= 2)), 4);
     const B = { decks, done: {}, score: 0, right: 0, used: new Set() };
     boardScreen(B);
   }
@@ -605,7 +610,7 @@
     scr.querySelector('[data-end]').onclick = () => boardEnd(B);
     scr.querySelectorAll('.cmp-cell:not([disabled])').forEach((b) => (b.onclick = () => {
       const [r, c] = b.dataset.c.split(':').map(Number);
-      const d = B.decks[r], diff = Math.min(3, c + 1);
+      const d = B.decks[r], diff = c + 1;
       const key = pickKeys([diff], [d], B.used)[0];
       const t = taskFor(key, c === 3);
       const price = PRICES[c];
@@ -664,7 +669,7 @@
     const step = () => {
       if (ended) return;
       const s = times.length;
-      const t = taskFor(pickKeys([s < 8 ? 1 : s < 16 ? 2 : 3], null, used)[0]);
+      const t = taskFor(pickKeys([s < 6 ? 1 : s < 12 ? 2 : s < 18 ? 3 : 4], null, used)[0]);
       const q = ask({ t, top: top(), time: 0, onTick: (ms, scr) => update(scr), onQuit: (stop) => { stop(); ended = true; stopAll(); renderRaceIntro(); } }, (ok, ms, timeout, scr) => {
         if (ended) return;
         if (ok) times.push(Date.now() - t0);
@@ -726,7 +731,7 @@
     const step = () => {
       const hp = Math.max(0, BOSS_HP - B.dmg - dmg);
       if (lives <= 0 || hp <= 0 || n >= 15) return bossEnd(B, dmg);
-      const key = pickKeys([3], [B.deck], used)[0];
+      const key = pickKeys([n < 8 ? 3 : 4], [B.deck], used)[0];
       const t = taskFor(key, true);
       const top = '<div class="arena-top"><span>' + '❤️'.repeat(lives) + '<span class="off">' + '🤍'.repeat(3 - lives) + '</span></span><div class="cmp-hp sm"><i style="width:' + (100 * hp / BOSS_HP) + '%"></i></div><span>' + e + '</span></div>';
       ask({ t, top, time: SEC, onQuit: (stop) => { stop(); bossEnd(B, dmg); } }, (ok, ms, timeout, scr) => {
@@ -919,5 +924,5 @@
       if (!ok) toast('Ссылка на вызов повреждена');
     }
   }
-  window.Compete = { hub, boot, openLink, _test: { pickKeys, taskFor, withSeed, b64e, b64d, parseLink, qotdSet, rScore } };
+  window.Compete = { hub, boot, openLink, _test: { pickKeys, taskFor, withSeed, b64e, b64d, parseLink, qotdSet, rScore, QOTD_DIFFS, DUEL_DIFFS, BET_DIFFS } };
 })();
