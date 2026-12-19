@@ -42,6 +42,7 @@
     arch_frost: REMOTE + '640ef44e-5284-4f82-aab8-d5951472191c.webp',
     map_sky: REMOTE + '0aa2e4e0-fd92-4b5d-81da-105e56995966.webp',
     map_isl: REMOTE + '3faf2b1d-dbe9-4023-a593-1ba64158dc9f.webp',
+    cards_real: REMOTE + '892a3b91-563a-472a-9806-0f6203438049.webp',
     map_pen: REMOTE + '188fd7f7-3750-4fa2-85f0-997fcaf2a6ca.webp',
   };
   const ART = {};
@@ -278,7 +279,19 @@
   // card pictures: one sprite sheet per fact deck (cells in data order)
   const SPRITES = { space: { key: 'cards_space', cols: 6, rows: 6 }, animals: { key: 'cards_animals', cols: 7, rows: 7 }, lit: { key: 'cards_lit', cols: 6, rows: 6 }, hist: { key: 'cards_hist', cols: 6, rows: 6 }, art: { key: 'cards_art', cols: 6, rows: 6 }, science: { key: 'cards_science', cols: 6, rows: 6 }, dino: { key: 'cards_dino', cols: 6, rows: 6 }, sport: { key: 'cards_sport', cols: 6, rows: 6 }, ocean: { key: 'cards_ocean', cols: 6, rows: 6 }, body: { key: 'cards_body', cols: 6, rows: 6 }, inv: { key: 'cards_inv', cols: 6, rows: 6 } };
   const FIDX = {};
+  // cards about a real work of art show the work itself (public domain): a painting of the Gallery, or a photo from
+  // the sheet cards_real (sculptures and buildings, sources in CREDITS.md)
+  const REAL = { 'art:mona': 'mona', 'art:starry': 'starry', 'art:bogatyri': 'bogatyrs', 'art:bears': 'pinemorning', 'art:wave': 'ninthwave', 'art:rooks': 'rooks', 'art:malevich': 'blacksquare', 'art:rembrandt': 'nightwatch', 'art:monet': 'impression', 'art:leonardo': 'lastsupper', 'hist:pompeii': 'pompeii' };
+  const REAL_PHOTO = { 'art:venus': 0, 'art:thinker': 1, 'art:horseman': 2, 'art:basil': 3, 'art:tajmahal': 4, 'art:hermitage': 5, 'art:michelangelo': 6, 'hist:pyramid': 7, 'hist:wall': 8, 'hist:eiffel': 9, 'hist:liberty': 10 };
+  function realPic(key, cls) {
+    const r = REAL[key];
+    if (r) { const p = GALLERY.find((x) => x.id === r); if (!p || !ART.gal_a) return null; const k = p.idx % 36; return '<span class="pic real ' + cls + '" style="background-image:url(' + (p.idx < 36 ? ART.gal_a : ART.gal_b) + ');background-size:600% 600%;background-position:' + (k % 6) / 5 * 100 + '% ' + Math.floor(k / 6) / 5 * 100 + '%"></span>'; }
+    const i = REAL_PHOTO[key];
+    if (i === undefined || !ART.cards_real) return null;
+    return '<span class="pic real ' + cls + '" style="background-image:url(' + ART.cards_real + ');background-size:600% 600%;background-position:' + (i % 6) / 5 * 100 + '% ' + Math.floor(i / 6) / 5 * 100 + '%"></span>';
+  }
   function pic(deck, id, cls, emo) {
+    const real = realPic(deck + ':' + id, cls); if (real) return real;
     const sp = SPRITES[deck], i = FIDX[deck + ':' + id];
     if (!sp || !ART[sp.key] || i === undefined) return emo;
     const x = (i % sp.cols) / (sp.cols - 1) * 100, y = Math.floor(i / sp.cols) / (sp.rows - 1) * 100;
