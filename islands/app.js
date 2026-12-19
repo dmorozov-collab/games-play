@@ -174,10 +174,16 @@
   }
   // lookalike flags: «Чей это флаг?» puts a twin among the options (one for easy countries, two otherwise)
   const FLAG_TWINS = [['td', 'ro', 'ad', 'md'], ['id', 'mc', 'pl'], ['nl', 'lu', 'ru', 'hr'], ['au', 'nz'], ['ie', 'ci', 'it'], ['ml', 'sn', 'gn', 'cm'], ['no', 'is', 'dk', 'fi', 'se'], ['si', 'sk', 'ru', 'rs'], ['co', 'ec', 've'], ['ht', 'li'], ['eg', 'iq', 'sy', 'ye'], ['jo', 'kw', 'ae', 'sd'], ['qa', 'bh'], ['my', 'us', 'lr'], ['hn', 'ni', 'sv', 'gt'], ['at', 'lv']];
+  // flags that look the same in the game (checked by tools/check_flags.mjs): never in one question or one «Соедини пары»
+  const FLAG_SAME = [['id', 'mc'], ['td', 'ro']];
+  const sameFlag = (a, b) => FLAG_SAME.some((g) => g.includes(a) && g.includes(b));
+  const FLAG_NOTE = { id: 'Почти как флаг Монако, но длиннее: 2:3, а у Монако 4:5.', mc: 'Почти как флаг Индонезии, но короче: 4:5, а у Индонезии 2:3.', td: 'Почти как флаг Румынии: синий у Чада темнее, а жёлтый ближе к оранжевому.', ro: 'Почти как флаг Чада: синий у Румынии светлее, а жёлтый чище.' };
   function flagDistractors(id, n) {
     const g = FLAG_TWINS.find((t) => t.includes(id));
-    const tw = g ? pick(g.filter((x) => x !== id && COUNTRIES[x]), Math.min(C(id).tier >= 2 ? 2 : 1, n)) : [];
-    return tw.concat(distractors(id, n + tw.length).filter((x) => !tw.includes(x))).slice(0, n);
+    const tw = g ? pick(g.filter((x) => x !== id && COUNTRIES[x] && !sameFlag(id, x)), Math.min(C(id).tier >= 2 ? 2 : 1, n)) : [];
+    const out = [];
+    for (const x of tw.concat(distractors(id, n + tw.length + 4))) if (!out.includes(x) && ![id].concat(out).some((y) => sameFlag(x, y))) out.push(x);
+    return out.slice(0, n);
   }
   // capitals people often mistake for the real one: the biggest or the former capital
   const CAP_TRAP = { au: 'Сидней', ca: 'Торонто', tr: 'Стамбул', br: 'Рио-де-Жанейро', ng: 'Лагос', pk: 'Карачи', ch: 'Цюрих', nz: 'Окленд', us: 'Нью-Йорк', in: 'Мумбаи', ma: 'Касабланка', vn: 'Хошимин', kz: 'Алматы', mm: 'Янгон', tz: 'Дар-эс-Салам', ci: 'Абиджан', ec: 'Гуаякиль', ae: 'Дубай', cn: 'Шанхай', bj: 'Котону', bz: 'Белиз', jp: 'Киото', bi: 'Бужумбура', mw: 'Блантайр', cm: 'Дуала', sa: 'Джидда' };
@@ -206,12 +212,12 @@
 
   const T = {
     flags: {
-      learn: (id) => ({ img: flagImg(id, 'big-flag'), title: nm(id), lines: ['Это флаг страны <b>' + esc(nm(id)) + '</b>.', 'Часть света: ' + esc(C(id).continent) + '.' + (cap(id) ? ' Столица: ' + esc(cap(id)) + '.' : '')] }),
+      learn: (id) => ({ img: flagImg(id, 'big-flag'), title: nm(id), lines: ['Это флаг страны <b>' + esc(nm(id)) + '</b>.', 'Часть света: ' + esc(C(id).continent) + '.' + (cap(id) ? ' Столица: ' + esc(cap(id)) + '.' : '')].concat(FLAG_NOTE[id] ? [esc(FLAG_NOTE[id])] : []) }),
       icon: (id) => '<img alt="" src="' + flag(id) + '">',
       q1: (id) => choice('flags:' + id, '<div class="q-text">Чей это флаг?</div>' + flagImg(id), nm(id), flagDistractors(id, 3).map(nm)),
       q2: (id) => { const opts = shuffle([id].concat(flagDistractors(id, 3))); return { kind: 'grid', item: 'flags:' + id, q: '<div class="q-text">Найди флаг:<br>' + esc(nm(id)) + '</div>', opts, ok: opts.indexOf(id), right: nm(id) }; },
       tf: (id) => { const truth = Math.random() < 0.5; const other = truth ? id : flagDistractors(id, 1)[0]; return { kind: 'tf', item: 'flags:' + id, q: flagImg(id) + '<div class="q-text">Это флаг страны <b>' + esc(nm(other)) + '</b></div>', truth, right: 'это флаг страны ' + nm(id) }; },
-      pairs: (ids) => ({ kind: 'pairs', title: 'Соедини пары', sub: 'флаг — страна', pairs: ids.map((id) => ({ l: '<img alt="" src="' + flag(id) + '">', r: esc(nm(id)) })) }),
+      pairs: (ids) => { const u = ids.filter((id, i) => !ids.slice(0, i).some((x) => sameFlag(x, id))); return u.length >= 3 ? { kind: 'pairs', title: 'Соедини пары', sub: 'флаг — страна', pairs: u.map((id) => ({ l: '<img alt="" src="' + flag(id) + '">', r: esc(nm(id)) })) } : null; },
     },
     capitals: {
       learn: (id) => ({ img: flagImg(id, 'big-flag'), title: cap(id), lines: ['Столица страны <b>' + esc(nm(id)) + '</b> — <b>' + esc(cap(id)) + '</b>.', 'Часть света: ' + esc(C(id).continent) + '.'] }),
@@ -2445,7 +2451,7 @@
     get state() { return state; }, save, addXp, level, checkAchievements, levelUp, toast, $, esc, shuffle, pick, one, show, sky, navbar,
     renderMap, renderLeague, leagueMini, anyTask, harden, choice, validKey, srsHit, questEvent, plural, stopArena, seeded, today, dayKey,
     taskLv, keysLv, tasksAt, byLevel, cardLvs, keyLv, baseKey, splitKey, statHit, genLv, LV_NAMES, TOURN_LEVELS, TRIAL_LVS, DAILY_LVS, LADDER_LVS, buildTasks, masterTasks, qBase, cleanTasks, openDecks,
-    weekStartDate, dkey, maybeInterstitial, whyOf, renderTourn, tournRow, rewarded, flag, nm, TEST, LESSONS, DECKS, ISL, T, FACTS, RIVALS, ACH, MT,
+    FLAG_SAME, get COUNTRIES() { return COUNTRIES; }, weekStartDate, dkey, maybeInterstitial, whyOf, renderTourn, tournRow, rewarded, flag, nm, TEST, LESSONS, DECKS, ISL, T, FACTS, RIVALS, ACH, MT,
     get ART() { return ART; },
   };
   boot();
