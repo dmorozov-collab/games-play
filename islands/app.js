@@ -59,19 +59,19 @@
     { id: 'ocean',    name: 'Океан',      page: 7, x: 70, y: 40, unlock: 3, kind: 'facts' },
     { id: 'body',     name: 'Тело человека', page: 7, x: 33, y: 54, unlock: 5, kind: 'facts' },
     { id: 'truth',    name: 'Правда или выдумка', page: 7, x: 68, y: 64, unlock: 3, mode: 'truth' },
-    { id: 'inv',      name: 'Изобретения', page: 7, x: 40, y: 84, unlock: 6, kind: 'facts' },
-    { id: 'dino',     name: 'Динозавры',  page: 6, x: 32, y: 24, unlock: 3, kind: 'facts' },
-    { id: 'sport',    name: 'Спорт',      page: 6, x: 69, y: 40, unlock: 4, kind: 'facts' },
-    { id: 'riddle',   name: 'Загадки Фили', page: 6, x: 30, y: 57, unlock: 2, mode: 'riddle' },
-    { id: 'chrono',   name: 'Машина времени', page: 6, x: 70, y: 75, unlock: 5, mode: 'chrono' },
-    { id: 'art',      name: 'Искусство',  page: 5, x: 35, y: 28, unlock: 5, kind: 'facts' },
-    { id: 'science',  name: 'Человек и наука', page: 5, x: 66, y: 63, unlock: 6, kind: 'facts' },
-    { id: 'duel',     name: 'Дуэль',      page: 4, x: 63, y: 26, unlock: 3, mode: 'duel' },
-    { id: 'blitz',    name: 'Блиц',       page: 4, x: 26, y: 45, unlock: 2, mode: 'blitz' },
-    { id: 'surv',     name: 'Выживание',  page: 4, x: 64, y: 74, unlock: 4, mode: 'surv' },
-    { id: 'hist',     name: 'История',    page: 3, x: 33, y: 22, unlock: 6, kind: 'facts' },
-    { id: 'lit',      name: 'Литература', page: 3, x: 70, y: 40, unlock: 5, kind: 'facts' },
-    { id: 'math',     name: 'Математика', page: 3, x: 32, y: 66, unlock: 4, kind: 'math' },
+    { id: 'inv',      name: 'Изобретения', page: 7, x: 60, y: 84, old: [7, 40, 84], unlock: 6, kind: 'facts' },
+    { id: 'dino',     name: 'Динозавры',  page: 6, x: 32, y: 24, old: [6, 32, 24], unlock: 3, kind: 'facts' },
+    { id: 'sport',    name: 'Спорт',      page: 6, x: 68, y: 52, old: [6, 69, 40], unlock: 4, kind: 'facts' },
+    { id: 'riddle',   name: 'Загадки Фили', page: 5, x: 68, y: 76, unlock: 2, mode: 'riddle', old: [6, 30, 57] },
+    { id: 'chrono',   name: 'Машина времени', page: 6, x: 32, y: 80, old: [6, 70, 75], unlock: 5, mode: 'chrono' },
+    { id: 'art',      name: 'Искусство',  page: 5, x: 69, y: 22, old: [5, 35, 28], unlock: 5, kind: 'facts' },
+    { id: 'science',  name: 'Человек и наука', page: 5, x: 32, y: 50, old: [5, 66, 63], unlock: 6, kind: 'facts' },
+    { id: 'duel',     name: 'Дуэль',      page: 4, x: 37, y: 26, old: [4, 63, 26], unlock: 3, mode: 'duel' },
+    { id: 'blitz',    name: 'Блиц',       page: 4, x: 74, y: 45, old: [4, 26, 45], unlock: 2, mode: 'blitz' },
+    { id: 'surv',     name: 'Выживание',  page: 4, x: 36, y: 74, old: [4, 64, 74], unlock: 4, mode: 'surv' },
+    { id: 'hist',     name: 'История',    page: 3, x: 67, y: 22, old: [3, 33, 22], unlock: 6, kind: 'facts' },
+    { id: 'lit',      name: 'Литература', page: 3, x: 30, y: 40, old: [3, 70, 40], unlock: 5, kind: 'facts' },
+    { id: 'math',     name: 'Математика', page: 3, x: 68, y: 66, old: [3, 32, 66], unlock: 4, kind: 'math' },
     { id: 'ladder',   name: 'Лестница',   page: 2, x: 35, y: 33, unlock: 3, mode: 'ladder' },
     { id: 'bigger',   name: 'Что больше?', page: 2, x: 68, y: 50, unlock: 4, kind: 'country' },
     { id: 'money',    name: 'Валюты',     page: 2, x: 31, y: 66, unlock: 5, kind: 'country' },
@@ -86,9 +86,9 @@
   // islands drawn whole (one picture each in the atlas map_isl, 3200x3999): [x, y, w, h] in the atlas,
   // then the rim of the island (widest row of grass) as a share of the picture: row, left, right. Bridges start at the rim.
   const ISL_ATLAS = [3200, 3999];
-  const ISL_SPRITE = {"space":[0,0,597,700,0.527,0.015,0.998],"capitals":[0,2771,620,630,0.452,0.003,0.989],"flags":[624,3405,620,593,0.467,0.008,0.969],"animals":[1872,1408,620,677,0.43,0.032,0.989],"review":[2496,3405,620,516,0.419,0.0,0.998],"ladder":[601,0,505,700,0.659,0.018,0.962],"bigger":[1248,3405,620,593,0.474,0.002,0.998],"money":[1872,3405,620,583,0.491,0.006,0.997],"geo":[1248,2771,620,622,0.548,0.0,0.998],"hist":[0,3405,620,594,0.458,0.005,0.994],"lit":[1110,0,590,700,0.567,0.003,0.998],"math":[1872,2092,620,637,0.513,0.008,0.998],"duel":[1248,2092,620,648,0.461,0.008,0.987],"blitz":[1704,0,448,700,0.613,0.007,0.984],"surv":[2156,0,530,700,0.59,0.004,0.998],"art":[0,1408,620,680,0.465,0.027,0.995],"science":[0,704,580,700,0.546,0.0,0.981],"dino":[2496,1408,620,677,0.498,0.024,0.979],"sport":[1248,1408,620,678,0.497,0.003,0.998],"riddle":[584,704,509,700,0.614,0.008,0.998],"chrono":[2496,2092,620,637,0.488,0.002,0.997],"gallery":[1872,2771,620,618,0.435,0.008,0.994],"ocean":[1097,704,598,700,0.491,0.002,0.998],"body":[624,2771,620,626,0.482,0.003,0.998],"truth":[2318,704,620,691,0.443,0.002,0.976],"inv":[1699,704,615,700,0.374,0.008,0.995],"cinema":[624,1408,620,679,0.418,0.0,0.995],"music":[624,2092,620,650,0.492,0.003,0.998],"cook":[0,2092,620,675,0.459,0.013,0.985],"myth":[2496,2771,620,601,0.476,0.002,0.981]};
+  const ISL_SPRITE = {"space":[0,0,597,700,0.527,0.015,0.998],"capitals":[0,2771,620,630,0.452,0.003,0.989],"flags":[624,3405,620,593,0.467,0.008,0.969],"animals":[1872,1408,620,677,0.43,0.032,0.989],"review":[2496,3405,620,516,0.419,0.0,0.998],"ladder":[601,0,505,700,0.659,0.018,0.962],"bigger":[1248,3405,620,593,0.474,0.002,0.998],"money":[1872,3405,620,583,0.491,0.006,0.997],"geo":[1248,2771,620,622,0.548,0.0,0.998],"hist":[0,3405,620,594,0.458,0.005,0.994],"lit":[1110,0,590,700,0.567,0.003,0.998],"math":[1872,2092,620,637,0.513,0.008,0.998],"duel":[1248,2092,620,648,0.461,0.008,0.987],"blitz":[1704,0,448,700,0.613,0.007,0.984],"surv":[2156,0,530,700,0.59,0.004,0.998],"art":[0,1408,620,680,0.465,0.027,0.995],"science":[0,704,580,700,0.546,0.0,0.981],"dino":[2496,1408,620,677,0.498,0.024,0.979],"sport":[1248,1408,620,678,0.497,0.003,0.998],"riddle":[584,704,509,700,0.614,0.008,0.998],"chrono":[2496,2092,620,637,0.488,0.002,0.997],"gallery":[1872,2771,620,618,0.435,0.008,0.994],"ocean":[1097,704,598,700,0.491,0.002,0.998],"body":[624,2771,620,626,0.482,0.003,0.998],"truth":[2318,704,620,691,0.443,0.002,0.976],"inv":[1699,704,615,700,0.57,0.008,0.995],"cinema":[624,1408,620,679,0.418,0.0,0.995],"music":[624,2092,620,650,0.492,0.003,0.998],"cook":[0,2092,620,675,0.459,0.013,0.985],"myth":[2496,2771,620,601,0.476,0.002,0.981]};
   // where an island stands on its map page, in % of the page: centre x, centre y, width
-  const ISL_PLACE = {"space":[38.8,18.6,41.1],"capitals":[66.0,34.4,38.5],"flags":[34.4,51.2,38.9],"animals":[67.8,67.0,37.1],"review":[42.0,85.3,43.9],"ladder":[34.9,21.4,34.1],"bigger":[68.4,41.9,43.5],"money":[31.9,59.2,45.9],"geo":[66.2,78.0,49.5],"hist":[33.4,26.5,46.8],"lit":[68.2,42.5,46.2],"math":[33.5,66.1,48.0],"duel":[66.0,31.0,51.0],"blitz":[32.4,50.5,48.6],"surv":[68.6,74.3,46.8],"art":[35.0,37.1,54.0],"science":[65.1,66.2,54.9],"dino":[32.0,26.6,45.7],"sport":[67.9,45.0,47.3],"riddle":[30.5,60.1,44.5],"chrono":[67.3,77.5,46.4],"gallery":[31.9,28.1,45.0],"ocean":[70.6,35.7,41.6],"body":[31.8,51.9,46.0],"truth":[73.0,62.6,38.9],"inv":[45.3,78.4,44.5],"cinema":[32.1,26.6,45.5],"music":[70.2,45.5,42.6],"cook":[31.7,63.2,46.2],"myth":[67.5,78.9,46.6]};
+  const ISL_PLACE = {"space":[38.8,18.6,41.1],"capitals":[66.0,34.4,38.5],"flags":[34.4,51.2,38.9],"animals":[67.8,67.0,37.1],"review":[42.0,85.3,43.9],"ladder":[34.9,17,34.1],"bigger":[68.4,38,43.5],"money":[31.9,58,45.9],"geo":[66.2,78,49.5],"hist":[66.6,22,46.8],"lit":[31.8,47,46.2],"math":[66.5,73,48.0],"duel":[34.0,24,51.0],"blitz":[67.6,50.5,48.6],"surv":[31.4,78,46.8],"art":[69,21,52],"science":[32,49,50],"dino":[32,22,44],"sport":[68,50,46],"riddle":[68,77,40],"chrono":[32,79,45],"gallery":[31.9,24,45.0],"ocean":[70.6,35.7,41.6],"body":[31.8,51.9,46.0],"truth":[73.0,62.6,38.9],"inv":[60,81,44.5],"cinema":[32.1,26.6,45.5],"music":[70.2,45.5,42.6],"cook":[31.7,63.2,46.2],"myth":[67.5,82,46.6]};
   const DECKS = ['flags', 'capitals', 'animals', 'geo', 'space', 'bigger', 'money', 'math', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth'];
   // fact decks loaded from data/<deck>.json (cook and myth: when their files appear)
   const FACT_FILES = ['space', 'animals', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth', 'newyear'];
@@ -563,14 +563,14 @@
   // ---------- map ----------
   // how big an island is drawn: a new island is small and grows with the lessons passed; a finished one gets a pennant
   function islandGrowth(isl, open) {
-    if (!open) return { s: 0.68, locked: true };
+    if (!open) return { s: 0.8, locked: true };
     if (isl.mode === 'review') return { s: 1 };
     if (isl.mode) {
       const b = isl.mode === 'ladder' ? state.ladderBest : isl.mode === 'gallery' ? Math.max(0, ...galBest()) : isl.mode === 'truth' ? state.truthBest : (isl.mode === 'riddle' || isl.mode === 'chrono') ? state[isl.mode + 'Best'] : MODES[isl.mode] ? MODES[isl.mode].best() : 0;
-      return { s: b ? 1 : 0.82 };
+      return { s: b ? 1 : 0.88 };
     }
     const L = LESSONS[isl.id] || [], n = L.filter((_, i) => (state.stars[isl.id + ':' + i] || 0) > 0).length, p = L.length ? n / L.length : 0;
-    return { s: Math.round((0.76 + 0.24 * p) * 100) / 100, done: p >= 1 };
+    return { s: Math.round((0.84 + 0.16 * p) * 100) / 100, done: p >= 1 };
   }
   // rope bridges between neighbouring islands, drawn apart from the island pictures so they always reach from rim
   // to rim, whatever size the islands are. Pages overlap by 10% of their height, so a bridge between two pages is
@@ -641,11 +641,13 @@
       else if (!open) label = '🔒 ' + label + ' <small>ур. ' + isl.unlock + '</small>';
       else label = ((state.crowns || {})[isl.id] ? '👑 ' : '') + label + ' <small>' + islandStars(isl.id) + '★</small>';
       if (!open && isl.mode) label = '🔒 ' + esc(isl.name) + ' <small>ур. ' + isl.unlock + '</small>';
-      let hx = isl.x, hy = isl.y;
+      const SP = SPR && ISL_SPRITE[isl.id], page = !SP && isl.old ? isl.old[0] : isl.page;
+      let hx = !SP && isl.old ? isl.old[1] : isl.x, hy = !SP && isl.old ? isl.old[2] : isl.y;
       const sp = SPR && ISL_SPRITE[isl.id], pl = ISL_PLACE[isl.id];
       if (sp && pl) {
         const g = islandGrowth(isl, open), [cx, cy, w] = pl, h = w * 9 / 16 * sp[3] / sp[2];
-        hx = cx + (isl.x - cx) * g.s; hy = cy + (isl.y - cy) * g.s;
+        // the label hangs on the lower part of the island, whatever its size
+        hx = cx + (isl.x - cx) * g.s; hy = cy + h * 0.12 * g.s;
         const [AW, AH] = ISL_ATLAS;
         const el = $('<div class="isl-spr' + (g.locked ? ' locked' : '') + '" style="left:' + (cx - w / 2) + '%;top:' + (cy - h / 2) + '%;width:' + w + '%;height:' + h + '%;background-image:url(' + ART.map_isl + ');background-size:' + (AW / sp[2] * 100) + '% ' + (AH / sp[3] * 100) + '%;background-position:' + (sp[0] / (AW - sp[2]) * 100) + '% ' + (sp[1] / (AH - sp[3]) * 100) + '%">' + (g.done && ART.map_pen ? '<img class="isl-pen" alt="" src="' + ART.map_pen + '">' : '') + '</div>');
         const from = grow0[isl.id] || g.s;
@@ -669,7 +671,7 @@
         if (isl.mode === 'truth') return renderTruthIntro();
         renderIsland(isl);
       };
-      const pg = map.querySelector('.p' + isl.page); if (pg) pg.appendChild(b);
+      const pg = map.querySelector('.p' + page); if (pg) pg.appendChild(b);
     });
     if (placed.length) mapBridges(map, placed);
     show(map);
