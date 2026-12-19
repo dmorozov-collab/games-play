@@ -172,6 +172,16 @@
     if (pool.length < n) pool = pool.concat(LIST.filter((x) => ok(x) && !pool.includes(x)));
     return pick(pool, n).map((x) => x.id);
   }
+  // lookalike flags: «Чей это флаг?» puts a twin among the options (one for easy countries, two otherwise)
+  const FLAG_TWINS = [['td', 'ro', 'ad', 'md'], ['id', 'mc', 'pl'], ['nl', 'lu', 'ru', 'hr'], ['au', 'nz'], ['ie', 'ci', 'it'], ['ml', 'sn', 'gn', 'cm'], ['no', 'is', 'dk', 'fi', 'se'], ['si', 'sk', 'ru', 'rs'], ['co', 'ec', 've'], ['ht', 'li'], ['eg', 'iq', 'sy', 'ye'], ['jo', 'kw', 'ae', 'sd'], ['qa', 'bh'], ['my', 'us', 'lr'], ['hn', 'ni', 'sv', 'gt'], ['at', 'lv']];
+  function flagDistractors(id, n) {
+    const g = FLAG_TWINS.find((t) => t.includes(id));
+    const tw = g ? pick(g.filter((x) => x !== id && COUNTRIES[x]), Math.min(C(id).tier >= 2 ? 2 : 1, n)) : [];
+    return tw.concat(distractors(id, n + tw.length).filter((x) => !tw.includes(x))).slice(0, n);
+  }
+  // capitals people often mistake for the real one: the biggest or the former capital
+  const CAP_TRAP = { au: 'Сидней', ca: 'Торонто', tr: 'Стамбул', br: 'Рио-де-Жанейро', ng: 'Лагос', pk: 'Карачи', ch: 'Цюрих', nz: 'Окленд', us: 'Нью-Йорк', in: 'Мумбаи', ma: 'Касабланка', vn: 'Хошимин', kz: 'Алматы', mm: 'Янгон', tz: 'Дар-эс-Салам', ci: 'Абиджан', ec: 'Гуаякиль', ae: 'Дубай', cn: 'Шанхай', bj: 'Котону', bz: 'Белиз', jp: 'Киото', bi: 'Бужумбура', mw: 'Блантайр', cm: 'Дуала', sa: 'Джидда' };
+  const capWrong = (id) => { const w = distractors(id, 3, (x) => !!x.capital.ru).map(cap); const t = CAP_TRAP[id]; if (t && !w.includes(t)) w[0] = t; return w; };
   // n distinct values from a pool, none equal to `not`
   function distinctVals(pool, not, n) {
     const seen = new Set([not]), out = [];
@@ -198,17 +208,17 @@
     flags: {
       learn: (id) => ({ img: flagImg(id, 'big-flag'), title: nm(id), lines: ['Это флаг страны <b>' + esc(nm(id)) + '</b>.', 'Часть света: ' + esc(C(id).continent) + '.' + (cap(id) ? ' Столица: ' + esc(cap(id)) + '.' : '')] }),
       icon: (id) => '<img alt="" src="' + flag(id) + '">',
-      q1: (id) => choice('flags:' + id, '<div class="q-text">Чей это флаг?</div>' + flagImg(id), nm(id), distractors(id, 3).map(nm)),
-      q2: (id) => { const opts = shuffle([id].concat(distractors(id, 3))); return { kind: 'grid', item: 'flags:' + id, q: '<div class="q-text">Найди флаг:<br>' + esc(nm(id)) + '</div>', opts, ok: opts.indexOf(id), right: nm(id) }; },
-      tf: (id) => { const truth = Math.random() < 0.5; const other = truth ? id : distractors(id, 1)[0]; return { kind: 'tf', item: 'flags:' + id, q: flagImg(id) + '<div class="q-text">Это флаг страны <b>' + esc(nm(other)) + '</b></div>', truth, right: 'это флаг страны ' + nm(id) }; },
+      q1: (id) => choice('flags:' + id, '<div class="q-text">Чей это флаг?</div>' + flagImg(id), nm(id), flagDistractors(id, 3).map(nm)),
+      q2: (id) => { const opts = shuffle([id].concat(flagDistractors(id, 3))); return { kind: 'grid', item: 'flags:' + id, q: '<div class="q-text">Найди флаг:<br>' + esc(nm(id)) + '</div>', opts, ok: opts.indexOf(id), right: nm(id) }; },
+      tf: (id) => { const truth = Math.random() < 0.5; const other = truth ? id : flagDistractors(id, 1)[0]; return { kind: 'tf', item: 'flags:' + id, q: flagImg(id) + '<div class="q-text">Это флаг страны <b>' + esc(nm(other)) + '</b></div>', truth, right: 'это флаг страны ' + nm(id) }; },
       pairs: (ids) => ({ kind: 'pairs', title: 'Соедини пары', sub: 'флаг — страна', pairs: ids.map((id) => ({ l: '<img alt="" src="' + flag(id) + '">', r: esc(nm(id)) })) }),
     },
     capitals: {
       learn: (id) => ({ img: flagImg(id, 'big-flag'), title: cap(id), lines: ['Столица страны <b>' + esc(nm(id)) + '</b> — <b>' + esc(cap(id)) + '</b>.', 'Часть света: ' + esc(C(id).continent) + '.'] }),
       icon: (id) => '<img alt="" src="' + flag(id) + '">',
-      q1: (id) => choice('capitals:' + id, flagImg(id, 'q-flag small') + '<div class="q-text">Столица страны<br>' + esc(nm(id)) + '?</div>', cap(id), distractors(id, 3, (x) => !!x.capital.ru).map(cap)),
+      q1: (id) => choice('capitals:' + id, flagImg(id, 'q-flag small') + '<div class="q-text">Столица страны<br>' + esc(nm(id)) + '?</div>', cap(id), capWrong(id)),
       q2: (id) => choice('capitals:' + id, '<div class="q-text">' + esc(cap(id)) + ' — столица какой страны?</div>', nm(id), distractors(id, 3, (x) => !!x.capital.ru).map(nm)),
-      tf: (id) => { const truth = Math.random() < 0.5; const other = truth ? id : distractors(id, 1, (x) => !!x.capital.ru)[0]; return { kind: 'tf', item: 'capitals:' + id, q: flagImg(id) + '<div class="q-text">Столица страны ' + esc(nm(id)) + ' — <b>' + esc(cap(other)) + '</b></div>', truth, right: 'столица — ' + cap(id) }; },
+      tf: (id) => { const truth = Math.random() < 0.5; const trap = !truth && CAP_TRAP[id] && Math.random() < 0.6; const other = truth ? id : distractors(id, 1, (x) => !!x.capital.ru)[0]; return { kind: 'tf', item: 'capitals:' + id, q: flagImg(id) + '<div class="q-text">Столица страны ' + esc(nm(id)) + ' — <b>' + esc(trap ? CAP_TRAP[id] : cap(other)) + '</b></div>', truth, right: 'столица — ' + cap(id) }; },
       pairs: (ids) => ({ kind: 'pairs', title: 'Соедини пары', sub: 'страна — столица', pairs: ids.map((id) => ({ l: esc(nm(id)), r: esc(cap(id)) })) }),
     },
     geo: {
@@ -2409,7 +2419,7 @@
     const [c, l, sp, an, li, hi, ar, sc, dn, spo, rd, tl, gl, oc, bo, iv, tr, qu] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get('data/space.json'), get('data/animals.json'), get('data/lit.json').catch(() => null), get('data/hist.json').catch(() => null), get('data/art.json').catch(() => null), get('data/science.json').catch(() => null), get('data/dino.json').catch(() => null), get('data/sport.json').catch(() => null), get('data/riddles.json').catch(() => ({ riddles: [] })), get('data/timeline.json').catch(() => ({ events: [] })), get('data/gallery.json').catch(() => ({ paintings: [] })), get('data/ocean.json').catch(() => null), get('data/body.json').catch(() => null), get('data/inv.json').catch(() => null), get('data/truth.json').catch(() => ({ facts: [] })), get('data/quotes.json').catch(() => ({ quotes: [] })), get('data/why.json').then((w) => (WHY = w.why || {})).catch(() => null), resolveArt()]);
     RIDDLES = rd.riddles; TRUTH = tr.facts; QUOTES = qu.quotes; EVENTS = tl.events; GALLERY = gl.paintings.map((x, i) => Object.assign(x, { idx: i }));
     LIST = c.countries; LIST.forEach((x) => (COUNTRIES[x.id] = x));
-    l.islands.forEach((i) => (LESSONS[i.id] = i.lessons.map((x) => ({ items: x.countries, difficulty: x.difficulty }))));
+    l.islands.forEach((i) => (LESSONS[i.id] = i.lessons.map((x) => ({ items: x.countries, difficulty: x.difficulty, title: x.title }))));
     const extra = await Promise.all(FACT_FILES.slice(11).map((d) => get('data/' + d + '.json').catch(() => null)));
     [['space', sp], ['animals', an], ['lit', li], ['hist', hi], ['art', ar], ['science', sc], ['dino', dn], ['sport', spo], ['ocean', oc], ['body', bo], ['inv', iv]].concat(FACT_FILES.slice(11).map((d, i) => [d, extra[i]])).forEach(([d, data]) => {
       if (!data) return;

@@ -1064,8 +1064,8 @@
 "area": 110879,
 "landlocked": false,
 "currency": {
-"code": "BGN",
-"ru": "лев"
+"code": "EUR",
+"ru": "евро"
 },
 "borders": [
 "gr",
@@ -1710,7 +1710,10 @@
 "sub": "Карибы",
 "area": 109884,
 "landlocked": false,
-"currency": null,
+"currency": {
+"code": "CUP",
+"ru": "песо"
+},
 "borders": [],
 "lv": 2,
 "clv": 1
@@ -2771,7 +2774,10 @@
 "sub": "Юго-Восточная Европа",
 "area": 51209,
 "landlocked": false,
-"currency": null,
+"currency": {
+"code": "BAM",
+"ru": "конвертируемая марка"
+},
 "borders": [
 "hr",
 "me",
@@ -5547,7 +5553,7 @@
 "area": 71740,
 "landlocked": false,
 "currency": {
-"code": "SLL",
+"code": "SLE",
 "ru": "леоне"
 },
 "borders": [
@@ -5849,8 +5855,8 @@
 "area": 390757,
 "landlocked": true,
 "currency": {
-"code": "BWP",
-"ru": "пула"
+"code": "ZWG",
+"ru": "зиг"
 },
 "borders": [
 "bw",
@@ -5965,7 +5971,10 @@
 "sub": "Микронезия",
 "area": 702,
 "landlocked": false,
-"currency": null,
+"currency": {
+"code": "USD",
+"ru": "доллар США"
+},
 "borders": [],
 "lv": 4,
 "clv": 4
