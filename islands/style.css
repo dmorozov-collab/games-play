@@ -13,7 +13,7 @@ button{font-family:inherit;color:inherit}
 /* ---------- map ---------- */
 .map{position:absolute;inset:0;overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .map::-webkit-scrollbar{display:none}
-.map-col{display:flex;flex-direction:column;align-items:center;min-height:700%}
+.map-col{display:flex;flex-direction:column;align-items:center}
 .map-inner{position:relative;height:100dvh;aspect-ratio:9/16;flex:none;background:center/100% 100% no-repeat}
 .map-inner.p7{margin-bottom:-10dvh}
 .map-inner.p6{margin-bottom:-10dvh;z-index:0;-webkit-mask-image:linear-gradient(transparent,#000 10%);mask-image:linear-gradient(transparent,#000 10%)}
