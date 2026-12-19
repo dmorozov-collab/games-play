@@ -744,7 +744,7 @@
     const list = scr.querySelector('.lessons');
     if (isl.event) {
       const ev = isl.event, got = (state.ach || {})[ev.ach], doneN = lessons.filter((_, i) => (state.stars[isl.id + ':' + i] || 0) > 0).length;
-      list.appendChild($('<div class="card ev-head">' + (ART[ev.art] ? '<img alt="" src="' + ART[ev.art] + '">' : '<div class="big-emoji">' + ev.e + '</div>') + '<div class="sub">' + (eventNow() ? 'Событие до ' + esc(ev.until) + '. ' : 'Событие закончилось, но уроки остались. ') + (got ? 'Образ «' + esc(ev.rewardName) + '» уже в твоей коллекции ✓' : 'Пройди все ' + lessons.length + ' урока и получи образ «' + esc(ev.rewardName) + '» в коллекцию. Пройдено: ' + doneN + ' из ' + lessons.length + '.') + '</div>' + (ARCH_ART[ev.reward] ? '<img class="ev-reward' + (got ? ' on' : '') + '" alt="" src="' + ARCH_ART[ev.reward] + '">' : '') + '</div>'));
+      list.appendChild($('<div class="card ev-head">' + (ART[ev.art] ? '<img alt="" src="' + ART[ev.art] + '">' : '<div class="big-emoji">' + ev.e + '</div>') + '<div class="sub">' + (eventNow() ? 'Событие до ' + esc(ev.until) + '. ' : 'Событие закончилось, но уроки остались. ') + (got ? 'Образ «' + esc(ev.rewardName) + '» уже в твоей коллекции ✓' : 'Пройди все ' + lessons.length + (lessons.length < 5 ? ' урока' : ' уроков') + ' и получи образ «' + esc(ev.rewardName) + '» в коллекцию. Пройдено: ' + doneN + ' из ' + lessons.length + '.') + '</div>' + (ARCH_ART[ev.reward] ? '<img class="ev-reward' + (got ? ' on' : '') + '" alt="" src="' + ARCH_ART[ev.reward] + '">' : '') + '</div>'));
     }
     let firstOpen = null;
     lessons.forEach((les, i) => {
