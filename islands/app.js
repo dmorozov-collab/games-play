@@ -1832,26 +1832,57 @@
     const week = [6, 5, 4, 3, 2, 1, 0].map((i) => { const x = state.days[dayKey(i)] || 0; return '<i style="height:' + Math.max(4, Math.min(100, Math.round(100 * x / Math.max(state.goal, 1)))) + '%" class="' + (x >= state.goal ? 'hit' : '') + '"></i>'; }).join('');
     const scr = sky($('<div class="screen with-nav"><div class="title">Профиль</div><div class="profile"><div class="card statrow"><div><b>' + lv.l + '</b>уровень</div><div><b>' + state.xp + '</b>опыта</div><div><b>🔥 ' + streak() + '</b>серия</div><div><b>★ ' + totalStars() + '</b>звёзд</div></div>' + rankCard(lv.l) + archCard() + '<div class="card"><div class="sub" style="text-align:left">Опыт за неделю (цель ' + state.goal + ' в день)</div><div class="week">' + week + '</div><div class="sub" style="text-align:left;margin-top:10px">Цель дня</div><div class="goals">' + goals.map((g) => '<button data-g="' + g + '" class="' + (g === state.goal ? 'on' : '') + '">' + g + '</button>').join('') + '</div></div><div class="sub" style="text-align:left;margin:4px 4px 0">Достижения: ' + Object.keys(state.ach).length + ' из ' + ACH.length + '</div><div class="achs">' + ach + '</div><button class="btn c3" data-noads>' + (state.noAds ? 'Реклама отключена ✓' : 'Убрать рекламу') + '</button><button class="btn" data-reset>Сбросить прогресс</button><div class="sub credits">Флаги: flag-icons (MIT). Данные стран: world-countries (ODbL).</div></div></div>'));
     scr.querySelectorAll('.goals button').forEach((b) => (b.onclick = () => { state.goal = +b.dataset.g; save(); renderProfile(); }));
-    scr.querySelector('[data-noads]').onclick = () => { if (state.noAds) return; const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Убрать рекламу</div><div class="sub">В игре здесь будет покупка через App Store. В прототипе — сразу.</div><button class="btn primary">Купить</button><button class="btn">Не сейчас</button></div></div>'); const [ok, no] = m.querySelectorAll('.btn'); ok.onclick = () => { state.noAds = true; save(); m.remove(); renderProfile(); }; no.onclick = () => m.remove(); app.appendChild(m); };
+    scr.querySelector('[data-noads]').onclick = () => {
+      if (state.noAds) return;
+      const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Убрать рекламу</div><div class="sub">' + (NATIVE_ADS ? 'Одна покупка навсегда: без межстраничной рекламы. Видео за награду останутся по желанию.' : 'В игре здесь будет покупка через App Store. В прототипе — сразу.') + '</div><button class="btn primary">Купить</button>' + (NATIVE_ADS ? '<button class="btn">Восстановить покупки</button>' : '') + '<button class="btn">Не сейчас</button></div></div>');
+      const btns = m.querySelectorAll('.btn'), ok = btns[0], no = btns[btns.length - 1], rs = NATIVE_ADS ? btns[1] : null;
+      const done = (owned, msg) => { btns.forEach((b) => (b.disabled = false)); if (msg) toast(msg, 2200); if (owned) { state.noAds = true; save(); m.remove(); renderProfile(); } };
+      ok.onclick = () => { if (!NATIVE_ADS) return done(true, ''); btns.forEach((b) => (b.disabled = true)); callNative('buyNoAds', done); };
+      if (rs) rs.onclick = () => { btns.forEach((b) => (b.disabled = true)); callNative('restore', done); };
+      no.onclick = () => m.remove();
+      app.appendChild(m);
+    };
     scr.querySelector('[data-reset]').onclick = () => { const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Сбросить прогресс?</div><div class="sub">Уровень, звёзды и карточки удалятся.</div><button class="btn c1">Сбросить</button><button class="btn">Отмена</button></div></div>'); const [ok, no] = m.querySelectorAll('.btn'); ok.onclick = () => { state = fresh(); save(); m.remove(); mapScroll = null; renderMap(); }; no.onclick = () => m.remove(); app.appendChild(m); };
     show(scr);
     app.appendChild(navbar('profile'));
   }
 
-  // ---------- ads (stubs for the prototype) ----------
+  // ---------- ads: AppLovin MAX via the iOS shell (window.ISLANDS_ADS), stubs on the web ----------
+  const NATIVE_ADS = !!(window.ISLANDS_ADS && window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.islands);
+  const nativeCb = {}; let nativeSeq = 0;
+  function callNative(cmd, cb) { const id = 'n' + (++nativeSeq); nativeCb[id] = cb; window.webkit.messageHandlers.islands.postMessage({ cmd: cmd, id: id }); }
+  function takeCb(id) { const cb = nativeCb[id]; delete nativeCb[id]; return cb; }
+  window.islandsNative = {
+    onRewarded: (id, ok) => { const cb = takeCb(id); if (cb) cb(ok); },
+    onInterDone: (id) => { const cb = takeCb(id); if (cb) cb(); },
+    onNoAds: (id, owned, msg) => {
+      if (owned && !state.noAds) { state.noAds = true; save(); }
+      const cb = takeCb(id); if (cb) cb(owned, msg);
+    },
+  };
+  if (window.ISLANDS_NOADS) setTimeout(() => { if (state && !state.noAds) { state.noAds = true; save(); } }, 0);
+  const sessionStart = Date.now();
+  let lastFullAd = 0;
+  function showRewarded(cb) {
+    if (!NATIVE_ADS) return cb();
+    callNative('rewarded', (ok) => { lastFullAd = Date.now(); if (ok) cb(); else toast('Видео пока не загрузилось. Попробуй чуть позже.', 2200); });
+  }
   function rewarded(what, cb) {
-    const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Реклама</div><div class="sub">' + esc(what) + '.<br>В игре здесь будет короткий ролик. В прототипе — сразу награда.</div><button class="btn primary">Получить</button><button class="btn">Не сейчас</button></div></div>');
+    const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Видео за награду</div><div class="sub">' + esc(what) + '.<br>' + (NATIVE_ADS ? 'Посмотри короткое видео и получи награду.' : 'В игре здесь будет короткий ролик. В прототипе — сразу награда.') + '</div><button class="btn primary">Смотреть</button><button class="btn">Не сейчас</button></div></div>');
     const [ok, no] = m.querySelectorAll('.btn');
-    ok.onclick = () => { m.remove(); cb(); };
+    ok.onclick = () => { m.remove(); showRewarded(cb); };
     no.onclick = () => m.remove();
     app.appendChild(m);
   }
-  function rewardedFake(cb) { cb(); }
+  function rewardedFake(cb) { showRewarded(cb); }
   let sinceAd = 0;
   function maybeInterstitial(next) {
     sinceAd++;
-    if (state.noAds || state.lessonsDone <= 3 || sinceAd < 3) return next();
+    const now = Date.now();
+    // rules: never for no-ads buyers, not in the first 3 lessons or first minute, every 3rd lesson at most, ≥90 s apart
+    if (state.noAds || state.lessonsDone <= 3 || sinceAd < 3 || now - sessionStart < 60000 || now - lastFullAd < 90000) return next();
     sinceAd = 0;
+    if (NATIVE_ADS) { lastFullAd = now; return callNative('inter', () => { lastFullAd = Date.now(); next(); }); }
     const m = $('<div class="modal-bg"><div class="modal"><div class="sub">Здесь будет межстраничная реклама (не чаще раза в 3 урока, первые 3 урока без неё).</div><button class="btn primary">Закрыть</button></div></div>');
     m.querySelector('.btn').onclick = () => { m.remove(); next(); };
     app.appendChild(m);

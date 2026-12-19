@@ -11,21 +11,32 @@ struct IslandsApp: App {
             GameView()
                 .ignoresSafeArea()
                 .statusBarHidden(true)
+                .onOpenURL { url in Bridge.openLink(url) }
         }
     }
 }
 
 struct GameView: UIViewRepresentable {
+    static let nearby = NearbyBridge()
+    static let share = ShareBridge()
     func makeUIView(context: Context) -> WKWebView {
         let cfg = WKWebViewConfiguration()
         cfg.setURLSchemeHandler(BundleSchemeHandler(), forURLScheme: "app")
         cfg.websiteDataStore = .default()
         cfg.allowsInlineMediaPlayback = true
         cfg.mediaTypesRequiringUserActionForPlayback = []
-        let flag = WKUserScript(source: "window.ISLANDS_NATIVE = true;",
+        let m = Monetization.shared
+        let flag = WKUserScript(source: "window.ISLANDS_NATIVE = true; window.ISLANDS_ADS = true; window.ISLANDS_NOADS = \(m.noAds);",
                                 injectionTime: .atDocumentStart, forMainFrameOnly: true)
         cfg.userContentController.addUserScript(flag)
+        cfg.userContentController.add(m, name: "islands")
+        cfg.userContentController.add(GameView.nearby, name: "nearby")
+        cfg.userContentController.add(GameView.share, name: "share")
         let web = WKWebView(frame: .zero, configuration: cfg)
+        m.web = web
+        Bridge.web = web
+        m.start()
+        m.requestTracking()
         web.isOpaque = false
         web.backgroundColor = UIColor(red: 0.98, green: 0.86, blue: 0.76, alpha: 1)
         web.scrollView.bounces = false

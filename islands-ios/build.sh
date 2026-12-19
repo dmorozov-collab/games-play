@@ -1,7 +1,7 @@
 #!/bin/bash
 # Build "Острова знаний" for iOS and (optionally) upload to TestFlight. Run on the Mac.
 # Needs: Xcode, xcodegen (brew install xcodegen), DEVELOPMENT_TEAM env,
-# for upload: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_PATH (.p8) env.
+# MAX_SDK_KEY (AppLovin SDK key, kept out of git), for upload: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_PATH (.p8) env.
 # Usage: DEVELOPMENT_TEAM=XXXX ./build.sh [build_number] [--upload]
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -39,7 +39,7 @@ PY
 xcodegen generate
 xcodebuild -project KnowledgeIslands.xcodeproj -scheme KnowledgeIslands -configuration Release \
   -destination 'generic/platform=iOS' -archivePath build/KnowledgeIslands.xcarchive \
-  CURRENT_PROJECT_VERSION="$BUILD_NO" DEVELOPMENT_TEAM="$DEVELOPMENT_TEAM" \
+  CURRENT_PROJECT_VERSION="$BUILD_NO" DEVELOPMENT_TEAM="$DEVELOPMENT_TEAM" MAX_SDK_KEY="${MAX_SDK_KEY:-}" \
   -allowProvisioningUpdates \
   ${ASC_KEY_ID:+-authenticationKeyPath "$ASC_KEY_PATH" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID"} \
   archive
