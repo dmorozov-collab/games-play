@@ -147,6 +147,15 @@ for t in (1, 2, 3):
 cap = [x['id'] for x in items if x['capital']['ru']]
 cap_lessons = [{'countries': ch, 'difficulty': (1 if i < 5 else 2)} for i, ch in enumerate(chunk(cap, 6))]
 
+# Question levels (lv: flag/geo/area, clv: capital) are set by hand, see islands/LEVELS.md.
+# Keep them when the file is rebuilt; a new country without a level fails check_levels.py.
+try:
+    old = {x['id']: x for x in json.load(open(os.path.join(out, 'data', 'countries.json')))['countries']}
+except Exception:
+    old = {}
+for x in items:
+    for k in ('lv', 'clv'):
+        if k in old.get(x['id'], {}): x[k] = old[x['id']][k]
 json.dump({'countries': items}, open(os.path.join(out, 'data', 'countries.json'), 'w'), ensure_ascii=False, indent=0)
 # Geography island: continent, neighbours, access to the sea. Same order as flags.
 import random
