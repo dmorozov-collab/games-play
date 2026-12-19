@@ -48,9 +48,9 @@
   // page 1 = lower map art, page 2 = upper map art. x/y in percent of the 9:16 page.
   const ISLANDS = [
     { id: 'cinema',   name: 'Кино',       page: 8, x: 33, y: 29, unlock: 3, kind: 'facts' },
-    { id: 'music',    name: 'Музыка',     page: 8, x: 67, y: 52, unlock: 3, kind: 'facts' },
-    { id: 'cook',     name: 'Кухня мира', page: 8, x: 30, y: 72, unlock: 4, kind: 'facts' },
-    { id: 'myth',     name: 'Мифология',  page: 8, x: 66, y: 93, unlock: 5, kind: 'facts' },
+    { id: 'music',    name: 'Музыка',     page: 8, x: 67, y: 48, unlock: 3, kind: 'facts' },
+    { id: 'cook',     name: 'Кухня мира', page: 8, x: 30, y: 68, unlock: 4, kind: 'facts' },
+    { id: 'myth',     name: 'Мифология',  page: 8, x: 66, y: 86, unlock: 5, kind: 'facts' },
     { id: 'gallery',  name: 'Галерея',    page: 7, x: 27, y: 22, unlock: 4, mode: 'gallery' },
     { id: 'ocean',    name: 'Океан',      page: 7, x: 70, y: 40, unlock: 3, kind: 'facts' },
     { id: 'body',     name: 'Тело человека', page: 7, x: 33, y: 54, unlock: 5, kind: 'facts' },
