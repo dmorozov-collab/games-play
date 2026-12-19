@@ -334,3 +334,9 @@ button{font-family:inherit;color:inherit}
 .tf-why p{margin:6px 0 12px;color:var(--ink2)}
 .tf-why .btn{width:100%}
 .chrono-lv small{display:block}
+.yg{display:flex;flex-direction:column;gap:8px}
+.yg-val{font-size:34px;font-weight:900;text-align:center;color:#5a3b14}
+.yg input[type=range]{width:100%;accent-color:#e0a23a;height:28px}
+.yg-ends{display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:var(--ink2)}
+.yg-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.yg-steps .btn{padding:8px 0;font-size:15px}

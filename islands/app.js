@@ -46,7 +46,7 @@
   const ISLANDS = [
     { id: 'gallery',  name: 'Галерея',    page: 7, x: 27, y: 22, unlock: 4, mode: 'gallery' },
     { id: 'ocean',    name: 'Океан',      page: 7, x: 70, y: 40, unlock: 3, kind: 'facts' },
-    { id: 'body',     name: 'Тело человека', page: 7, x: 27, y: 54, unlock: 5, kind: 'facts' },
+    { id: 'body',     name: 'Тело человека', page: 7, x: 33, y: 54, unlock: 5, kind: 'facts' },
     { id: 'truth',    name: 'Правда или выдумка', page: 7, x: 68, y: 64, unlock: 3, mode: 'truth' },
     { id: 'inv',      name: 'Изобретения', page: 7, x: 40, y: 84, unlock: 6, kind: 'facts' },
     { id: 'dino',     name: 'Динозавры',  page: 6, x: 32, y: 24, unlock: 3, kind: 'facts' },
@@ -810,6 +810,8 @@
     { id: 'ladder', t: (n) => 'Поднимись на ' + n + ' ступеней Лестницы', n: [5, 7], lv: 3, e: '🪜' },
     { id: 'truth', t: (n) => 'Набери ' + n + ' очков в «Правде или выдумке»', n: [80, 120, 180], lv: 3, e: '🎭' },
     { id: 'gallery', t: (n) => 'Набери ' + n + ' очков в Галерее', n: [60, 80], lv: 4, e: '🖼️' },
+    { id: 'quote', t: (n) => 'Набери ' + n + ' очков в «Кто сказал?»', n: [70, 100], lv: 2, e: '💬' },
+    { id: 'year', t: (n) => 'Набери ' + n + ' очков в «Угадай год»', n: [400, 500], lv: 5, e: '🎯' },
   ];
   const QUEST_XP = 30, CHEST_XP = 100;
   function quests() {
@@ -1274,7 +1276,7 @@
   }
 
   // ---------- riddles («Загадки Фили») & chronology («Машина времени») ----------
-  let RIDDLES = [], EVENTS = [], TRUTH = [];
+  let RIDDLES = [], EVENTS = [], TRUTH = [], QUOTES = [];
   const yearStr = (y) => (y < 0 ? -y + ' до н. э.' : y + '');
   const CHRONO_LV = [
     { name: 'Новичок', e: '🕰️', d: 'события разных эпох', gap: 80, span: 99999 },
@@ -1293,12 +1295,14 @@
       rows = '<div class="lessons chrono-lv">' + CHRONO_LV.map((L, i) => {
         const open = i === 0 || b[i - 1] >= CHRONO_NEED;
         return '<button class="lesson-row ' + (open ? '' : 'locked') + '" data-l="' + i + '"><span class="num">' + (open ? L.e : '🔒') + '</span><span class="flags"><span class="ltitle">' + L.name + '</span><small>' + (open ? L.d + (b[i] ? ' · рекорд ' + b[i] : '') : 'нужно ' + CHRONO_NEED + ' очков на уровне «' + CHRONO_LV[i - 1].name + '»') + '</small></span></button>';
-      }).join('') + '</div>';
+      }).join('') + '<button class="lesson-row" data-y="1"><span class="num">🎯</span><span class="flags"><span class="ltitle">Угадай год</span><small>двигай ползунок: чем ближе, тем больше очков' + (state.yearBest ? ' · рекорд ' + state.yearBest : '') + '</small></span></button></div>';
     }
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">' + M.e + ' ' + M.name + '</div><div class="pill">рекорд ' + M.best + '</div></div><div class="arena-intro"><div class="card facts" style="font-size:15px">' + M.rules + '</div>' + (mode === 'chrono' ? rows : leagueMini() + '<button class="btn primary">Начать</button>') + '</div></div>'));
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">' + M.e + ' ' + M.name + '</div><div class="pill">рекорд ' + M.best + '</div></div><div class="arena-intro"><div class="card facts" style="font-size:15px">' + M.rules + '</div>' + (mode === 'chrono' ? rows : leagueMini() + '<button class="btn primary">Начать</button>' + (QUOTES.length ? '<div class="lessons"><button class="lesson-row" data-q="1"><span class="num">💬</span><span class="flags"><span class="ltitle">Кто сказал?</span><small>угадай автора знаменитой фразы' + (state.quoteBest ? ' · рекорд ' + state.quoteBest : '') + '</small></span></button></div>' : '')) + '</div></div>'));
     scr.querySelector('.iconbtn').onclick = renderMap;
     if (mode === 'riddle') scr.querySelector('.btn.primary').onclick = startRiddles;
     scr.querySelectorAll('[data-l]').forEach((el) => (el.onclick = () => { if (el.classList.contains('locked')) return toast('Сначала набери ' + CHRONO_NEED + ' очков на предыдущем уровне'); startChrono(+el.dataset.l); }));
+    const yb = scr.querySelector('[data-y]'); if (yb) yb.onclick = startYear;
+    const qb = scr.querySelector('[data-q]'); if (qb) qb.onclick = startQuotes;
     const lm = scr.querySelector('.league-mini'); if (lm) lm.onclick = renderLeague;
     show(scr);
   }
@@ -1413,6 +1417,104 @@
     newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
   }
 
+
+
+  // ---------- «Угадай год»: slider estimate ----------
+  const YEAR_ERA = (y) => (y >= 1800 ? { lo: 1750, hi: 2025, tol: 40 } : y >= 1400 ? { lo: 1350, hi: 1850, tol: 120 } : y >= 0 ? { lo: 0, hi: 1500, tol: 300 } : { lo: -3500, hi: 500, tol: 1000 });
+  function startYear() { renderYear({ pos: 0, score: 0, n: 8, exact: 0, list: pick(EVENTS, 8) }); }
+  function renderYear(run) {
+    if (run.pos >= run.n) return yearEnd(run);
+    const ev = run.list[run.pos], E = YEAR_ERA(ev.y);
+    let v = Math.round((E.lo + E.hi) / 2);
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.n) + '</div><div class="task"><div class="card q-card"><div class="sub">В каком году?</div><div class="q-text" style="font-size:20px">' + ev.e + ' ' + esc(ev.t) + '</div></div><div class="card yg"><div class="yg-val"></div><input type="range" min="' + E.lo + '" max="' + E.hi + '" step="1" value="' + v + '"' + (TEST ? ' data-y="' + ev.y + '"' : '') + '><div class="yg-ends"><span>' + yearStr(E.lo) + '</span><span>' + yearStr(E.hi) + '</span></div><div class="yg-steps"><button class="btn c3" data-d="-10">−10</button><button class="btn c3" data-d="-1">−1</button><button class="btn c3" data-d="1">+1</button><button class="btn c3" data-d="10">+10</button></div></div><button class="btn primary yg-go">Ответить</button><div class="feedback"></div></div></div>'));
+    scr.querySelector('.iconbtn').onclick = () => renderModeIntro('chrono');
+    const rng = scr.querySelector('input'), val = scr.querySelector('.yg-val');
+    const draw = () => (val.textContent = yearStr(v));
+    rng.oninput = () => { v = +rng.value; draw(); };
+    scr.querySelectorAll('[data-d]').forEach((b) => (b.onclick = () => { v = Math.max(E.lo, Math.min(E.hi, v + +b.dataset.d)); rng.value = v; draw(); }));
+    draw();
+    let locked = false;
+    scr.querySelector('.yg-go').onclick = (e) => {
+      if (locked) return; locked = true;
+      const diff = Math.abs(v - ev.y), pts = diff === 0 ? 120 : Math.max(0, Math.round(100 - diff * 100 / E.tol));
+      if (diff === 0) run.exact++;
+      run.score += pts;
+      const fb = scr.querySelector('.feedback');
+      fb.className = 'feedback show ' + (pts >= 50 ? 'ok' : 'no');
+      fb.innerHTML = (diff === 0 ? '🎯 Точно в год! ' : diff <= E.tol / 8 ? 'Очень близко! ' : '') + 'Правильно: <b>' + yearStr(ev.y) + '</b>' + (diff ? ', ты ошибся на ' + diff + ' ' + plural(diff, 'год', 'года', 'лет') : '') + '. +' + pts;
+      rng.disabled = true; scr.querySelectorAll('.yg-steps .btn').forEach((b) => (b.disabled = true));
+      e.target.textContent = 'Дальше'; e.target.onclick = () => { run.pos++; renderYear(run); };
+      scr.querySelector('.ladder-top b').textContent = '⭐ ' + run.score;
+    };
+    show(scr);
+  }
+  function plural(n, a, b, c) { const m = n % 100, k = n % 10; return m >= 11 && m <= 14 ? c : k === 1 ? a : k >= 2 && k <= 4 ? b : c; }
+  function yearEnd(run) {
+    const rec = run.score > (state.yearBest || 0);
+    state.yearBest = Math.max(state.yearBest || 0, run.score); state.yearExact = (state.yearExact || 0) + run.exact; save();
+    questEvent('year', run.score, true);
+    const xp = Math.round(run.score / 6);
+    const lv = addXp(xp);
+    const newAch = checkAchievements();
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">🎯 Угадай год</div><div class="card statrow"><div><b>' + run.score + '</b>очков</div><div><b>' + run.exact + '</b>в точку</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + (rec ? 'Новый рекорд! 🎉' : 'Рекорд: ' + state.yearBest) + '</div><button class="btn c2">Ещё раз</button><button class="btn primary">Назад</button></div></div>'));
+    const [again, home] = scr.querySelectorAll('.btn');
+    again.onclick = () => maybeInterstitial(startYear);
+    home.onclick = () => maybeInterstitial(() => renderModeIntro('chrono'));
+    show(scr);
+    let delay = 400;
+    if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
+    newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
+  }
+
+
+  // ---------- «Кто сказал?»: famous quotes ----------
+  function startQuotes() { renderQuote({ pos: 0, score: 0, streak: 0, right: 0, list: pick(QUOTES, 10) }); }
+  function renderQuote(run) {
+    if (run.pos >= run.list.length) return quoteEnd(run);
+    const q = run.list[run.pos];
+    const fam = (g) => (g === 'hist' || g === 'phil' ? 'hp' : g);
+    let pool = [...new Set(QUOTES.filter((x) => fam(x.g) === fam(q.g) && x.a !== q.a).map((x) => x.a))];
+    if (pool.length < 3) pool = [...new Set(QUOTES.filter((x) => x.a !== q.a).map((x) => x.a))];
+    const opts = shuffle([q.a].concat(pick(pool, 3)));
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.list.length) + '</div><div class="task"><div class="card q-card tf-card"><div class="sub">Кто сказал или написал?</div><div class="q-text">«' + esc(q.q.replace(/[.]$/, '')) + '»</div></div><div class="answers"></div><div class="tf-out"></div></div></div>'));
+    scr.querySelector('.iconbtn').onclick = () => renderModeIntro('riddle');
+    let locked = false;
+    const ans = scr.querySelector('.answers');
+    const btns = opts.map((o, k) => {
+      const b = $('<button class="btn c' + k + '"' + (TEST && o === q.a ? ' data-ok' : '') + '>' + esc(o) + '</button>');
+      b.onclick = () => {
+        if (locked) return; locked = true;
+        const ok = o === q.a;
+        b.classList.add(ok ? 'good' : 'bad');
+        if (!ok) btns[opts.indexOf(q.a)].classList.add('good');
+        if (ok) { run.streak++; run.right++; run.score += 10 + (run.streak >= 3 ? 5 : 0); } else run.streak = 0;
+        const out = scr.querySelector('.tf-out');
+        out.innerHTML = '<div class="card tf-why"><b>' + (ok ? '✓ ' : '✗ ') + esc(q.a) + '</b><p>' + esc(q.s) + '</p><button class="btn primary">Дальше</button></div>';
+        ans.style.display = 'none';
+        out.querySelector('.btn').onclick = () => { run.pos++; renderQuote(run); };
+        scr.querySelector('.ladder-top b').textContent = '⭐ ' + run.score;
+      };
+      ans.appendChild(b);
+      return b;
+    });
+    show(scr);
+  }
+  function quoteEnd(run) {
+    const rec = run.score > (state.quoteBest || 0);
+    state.quoteBest = Math.max(state.quoteBest || 0, run.score); save();
+    questEvent('quote', run.score, true);
+    const xp = Math.round(run.score / 2);
+    const lv = addXp(xp);
+    const newAch = checkAchievements();
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">💬 Кто сказал?</div><div class="card statrow"><div><b>' + run.right + '/10</b>верно</div><div><b>' + run.score + '</b>очков</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + (rec ? 'Новый рекорд! 🎉' : 'Рекорд: ' + state.quoteBest) + '</div><button class="btn c2">Ещё раз</button><button class="btn primary">Назад</button></div></div>'));
+    const [again, home] = scr.querySelectorAll('.btn');
+    again.onclick = () => maybeInterstitial(startQuotes);
+    home.onclick = () => maybeInterstitial(() => renderModeIntro('riddle'));
+    show(scr);
+    let delay = 400;
+    if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
+    newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
+  }
 
   // ---------- «Правда или выдумка»: survival with 3 lives ----------
   function renderTruthIntro() {
@@ -1684,6 +1786,9 @@
     { id: 'invAll', e: '💡', name: 'Изобретатель', d: 'Пройди весь остров «Изобретения»', ok: () => islandDone('inv') },
     { id: 'truth200', e: '🎭', name: 'Разоблачитель мифов', d: 'Набери 200 очков в «Правде или выдумке»', ok: () => (state.truthBest || 0) >= 200 },
     { id: 'truthAll', e: '🧐', name: 'Ходячая энциклопедия', d: 'Узнай все факты «Правды или выдумки»', ok: () => TRUTH.length > 0 && Object.keys(state.truthSeen || {}).length >= TRUTH.length },
+    { id: 'quote120', e: '💬', name: 'Цитатник', d: 'Набери 120 очков в «Кто сказал?»', ok: () => (state.quoteBest || 0) >= 120 },
+    { id: 'year1', e: '🎯', name: 'Снайпер истории', d: 'Угадай год события точно', ok: () => (state.yearExact || 0) >= 1 },
+    { id: 'year600', e: '📅', name: 'Живой календарь', d: 'Набери 600 очков в «Угадай год»', ok: () => (state.yearBest || 0) >= 600 },
     { id: 'gal1', e: '🖼️', name: 'Ценитель', d: 'Открой уровень «Знаток» в Галерее', ok: () => galBest()[0] >= GAL_NEED },
     { id: 'gal3', e: '🏛️', name: 'Искусствовед', d: 'Набери 100 очков на уровне «Эксперт» в Галерее', ok: () => galBest()[2] >= 100 },
   ];
@@ -1748,8 +1853,8 @@
   async function boot() {
     app.innerHTML = '<div class="screen" style="justify-content:center;align-items:center"><div class="title">Острова знаний</div><div class="sub">загрузка…</div></div>';
     const get = (u) => fetch(u).then((r) => r.json());
-    const [c, l, sp, an, li, hi, ar, sc, dn, spo, rd, tl, gl, oc, bo, iv, tr] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get('data/space.json'), get('data/animals.json'), get('data/lit.json').catch(() => null), get('data/hist.json').catch(() => null), get('data/art.json').catch(() => null), get('data/science.json').catch(() => null), get('data/dino.json').catch(() => null), get('data/sport.json').catch(() => null), get('data/riddles.json').catch(() => ({ riddles: [] })), get('data/timeline.json').catch(() => ({ events: [] })), get('data/gallery.json').catch(() => ({ paintings: [] })), get('data/ocean.json').catch(() => null), get('data/body.json').catch(() => null), get('data/inv.json').catch(() => null), get('data/truth.json').catch(() => ({ facts: [] })), resolveArt()]);
-    RIDDLES = rd.riddles; TRUTH = tr.facts; EVENTS = tl.events; GALLERY = gl.paintings.map((x, i) => Object.assign(x, { idx: i }));
+    const [c, l, sp, an, li, hi, ar, sc, dn, spo, rd, tl, gl, oc, bo, iv, tr, qu] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get('data/space.json'), get('data/animals.json'), get('data/lit.json').catch(() => null), get('data/hist.json').catch(() => null), get('data/art.json').catch(() => null), get('data/science.json').catch(() => null), get('data/dino.json').catch(() => null), get('data/sport.json').catch(() => null), get('data/riddles.json').catch(() => ({ riddles: [] })), get('data/timeline.json').catch(() => ({ events: [] })), get('data/gallery.json').catch(() => ({ paintings: [] })), get('data/ocean.json').catch(() => null), get('data/body.json').catch(() => null), get('data/inv.json').catch(() => null), get('data/truth.json').catch(() => ({ facts: [] })), get('data/quotes.json').catch(() => ({ quotes: [] })), resolveArt()]);
+    RIDDLES = rd.riddles; TRUTH = tr.facts; QUOTES = qu.quotes; EVENTS = tl.events; GALLERY = gl.paintings.map((x, i) => Object.assign(x, { idx: i }));
     LIST = c.countries; LIST.forEach((x) => (COUNTRIES[x.id] = x));
     l.islands.forEach((i) => (LESSONS[i.id] = i.lessons.map((x) => ({ items: x.countries, difficulty: x.difficulty }))));
     [['space', sp], ['animals', an], ['lit', li], ['hist', hi], ['art', ar], ['science', sc], ['dino', dn], ['sport', spo], ['ocean', oc], ['body', bo], ['inv', iv]].forEach(([d, data]) => {
