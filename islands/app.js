@@ -1743,8 +1743,8 @@
     [0.33, 0.66, 1].forEach((f) => { grid += '<polygon class="rg" points="' + SPHERES.map((_, i) => pt(i, R * f).join(',')).join(' ') + '"/>'; });
     const vals = SPHERES.map((sp) => (sphereTotal(sp) ? Math.max(0.04, Math.min(1, Math.sqrt(sphereScore(sp) / 300))) : 0));
     const poly = '<polygon class="rv" points="' + vals.map((v, i) => pt(i, R * v).join(',')).join(' ') + '"/>';
-    const labels = SPHERES.map((sp, i) => { const [x, y] = pt(i, R + 16); return '<text x="' + x + '" y="' + (y + 4) + '" class="' + (sphereTotal(sp) ? '' : 'off') + '">' + esc(sp.name) + '</text>'; }).join('');
-    return '<svg viewBox="0 0 200 190" class="radar">' + grid + poly + labels + '</svg>';
+    const labels = SPHERES.map((sp, i) => { const c = Math.cos(-Math.PI / 2 + (2 * Math.PI * i) / n), [x, y] = pt(i, R + 9), anc = Math.abs(c) < 0.3 ? 'middle' : c > 0 ? 'start' : 'end'; return '<text x="' + x + '" y="' + (y + 3) + '" text-anchor="' + anc + '" class="' + (sphereTotal(sp) ? '' : 'off') + '">' + esc(sp.name) + '</text>'; }).join('');
+    return '<svg viewBox="-42 0 284 190" class="radar">' + grid + poly + labels + '</svg>';
   }
 
   // ---------- achievements & profile ----------
