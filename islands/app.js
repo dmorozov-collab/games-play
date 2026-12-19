@@ -272,6 +272,8 @@
       icon: (id) => P(id, 'xs', '<span class="emo">' + F(id).e + '</span>'),
       q1: (id) => { const q = F(id).qs[0]; return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w)); },
       q2: (id) => { const q = F(id).qs[1] || F(id).qs[0]; return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w)); },
+      q3: (id) => { const q = F(id).qh || F(id).qs[1] || F(id).qs[0]; return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w)); },
+      hasHard: (id) => !!F(id).qh,
       tf: (id) => {
         const q = one(F(id).qs); const truth = Math.random() < 0.5; const ans = truth ? q.a : one(q.w);
         return { kind: 'tf', item: deck + ':' + id, q: P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text" style="font-size:18px">' + esc(q.q) + '</div><div class="q-text">— ' + esc(ans) + '</div>', truth, right: q.a };
@@ -352,13 +354,14 @@
     ['Простые числа', ['prime']], ['Геометрия', ['geom']], ['Экзамен', ['order', 'pct', 'sq', 'geom']],
   ];
 
-  function buildTasks(deck, ids) {
+  function buildTasks(deck, ids, hardLesson) {
     const D = T[deck];
     if (D.build) return D.build(ids);
     const out = [];
     shuffle(ids).forEach((id) => out.push(D.q1(id)));
     pick(ids, 2).forEach((id) => out.push(D.q2(id)));
     pick(ids, 2).forEach((id) => out.push(D.tf(id)));
+    if (D.hasHard && hardLesson) pick(ids.filter(D.hasHard), 1).forEach((id) => out.push(D.q3(id)));
     if (D.pairs) { const p = D.pairs(pick(ids, 4)); if (p) out.push(p); }
     else pick(ids, 1).forEach((id) => out.push(D.q2(id)));
     const first = out.shift();
@@ -367,6 +370,7 @@
   function anyTask(key) {
     const [deck, id] = key.split(':');
     const D = T[deck];
+    if (D.hasHard && D.hasHard(id) && Math.random() < 0.5) return D.q3(id);
     return one([D.q1, D.q2, D.q1])(id);
   }
 
@@ -483,10 +487,14 @@
   function startLesson(isl, idx) {
     const ids = LESSONS[isl.id][idx].items;
     const isReplay = (state.stars[isl.id + ':' + idx] || 0) > 0;
-    const run = newRun({ isl, idx, ids, deck: isl.id, tasks: buildTasks(isl.id, ids), hard: isReplay, back: () => renderIsland(isl) });
+    const run = newRun({ isl, idx, ids, deck: isl.id, tasks: buildTasks(isl.id, ids, LESSONS[isl.id][idx].difficulty >= 3), hard: isReplay, back: () => renderIsland(isl) });
     if (isReplay) {
       const D = T[isl.id];
-      if (D.q2) pick(ids, 2).forEach((id) => run.tasks.push(D.q2(id)));
+      if (D.hasHard && ids.some(D.hasHard)) {
+        // master lesson of a fact deck: every card asked with its hard (adult) question
+        run.tasks = run.tasks.map((t) => (t.kind === 'choice' && t.item && D.hasHard(t.item.split(':')[1]) && Math.random() < 0.7 ? D.q3(t.item.split(':')[1]) : t));
+        pick(ids.filter(D.hasHard), 2).forEach((id) => run.tasks.push(D.q3(id)));
+      } else if (D.q2) pick(ids, 2).forEach((id) => run.tasks.push(D.q2(id)));
       run.tasks = run.tasks.map(harden);
       return renderMasterIntro(run);
     }
