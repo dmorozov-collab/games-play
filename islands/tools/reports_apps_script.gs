@@ -1,10 +1,10 @@
-/* Острова знаний — приёмник жалоб на вопросы. Google Apps Script, привязанный к Google Таблице.
-   Установка (один раз): Таблица → Расширения → Apps Script → вставить этот файл → выполнить setup()
+/* Острова знаний — приёмник жалоб на вопросы и статистики ответов. Google Apps Script.
+   Установка (один раз): script.google.com → новый проект → вставить этот файл → выполнить setup()
    → Развернуть → Новое развёртывание → Веб-приложение, «Выполнять от моего имени», доступ «Все».
-   URL …/exec вписать в ENDPOINT в islands/report.js, ключ чтения из журнала setup() — в ~/.islands-reports.
+   URL …/exec вписать в ENDPOINT в islands/net.js, ключ чтения из журнала setup() — в ~/.islands-reports.
    Игра (net.js) шлёт POST {v:1, reports:[…], stats:{"deck|id|qi|lv":[ответов, верных]}} (text/plain).
    Жалобы — строки листа «Жалобы», статистика — счётчики листа «Статистика» (строка на ключ+уровень).
-   Чтение и смена статуса — только с ключом READ_KEY. */
+   Чтение и смена статуса — только с ключом READ_KEY. Исходник: games-play/islands/tools/reports_apps_script.gs */
 const SHEET = 'Жалобы';
 const COLS = ['received', 'rid', 'ts', 'status', 'reason', 'island', 'qid', 'kind', 'q', 'ans', 'opts', 'why', 'comment', 'ver', 'platform', 'note'];
 const STAT_SHEET = 'Статистика';
@@ -14,13 +14,19 @@ const STATUSES = ['new', 'fixed', 'removed', 'rejected', 'dup'];
 function setup() {
   const p = PropertiesService.getScriptProperties();
   if (!p.getProperty('READ_KEY')) p.setProperty('READ_KEY', Utilities.getUuid().replace(/-/g, ''));
+  // отдельный скрипт сам создаёт Таблицу «Острова знаний — жалобы» и запоминает её id
+  if (!p.getProperty('SPREADSHEET_ID') && !SpreadsheetApp.getActiveSpreadsheet()) {
+    p.setProperty('SPREADSHEET_ID', SpreadsheetApp.create('Острова знаний — жалобы').getId());
+  }
   sheet_(); sheet_(STAT_SHEET, STAT_COLS);
   Logger.log('READ_KEY = ' + p.getProperty('READ_KEY'));
+  Logger.log('SHEET = https://docs.google.com/spreadsheets/d/' + (p.getProperty('SPREADSHEET_ID') || SpreadsheetApp.getActiveSpreadsheet().getId()));
 }
 
 function sheet_(name, cols) {
   name = name || SHEET; cols = cols || COLS;
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const id = PropertiesService.getScriptProperties().getProperty('SPREADSHEET_ID');
+  const ss = id ? SpreadsheetApp.openById(id) : SpreadsheetApp.getActiveSpreadsheet();
   let sh = ss.getSheetByName(name);
   if (!sh) { sh = ss.insertSheet(name); sh.appendRow(cols); sh.setFrozenRows(1); }
   return sh;
