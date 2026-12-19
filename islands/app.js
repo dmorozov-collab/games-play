@@ -471,10 +471,10 @@
   }
 
   function navbar(active) {
-    const items = [['map', '🗺️', 'Карта'], ['daily', '🎯', 'Задание'], ['words', '📚', 'Знания'], ['league', '🏆', 'Лига'], ['profile', '🦉', 'Профиль']];
+    const items = [['map', '🗺️', 'Карта'], ['daily', '🎯', 'Задание'], ['words', '📚', 'Знания'], ['league', '🏆', window.Compete ? 'Турниры' : 'Лига'], ['profile', '🦉', 'Профиль']];
     const dailyDone = state.daily[today()];
     const el = $('<nav class="nav">' + items.map(([k, i, t]) => '<button data-k="' + k + '" class="' + (k === active ? 'on' : '') + '"><span class="ni">' + i + (k === 'daily' && (!dailyDone || questsLeft()) ? '<i class="dot"></i>' : '') + '</span>' + t + '</button>').join('') + '</nav>');
-    el.querySelectorAll('button').forEach((b) => (b.onclick = () => ({ map: renderMap, daily: renderDailyIntro, words: renderWords, league: renderLeague, profile: renderProfile })[b.dataset.k]()));
+    el.querySelectorAll('button').forEach((b) => (b.onclick = () => ({ map: renderMap, daily: renderDailyIntro, words: renderWords, league: () => (window.Compete ? window.Compete.hub() : renderLeague()), profile: renderProfile })[b.dataset.k]()));
     return el;
   }
 
@@ -2123,6 +2123,15 @@
     Object.keys(ART).forEach((k) => { if (k.startsWith('arch_')) ARCH_ART[k.slice(5)] = ART[k]; });
     checkAchievements();
     renderMap();
+    if (window.Compete) window.Compete.boot();
   }
+
+  // API for compete.js (competition modes live in a separate file)
+  window.ISL = {
+    get state() { return state; }, save, addXp, level, checkAchievements, levelUp, toast, $, esc, shuffle, pick, one, show, sky, navbar,
+    renderMap, renderLeague, leagueMini, anyTask, harden, choice, validKey, srsHit, questEvent, plural, stopArena, seeded, today, dayKey,
+    weekStartDate, dkey, maybeInterstitial, rewarded, flag, nm, TEST, LESSONS, DECKS, ISL, T, FACTS, RIVALS, ACH, MT,
+    get ART() { return ART; },
+  };
   boot();
 })();
