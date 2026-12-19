@@ -301,3 +301,19 @@ button{font-family:inherit;color:inherit}
 .cev.good .cn{background:transparent;color:#2f6b3a;min-width:64px}
 .cev.bad{background:#fbe0db;border-color:var(--red2)}
 .cev.bad .cn{background:transparent;color:#8b3a2f;min-width:64px}
+/* progression: trials, ranks */
+.pill.lives{font-size:14px;padding:4px 8px;letter-spacing:1px}
+.tclock{height:6px;margin:-4px 6px 2px;border-radius:4px;background:rgba(255,248,238,.7);overflow:hidden}
+.tclock i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#f0a640,#e5664a);transform-origin:left;animation:tclock 15s linear forwards}
+@keyframes tclock{to{transform:scaleX(0)}}
+.lesson-row.trial{background:linear-gradient(180deg,#fff4d6,#f8e3a8);border-color:#d9a93c;box-shadow:0 3px 0 #c8962c}
+.lesson-row.trial.locked{filter:grayscale(.6);opacity:.75}
+.lesson-row.trial .num{background:#f3c94f}
+.lesson-row.trial small{display:block;font-size:12px;opacity:.75;font-weight:700}
+.lesson-row.trial.crowned{background:linear-gradient(180deg,#fff0c2,#f5d36e)}
+.crown-big{font-size:64px;text-align:center;animation:pop .5s}
+@keyframes pop{from{transform:scale(.3);opacity:0}}
+.card.rank{display:flex;align-items:center;gap:14px}
+.rank-badge{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:34px;background:radial-gradient(circle at 35% 30%,#fff3c4,#f0c24e);border:3px solid #d9a93c;flex:none}
+.answers:has(> :nth-child(5)){display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.answers:has(> :nth-child(5)) .btn{padding-left:6px;padding-right:6px;font-size:15px}

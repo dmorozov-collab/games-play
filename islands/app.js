@@ -378,7 +378,7 @@
       else if (isl.mode === 'riddle' || isl.mode === 'chrono') { const b = state[isl.mode + 'Best']; label = (isl.mode === 'riddle' ? '🦉 ' : '⏳ ') + label + (b ? ' <small>' + b + '</small>' : ''); }
       else if (MODES[isl.mode]) { const b = MODES[isl.mode].best(); label = MODES[isl.mode].e + ' ' + label + (b ? ' <small>' + (isl.mode === 'duel' ? (state.duelRank || 0) + '/' + RIVALS.length : b) + '</small>' : ''); }
       else if (!open) label = '🔒 ' + label + ' <small>ур. ' + isl.unlock + '</small>';
-      else label += ' <small>' + islandStars(isl.id) + '★</small>';
+      else label = ((state.crowns || {})[isl.id] ? '👑 ' : '') + label + ' <small>' + islandStars(isl.id) + '★</small>';
       if (!open && isl.mode) label = '🔒 ' + esc(isl.name) + ' <small>ур. ' + isl.unlock + '</small>';
       const b = $('<button class="hotspot ' + (open ? 'open' : 'locked') + '" data-isl="' + isl.id + '" style="left:' + isl.x + '%;top:' + isl.y + '%"><span class="hit"></span><span class="label">' + label + '</span></button>');
       b.onclick = () => {
@@ -430,6 +430,7 @@
     if (lv === 4 && !state.stars['math:0']) return 'Наверху открылся остров «Математика». Задачи там не кончаются!';
     if (lv >= 2 && !state.blitzBest) return 'На самом верху карты открылась Арена! Попробуй «Блиц»: сколько ответов успеешь за 60 секунд?';
     if (lv >= 3 && !state.duelWins) return 'На Арене тебя ждёт Дуэль. Сможешь обыграть Ёжика Тима?';
+    if (!Object.keys(state.crowns || {}).length) { const d = ISLANDS.find((i) => LESSONS[i.id] && !i.mode && islandDone(i.id)); if (d) return 'Ты прошёл все уроки острова «' + d.name + '»! Теперь там открылось Испытание. Получи золотую корону!'; }
     if (lv >= 3 && !state.ladderBest) return 'Наверху карты открылась башня «Лестница». Сможешь подняться на 15 ступеней?';
     return null;
   }
@@ -453,6 +454,10 @@
       if (unlocked) { row.onclick = () => startLesson(isl, i); if (!done && firstOpen === null) firstOpen = row; }
       list.appendChild(row);
     });
+    const ready = islandDone(isl.id), crowned = crowns()[isl.id];
+    const tr = $('<button class="lesson-row trial ' + (ready ? '' : 'locked') + (crowned ? ' crowned' : '') + '"><span class="num">' + (ready ? '👑' : '🔒') + '</span><span class="flags"><span class="ltitle">Испытание острова</span><small>' + (crowned ? 'Корона получена ✓' : ready ? '12 вопросов на время, 3 жизни' : 'Пройди все уроки, чтобы открыть') + '</small></span></button>');
+    tr.onclick = () => (ready ? renderTrialIntro(isl) : toast('Сначала пройди все уроки острова'));
+    list.appendChild(tr);
     show(scr);
     if (firstOpen) firstOpen.scrollIntoView({ block: 'center' });
   }
@@ -462,8 +467,100 @@
   function startLesson(isl, idx) {
     const ids = LESSONS[isl.id][idx].items;
     const isReplay = (state.stars[isl.id + ':' + idx] || 0) > 0;
-    const run = newRun({ isl, idx, ids, deck: isl.id, tasks: buildTasks(isl.id, ids), back: () => renderIsland(isl) });
-    if (isReplay) renderTask(run); else renderLearn(run, 0);
+    const run = newRun({ isl, idx, ids, deck: isl.id, tasks: buildTasks(isl.id, ids), hard: isReplay, back: () => renderIsland(isl) });
+    if (isReplay) {
+      const D = T[isl.id];
+      if (D.q2) pick(ids, 2).forEach((id) => run.tasks.push(D.q2(id)));
+      run.tasks = run.tasks.map(harden);
+      return renderMasterIntro(run);
+    }
+    renderLearn(run, 0);
+  }
+
+  // ---------- progression: master replays, island trials, ranks ----------
+  const FACT_DECKS = ['space', 'animals', 'lit', 'hist', 'art', 'science', 'dino', 'sport'];
+  // harder choice: 6 options instead of 4 (country decks and math)
+  function harden(t) {
+    if (t.kind !== 'choice' || t.opts.length !== 4 || !t.item) return t;
+    const deck = t.item.split(':')[0], have = new Set(t.opts.map((o) => o.text)), extra = [];
+    if (deck === 'math') { if (/^\d+$/.test(t.right)) near(+t.right, Math.max(4, Math.round(+t.right * 0.2)), 6).forEach((x) => { if (!have.has(x) && extra.length < 2) { have.add(x); extra.push(x); } }); }
+    else if (!FACT_DECKS.includes(deck) && T[deck] && LESSONS[deck]) {
+      const ids = [].concat(...LESSONS[deck].map((l) => l.items));
+      for (let g = 0; g < 12 && extra.length < 2; g++) { const o = T[deck].q1(one(ids)); if (o.kind !== 'choice') continue; o.opts.forEach((x) => { if (!have.has(x.text) && extra.length < 2) { have.add(x.text); extra.push(x.text); } }); }
+    }
+    if (extra.length < 2) return t;
+    const texts = shuffle(t.opts.map((o) => o.text).concat(extra));
+    return Object.assign({}, t, { opts: texts.map((x) => ({ text: x })), ok: texts.indexOf(t.right) });
+  }
+  function renderMasterIntro(run) {
+    const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:22px">⭐ Мастер-урок</div><div class="sub">Урок стал сложнее: больше вопросов' + (FACT_DECKS.includes(run.deck) ? '' : ', 6 вариантов ответа') + ' и без подсказок. Ответь верно на 90%, и получишь третью звезду.</div><button class="btn primary">Начать</button><button class="btn">Назад</button></div></div>');
+    const [ok, no] = m.querySelectorAll('.btn');
+    ok.onclick = () => { m.remove(); renderTask(run); };
+    no.onclick = () => m.remove();
+    app.appendChild(m);
+  }
+  const RANKS = [[1, 'Юнга'], [3, 'Ученик'], [5, 'Следопыт'], [8, 'Знаток'], [12, 'Эрудит'], [16, 'Мудрец'], [20, 'Профессор'], [25, 'Академик'], [30, 'Великий мудрец']];
+  function rank(l) { let r = RANKS[0], n = null; RANKS.forEach((x, i) => { if (l >= x[0]) { r = x; n = RANKS[i + 1] || null; } }); return { name: r[1], next: n }; }
+  const crowns = () => state.crowns || (state.crowns = {});
+  function trialKeys(isl) {
+    const ids = [].concat(...LESSONS[isl.id].map((l) => l.items));
+    return shuffle(ids.map((id) => isl.id + ':' + id).filter(validKey)).slice(0, 12);
+  }
+  function renderTrialIntro(isl) {
+    const got = crowns()[isl.id];
+    const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:22px">👑 Испытание острова</div><div class="sub">12 вопросов по всему острову «' + esc(isl.name) + '». На каждый 15 секунд, подсказок нет. Можно ошибиться только 2 раза: третья ошибка заканчивает испытание.<br><br>Награда: ' + (got ? '50 опыта (корона уже твоя)' : 'золотая корона на карте и 150 опыта') + '.</div><button class="btn primary">Начать</button><button class="btn">Назад</button></div></div>');
+    const [ok, no] = m.querySelectorAll('.btn');
+    ok.onclick = () => { m.remove(); startTrial(isl); };
+    no.onclick = () => m.remove();
+    app.appendChild(m);
+  }
+  function startTrial(isl) {
+    const tasks = trialKeys(isl).map((k) => harden(anyTask(k)));
+    renderTask(newRun({ isl, idx: -1, ids: [], deck: isl.id, tasks, trial: true, lives: 3, back: () => renderIsland(isl) }));
+  }
+  function trialTop(run) {
+    const pct = Math.round(100 * run.pos / run.tasks.length);
+    return '<div class="progress"><i style="width:' + pct + '%"></i></div><div class="pill lives">' + '❤️'.repeat(Math.max(0, run.lives)) + '🤍'.repeat(3 - Math.max(0, run.lives)) + '</div>';
+  }
+  function trialTimer(run, t) {
+    clearTimeout(run.tm);
+    const pos = run.pos;
+    const scr = app.querySelector('.screen');
+    const bar = $('<div class="tclock"><i></i></div>');
+    scr.querySelector('.topbar').after(bar);
+    run.tm = setTimeout(() => {
+      if (run.quit || run.pos !== pos || run.lock === pos) return;
+      scr.querySelectorAll('.task button').forEach((b) => (b.disabled = true));
+      if (t.kind === 'choice' && t.ok >= 0) { const bs = scr.querySelectorAll('.answers .btn'); if (bs[t.ok]) bs[t.ok].classList.add('good'); }
+      answered(run, t, false, scr, 'Время вышло!');
+    }, TRIAL_SEC * 1000);
+  }
+  const TRIAL_SEC = 15;
+  function trialAnswered(run, t, correct, scr, why) {
+    if (run.lock === run.pos) return;
+    run.lock = run.pos; clearTimeout(run.tm);
+    run.total++;
+    if (correct) run.firstTry++; else run.lives--;
+    const lv = scr.querySelector('.lives'); if (lv) lv.textContent = '❤️'.repeat(Math.max(0, run.lives)) + '🤍'.repeat(3 - Math.max(0, run.lives));
+    const fb = scr.querySelector('.feedback');
+    fb.className = 'feedback show ' + (correct ? 'ok' : 'no');
+    fb.innerHTML = correct ? one(['Верно!', 'Отлично!', 'Так держать!']) : (why ? why + ' ' : '') + 'Правильно: <b>' + esc(t.right || '') + '</b>.';
+    setTimeout(() => { if (run.quit) return; if (run.lives <= 0) return trialEnd(run, false); run.pos++; renderTask(run); }, correct ? 700 : 1600);
+  }
+  function trialEnd(run, win) {
+    clearTimeout(run.tm); run.quit = true;
+    const id = run.isl.id, first = win && !crowns()[id];
+    if (win && first) crowns()[id] = Date.now();
+    const xp = win ? (first ? 150 : 50) : run.firstTry * 3;
+    const lv = addXp(xp);
+    const newAch = checkAchievements();
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + (win ? (first ? 'Корона твоя! 👑' : 'Испытание пройдено!') : 'Испытание не пройдено') + '</div>' + (win ? '<div class="crown-big">👑</div>' : '') + '<div class="card statrow"><div><b>' + run.firstTry + '/' + run.tasks.length + '</b>верно</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + (win ? (first ? 'Остров «' + esc(run.isl.name) + '» покорён. Корона теперь горит на карте.' : 'Ты снова доказал, что знаешь этот остров.') : 'Повтори уроки острова и попробуй ещё раз. У тебя получится!') + '</div><button class="btn c2" data-again>Ещё раз</button><button class="btn primary">К острову</button></div></div>'));
+    scr.querySelector('[data-again]').onclick = () => startTrial(run.isl);
+    scr.querySelector('.btn.primary').onclick = () => maybeInterstitial(() => renderIsland(run.isl));
+    show(scr);
+    let delay = 400;
+    if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
+    newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
   }
 
   function learnCard(deck, id) {
@@ -482,9 +579,9 @@
 
   function taskScreen(run, inner) {
     const pct = Math.round(100 * run.pos / run.tasks.length);
-    const top = run.ladder ? ladderTop(run) : run.arena ? arenaTop(run) : '<div class="progress"><i style="width:' + pct + '%"></i></div>';
+    const top = run.ladder ? ladderTop(run) : run.arena ? arenaTop(run) : run.trial ? trialTop(run) : '<div class="progress"><i style="width:' + pct + '%"></i></div>';
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + top + '</div><div class="task"></div><div class="feedback"></div></div>'));
-    scr.querySelector('.iconbtn').onclick = () => (run.ladder ? ladderQuit(run) : run.arena ? arenaQuit(run) : run.back());
+    scr.querySelector('.iconbtn').onclick = () => { if (run.trial) { run.quit = true; clearTimeout(run.tm); } (run.ladder ? ladderQuit(run) : run.arena ? arenaQuit(run) : run.back()); };
     const task = scr.querySelector('.task');
     task.appendChild(inner);
     const ans = task.querySelector('.answers,.flaggrid,.tf,.pairs');
@@ -495,12 +592,14 @@
 
   function renderTask(run) {
     if (run.arena) { if (run.done) return; arenaPrepare(run); arenaQStart(run); }
-    if (run.pos >= run.tasks.length) return run.ladder ? ladderWin(run) : finish(run);
+    if (run.pos >= run.tasks.length) return run.ladder ? ladderWin(run) : run.trial ? trialEnd(run, true) : finish(run);
     const t = run.tasks[run.pos];
     ({ choice: tChoice, grid: tGrid, tf: tTrueFalse, pairs: tPairs })[t.kind](run, t);
+    if (run.trial) trialTimer(run, t);
   }
 
-  function answered(run, t, correct, scr) {
+  function answered(run, t, correct, scr, why) {
+    if (run.trial) return trialAnswered(run, t, correct, scr, why);
     if (run.ladder) return ladderAnswered(run, t, correct, scr);
     if (run.arena) return arenaAnswered(run, t, correct);
     if (!t.retry) run.total++;
@@ -543,7 +642,7 @@
     });
     const scr = taskScreen(run, box);
     if (run.ladder) return ladderLifelines(run, t, btns, scr);
-    if (run.arena) return;
+    if (run.arena || run.hard || run.trial) return;
     const h = $('<button class="hintbtn" aria-label="Подсказка">💡<small>AD</small></button>');
     h.onclick = () => rewarded('Подсказка: убираем два неверных ответа', () => { removeTwo(t, btns); h.remove(); });
     scr.querySelector('.topbar').appendChild(h);
@@ -610,7 +709,7 @@
 
   function finish(run) {
     const acc = run.total ? run.firstTry / run.total : 1;
-    const stars = acc >= 0.9 ? 3 : acc >= 0.7 ? 2 : 1;
+    const stars = acc >= 0.9 ? (run.hard || run.review || run.daily ? 3 : 2) : acc >= 0.7 ? 2 : 1;
     const key = run.isl ? run.isl.id + ':' + run.idx : '';
     if (!run.review && !run.daily) {
       state.stars[key] = Math.max(state.stars[key] || 0, stars);
@@ -627,8 +726,8 @@
     if (run.daily) questEvent('daily', 1);
     const lv = addXp(run.xp);
     const newAch = checkAchievements();
-    const title = run.review ? 'Повторение пройдено!' : run.daily ? 'Задание дня выполнено!' : 'Урок пройден!';
-    const msg = run.mistakes.size ? 'Ошибки (' + run.mistakes.size + ') я отправил на остров «Повторение».' : 'Ни одной ошибки, ты молодец!';
+    const title = run.review ? 'Повторение пройдено!' : run.daily ? 'Задание дня выполнено!' : run.hard ? 'Мастер-урок пройден!' : 'Урок пройден!';
+    const msg = !run.review && !run.daily && !run.hard && stars === 2 && acc >= 0.9 ? 'Отлично! Третья звезда ждёт в мастер-уроке: пройди этот урок ещё раз.' : run.mistakes.size ? 'Ошибки (' + run.mistakes.size + ') я отправил на остров «Повторение».' : 'Ни одной ошибки, ты молодец!';
     const goalLine = todayXp() >= state.goal && todayXp() - run.xp < state.goal ? '<div class="goalhit">🎉 Цель дня выполнена! Серия: ' + streak() + ' дн.</div>' : '';
     const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + title + '</div>' + (run.review || run.daily ? '' : '<div class="big-stars">' + starsHtml(stars) + '</div>') + '<div class="card statrow"><div><b>' + Math.round(acc * 100) + '%</b>точность</div><div><b>+' + run.xp + '</b>опыта</div></div>' + goalLine + '<div class="sub">' + esc(msg) + '</div><button class="btn c2" data-x2>x2 опыта за рекламу <small>(AD)</small></button><button class="btn primary">Дальше</button></div></div>'));
     const x2 = scr.querySelector('[data-x2]');
@@ -642,7 +741,8 @@
 
   function levelUp(l) {
     const unlocked = ISLANDS.filter((i) => i.unlock === l).map((i) => '«' + i.name + '»');
-    toast('Новый уровень: ' + l + '!' + (unlocked.length ? ' Открыто: ' + unlocked.join(', ') : ''), 2200);
+    const r = RANKS.find((x) => x[0] === l);
+    toast('Новый уровень: ' + l + '!' + (r ? ' Звание: «' + r[1] + '».' : '') + (unlocked.length ? ' Открыто: ' + unlocked.join(', ') : ''), 2600);
   }
 
   // ---------- spaced repetition ----------
@@ -1375,6 +1475,9 @@
     { id: 'chrono250', e: '⏳', name: 'Хранитель времени', d: 'Набери 250 очков в Машине времени', ok: () => (state.chronoBest || 0) >= 250 },
     { id: 'dinoAll', e: '🦖', name: 'Палеонтолог', d: 'Пройди весь остров «Динозавры»', ok: () => islandDone('dino') },
     { id: 'sportAll', e: '🏅', name: 'Чемпион', d: 'Пройди весь остров «Спорт»', ok: () => islandDone('sport') },
+    { id: 'crown1', e: '👑', name: 'Покоритель острова', d: 'Пройди Испытание острова', ok: () => Object.keys(state.crowns || {}).length >= 1 },
+    { id: 'crown5', e: '🏰', name: 'Пять корон', d: 'Получи 5 корон', ok: () => Object.keys(state.crowns || {}).length >= 5 },
+    { id: 'master10', e: '⭐', name: 'Мастер', d: 'Получи три звезды в 10 уроках', ok: () => Object.values(state.stars).filter((x) => x >= 3).length >= 10 },
     { id: 'histAll', e: '🏛️', name: 'Летописец', d: 'Пройди весь остров «История»', ok: () => islandDone('hist') },
   ];
   function islandDone(d) { return LESSONS[d] && LESSONS[d].every((_, i) => (state.stars[d + ':' + i] || 0) > 0); }
@@ -1398,12 +1501,16 @@
     }).join('');
     return '<div class="card arch">' + img + '<div><div class="sub" style="text-align:left">Твой образ</div><div class="arch-name">' + esc(a.name) + '</div><div class="sub" style="text-align:left;font-size:13px">Сильнее всего: ' + esc(a.sphere.name.toLowerCase()) + '. ' + nxt + '</div></div></div><div class="card"><div class="sub" style="text-align:left">Коллекция образов</div><div class="colls">' + coll + '</div></div><div class="card">' + radarSvg() + '</div>';
   }
+  function rankCard(l) {
+    const r = rank(l), n = Object.keys(state.crowns || {}).length, m = Object.values(state.stars).filter((x) => x >= 3).length;
+    return '<div class="card rank"><div class="rank-badge">🎖️</div><div><div class="sub" style="text-align:left">Звание</div><div class="arch-name">' + r.name + '</div><div class="sub" style="text-align:left;font-size:13px">' + (r.next ? 'Следующее, «' + r.next[1] + '», на ' + r.next[0] + ' уровне.' : 'Это высшее звание!') + ' Корон: 👑 ' + n + '. Мастер-уроков: ' + m + '.</div></div></div>';
+  }
   function renderProfile() {
     const lv = level(state.xp);
     const goals = [30, 50, 100, 150];
     const ach = ACH.map((a) => '<div class="ach ' + (state.ach[a.id] ? 'on' : '') + '" title="' + esc(a.d) + '"><span>' + a.e + '</span><b>' + esc(a.name) + '</b><small>' + esc(a.d) + '</small></div>').join('');
     const week = [6, 5, 4, 3, 2, 1, 0].map((i) => { const x = state.days[dayKey(i)] || 0; return '<i style="height:' + Math.max(4, Math.min(100, Math.round(100 * x / Math.max(state.goal, 1)))) + '%" class="' + (x >= state.goal ? 'hit' : '') + '"></i>'; }).join('');
-    const scr = sky($('<div class="screen with-nav"><div class="title">Профиль</div><div class="profile"><div class="card statrow"><div><b>' + lv.l + '</b>уровень</div><div><b>' + state.xp + '</b>опыта</div><div><b>🔥 ' + streak() + '</b>серия</div><div><b>★ ' + totalStars() + '</b>звёзд</div></div>' + archCard() + '<div class="card"><div class="sub" style="text-align:left">Опыт за неделю (цель ' + state.goal + ' в день)</div><div class="week">' + week + '</div><div class="sub" style="text-align:left;margin-top:10px">Цель дня</div><div class="goals">' + goals.map((g) => '<button data-g="' + g + '" class="' + (g === state.goal ? 'on' : '') + '">' + g + '</button>').join('') + '</div></div><div class="sub" style="text-align:left;margin:4px 4px 0">Достижения: ' + Object.keys(state.ach).length + ' из ' + ACH.length + '</div><div class="achs">' + ach + '</div><button class="btn c3" data-noads>' + (state.noAds ? 'Реклама отключена ✓' : 'Убрать рекламу') + '</button><button class="btn" data-reset>Сбросить прогресс</button><div class="sub credits">Флаги: flag-icons (MIT). Данные стран: world-countries (ODbL).</div></div></div>'));
+    const scr = sky($('<div class="screen with-nav"><div class="title">Профиль</div><div class="profile"><div class="card statrow"><div><b>' + lv.l + '</b>уровень</div><div><b>' + state.xp + '</b>опыта</div><div><b>🔥 ' + streak() + '</b>серия</div><div><b>★ ' + totalStars() + '</b>звёзд</div></div>' + rankCard(lv.l) + archCard() + '<div class="card"><div class="sub" style="text-align:left">Опыт за неделю (цель ' + state.goal + ' в день)</div><div class="week">' + week + '</div><div class="sub" style="text-align:left;margin-top:10px">Цель дня</div><div class="goals">' + goals.map((g) => '<button data-g="' + g + '" class="' + (g === state.goal ? 'on' : '') + '">' + g + '</button>').join('') + '</div></div><div class="sub" style="text-align:left;margin:4px 4px 0">Достижения: ' + Object.keys(state.ach).length + ' из ' + ACH.length + '</div><div class="achs">' + ach + '</div><button class="btn c3" data-noads>' + (state.noAds ? 'Реклама отключена ✓' : 'Убрать рекламу') + '</button><button class="btn" data-reset>Сбросить прогресс</button><div class="sub credits">Флаги: flag-icons (MIT). Данные стран: world-countries (ODbL).</div></div></div>'));
     scr.querySelectorAll('.goals button').forEach((b) => (b.onclick = () => { state.goal = +b.dataset.g; save(); renderProfile(); }));
     scr.querySelector('[data-noads]').onclick = () => { if (state.noAds) return; const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Убрать рекламу</div><div class="sub">В игре здесь будет покупка через App Store. В прототипе — сразу.</div><button class="btn primary">Купить</button><button class="btn">Не сейчас</button></div></div>'); const [ok, no] = m.querySelectorAll('.btn'); ok.onclick = () => { state.noAds = true; save(); m.remove(); renderProfile(); }; no.onclick = () => m.remove(); app.appendChild(m); };
     scr.querySelector('[data-reset]').onclick = () => { const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Сбросить прогресс?</div><div class="sub">Уровень, звёзды и карточки удалятся.</div><button class="btn c1">Сбросить</button><button class="btn">Отмена</button></div></div>'); const [ok, no] = m.querySelectorAll('.btn'); ok.onclick = () => { state = fresh(); save(); m.remove(); mapScroll = null; renderMap(); }; no.onclick = () => m.remove(); app.appendChild(m); };
