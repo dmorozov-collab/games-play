@@ -11,9 +11,9 @@ button{font-family:inherit;color:inherit}
 #app{position:relative;width:min(100vw, calc(100dvh * 9 / 16));height:100dvh;overflow:hidden;background:var(--sky) center/cover no-repeat}
 
 /* ---------- map ---------- */
-.map{position:absolute;inset:0;overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.map{position:absolute;left:0;right:0;top:0;bottom:calc(env(safe-area-inset-bottom) + 40px);overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;-webkit-mask-image:linear-gradient(transparent calc(env(safe-area-inset-top) + 34px),#000 calc(env(safe-area-inset-top) + 96px),#000 calc(100% - 26px),transparent);mask-image:linear-gradient(transparent calc(env(safe-area-inset-top) + 34px),#000 calc(env(safe-area-inset-top) + 96px),#000 calc(100% - 26px),transparent)}
 .map::-webkit-scrollbar{display:none}
-.map-col{display:flex;flex-direction:column;align-items:center}
+.map-col{display:flex;flex-direction:column;align-items:center;padding-bottom:56px}
 .map-inner{position:relative;height:100dvh;aspect-ratio:9/16;flex:none;background:center/100% 100% no-repeat}
 .map-inner.p7{margin-bottom:-10dvh}
 .map-inner.p6{margin-bottom:-10dvh;z-index:0;-webkit-mask-image:linear-gradient(transparent,#000 10%);mask-image:linear-gradient(transparent,#000 10%)}
