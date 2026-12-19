@@ -354,7 +354,8 @@ button{font-family:inherit;color:inherit}
 .map-inner.p8 + .p7{z-index:0;-webkit-mask-image:linear-gradient(transparent,#000 10%);mask-image:linear-gradient(transparent,#000 10%)}
 
 /* seasonal event */
-.ev-banner{position:absolute;left:12px;right:12px;top:calc(env(safe-area-inset-top) + 62px);z-index:6;display:flex;align-items:center;gap:10px;background:linear-gradient(90deg,#fff7e6,#ffe9e2);border:2px solid #e9c3a8;border-radius:16px;padding:7px 12px;box-shadow:0 3px 0 #e2b89a;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.hud.with-ev{flex-wrap:wrap;row-gap:10px;padding-bottom:12px;background:rgba(243,222,214,.78);-webkit-backdrop-filter:blur(12px) saturate(1.1);backdrop-filter:blur(12px) saturate(1.1);border-radius:0 0 22px 22px;box-shadow:0 6px 18px rgba(120,80,60,.12)}
+.ev-banner{flex-basis:100%;display:flex;align-items:center;gap:10px;background:linear-gradient(90deg,#fff7e6,#ffe9e2);border:2px solid #e9c3a8;border-radius:16px;padding:7px 12px;box-shadow:0 3px 0 #e2b89a;font:inherit;color:inherit;text-align:left;cursor:pointer}
 .ev-banner .ev-e{font-size:26px}
 .ev-banner b{display:block;font-size:15px}
 .ev-banner small{color:var(--ink2);font-weight:700;font-size:12px}

@@ -448,7 +448,7 @@
       const eb = $('<button class="ev-banner"><span class="ev-e">' + ev.e + '</span><span><b>' + esc(ev.name) + '</b><small>' + (got ? 'Образ получен ✓ · ' : '') + 'ещё ' + eventDaysLeft(ev) + ' ' + plural(eventDaysLeft(ev), 'день', 'дня', 'дней') + '</small></span><i>›</i></button>');
       eb.onclick = () => renderIsland(EVENT_ISL(ev));
       if (!done && !got) eb.classList.add('pulse');
-      app.appendChild(eb);
+      const hd = app.querySelector('.hud'); hd.classList.add('with-ev'); hd.appendChild(eb);
     }
     app.appendChild(navbar('map'));
     const tip = nextTip();
