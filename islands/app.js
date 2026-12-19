@@ -656,7 +656,12 @@
       app.appendChild(t);
       setTimeout(() => t.classList.add('gone'), state.lessonsDone ? 6000 : 15000);
     }
-    requestAnimationFrame(() => { map.scrollTop = mapScroll === null ? map.scrollHeight : mapScroll; });
+    requestAnimationFrame(() => {
+      map.scrollTop = mapScroll === null ? map.scrollHeight : mapScroll;
+      // a long label near the edge of a narrow screen moves inside it
+      const W = map.clientWidth;
+      map.querySelectorAll('.hotspot .label').forEach((lb) => { const r = lb.getBoundingClientRect(), d = r.right > W - 6 ? W - 6 - r.right : r.left < 6 ? 6 - r.left : 0; if (d) lb.style.marginLeft = 2 * d + 'px'; });
+    });
     map.addEventListener('scroll', () => (mapScroll = map.scrollTop), { passive: true });
   }
 
