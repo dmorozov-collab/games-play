@@ -278,7 +278,7 @@
   };
   // fact decks (space, animals)
   // card pictures: one sprite sheet per fact deck (cells in data order)
-  const SPRITES = { space: { key: 'cards_space', cols: 6, rows: 6 }, animals: { key: 'cards_animals', cols: 7, rows: 7 }, lit: { key: 'cards_lit', cols: 6, rows: 6 }, hist: { key: 'cards_hist', cols: 6, rows: 6 }, art: { key: 'cards_art', cols: 6, rows: 6 }, science: { key: 'cards_science', cols: 6, rows: 6 }, dino: { key: 'cards_dino', cols: 6, rows: 6 }, sport: { key: 'cards_sport', cols: 6, rows: 6 }, ocean: { key: 'cards_ocean', cols: 6, rows: 6 }, body: { key: 'cards_body', cols: 6, rows: 6 }, inv: { key: 'cards_inv', cols: 6, rows: 6 } };
+  const SPRITES = { space: { key: 'cards_space', cols: 6, rows: 6 }, animals: { key: 'cards_animals', cols: 7, rows: 7, n: 45 }, lit: { key: 'cards_lit', cols: 6, rows: 6 }, hist: { key: 'cards_hist', cols: 6, rows: 6 }, art: { key: 'cards_art', cols: 6, rows: 6 }, science: { key: 'cards_science', cols: 6, rows: 6 }, dino: { key: 'cards_dino', cols: 6, rows: 6 }, sport: { key: 'cards_sport', cols: 6, rows: 6 }, ocean: { key: 'cards_ocean', cols: 6, rows: 6 }, body: { key: 'cards_body', cols: 6, rows: 6 }, inv: { key: 'cards_inv', cols: 6, rows: 6 } };
   const FIDX = {};
   // cards about a real work of art show the work itself (public domain): a painting of the Gallery, or a photo from
   // the sheet cards_real (sculptures and buildings, sources in CREDITS.md)
@@ -294,7 +294,7 @@
   function pic(deck, id, cls, emo) {
     const real = realPic(deck + ':' + id, cls); if (real) return real;
     const sp = SPRITES[deck], i = FIDX[deck + ':' + id];
-    if (!sp || !ART[sp.key] || i === undefined || i >= sp.cols * sp.rows) return emo; // new cards past the sheet: emoji
+    if (!sp || !ART[sp.key] || i === undefined || i >= (sp.n || sp.cols * sp.rows)) return emo; // cards added after the sheet was drawn (n cells): emoji
     const x = (i % sp.cols) / (sp.cols - 1) * 100, y = Math.floor(i / sp.cols) / (sp.rows - 1) * 100;
     return '<span class="pic ' + cls + '" style="background-image:url(' + ART[sp.key] + ');background-size:' + sp.cols * 100 + '% ' + sp.rows * 100 + '%;background-position:' + x + '% ' + y + '%"></span>';
   }
