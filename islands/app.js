@@ -40,6 +40,9 @@
     map8: REMOTE + '8e799b72-214b-47cb-9c1b-c462e75f9b32.webp',
     ev_newyear: REMOTE + 'b8b26cef-a2df-4a93-af5c-30bc005fa7ee.webp',
     arch_frost: REMOTE + '640ef44e-5284-4f82-aab8-d5951472191c.webp',
+    map_sky: REMOTE + '0aa2e4e0-fd92-4b5d-81da-105e56995966.webp',
+    map_isl: REMOTE + '8e5f436d-c9e2-4cc0-af85-c9c53616cedb.webp',
+    map_pen: REMOTE + '188fd7f7-3750-4fa2-85f0-997fcaf2a6ca.webp',
   };
   const ART = {};
   const LOCAL_ART = !!window.ISLANDS_NATIVE; // iOS shell bundles art/*.webp next to index.html
@@ -79,6 +82,9 @@
     { id: 'review',   name: 'Повторение', page: 1, x: 42, y: 80, unlock: 1, mode: 'review' },
   ];
   const ISL = {}; ISLANDS.forEach((i) => (ISL[i.id] = i));
+  // islands cut out of the map art: [x, y, w, h] in % of the page, then offset and size in map_isl (atlas 2666x5124)
+  const ISL_ATLAS = [2666, 5124];
+  const ISL_SPRITE = {"space":[15.43,7.32,46.76,22.66,0,0,505,435],"capitals":[44.13,22.68,43.7,23.39,509,0,472,449],"flags":[12.28,39.29,44.17,23.75,985,0,477,456],"animals":[46.76,55.66,42.13,22.6,1466,0,455,434],"review":[17.0,73.6,49.91,23.39,1925,0,539,449],"ladder":[15.5,4.84,38.7,33.18,0,460,418,637],"bigger":[43.67,28.81,49.44,26.2,422,460,534,503],"money":[5.85,46.47,52.13,25.52,960,460,563,490],"geo":[38.13,62.04,56.2,31.98,1527,460,607,614],"hist":[6.87,12.03,53.15,28.96,0,1101,574,556],"lit":[42.0,26.0,52.5,32.92,578,1101,567,632],"math":[6.22,50.25,54.54,31.72,1149,1101,589,609],"duel":[37.0,14.98,57.96,31.98,0,1737,626,614],"blitz":[4.83,29.0,55.19,42.97,630,1737,596,825],"surv":[42.0,55.6,53.15,37.4,1230,1737,574,718],"art":[4.31,18.19,61.39,37.81,0,2566,663,726],"science":[33.85,46.34,62.41,39.79,667,2566,674,764],"dino":[6.02,12.17,51.94,28.8,0,3334,561,553],"sport":[41.0,30.0,53.8,30.0,565,3334,581,576],"riddle":[5.2,42.16,50.56,35.89,1150,3334,546,689],"chrono":[41.0,62.72,52.69,29.53,1700,3334,569,567],"gallery":[6.31,13.14,51.11,29.9,0,4027,552,574],"ocean":[47.0,22.56,47.22,26.25,556,4027,510,504],"body":[5.67,38.67,52.31,26.51,1070,4027,565,509],"truth":[50.94,50.3,44.17,24.69,1639,4027,477,474],"inv":[20.06,63.76,50.56,29.27,2120,4027,546,562],"cinema":[6.26,13.09,51.67,27.03,0,4605,558,519],"music":[46.0,32.91,48.43,25.1,562,4605,523,482],"cook":[5.43,50.14,52.5,26.09,1089,4605,567,501],"myth":[41.0,65.52,52.96,26.77,1660,4605,572,514]};
   const DECKS = ['flags', 'capitals', 'animals', 'geo', 'space', 'bigger', 'money', 'math', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth'];
   // fact decks loaded from data/<deck>.json (cook and myth: when their files appear)
   const FACT_FILES = ['space', 'animals', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth', 'newyear'];
@@ -482,18 +488,36 @@
   }
 
   // ---------- map ----------
+  // how big an island is drawn: a new island is small and grows with the lessons passed; a finished one gets a pennant
+  function islandGrowth(isl, open) {
+    if (!open) return { s: 0.68, locked: true };
+    if (isl.mode === 'review') return { s: 1 };
+    if (isl.mode) {
+      const b = isl.mode === 'ladder' ? state.ladderBest : isl.mode === 'gallery' ? Math.max(0, ...galBest()) : isl.mode === 'truth' ? state.truthBest : (isl.mode === 'riddle' || isl.mode === 'chrono') ? state[isl.mode + 'Best'] : MODES[isl.mode] ? MODES[isl.mode].best() : 0;
+      return { s: b ? 1 : 0.82 };
+    }
+    const L = LESSONS[isl.id] || [], n = L.filter((_, i) => (state.stars[isl.id + ':' + i] || 0) > 0).length, p = L.length ? n / L.length : 0;
+    return { s: Math.round((0.76 + 0.24 * p) * 100) / 100, done: p >= 1 };
+  }
   function renderMap() {
     const lv = level(state.xp);
     stopArena();
     const map = $('<div class="map"><div class="map-col">' + (ART.map8 && ISLANDS.some((i) => i.page === 8 && LESSONS[i.id]) ? '<div class="map-inner p8"></div>' : '') + '<div class="map-inner p7"></div><div class="map-inner p6"></div><div class="map-inner p5"></div><div class="map-inner p4"></div><div class="map-inner p3"></div><div class="map-inner p2"></div><div class="map-inner p1"></div></div></div>');
-    if (map.querySelector('.p8')) map.querySelector('.p8').style.backgroundImage = 'url(' + ART.map8 + ')';
-    map.querySelector('.p7').style.backgroundImage = 'url(' + (ART.map7 || ART.map6) + ')';
-    map.querySelector('.p6').style.backgroundImage = 'url(' + (ART.map6 || ART.map5) + ')';
-    map.querySelector('.p5').style.backgroundImage = 'url(' + ART.map5 + ')';
-    map.querySelector('.p4').style.backgroundImage = 'url(' + ART.map4 + ')';
-    map.querySelector('.p3').style.backgroundImage = 'url(' + ART.map3 + ')';
-    map.querySelector('.p2').style.backgroundImage = 'url(' + ART.map2 + ')';
-    map.querySelector('.p1').style.backgroundImage = 'url(' + ART.map + ')';
+    const SPR = !!(ART.map_sky && ART.map_isl);
+    if (SPR) {
+      map.classList.add('sprites');
+      map.querySelectorAll('.map-inner').forEach((el) => { const n = +el.className.match(/p(\d)/)[1]; el.style.background = 'url(' + ART.map_sky + ') 0 ' + ((n - 1) / 7 * 100) + '% / 100% 800% no-repeat'; });
+    } else {
+      if (map.querySelector('.p8')) map.querySelector('.p8').style.backgroundImage = 'url(' + ART.map8 + ')';
+      map.querySelector('.p7').style.backgroundImage = 'url(' + (ART.map7 || ART.map6) + ')';
+      map.querySelector('.p6').style.backgroundImage = 'url(' + (ART.map6 || ART.map5) + ')';
+      map.querySelector('.p5').style.backgroundImage = 'url(' + ART.map5 + ')';
+      map.querySelector('.p4').style.backgroundImage = 'url(' + ART.map4 + ')';
+      map.querySelector('.p3').style.backgroundImage = 'url(' + ART.map3 + ')';
+      map.querySelector('.p2').style.backgroundImage = 'url(' + ART.map2 + ')';
+      map.querySelector('.p1').style.backgroundImage = 'url(' + ART.map + ')';
+    }
+    const grow0 = (() => { try { return JSON.parse(localStorage.getItem('islands.grow') || '{}'); } catch (e) { return {}; } })(), grow1 = {}, growing = [];
     ISLANDS.filter((isl) => isl.mode || LESSONS[isl.id]).forEach((isl) => {
       const open = lv.l >= isl.unlock;
       let label = esc(isl.name);
@@ -506,7 +530,20 @@
       else if (!open) label = '🔒 ' + label + ' <small>ур. ' + isl.unlock + '</small>';
       else label = ((state.crowns || {})[isl.id] ? '👑 ' : '') + label + ' <small>' + islandStars(isl.id) + '★</small>';
       if (!open && isl.mode) label = '🔒 ' + esc(isl.name) + ' <small>ур. ' + isl.unlock + '</small>';
-      const b = $('<button class="hotspot ' + (open ? 'open' : 'locked') + '" data-isl="' + isl.id + '" style="left:' + isl.x + '%;top:' + isl.y + '%"><span class="hit"></span><span class="label">' + label + '</span></button>');
+      let hx = isl.x, hy = isl.y;
+      const sp = SPR && ISL_SPRITE[isl.id];
+      if (sp) {
+        const g = islandGrowth(isl, open), cx = sp[0] + sp[2] / 2, cy = sp[1] + sp[3] / 2;
+        hx = cx + (isl.x - cx) * g.s; hy = cy + (isl.y - cy) * g.s;
+        const [AW, AH] = ISL_ATLAS, pw = sp[6], ph = sp[7];
+        const el = $('<div class="isl-spr' + (g.locked ? ' locked' : '') + '" style="left:' + sp[0] + '%;top:' + sp[1] + '%;width:' + sp[2] + '%;height:' + sp[3] + '%;background-image:url(' + ART.map_isl + ');background-size:' + (AW / pw * 100) + '% ' + (AH / ph * 100) + '%;background-position:' + (sp[4] / (AW - pw) * 100) + '% ' + (sp[5] / (AH - ph) * 100) + '%">' + (g.done && ART.map_pen ? '<img class="isl-pen" alt="" src="' + ART.map_pen + '">' : '') + '</div>');
+        const from = grow0[isl.id] || g.s;
+        el.style.transform = 'scale(' + from + ')';
+        grow1[isl.id] = g.s;
+        if (from !== g.s) growing.push([el, g.s]);
+        const pg = map.querySelector('.p' + isl.page); if (pg) pg.appendChild(el);
+      }
+      const b = $('<button class="hotspot ' + (open ? 'open' : 'locked') + '" data-isl="' + isl.id + '" style="left:' + hx + '%;top:' + hy + '%"><span class="hit"></span><span class="label">' + label + '</span></button>');
       b.onclick = () => {
         if (!open) return toast('Откроется на уровне ' + isl.unlock);
         if (isl.mode === 'review') return startReview();
@@ -520,6 +557,10 @@
       const pg = map.querySelector('.p' + isl.page); if (pg) pg.appendChild(b);
     });
     show(map);
+    if (SPR) {
+      try { localStorage.setItem('islands.grow', JSON.stringify(grow1)); } catch (e) { /* private mode */ }
+      if (growing.length) setTimeout(() => growing.forEach(([el, v]) => { el.classList.add('grow'); el.style.transform = 'scale(' + v + ')'; }), 450);
+    }
     app.appendChild(hud());
     const ev = eventNow();
     if (ev) {
