@@ -1909,11 +1909,11 @@
 
   // ---------- knowledge spheres & archetypes ----------
   const SPHERES = [
-    { id: 'geo', w: 1, name: 'География', decks: ['flags', 'capitals', 'geo', 'money', 'bigger'], who: 'Магеллан', e: '🧭' },
+    { id: 'geo', w: 1, name: 'География', decks: ['flags', 'capitals', 'geo', 'money', 'bigger', 'cook'], who: 'Магеллан', e: '🧭' },
     { id: 'nature', w: 2.5, name: 'Природа', decks: ['animals', 'dino', 'ocean'], who: 'Дарвин', e: '🦜' },
     { id: 'space', w: 3, name: 'Космос', decks: ['space'], who: 'Коперник', e: '🔭' },
     { id: 'math', w: 8, name: 'Математика', decks: ['math'], who: 'Пифагор', e: '📐' },
-    { id: 'lit', w: 3, name: 'Литература', decks: ['lit'], who: 'Пушкин', e: '🪶' },
+    { id: 'lit', w: 3, name: 'Литература', decks: ['lit', 'myth'], who: 'Пушкин', e: '🪶' },
     { id: 'hist', w: 3, name: 'История', decks: ['hist'], who: 'Геродот', e: '🏛️' },
     { id: 'art', w: 3, name: 'Искусство', decks: ['art', 'cinema', 'music'], who: 'Леонардо', e: '🎨' },
     { id: 'science', w: 3, name: 'Наука', decks: ['science', 'body', 'inv'], who: 'Ломоносов', e: '⚗️' },
@@ -2002,6 +2002,8 @@
     { id: 'gal1', e: '🖼️', name: 'Ценитель', d: 'Открой уровень «Знаток» в Галерее', ok: () => galBest()[0] >= GAL_NEED },
     { id: 'cinemaAll', e: '🎬', name: 'Киноман', d: 'Пройди весь остров «Кино»', ok: () => islandDone('cinema') },
     { id: 'musicAll', e: '🎼', name: 'Меломан', d: 'Пройди весь остров «Музыка»', ok: () => islandDone('music') },
+    { id: 'cookAll', e: '🍲', name: 'Гурман', d: 'Пройди весь остров «Кухня мира»', ok: () => islandDone('cook') },
+    { id: 'mythAll', e: '🔱', name: 'Знаток мифов', d: 'Пройди весь остров «Мифология»', ok: () => islandDone('myth') },
     { id: 'nyAll', e: '🎄', name: 'Новогоднее чудо', d: 'Пройди все уроки Новогоднего острова', ok: () => islandDone('newyear') },
     { id: 'tourn3', e: '🥉', name: 'Призёр турнира', d: 'Займи место в тройке Турнира недели', ok: () => tournCups().some((c) => c > 0) },
     { id: 'tourn1', e: '🏆', name: 'Чемпион недели', d: 'Выиграй Турнир недели', ok: () => tournCups()[0] > 0 },
