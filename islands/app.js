@@ -405,8 +405,41 @@
     else pick(ids, 1).forEach((id) => out.push(D.q2(id)));
     // lesson goes from easy to hard: tasks sorted by question level (same level keeps the random order)
     const first = out.shift();
-    return byLevel([first].concat(shuffle(out)));
+    return spreadTasks(byLevel(uniqTasks([first].concat(shuffle(out)), out.length + 1, () => one([D.q1, D.q2, D.tf].filter(Boolean))(one(ids)))));
   }
+  // one test never asks the same question twice: tf of a question counts as that question; pairs only once
+  function qBase(t) {
+    if (!t) return '';
+    if (t.kind === 'pairs') return 'pairs';
+    if (t.qk) return t.qk.replace(/tf$/, '');
+    return (t.item || '') + '|' + (t.right || '') + '|' + String(t.q || '').replace(/<[^>]*>/g, '').replace(/^\s+|\s+$/g, '');
+  }
+  // drop repeats; with more() the set is topped up to n with new questions (a few tries), otherwise it gets shorter
+  function uniqTasks(tasks, n, more) {
+    const seen = new Set(), out = [];
+    const add = (t) => { const b = qBase(t); if (!t || seen.has(b)) return false; seen.add(b); out.push(t); return true; };
+    tasks.forEach(add);
+    if (more) for (let g = 0; g < 40 && out.length < n; g++) add(more());
+    return out;
+  }
+  // questions about the same card never stand next to each other. Tasks of one level are reordered; when a level
+  // has nothing but that card left, one task of the next level steps in between (a lesson still goes easy to hard)
+  function spreadTasks(tasks) {
+    const card = (t) => (t && t.item) || qBase(t), lv = (t) => (t && t.lv) || 1, src = tasks.slice(), out = [];
+    while (src.length) {
+      let j = 0; while (j < src.length && lv(src[j]) === lv(src[0])) j++;
+      const prev = out.length ? card(out[out.length - 1]) : null, cnt = {};
+      for (let x = 0; x < j; x++) cnt[card(src[x])] = (cnt[card(src[x])] || 0) + 1;
+      // the card with most tasks left that differs from the previous one (keeps the rest spreadable)
+      let k = -1;
+      for (let x = 0; x < j; x++) if (card(src[x]) !== prev && (k < 0 || cnt[card(src[x])] > cnt[card(src[k])])) k = x;
+      if (k < 0 && prev !== null && out.length && lv(out[out.length - 1]) <= lv(src[0])) for (let x = j; x < src.length; x++) if (card(src[x]) !== prev) { k = x; break; }
+      out.push(src.splice(k < 0 ? 0 : k, 1)[0]);
+    }
+    // nothing else left to put between them: the test gets one question shorter (math examples are all different)
+    return out.filter((t, i) => !i || card(t) !== card(out[i - 1]) || /^math:/.test(card(t)) || out.length < 4);
+  }
+  const cleanTasks = (tasks) => spreadTasks(uniqTasks(tasks.filter(Boolean)));
   function anyTask(key) {
     const [deck, id] = splitKey(key);
     if (keyLv(key)) return taskLv(key, keyLv(key), keyLv(key)) || T[deck].q1(id);
@@ -645,24 +678,29 @@
   }
 
   // ---------- lesson flow ----------
-  function newRun(o) { return Object.assign({ pos: 0, firstTry: 0, total: 0, combo: 0, xp: 0, mistakes: new Set() }, o); }
+  function newRun(o) { if (o.tasks && o.tasks.length) o.tasks = cleanTasks(o.tasks); return Object.assign({ pos: 0, firstTry: 0, total: 0, combo: 0, xp: 0, mistakes: new Set() }, o); }
   function startLesson(isl, idx) {
     const ids = LESSONS[isl.id][idx].items;
     const isReplay = (state.stars[isl.id + ':' + idx] || 0) > 0;
     const run = newRun({ isl, idx, ids, deck: isl.id, tasks: buildTasks(isl.id, ids, LESSONS[isl.id][idx].difficulty >= 3), hard: isReplay, back: () => renderIsland(isl) });
     if (isReplay) {
-      const D = T[isl.id];
-      if (D.hasHard && ids.some(D.hasHard)) {
-        // master lesson of a fact deck: every card asked with its hard (adult) question
-        run.tasks = run.tasks.map((t) => (t.kind === 'choice' && t.item && D.hasHard(t.item.split(':')[1]) && Math.random() < 0.7 ? D.q3(t.item.split(':')[1]) : t));
-        pick(ids.filter(D.hasHard), 2).forEach((id) => run.tasks.push(D.q3(id)));
-      } else if (D.q2) pick(ids, 2).forEach((id) => run.tasks.push(D.q2(id)));
-      run.tasks = byLevel(run.tasks.map(harden));
+      run.tasks = masterTasks(isl.id, ids, run.tasks);
       return renderMasterIntro(run);
     }
     renderLearn(run, 0);
   }
 
+  // master lesson: harder questions; a card's hard question is asked once, nothing repeats
+  function masterTasks(deck, ids, tasks) {
+    const D = T[deck];
+    if (D.hasHard && ids.some(D.hasHard)) {
+      // fact deck: cards asked with their hard (adult) question
+      const hardDone = new Set(), idOf = (t) => t.item && t.item.split(':')[1];
+      tasks = tasks.map((t) => { const id = idOf(t); if (t.kind === 'choice' && id && D.hasHard(id) && !hardDone.has(id) && Math.random() < 0.7) { hardDone.add(id); return D.q3(id); } return t; });
+      shuffle(ids.filter((id) => D.hasHard(id) && !hardDone.has(id))).slice(0, 2).forEach((id) => tasks.push(D.q3(id)));
+    } else if (D.q2) pick(ids, 2).forEach((id) => tasks.push(D.q2(id)));
+    return spreadTasks(byLevel(uniqTasks(tasks).map(harden)));
+  }
   // ---------- progression: master replays, island trials, ranks ----------
   const FACT_DECKS = FACT_FILES;
   // harder choice: 6 options instead of 4 (country decks and math)
@@ -1621,7 +1659,7 @@
   const yearStr = (y) => (y < 0 ? -y + ' до н. э.' : y + '');
   const CHRONO_LV = [
     { name: 'Новичок', e: '🕰️', d: 'события разных эпох', gap: 80, span: 99999 },
-    { name: 'Знаток', e: '📜', d: 'события в пределах трёх веков', gap: 8, span: 300 },
+    { name: 'Знаток', e: '🏺', d: 'события в пределах трёх веков', gap: 8, span: 300 },
     { name: 'Эксперт', e: '🎓', d: 'события в пределах 60 лет', gap: 1, span: 60 },
   ];
   const CHRONO_NEED = 150;
@@ -2102,7 +2140,7 @@
     { id: 'w50', e: '🗂️', name: '50 карточек', d: 'Изучи 50 карточек', ok: () => Object.keys(state.srs).length >= 50 },
     { id: 'w200', e: '🧠', name: '200 карточек', d: 'Изучи 200 карточек', ok: () => Object.keys(state.srs).length >= 200 },
     { id: 'r30', e: '🔁', name: 'Повторение — мать учения', d: 'Повтори 30 карточек', ok: () => state.reviewed >= 30 },
-    { id: 'd1', e: '📅', name: 'Задание дня', d: 'Выполни задание дня', ok: () => Object.keys(state.daily).length >= 1 },
+    { id: 'd1', e: '🎯', name: 'Задание дня', d: 'Выполни задание дня', ok: () => Object.keys(state.daily).length >= 1 },
     { id: 'lad5', e: '🪜', name: 'Пять ступеней', d: 'Поднимись на 5 ступеней Лестницы', ok: () => state.ladderBest >= 5 },
     { id: 'lad10', e: '🗼', name: 'Десять ступеней', d: 'Поднимись на 10 ступеней', ok: () => state.ladderBest >= 10 },
     { id: 'lad15', e: '👑', name: 'Вершина', d: 'Пройди всю Лестницу', ok: () => state.ladderBest >= 15 },
@@ -2137,7 +2175,7 @@
     { id: 'truthAll', e: '🧐', name: 'Ходячая энциклопедия', d: 'Узнай все факты «Правды или выдумки»', ok: () => TRUTH.length > 0 && Object.keys(state.truthSeen || {}).length >= TRUTH.length },
     { id: 'quote120', e: '💬', name: 'Цитатник', d: 'Набери 120 очков в «Кто сказал?»', ok: () => (state.quoteBest || 0) >= 120 },
     { id: 'year1', e: '🎯', name: 'Снайпер истории', d: 'Угадай год события точно', ok: () => (state.yearExact || 0) >= 1 },
-    { id: 'year600', e: '📅', name: 'Живой календарь', d: 'Набери 600 очков в «Угадай год»', ok: () => (state.yearBest || 0) >= 600 },
+    { id: 'year600', e: '⏳', name: 'Живой календарь', d: 'Набери 600 очков в «Угадай год»', ok: () => (state.yearBest || 0) >= 600 },
     { id: 'gal1', e: '🖼️', name: 'Ценитель', d: 'Открой уровень «Знаток» в Галерее', ok: () => galBest()[0] >= GAL_NEED },
     { id: 'cinemaAll', e: '🎬', name: 'Киноман', d: 'Пройди весь остров «Кино»', ok: () => islandDone('cinema') },
     { id: 'musicAll', e: '🎼', name: 'Меломан', d: 'Пройди весь остров «Музыка»', ok: () => islandDone('music') },
@@ -2276,7 +2314,7 @@
   window.ISL = {
     get state() { return state; }, save, addXp, level, checkAchievements, levelUp, toast, $, esc, shuffle, pick, one, show, sky, navbar,
     renderMap, renderLeague, leagueMini, anyTask, harden, choice, validKey, srsHit, questEvent, plural, stopArena, seeded, today, dayKey,
-    taskLv, keysLv, tasksAt, byLevel, cardLvs, keyLv, baseKey, splitKey, statHit, genLv, LV_NAMES, TOURN_LEVELS, TRIAL_LVS, DAILY_LVS, LADDER_LVS, buildTasks, openDecks,
+    taskLv, keysLv, tasksAt, byLevel, cardLvs, keyLv, baseKey, splitKey, statHit, genLv, LV_NAMES, TOURN_LEVELS, TRIAL_LVS, DAILY_LVS, LADDER_LVS, buildTasks, masterTasks, qBase, cleanTasks, openDecks,
     weekStartDate, dkey, maybeInterstitial, whyOf, renderTourn, tournRow, rewarded, flag, nm, TEST, LESSONS, DECKS, ISL, T, FACTS, RIVALS, ACH, MT,
     get ART() { return ART; },
   };

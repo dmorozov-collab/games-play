@@ -45,7 +45,8 @@ const report = await page.evaluate(() => {
   // 2. lessons: levels never go down
   for (let r = 0; r < 5; r++) decks.forEach((d) => I.LESSONS[d].forEach((les, i) => {
     const ts = I.buildTasks(d, les.items, (les.difficulty || 1) >= 3).filter((t) => t && t.lv);
-    ts.forEach((t, j) => { if (j && t.lv < ts[j - 1].lv) note('уроки', d + ' урок ' + (i + 1) + ': уровень ' + ts[j - 1].lv + ' → ' + t.lv); });
+    // a lone harder task may stand between two questions about one card (spreadTasks), otherwise levels only go up
+    ts.forEach((t, j) => { if (j && t.lv < ts[j - 1].lv && !(j >= 2 && ts[j - 2].lv <= t.lv)) note('уроки', d + ' урок ' + (i + 1) + ': уровень ' + ts[j - 1].lv + ' → ' + t.lv); });
   }));
   // 3. island trial: 12 questions, none below medium, easy to hard
   for (let r = 0; r < 10; r++) decks.forEach((d) => {
