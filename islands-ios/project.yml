@@ -29,6 +29,11 @@ targets:
       - path: web
         type: folder
         buildPhase: resources
+    entitlements:
+      path: Sources/KnowledgeIslands.entitlements
+      properties:
+        com.apple.developer.associated-domains:
+          - applinks:dmorozov-collab.github.io
     info:
       path: Sources/Info.plist
       properties:

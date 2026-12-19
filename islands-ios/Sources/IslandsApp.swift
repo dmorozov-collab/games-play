@@ -12,6 +12,10 @@ struct IslandsApp: App {
                 .ignoresSafeArea()
                 .statusBarHidden(true)
                 .onOpenURL { url in Bridge.openLink(url) }
+                // Universal Links: https://dmorozov-collab.github.io/games-play/islands/#d=… (the web side parses the fragment)
+                .onContinueUserActivity(NSUserActivityTypeBrowsingWeb) { act in
+                    if let url = act.webpageURL { Bridge.openLink(url) }
+                }
         }
     }
 }
