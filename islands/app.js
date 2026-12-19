@@ -15,6 +15,12 @@
     map6: REMOTE + '8be9fde9-eb5c-44e5-b942-8bd11efb2ca8.webp',
     cards_dino: REMOTE + '29561927-3910-4126-a0b5-43ca10136ecb.webp',
     cards_sport: REMOTE + '02656c8e-fc24-4875-9397-66ba3c79c36b.webp',
+    gal_a: REMOTE + 'a993f17f-218c-45ec-b6af-0727ab69d94c.webp',
+    gal_b: REMOTE + '9c55981a-ac69-4ec9-874b-087e39423319.webp',
+    map7: REMOTE + 'bd1d5a22-545f-4306-ba81-74d54e4f41fa.webp',
+    cards_body: REMOTE + 'eb63c6f7-dede-4696-882e-bb15bca3c91f.webp',
+    cards_ocean: REMOTE + '7f3b185f-a80f-44db-a1dd-30ec82c99108.webp',
+    cards_inv: REMOTE + 'e3f3a44a-c5c2-495d-a5a6-b5a54da45fd6.webp',
     arch_science: REMOTE + 'f54ca990-d74d-471e-8b5c-7089d46b1819.webp',
     cards_art: REMOTE + '952a2c9b-d970-4243-aaef-b3f108a4a1d0.webp',
     cards_science: REMOTE + 'fc965467-232a-43d6-97d0-b92c7ec73deb.webp',
@@ -38,6 +44,11 @@
   // ---------- islands ----------
   // page 1 = lower map art, page 2 = upper map art. x/y in percent of the 9:16 page.
   const ISLANDS = [
+    { id: 'gallery',  name: 'Галерея',    page: 7, x: 27, y: 22, unlock: 4, mode: 'gallery' },
+    { id: 'ocean',    name: 'Океан',      page: 7, x: 70, y: 40, unlock: 3, kind: 'facts' },
+    { id: 'body',     name: 'Тело человека', page: 7, x: 27, y: 54, unlock: 5, kind: 'facts' },
+    { id: 'truth',    name: 'Правда или выдумка', page: 7, x: 68, y: 64, unlock: 3, mode: 'truth' },
+    { id: 'inv',      name: 'Изобретения', page: 7, x: 40, y: 84, unlock: 6, kind: 'facts' },
     { id: 'dino',     name: 'Динозавры',  page: 6, x: 32, y: 24, unlock: 3, kind: 'facts' },
     { id: 'sport',    name: 'Спорт',      page: 6, x: 69, y: 40, unlock: 4, kind: 'facts' },
     { id: 'riddle',   name: 'Загадки Фили', page: 6, x: 30, y: 57, unlock: 2, mode: 'riddle' },
@@ -61,7 +72,7 @@
     { id: 'review',   name: 'Повторение', page: 1, x: 42, y: 80, unlock: 1, mode: 'review' },
   ];
   const ISL = {}; ISLANDS.forEach((i) => (ISL[i.id] = i));
-  const DECKS = ['flags', 'capitals', 'animals', 'geo', 'space', 'bigger', 'money', 'math', 'lit', 'hist', 'art', 'science', 'dino', 'sport'];
+  const DECKS = ['flags', 'capitals', 'animals', 'geo', 'space', 'bigger', 'money', 'math', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv'];
 
   const XP_CORRECT = 10, XP_COMBO = 5, XP_LESSON = 20, XP_DAILY = 50;
   const SRS_DAYS = [1, 3, 7, 14, 30];
@@ -245,7 +256,7 @@
   };
   // fact decks (space, animals)
   // card pictures: one sprite sheet per fact deck (cells in data order)
-  const SPRITES = { space: { key: 'cards_space', cols: 6, rows: 6 }, animals: { key: 'cards_animals', cols: 7, rows: 7 }, lit: { key: 'cards_lit', cols: 6, rows: 6 }, hist: { key: 'cards_hist', cols: 6, rows: 6 }, art: { key: 'cards_art', cols: 6, rows: 6 }, science: { key: 'cards_science', cols: 6, rows: 6 }, dino: { key: 'cards_dino', cols: 6, rows: 6 }, sport: { key: 'cards_sport', cols: 6, rows: 6 } };
+  const SPRITES = { space: { key: 'cards_space', cols: 6, rows: 6 }, animals: { key: 'cards_animals', cols: 7, rows: 7 }, lit: { key: 'cards_lit', cols: 6, rows: 6 }, hist: { key: 'cards_hist', cols: 6, rows: 6 }, art: { key: 'cards_art', cols: 6, rows: 6 }, science: { key: 'cards_science', cols: 6, rows: 6 }, dino: { key: 'cards_dino', cols: 6, rows: 6 }, sport: { key: 'cards_sport', cols: 6, rows: 6 }, ocean: { key: 'cards_ocean', cols: 6, rows: 6 }, body: { key: 'cards_body', cols: 6, rows: 6 }, inv: { key: 'cards_inv', cols: 6, rows: 6 } };
   const FIDX = {};
   function pic(deck, id, cls, emo) {
     const sp = SPRITES[deck], i = FIDX[deck + ':' + id];
@@ -363,7 +374,8 @@
   function renderMap() {
     const lv = level(state.xp);
     stopArena();
-    const map = $('<div class="map"><div class="map-col"><div class="map-inner p6"></div><div class="map-inner p5"></div><div class="map-inner p4"></div><div class="map-inner p3"></div><div class="map-inner p2"></div><div class="map-inner p1"></div></div></div>');
+    const map = $('<div class="map"><div class="map-col"><div class="map-inner p7"></div><div class="map-inner p6"></div><div class="map-inner p5"></div><div class="map-inner p4"></div><div class="map-inner p3"></div><div class="map-inner p2"></div><div class="map-inner p1"></div></div></div>');
+    map.querySelector('.p7').style.backgroundImage = 'url(' + (ART.map7 || ART.map6) + ')';
     map.querySelector('.p6').style.backgroundImage = 'url(' + (ART.map6 || ART.map5) + ')';
     map.querySelector('.p5').style.backgroundImage = 'url(' + ART.map5 + ')';
     map.querySelector('.p4').style.backgroundImage = 'url(' + ART.map4 + ')';
@@ -375,6 +387,8 @@
       let label = esc(isl.name);
       if (isl.mode === 'review') { const due = dueReview().length; label += due ? ' <small class="badge">' + due + '</small>' : ''; }
       else if (isl.mode === 'ladder') label += state.ladderBest ? ' <small>' + state.ladderBest + '/15</small>' : '';
+      else if (isl.mode === 'gallery') { const b = Math.max(...galBest()); label = '🖼️ ' + label + (b ? ' <small>' + b + '</small>' : ''); }
+      else if (isl.mode === 'truth') { const b = state.truthBest; label = '🎭 ' + label + (b ? ' <small>' + b + '</small>' : ''); }
       else if (isl.mode === 'riddle' || isl.mode === 'chrono') { const b = state[isl.mode + 'Best']; label = (isl.mode === 'riddle' ? '🦉 ' : '⏳ ') + label + (b ? ' <small>' + b + '</small>' : ''); }
       else if (MODES[isl.mode]) { const b = MODES[isl.mode].best(); label = MODES[isl.mode].e + ' ' + label + (b ? ' <small>' + (isl.mode === 'duel' ? (state.duelRank || 0) + '/' + RIVALS.length : b) + '</small>' : ''); }
       else if (!open) label = '🔒 ' + label + ' <small>ур. ' + isl.unlock + '</small>';
@@ -387,6 +401,8 @@
         if (isl.mode === 'ladder') return renderLadderIntro();
         if (MODES[isl.mode]) return renderArenaIntro(isl.mode);
         if (isl.mode === 'riddle' || isl.mode === 'chrono') return renderModeIntro(isl.mode);
+        if (isl.mode === 'gallery') return renderGalleryIntro();
+        if (isl.mode === 'truth') return renderTruthIntro();
         renderIsland(isl);
       };
       map.querySelector('.p' + isl.page).appendChild(b);
@@ -478,7 +494,7 @@
   }
 
   // ---------- progression: master replays, island trials, ranks ----------
-  const FACT_DECKS = ['space', 'animals', 'lit', 'hist', 'art', 'science', 'dino', 'sport'];
+  const FACT_DECKS = ['space', 'animals', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv'];
   // harder choice: 6 options instead of 4 (country decks and math)
   function harden(t) {
     if (t.kind !== 'choice' || t.opts.length !== 4 || !t.item) return t;
@@ -792,6 +808,8 @@
     { id: 'riddle', t: (n) => 'Набери ' + n + ' очков в Загадках Фили', n: [120, 160], lv: 2, e: '🦉' },
     { id: 'chrono', t: (n) => 'Набери ' + n + ' очков в Машине времени', n: [100, 150], lv: 5, e: '⏳' },
     { id: 'ladder', t: (n) => 'Поднимись на ' + n + ' ступеней Лестницы', n: [5, 7], lv: 3, e: '🪜' },
+    { id: 'truth', t: (n) => 'Набери ' + n + ' очков в «Правде или выдумке»', n: [80, 120, 180], lv: 3, e: '🎭' },
+    { id: 'gallery', t: (n) => 'Набери ' + n + ' очков в Галерее', n: [60, 80], lv: 4, e: '🖼️' },
   ];
   const QUEST_XP = 30, CHEST_XP = 100;
   function quests() {
@@ -1256,15 +1274,31 @@
   }
 
   // ---------- riddles («Загадки Фили») & chronology («Машина времени») ----------
-  let RIDDLES = [], EVENTS = [];
+  let RIDDLES = [], EVENTS = [], TRUTH = [];
   const yearStr = (y) => (y < 0 ? -y + ' до н. э.' : y + '');
+  const CHRONO_LV = [
+    { name: 'Новичок', e: '🕰️', d: 'события разных эпох', gap: 80, span: 99999 },
+    { name: 'Знаток', e: '📜', d: 'события в пределах трёх веков', gap: 8, span: 300 },
+    { name: 'Эксперт', e: '🎓', d: 'события в пределах 60 лет', gap: 1, span: 60 },
+  ];
+  const CHRONO_NEED = 150;
+  const chronoLv = () => state.chronoLv || (state.chronoLv = [state.chronoBest || 0, 0, 0]);
   function renderModeIntro(mode) {
     const M = mode === 'riddle'
       ? { e: '🦉', name: 'Загадки Фили', best: state.riddleBest || 0, rules: 'Филя загадывает загадку и даёт <b>подсказки по одной</b>. Угадал с первой — <b>30 очков</b>, со второй — 20, с третьей — 10. В раунде 8 загадок.' }
-      : { e: '⏳', name: 'Машина времени', best: state.chronoBest || 0, rules: 'Расставь 4 события <b>по порядку</b>: нажимай от самого древнего к самому новому. За каждое событие на своём месте — 10 очков, за все четыре — ещё 10. В раунде 6 заданий.' };
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">' + M.e + ' ' + M.name + '</div><div class="pill">рекорд ' + M.best + '</div></div><div class="arena-intro"><div class="card facts" style="font-size:15px">' + M.rules + '</div>' + leagueMini() + '<button class="btn primary">Начать</button></div></div>'));
+      : { e: '⏳', name: 'Машина времени', best: state.chronoBest || 0, rules: 'Расставь 4 события <b>по порядку</b>: нажимай от самого древнего к самому новому. За каждое событие на своём месте — 10 очков, за все четыре — ещё 10. В раунде 6 заданий. В базе ' + EVENTS.length + ' событий.' };
+    let rows = '';
+    if (mode === 'chrono') {
+      const b = chronoLv();
+      rows = '<div class="lessons chrono-lv">' + CHRONO_LV.map((L, i) => {
+        const open = i === 0 || b[i - 1] >= CHRONO_NEED;
+        return '<button class="lesson-row ' + (open ? '' : 'locked') + '" data-l="' + i + '"><span class="num">' + (open ? L.e : '🔒') + '</span><span class="flags"><span class="ltitle">' + L.name + '</span><small>' + (open ? L.d + (b[i] ? ' · рекорд ' + b[i] : '') : 'нужно ' + CHRONO_NEED + ' очков на уровне «' + CHRONO_LV[i - 1].name + '»') + '</small></span></button>';
+      }).join('') + '</div>';
+    }
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">' + M.e + ' ' + M.name + '</div><div class="pill">рекорд ' + M.best + '</div></div><div class="arena-intro"><div class="card facts" style="font-size:15px">' + M.rules + '</div>' + (mode === 'chrono' ? rows : leagueMini() + '<button class="btn primary">Начать</button>') + '</div></div>'));
     scr.querySelector('.iconbtn').onclick = renderMap;
-    scr.querySelector('.btn.primary').onclick = () => (mode === 'riddle' ? startRiddles() : startChrono());
+    if (mode === 'riddle') scr.querySelector('.btn.primary').onclick = startRiddles;
+    scr.querySelectorAll('[data-l]').forEach((el) => (el.onclick = () => { if (el.classList.contains('locked')) return toast('Сначала набери ' + CHRONO_NEED + ' очков на предыдущем уровне'); startChrono(+el.dataset.l); }));
     const lm = scr.querySelector('.league-mini'); if (lm) lm.onclick = renderLeague;
     show(scr);
   }
@@ -1303,17 +1337,21 @@
     show(scr);
   }
 
-  function startChrono() { renderChrono({ pos: 0, score: 0, n: 6 }); }
-  function chronoSet() {
-    for (let g = 0; g < 50; g++) {
-      const set = pick(EVENTS, 4).sort((a, b) => a.y - b.y);
-      if (set.every((e, i) => !i || e.y - set[i - 1].y >= 5)) return set;
+  function startChrono(lv) { renderChrono({ pos: 0, score: 0, n: 6, lv: lv || 0, used: new Set() }); }
+  function chronoSet(run) {
+    const L = CHRONO_LV[run.lv || 0];
+    for (let g = 0; g < 300; g++) {
+      const a = one(EVENTS);
+      const win = EVENTS.filter((e) => e.y >= a.y && e.y <= a.y + L.span && !run.used.has(e.t));
+      if (win.length < 4) continue;
+      const set = pick(win, 4).sort((x, y) => x.y - y.y);
+      if (set.every((e, i) => !i || e.y - set[i - 1].y >= L.gap)) { set.forEach((e) => run.used.add(e.t)); return set; }
     }
     return pick(EVENTS, 4);
   }
   function renderChrono(run) {
     if (run.pos >= run.n) return modeEnd('chrono', run);
-    const set = chronoSet(), order = set.slice().sort((a, b) => a.y - b.y), cards = shuffle(set);
+    const set = chronoSet(run), order = set.slice().sort((a, b) => a.y - b.y), cards = shuffle(set);
     const picked = [];
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.n) + '</div><div class="task"><div class="card q-card"><div class="q-text" style="font-size:20px">Нажимай по порядку:<br>от самого древнего к новому</div></div><div class="chrono"></div><div class="feedback"></div></div></div>'));
     scr.querySelector('.iconbtn').onclick = renderMap;
@@ -1353,17 +1391,179 @@
 
   function modeEnd(mode, run) {
     const key = mode === 'riddle' ? 'riddleBest' : 'chronoBest';
-    const rec = run.score > (state[key] || 0);
+    let rec = run.score > (state[key] || 0), unlocked = '';
+    if (mode === 'chrono') {
+      const b = chronoLv(); rec = run.score > b[run.lv];
+      if (run.lv < 2 && b[run.lv] < CHRONO_NEED && run.score >= CHRONO_NEED) unlocked = 'Открыт уровень «' + CHRONO_LV[run.lv + 1].name + '»! 🎉';
+      b[run.lv] = Math.max(b[run.lv], run.score);
+    }
     state[key] = Math.max(state[key] || 0, run.score); save();
     questEvent(mode, run.score, true);
-    const xp = Math.round(run.score / (mode === 'riddle' ? 2.5 : 2.4));
+    const xp = Math.round(run.score / (mode === 'riddle' ? 2.5 : 2.4)) + (mode === 'chrono' ? run.lv * 10 : 0);
     const lv = addXp(xp);
     const newAch = checkAchievements();
-    const name = mode === 'riddle' ? '🦉 Загадки Фили' : '⏳ Машина времени';
-    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + name + '</div><div class="card statrow"><div><b>' + run.score + '</b>очков</div><div><b>' + state[key] + '</b>рекорд</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + (rec ? 'Новый рекорд! 🎉' : 'Попробуй побить рекорд!') + '</div><button class="btn c2">Ещё раз</button><button class="btn primary">На карту</button></div></div>'));
+    const name = mode === 'riddle' ? '🦉 Загадки Фили' : '⏳ ' + CHRONO_LV[run.lv].name;
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + name + '</div><div class="card statrow"><div><b>' + run.score + '</b>очков</div><div><b>' + state[key] + '</b>рекорд</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + (unlocked || (rec ? 'Новый рекорд! 🎉' : 'Попробуй побить рекорд!')) + '</div><button class="btn c2">Ещё раз</button><button class="btn primary">На карту</button></div></div>'));
     const [again, home] = scr.querySelectorAll('.btn');
-    again.onclick = () => maybeInterstitial(() => (mode === 'riddle' ? startRiddles() : startChrono()));
+    again.onclick = () => maybeInterstitial(() => (mode === 'riddle' ? startRiddles() : startChrono(run.lv)));
     home.onclick = () => maybeInterstitial(renderMap);
+    show(scr);
+    let delay = 400;
+    if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
+    newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
+  }
+
+
+  // ---------- «Правда или выдумка»: survival with 3 lives ----------
+  function renderTruthIntro() {
+    const seen = Object.keys(state.truthSeen || {}).length;
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">🎭 Правда или выдумка</div><div class="pill">рекорд ' + (state.truthBest || 0) + '</div></div><div class="arena-intro"><div class="card facts" style="font-size:15px">Филя рассказывает удивительные факты и популярные мифы. Реши, <b>правда это или выдумка</b>. У тебя <b>3 жизни</b>. Каждый верный ответ даёт 10 очков, а серия поднимает множитель: с 3 подряд ×2, с 6 подряд ×3.<br><small>Изучено: ' + seen + ' из ' + TRUTH.length + '</small></div>' + leagueMini() + '<button class="btn primary">Начать</button></div></div>'));
+    scr.querySelector('.iconbtn').onclick = renderMap;
+    scr.querySelector('.btn.primary').onclick = startTruth;
+    const lm = scr.querySelector('.league-mini'); if (lm) lm.onclick = renderLeague;
+    show(scr);
+  }
+  function startTruth() {
+    const seen = state.truthSeen || {};
+    const fresh = shuffle(TRUTH.filter((f) => !seen[f.t])), old = shuffle(TRUTH.filter((f) => seen[f.t]));
+    renderTruth({ pos: 0, score: 0, streak: 0, lives: 3, right: 0, list: fresh.concat(old) });
+  }
+  function renderTruth(run) {
+    if (run.lives <= 0 || run.pos >= run.list.length) return truthEnd(run);
+    const f = run.list[run.pos];
+    const mult = run.streak >= 6 ? 3 : run.streak >= 3 ? 2 : 1;
+    const hearts = '❤️'.repeat(run.lives) + '🤍'.repeat(3 - run.lives);
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button><div class="ladder-top"><span class="pill lives">' + hearts + '</span><span>' + (mult > 1 ? '🔥 ×' + mult : '№ ' + (run.pos + 1)) + '</span><b>⭐ ' + run.score + '</b></div></div><div class="task"><div class="card q-card tf-card"><div class="sub">' + esc(f.c) + '</div><div class="q-text">' + esc(f.t) + '</div></div><div class="tf-btns"><button class="btn c2"' + (TEST && f.ok ? ' data-ok' : '') + '>✅ Правда</button><button class="btn c0"' + (TEST && !f.ok ? ' data-ok' : '') + '>🎭 Выдумка</button></div><div class="tf-out"></div></div></div>'));
+    scr.querySelector('.iconbtn').onclick = () => { run.lives = 0; truthEnd(run); };
+    let locked = false;
+    const btns = scr.querySelectorAll('.tf-btns .btn');
+    btns.forEach((b, k) => (b.onclick = () => {
+      if (locked) return; locked = true;
+      const said = k === 0, ok = said === f.ok;
+      b.classList.add(ok ? 'good' : 'bad');
+      if (!ok) btns[f.ok ? 0 : 1].classList.add('good');
+      if (ok) { run.right++; run.score += 10 * mult; run.streak++; } else { run.lives--; run.streak = 0; }
+      state.truthSeen = state.truthSeen || {}; state.truthSeen[f.t] = 1; save();
+      const out = scr.querySelector('.tf-out');
+      out.innerHTML = '<div class="card tf-why"><b>' + (ok ? '✓ Верно! ' + (f.ok ? 'Это правда.' : 'Это выдумка.') : '✗ ' + (f.ok ? 'А это правда!' : 'Это выдумка!')) + '</b><p>' + esc(f.w) + '</p><button class="btn primary">' + (run.lives > 0 ? 'Дальше' : 'Итоги') + '</button></div>';
+      scr.querySelector('.tf-btns').style.display = 'none';
+      out.querySelector('.btn').onclick = () => { run.pos++; renderTruth(run); };
+    }));
+    show(scr);
+  }
+  function truthEnd(run) {
+    const rec = run.score > (state.truthBest || 0);
+    state.truthBest = Math.max(state.truthBest || 0, run.score); save();
+    questEvent('truth', run.score, true);
+    const xp = Math.min(150, Math.round(run.score / 3));
+    const lv = addXp(xp);
+    const newAch = checkAchievements();
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">🎭 Правда или выдумка</div><div class="card statrow"><div><b>' + run.right + '</b>верно</div><div><b>' + run.score + '</b>очков</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + (rec ? 'Новый рекорд! 🎉' : 'Рекорд: ' + state.truthBest) + '</div><button class="btn c2">Ещё раз</button><button class="btn primary">На карту</button></div></div>'));
+    const [again, home] = scr.querySelectorAll('.btn');
+    again.onclick = () => maybeInterstitial(startTruth);
+    home.onclick = () => maybeInterstitial(renderMap);
+    show(scr);
+    let delay = 400;
+    if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
+    newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
+  }
+
+  // ---------- «Галерея»: real public-domain paintings ----------
+  let GALLERY = [];
+  const GAL_LV = [
+    { name: 'Знакомые картины', e: '🖼️', tiers: [1], types: { author: 6, title: 4 } },
+    { name: 'Знаток', e: '🎨', tiers: [1, 2, 2, 2], types: { author: 5, title: 2, style: 3 } },
+    { name: 'Эксперт', e: '🏛️', tiers: [2, 3, 3, 3], types: { author: 4, title: 1, style: 3, year: 2 } },
+  ];
+  const GAL_NEED = 70;
+  const galBest = () => state.galBest || (state.galBest = [0, 0, 0]);
+  function galPic(i) {
+    const p = GALLERY[i], sheet = p.idx < 36 ? ART.gal_a : ART.gal_b, k = p.idx % 36;
+    const x = (k % 6) / 5 * 100, y = Math.floor(k / 6) / 5 * 100;
+    return '<div class="gpic" style="background-image:url(' + sheet + ');background-position:' + x + '% ' + y + '%"></div>';
+  }
+  function renderGalleryIntro() {
+    const b = galBest();
+    const lv = GAL_LV.map((L, i) => {
+      const open = i === 0 || b[i - 1] >= GAL_NEED;
+      return '<button class="lesson-row ' + (open ? '' : 'locked') + '" data-l="' + i + '"><span class="num">' + (open ? L.e : '🔒') + '</span><span class="flags"><span class="ltitle">' + L.name + '</span><small>' + (open ? (b[i] ? 'рекорд ' + b[i] : 'ещё не играл') : 'нужно ' + GAL_NEED + ' очков на уровне «' + GAL_LV[i - 1].name + '»') + '</small></span></button>';
+    }).join('');
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">🖼️ Галерея</div><div class="pill">' + GALLERY.length + ' картин</div></div><div class="arena-intro"><div class="card facts" style="font-size:15px">Настоящие шедевры из музеев мира. Угадай <b>автора</b>, <b>название</b>, <b>направление</b> и даже <b>год</b>. В раунде 10 картин, за верный ответ 10 очков, за серию из трёх и больше ещё 5.</div><div class="lessons gal-levels">' + lv + '</div></div></div>'));
+    scr.querySelector('.iconbtn').onclick = renderMap;
+    scr.querySelectorAll('[data-l]').forEach((el) => (el.onclick = () => { const i = +el.dataset.l; if (el.classList.contains('locked')) return toast('Сначала набери ' + GAL_NEED + ' очков на предыдущем уровне'); startGallery(i); }));
+    show(scr);
+  }
+  function galQuestion(i, L) {
+    const p = GALLERY[i];
+    const bag = []; Object.entries(L.types).forEach(([t, w]) => { for (let k = 0; k < w; k++) bag.push(t); });
+    const type = one(bag);
+    const uniq = (arr, right) => shuffle([...new Set(arr.filter((x) => x !== right))]);
+    if (type === 'author') {
+      let pool = GALLERY.filter((x) => x.a !== p.a && (L === GAL_LV[2] ? Math.abs(x.y - p.y) < 150 || x.s === p.s : true)).map((x) => x.a);
+      if (new Set(pool).size < 3) pool = GALLERY.map((x) => x.a);
+      return { q: 'Кто написал эту картину?', right: p.a, opts: [p.a].concat(uniq(pool, p.a).slice(0, 3)) };
+    }
+    if (type === 'title') {
+      const pool = GALLERY.filter((x) => L.tiers.includes(x.tier) && x.id !== p.id).map((x) => x.t);
+      return { q: 'Как называется эта картина?', right: p.t, opts: [p.t].concat(uniq(pool, p.t).slice(0, 3)) };
+    }
+    if (type === 'style') {
+      const pool = GALLERY.map((x) => x.s);
+      return { q: 'К какому направлению относится картина?', right: p.s, opts: [p.s].concat(uniq(pool, p.s).slice(0, 3)) };
+    }
+    const offs = shuffle([-70, -45, -25, 25, 45, 70]).slice(0, 3);
+    return { q: 'В каком году написана картина?', right: String(p.y), opts: [String(p.y)].concat(offs.map((o) => String(p.y + o))) };
+  }
+  function startGallery(lv) {
+    const L = GAL_LV[lv];
+    const used = new Set(), list = [];
+    for (let g = 0; g < 400 && list.length < 10; g++) {
+      const t = one(L.tiers), cand = GALLERY.map((x, i) => i).filter((i) => GALLERY[i].tier === t && !used.has(i));
+      if (!cand.length) continue;
+      const i = one(cand); used.add(i); list.push(i);
+    }
+    renderGallery({ lv, pos: 0, score: 0, streak: 0, right: 0, list });
+  }
+  function renderGallery(run) {
+    if (run.pos >= run.list.length) return galleryEnd(run);
+    const L = GAL_LV[run.lv], i = run.list[run.pos], p = GALLERY[i], Q = galQuestion(i, L);
+    const opts = shuffle(Q.opts);
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.list.length) + '</div><div class="task gal-task"><div class="card q-card">' + galPic(i) + '<div class="q-text">' + esc(Q.q) + '</div></div><div class="answers"></div><div class="gal-fact"></div></div></div>'));
+    scr.querySelector('.iconbtn').onclick = renderGalleryIntro;
+    let locked = false;
+    const ans = scr.querySelector('.answers');
+    const btns = opts.map((o, k) => {
+      const b = $('<button class="btn c' + k + '"' + (TEST && o === Q.right ? ' data-ok' : '') + '>' + esc(o) + '</button>');
+      b.onclick = () => {
+        if (locked) return; locked = true;
+        const ok = o === Q.right;
+        b.classList.add(ok ? 'good' : 'bad');
+        if (!ok) btns[opts.indexOf(Q.right)].classList.add('good');
+        if (ok) { run.streak++; run.right++; run.score += 10 + (run.streak >= 3 ? 5 : 0); } else run.streak = 0;
+        const f = scr.querySelector('.gal-fact');
+        f.innerHTML = '<div class="card"><b>' + (ok ? '✓ ' : '✗ ') + '«' + esc(p.t) + '»</b>, ' + esc(p.a) + ', ' + p.y + ' · ' + esc(p.s.toLowerCase()) + '<p>' + esc(p.f) + '</p><button class="btn primary">Дальше</button></div>';
+        ans.style.display = 'none';
+        f.querySelector('.btn').onclick = () => { run.pos++; renderGallery(run); };
+        scr.querySelector('.ladder-top b').textContent = '⭐ ' + run.score;
+        state.galSeen = state.galSeen || {}; state.galSeen[p.id] = 1; save();
+      };
+      ans.appendChild(b);
+      return b;
+    });
+    show(scr);
+  }
+  function galleryEnd(run) {
+    const b = galBest(), rec = run.score > b[run.lv];
+    b[run.lv] = Math.max(b[run.lv], run.score); save();
+    questEvent('gallery', run.score, true);
+    const xp = Math.round(run.score / 2) + run.lv * 10;
+    const lv = addXp(xp);
+    const newAch = checkAchievements();
+    const unlockedNext = run.lv < 2 && run.score >= GAL_NEED && b[run.lv] - run.score <= 0 && rec;
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">🖼️ ' + GAL_LV[run.lv].name + '</div><div class="card statrow"><div><b>' + run.right + '/10</b>верно</div><div><b>' + run.score + '</b>очков</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + (unlockedNext ? 'Открыт уровень «' + GAL_LV[run.lv + 1].name + '»! 🎉' : rec ? 'Новый рекорд! 🎉' : 'Рекорд: ' + b[run.lv]) + '</div><button class="btn c2">Ещё раз</button><button class="btn primary">К уровням</button></div></div>'));
+    const [again, home] = scr.querySelectorAll('.btn');
+    again.onclick = () => maybeInterstitial(() => startGallery(run.lv));
+    home.onclick = () => maybeInterstitial(renderGalleryIntro);
     show(scr);
     let delay = 400;
     if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
@@ -1398,13 +1598,13 @@
   // ---------- knowledge spheres & archetypes ----------
   const SPHERES = [
     { id: 'geo', w: 1, name: 'География', decks: ['flags', 'capitals', 'geo', 'money', 'bigger'], who: 'Магеллан', e: '🧭' },
-    { id: 'nature', w: 2.5, name: 'Природа', decks: ['animals', 'dino'], who: 'Дарвин', e: '🦜' },
+    { id: 'nature', w: 2.5, name: 'Природа', decks: ['animals', 'dino', 'ocean'], who: 'Дарвин', e: '🦜' },
     { id: 'space', w: 3, name: 'Космос', decks: ['space'], who: 'Коперник', e: '🔭' },
     { id: 'math', w: 8, name: 'Математика', decks: ['math'], who: 'Пифагор', e: '📐' },
     { id: 'lit', w: 3, name: 'Литература', decks: ['lit'], who: 'Пушкин', e: '🪶' },
     { id: 'hist', w: 3, name: 'История', decks: ['hist'], who: 'Геродот', e: '🏛️' },
     { id: 'art', w: 3, name: 'Искусство', decks: ['art'], who: 'Леонардо', e: '🎨' },
-    { id: 'science', w: 3, name: 'Наука', decks: ['science'], who: 'Ломоносов', e: '⚗️' },
+    { id: 'science', w: 3, name: 'Наука', decks: ['science', 'body', 'inv'], who: 'Ломоносов', e: '⚗️' },
   ];
   const ARCH_ART = {}; // archetype id -> image url, filled from ART at boot
   function sphereScore(sp) {
@@ -1479,6 +1679,13 @@
     { id: 'crown5', e: '🏰', name: 'Пять корон', d: 'Получи 5 корон', ok: () => Object.keys(state.crowns || {}).length >= 5 },
     { id: 'master10', e: '⭐', name: 'Мастер', d: 'Получи три звезды в 10 уроках', ok: () => Object.values(state.stars).filter((x) => x >= 3).length >= 10 },
     { id: 'histAll', e: '🏛️', name: 'Летописец', d: 'Пройди весь остров «История»', ok: () => islandDone('hist') },
+    { id: 'oceanAll', e: '🐋', name: 'Океанолог', d: 'Пройди весь остров «Океан»', ok: () => islandDone('ocean') },
+    { id: 'bodyAll', e: '🫀', name: 'Анатом', d: 'Пройди весь остров «Тело человека»', ok: () => islandDone('body') },
+    { id: 'invAll', e: '💡', name: 'Изобретатель', d: 'Пройди весь остров «Изобретения»', ok: () => islandDone('inv') },
+    { id: 'truth200', e: '🎭', name: 'Разоблачитель мифов', d: 'Набери 200 очков в «Правде или выдумке»', ok: () => (state.truthBest || 0) >= 200 },
+    { id: 'truthAll', e: '🧐', name: 'Ходячая энциклопедия', d: 'Узнай все факты «Правды или выдумки»', ok: () => TRUTH.length > 0 && Object.keys(state.truthSeen || {}).length >= TRUTH.length },
+    { id: 'gal1', e: '🖼️', name: 'Ценитель', d: 'Открой уровень «Знаток» в Галерее', ok: () => galBest()[0] >= GAL_NEED },
+    { id: 'gal3', e: '🏛️', name: 'Искусствовед', d: 'Набери 100 очков на уровне «Эксперт» в Галерее', ok: () => galBest()[2] >= 100 },
   ];
   function islandDone(d) { return LESSONS[d] && LESSONS[d].every((_, i) => (state.stars[d + ':' + i] || 0) > 0); }
   function checkAchievements() {
@@ -1541,11 +1748,11 @@
   async function boot() {
     app.innerHTML = '<div class="screen" style="justify-content:center;align-items:center"><div class="title">Острова знаний</div><div class="sub">загрузка…</div></div>';
     const get = (u) => fetch(u).then((r) => r.json());
-    const [c, l, sp, an, li, hi, ar, sc, dn, spo, rd, tl] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get('data/space.json'), get('data/animals.json'), get('data/lit.json').catch(() => null), get('data/hist.json').catch(() => null), get('data/art.json').catch(() => null), get('data/science.json').catch(() => null), get('data/dino.json').catch(() => null), get('data/sport.json').catch(() => null), get('data/riddles.json').catch(() => ({ riddles: [] })), get('data/timeline.json').catch(() => ({ events: [] })), resolveArt()]);
-    RIDDLES = rd.riddles; EVENTS = tl.events;
+    const [c, l, sp, an, li, hi, ar, sc, dn, spo, rd, tl, gl, oc, bo, iv, tr] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get('data/space.json'), get('data/animals.json'), get('data/lit.json').catch(() => null), get('data/hist.json').catch(() => null), get('data/art.json').catch(() => null), get('data/science.json').catch(() => null), get('data/dino.json').catch(() => null), get('data/sport.json').catch(() => null), get('data/riddles.json').catch(() => ({ riddles: [] })), get('data/timeline.json').catch(() => ({ events: [] })), get('data/gallery.json').catch(() => ({ paintings: [] })), get('data/ocean.json').catch(() => null), get('data/body.json').catch(() => null), get('data/inv.json').catch(() => null), get('data/truth.json').catch(() => ({ facts: [] })), resolveArt()]);
+    RIDDLES = rd.riddles; TRUTH = tr.facts; EVENTS = tl.events; GALLERY = gl.paintings.map((x, i) => Object.assign(x, { idx: i }));
     LIST = c.countries; LIST.forEach((x) => (COUNTRIES[x.id] = x));
     l.islands.forEach((i) => (LESSONS[i.id] = i.lessons.map((x) => ({ items: x.countries, difficulty: x.difficulty }))));
-    [['space', sp], ['animals', an], ['lit', li], ['hist', hi], ['art', ar], ['science', sc], ['dino', dn], ['sport', spo]].forEach(([d, data]) => {
+    [['space', sp], ['animals', an], ['lit', li], ['hist', hi], ['art', ar], ['science', sc], ['dino', dn], ['sport', spo], ['ocean', oc], ['body', bo], ['inv', iv]].forEach(([d, data]) => {
       if (!data) return;
       LESSONS[d] = data.lessons.map((les, i) => ({ title: les.title, items: les.items.map((it) => it.id), difficulty: i < 2 ? 1 : i < 4 ? 2 : 3 }));
       let n = 0; data.lessons.forEach((les) => les.items.forEach((it) => { FACTS[d + ':' + it.id] = it; FIDX[d + ':' + it.id] = n++; }));
