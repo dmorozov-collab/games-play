@@ -219,6 +219,9 @@
   function b64d(str) { try { const s = atob(str.replace(/-/g, '+').replace(/_/g, '/')); const bytes = Uint8Array.from(s, (c) => c.charCodeAt(0)); return JSON.parse(new TextDecoder().decode(bytes)); } catch (e) { return null; } }
   function webBase() { return /^https?:/.test(location.protocol) && !/localhost|127\.0\.0\.1/.test(location.host) ? location.origin + location.pathname : WEB_URL; }
   const duelUrl = (p) => webBase() + '#d=' + packDuel(p);
+  // на веб-странице вызова: кнопка «Открыть в приложении» для тех, у кого игра установлена
+  const isIOS = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const appBtn = (p) => (window.ISLANDS_NATIVE || !(isIOS() || I.TEST) ? '' : '<a class="btn c3 cmp-app" href="' + APP_SCHEME + 'duel#d=' + packDuel(p) + '">📲 Открыть в приложении</a><div class="sub cmp-app-note">если «Острова знаний» уже установлены на этом телефоне</div>');
   function parseLink(text) {
     if (!text) return null;
     const m = String(text).match(/[#?&]d=([A-Za-z0-9_-]+)/);
@@ -372,7 +375,7 @@
     }
     if (known && known.mine === 'a') return sendDuel(p);
     if (known && known.b) return duelResult(Object.assign({}, p, { b: known.b }), 'b');
-    const scr = sky($('<div class="screen">' + topbar('<', titleBar('⚔️ Вызов')) + '<div class="arena-intro"><div class="card vs"><div><span class="re">🙂</span><b>' + esc(p.a.n) + '</b><small>' + rScore(p.a.r) + ' очков</small></div><div class="vsx">VS</div><div><img alt="" src="' + owl() + '"><b>Ты</b><small>?</small></div></div><div class="card facts" style="font-size:15px"><b>' + esc(p.a.n) + '</b> вызывает тебя' + (p.t ? ' (' + esc(p.t) + ')' : '') + '. Тебя ждут те же 10 вопросов, на каждый 15 секунд. После каждого ответа увидишь, как ответил(а) соперник.</div><button class="btn primary">Принять вызов</button></div></div>'));
+    const scr = sky($('<div class="screen">' + topbar('<', titleBar('⚔️ Вызов')) + '<div class="arena-intro"><div class="card vs"><div><span class="re">🙂</span><b>' + esc(p.a.n) + '</b><small>' + rScore(p.a.r) + ' очков</small></div><div class="vsx">VS</div><div><img alt="" src="' + owl() + '"><b>Ты</b><small>?</small></div></div><div class="card facts" style="font-size:15px"><b>' + esc(p.a.n) + '</b> вызывает тебя' + (p.t ? ' (' + esc(p.t) + ')' : '') + '. Тебя ждут те же 10 вопросов, на каждый 15 секунд. После каждого ответа увидишь, как ответил(а) соперник.</div>' + appBtn(p) + '<button class="btn primary">Принять вызов</button></div></div>'));
     scr.querySelector('.iconbtn').onclick = hub;
     scr.querySelector('.btn.primary').onclick = () => askName((name) => {
       playSet({ keys: p.k, seed: p.s, them: { name: p.a.n, r: p.a.r }, onQuit: hub }, (r) => {
@@ -394,7 +397,7 @@
       const rec = links().find((x) => x.id === p.id);
       if (rec && !rec.paid) { rec.paid = 1; xp = justPlayed ? (win ? 60 : tie ? 30 : 15) : 0; if (win) S().linkWins = (S().linkWins || 0) + 1; I.save(); }
     }
-    const scr = sky($('<div class="screen">' + topbar('<', titleBar(win ? '🏆 Победа!' : tie ? '🤝 Ничья' : 'Поражение')) + '<div class="arena-intro"><div class="card statrow"><div><b>' + ms + '</b>ты</div><div><b>' + ts + '</b>' + esc(them.n) + '</div>' + (xp ? '<div><b>+' + xp + '</b>опыта</div>' : '') + '</div><div class="card cmp-table"><div class="cmp-row head"><span class="cmp-qt"></span><b>Ты</b><b>' + esc(them.n.slice(0, 8)) + '</b></div>' + rows + '</div>' + (justPlayed ? '<button class="btn primary" data-reply>Отправить ответ ' + esc(them.n) + '</button>' : '') + '<button class="btn c2" data-new>Новый вызов</button><button class="btn" data-home>К соревнованиям</button></div></div>'));
+    const scr = sky($('<div class="screen">' + topbar('<', titleBar(win ? '🏆 Победа!' : tie ? '🤝 Ничья' : 'Поражение')) + '<div class="arena-intro"><div class="card statrow"><div><b>' + ms + '</b>ты</div><div><b>' + ts + '</b>' + esc(them.n) + '</div>' + (xp ? '<div><b>+' + xp + '</b>опыта</div>' : '') + '</div><div class="card cmp-table"><div class="cmp-row head"><span class="cmp-qt"></span><b>Ты</b><b>' + esc(them.n.slice(0, 8)) + '</b></div>' + rows + '</div>' + (justPlayed ? '<button class="btn primary" data-reply>Отправить ответ ' + esc(them.n) + '</button>' : appBtn(p)) + '<button class="btn c2" data-new>Новый вызов</button><button class="btn" data-home>К соревнованиям</button></div></div>'));
     scr.querySelector('.iconbtn').onclick = hub;
     const rp = scr.querySelector('[data-reply]'); if (rp) rp.onclick = () => sendDuel(p);
     scr.querySelector('[data-new]').onclick = renderLinkIntro;

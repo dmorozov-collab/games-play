@@ -93,3 +93,5 @@
 .cmp-live{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin:0 0 8px}
 .cmp-live span{background:var(--paper);border:2px solid var(--edge);border-radius:10px;padding:1px 7px;font-size:12px;font-weight:800}
 .cmp-live span.me{background:#fff0c9;border-color:var(--gold2)}
+.cmp-app{display:block;text-align:center;text-decoration:none;color:var(--ink)}
+.cmp-app-note{font-size:12px;margin-top:-6px}
