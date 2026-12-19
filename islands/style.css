@@ -390,3 +390,10 @@ button{font-family:inherit;color:inherit}
 .isl-bridge.locked{opacity:.6}
 .map.sprites .hotspot{z-index:200}
 .pic.real{background-color:#3a2f28}
+button.quest{width:100%;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+button.quest:active{transform:scale(.98)}
+.quest .qb b{display:block}
+.quest .qbar{display:block}
+.quest .qgo{font-style:normal;font-size:22px;font-weight:800;color:var(--ink2);margin-left:-4px}
+.hotspot.hint .label{animation:hintPulse .7s ease-in-out 4}
+@keyframes hintPulse{50%{transform:scale(1.15);box-shadow:0 0 0 6px rgba(255,200,60,.55)}}

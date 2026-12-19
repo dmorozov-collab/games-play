@@ -1150,13 +1150,42 @@
     const Q = quests();
     const rows = Q.list.map((q) => {
       const def = QUESTS.find((x) => x.id === q.id);
-      return '<div class="quest ' + (q.done ? 'done' : '') + '"><span class="qe">' + def.e + '</span><div class="qb"><b>' + esc(def.t(q.goal)) + '</b><div class="qbar"><i style="width:' + Math.round(100 * q.prog / q.goal) + '%"></i></div></div><small>' + (q.done ? '✓' : q.prog + '/' + q.goal) + '</small></div>';
+      return '<button class="quest ' + (q.done ? 'done' : '') + '" data-quest="' + q.id + '"><span class="qe">' + def.e + '</span><span class="qb"><b>' + esc(def.t(q.goal)) + '</b><span class="qbar"><i style="width:' + Math.round(100 * q.prog / q.goal) + '%"></i></span></span><small>' + (q.done ? '✓' : q.prog + '/' + q.goal) + '</small>' + (q.done ? '' : '<i class="qgo">›</i>') + '</button>';
     }).join('');
     const all = Q.list.every((q) => q.done);
     const chest = Q.chest ? '<div class="chest open">🎁 Сундук открыт. Новые квесты завтра!</div>' : '<button class="chest ' + (all ? 'ready' : '') + '" data-chest>' + (all ? '🎁 Открыть сундук: +' + CHEST_XP + ' опыта' : '🔒 Сундук откроется, когда выполнишь все три') + '</button>';
     return '<div class="card quests"><div class="sub" style="text-align:left">Квесты дня · +' + QUEST_XP + ' опыта за каждый</div>' + rows + chest + '</div>';
   }
+  // a tap on a quest opens the island or mode where it is done
+  function questGo(id) {
+    const isl = { blitz: 'blitz', duel: 'duel', surv: 'surv', riddle: 'riddle', chrono: 'chrono', ladder: 'ladder', truth: 'truth', gallery: 'gallery', quote: 'quote', year: 'chrono' }[id];
+    if (isl && ISL[isl] && level(state.xp).l < ISL[isl].unlock) return toast('Откроется на уровне ' + ISL[isl].unlock);
+    if (id === 'review') return startReview();
+    if (id === 'daily') { if (state.daily[today()] !== undefined) return toast('Задание дня уже выполнено'); return startDaily(); }
+    if (id === 'ladder') return renderLadderIntro();
+    if (MODES[id]) return renderArenaIntro(id);
+    if (id === 'riddle' || id === 'chrono' || id === 'quote') return renderModeIntro(id);
+    if (id === 'year') return startYear();
+    if (id === 'truth') return renderTruthIntro();
+    if (id === 'gallery') return renderGalleryIntro();
+    // lessons, xp, a perfect lesson: the next lesson on the map
+    renderMap(); goNextIsland();
+  }
+  function goNextIsland() {
+    const lv = level(state.xp).l;
+    const isl = ISLANDS.slice().reverse().find((i) => !i.mode && LESSONS[i.id] && lv >= i.unlock && !islandDone(i.id)) || ISLANDS.slice().reverse().find((i) => !i.mode && LESSONS[i.id] && lv >= i.unlock);
+    if (!isl) return;
+    setTimeout(() => {
+      const map = app.querySelector('.map'), h = map && map.querySelector('[data-isl="' + isl.id + '"]');
+      if (!h) return;
+      const r = h.getBoundingClientRect(), m = map.getBoundingClientRect();
+      map.scrollTop += r.top - m.top - m.height * 0.45;
+      h.classList.add('hint'); setTimeout(() => h.classList.remove('hint'), 3000);
+    }, 120);
+  }
+  function bindQuests(scr) { scr.querySelectorAll('[data-quest]').forEach((b) => (b.onclick = () => questGo(b.dataset.quest))); }
   function bindChest(scr, rerender) {
+    bindQuests(scr);
     const b = scr.querySelector('[data-chest]');
     if (!b) return;
     b.onclick = () => {
@@ -1174,11 +1203,12 @@
   }
 
   const DAILY_LVS = [1, 1, 2, 2, 2, 2, 3, 3, 3, 4];
+  function startDaily() { const run = newRun({ isl: null, tasks: byLevel(tasksAt(DAILY_LVS, openDecks())), daily: true, back: renderMap }); renderTask(run); }
   function renderDailyIntro() {
     const done = state.daily[today()];
     const scr = sky($('<div class="screen with-nav"><div class="title">Задание дня</div><div class="daily-col"><div class="card daily-card"><div class="big-emoji sm">🎯</div><div class="facts" style="text-align:center">' + (done !== undefined ? 'Сегодня уже выполнено, точность ' + done + '%.<br>Новое задание будет завтра.' : '10 вопросов со всех открытых островов.<br>Награда: <b>+' + XP_DAILY + ' опыта</b> сверху.') + '</div>' + (done === undefined ? '<button class="btn primary" data-start>Начать</button>' : '') + '<div class="sub">Серия дней: 🔥 ' + streak() + '</div></div>' + questsCard() + '</div></div>'));
     const b = scr.querySelector('[data-start]');
-    if (b) b.onclick = () => { const run = newRun({ isl: null, tasks: byLevel(tasksAt(DAILY_LVS, openDecks())), daily: true, back: renderMap }); renderTask(run); };
+    if (b) b.onclick = startDaily;
     bindChest(scr, renderDailyIntro);
     show(scr);
     app.appendChild(navbar('daily'));
@@ -1755,7 +1785,9 @@
   const CHRONO_NEED = 150;
   const chronoLv = () => state.chronoLv || (state.chronoLv = [state.chronoBest || 0, 0, 0]);
   function renderModeIntro(mode) {
-    const M = mode === 'riddle'
+    const M = mode === 'quote'
+      ? { e: '💬', name: 'Кто сказал?', best: state.quoteBest || 0, rules: 'Знаменитая фраза и четыре имени: угадай, <b>кто это сказал или написал</b>. За верный ответ — <b>10 очков</b>, с третьего верного подряд — ещё 5 за каждый. В раунде 10 фраз, после ответа — короткая история цитаты.' }
+      : mode === 'riddle'
       ? { e: '🦉', name: 'Загадки Фили', best: state.riddleBest || 0, rules: 'Филя загадывает загадку и даёт <b>подсказки по одной</b>. Угадал с первой — <b>30 очков</b>, со второй — 20, с третьей — 10. В раунде 8 загадок.' }
       : { e: '⏳', name: 'Машина времени', best: state.chronoBest || 0, rules: 'Расставь 4 события <b>по порядку</b>: нажимай от самого древнего к самому новому. За каждое событие на своём месте — 10 очков, за все четыре — ещё 10. В раунде 6 заданий. В базе ' + EVENTS.length + ' событий.' };
     let rows = '';
@@ -1766,9 +1798,10 @@
         return '<button class="lesson-row ' + (open ? '' : 'locked') + '" data-l="' + i + '"><span class="num">' + (open ? L.e : '🔒') + '</span><span class="flags"><span class="ltitle">' + L.name + '</span><small>' + (open ? L.d + (b[i] ? ' · рекорд ' + b[i] : '') : 'нужно ' + CHRONO_NEED + ' очков на уровне «' + CHRONO_LV[i - 1].name + '»') + '</small></span></button>';
       }).join('') + '<button class="lesson-row" data-y="1"><span class="num">🎯</span><span class="flags"><span class="ltitle">Угадай год</span><small>двигай ползунок: чем ближе, тем больше очков' + (state.yearBest ? ' · рекорд ' + state.yearBest : '') + '</small></span></button></div>';
     }
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">' + M.e + ' ' + M.name + '</div><div class="pill">рекорд ' + M.best + '</div></div><div class="arena-intro"><div class="card facts" style="font-size:15px">' + M.rules + '</div>' + (mode === 'chrono' ? rows : leagueMini() + '<button class="btn primary">Начать</button>' + (QUOTES.length ? '<div class="lessons"><button class="lesson-row" data-q="1"><span class="num">💬</span><span class="flags"><span class="ltitle">Кто сказал?</span><small>угадай автора знаменитой фразы' + (state.quoteBest ? ' · рекорд ' + state.quoteBest : '') + '</small></span></button></div>' : '')) + '</div></div>'));
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">' + M.e + ' ' + M.name + '</div><div class="pill">рекорд ' + M.best + '</div></div><div class="arena-intro"><div class="card facts" style="font-size:15px">' + M.rules + '</div>' + (mode === 'chrono' ? rows : leagueMini() + '<button class="btn primary">Начать</button>' + (mode === 'riddle' && QUOTES.length ? '<div class="lessons"><button class="lesson-row" data-q="1"><span class="num">💬</span><span class="flags"><span class="ltitle">Кто сказал?</span><small>угадай автора знаменитой фразы' + (state.quoteBest ? ' · рекорд ' + state.quoteBest : '') + '</small></span></button></div>' : '')) + '</div></div>'));
     scr.querySelector('.iconbtn').onclick = renderMap;
     if (mode === 'riddle') scr.querySelector('.btn.primary').onclick = startRiddles;
+    if (mode === 'quote') scr.querySelector('.btn.primary').onclick = startQuotes;
     scr.querySelectorAll('[data-l]').forEach((el) => (el.onclick = () => { if (el.classList.contains('locked')) return toast('Сначала набери ' + CHRONO_NEED + ' очков на предыдущем уровне'); startChrono(+el.dataset.l); }));
     const yb = scr.querySelector('[data-y]'); if (yb) yb.onclick = startYear;
     const qb = scr.querySelector('[data-q]'); if (qb) qb.onclick = startQuotes;
@@ -1952,7 +1985,7 @@
     const opts = shuffle([q.a].concat(pick(pool, 3)));
     qref({ item: 'quotes:' + q.a, kind: 'quote', ans: q.a, opts, why: q.s });
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.list.length) + '</div><div class="task"><div class="card q-card tf-card"><div class="sub">Кто сказал или написал?</div><div class="q-text">«' + esc(q.q.replace(/[.]$/, '')) + '»</div></div><div class="answers"></div><div class="tf-out"></div></div></div>'));
-    scr.querySelector('.iconbtn').onclick = () => renderModeIntro('riddle');
+    scr.querySelector('.iconbtn').onclick = () => renderModeIntro('quote');
     let locked = false;
     const ans = scr.querySelector('.answers');
     const btns = opts.map((o, k) => {
@@ -1984,7 +2017,7 @@
     const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">💬 Кто сказал?</div><div class="card statrow"><div><b>' + run.right + '/10</b>верно</div><div><b>' + run.score + '</b>очков</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + (rec ? 'Новый рекорд! 🎉' : 'Рекорд: ' + state.quoteBest) + '</div><button class="btn c2">Ещё раз</button><button class="btn primary">Назад</button></div></div>'));
     const [again, home] = scr.querySelectorAll('.btn');
     again.onclick = () => maybeInterstitial(startQuotes);
-    home.onclick = () => maybeInterstitial(() => renderModeIntro('riddle'));
+    home.onclick = () => maybeInterstitial(() => renderModeIntro('quote'));
     show(scr);
     let delay = 400;
     if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
