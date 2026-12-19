@@ -180,6 +180,8 @@
     return Object.assign({ kind: 'choice', item, q, opts: texts.map((t) => ({ text: t })), ok: texts.indexOf(rightText), right: rightText }, extra || {});
   }
   function qcard(inner) { return inner; }
+  // context of the question on screen, for the «i» error report button (report.js)
+  const qref = (o) => { window.ISL_Q = o; };
 
   const T = {
     flags: {
@@ -636,6 +638,7 @@
 
   function renderLearn(run, i) {
     const id = run.ids[i];
+    qref({ item: run.deck + ':' + id, kind: 'learn' });
     const dots = run.ids.map((_, k) => '<i class="' + (k === i ? 'on' : '') + '"></i>').join('');
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button><div class="sub" style="flex:1">Узнай · ' + (i + 1) + ' из ' + run.ids.length + '</div></div><div class="learn">' + learnCard(run.deck, id) + '<div class="dots">' + dots + '</div></div><button class="btn primary">' + (i + 1 < run.ids.length ? 'Дальше' : 'Проверим себя!') + '</button></div>'));
     scr.querySelector('.iconbtn').onclick = run.back;
@@ -660,6 +663,7 @@
     if (run.arena) { if (run.done) return; arenaPrepare(run); arenaQStart(run); }
     if (run.pos >= run.tasks.length) return run.ladder ? ladderWin(run) : run.trial ? trialEnd(run, true) : run.tourn ? tournEnd(run) : finish(run);
     const t = run.tasks[run.pos];
+    qref({ item: t.item || '', kind: t.kind, ans: t.right, opts: t.kind === 'choice' ? t.opts.map((o) => o.text) : null, why: whyOf(t) });
     ({ choice: tChoice, grid: tGrid, tf: tTrueFalse, pairs: tPairs })[t.kind](run, t);
     if (run.trial) trialTimer(run, t);
     if (run.tourn) tournTimer(run, t);
@@ -1525,6 +1529,7 @@
     let shown = 1, locked = false;
     const others = pick(RIDDLES.filter((x) => x.cat === r.cat && x.a !== r.a), 3).map((x) => x.a);
     const opts = shuffle([r.a].concat(others));
+    qref({ item: 'riddle:' + r.a, kind: 'riddle', ans: r.a, opts, why: r.clues.join(' / ') });
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.list.length) + '</div><div class="task"><div class="card q-card riddle"><div class="sub">Загадка · ' + esc(r.cat.toLowerCase()) + '</div><div class="clues"></div><button class="btn c3 more">Ещё подсказка (−10)</button></div><div class="answers"></div><div class="feedback"></div></div></div>'));
     scr.querySelector('.iconbtn').onclick = renderMap;
     const clues = scr.querySelector('.clues'), more = scr.querySelector('.more');
@@ -1567,6 +1572,7 @@
     if (run.pos >= run.n) return modeEnd('chrono', run);
     const set = chronoSet(run), order = set.slice().sort((a, b) => a.y - b.y), cards = shuffle(set);
     const picked = [];
+    qref({ item: 'chrono', kind: 'chrono', ans: order.map((e) => e.t + ' — ' + yearStr(e.y)).join('; ') });
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.n) + '</div><div class="task"><div class="card q-card"><div class="q-text" style="font-size:20px">Нажимай по порядку:<br>от самого древнего к новому</div></div><div class="chrono"></div><div class="feedback"></div></div></div>'));
     scr.querySelector('.iconbtn').onclick = renderMap;
     const box = scr.querySelector('.chrono');
@@ -1636,6 +1642,7 @@
     if (run.pos >= run.n) return yearEnd(run);
     const ev = run.list[run.pos], E = YEAR_ERA(ev.y);
     let v = Math.round((E.lo + E.hi) / 2);
+    qref({ item: 'timeline:' + ev.t, kind: 'year', ans: yearStr(ev.y) });
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.n) + '</div><div class="task"><div class="card q-card"><div class="sub">В каком году?</div><div class="q-text" style="font-size:20px">' + ev.e + ' ' + esc(ev.t) + '</div></div><div class="card yg"><div class="yg-val"></div><input type="range" min="' + E.lo + '" max="' + E.hi + '" step="1" value="' + v + '"' + (TEST ? ' data-y="' + ev.y + '"' : '') + '><div class="yg-ends"><span>' + yearStr(E.lo) + '</span><span>' + yearStr(E.hi) + '</span></div><div class="yg-steps"><button class="btn c3" data-d="-10">−10</button><button class="btn c3" data-d="-1">−1</button><button class="btn c3" data-d="1">+1</button><button class="btn c3" data-d="10">+10</button></div></div><button class="btn primary yg-go">Ответить</button><div class="feedback"></div></div></div>'));
     scr.querySelector('.iconbtn').onclick = () => renderModeIntro('chrono');
     const rng = scr.querySelector('input'), val = scr.querySelector('.yg-val');
@@ -1686,6 +1693,7 @@
     let pool = [...new Set(QUOTES.filter((x) => fam(x.g) === fam(q.g) && x.a !== q.a).map((x) => x.a))];
     if (pool.length < 3) pool = [...new Set(QUOTES.filter((x) => x.a !== q.a).map((x) => x.a))];
     const opts = shuffle([q.a].concat(pick(pool, 3)));
+    qref({ item: 'quotes:' + q.a, kind: 'quote', ans: q.a, opts, why: q.s });
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.list.length) + '</div><div class="task"><div class="card q-card tf-card"><div class="sub">Кто сказал или написал?</div><div class="q-text">«' + esc(q.q.replace(/[.]$/, '')) + '»</div></div><div class="answers"></div><div class="tf-out"></div></div></div>'));
     scr.querySelector('.iconbtn').onclick = () => renderModeIntro('riddle');
     let locked = false;
@@ -1744,6 +1752,7 @@
     if (run.lives <= 0 || run.pos >= run.list.length) return truthEnd(run);
     const f = run.list[run.pos];
     const mult = run.streak >= 6 ? 3 : run.streak >= 3 ? 2 : 1;
+    qref({ item: 'truth:' + f.t.slice(0, 60), kind: 'truth', ans: f.ok ? 'правда' : 'выдумка', why: f.w });
     const hearts = '❤️'.repeat(run.lives) + '🤍'.repeat(3 - run.lives);
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button><div class="ladder-top"><span class="pill lives">' + hearts + '</span><span>' + (mult > 1 ? '🔥 ×' + mult : '№ ' + (run.pos + 1)) + '</span><b>⭐ ' + run.score + '</b></div></div><div class="task"><div class="card q-card tf-card"><div class="sub">' + esc(f.c) + '</div><div class="q-text">' + esc(f.t) + '</div></div><div class="tf-btns"><button class="btn c2"' + (TEST && f.ok ? ' data-ok' : '') + '>✅ Правда</button><button class="btn c0"' + (TEST && !f.ok ? ' data-ok' : '') + '>🎭 Выдумка</button></div><div class="tf-out"></div></div></div>'));
     scr.querySelector('.iconbtn').onclick = () => { run.lives = 0; truthEnd(run); };
@@ -1840,6 +1849,7 @@
     if (run.pos >= run.list.length) return galleryEnd(run);
     const L = GAL_LV[run.lv], i = run.list[run.pos], p = GALLERY[i], Q = galQuestion(i, L);
     const opts = shuffle(Q.opts);
+    qref({ item: 'gallery:' + (p.id || p.t), kind: 'gallery', ans: Q.right, opts: Q.opts, why: p.f });
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.list.length) + '</div><div class="task gal-task"><div class="card q-card">' + galPic(i) + '<div class="q-text">' + esc(Q.q) + '</div></div><div class="answers"></div><div class="gal-fact"></div></div></div>'));
     scr.querySelector('.iconbtn').onclick = renderGalleryIntro;
     let locked = false;
@@ -2136,7 +2146,7 @@
   window.ISL = {
     get state() { return state; }, save, addXp, level, checkAchievements, levelUp, toast, $, esc, shuffle, pick, one, show, sky, navbar,
     renderMap, renderLeague, leagueMini, anyTask, harden, choice, validKey, srsHit, questEvent, plural, stopArena, seeded, today, dayKey,
-    weekStartDate, dkey, maybeInterstitial, renderTourn, tournRow, rewarded, flag, nm, TEST, LESSONS, DECKS, ISL, T, FACTS, RIVALS, ACH, MT,
+    weekStartDate, dkey, maybeInterstitial, whyOf, renderTourn, tournRow, rewarded, flag, nm, TEST, LESSONS, DECKS, ISL, T, FACTS, RIVALS, ACH, MT,
     get ART() { return ART; },
   };
   boot();

@@ -78,6 +78,7 @@
   function ask(o, cb) {
     stopAll();
     const t = o.t;
+    window.ISL_Q = { item: t.item || '', kind: t.kind, ans: t.right, opts: t.kind === 'choice' ? t.opts.map((x) => x.text) : null, why: I.whyOf ? I.whyOf(t) : '' };
     const scr = sky($('<div class="screen cmp-q">' + topbar('x', o.top) + (o.time ? '<div class="tclock"><i style="animation-duration:' + o.time + 's"></i></div>' : '') + (o.under || '') + '<div class="task"><div class="card q-card">' + t.q + '</div>' + (o.pre || '') + '<div class="' + (t.kind === 'grid' ? 'flaggrid' + (t.opts.length === 2 ? ' two' : '') : 'answers') + '"></div><div class="feedback"></div></div></div>'));
     const box = scr.querySelector('.answers,.flaggrid');
     const t0 = Date.now();
