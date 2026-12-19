@@ -340,3 +340,38 @@ button{font-family:inherit;color:inherit}
 .yg-ends{display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:var(--ink2)}
 .yg-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
 .yg-steps .btn{padding:8px 0;font-size:15px}
+
+/* «почему так»: explanation sheet after an answer */
+.feedback.sheet{position:absolute;left:10px;right:10px;bottom:calc(env(safe-area-inset-bottom) + 10px);z-index:30;max-height:62%;overflow:auto;box-shadow:0 -4px 18px rgba(60,40,30,.25);border:2px solid rgba(0,0,0,.06);animation:sheetUp .22s ease-out}
+.feedback.sheet .fb-head{font-size:17px}
+.feedback.sheet .why{margin:8px 0 10px;font-weight:600;font-size:15px;line-height:1.4;color:#4a3a30}
+.feedback.sheet small{display:block;margin:-2px 0 10px}
+.feedback.sheet .btn{width:100%;margin-top:2px}
+@keyframes sheetUp{from{transform:translateY(30px);opacity:0}}
+
+/* map page 8 (Кино, Музыка, …) above page 7 */
+.map-inner.p8{margin-bottom:-10dvh;z-index:0}
+.map-inner.p8 + .p7{z-index:0;-webkit-mask-image:linear-gradient(transparent,#000 10%);mask-image:linear-gradient(transparent,#000 10%)}
+
+/* seasonal event */
+.ev-banner{position:absolute;left:12px;right:12px;top:calc(env(safe-area-inset-top) + 62px);z-index:6;display:flex;align-items:center;gap:10px;background:linear-gradient(90deg,#fff7e6,#ffe9e2);border:2px solid #e9c3a8;border-radius:16px;padding:7px 12px;box-shadow:0 3px 0 #e2b89a;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.ev-banner .ev-e{font-size:26px}
+.ev-banner b{display:block;font-size:15px}
+.ev-banner small{color:var(--ink2);font-weight:700;font-size:12px}
+.ev-banner i{margin-left:auto;font-style:normal;font-size:22px;font-weight:900;color:#b5741d}
+.ev-banner.pulse .ev-e{animation:hop 1.4s ease-in-out infinite}
+.ev-head{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.ev-head > img:first-child{width:100%;max-height:34vh;object-fit:cover;border-radius:14px}
+.ev-head .sub{font-size:14px}
+.ev-reward{width:64px;height:64px;border-radius:50%;clip-path:circle(49%);opacity:.5;filter:grayscale(1)}
+.ev-reward.on{opacity:1;filter:none}
+.ev-reward.big{width:140px;height:140px;margin:6px auto;display:block}
+
+/* weekly tournament */
+.tourn-mini{display:flex;align-items:center;gap:10px;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;background:linear-gradient(90deg,#fff3d6,var(--paper))}
+.tourn-mini .tm-e{font-size:28px}
+.tourn-mini b{display:block;font-size:15px}
+.tourn-mini small{color:var(--ink2);font-weight:700;font-size:12px}
+.tourn-mini i{margin-left:auto;font-style:normal;font-size:22px;font-weight:900;color:#b5741d}
+.season .tiers{justify-content:flex-start;gap:14px;font-size:16px;font-weight:800;margin:6px 0}
+.season .tiers span.on{transform:none}

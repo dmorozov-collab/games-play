@@ -37,6 +37,9 @@
     arch_math: REMOTE + '7557491a-422e-44ea-8007-cb74b6f72a8a.webp',
     arch_lit: REMOTE + '95bfb985-6657-4bb0-b0e2-be2475ab7717.webp',
     arch_hist: REMOTE + '74bec58a-38cf-48f0-85c5-332f291d2643.webp',
+    map8: REMOTE + '8e799b72-214b-47cb-9c1b-c462e75f9b32.webp',
+    ev_newyear: REMOTE + 'b8b26cef-a2df-4a93-af5c-30bc005fa7ee.webp',
+    arch_frost: REMOTE + '640ef44e-5284-4f82-aab8-d5951472191c.webp',
   };
   const ART = {};
   const LOCAL_ART = !!window.ISLANDS_NATIVE; // iOS shell bundles art/*.webp next to index.html
@@ -44,6 +47,10 @@
   // ---------- islands ----------
   // page 1 = lower map art, page 2 = upper map art. x/y in percent of the 9:16 page.
   const ISLANDS = [
+    { id: 'cinema',   name: 'Кино',       page: 8, x: 33, y: 29, unlock: 3, kind: 'facts' },
+    { id: 'music',    name: 'Музыка',     page: 8, x: 67, y: 52, unlock: 3, kind: 'facts' },
+    { id: 'cook',     name: 'Кухня мира', page: 8, x: 30, y: 72, unlock: 4, kind: 'facts' },
+    { id: 'myth',     name: 'Мифология',  page: 8, x: 66, y: 93, unlock: 5, kind: 'facts' },
     { id: 'gallery',  name: 'Галерея',    page: 7, x: 27, y: 22, unlock: 4, mode: 'gallery' },
     { id: 'ocean',    name: 'Океан',      page: 7, x: 70, y: 40, unlock: 3, kind: 'facts' },
     { id: 'body',     name: 'Тело человека', page: 7, x: 33, y: 54, unlock: 5, kind: 'facts' },
@@ -72,7 +79,9 @@
     { id: 'review',   name: 'Повторение', page: 1, x: 42, y: 80, unlock: 1, mode: 'review' },
   ];
   const ISL = {}; ISLANDS.forEach((i) => (ISL[i.id] = i));
-  const DECKS = ['flags', 'capitals', 'animals', 'geo', 'space', 'bigger', 'money', 'math', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv'];
+  const DECKS = ['flags', 'capitals', 'animals', 'geo', 'space', 'bigger', 'money', 'math', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth'];
+  // fact decks loaded from data/<deck>.json (cook and myth: when their files appear)
+  const FACT_FILES = ['space', 'animals', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth', 'newyear'];
 
   const XP_CORRECT = 10, XP_COMBO = 5, XP_LESSON = 20, XP_DAILY = 50;
   const SRS_DAYS = [1, 3, 7, 14, 30];
@@ -264,19 +273,38 @@
     const x = (i % sp.cols) / (sp.cols - 1) * 100, y = Math.floor(i / sp.cols) / (sp.rows - 1) * 100;
     return '<span class="pic ' + cls + '" style="background-image:url(' + ART[sp.key] + ');background-size:' + sp.cols * 100 + '% ' + sp.rows * 100 + '%;background-position:' + x + '% ' + y + '%"></span>';
   }
+  // «почему так»: explanation of a question. Own x in the deck, then data/why.json (by question text), then the card's fact.
+  let WHY = {};
+  function qWhy(deck, id, q) { return q.x || WHY[deck + '|' + q.q] || FACTS[deck + ':' + id].fact; }
+  const stripTags = (s) => String(s).replace(/<[^>]+>/g, '');
+  function whyOf(t) {
+    if (t.why) return t.why;
+    if (!t.item) return '';
+    const [d, id] = t.item.split(':');
+    if (d === 'math') return MT[id] ? MT[id].learn.join(' ') : '';
+    if (FACTS[t.item]) return FACTS[t.item].fact;
+    try { return T[d].learn(id).lines.map(stripTags).join(' '); } catch (e) { return ''; }
+  }
+  // feedback sheet with the explanation and a «Дальше» button (the player reads at their own pace)
+  function whySheet(fb, cls, head, t, btn, next, note) {
+    const w = whyOf(t);
+    fb.className = 'feedback show sheet ' + cls;
+    fb.innerHTML = '<div class="fb-head">' + head + '</div>' + (w ? '<p class="why">💡 ' + esc(w) + '</p>' : '') + (note ? '<small>' + esc(note) + '</small>' : '') + '<button class="btn primary">' + btn + '</button>';
+    fb.querySelector('.btn').onclick = next;
+  }
   function factDeck(deck) {
     const F = (id) => FACTS[deck + ':' + id];
     const P = (id, cls, emo) => pic(deck, id, cls, emo);
     return {
       learn: (id) => ({ img: P(id, 'lg', '<div class="big-emoji">' + F(id).e + '</div>'), title: F(id).name, lines: [esc(F(id).fact)] }),
       icon: (id) => P(id, 'xs', '<span class="emo">' + F(id).e + '</span>'),
-      q1: (id) => { const q = F(id).qs[0]; return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w)); },
-      q2: (id) => { const q = F(id).qs[1] || F(id).qs[0]; return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w)); },
-      q3: (id) => { const q = F(id).qh || F(id).qs[1] || F(id).qs[0]; return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w)); },
+      q1: (id) => { const q = F(id).qs[0]; return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w), { why: qWhy(deck, id, q) }); },
+      q2: (id) => { const q = F(id).qs[1] || F(id).qs[0]; return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w), { why: qWhy(deck, id, q) }); },
+      q3: (id) => { const q = F(id).qh || F(id).qs[1] || F(id).qs[0]; const w = qWhy(deck, id, q); return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w), { why: w, deep: w !== F(id).fact }); },
       hasHard: (id) => !!F(id).qh,
       tf: (id) => {
         const q = one(F(id).qs); const truth = Math.random() < 0.5; const ans = truth ? q.a : one(q.w);
-        return { kind: 'tf', item: deck + ':' + id, q: P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text" style="font-size:18px">' + esc(q.q) + '</div><div class="q-text">— ' + esc(ans) + '</div>', truth, right: q.a };
+        return { kind: 'tf', item: deck + ':' + id, why: qWhy(deck, id, q), q: P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text" style="font-size:18px">' + esc(q.q) + '</div><div class="q-text">— ' + esc(ans) + '</div>', truth, right: q.a };
       },
       pairs: (ids) => ({ kind: 'pairs', title: 'Соедини пары', sub: 'картинка — название', pairs: ids.map((id) => ({ l: P(id, 'sm', '<span class="emo big">' + F(id).e + '</span>'), r: esc(F(id).name) })) }),
     };
@@ -378,7 +406,8 @@
   function renderMap() {
     const lv = level(state.xp);
     stopArena();
-    const map = $('<div class="map"><div class="map-col"><div class="map-inner p7"></div><div class="map-inner p6"></div><div class="map-inner p5"></div><div class="map-inner p4"></div><div class="map-inner p3"></div><div class="map-inner p2"></div><div class="map-inner p1"></div></div></div>');
+    const map = $('<div class="map"><div class="map-col">' + (ART.map8 && ISLANDS.some((i) => i.page === 8 && LESSONS[i.id]) ? '<div class="map-inner p8"></div>' : '') + '<div class="map-inner p7"></div><div class="map-inner p6"></div><div class="map-inner p5"></div><div class="map-inner p4"></div><div class="map-inner p3"></div><div class="map-inner p2"></div><div class="map-inner p1"></div></div></div>');
+    if (map.querySelector('.p8')) map.querySelector('.p8').style.backgroundImage = 'url(' + ART.map8 + ')';
     map.querySelector('.p7').style.backgroundImage = 'url(' + (ART.map7 || ART.map6) + ')';
     map.querySelector('.p6').style.backgroundImage = 'url(' + (ART.map6 || ART.map5) + ')';
     map.querySelector('.p5').style.backgroundImage = 'url(' + ART.map5 + ')';
@@ -409,10 +438,18 @@
         if (isl.mode === 'truth') return renderTruthIntro();
         renderIsland(isl);
       };
-      map.querySelector('.p' + isl.page).appendChild(b);
+      const pg = map.querySelector('.p' + isl.page); if (pg) pg.appendChild(b);
     });
     show(map);
     app.appendChild(hud());
+    const ev = eventNow();
+    if (ev) {
+      const done = islandDone(ev.id), got = (state.ach || {})[ev.ach];
+      const eb = $('<button class="ev-banner"><span class="ev-e">' + ev.e + '</span><span><b>' + esc(ev.name) + '</b><small>' + (got ? 'Образ получен ✓ · ' : '') + 'ещё ' + eventDaysLeft(ev) + ' ' + plural(eventDaysLeft(ev), 'день', 'дня', 'дней') + '</small></span><i>›</i></button>');
+      eb.onclick = () => renderIsland(EVENT_ISL(ev));
+      if (!done && !got) eb.classList.add('pulse');
+      app.appendChild(eb);
+    }
     app.appendChild(navbar('map'));
     const tip = nextTip();
     if (tip) {
@@ -444,6 +481,7 @@
   function nextTip() {
     const lv = level(state.xp).l;
     if (!state.lessonsDone) return 'Привет! Я Филя. Начнём с острова «Флаги»: нажми на него!';
+    const ev = eventNow(); if (ev && !state.stars[ev.id + ':0']) return 'Открылся ' + ev.name + '! Он будет до ' + ev.until + '. Пройди его и получи образ «' + ev.rewardName + '».';
     if (dueReview().length >= 3) return 'На острове «Повторение» ждут ' + dueReview().length + ' карточек. Повторять полезно!';
     if (!state.daily[today()] && state.lessonsDone >= 2) return 'Загляни в «Задание дня»: 10 вопросов и бонус опыта!';
     if (lv < 2) return 'Ещё немного, и откроются «Столицы» и «Животные».';
@@ -464,6 +502,10 @@
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">' + esc(isl.name) + '</div><div class="pill">★ ' + islandStars(isl.id) + '/' + lessons.length * 3 + '</div></div><div class="lessons"></div></div>'));
     scr.querySelector('.iconbtn').onclick = renderMap;
     const list = scr.querySelector('.lessons');
+    if (isl.event) {
+      const ev = isl.event, got = (state.ach || {})[ev.ach], doneN = lessons.filter((_, i) => (state.stars[isl.id + ':' + i] || 0) > 0).length;
+      list.appendChild($('<div class="card ev-head">' + (ART[ev.art] ? '<img alt="" src="' + ART[ev.art] + '">' : '<div class="big-emoji">' + ev.e + '</div>') + '<div class="sub">' + (eventNow() ? 'Событие до ' + esc(ev.until) + '. ' : 'Событие закончилось, но уроки остались. ') + (got ? 'Образ «' + esc(ev.rewardName) + '» уже в твоей коллекции ✓' : 'Пройди все ' + lessons.length + ' урока и получи образ «' + esc(ev.rewardName) + '» в коллекцию. Пройдено: ' + doneN + ' из ' + lessons.length + '.') + '</div>' + (ARCH_ART[ev.reward] ? '<img class="ev-reward' + (got ? ' on' : '') + '" alt="" src="' + ARCH_ART[ev.reward] + '">' : '') + '</div>'));
+    }
     let firstOpen = null;
     lessons.forEach((les, i) => {
       const done = state.stars[isl.id + ':' + i] || 0;
@@ -502,7 +544,7 @@
   }
 
   // ---------- progression: master replays, island trials, ranks ----------
-  const FACT_DECKS = ['space', 'animals', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv'];
+  const FACT_DECKS = FACT_FILES;
   // harder choice: 6 options instead of 4 (country decks and math)
   function harden(t) {
     if (t.kind !== 'choice' || t.opts.length !== 4 || !t.item) return t;
@@ -567,9 +609,9 @@
     if (correct) run.firstTry++; else run.lives--;
     const lv = scr.querySelector('.lives'); if (lv) lv.textContent = '❤️'.repeat(Math.max(0, run.lives)) + '🤍'.repeat(3 - Math.max(0, run.lives));
     const fb = scr.querySelector('.feedback');
-    fb.className = 'feedback show ' + (correct ? 'ok' : 'no');
-    fb.innerHTML = correct ? one(['Верно!', 'Отлично!', 'Так держать!']) : (why ? why + ' ' : '') + 'Правильно: <b>' + esc(t.right || '') + '</b>.';
-    setTimeout(() => { if (run.quit) return; if (run.lives <= 0) return trialEnd(run, false); run.pos++; renderTask(run); }, correct ? 700 : 1600);
+    const next = () => { if (run.quit) return; if (run.lives <= 0) return trialEnd(run, false); run.pos++; renderTask(run); };
+    if (correct) { fb.className = 'feedback show ok'; fb.textContent = one(['Верно!', 'Отлично!', 'Так держать!']); setTimeout(next, 700); }
+    else whySheet(fb, 'no', (why ? why + ' ' : '') + 'Правильно: <b>' + esc(t.right || '') + '</b>', t, run.lives > 0 ? 'Дальше' : 'Итоги', next);
   }
   function trialEnd(run, win) {
     clearTimeout(run.tm); run.quit = true;
@@ -603,9 +645,9 @@
 
   function taskScreen(run, inner) {
     const pct = Math.round(100 * run.pos / run.tasks.length);
-    const top = run.ladder ? ladderTop(run) : run.arena ? arenaTop(run) : run.trial ? trialTop(run) : '<div class="progress"><i style="width:' + pct + '%"></i></div>';
+    const top = run.ladder ? ladderTop(run) : run.arena ? arenaTop(run) : run.trial ? trialTop(run) : run.tourn ? tournTop(run) : '<div class="progress"><i style="width:' + pct + '%"></i></div>';
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + top + '</div><div class="task"></div><div class="feedback"></div></div>'));
-    scr.querySelector('.iconbtn').onclick = () => { if (run.trial) { run.quit = true; clearTimeout(run.tm); } (run.ladder ? ladderQuit(run) : run.arena ? arenaQuit(run) : run.back()); };
+    scr.querySelector('.iconbtn').onclick = () => { if (run.trial || run.tourn) { run.quit = true; clearTimeout(run.tm); } (run.ladder ? ladderQuit(run) : run.arena ? arenaQuit(run) : run.back()); };
     const task = scr.querySelector('.task');
     task.appendChild(inner);
     const ans = task.querySelector('.answers,.flaggrid,.tf,.pairs');
@@ -616,14 +658,16 @@
 
   function renderTask(run) {
     if (run.arena) { if (run.done) return; arenaPrepare(run); arenaQStart(run); }
-    if (run.pos >= run.tasks.length) return run.ladder ? ladderWin(run) : run.trial ? trialEnd(run, true) : finish(run);
+    if (run.pos >= run.tasks.length) return run.ladder ? ladderWin(run) : run.trial ? trialEnd(run, true) : run.tourn ? tournEnd(run) : finish(run);
     const t = run.tasks[run.pos];
     ({ choice: tChoice, grid: tGrid, tf: tTrueFalse, pairs: tPairs })[t.kind](run, t);
     if (run.trial) trialTimer(run, t);
+    if (run.tourn) tournTimer(run, t);
   }
 
   function answered(run, t, correct, scr, why) {
     if (run.trial) return trialAnswered(run, t, correct, scr, why);
+    if (run.tourn) return tournAnswered(run, t, correct, scr, why);
     if (run.ladder) return ladderAnswered(run, t, correct, scr);
     if (run.arena) return arenaAnswered(run, t, correct);
     if (!t.retry) run.total++;
@@ -636,15 +680,17 @@
       if (t.item) { run.mistakes.add(t.item); srsHit(t.item, false); }
     }
     const fb = scr.querySelector('.feedback');
-    if (correct) {
+    const head = correct ? (run.combo >= 3 ? 'Верно! Серия ' + run.combo + ' 🔥' : one(['Верно!', 'Отлично!', 'Так держать!', 'Супер!'])) : '';
+    const next = () => { run.pos++; renderTask(run); };
+    if (correct && t.deep && !t.retry) {
+      whySheet(fb, 'ok', head, t, 'Дальше', next);
+    } else if (correct) {
       fb.className = 'feedback show ok';
-      fb.textContent = run.combo >= 3 ? 'Верно! Серия ' + run.combo + ' 🔥' : one(['Верно!', 'Отлично!', 'Так держать!', 'Супер!']);
-      setTimeout(() => { run.pos++; renderTask(run); }, 750);
+      fb.textContent = head;
+      setTimeout(next, 750);
     } else {
-      fb.className = 'feedback show no';
-      fb.innerHTML = 'Правильно: <b>' + esc(t.right) + '</b>.' + (run.daily ? '' : ' Вернёмся к этому в конце.');
       if (!run.daily) run.tasks.push(Object.assign({}, t, { retry: true, missed: false, opts: t.opts, ok: t.ok }));
-      setTimeout(() => { run.pos++; renderTask(run); }, 1900);
+      whySheet(fb, 'no', 'Правильно: <b>' + esc(t.right) + '</b>', t, 'Понятно', next, run.daily ? '' : 'Вернёмся к этому в конце урока.');
     }
   }
 
@@ -666,7 +712,7 @@
     });
     const scr = taskScreen(run, box);
     if (run.ladder) return ladderLifelines(run, t, btns, scr);
-    if (run.arena || run.hard || run.trial) return;
+    if (run.arena || run.hard || run.trial || run.tourn) return;
     const h = $('<button class="hintbtn" aria-label="Подсказка">💡<small>AD</small></button>');
     h.onclick = () => rewarded('Подсказка: убираем два неверных ответа', () => { removeTwo(t, btns); h.remove(); });
     scr.querySelector('.topbar').appendChild(h);
@@ -962,9 +1008,7 @@
       setTimeout(() => { run.pos++; if (run.pos >= 15) return ladderWin(run); ladderBetween(run); }, 900);
     } else {
       if (t.item) srsHit(t.item, false);
-      fb.className = 'feedback show no';
-      fb.innerHTML = 'Правильно: <b>' + esc(t.right) + '</b>.';
-      setTimeout(() => ladderFail(run), 1700);
+      whySheet(fb, 'no', 'Правильно: <b>' + esc(t.right) + '</b>', t, 'Дальше', () => ladderFail(run));
     }
   }
   function safeXp(pos) { let x = 0; LADDER_SAFE.forEach((s) => { if (pos > s) x = LADDER_XP[s]; }); return x; }
@@ -1278,9 +1322,163 @@
     const t = TIERS[g.L.tier];
     const rows = g.rows.map((r, i) => '<div class="lrow ' + (r.me ? 'me ' : '') + (i < 3 && g.L.tier < TIERS.length - 1 ? 'up' : i >= 7 && g.L.tier > 0 ? 'down' : '') + '"><span class="lp">' + (i + 1) + '</span><span class="ln">' + (r.me ? '<img alt="" src="' + ART.owl + '">' : '') + esc(r.name) + '</span><b>' + r.xp + '</b></div>').join('');
     const tiers = TIERS.map((x, i) => '<span class="' + (i === g.L.tier ? 'on' : i < g.L.tier ? 'past' : '') + '">' + x[1] + '</span>').join('');
-    const scr = sky($('<div class="screen with-nav"><div class="title">' + t[1] + ' ' + t[0] + ' лига</div><div class="league"><div class="tiers">' + tiers + '</div><div class="sub">Опыт за эту неделю. До конца недели: ' + g.daysLeft + ' дн.<br>Первые три поднимутся в следующую лигу' + (g.L.tier > 0 ? ', последние три опустятся' : '') + '.</div><div class="card ltable">' + rows + '</div><div class="sub">Опыт дают уроки, задание дня, Лестница и Арена.</div></div></div>'));
+    const scr = sky($('<div class="screen with-nav"><div class="title">' + t[1] + ' ' + t[0] + ' лига</div><div class="league">' + tournCard() + '<div class="tiers">' + tiers + '</div><div class="sub">Опыт за эту неделю. До конца недели: ' + g.daysLeft + ' дн.<br>Первые три поднимутся в следующую лигу' + (g.L.tier > 0 ? ', последние три опустятся' : '') + '.</div><div class="card ltable">' + rows + '</div><div class="sub">Опыт дают уроки, задание дня, Лестница и Арена.</div></div></div>'));
+    const tc = scr.querySelector('.tourn-mini'); if (tc) tc.onclick = renderTourn;
     show(scr);
     app.appendChild(navbar('league'));
+  }
+
+
+  // ---------- seasonal events (by calendar, every year) ----------
+  const SEASON_EVENTS = [
+    { id: 'newyear', name: 'Новогодний остров', e: '🎄', from: [12, 15], to: [1, 14], until: '14 января', art: 'ev_newyear', reward: 'frost', rewardName: 'Дед Мороз', ach: 'nyAll' },
+  ];
+  const FORCE_EVENT = /event/.test(location.hash);
+  function eventAt(d) {
+    const v = (d.getMonth() + 1) * 100 + d.getDate();
+    return SEASON_EVENTS.find((ev) => {
+      if (!LESSONS[ev.id]) return false;
+      const a = ev.from[0] * 100 + ev.from[1], b = ev.to[0] * 100 + ev.to[1];
+      return a <= b ? v >= a && v <= b : v >= a || v <= b;
+    }) || null;
+  }
+  const eventNow = () => eventAt(new Date()) || (FORCE_EVENT ? SEASON_EVENTS.find((ev) => LESSONS[ev.id]) || null : null);
+  function eventDaysLeft(ev) {
+    const now = new Date(); let end = new Date(now.getFullYear(), ev.to[0] - 1, ev.to[1], 23, 59, 59);
+    if (end < now) end = new Date(now.getFullYear() + 1, ev.to[0] - 1, ev.to[1], 23, 59, 59);
+    return Math.max(1, Math.ceil((end - now) / DAY));
+  }
+  const EVENT_ISL = (ev) => ({ id: ev.id, name: ev.name, unlock: 1, event: ev });
+
+  // ---------- weekly tournament (bots, offline) ----------
+  const TOURN_THEMES = ['cinema', 'music', 'hist', 'space', 'capitals', 'animals', 'lit', 'sport', 'art', 'science', 'flags', 'ocean', 'inv', 'dino', 'body', 'geo', 'cook', 'myth'];
+  const TOURN_N = 10, TOURN_SEC = 12, TOURN_TRIES = 3, TOURN_MAX = TOURN_N * (50 + TOURN_SEC * 5);
+  const TOURN_PRIZE = [300, 200, 120, 60, 60, 30, 30, 30, 30, 30];
+  const SEASON_PTS = [10, 7, 5, 3, 3, 1, 1, 1, 1, 1];
+  const SEASON_TIERS = [[4, 'Участник сезона', '🎗️', 100], [12, 'Звезда сезона', '🌟', 250], [25, 'Легенда сезона', '🏅', 500]];
+  const MONTHS = ['Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь', 'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь'];
+  const weekNo = (ws) => Math.round((ws.getTime() - new Date(2024, 0, 1).getTime()) / (7 * DAY));
+  const seasonKey = (ws) => { const d = new Date(ws); d.setDate(d.getDate() + 3); return d.getFullYear() + '-' + (d.getMonth() + 1); };
+  const seasonName = (k) => { const [y, m] = k.split('-').map(Number); return MONTHS[m - 1] + ' ' + y; };
+  function tournTheme(ws) {
+    const mid = new Date(ws); mid.setDate(mid.getDate() + 3);
+    const ev = eventAt(mid) || (FORCE_EVENT ? eventNow() : null);
+    if (ev && weekNo(ws) % 2 === 0) return ev.id;
+    const list = TOURN_THEMES.filter((d) => LESSONS[d] && T[d]);
+    return list[((weekNo(ws) % list.length) + list.length) % list.length];
+  }
+  const themeName = (d) => (ISL[d] ? ISL[d].name : (SEASON_EVENTS.find((e) => e.id === d) || {}).name || d);
+  const tournCups = () => ((state.tourn || {}).cups || [0, 0, 0]);
+  function tournBots(week, tier) {
+    const r = seeded('t' + week + ':' + tier);
+    const names = BOT_NAMES.slice().sort(() => r() - 0.5).slice(0, 9);
+    return names.map((n) => ({ name: n, final: Math.round(TOURN_MAX * Math.min(0.96, 0.28 + 0.06 * tier + r() * 0.5)), at: 0.05 + r() * 0.85 }));
+  }
+  const botShown = (b, frac) => (frac < b.at * 0.5 ? 0 : frac < b.at ? Math.round(b.final * 0.8) : b.final);
+  function tourn() {
+    const ws = weekStartDate(0), week = dkey(ws);
+    const tier = (state.league || {}).tier || 0;
+    if (!state.tourn) state.tourn = { week, tier, best: 0, tries: {}, cups: [0, 0, 0], seasons: {}, paid: {} };
+    const S = state.tourn;
+    if (S.week !== week) {
+      // settle the stored week: place against the bots' final scores
+      if (S.best > 0) {
+        const table = tournBots(S.week, S.tier).map((b) => b.final).concat([S.best]).sort((a, b) => b - a);
+        const place = table.indexOf(S.best) + 1, prize = TOURN_PRIZE[place - 1];
+        if (place <= 3) S.cups[place - 1]++;
+        const [y, m, d] = S.week.split('-').map(Number), sk = seasonKey(new Date(y, m - 1, d));
+        S.seasons[sk] = (S.seasons[sk] || 0) + SEASON_PTS[place - 1];
+        S.last = { place, prize, theme: S.theme, best: S.best };
+        addXp(prize);
+      }
+      // season reward once the month is over
+      const cur = seasonKey(ws);
+      Object.keys(S.seasons).forEach((k) => {
+        if (k === cur || S.paid[k]) return;
+        const t = SEASON_TIERS.filter((x) => S.seasons[k] >= x[0]).pop();
+        S.paid[k] = t ? t[1] : '-';
+        if (t) { addXp(t[3]); S.seasonMsg = 'Сезон «' + seasonName(k) + '» окончен: ты ' + t[1].toLowerCase() + ' ' + t[2] + ' +' + t[3] + ' опыта'; }
+      });
+      Object.assign(S, { week, tier, best: 0, tries: {}, theme: null });
+      save();
+    }
+    S.theme = S.theme || tournTheme(ws);
+    const frac = (Date.now() - ws.getTime()) / (7 * DAY);
+    const rows = tournBots(week, S.tier).map((b) => ({ name: b.name, xp: botShown(b, frac) }));
+    rows.push({ name: 'Ты', xp: S.best, me: true });
+    rows.sort((a, b) => b.xp - a.xp || (a.me ? -1 : 1));
+    const triesLeft = TOURN_TRIES + (S.extra === today() ? 1 : 0) - (S.tries[today()] || 0);
+    return { S, rows, place: rows.findIndex((r) => r.me) + 1, theme: S.theme, triesLeft, daysLeft: Math.max(1, Math.ceil(7 - frac * 7)), season: cur(ws) };
+    function cur(w) { const k = seasonKey(w); return { k, pts: S.seasons[k] || 0 }; }
+  }
+  function tournCard() {
+    if (level(state.xp).l < 2) return '';
+    const g = tourn();
+    return '<button class="card tourn-mini"><span class="tm-e">🏟️</span><span><b>Турнир недели: ' + esc(themeName(g.theme)) + '</b><small>' + (g.S.best ? 'Твой рекорд ' + g.S.best + ', место ' + g.place + ' из 10' : '10 вопросов на скорость · приз 🏆 и 300 опыта') + '</small></span><i>›</i></button>';
+  }
+  function renderTourn() {
+    stopArena();
+    const g = tourn(), S = g.S;
+    if (S.last && !S.last.shown) { S.last.shown = true; save(); const L = S.last; setTimeout(() => toast('Итоги прошлого турнира: ' + L.place + ' место' + (L.place <= 3 ? ' ' + ['🏆', '🥈', '🥉'][L.place - 1] : '') + '. +' + L.prize + ' опыта', 2800), 300); }
+    if (S.seasonMsg) { const m = S.seasonMsg; delete S.seasonMsg; save(); setTimeout(() => toast(m, 3000), 3300); }
+    const rows = g.rows.map((r, i) => '<div class="lrow ' + (r.me ? 'me ' : '') + (i < 3 ? 'up' : '') + '"><span class="lp">' + (i < 3 && r.xp ? ['🏆', '🥈', '🥉'][i] : i + 1) + '</span><span class="ln">' + (r.me ? '<img alt="" src="' + ART.owl + '">' : '') + esc(r.name) + '</span><b>' + (r.xp || '—') + '</b></div>').join('');
+    const st = SEASON_TIERS.map((x) => '<span class="' + (g.season.pts >= x[0] ? 'on' : '') + '">' + x[2] + ' ' + x[0] + '</span>').join('');
+    const cups = tournCups();
+    const play = g.triesLeft > 0 ? '<button class="btn primary" data-play>Играть · попыток сегодня: ' + g.triesLeft + '</button>' : (S.extra === today() ? '<div class="sub">Попытки на сегодня кончились. Возвращайся завтра!</div>' : '<button class="btn c2" data-extra>Ещё попытка за рекламу <small>(AD)</small></button>');
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">🏟️ Турнир недели</div></div><div class="league"><div class="card facts" style="font-size:15px">Тема недели: <b>' + esc(themeName(g.theme)) + '</b>. ' + TOURN_N + ' вопросов, на каждый ' + TOURN_SEC + ' секунд: чем быстрее верный ответ, тем больше очков. В зачёт идёт лучшая попытка. До конца недели: ' + g.daysLeft + ' ' + plural(g.daysLeft, 'день', 'дня', 'дней') + '.<br><small>Призы: 🏆 300 опыта, 🥈 200, 🥉 120, 4–5 место 60, остальным 30.</small></div>' + play + '<div class="card ltable">' + rows + '</div><div class="card season"><div class="sub" style="text-align:left">Сезон «' + esc(seasonName(g.season.k)) + '»: <b>' + g.season.pts + '</b> очков</div><div class="tiers">' + st + '</div><div class="sub" style="text-align:left;font-size:12px">Очки сезона дают места в турнирах: 1 место 10, 2 место 7, 3 место 5. В конце месяца — звание сезона и опыт.<br>Твои кубки: 🏆 ' + cups[0] + ' · 🥈 ' + cups[1] + ' · 🥉 ' + cups[2] + '</div></div></div></div>'));
+    scr.querySelector('.iconbtn').onclick = renderLeague;
+    const pb = scr.querySelector('[data-play]'); if (pb) pb.onclick = startTourn;
+    const xb = scr.querySelector('[data-extra]'); if (xb) xb.onclick = () => rewarded('Ещё одна попытка в турнире', () => { S.extra = today(); save(); renderTourn(); });
+    show(scr);
+  }
+  function startTourn() {
+    const g = tourn(), d = g.theme;
+    const ids = shuffle([].concat(...LESSONS[d].map((l) => l.items))).map((id) => d + ':' + id).filter(validKey).slice(0, TOURN_N);
+    const tasks = ids.map((k) => harden(anyTask(k)));
+    g.S.tries[today()] = (g.S.tries[today()] || 0) + 1; save();
+    renderTask(newRun({ tourn: true, deck: d, ids: [], tasks, score: 0, back: renderTourn }));
+  }
+  function tournTop(run) { return '<div class="ladder-top"><span>' + (run.pos + 1) + ' из ' + run.tasks.length + '</span><b>⭐ ' + run.score + '</b></div>'; }
+  function tournTimer(run, t) {
+    clearTimeout(run.tm);
+    const pos = run.pos, scr = app.querySelector('.screen');
+    run.qStart = Date.now();
+    const bar = $('<div class="tclock"><i style="animation-duration:' + TOURN_SEC + 's"></i></div>');
+    scr.querySelector('.topbar').after(bar);
+    run.tm = setTimeout(() => {
+      if (run.quit || run.pos !== pos || run.lock === pos) return;
+      scr.querySelectorAll('.task button').forEach((b) => (b.disabled = true));
+      if (t.kind === 'choice' && t.ok >= 0) { const bs = scr.querySelectorAll('.answers .btn'); if (bs[t.ok]) bs[t.ok].classList.add('good'); }
+      tournAnswered(run, t, false, scr, 'Время вышло!');
+    }, TOURN_SEC * 1000);
+  }
+  function tournAnswered(run, t, correct, scr, why) {
+    if (run.lock === run.pos) return;
+    run.lock = run.pos; clearTimeout(run.tm);
+    run.total++;
+    const fb = scr.querySelector('.feedback');
+    const next = () => { if (run.quit) return; run.pos++; renderTask(run); };
+    if (t.item) srsHit(t.item, correct);
+    if (correct) {
+      const left = Math.max(0, TOURN_SEC - (Date.now() - run.qStart) / 1000), pts = 50 + Math.round(left * 5);
+      run.score += pts; run.firstTry++;
+      const sb = scr.querySelector('.ladder-top b'); if (sb) sb.textContent = '⭐ ' + run.score;
+      fb.className = 'feedback show ok'; fb.textContent = 'Верно! +' + pts;
+      setTimeout(next, 700);
+    } else whySheet(fb, 'no', (why ? why + ' ' : '') + 'Правильно: <b>' + esc(t.right || '') + '</b>', t, run.pos + 1 < run.tasks.length ? 'Дальше' : 'Итоги', next);
+  }
+  function tournEnd(run) {
+    clearTimeout(run.tm); run.quit = true;
+    const g = tourn(), rec = run.score > g.S.best;
+    g.S.best = Math.max(g.S.best, run.score); save();
+    const xp = Math.round(run.score / 10), lv = addXp(xp);
+    const g2 = tourn(), newAch = checkAchievements();
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">🏟️ Турнир: ' + esc(themeName(g2.theme)) + '</div><div class="card statrow"><div><b>' + run.firstTry + '/' + run.tasks.length + '</b>верно</div><div><b>' + run.score + '</b>очков</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + (rec ? 'Новый рекорд недели! Ты на ' + g2.place + ' месте из 10.' : 'Рекорд недели: ' + g2.S.best + '. Место: ' + g2.place + ' из 10.') + '</div><button class="btn primary">К таблице турнира</button></div></div>'));
+    scr.querySelector('.btn.primary').onclick = () => maybeInterstitial(renderTourn);
+    show(scr);
+    let delay = 400;
+    if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
+    newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
   }
 
   // ---------- riddles («Загадки Фили») & chronology («Машина времени») ----------
@@ -1713,7 +1911,7 @@
     { id: 'math', w: 8, name: 'Математика', decks: ['math'], who: 'Пифагор', e: '📐' },
     { id: 'lit', w: 3, name: 'Литература', decks: ['lit'], who: 'Пушкин', e: '🪶' },
     { id: 'hist', w: 3, name: 'История', decks: ['hist'], who: 'Геродот', e: '🏛️' },
-    { id: 'art', w: 3, name: 'Искусство', decks: ['art'], who: 'Леонардо', e: '🎨' },
+    { id: 'art', w: 3, name: 'Искусство', decks: ['art', 'cinema', 'music'], who: 'Леонардо', e: '🎨' },
     { id: 'science', w: 3, name: 'Наука', decks: ['science', 'body', 'inv'], who: 'Ломоносов', e: '⚗️' },
   ];
   const ARCH_ART = {}; // archetype id -> image url, filled from ART at boot
@@ -1798,6 +1996,11 @@
     { id: 'year1', e: '🎯', name: 'Снайпер истории', d: 'Угадай год события точно', ok: () => (state.yearExact || 0) >= 1 },
     { id: 'year600', e: '📅', name: 'Живой календарь', d: 'Набери 600 очков в «Угадай год»', ok: () => (state.yearBest || 0) >= 600 },
     { id: 'gal1', e: '🖼️', name: 'Ценитель', d: 'Открой уровень «Знаток» в Галерее', ok: () => galBest()[0] >= GAL_NEED },
+    { id: 'cinemaAll', e: '🎬', name: 'Киноман', d: 'Пройди весь остров «Кино»', ok: () => islandDone('cinema') },
+    { id: 'musicAll', e: '🎼', name: 'Меломан', d: 'Пройди весь остров «Музыка»', ok: () => islandDone('music') },
+    { id: 'nyAll', e: '🎄', name: 'Новогоднее чудо', d: 'Пройди все уроки Новогоднего острова', ok: () => islandDone('newyear') },
+    { id: 'tourn3', e: '🥉', name: 'Призёр турнира', d: 'Займи место в тройке Турнира недели', ok: () => tournCups().some((c) => c > 0) },
+    { id: 'tourn1', e: '🏆', name: 'Чемпион недели', d: 'Выиграй Турнир недели', ok: () => tournCups()[0] > 0 },
     { id: 'gal3', e: '🏛️', name: 'Искусствовед', d: 'Набери 100 очков на уровне «Эксперт» в Галерее', ok: () => galBest()[2] >= 100 },
   ];
   function islandDone(d) { return LESSONS[d] && LESSONS[d].every((_, i) => (state.stars[d + ':' + i] || 0) > 0); }
@@ -1805,7 +2008,13 @@
     const got = [];
     ACH.forEach((a) => { if (!state.ach[a.id] && a.ok()) { state.ach[a.id] = Date.now(); got.push(a); } });
     if (got.length) save();
+    got.forEach((a) => { const ev = SEASON_EVENTS.find((x) => x.ach === a.id); if (ev) setTimeout(() => eventRewardModal(ev), 900); });
     return got;
+  }
+  function eventRewardModal(ev) {
+    const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:22px">🎁 Новый образ!</div>' + (ARCH_ART[ev.reward] ? '<img class="ev-reward on big" alt="" src="' + ARCH_ART[ev.reward] + '">' : '<div class="big-emoji">' + ev.e + '</div>') + '<div class="sub">Ты прошёл ' + esc(ev.name) + ' и получил образ «' + esc(ev.rewardName) + '». Он уже в Коллекции образов в профиле.</div><button class="btn primary">Ура!</button></div></div>');
+    m.querySelector('.btn').onclick = () => m.remove();
+    app.appendChild(m);
   }
   function archCard() {
     const a = archetype();
@@ -1813,7 +2022,9 @@
     const img = ARCH_ART[a.id] ? '<img class="arch-img" alt="" src="' + ARCH_ART[a.id] + '">' : '<div class="arch-img empty">' + a.e + '</div>';
     const nextName = (a.tier === 0 ? '' : 'Великий ') + (a.id === 'humboldt' ? 'Гумбольдт' : a.sphere.who);
     const nxt = a.next ? 'До образа «' + esc(nextName) + '» осталось ' + a.next + ' очков знаний.' : 'Это высшая ступень!';
-    const coll = [['geo', 'Магеллан'], ['nature', 'Дарвин'], ['space', 'Коперник'], ['math', 'Пифагор'], ['lit', 'Пушкин'], ['hist', 'Геродот'], ['art', 'Леонардо'], ['science', 'Ломоносов'], ['humboldt', 'Гумбольдт']].map(([k, n]) => {
+    const coll = [['geo', 'Магеллан'], ['nature', 'Дарвин'], ['space', 'Коперник'], ['math', 'Пифагор'], ['lit', 'Пушкин'], ['hist', 'Геродот'], ['art', 'Леонардо'], ['science', 'Ломоносов'], ['humboldt', 'Гумбольдт']].concat(SEASON_EVENTS.filter((ev) => state.ach[ev.ach] || eventNow() === ev).map((ev) => [ev.reward, ev.rewardName])).map(([k, n]) => {
+      const ev = SEASON_EVENTS.find((x) => x.reward === k);
+      if (ev) return '<div class="coll ' + (state.ach[ev.ach] ? 'on' : '') + '">' + (ARCH_ART[k] ? '<img alt="" src="' + ARCH_ART[k] + '">' : '<span>' + ev.e + '</span>') + '<small>' + esc(n) + '</small></div>';
       const sp = SPHERES.find((x) => x.id === k);
       const got = k === 'humboldt' ? a.id === 'humboldt' || state.humb : sphereScore(sp) >= 10;
       if (got && k === 'humboldt') state.humb = state.humb || Date.now();
@@ -1892,11 +2103,12 @@
   async function boot() {
     app.innerHTML = '<div class="screen" style="justify-content:center;align-items:center"><div class="title">Острова знаний</div><div class="sub">загрузка…</div></div>';
     const get = (u) => fetch(u).then((r) => r.json());
-    const [c, l, sp, an, li, hi, ar, sc, dn, spo, rd, tl, gl, oc, bo, iv, tr, qu] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get('data/space.json'), get('data/animals.json'), get('data/lit.json').catch(() => null), get('data/hist.json').catch(() => null), get('data/art.json').catch(() => null), get('data/science.json').catch(() => null), get('data/dino.json').catch(() => null), get('data/sport.json').catch(() => null), get('data/riddles.json').catch(() => ({ riddles: [] })), get('data/timeline.json').catch(() => ({ events: [] })), get('data/gallery.json').catch(() => ({ paintings: [] })), get('data/ocean.json').catch(() => null), get('data/body.json').catch(() => null), get('data/inv.json').catch(() => null), get('data/truth.json').catch(() => ({ facts: [] })), get('data/quotes.json').catch(() => ({ quotes: [] })), resolveArt()]);
+    const [c, l, sp, an, li, hi, ar, sc, dn, spo, rd, tl, gl, oc, bo, iv, tr, qu] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get('data/space.json'), get('data/animals.json'), get('data/lit.json').catch(() => null), get('data/hist.json').catch(() => null), get('data/art.json').catch(() => null), get('data/science.json').catch(() => null), get('data/dino.json').catch(() => null), get('data/sport.json').catch(() => null), get('data/riddles.json').catch(() => ({ riddles: [] })), get('data/timeline.json').catch(() => ({ events: [] })), get('data/gallery.json').catch(() => ({ paintings: [] })), get('data/ocean.json').catch(() => null), get('data/body.json').catch(() => null), get('data/inv.json').catch(() => null), get('data/truth.json').catch(() => ({ facts: [] })), get('data/quotes.json').catch(() => ({ quotes: [] })), get('data/why.json').then((w) => (WHY = w.why || {})).catch(() => null), resolveArt()]);
     RIDDLES = rd.riddles; TRUTH = tr.facts; QUOTES = qu.quotes; EVENTS = tl.events; GALLERY = gl.paintings.map((x, i) => Object.assign(x, { idx: i }));
     LIST = c.countries; LIST.forEach((x) => (COUNTRIES[x.id] = x));
     l.islands.forEach((i) => (LESSONS[i.id] = i.lessons.map((x) => ({ items: x.countries, difficulty: x.difficulty }))));
-    [['space', sp], ['animals', an], ['lit', li], ['hist', hi], ['art', ar], ['science', sc], ['dino', dn], ['sport', spo], ['ocean', oc], ['body', bo], ['inv', iv]].forEach(([d, data]) => {
+    const extra = await Promise.all(FACT_FILES.slice(11).map((d) => get('data/' + d + '.json').catch(() => null)));
+    [['space', sp], ['animals', an], ['lit', li], ['hist', hi], ['art', ar], ['science', sc], ['dino', dn], ['sport', spo], ['ocean', oc], ['body', bo], ['inv', iv]].concat(FACT_FILES.slice(11).map((d, i) => [d, extra[i]])).forEach(([d, data]) => {
       if (!data) return;
       LESSONS[d] = data.lessons.map((les, i) => ({ title: les.title, items: les.items.map((it) => it.id), difficulty: i < 2 ? 1 : i < 4 ? 2 : 3 }));
       let n = 0; data.lessons.forEach((les) => les.items.forEach((it) => { FACTS[d + ':' + it.id] = it; FIDX[d + ':' + it.id] = n++; }));
