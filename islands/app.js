@@ -333,7 +333,31 @@
         const i = Math.floor(Math.random() * F(id).qs.length), q = F(id).qs[i]; const truth = Math.random() < 0.5; const ans = truth ? q.a : one(q.w);
         return { kind: 'tf', item: deck + ':' + id, lv: q.lv || 2, qk: deck + '|' + id + '|' + i + 'tf', why: qWhy(deck, id, q), q: P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text" style="font-size:18px">' + esc(q.q) + '</div><div class="q-text">— ' + esc(ans) + '</div>', truth, right: q.a };
       },
-      pairs: (ids) => ({ kind: 'pairs', title: 'Соедини пары', sub: 'картинка — название', pairs: ids.map((id) => ({ l: P(id, 'sm', '<span class="emo big">' + F(id).e + '</span>'), r: esc(F(id).name) })) }),
+      // pairs check knowledge, not symbols: a card and a short fact about it (year, number, person, name), one kind
+      // per task so every answer on the right looks plausible for every card on the left
+      pairs: (ids) => {
+        // only questions that read as a plain fact without the question text: who, where, when, what is it called
+        const kindOf = (q) => /\bне\b|НЕ|кроме|лишн|неправ|тот же|вместе|соперни|помог|друг|больше всего|меньше всего|назв|прозв|имя|основа|половин|часть/.test(q.q) ? null
+          : /^В каком году/.test(q.q) && /^\d{3,4}/.test(q.a) ? 'year'
+          : /^(Где|В какой стране|Из какой страны|В каком городе) .*(появил|изобр[её]л|придума|родил|находится|стоит|живут|живёт|обита|хранится|построил|начал)/.test(q.q) ? 'where'
+          : /^Кто (написал|снял|нарисовал|изобр[её]л|создал|сочинил|открыл|построил|придумал|основал|автор|первым|первой)/.test(q.q) ? 'who' : null;
+        const by = {};
+        ids.forEach((id) => {
+          const it = F(id), name = it.name.toLowerCase();
+          it.qs.map((q, i) => ({ id, q, i })).filter((x) => x.q.a.length <= 30 && !x.q.a.toLowerCase().includes(name) && !name.includes(x.q.a.toLowerCase()))
+            .sort((a, b) => (a.q.lv || 2) - (b.q.lv || 2)).forEach((x) => { const k = kindOf(x.q); if (!k) return; (by[k] = by[k] || {}); if (!by[k][id]) by[k][id] = x; });
+        });
+        const kinds = Object.keys(by).map((k) => [k, Object.values(by[k])]).filter(([, v]) => new Set(v.map((x) => x.q.a)).size >= 3).sort((a, b) => b[1].length - a[1].length);
+        if (!kinds.length) {
+          // no plain facts to pair: a picture of the thing itself and its name (illustrated decks only), never an emoji
+          if (!SPRITES[deck] || !['animals', 'dino', 'space', 'ocean', 'body', 'sport'].includes(deck)) return null;
+          const four = ids.slice(0, 4);
+          return { kind: 'pairs', title: 'Соедини пары', sub: 'картинка — название', pairs: four.map((id) => ({ l: P(id, 'sm', ''), r: esc(F(id).name) })) };
+        }
+        const [k, v] = kinds[0], seen = new Set(), got = [];
+        shuffle(v).forEach((x) => { if (got.length < 4 && !seen.has(x.q.a)) { seen.add(x.q.a); got.push(x); } });
+        return { kind: 'pairs', title: 'Соедини пары', sub: { year: 'что — в каком году', where: 'что — где', who: 'что — кто' }[k], lv: Math.max(...got.map((x) => x.q.lv || 2)), pairs: got.map((x) => ({ l: esc(F(x.id).name), r: esc(x.q.a) })) };
+      },
     };
   }
 
@@ -417,7 +441,7 @@
     pick(ids, 2).forEach((id) => out.push(D.q2(id)));
     pick(ids, 2).forEach((id) => out.push(D.tf(id)));
     if (D.hasHard && hardLesson) pick(ids.filter(D.hasHard), 1).forEach((id) => out.push(D.q3(id)));
-    if (D.pairs) { const p = D.pairs(pick(ids, 4)); if (p) out.push(p); }
+    if (D.pairs) { const p = D.pairs(FACTS[deck + ':' + ids[0]] ? shuffle(ids) : pick(ids, 4)); out.push(p || D.q2(one(ids))); }
     else pick(ids, 1).forEach((id) => out.push(D.q2(id)));
     // lesson goes from easy to hard: tasks sorted by question level (same level keeps the random order)
     const first = out.shift();
