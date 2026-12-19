@@ -1411,6 +1411,10 @@
     return { S, rows, place: rows.findIndex((r) => r.me) + 1, theme: S.theme, triesLeft, daysLeft: Math.max(1, Math.ceil(7 - frac * 7)), season: cur(ws) };
     function cur(w) { const k = seasonKey(w); return { k, pts: S.seasons[k] || 0 }; }
   }
+  function tournRow() {
+    const g = tourn();
+    return { name: 'Турнир недели: ' + themeName(g.theme), sub: g.S.best ? 'рекорд ' + g.S.best + ', место ' + g.place + ' из 10' : '10 вопросов на скорость · приз 300 опыта', dot: !g.S.best };
+  }
   function tournCard() {
     if (level(state.xp).l < 2) return '';
     const g = tourn();
@@ -1426,7 +1430,7 @@
     const cups = tournCups();
     const play = g.triesLeft > 0 ? '<button class="btn primary" data-play>Играть · попыток сегодня: ' + g.triesLeft + '</button>' : (S.extra === today() ? '<div class="sub">Попытки на сегодня кончились. Возвращайся завтра!</div>' : '<button class="btn c2" data-extra>Ещё попытка за рекламу <small>(AD)</small></button>');
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">🏟️ Турнир недели</div></div><div class="league"><div class="card facts" style="font-size:15px">Тема недели: <b>' + esc(themeName(g.theme)) + '</b>. ' + TOURN_N + ' вопросов, на каждый ' + TOURN_SEC + ' секунд: чем быстрее верный ответ, тем больше очков. В зачёт идёт лучшая попытка. До конца недели: ' + g.daysLeft + ' ' + plural(g.daysLeft, 'день', 'дня', 'дней') + '.<br><small>Призы: 🏆 300 опыта, 🥈 200, 🥉 120, 4–5 место 60, остальным 30.</small></div>' + play + '<div class="card ltable">' + rows + '</div><div class="card season"><div class="sub" style="text-align:left">Сезон «' + esc(seasonName(g.season.k)) + '»: <b>' + g.season.pts + '</b> очков</div><div class="tiers">' + st + '</div><div class="sub" style="text-align:left;font-size:12px">Очки сезона дают места в турнирах: 1 место 10, 2 место 7, 3 место 5. В конце месяца — звание сезона и опыт.<br>Твои кубки: 🏆 ' + cups[0] + ' · 🥈 ' + cups[1] + ' · 🥉 ' + cups[2] + '</div></div></div></div>'));
-    scr.querySelector('.iconbtn').onclick = renderLeague;
+    scr.querySelector('.iconbtn').onclick = () => (window.Compete ? window.Compete.hub() : renderLeague());
     const pb = scr.querySelector('[data-play]'); if (pb) pb.onclick = startTourn;
     const xb = scr.querySelector('[data-extra]'); if (xb) xb.onclick = () => rewarded('Ещё одна попытка в турнире', () => { S.extra = today(); save(); renderTourn(); });
     show(scr);
@@ -2130,7 +2134,7 @@
   window.ISL = {
     get state() { return state; }, save, addXp, level, checkAchievements, levelUp, toast, $, esc, shuffle, pick, one, show, sky, navbar,
     renderMap, renderLeague, leagueMini, anyTask, harden, choice, validKey, srsHit, questEvent, plural, stopArena, seeded, today, dayKey,
-    weekStartDate, dkey, maybeInterstitial, rewarded, flag, nm, TEST, LESSONS, DECKS, ISL, T, FACTS, RIVALS, ACH, MT,
+    weekStartDate, dkey, maybeInterstitial, renderTourn, tournRow, rewarded, flag, nm, TEST, LESSONS, DECKS, ISL, T, FACTS, RIVALS, ACH, MT,
     get ART() { return ART; },
   };
   boot();

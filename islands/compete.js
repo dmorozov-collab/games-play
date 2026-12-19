@@ -691,7 +691,7 @@
   const BOSSES = {
     flags: ['🐉', 'Дракон-Знаменосец'], capitals: ['🏰', 'Хранитель столиц'], geo: ['🗺️', 'Великий Картограф'], money: ['🪙', 'Золотой Скряга'], bigger: ['🐘', 'Титан Материков'],
     space: ['👾', 'Пожиратель звёзд'], animals: ['🦍', 'Король джунглей'], math: ['🤖', 'Робот-Вычислитель'], lit: ['📖', 'Книжный исполин'], hist: ['🗿', 'Страж веков'],
-    art: ['🎭', 'Призрак музея'], science: ['🧪', 'Безумный алхимик'], dino: ['🦖', 'Тиранозавр Рекс'], sport: ['🥊', 'Непобедимый чемпион'], ocean: ['🐙', 'Кракен'],
+    art: ['🎭', 'Призрак музея'], science: ['🧪', 'Безумный алхимик'], dino: ['🦖', 'Тираннозавр Рекс'], sport: ['🥊', 'Непобедимый чемпион'], ocean: ['🐙', 'Кракен'],
     body: ['🦠', 'Вирус-гигант'], inv: ['⚙️', 'Механический колосс'],
   };
   const BOSS_HP = 2500;
@@ -868,6 +868,7 @@
     const day = I.today(), q = qotd()[day], B = bossWeek(), bh = Math.max(0, BOSS_HP - B.dmg);
     const rows = [
       ['qotd', '🌍', 'Вопросы дня для всех', q ? 'сегодня ' + q.score + ' очков · поделись результатом' : 'одинаковые 10 вопросов у всех игроков', !q],
+      ...(I.tournRow ? [((t) => ['week', '🏟️', t.name, t.sub, t.dot])(I.tournRow())] : []),
       ['link', '🔗', 'Дуэль с другом по ссылке', 'QR-код или ссылка, каждый на своём телефоне'],
       ['nearby', '📡', 'Игра рядом', nbBridge() ? 'до 6 телефонов по Wi‑Fi и Bluetooth' : 'в приложении на iPhone, без интернета'],
       ['party', '👨‍👩‍👧', 'Игра компанией', '2–6 игроков на одном телефоне'],
@@ -878,7 +879,7 @@
       ['race', '👻', 'Гонка с призраком', 'рекорд ' + (S().ghost ? S().ghost.score : 0)],
     ];
     const scr = sky($('<div class="screen with-nav"><div class="title">Соревнования</div><div class="lessons cmp-hub">' + I.leagueMini() + rows.map(([k, e, t, s, dot]) => '<button class="lesson-row" data-m="' + k + '"><span class="num">' + e + '</span><span class="flags"><span class="ltitle">' + esc(t) + (dot ? ' <i class="cmp-dot"></i>' : '') + '</span><small>' + esc(s) + '</small></span></button>').join('') + '</div></div>'));
-    const go = { qotd: renderQotdIntro, link: renderLinkIntro, nearby: renderNearbyIntro, party: renderPartySetup, cup: renderCupIntro, boss: renderBossIntro, bet: renderBetIntro, board: renderBoardIntro, race: renderRaceIntro };
+    const go = { week: () => I.renderTourn(), qotd: renderQotdIntro, link: renderLinkIntro, nearby: renderNearbyIntro, party: renderPartySetup, cup: renderCupIntro, boss: renderBossIntro, bet: renderBetIntro, board: renderBoardIntro, race: renderRaceIntro };
     scr.querySelectorAll('[data-m]').forEach((b) => (b.onclick = () => go[b.dataset.m]()));
     const lm = scr.querySelector('.league-mini'); if (lm) lm.onclick = I.renderLeague;
     show(scr);
