@@ -1,6 +1,7 @@
 // Checks that no test asks the same question twice and that questions about one card never stand next to each other.
 // Runs the real app in headless Chrome and builds every mode hundreds of times: lessons and master lessons of every
 // island (the seasonal one too), island trials, review, daily task, ladder, weekly tournament, competitions.
+// «Соедини пары» of the kind «картинка — название» (a card drawing and its title) is an error too.
 // A true/false form of a question counts as the same question. Math topics are skipped for «one card in a row»:
 // every math task is a new generated example. Mistakes asked again at the end of a lesson are not
 // built here (they are added while playing and marked retry).
@@ -38,6 +39,8 @@ const report = await page.evaluate((RUNS) => {
     runs[mode] = (runs[mode] || 0) + 1;
     const seen = new Set();
     ts.forEach((t, j) => {
+      // «Соедини пары» never asks to match a card's drawing with its title: that is guessing, not knowledge
+      if (t && t.kind === 'pairs' && /картинк|рисун/.test(t.sub || '')) note(mode, 'pairs «' + t.sub + '» in ' + where);
       if (!t) return;
       const b = I.qBase(t);
       if (seen.has(b)) note(mode, where + ': повтор «' + String(t.q || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 60) + '»');

@@ -294,7 +294,7 @@
   function pic(deck, id, cls, emo) {
     const real = realPic(deck + ':' + id, cls); if (real) return real;
     const sp = SPRITES[deck], i = FIDX[deck + ':' + id];
-    if (!sp || !ART[sp.key] || i === undefined) return emo;
+    if (!sp || !ART[sp.key] || i === undefined || i >= sp.cols * sp.rows) return emo; // new cards past the sheet: emoji
     const x = (i % sp.cols) / (sp.cols - 1) * 100, y = Math.floor(i / sp.cols) / (sp.rows - 1) * 100;
     return '<span class="pic ' + cls + '" style="background-image:url(' + ART[sp.key] + ');background-size:' + sp.cols * 100 + '% ' + sp.rows * 100 + '%;background-position:' + x + '% ' + y + '%"></span>';
   }
@@ -349,12 +349,8 @@
             .sort((a, b) => (a.q.lv || 2) - (b.q.lv || 2)).forEach((x) => { const k = kindOf(x.q); if (!k) return; (by[k] = by[k] || {}); if (!by[k][id]) by[k][id] = x; });
         });
         const kinds = Object.keys(by).map((k) => [k, Object.values(by[k])]).filter(([, v]) => new Set(v.map((x) => x.q.a)).size >= 3).sort((a, b) => b[1].length - a[1].length);
-        if (!kinds.length) {
-          // no plain facts to pair: a picture of the thing itself and its name (illustrated decks only), never an emoji
-          if (!SPRITES[deck] || !['animals', 'dino', 'space', 'ocean', 'body', 'sport'].includes(deck)) return null;
-          const four = ids.slice(0, 4);
-          return { kind: 'pairs', title: 'Соедини пары', sub: 'картинка — название', pairs: four.map((id) => ({ l: P(id, 'sm', ''), r: esc(F(id).name) })) };
-        }
+        // no plain facts to pair: an ordinary question instead. Never «card picture — card title»: that is guessing by the drawing
+        if (!kinds.length) return null;
         const [k, v] = kinds[0], seen = new Set(), got = [];
         shuffle(v).forEach((x) => { if (got.length < 4 && !seen.has(x.q.a)) { seen.add(x.q.a); got.push(x); } });
         return { kind: 'pairs', title: 'Соедини пары', sub: { year: 'что — в каком году', where: 'что — где', who: 'что — кто' }[k], lv: Math.max(...got.map((x) => x.q.lv || 2)), pairs: got.map((x) => ({ l: esc(F(x.id).name), r: esc(x.q.a) })) };
