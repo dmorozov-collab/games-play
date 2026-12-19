@@ -282,7 +282,7 @@
   const FIDX = {};
   // cards about a real work of art show the work itself (public domain): a painting of the Gallery, or a photo from
   // the sheet cards_real (sculptures and buildings, sources in CREDITS.md)
-  const REAL = { 'art:mona': 'mona', 'art:starry': 'starry', 'art:bogatyri': 'bogatyrs', 'art:bears': 'pinemorning', 'art:wave': 'ninthwave', 'art:rooks': 'rooks', 'art:malevich': 'blacksquare', 'art:rembrandt': 'nightwatch', 'art:monet': 'impression', 'art:leonardo': 'lastsupper', 'hist:pompeii': 'pompeii' };
+  const REAL = { 'art:mona': 'mona', 'art:starry': 'starry', 'art:bogatyri': 'bogatyrs', 'art:bears': 'pinemorning', 'art:wave': 'ninthwave', 'art:rooks': 'rooks', 'art:malevich': 'blacksquare', 'art:rembrandt': 'nightwatch', 'art:monet': 'impression', 'art:leonardo': 'lastsupper', 'art:repin': 'burlaki', 'art:brullov': 'pompeii', 'art:surikov': 'morozova', 'art:serov': 'peaches', 'art:levitan': 'eternal', 'art:kuindzhi': 'dnieper', 'art:vermeer': 'pearl', 'art:hokusai': 'greatwave', 'art:munch': 'scream', 'art:raphael': 'sistine', 'art:klimt': 'kiss', 'hist:pompeii': 'pompeii' };
   const REAL_PHOTO = { 'art:venus': 0, 'art:thinker': 1, 'art:horseman': 2, 'art:basil': 3, 'art:tajmahal': 4, 'art:hermitage': 5, 'art:michelangelo': 6, 'hist:pyramid': 7, 'hist:wall': 8, 'hist:eiffel': 9, 'hist:liberty': 10 };
   function realPic(key, cls) {
     const r = REAL[key];
