@@ -41,7 +41,7 @@
     ev_newyear: REMOTE + 'b8b26cef-a2df-4a93-af5c-30bc005fa7ee.webp',
     arch_frost: REMOTE + '640ef44e-5284-4f82-aab8-d5951472191c.webp',
     map_sky: REMOTE + '0aa2e4e0-fd92-4b5d-81da-105e56995966.webp',
-    map_isl: REMOTE + '8e5f436d-c9e2-4cc0-af85-c9c53616cedb.webp',
+    map_isl: REMOTE + '3faf2b1d-dbe9-4023-a593-1ba64158dc9f.webp',
     map_pen: REMOTE + '188fd7f7-3750-4fa2-85f0-997fcaf2a6ca.webp',
   };
   const ART = {};
@@ -82,9 +82,12 @@
     { id: 'review',   name: 'Повторение', page: 1, x: 42, y: 80, unlock: 1, mode: 'review' },
   ];
   const ISL = {}; ISLANDS.forEach((i) => (ISL[i.id] = i));
-  // islands cut out of the map art: [x, y, w, h] in % of the page, then offset and size in map_isl (atlas 2666x5124)
-  const ISL_ATLAS = [2666, 5124];
-  const ISL_SPRITE = {"space":[15.43,7.32,46.76,22.66,0,0,505,435],"capitals":[44.13,22.68,43.7,23.39,509,0,472,449],"flags":[12.28,39.29,44.17,23.75,985,0,477,456],"animals":[46.76,55.66,42.13,22.6,1466,0,455,434],"review":[17.0,73.6,49.91,23.39,1925,0,539,449],"ladder":[15.5,4.84,38.7,33.18,0,460,418,637],"bigger":[43.67,28.81,49.44,26.2,422,460,534,503],"money":[5.85,46.47,52.13,25.52,960,460,563,490],"geo":[38.13,62.04,56.2,31.98,1527,460,607,614],"hist":[6.87,12.03,53.15,28.96,0,1101,574,556],"lit":[42.0,26.0,52.5,32.92,578,1101,567,632],"math":[6.22,50.25,54.54,31.72,1149,1101,589,609],"duel":[37.0,14.98,57.96,31.98,0,1737,626,614],"blitz":[4.83,29.0,55.19,42.97,630,1737,596,825],"surv":[42.0,55.6,53.15,37.4,1230,1737,574,718],"art":[4.31,18.19,61.39,37.81,0,2566,663,726],"science":[33.85,46.34,62.41,39.79,667,2566,674,764],"dino":[6.02,12.17,51.94,28.8,0,3334,561,553],"sport":[41.0,30.0,53.8,30.0,565,3334,581,576],"riddle":[5.2,42.16,50.56,35.89,1150,3334,546,689],"chrono":[41.0,62.72,52.69,29.53,1700,3334,569,567],"gallery":[6.31,13.14,51.11,29.9,0,4027,552,574],"ocean":[47.0,22.56,47.22,26.25,556,4027,510,504],"body":[5.67,38.67,52.31,26.51,1070,4027,565,509],"truth":[50.94,50.3,44.17,24.69,1639,4027,477,474],"inv":[20.06,63.76,50.56,29.27,2120,4027,546,562],"cinema":[6.26,13.09,51.67,27.03,0,4605,558,519],"music":[46.0,32.91,48.43,25.1,562,4605,523,482],"cook":[5.43,50.14,52.5,26.09,1089,4605,567,501],"myth":[41.0,65.52,52.96,26.77,1660,4605,572,514]};
+  // islands drawn whole (one picture each in the atlas map_isl, 3200x3999): [x, y, w, h] in the atlas,
+  // then the rim of the island (widest row of grass) as a share of the picture: row, left, right. Bridges start at the rim.
+  const ISL_ATLAS = [3200, 3999];
+  const ISL_SPRITE = {"space":[0,0,597,700,0.527,0.015,0.998],"capitals":[0,2771,620,630,0.452,0.003,0.989],"flags":[624,3405,620,593,0.467,0.008,0.969],"animals":[1872,1408,620,677,0.43,0.032,0.989],"review":[2496,3405,620,516,0.419,0.0,0.998],"ladder":[601,0,505,700,0.659,0.018,0.962],"bigger":[1248,3405,620,593,0.474,0.002,0.998],"money":[1872,3405,620,583,0.491,0.006,0.997],"geo":[1248,2771,620,622,0.548,0.0,0.998],"hist":[0,3405,620,594,0.458,0.005,0.994],"lit":[1110,0,590,700,0.567,0.003,0.998],"math":[1872,2092,620,637,0.513,0.008,0.998],"duel":[1248,2092,620,648,0.461,0.008,0.987],"blitz":[1704,0,448,700,0.613,0.007,0.984],"surv":[2156,0,530,700,0.59,0.004,0.998],"art":[0,1408,620,680,0.465,0.027,0.995],"science":[0,704,580,700,0.546,0.0,0.981],"dino":[2496,1408,620,677,0.498,0.024,0.979],"sport":[1248,1408,620,678,0.497,0.003,0.998],"riddle":[584,704,509,700,0.614,0.008,0.998],"chrono":[2496,2092,620,637,0.488,0.002,0.997],"gallery":[1872,2771,620,618,0.435,0.008,0.994],"ocean":[1097,704,598,700,0.491,0.002,0.998],"body":[624,2771,620,626,0.482,0.003,0.998],"truth":[2318,704,620,691,0.443,0.002,0.976],"inv":[1699,704,615,700,0.374,0.008,0.995],"cinema":[624,1408,620,679,0.418,0.0,0.995],"music":[624,2092,620,650,0.492,0.003,0.998],"cook":[0,2092,620,675,0.459,0.013,0.985],"myth":[2496,2771,620,601,0.476,0.002,0.981]};
+  // where an island stands on its map page, in % of the page: centre x, centre y, width
+  const ISL_PLACE = {"space":[38.8,18.6,41.1],"capitals":[66.0,34.4,38.5],"flags":[34.4,51.2,38.9],"animals":[67.8,67.0,37.1],"review":[42.0,85.3,43.9],"ladder":[34.9,21.4,34.1],"bigger":[68.4,41.9,43.5],"money":[31.9,59.2,45.9],"geo":[66.2,78.0,49.5],"hist":[33.4,26.5,46.8],"lit":[68.2,42.5,46.2],"math":[33.5,66.1,48.0],"duel":[66.0,31.0,51.0],"blitz":[32.4,50.5,48.6],"surv":[68.6,74.3,46.8],"art":[35.0,37.1,54.0],"science":[65.1,66.2,54.9],"dino":[32.0,26.6,45.7],"sport":[67.9,45.0,47.3],"riddle":[30.5,60.1,44.5],"chrono":[67.3,77.5,46.4],"gallery":[31.9,28.1,45.0],"ocean":[70.6,35.7,41.6],"body":[31.8,51.9,46.0],"truth":[73.0,62.6,38.9],"inv":[45.3,78.4,44.5],"cinema":[32.1,26.6,45.5],"music":[70.2,45.5,42.6],"cook":[31.7,63.2,46.2],"myth":[67.5,78.9,46.6]};
   const DECKS = ['flags', 'capitals', 'animals', 'geo', 'space', 'bigger', 'money', 'math', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth'];
   // fact decks loaded from data/<deck>.json (cook and myth: when their files appear)
   const FACT_FILES = ['space', 'animals', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth', 'newyear'];
@@ -532,6 +535,43 @@
     const L = LESSONS[isl.id] || [], n = L.filter((_, i) => (state.stars[isl.id + ':' + i] || 0) > 0).length, p = L.length ? n / L.length : 0;
     return { s: Math.round((0.76 + 0.24 * p) * 100) / 100, done: p >= 1 };
   }
+  // rope bridges between neighbouring islands, drawn apart from the island pictures so they always reach from rim
+  // to rim, whatever size the islands are. Pages overlap by 10% of their height, so a bridge between two pages is
+  // drawn on both. Painter's order: an upper island, the bridge from it, the island below (the bridge lies on the
+  // upper rim and goes behind the lower one).
+  function mapBridges(map, placed) {
+    const H = 1600, top = (k) => -(k - 1) * 1440, gy = (p) => p.ry + top(p.page);
+    const order = placed.slice().sort((p, q) => gy(p) - gy(q));
+    order.forEach((p, i) => (p.el.style.zIndex = 2 * i + 2));
+    const end = (p, q) => {
+      // point on the rim ellipse facing the other island, a little inside so the bridge rests on the grass
+      const dx = q.rx - p.rx, dy = gy(q) - gy(p), th = Math.atan2(dy / p.b, dx / p.a);
+      return [p.rx + p.a * 0.84 * Math.cos(th), gy(p) + p.b * 0.84 * Math.sin(th)];
+    };
+    for (let i = 0; i + 1 < order.length; i++) {
+      const A = order[i], B = order[i + 1], P = end(A, B), Q = end(B, A);
+      const len = Math.hypot(Q[0] - P[0], Q[1] - P[1]); if (len < 20) continue;
+      const nx = -(Q[1] - P[1]) / len, ny = (Q[0] - P[0]) / len, sag = Math.min(70, len * 0.12);
+      const C = [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2 + sag];
+      const at = (t) => [(1 - t) * (1 - t) * P[0] + 2 * t * (1 - t) * C[0] + t * t * Q[0], (1 - t) * (1 - t) * P[1] + 2 * t * (1 - t) * C[1] + t * t * Q[1]];
+      const n = Math.max(4, Math.round(len / 19)), W = 15;
+      let planks = '';
+      for (let j = 1; j < n; j++) { const [x, y] = at(j / n); planks += 'M' + (x - nx * W).toFixed(1) + ' ' + (y - ny * W).toFixed(1) + 'L' + (x + nx * W).toFixed(1) + ' ' + (y + ny * W).toFixed(1); }
+      const rope = (k) => 'M' + (P[0] + nx * k).toFixed(1) + ' ' + (P[1] + ny * k).toFixed(1) + 'Q' + (C[0] + nx * k).toFixed(1) + ' ' + (C[1] + ny * k - 6).toFixed(1) + ' ' + (Q[0] + nx * k).toFixed(1) + ' ' + (Q[1] + ny * k).toFixed(1);
+      const post = (x, y) => '<path d="M' + x.toFixed(1) + ' ' + y.toFixed(1) + 'v-22" stroke="#5b3a22" stroke-width="6" stroke-linecap="round"/>';
+      const lo = Math.min(P[1], Q[1], C[1]) - 40, hi = Math.max(P[1], Q[1], C[1]) + 10;
+      [A.page, B.page].filter((k, j, a) => a.indexOf(k) === j).forEach((k) => {
+        const pg = map.querySelector('.p' + k); if (!pg || hi < top(k) || lo > top(k) + H) return;
+        const svg = $('<svg class="isl-bridge' + (A.locked || B.locked ? ' locked' : '') + '" viewBox="0 ' + top(k) + ' 900 ' + H + '" preserveAspectRatio="none" style="z-index:' + (2 * i + 3) + '">'
+          + '<path d="' + planks + '" stroke="#6b4426" stroke-width="13" opacity=".35" transform="translate(0 4)"/>'
+          + '<path d="' + planks + '" stroke="#b07a48" stroke-width="10"/>'
+          + '<path d="' + rope(W + 3) + rope(-W - 3) + '" fill="none" stroke="#5b3a22" stroke-width="3"/>'
+          + post(P[0] + nx * (W + 3), P[1] + ny * (W + 3)) + post(P[0] - nx * (W + 3), P[1] - ny * (W + 3)) + post(Q[0] + nx * (W + 3), Q[1] + ny * (W + 3)) + post(Q[0] - nx * (W + 3), Q[1] - ny * (W + 3))
+          + '</svg>');
+        pg.appendChild(svg);
+      });
+    }
+  }
   function renderMap() {
     const lv = level(state.xp);
     stopArena();
@@ -551,6 +591,7 @@
       map.querySelector('.p1').style.backgroundImage = 'url(' + ART.map + ')';
     }
     const grow0 = (() => { try { return JSON.parse(localStorage.getItem('islands.grow') || '{}'); } catch (e) { return {}; } })(), grow1 = {}, growing = [];
+    const placed = [];
     ISLANDS.filter((isl) => isl.mode || LESSONS[isl.id]).forEach((isl) => {
       const open = lv.l >= isl.unlock;
       let label = esc(isl.name);
@@ -564,16 +605,20 @@
       else label = ((state.crowns || {})[isl.id] ? '👑 ' : '') + label + ' <small>' + islandStars(isl.id) + '★</small>';
       if (!open && isl.mode) label = '🔒 ' + esc(isl.name) + ' <small>ур. ' + isl.unlock + '</small>';
       let hx = isl.x, hy = isl.y;
-      const sp = SPR && ISL_SPRITE[isl.id];
-      if (sp) {
-        const g = islandGrowth(isl, open), cx = sp[0] + sp[2] / 2, cy = sp[1] + sp[3] / 2;
+      const sp = SPR && ISL_SPRITE[isl.id], pl = ISL_PLACE[isl.id];
+      if (sp && pl) {
+        const g = islandGrowth(isl, open), [cx, cy, w] = pl, h = w * 9 / 16 * sp[3] / sp[2];
         hx = cx + (isl.x - cx) * g.s; hy = cy + (isl.y - cy) * g.s;
-        const [AW, AH] = ISL_ATLAS, pw = sp[6], ph = sp[7];
-        const el = $('<div class="isl-spr' + (g.locked ? ' locked' : '') + '" style="left:' + sp[0] + '%;top:' + sp[1] + '%;width:' + sp[2] + '%;height:' + sp[3] + '%;background-image:url(' + ART.map_isl + ');background-size:' + (AW / pw * 100) + '% ' + (AH / ph * 100) + '%;background-position:' + (sp[4] / (AW - pw) * 100) + '% ' + (sp[5] / (AH - ph) * 100) + '%">' + (g.done && ART.map_pen ? '<img class="isl-pen" alt="" src="' + ART.map_pen + '">' : '') + '</div>');
+        const [AW, AH] = ISL_ATLAS;
+        const el = $('<div class="isl-spr' + (g.locked ? ' locked' : '') + '" style="left:' + (cx - w / 2) + '%;top:' + (cy - h / 2) + '%;width:' + w + '%;height:' + h + '%;background-image:url(' + ART.map_isl + ');background-size:' + (AW / sp[2] * 100) + '% ' + (AH / sp[3] * 100) + '%;background-position:' + (sp[0] / (AW - sp[2]) * 100) + '% ' + (sp[1] / (AH - sp[3]) * 100) + '%">' + (g.done && ART.map_pen ? '<img class="isl-pen" alt="" src="' + ART.map_pen + '">' : '') + '</div>');
         const from = grow0[isl.id] || g.s;
         el.style.transform = 'scale(' + from + ')';
         grow1[isl.id] = g.s;
         if (from !== g.s) growing.push([el, g.s]);
+        // rim of the island on the page, in page units (900 × 1600), at its final size: bridges start there
+        const X = (v) => v * 9, Y = (v) => v * 16, l = cx - w / 2, t = cy - h / 2;
+        const rx = X(cx) + (X(l + w * (sp[5] + sp[6]) / 2) - X(cx)) * g.s, ry = Y(cy) + (Y(t + h * sp[4]) - Y(cy)) * g.s, a = X(w) * (sp[6] - sp[5]) / 2 * g.s;
+        placed.push({ isl, el, page: isl.page, rx, ry, a, b: a * 0.3, locked: !!g.locked });
         const pg = map.querySelector('.p' + isl.page); if (pg) pg.appendChild(el);
       }
       const b = $('<button class="hotspot ' + (open ? 'open' : 'locked') + '" data-isl="' + isl.id + '" style="left:' + hx + '%;top:' + hy + '%"><span class="hit"></span><span class="label">' + label + '</span></button>');
@@ -589,6 +634,7 @@
       };
       const pg = map.querySelector('.p' + isl.page); if (pg) pg.appendChild(b);
     });
+    if (placed.length) mapBridges(map, placed);
     show(map);
     if (SPR) {
       try { localStorage.setItem('islands.grow', JSON.stringify(grow1)); } catch (e) { /* private mode */ }
@@ -610,7 +656,12 @@
       app.appendChild(t);
       setTimeout(() => t.classList.add('gone'), state.lessonsDone ? 6000 : 15000);
     }
-    requestAnimationFrame(() => { map.scrollTop = mapScroll === null ? map.scrollHeight : mapScroll; });
+    requestAnimationFrame(() => {
+      map.scrollTop = mapScroll === null ? map.scrollHeight : mapScroll;
+      // a long label near the edge of a narrow screen moves inside it
+      const W = map.clientWidth;
+      map.querySelectorAll('.hotspot .label').forEach((lb) => { const r = lb.getBoundingClientRect(), d = r.right > W - 6 ? W - 6 - r.right : r.left < 6 ? 6 - r.left : 0; if (d) lb.style.marginLeft = 2 * d + 'px'; });
+    });
     map.addEventListener('scroll', () => (mapScroll = map.scrollTop), { passive: true });
   }
 
