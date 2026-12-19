@@ -192,10 +192,18 @@
       const n = marks.length, gap = 14, size = Math.min(80, (W - 220 - gap * (n - 1)) / n), x0 = (W - (n * size + (n - 1) * gap)) / 2;
       marks.forEach((m, i) => { ctx.fillStyle = m === 'g' ? '#5fa36a' : m === 'y' ? '#f2c14e' : '#d4675a'; roundRect(ctx, x0 + i * (size + gap), 630, size, size, 16); ctx.fill(); });
     }
-    ctx.fillStyle = '#4a3426'; ctx.font = font(900, 46); ctx.fillText(o.foot || 'Сможешь лучше?', W / 2, 800);
+    if (marks.length) {
+      const items = [['#5fa36a', 'верно до 5 с'], ['#f2c14e', 'верно дольше'], ['#d4675a', 'ошибка']];
+      ctx.font = font(700, 30); ctx.textAlign = 'left';
+      const ws = items.map(([, t]) => ctx.measureText(t).width), gap = 44, dot = 26;
+      let x = (W - (ws.reduce((a, b) => a + b, 0) + items.length * (dot + 12) + gap * (items.length - 1))) / 2;
+      items.forEach(([c, t], i) => { ctx.fillStyle = c; roundRect(ctx, x, 738, dot, dot, 7); ctx.fill(); ctx.fillStyle = '#7a5a44'; ctx.fillText(t, x + dot + 12, 762); x += dot + 12 + ws[i] + gap; });
+      ctx.textAlign = 'center';
+    }
+    ctx.fillStyle = '#4a3426'; ctx.font = font(900, 46); ctx.fillText(o.foot || 'Сможешь лучше?', W / 2, 830);
     if (o.url) {
-      qrDraw(ctx, o.url, W / 2 - 180, 850, 360);
-      ctx.fillStyle = '#7a5a44'; ctx.font = font(700, 30); ctx.fillText('Наведи камеру, чтобы сыграть', W / 2, 1255);
+      qrDraw(ctx, o.url, W / 2 - 170, 870, 340);
+      ctx.fillStyle = '#7a5a44'; ctx.font = font(700, 30); ctx.fillText('Наведи камеру, чтобы сыграть', W / 2, 1250);
     }
     return c;
   }
@@ -250,6 +258,7 @@
   const rScore = (r) => r.reduce((s, x) => s + (x > 0 ? 10 + speedPts(x * 100, QSEC) : 0), 0);
   const rRight = (r) => r.filter((x) => x > 0).length;
   const rMarks = (r) => r.map((x) => (x > 0 ? (x <= 50 ? 'g' : 'y') : 'r')).join('');
+  const LEGEND = '<div class="cmp-legend"><span><i class="g"></i>верно до 5 с</span><span><i class="y"></i>верно дольше</span><span><i class="r"></i>ошибка</span></div>';
   const markEmoji = (m) => m.split('').map((x) => (x === 'g' ? '🟩' : x === 'y' ? '🟨' : '🟥')).join('');
 
   // серия из 10 вопросов с таймером; ghost: чужие ответы для живого сравнения
@@ -284,7 +293,7 @@
   function renderQotdIntro() {
     stopAll();
     const day = I.today(), res = qotd()[day];
-    const scr = sky($('<div class="screen">' + topbar('<', titleBar('🌍 Вопросы дня', '🔥 ' + qotdStreak())) + '<div class="arena-intro"><div class="card facts" style="font-size:15px">Сегодня у <b>всех игроков одинаковые 10 вопросов</b>. Одна попытка в день, на вопрос 15 секунд. За верный ответ 10 очков и до 10 за скорость.<br>Сравни результат с друзьями: отправь картинку или вызови их на те же вопросы.</div>' + (res ? '<div class="card cmp-today"><div class="sub">Сегодня, ' + ruDate(day) + '</div><div class="cmp-big">' + res.score + '</div><div class="cmp-marks">' + markEmoji(rMarks(res.r)) + '</div><div class="sub">Новые вопросы завтра</div></div><button class="btn c2" data-share>Поделиться результатом</button><button class="btn c3" data-duel>Вызвать друга на эти вопросы</button>' : '<button class="btn primary" data-go>Начать</button>') + qotdHistory() + '</div></div>'));
+    const scr = sky($('<div class="screen">' + topbar('<', titleBar('🌍 Вопросы дня', '🔥 ' + qotdStreak())) + '<div class="arena-intro"><div class="card facts" style="font-size:15px">Сегодня у <b>всех игроков одинаковые 10 вопросов</b>. Одна попытка в день, на вопрос 15 секунд. За верный ответ 10 очков и до 10 за скорость.<br>Сравни результат с друзьями: отправь картинку или вызови их на те же вопросы.</div>' + (res ? '<div class="card cmp-today"><div class="sub">Сегодня, ' + ruDate(day) + '</div><div class="cmp-big">' + res.score + '</div><div class="cmp-marks">' + markEmoji(rMarks(res.r)) + '</div>' + LEGEND + '<div class="sub">Новые вопросы завтра</div></div><button class="btn c2" data-share>Поделиться результатом</button><button class="btn c3" data-duel>Вызвать друга на эти вопросы</button>' : '<button class="btn primary" data-go>Начать</button>') + qotdHistory() + '</div></div>'));
     scr.querySelector('.iconbtn').onclick = hub;
     const go = scr.querySelector('[data-go]');
     if (go) go.onclick = () => { const set = qotdSet(day); playSet({ keys: set.keys, seed: set.seed, onQuit: renderQotdIntro }, (r) => qotdEnd(day, set, r)); };
@@ -302,7 +311,7 @@
     Object.keys(qotd()).sort().slice(0, -40).forEach((k) => delete qotd()[k]);
     I.save();
     const xp = Math.round(score / 4);
-    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + owl() + '"><div class="title">🌍 Вопросы дня</div><div class="card statrow"><div><b>' + score + '</b>очков</div><div><b>' + rRight(r) + '/10</b>верно</div><div><b>+' + xp + '</b>опыта</div></div><div class="cmp-marks big">' + markEmoji(rMarks(r)) + '</div><div class="sub">🔥 Дней подряд: ' + qotdStreak() + '</div><button class="btn c2" data-share>Поделиться результатом</button><button class="btn c3" data-duel>Вызвать друга на эти вопросы</button><button class="btn primary">Готово</button></div></div>'));
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + owl() + '"><div class="title">🌍 Вопросы дня</div><div class="card statrow"><div><b>' + score + '</b>очков</div><div><b>' + rRight(r) + '/10</b>верно</div><div><b>+' + xp + '</b>опыта</div></div><div class="cmp-marks big">' + markEmoji(rMarks(r)) + '</div>' + LEGEND + '<div class="sub">🔥 Дней подряд: ' + qotdStreak() + '</div><button class="btn c2" data-share>Поделиться результатом</button><button class="btn c3" data-duel>Вызвать друга на эти вопросы</button><button class="btn primary">Готово</button></div></div>'));
     scr.querySelector('[data-share]').onclick = () => qotdShare(day);
     scr.querySelector('[data-duel]').onclick = () => askName((name) => sendDuel({ v: 1, id: randSeed(), k: set.keys, s: set.seed, t: 'Вопросы дня ' + ruDate(day), a: { n: name, r } }));
     scr.querySelector('.btn.primary').onclick = () => I.maybeInterstitial(renderQotdIntro);
@@ -314,7 +323,7 @@
     const set = qotdSet(day);
     const url = duelUrl({ v: 1, id: randSeed(), k: set.keys, s: set.seed, t: 'Вопросы дня ' + ruDate(day), a: { n: S().name || 'Друг', r: res.r } });
     const c = await resultCard({ title: 'Вопросы дня · ' + ruDate(day), big: res.score, bigSub: 'очков · ' + rRight(res.r) + ' из 10', marks: rMarks(res.r), url });
-    share({ text: 'Острова знаний · Вопросы дня ' + ruDate(day) + '\n' + markEmoji(rMarks(res.r)) + '\n' + res.score + ' очков. Сыграй те же вопросы:', url, canvas: c });
+    share({ text: 'Острова знаний · Вопросы дня ' + ruDate(day) + '\n' + markEmoji(rMarks(res.r)) + '\n🟩 верно до 5 с · 🟨 верно дольше · 🟥 ошибка\n' + res.score + ' очков. Сыграй те же вопросы:', url, canvas: c });
   }
 
   // ---------- 2. Дуэль по ссылке ----------

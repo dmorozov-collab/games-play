@@ -95,3 +95,7 @@
 .cmp-live span.me{background:#fff0c9;border-color:var(--gold2)}
 .cmp-app{display:block;text-align:center;text-decoration:none;color:var(--ink)}
 .cmp-app-note{font-size:12px;margin-top:-6px}
+.cmp-legend{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 12px;font-size:12px;font-weight:800;color:var(--ink2)}
+.cmp-legend span{display:flex;align-items:center;gap:4px}
+.cmp-legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
+.cmp-legend i.g{background:#5fa36a}.cmp-legend i.y{background:#f2c14e}.cmp-legend i.r{background:#d4675a}
