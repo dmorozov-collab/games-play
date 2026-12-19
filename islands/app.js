@@ -41,7 +41,7 @@
     ev_newyear: REMOTE + 'b8b26cef-a2df-4a93-af5c-30bc005fa7ee.webp',
     arch_frost: REMOTE + '640ef44e-5284-4f82-aab8-d5951472191c.webp',
     map_sky: REMOTE + '0aa2e4e0-fd92-4b5d-81da-105e56995966.webp',
-    map_isl: REMOTE + '3faf2b1d-dbe9-4023-a593-1ba64158dc9f.webp',
+    map_isl: REMOTE + 'd97a3f33-e622-47b3-86a8-3d856413708c.webp',
     cards_real: REMOTE + '892a3b91-563a-472a-9806-0f6203438049.webp',
     map_pen: REMOTE + '188fd7f7-3750-4fa2-85f0-997fcaf2a6ca.webp',
   };
@@ -62,6 +62,7 @@
     { id: 'inv',      name: 'Изобретения', page: 7, x: 60, y: 84, old: [7, 40, 84], unlock: 6, kind: 'facts' },
     { id: 'dino',     name: 'Динозавры',  page: 6, x: 32, y: 24, old: [6, 32, 24], unlock: 3, kind: 'facts' },
     { id: 'sport',    name: 'Спорт',      page: 6, x: 68, y: 52, old: [6, 69, 40], unlock: 4, kind: 'facts' },
+    { id: 'quote',    name: 'Кто сказал?', page: 5, x: 30, y: 76, unlock: 2, mode: 'quote' },
     { id: 'riddle',   name: 'Загадки Фили', page: 5, x: 68, y: 76, unlock: 2, mode: 'riddle', old: [6, 30, 57] },
     { id: 'chrono',   name: 'Машина времени', page: 6, x: 32, y: 80, old: [6, 70, 75], unlock: 5, mode: 'chrono' },
     { id: 'art',      name: 'Искусство',  page: 5, x: 69, y: 22, old: [5, 35, 28], unlock: 5, kind: 'facts' },
@@ -86,9 +87,9 @@
   // islands drawn whole (one picture each in the atlas map_isl, 3200x3999): [x, y, w, h] in the atlas,
   // then the rim of the island (widest row of grass) as a share of the picture: row, left, right. Bridges start at the rim.
   const ISL_ATLAS = [3200, 3999];
-  const ISL_SPRITE = {"space":[0,0,597,700,0.527,0.015,0.998],"capitals":[0,2771,620,630,0.452,0.003,0.989],"flags":[624,3405,620,593,0.467,0.008,0.969],"animals":[1872,1408,620,677,0.43,0.032,0.989],"review":[2496,3405,620,516,0.419,0.0,0.998],"ladder":[601,0,505,700,0.659,0.018,0.962],"bigger":[1248,3405,620,593,0.474,0.002,0.998],"money":[1872,3405,620,583,0.491,0.006,0.997],"geo":[1248,2771,620,622,0.548,0.0,0.998],"hist":[0,3405,620,594,0.458,0.005,0.994],"lit":[1110,0,590,700,0.567,0.003,0.998],"math":[1872,2092,620,637,0.513,0.008,0.998],"duel":[1248,2092,620,648,0.461,0.008,0.987],"blitz":[1704,0,448,700,0.613,0.007,0.984],"surv":[2156,0,530,700,0.59,0.004,0.998],"art":[0,1408,620,680,0.465,0.027,0.995],"science":[0,704,580,700,0.546,0.0,0.981],"dino":[2496,1408,620,677,0.498,0.024,0.979],"sport":[1248,1408,620,678,0.497,0.003,0.998],"riddle":[584,704,509,700,0.614,0.008,0.998],"chrono":[2496,2092,620,637,0.488,0.002,0.997],"gallery":[1872,2771,620,618,0.435,0.008,0.994],"ocean":[1097,704,598,700,0.491,0.002,0.998],"body":[624,2771,620,626,0.482,0.003,0.998],"truth":[2318,704,620,691,0.443,0.002,0.976],"inv":[1699,704,615,700,0.57,0.008,0.995],"cinema":[624,1408,620,679,0.418,0.0,0.995],"music":[624,2092,620,650,0.492,0.003,0.998],"cook":[0,2092,620,675,0.459,0.013,0.985],"myth":[2496,2771,620,601,0.476,0.002,0.981]};
+  const ISL_SPRITE = {"space":[0,0,597,700,0.527,0.015,0.998],"capitals":[0,2771,620,630,0.452,0.003,0.989],"flags":[624,3405,620,593,0.467,0.008,0.969],"animals":[1872,1408,620,677,0.43,0.032,0.989],"review":[2496,3405,620,516,0.419,0.0,0.998],"ladder":[601,0,505,700,0.659,0.018,0.962],"bigger":[1248,3405,620,593,0.474,0.002,0.998],"money":[1872,3405,620,583,0.491,0.006,0.997],"geo":[1248,2771,620,622,0.548,0.0,0.998],"hist":[0,3405,620,594,0.458,0.005,0.994],"lit":[1110,0,590,700,0.567,0.003,0.998],"math":[1872,2092,620,637,0.513,0.008,0.998],"duel":[1248,2092,620,648,0.461,0.008,0.987],"blitz":[1704,0,448,700,0.613,0.007,0.984],"surv":[2156,0,530,700,0.59,0.004,0.998],"art":[0,1408,620,680,0.465,0.027,0.995],"science":[0,704,580,700,0.546,0.0,0.981],"dino":[2496,1408,620,677,0.498,0.024,0.979],"sport":[1248,1408,620,678,0.497,0.003,0.998],"riddle":[584,704,509,700,0.614,0.008,0.998],"chrono":[2496,2092,620,637,0.488,0.002,0.997],"gallery":[1872,2771,620,618,0.435,0.008,0.994],"ocean":[1097,704,598,700,0.491,0.002,0.998],"body":[624,2771,620,626,0.482,0.003,0.998],"truth":[2318,704,620,691,0.443,0.002,0.976],"inv":[1699,704,615,700,0.57,0.008,0.995],"cinema":[624,1408,620,679,0.418,0.0,0.995],"music":[624,2092,620,650,0.492,0.003,0.998],"cook":[0,2092,620,675,0.459,0.013,0.985],"myth":[2496,2771,620,601,0.476,0.002,0.981],"quote":[2690,0,506,686,0.606,0.0,0.998]};
   // where an island stands on its map page, in % of the page: centre x, centre y, width
-  const ISL_PLACE = {"space":[38.8,18.6,41.1],"capitals":[66.0,34.4,38.5],"flags":[34.4,51.2,38.9],"animals":[67.8,67.0,37.1],"review":[42.0,85.3,43.9],"ladder":[34.9,17,34.1],"bigger":[68.4,38,43.5],"money":[31.9,58,45.9],"geo":[66.2,78,49.5],"hist":[66.6,22,46.8],"lit":[31.8,47,46.2],"math":[66.5,73,48.0],"duel":[34.0,24,51.0],"blitz":[67.6,50.5,48.6],"surv":[31.4,78,46.8],"art":[69,21,52],"science":[32,49,50],"dino":[32,22,44],"sport":[68,50,46],"riddle":[68,77,40],"chrono":[32,79,45],"gallery":[31.9,24,45.0],"ocean":[70.6,35.7,41.6],"body":[31.8,51.9,46.0],"truth":[73.0,62.6,38.9],"inv":[60,81,44.5],"cinema":[32.1,26.6,45.5],"music":[70.2,45.5,42.6],"cook":[31.7,63.2,46.2],"myth":[67.5,82,46.6]};
+  const ISL_PLACE = {"space":[38.8,18.6,41.1],"capitals":[66.0,34.4,38.5],"flags":[34.4,51.2,38.9],"animals":[67.8,67.0,37.1],"review":[42.0,85.3,43.9],"ladder":[34.9,17,34.1],"bigger":[68.4,38,43.5],"money":[31.9,58,45.9],"geo":[66.2,78,49.5],"hist":[66.6,22,46.8],"lit":[31.8,47,46.2],"math":[66.5,73,48.0],"duel":[34.0,24,51.0],"blitz":[67.6,50.5,48.6],"surv":[31.4,78,46.8],"art":[69,21,52],"science":[32,49,50],"dino":[32,22,44],"sport":[68,50,46],"riddle":[68,77,40],"chrono":[32,79,45],"gallery":[31.9,24,45.0],"ocean":[70.6,35.7,41.6],"body":[31.8,51.9,46.0],"truth":[73.0,62.6,38.9],"inv":[60,81,44.5],"cinema":[32.1,26.6,45.5],"music":[70.2,45.5,42.6],"cook":[31.7,63.2,46.2],"myth":[67.5,82,46.6],"quote":[29,74,38]};
   const DECKS = ['flags', 'capitals', 'animals', 'geo', 'space', 'bigger', 'money', 'math', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth'];
   // fact decks loaded from data/<deck>.json (cook and myth: when their files appear)
   const FACT_FILES = ['space', 'animals', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth', 'newyear'];
@@ -566,7 +567,7 @@
     if (!open) return { s: 0.8, locked: true };
     if (isl.mode === 'review') return { s: 1 };
     if (isl.mode) {
-      const b = isl.mode === 'ladder' ? state.ladderBest : isl.mode === 'gallery' ? Math.max(0, ...galBest()) : isl.mode === 'truth' ? state.truthBest : (isl.mode === 'riddle' || isl.mode === 'chrono') ? state[isl.mode + 'Best'] : MODES[isl.mode] ? MODES[isl.mode].best() : 0;
+      const b = isl.mode === 'ladder' ? state.ladderBest : isl.mode === 'gallery' ? Math.max(0, ...galBest()) : isl.mode === 'truth' ? state.truthBest : (isl.mode === 'riddle' || isl.mode === 'chrono' || isl.mode === 'quote') ? state[isl.mode + 'Best'] : MODES[isl.mode] ? MODES[isl.mode].best() : 0;
       return { s: b ? 1 : 0.88 };
     }
     const L = LESSONS[isl.id] || [], n = L.filter((_, i) => (state.stars[isl.id + ':' + i] || 0) > 0).length, p = L.length ? n / L.length : 0;
@@ -636,7 +637,7 @@
       else if (isl.mode === 'ladder') label += state.ladderBest ? ' <small>' + state.ladderBest + '/15</small>' : '';
       else if (isl.mode === 'gallery') { const b = Math.max(...galBest()); label = '🖼️ ' + label + (b ? ' <small>' + b + '</small>' : ''); }
       else if (isl.mode === 'truth') { const b = state.truthBest; label = '🎭 ' + label + (b ? ' <small>' + b + '</small>' : ''); }
-      else if (isl.mode === 'riddle' || isl.mode === 'chrono') { const b = state[isl.mode + 'Best']; label = (isl.mode === 'riddle' ? '🦉 ' : '⏳ ') + label + (b ? ' <small>' + b + '</small>' : ''); }
+      else if (isl.mode === 'riddle' || isl.mode === 'chrono' || isl.mode === 'quote') { const b = state[isl.mode + 'Best']; label = ({ riddle: '🦉 ', chrono: '⏳ ', quote: '💬 ' })[isl.mode] + label + (b ? ' <small>' + b + '</small>' : ''); }
       else if (MODES[isl.mode]) { const b = MODES[isl.mode].best(); label = MODES[isl.mode].e + ' ' + label + (b ? ' <small>' + (isl.mode === 'duel' ? (state.duelRank || 0) + '/' + RIVALS.length : b) + '</small>' : ''); }
       else if (!open) label = '🔒 ' + label + ' <small>ур. ' + isl.unlock + '</small>';
       else label = ((state.crowns || {})[isl.id] ? '👑 ' : '') + label + ' <small>' + islandStars(isl.id) + '★</small>';
@@ -666,7 +667,7 @@
         if (isl.mode === 'review') return startReview();
         if (isl.mode === 'ladder') return renderLadderIntro();
         if (MODES[isl.mode]) return renderArenaIntro(isl.mode);
-        if (isl.mode === 'riddle' || isl.mode === 'chrono') return renderModeIntro(isl.mode);
+        if (isl.mode === 'riddle' || isl.mode === 'chrono' || isl.mode === 'quote') return renderModeIntro(isl.mode);
         if (isl.mode === 'gallery') return renderGalleryIntro();
         if (isl.mode === 'truth') return renderTruthIntro();
         renderIsland(isl);
@@ -1798,7 +1799,7 @@
         return '<button class="lesson-row ' + (open ? '' : 'locked') + '" data-l="' + i + '"><span class="num">' + (open ? L.e : '🔒') + '</span><span class="flags"><span class="ltitle">' + L.name + '</span><small>' + (open ? L.d + (b[i] ? ' · рекорд ' + b[i] : '') : 'нужно ' + CHRONO_NEED + ' очков на уровне «' + CHRONO_LV[i - 1].name + '»') + '</small></span></button>';
       }).join('') + '<button class="lesson-row" data-y="1"><span class="num">🎯</span><span class="flags"><span class="ltitle">Угадай год</span><small>двигай ползунок: чем ближе, тем больше очков' + (state.yearBest ? ' · рекорд ' + state.yearBest : '') + '</small></span></button></div>';
     }
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">' + M.e + ' ' + M.name + '</div><div class="pill">рекорд ' + M.best + '</div></div><div class="arena-intro"><div class="card facts" style="font-size:15px">' + M.rules + '</div>' + (mode === 'chrono' ? rows : leagueMini() + '<button class="btn primary">Начать</button>' + (mode === 'riddle' && QUOTES.length ? '<div class="lessons"><button class="lesson-row" data-q="1"><span class="num">💬</span><span class="flags"><span class="ltitle">Кто сказал?</span><small>угадай автора знаменитой фразы' + (state.quoteBest ? ' · рекорд ' + state.quoteBest : '') + '</small></span></button></div>' : '')) + '</div></div>'));
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">' + M.e + ' ' + M.name + '</div><div class="pill">рекорд ' + M.best + '</div></div><div class="arena-intro"><div class="card facts" style="font-size:15px">' + M.rules + '</div>' + (mode === 'chrono' ? rows : leagueMini() + '<button class="btn primary">Начать</button>' + (mode === 'riddle' && QUOTES.length && !(ART.map_sky && ART.map_isl) ? '<div class="lessons"><button class="lesson-row" data-q="1"><span class="num">💬</span><span class="flags"><span class="ltitle">Кто сказал?</span><small>угадай автора знаменитой фразы' + (state.quoteBest ? ' · рекорд ' + state.quoteBest : '') + '</small></span></button></div>' : '')) + '</div></div>'));
     scr.querySelector('.iconbtn').onclick = renderMap;
     if (mode === 'riddle') scr.querySelector('.btn.primary').onclick = startRiddles;
     if (mode === 'quote') scr.querySelector('.btn.primary').onclick = startQuotes;
