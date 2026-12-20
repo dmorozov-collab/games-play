@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Builds the real pictures of American cards (English set) from Wikimedia Commons.
+"""Builds the real pictures of local cards of a content set from Wikimedia Commons.
+
+Sets: us (default, English set: tools/real_us.tsv -> img/cards_us.webp, data/en/real.json),
+es, pt, de (tools/real_<set>.tsv -> img/cards_<set>.webp, data/<set>/real.json). Pass the set as the first argument.
 
 Reads tools/real_us.tsv (cell, card key, what to show, Commons search). For every row it searches Commons files,
 takes the first image whose licence is public domain, CC0, CC BY or CC BY-SA, crops it to a square and puts it into
@@ -10,14 +13,16 @@ A row can name the exact Commons file instead of a search: put "File:Name.jpg" i
 Picked files are cached in tools/.real_us/ (not committed): run again after changing rows, only new rows download.
 Review the result: open tools/.real_us/contact.jpg and replace any wrong picture with an exact File: name.
 
-Usage: pip install pillow && python3 islands/tools/build_real_us.py
+Usage: pip install pillow && python3 islands/tools/build_real_us.py [us|es|pt|de]
 """
 import json, os, re, sys, io, time, urllib.parse, urllib.request
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, '..')
-CACHE = os.path.join(HERE, '.real_us')
+SET = sys.argv[1] if len(sys.argv) > 1 else 'us'
+LANGDIR = 'en' if SET == 'us' else SET
+CACHE = os.path.join(HERE, '.real_' + SET)
 COLS, CELL = 12, 256
 UA = 'KnowledgeIslandsQuiz/1.0 (educational quiz build script)'
 API = 'https://commons.wikimedia.org/w/api.php'
@@ -98,7 +103,7 @@ def square(img, portrait_bias):
 
 def main():
     os.makedirs(CACHE, exist_ok=True)
-    rows = [l.rstrip('\n').split('\t') for l in open(os.path.join(HERE, 'real_us.tsv'), encoding='utf-8') if l.strip() and not l.startswith('#')]
+    rows = [l.rstrip('\n').split('\t') for l in open(os.path.join(HERE, 'real_' + SET + '.tsv'), encoding='utf-8') if l.strip() and not l.startswith('#')]
     picked_path = os.path.join(CACHE, 'picked.json')
     picked = json.load(open(picked_path)) if os.path.exists(picked_path) else {}
     n = max(int(r[0]) for r in rows) + 1
@@ -130,11 +135,11 @@ def main():
         items[key] = cell
         credits.append('%d %s: %s, %s, %s' % (cell, key, p['title'].replace('File:', ''), p['artist'] or 'unknown author', p['lic']))
     os.makedirs(os.path.join(ROOT, 'img'), exist_ok=True)
-    sheet.save(os.path.join(ROOT, 'img', 'cards_us.webp'), quality=82, method=6)
+    sheet.save(os.path.join(ROOT, 'img', 'cards_' + SET + '.webp'), quality=82, method=6)
     sheet.resize((sheet.width // 3, sheet.height // 3)).save(os.path.join(CACHE, 'contact.jpg'), quality=85)
-    json.dump({'sheet': 'img/cards_us.webp', 'cols': COLS, 'items': items}, open(os.path.join(ROOT, 'data', 'en', 'real.json'), 'w'), ensure_ascii=False, indent=1)
-    open(os.path.join(HERE, 'real_us_credits.md'), 'w', encoding='utf-8').write(
-        '# Real pictures of American cards (English set), sheet img/cards_us.webp, Wikimedia Commons\n\n' + '\n'.join('- ' + c for c in credits) + '\n')
+    json.dump({'sheet': 'img/cards_' + SET + '.webp', 'cols': COLS, 'items': items}, open(os.path.join(ROOT, 'data', LANGDIR, 'real.json'), 'w'), ensure_ascii=False, indent=1)
+    open(os.path.join(HERE, 'real_' + SET + '_credits.md'), 'w', encoding='utf-8').write(
+        '# Real pictures of local cards (set ' + SET + '), sheet img/cards_' + SET + '.webp, Wikimedia Commons\n\n' + '\n'.join('- ' + c for c in credits) + '\n')
     print('pictures: %d of %d' % (len(items), len(rows)))
     if missing:
         print('no free picture found (card keeps its emoji, or set an exact File: name):')
