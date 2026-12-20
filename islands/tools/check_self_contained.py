@@ -40,7 +40,7 @@ LX = {
            r"(der|dieser) (film|roman)|(das|dieses) (bild|gemälde|lied|buch|gedicht|denkmal|märchen|ballett)|(die|diese) (oper|statue|schlacht)",
            r"gibt es|ist es|es ist|es gibt"),
 }
-GENERAL_X = set('''es/music:longest:0 es/music:longest:1 es/music:longest:h es/music:mussorgsky:0 es/hist:cuneiform:h pt/art:carlosgomes:1 pt/art:carlosgomes:h pt/lit:joaocabral:h pt/lit:miserables:h pt/music:octave:h pt/music:silence:h pt/music:mussorgsky:0 pt/myth:theseus:h pt/science:pasteur:1 pt/science:rust:1'''.split())
+GENERAL_X = set('''es/music:longest:0 es/music:longest:1 es/music:longest:h es/music:mussorgsky:0 es/hist:cuneiform:h pt/art:carlosgomes:1 pt/art:carlosgomes:h pt/lit:joaocabral:h pt/lit:miserables:h pt/music:octave:h pt/music:silence:h pt/music:mussorgsky:0 pt/myth:theseus:h pt/science:pasteur:1 pt/science:rust:1 de/art:poet:h de/art:piano:h de/hist:printing:1 de/inv:radio:1 de/inv:telescope:0 de/inv:duebel:h de/inv:rubik:1 de/inv:icecream:h de/lit:metamorfosis:h de/lit:grass:1 de/lit:miserables:0 de/lit:miserables:h de/music:silence:h de/music:mussorgsky:0 de/myth:zeus:h de/myth:hades:h de/science:celsius:h de/science:car:1 de/space:uranus:0 de/space:solareclipse:h'''.split())
 def stems_x(name):
     words = re.findall(r'[^\W\d_]+', name)
     return [w.lower()[:min(6, max(4, len(w) - 2))] for w in words if len(w) >= 4] + [' ' + w.lower() + ' ' for w in words if len(w) < 4 and w[0].isupper()]

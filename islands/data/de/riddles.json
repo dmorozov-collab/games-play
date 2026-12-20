@@ -1,0 +1,576 @@
+{
+ "riddles": [
+  {
+   "cat": "Land",
+   "a": "Japan",
+   "e": "🗾",
+   "clues": [
+    "Hier isst man mit Stäbchen und legt großen Wert auf Pünktlichkeit.",
+    "Man nennt es das Land der aufgehenden Sonne.",
+    "Die Hauptstadt ist Tokio."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Land",
+   "a": "Ägypten",
+   "e": "🏜️",
+   "clues": [
+    "Fast das ganze Land ist Wüste.",
+    "Hindurch fließt der Nil, der längste Fluss Afrikas.",
+    "Hier stehen die Pyramiden."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Land",
+   "a": "Australien",
+   "e": "🦘",
+   "clues": [
+    "Es ist ein Land und zugleich ein ganzer Kontinent.",
+    "Hier leben Koalas und Schnabeltiere.",
+    "Sein Wappentier ist das Känguru."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Land",
+   "a": "Italien",
+   "e": "🍕",
+   "clues": [
+    "Auf der Karte sieht es aus wie ein Stiefel.",
+    "Hier steht das Kolosseum.",
+    "Es ist die Heimat von Pizza und Spaghetti."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Land",
+   "a": "Deutschland",
+   "e": "🥨",
+   "clues": [
+    "Hier wurde der Buchdruck mit beweglichen Lettern erfunden.",
+    "Das Land hat 16 Bundesländer.",
+    "Die Hauptstadt ist Berlin."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Land",
+   "a": "Frankreich",
+   "e": "🥐",
+   "clues": [
+    "Von hier kommen Croissant und Baguette.",
+    "Sein Wappentier ist der Hahn.",
+    "In der Hauptstadt steht der Eiffelturm."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Land",
+   "a": "China",
+   "e": "🐉",
+   "clues": [
+    "Hier leben über eine Milliarde Menschen.",
+    "Hier wurden Papier und Kompass erfunden.",
+    "Hier wurde die Große Mauer gebaut."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Land",
+   "a": "Kanada",
+   "e": "🍁",
+   "clues": [
+    "Es ist das zweitgrößte Land der Welt.",
+    "Es hat unglaublich viele Seen, und der Lieblingssport ist Eishockey.",
+    "Auf der Flagge ist ein Ahornblatt."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Land",
+   "a": "Indien",
+   "e": "🐘",
+   "clues": [
+    "Hier spricht man Hunderte Sprachen.",
+    "Hier steht der Taj Mahal.",
+    "Die Kuh ist ein heiliges Tier."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Land",
+   "a": "Mexiko",
+   "e": "🌮",
+   "clues": [
+    "Es hat eine lange Grenze mit den USA.",
+    "Hier lebten die alten Maya und Azteken.",
+    "Von hier kommen Tacos und der Sombrero."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Land",
+   "a": "Argentinien",
+   "e": "🧉",
+   "clues": [
+    "Hier entstanden der Tango und Lionel Messi.",
+    "Die Südspitze, Feuerland, liegt nahe der Antarktis.",
+    "Die Hauptstadt ist Buenos Aires."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Land",
+   "a": "Peru",
+   "e": "🦙",
+   "clues": [
+    "Hier liegt der Titicacasee, den es sich mit Bolivien teilt.",
+    "Das berühmteste Gericht ist Ceviche.",
+    "Hier liegt Machu Picchu."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Tier",
+   "a": "Giraffe",
+   "e": "🦒",
+   "clues": [
+    "Ihr Herz wiegt etwa 11 Kilo.",
+    "Sie hat eine dunkelblaue Zunge von etwa 50 Zentimetern.",
+    "Sie ist das höchste Tier der Erde."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Tier",
+   "a": "Pinguin",
+   "e": "🐧",
+   "clues": [
+    "Er ist ein Vogel, der nicht fliegen, aber sehr gut tauchen kann.",
+    "Fast alle leben auf der Südhalbkugel.",
+    "Er watschelt in seinem schwarz-weißen „Frack“."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Tier",
+   "a": "Chamäleon",
+   "e": "🦎",
+   "clues": [
+    "Es kann mit jedem Auge gleichzeitig in eine andere Richtung schauen.",
+    "Es fängt Insekten mit einer langen, klebrigen Zunge.",
+    "Es kann seine Farbe wechseln."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Tier",
+   "a": "Elefant",
+   "e": "🐘",
+   "clues": [
+    "Er kann tiefe Töne mit den Füßen „hören“.",
+    "Er ist das größte Landtier.",
+    "Er hat einen Rüssel."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Tier",
+   "a": "Eule",
+   "e": "🦉",
+   "clues": [
+    "Sie kann den Kopf etwa eine Dreivierteldrehung wenden.",
+    "Sie fliegt völlig lautlos.",
+    "Sie ist ein Nachtvogel und gilt als weise."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Tier",
+   "a": "Wal",
+   "e": "🐋",
+   "clues": [
+    "Er atmet Luft, obwohl er im Wasser lebt.",
+    "Beim Ausatmen bläst er eine Fontäne.",
+    "Er ist das größte Tier der Erde."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Tier",
+   "a": "Biene",
+   "e": "🐝",
+   "clues": [
+    "Sie tanzt, um anderen zu zeigen, wo Blumen sind.",
+    "Sie lebt in einem Stock mit einer Königin.",
+    "Sie macht Honig."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Tier",
+   "a": "Oktopus",
+   "e": "🐙",
+   "clues": [
+    "Er hat drei Herzen und blaues Blut.",
+    "Er kann Tinte ausstoßen.",
+    "Er hat acht Arme."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Tier",
+   "a": "Kamel",
+   "e": "🐫",
+   "clues": [
+    "Es kann wochenlang ohne Trinken auskommen.",
+    "Man nennt es „Schiff der Wüste“.",
+    "Es hat einen oder zwei Höcker."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Tier",
+   "a": "Faultier",
+   "e": "🦥",
+   "clues": [
+    "Es klettert etwa einmal pro Woche vom Baum herunter.",
+    "Es ist eines der langsamsten Säugetiere.",
+    "Fast die ganze Zeit hängt es kopfüber an einem Ast."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Weltraum",
+   "a": "Mond",
+   "e": "🌙",
+   "clues": [
+    "Er zeigt der Erde immer dieselbe Seite.",
+    "Zwölf Menschen sind schon auf ihm gelaufen.",
+    "Er ist der natürliche Satellit der Erde."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Weltraum",
+   "a": "Mars",
+   "e": "🔴",
+   "clues": [
+    "Hier steht der höchste Vulkan des Sonnensystems, der Olympus Mons.",
+    "Roboter fahren auf ihm herum.",
+    "Er ist der rote Planet."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Weltraum",
+   "a": "Saturn",
+   "e": "🪐",
+   "clues": [
+    "Dieser Planet hat eine geringere Dichte als Wasser und würde in einer Riesenbadewanne schwimmen.",
+    "Er ist der sechste Planet von der Sonne aus.",
+    "Er hat die schönsten Ringe."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Weltraum",
+   "a": "Sonne",
+   "e": "☀️",
+   "clues": [
+    "Ihr Licht braucht etwa 8 Minuten bis zur Erde.",
+    "Sie ist ein Stern, kein Planet.",
+    "Sie ist der Mittelpunkt unseres Sonnensystems."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Weltraum",
+   "a": "Jupiter",
+   "e": "🌀",
+   "clues": [
+    "Auf ihm tobt ein Sturm, größer als die Erde, der Große Rote Fleck.",
+    "Er ist ein Gasriese.",
+    "Er ist der größte Planet des Sonnensystems."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Weltraum",
+   "a": "Komet",
+   "e": "☄️",
+   "clues": [
+    "Er ist ein „schmutziger Schneeball“ aus Eis und Staub.",
+    "Nähert er sich der Sonne, wächst ihm ein Schweif.",
+    "Er ist ein Besucher mit Schweif am Nachthimmel."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Erfindung",
+   "a": "Telefon",
+   "e": "📞",
+   "clues": [
+    "Durch es wurden 1876 die ersten Worte gesprochen.",
+    "Alexander Graham Bell ließ es patentieren.",
+    "Damit spricht man mit einem Freund in der Ferne."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Erfindung",
+   "a": "Rad",
+   "e": "🛞",
+   "clues": [
+    "Es ist etwa 5.500 Jahre alt.",
+    "Ohne es gäbe es weder Karren noch Fahrräder.",
+    "Es ist rund und dreht sich."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Erfindung",
+   "a": "Glühbirne",
+   "e": "💡",
+   "clues": [
+    "In den ersten glühte ein dünner Faden, wenn er heiß wurde.",
+    "Edison machte sie für die Haushalte praktisch.",
+    "Sie leuchtet, wenn man den Schalter drückt."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Erfindung",
+   "a": "Flugzeug",
+   "e": "✈️",
+   "clues": [
+    "Otto Lilienthal machte vorher Tausende Gleitflüge.",
+    "Die Brüder Wright flogen 1903 als Erste mit Motor.",
+    "Es bringt Passagiere durch den Himmel."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Erfindung",
+   "a": "Kompass",
+   "e": "🧭",
+   "clues": [
+    "Er wurde im alten China erfunden.",
+    "In ihm steckt eine magnetische Nadel.",
+    "Er zeigt, wo Norden ist."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Erfindung",
+   "a": "Uhr",
+   "e": "⏰",
+   "clues": [
+    "Vor langer Zeit baute man sie mit Sand und mit Wasser.",
+    "Sie hat ein Zifferblatt und Zeiger.",
+    "Sie zeigt die Zeit."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Erfindung",
+   "a": "Hängematte",
+   "e": "🌴",
+   "clues": [
+    "Die Ureinwohner Amerikas benutzten sie schon vor der Ankunft der Europäer.",
+    "Matrosen schliefen früher darin auf Segelschiffen.",
+    "Man spannt sie zwischen zwei Haken oder Bäume, und sie schaukelt."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Person",
+   "a": "Juri Gagarin",
+   "e": "🚀",
+   "clues": [
+    "Sein Flug dauerte 108 Minuten.",
+    "Vor dem Start sagte er: „Los geht's!“",
+    "Er war der erste Mensch im All."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Person",
+   "a": "Albert Einstein",
+   "e": "🧠",
+   "clues": [
+    "Er wurde in Ulm geboren.",
+    "Auf einem berühmten Foto streckt er die Zunge heraus.",
+    "Von ihm stammt die Formel E = mc²."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Person",
+   "a": "Christoph Kolumbus",
+   "e": "⛵",
+   "clues": [
+    "Er suchte einen Weg nach Asien und fand etwas anderes.",
+    "Er segelte mit drei Schiffen, das größte war die Santa María.",
+    "1492 erreichte er Amerika."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Person",
+   "a": "Dmitri Mendelejew",
+   "e": "🧪",
+   "clues": [
+    "Der Legende nach sah er seine Entdeckung im Traum.",
+    "Er war ein großer russischer Chemiker.",
+    "Er schuf das Periodensystem der Elemente."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Person",
+   "a": "Mozart",
+   "e": "🎼",
+   "clues": [
+    "Er komponierte schon mit fünf Jahren.",
+    "Er wurde in Salzburg in Österreich geboren.",
+    "Er schrieb die Oper „Die Zauberflöte“."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Person",
+   "a": "Leonardo da Vinci",
+   "e": "🎨",
+   "clues": [
+    "Er schrieb seine Notizen in Spiegelschrift.",
+    "Er entwarf Flugmaschinen.",
+    "Er malte die Mona Lisa."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Person",
+   "a": "Pelé",
+   "e": "⚽",
+   "clues": [
+    "Sein echter Name war Edson Arantes do Nascimento.",
+    "Er spielte fast seine ganze Karriere beim FC Santos.",
+    "Er ist der einzige Spieler mit drei WM-Titeln."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Märchen",
+   "a": "Rumpelstilzchen",
+   "e": "🔥",
+   "clues": [
+    "Er spinnt Stroh zu Gold.",
+    "Er verlangt das erste Kind der Königin.",
+    "Niemand darf seinen Namen erraten."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Märchen",
+   "a": "Hans und die Bohnenranke",
+   "e": "🌱",
+   "clues": [
+    "Er tauschte die Kuh der Familie gegen eine Handvoll Bohnen.",
+    "Ein Riese brüllte, er rieche Menschenfleisch.",
+    "Er kletterte an einer riesigen Pflanze bis in die Wolken."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Märchen",
+   "a": "Aschenputtel",
+   "e": "👠",
+   "clues": [
+    "Tauben halfen ihr, Linsen aus der Asche zu lesen.",
+    "Sie ging heimlich auf das Fest des Prinzen.",
+    "Sie verlor auf der Treppe einen Schuh."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Märchen",
+   "a": "Pinocchio",
+   "e": "🪵",
+   "clues": [
+    "Er wurde von einem Tischler namens Geppetto geschnitzt.",
+    "Eine Grille versuchte, sein Gewissen zu sein.",
+    "Seine Holznase wächst, wenn er lügt."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Märchen",
+   "a": "Rotkäppchen",
+   "e": "🧺",
+   "clues": [
+    "Sie brachte der Großmutter Kuchen und Wein.",
+    "Im Wald traf sie den Wolf.",
+    "Sie trug eine rote Kappe."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Märchen",
+   "a": "Goldlöckchen",
+   "e": "🐻",
+   "clues": [
+    "Sie ging in ein Haus im Wald, als niemand da war.",
+    "Sie probierte drei Teller Brei.",
+    "Sie lernte die drei Bären kennen."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Natur",
+   "a": "Regenbogen",
+   "e": "🌈",
+   "clues": [
+    "Er hat sieben Farben.",
+    "Er erscheint nach dem Regen, wenn die Sonne herauskommt.",
+    "Er ist ein bunter Bogen am Himmel."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Natur",
+   "a": "Vulkan",
+   "e": "🌋",
+   "clues": [
+    "Innen hat er einen Schlot und Magma.",
+    "Manchmal bricht er aus.",
+    "Er ist ein Berg, der Lava spuckt."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Natur",
+   "a": "Eisberg",
+   "e": "🧊",
+   "clues": [
+    "Etwa neun Zehntel liegen unter Wasser verborgen.",
+    "Die Titanic sank, nachdem sie einen gerammt hatte.",
+    "Er ist ein riesiger Berg aus Eis, der im Meer treibt."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Natur",
+   "a": "Kaktus",
+   "e": "🌵",
+   "clues": [
+    "Seine Blätter wurden zu Stacheln.",
+    "Er speichert Wasser im dicken Stamm.",
+    "Er wächst in der Wüste und sticht."
+   ],
+   "lv": 1
+  }
+ ]
+}

@@ -1,0 +1,2453 @@
+{
+ "lessons": [
+  {
+   "title": "Die Antike",
+   "items": [
+    {
+     "id": "pyramid",
+     "e": "🏜️",
+     "name": "Die Cheops-Pyramide",
+     "fact": "Die Große Pyramide von Gizeh wurde vor etwa 4.500 Jahren in Ägypten gebaut. Sie ist das einzige der sieben Weltwunder der Antike, das noch steht.",
+     "qs": [
+      {
+       "q": "In welchem Land steht die Große Pyramide von Gizeh?",
+       "a": "Ägypten",
+       "w": [
+        "Mexiko",
+        "Griechenland",
+        "Irak"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Weltwunder der Antike steht noch heute?",
+       "a": "Die Große Pyramide von Gizeh",
+       "w": [
+        "Der Koloss von Rhodos",
+        "Die Hängenden Gärten",
+        "Der Leuchtturm von Alexandria"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie lange war die Große Pyramide das höchste Bauwerk der Welt?",
+       "a": "Etwa 3.800 Jahre",
+       "w": [
+        "Etwa 100 Jahre",
+        "Etwa 500 Jahre",
+        "Etwa 10.000 Jahre"
+       ],
+       "x": "Die Pyramide entstand um 2560 v. Chr. Erst der Turm der Kathedrale von Lincoln in England, fertig um 1311, war höher.",
+       "lv": 4
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "Für welchen Pharao wurde die Große Pyramide gebaut?",
+      "a": "Cheops",
+      "w": [
+       "Tutanchamun",
+       "Ramses II.",
+       "Echnaton"
+      ],
+      "x": "Cheops ist die griechische Form des ägyptischen Namens Chufu. Die Pyramide ist etwa 4.500 Jahre alt.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "pharaoh",
+     "e": "👑",
+     "name": "Die Pharaonen",
+     "fact": "Die Könige des alten Ägypten hießen Pharaonen. Das Grab des Tutanchamun wurde 1922 fast unberührt gefunden.",
+     "qs": [
+      {
+       "q": "Wie hießen die Könige des alten Ägypten?",
+       "a": "Pharaonen",
+       "w": [
+        "Kaiser",
+        "Sultane",
+        "Konsuln"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wessen Grab wurde 1922 fast unberührt gefunden?",
+       "a": "Das von Tutanchamun",
+       "w": [
+        "Das von Ramses",
+        "Das von Kleopatra",
+        "Das von Cheops"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "Wie konnte man die ägyptischen Hieroglyphen endlich lesen?",
+      "a": "Champollion entzifferte sie mit dem Stein von Rosette",
+      "w": [
+       "Mit einem Wörterbuch aus der Bibliothek von Alexandria",
+       "Arabische Gelehrte übersetzten sie im Mittelalter",
+       "Man kann sie noch immer nicht lesen"
+      ],
+      "x": "Der Stein von Rosette trägt denselben Erlass in Hieroglyphen, in demotischer Schrift und auf Griechisch. Durch den Vergleich las Champollion 1822 die Hieroglyphen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "olympia",
+     "e": "🏅",
+     "name": "Die antiken Olympischen Spiele",
+     "fact": "Die ersten bekannten Olympischen Spiele fanden 776 v. Chr. im antiken Griechenland statt, in Olympia.",
+     "qs": [
+      {
+       "q": "Wo entstanden die Olympischen Spiele?",
+       "a": "Im antiken Griechenland",
+       "w": [
+        "Im alten Rom",
+        "In Ägypten",
+        "In China"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie hieß der Ort, an dem die antiken Olympischen Spiele stattfanden?",
+       "a": "Olympia",
+       "w": [
+        "Athen",
+        "Sparta",
+        "Troja"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "Welchem Gott waren die antiken Olympischen Spiele geweiht?",
+      "a": "Zeus",
+      "w": [
+       "Apollon",
+       "Ares",
+       "Poseidon"
+      ],
+      "x": "Die Spiele fanden im Heiligtum des Zeus in Olympia statt. Sein Tempel barg die Zeus-Statue des Phidias, eines der sieben Weltwunder. Deutsche Archäologen graben in Olympia seit 1875.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "rome",
+     "e": "🏛️",
+     "name": "Das alte Rom",
+     "fact": "Der Sage nach gründeten die Zwillinge Romulus und Remus Rom; eine Wölfin hatte sie gesäugt. Das Kolosseum bot Platz für etwa 50.000 Zuschauer.",
+     "qs": [
+      {
+       "q": "Welches Tier säugte der Sage nach Romulus und Remus?",
+       "a": "Eine Wölfin",
+       "w": [
+        "Eine Bärin",
+        "Eine Löwin",
+        "Eine Ziege"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt das große Amphitheater in Rom?",
+       "a": "Das Kolosseum",
+       "w": [
+        "Der Parthenon",
+        "Die Akropolis",
+        "Das Pantheon"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "Wer war der erste römische Kaiser?",
+      "a": "Augustus",
+      "w": [
+       "Julius Caesar",
+       "Nero",
+       "Romulus"
+      ],
+      "x": "Octavian, Caesars Adoptivsohn, besiegte seine Rivalen und erhielt 27 v. Chr. den Titel Augustus. Caesar war nie Kaiser. Städte wie Köln, Trier und Augsburg wurden von den Römern gegründet.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "wall",
+     "e": "🧱",
+     "name": "Die Chinesische Mauer",
+     "fact": "Die Chinesische Mauer wurde über 2.000 Jahre lang gebaut und erneuert. Sie zieht sich über Tausende Kilometer und schützte China vor Nomadenvölkern.",
+     "qs": [
+      {
+       "q": "Wovor schützte die Chinesische Mauer?",
+       "a": "Vor Angriffen von Nomaden",
+       "w": [
+        "Vor Hochwasser",
+        "Vor Piraten",
+        "Vor wilden Tieren"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie lange wurde an der Chinesischen Mauer gebaut?",
+       "a": "Über 2.000 Jahre",
+       "w": [
+        "10 Jahre",
+        "100 Jahre",
+        "50 Jahre"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "Was wurde dem Mörtel mancher Abschnitte der Chinesischen Mauer beigemischt?",
+      "a": "Klebreis",
+      "w": [
+       "Pech",
+       "Vulkanasche",
+       "Nur Stroh und Lehm"
+      ],
+      "x": "Die Baumeister der Ming-Dynastie mischten Klebreissuppe unter den Kalk. Der Mörtel wurde dadurch fester und wasserbeständiger.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "troy",
+     "e": "🐎",
+     "name": "Das Trojanische Pferd",
+     "fact": "Die Griechen versteckten sich in einem riesigen Holzpferd, um die Stadt Troja zu erobern. Homer erzählte vom Trojanischen Krieg.",
+     "qs": [
+      {
+       "q": "Welches „Geschenk“ ließen die Griechen den Trojanern?",
+       "a": "Ein Holzpferd",
+       "w": [
+        "Eine goldene Statue",
+        "Ein Schiff",
+        "Einen Elefanten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Dichter erzählte die Geschichte des Trojanischen Krieges?",
+       "a": "Homer",
+       "w": [
+        "Äsop",
+        "Sokrates",
+        "Platon"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "Wer fand im 19. Jahrhundert die Ruinen von Troja?",
+      "a": "Heinrich Schliemann",
+      "w": [
+       "Howard Carter",
+       "Arthur Evans",
+       "Jean-François Champollion"
+      ],
+      "x": "Der deutsche Kaufmann Schliemann vertraute Homer und grub am Hügel Hisarlık in der Türkei. Er fand Troja, zerstörte aber beim Graben die oberen Schichten.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Das Mittelalter",
+   "items": [
+    {
+     "id": "knights",
+     "e": "🛡️",
+     "name": "Die Ritter",
+     "fact": "Ritter waren Krieger in Rüstung, die einem König oder Herrn dienten. Viele lebten auf Burgen, die von einem Graben umgeben waren.",
+     "qs": [
+      {
+       "q": "Was umgab viele Burgen zum Schutz?",
+       "a": "Ein Wassergraben",
+       "w": [
+        "Ein Garten",
+        "Ein Feld",
+        "Ein Wald"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie hieß die Metallkleidung, die den Ritter schützte?",
+       "a": "Rüstung",
+       "w": [
+        "Tunika",
+        "Kutte",
+        "Toga"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "Wie viel wog ungefähr eine vollständige Plattenrüstung?",
+      "a": "20–25 kg",
+      "w": [
+       "80–100 kg",
+       "5 kg",
+       "50–60 kg"
+      ],
+      "x": "Das Gewicht verteilte sich über den ganzen Körper, sodass der Ritter laufen und allein aufs Pferd steigen konnte. Dass man Ritter mit einem Kran aufs Pferd hob, ist ein Mythos.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "vikings",
+     "e": "⛵",
+     "name": "Die Wikinger",
+     "fact": "Die Wikinger waren Seefahrer aus Skandinavien. Um das Jahr 1000 erreichte Leif Eriksson Nordamerika, 500 Jahre vor Kolumbus.",
+     "qs": [
+      {
+       "q": "Woher kamen die Wikinger?",
+       "a": "Aus Skandinavien",
+       "w": [
+        "Aus Spanien",
+        "Aus Afrika",
+        "Aus Indien"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher Wikinger erreichte als Erster Nordamerika?",
+       "a": "Leif Eriksson",
+       "w": [
+        "Rurik",
+        "Erik der Rote",
+        "Ragnar"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "Wie hieß die Wikingergarde der Kaiser von Konstantinopel?",
+      "a": "Warägergarde",
+      "w": [
+       "Prätorianergarde",
+       "Janitscharen",
+       "Mamluken"
+      ],
+      "x": "Die byzantinischen Kaiser vertrauten den Warägern mehr als einheimischen Wachen. Wikinger ritzten sogar Runen in den Marmor der Hagia Sophia. Ihr größter Handelsplatz in Deutschland war Haithabu bei Schleswig.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "karl",
+     "e": "👑",
+     "name": "Karl der Große",
+     "fact": "Karl der Große herrschte über ein Reich, das große Teile des heutigen Frankreichs, Deutschlands und Italiens umfasste. Am Weihnachtstag des Jahres 800 krönte ihn der Papst in Rom zum Kaiser.",
+     "qs": [
+      {
+       "q": "In welchem Jahr wurde Karl der Große zum Kaiser gekrönt?",
+       "a": "800",
+       "w": [
+        "1000",
+        "476",
+        "1200"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Stadt war Karls liebste Residenz, wo er auch begraben liegt?",
+       "a": "Aachen",
+       "w": [
+        "Paris",
+        "Rom",
+        "Köln"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welcher Papst krönte Karl den Großen?",
+      "a": "Leo III.",
+      "w": [
+       "Gregor VII.",
+       "Innozenz III.",
+       "Johannes Paul II."
+      ],
+      "lv": 3,
+      "x": "Karl förderte Schulen und Klöster, lernte aber erst spät und mühsam schreiben. Man nennt ihn „Vater Europas“; in Aachen wird jedes Jahr der Karlspreis für die Einigung Europas verliehen."
+     }
+    },
+    {
+     "id": "canossa",
+     "e": "❄️",
+     "name": "Der Gang nach Canossa",
+     "fact": "Im Winter 1077 zog König Heinrich IV. über die Alpen zur Burg Canossa in Italien. Er bat Papst Gregor VII., den Kirchenbann von ihm zu nehmen.",
+     "qs": [
+      {
+       "q": "Welcher König ging 1077 nach Canossa?",
+       "a": "Heinrich IV.",
+       "w": [
+        "Karl der Große",
+        "Friedrich Barbarossa",
+        "Otto der Große"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Zu wem ging Heinrich IV. nach Canossa?",
+       "a": "Zum Papst",
+       "w": [
+        "Zum Kaiser von Byzanz",
+        "Zum König von Frankreich",
+        "Zum Sultan"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie lange musste Heinrich IV. der Überlieferung nach vor der Burg Canossa im Schnee warten?",
+      "a": "Drei Tage",
+      "w": [
+       "Eine Stunde",
+       "Drei Monate",
+       "Ein Jahr"
+      ],
+      "lv": 3,
+      "x": "„Nach Canossa gehen“ heißt bis heute, sich demütig entschuldigen zu müssen. Bismarck sagte 1872 im Streit mit der Kirche: „Nach Canossa gehen wir nicht.“"
+     }
+    },
+    {
+     "id": "peste",
+     "e": "🐀",
+     "name": "Die Pest",
+     "fact": "Der Schwarze Tod (1347–1351) war eine Seuche, die etwa ein Drittel der Menschen in Europa tötete. Übertragen wurde sie von Flöhen, die auf Ratten lebten.",
+     "qs": [
+      {
+       "q": "Welche Tiere trugen die Flöhe, die die Pest verbreiteten?",
+       "a": "Ratten",
+       "w": [
+        "Katzen",
+        "Pferde",
+        "Tauben"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Etwa welcher Teil der Menschen in Europa starb am Schwarzen Tod?",
+       "a": "Etwa ein Drittel",
+       "w": [
+        "Fast niemand",
+        "Einer von tausend",
+        "Alle"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Von welcher Zahl auf Italienisch kommt das Wort „Quarantäne“?",
+      "a": "Vierzig Tage",
+      "w": [
+       "Vier Wochen",
+       "Vierzehn Tage",
+       "Hundert Tage"
+      ],
+      "lv": 3,
+      "x": "In Venedig mussten Schiffe aus Pestgebieten vierzig Tage, „quaranta giorni“, warten, bevor jemand an Land durfte. Nach einer Pest gelobten die Oberammergauer 1633 ihre Passionsspiele, die es bis heute gibt."
+     }
+    },
+    {
+     "id": "marcopolo",
+     "e": "🐫",
+     "name": "Marco Polo",
+     "fact": "Der Venezianer Marco Polo reiste bis nach China und lebte Jahre am Hof des Mongolenkaisers Kublai Khan. Sein Reisebericht ließ Europa vom Osten träumen.",
+     "qs": [
+      {
+       "q": "Aus welcher Stadt kam Marco Polo?",
+       "a": "Venedig",
+       "w": [
+        "Lissabon",
+        "Paris",
+        "London"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welches Land reiste Marco Polo und lebte dort viele Jahre?",
+       "a": "China",
+       "w": [
+        "Brasilien",
+        "Ägypten",
+        "Australien"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Wo diktierte Marco Polo das Buch über seine Reisen?",
+      "a": "In einem Gefängnis in Genua",
+      "w": [
+       "Auf einem Schiff",
+       "Am Hof in China",
+       "In einem Kloster"
+      ],
+      "lv": 3,
+      "x": "In einem Krieg zwischen Venedig und Genua gefangen, erzählte Marco Polo seine Abenteuer einem Zellengenossen, dem Schriftsteller Rustichello. Kolumbus nahm ein Exemplar des Buchs auf seine Reisen mit."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Große Entdecker",
+   "items": [
+    {
+     "id": "columbus",
+     "e": "🧭",
+     "name": "Christoph Kolumbus",
+     "fact": "1492 überquerte Christoph Kolumbus mit Unterstützung der Katholischen Könige Spaniens den Atlantik und erreichte Amerika, glaubte aber, in Asien zu sein.",
+     "qs": [
+      {
+       "q": "In welchem Jahr erreichte Kolumbus zum ersten Mal Amerika?",
+       "a": "1492",
+       "w": [
+        "1242",
+        "1612",
+        "1812"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wo glaubte Kolumbus angekommen zu sein?",
+       "a": "In Asien, in „Indien“",
+       "w": [
+        "In Afrika",
+        "In Australien",
+        "In der Antarktis"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "Wie hieß das Flaggschiff des Kolumbus?",
+      "a": "Santa María",
+      "w": [
+       "Victoria",
+       "Pinta",
+       "Mayflower"
+      ],
+      "x": "Die Santa María war das größte Schiff der Reise. Weihnachten 1492 lief sie vor der Insel auf Grund, die sich heute Haiti und die Dominikanische Republik teilen, und ging verloren. Der Name „Amerika“ steht zuerst auf einer Weltkarte des deutschen Kartografen Martin Waldseemüller von 1507.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "magellan",
+     "e": "🌍",
+     "name": "Ferdinand Magellan",
+     "fact": "Die Expedition des Portugiesen Ferdinand Magellan im Dienst Spaniens war die erste Weltumsegelung (1519–1522). Beendet hat sie der Baske Juan Sebastián Elcano.",
+     "qs": [
+      {
+       "q": "Welche Expedition schaffte die erste Weltumsegelung?",
+       "a": "Die von Magellan",
+       "w": [
+        "Die von Kolumbus",
+        "Die von Cook",
+        "Die von Vasco da Gama"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie lange dauerte die erste Weltumsegelung ungefähr?",
+       "a": "Etwa 3 Jahre",
+       "w": [
+        "3 Monate",
+        "10 Jahre",
+        "1 Monat"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "Was geschah mit Magellan selbst auf der Reise?",
+      "a": "Er starb auf den Philippinen",
+      "w": [
+       "Er kehrte als Held nach Spanien zurück",
+       "Er blieb in Brasilien",
+       "Er ertrank am Kap Hoorn"
+      ],
+      "x": "Magellan starb 1521 in einer Schlacht auf der Insel Mactan. Elcano kehrte 1522 mit nur 18 Männern auf der Victoria nach Spanien zurück.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "printing",
+     "e": "📖",
+     "name": "Der Buchdruck",
+     "fact": "Um 1450 erfand Johannes Gutenberg in Mainz eine Druckerpresse mit beweglichen Metalllettern. Bücher wurden so billig, dass viele Menschen sie kaufen konnten.",
+     "qs": [
+      {
+       "q": "Wer erfand in Europa den Buchdruck mit beweglichen Lettern?",
+       "a": "Johannes Gutenberg",
+       "w": [
+        "Isaac Newton",
+        "Thomas Edison",
+        "Galilei"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher Stadt baute Gutenberg seine Druckerpresse?",
+       "a": "Mainz",
+       "w": [
+        "Venedig",
+        "London",
+        "Paris"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "Welches war das erste große Buch, das Gutenberg druckte?",
+      "a": "Die Bibel",
+      "w": [
+       "Der Koran",
+       "Die Ilias",
+       "Ein Lateinwörterbuch"
+      ],
+      "x": "Die Gutenberg-Bibel erschien um 1455 in etwa 180 Exemplaren. Rund 50 sind erhalten, und jede ist Millionen wert. In Mainz kann man eine im Gutenberg-Museum sehen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "southpole",
+     "e": "❄️",
+     "name": "Der Südpol",
+     "fact": "Der norwegische Polarforscher Roald Amundsen erreichte 1911 als Erster den Südpol.",
+     "qs": [
+      {
+       "q": "Wer erreichte als Erster den Südpol?",
+       "a": "Roald Amundsen",
+       "w": [
+        "Robert Scott",
+        "Fridtjof Nansen",
+        "James Cook"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Aus welchem Land kam Roald Amundsen?",
+       "a": "Aus Norwegen",
+       "w": [
+        "Aus England",
+        "Aus Schweden",
+        "Aus Russland"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "Wer erreichte den Südpol als Zweiter und starb auf dem Rückweg?",
+      "a": "Robert Falcon Scott",
+      "w": [
+       "Ernest Shackleton",
+       "Fridtjof Nansen",
+       "Roald Amundsen"
+      ],
+      "x": "Scott kam einen Monat nach Amundsen an und fand die norwegische Flagge. Die fünf Männer seiner Gruppe starben auf dem Rückweg an Kälte und Hunger.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "everest",
+     "e": "🏔️",
+     "name": "Der Mount Everest",
+     "fact": "1953 bestiegen Edmund Hillary und Tenzing Norgay als Erste den Mount Everest, den höchsten Berg der Erde.",
+     "qs": [
+      {
+       "q": "Wer bestieg als Erster den Mount Everest?",
+       "a": "Hillary und Tenzing",
+       "w": [
+        "Amundsen und Scott",
+        "Gagarin und Titow",
+        "Armstrong und Aldrin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Jahr wurde der Everest zum ersten Mal bestiegen?",
+       "a": "1953",
+       "w": [
+        "1911",
+        "1961",
+        "1890"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "Wer bestieg den Everest zusammen mit Edmund Hillary?",
+      "a": "Tenzing Norgay",
+      "w": [
+       "Reinhold Messner",
+       "George Mallory",
+       "Jim Whittaker"
+      ],
+      "x": "Am 29. Mai 1953 standen der Neuseeländer Hillary und der Sherpa Tenzing Norgay auf dem Gipfel. Jahrelang wollten sie nicht sagen, wer zuerst oben war. Reinhold Messner bestieg ihn 1978 als Erster ohne Flaschensauerstoff.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "humboldt",
+     "e": "🌎",
+     "name": "Alexander von Humboldt",
+     "fact": "Der Berliner Alexander von Humboldt erforschte von 1799 bis 1804 Südamerika: den Orinoco, die Anden und den Urwald. Er gilt als Begründer der modernen Geografie.",
+     "qs": [
+      {
+       "q": "Welchen Kontinent erforschte Alexander von Humboldt auf seiner großen Reise?",
+       "a": "Südamerika",
+       "w": [
+        "Australien",
+        "Afrika",
+        "Die Antarktis"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was ist nach Alexander von Humboldt benannt?",
+       "a": "Eine Meeresströmung vor Südamerika",
+       "w": [
+        "Ein Planet",
+        "Ein Kontinent",
+        "Ein Ozean"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Auf welchen Vulkan stieg Humboldt 1802 höher als jeder Europäer vor ihm?",
+      "a": "Den Chimborazo",
+      "w": [
+       "Den Vesuv",
+       "Den Kilimandscharo",
+       "Den Ätna"
+      ],
+      "lv": 3,
+      "x": "Humboldt kam am Chimborazo bis auf fast 5.900 Meter. Nach ihm sind der Humboldtstrom, der Humboldtpinguin und viele Orte benannt. Sein Bruder Wilhelm gründete die Berliner Universität, die heute Humboldt-Universität heißt."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Deutschland bis 1800",
+   "items": [
+    {
+     "id": "luther",
+     "e": "📜",
+     "name": "Martin Luther",
+     "fact": "1517 veröffentlichte der Mönch Martin Luther in Wittenberg 95 Thesen gegen den Ablasshandel. Damit begann die Reformation.",
+     "qs": [
+      {
+       "q": "Wie viele Thesen veröffentlichte Luther 1517?",
+       "a": "95",
+       "w": [
+        "10",
+        "12",
+        "100"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wo übersetzte Luther das Neue Testament ins Deutsche?",
+       "a": "Auf der Wartburg",
+       "w": [
+        "Im Kölner Dom",
+        "Im Vatikan",
+        "Auf Schloss Neuschwanstein"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In welcher Zeit übersetzte Luther das Neue Testament?",
+      "a": "In etwa elf Wochen",
+      "w": [
+       "In zehn Jahren",
+       "In einem Tag",
+       "In zwei Jahren"
+      ],
+      "lv": 3,
+      "x": "Auf der Wartburg bei Eisenach versteckte er sich 1521 und 1522 als „Junker Jörg“. Seine Bibel prägte die deutsche Schriftsprache. Der 31. Oktober ist Reformationstag."
+     }
+    },
+    {
+     "id": "hanse",
+     "e": "⚓",
+     "name": "Die Hanse",
+     "fact": "Die Hanse war im Mittelalter ein mächtiger Bund von Kaufleuten und Städten an Nord- und Ostsee. Ihre „Königin“ war Lübeck, und ihr typisches Schiff war die Kogge.",
+     "qs": [
+      {
+       "q": "Welche Stadt nannte man „Königin der Hanse“?",
+       "a": "Lübeck",
+       "w": [
+        "München",
+        "Köln",
+        "Nürnberg"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie hieß das typische Handelsschiff der Hanse?",
+       "a": "Die Kogge",
+       "w": [
+        "Die Galeere",
+        "Die Karavelle",
+        "Die Dschunke"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wofür steht das H in den Autokennzeichen HH für Hamburg und HB für Bremen?",
+      "a": "Für „Hansestadt“",
+      "w": [
+       "Für „Hafen“",
+       "Für „Handel“",
+       "Für „Hauptstadt“"
+      ],
+      "lv": 3,
+      "x": "Die Hanse hatte Kontore in London, Brügge, Bergen und Nowgorod. In Lübeck steht noch das Holstentor, und viele Städte nennen sich bis heute stolz Hansestadt."
+     }
+    },
+    {
+     "id": "dreissig",
+     "e": "⚔️",
+     "name": "Der Dreißigjährige Krieg",
+     "fact": "Der Dreißigjährige Krieg (1618–1648) verwüstete weite Teile Deutschlands. Ganze Landstriche verloren einen großen Teil ihrer Bewohner.",
+     "qs": [
+      {
+       "q": "Womit begann der Dreißigjährige Krieg?",
+       "a": "Mit dem Prager Fenstersturz",
+       "w": [
+        "Mit dem Thesenanschlag",
+        "Mit dem Bau der Mauer",
+        "Mit Kolumbus' Reise"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In welchen Städten wurde der Westfälische Friede geschlossen?",
+       "a": "Münster und Osnabrück",
+       "w": [
+        "Berlin und Wien",
+        "Paris und London",
+        "Köln und Bonn"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In welchem Jahr endete der Dreißigjährige Krieg?",
+      "a": "1648",
+      "w": [
+       "1618",
+       "1700",
+       "1555"
+      ],
+      "lv": 2,
+      "x": "1618 warfen böhmische Adlige kaiserliche Beamte aus einem Fenster der Prager Burg; sie überlebten den Sturz. Der Westfälische Friede gilt als Beginn der modernen Diplomatie."
+     }
+    },
+    {
+     "id": "koelnerdom",
+     "e": "⛪",
+     "name": "Der Kölner Dom",
+     "fact": "Am Kölner Dom wurde 1248 zu bauen begonnen und erst 1880 wurde er fertig, über 600 Jahre später. Er birgt den Schrein mit den Reliquien der Heiligen Drei Könige.",
+     "qs": [
+      {
+       "q": "In welcher Stadt steht der Dom mit dem Dreikönigenschrein?",
+       "a": "Köln",
+       "w": [
+        "Mainz",
+        "Aachen",
+        "Trier"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wessen Reliquien liegen der Überlieferung nach im Kölner Dom?",
+       "a": "Die der Heiligen Drei Könige",
+       "w": [
+        "Die von Karl dem Großen",
+        "Die des heiligen Nikolaus",
+        "Die von Martin Luther"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welchen Rekord hatte der Kölner Dom nach seiner Vollendung 1880?",
+      "a": "Er war das höchste Gebäude der Welt",
+      "w": [
+       "Er war die größte Bibliothek der Welt",
+       "Er hatte die größte Orgel der Welt",
+       "Er war das älteste Gebäude der Welt"
+      ],
+      "lv": 3,
+      "x": "Mit 157 Metern war er vier Jahre lang das höchste Gebäude der Welt, bis zum Washington Monument. Jahrhundertelang stand ein Holzkran auf dem unfertigen Südturm. Seit 1996 ist der Dom Welterbe."
+     }
+    },
+    {
+     "id": "friedrich",
+     "e": "🎻",
+     "name": "Friedrich der Große",
+     "fact": "Friedrich II. war von 1740 bis 1786 König von Preußen. Er führte viele Kriege, spielte aber auch Querflöte, komponierte und schrieb mit Voltaire.",
+     "qs": [
+      {
+       "q": "Wie nannte das Volk Friedrich den Großen?",
+       "a": "Den Alten Fritz",
+       "w": [
+        "Den Eisernen Kanzler",
+        "Den Roten Baron",
+        "Den Schwarzen Prinzen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Instrument spielte Friedrich der Große?",
+       "a": "Die Querflöte",
+       "w": [
+        "Das Klavier",
+        "Die Trompete",
+        "Die Harfe"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was schaffte Friedrich der Große gleich nach seinem Amtsantritt 1740 weitgehend ab?",
+      "a": "Die Folter",
+      "w": [
+       "Die Steuern",
+       "Die Armee",
+       "Die Schulen"
+      ],
+      "lv": 3,
+      "x": "Friedrich führte drei Kriege um Schlesien. Er lud den französischen Philosophen Voltaire nach Potsdam ein und nannte sich den „ersten Diener des Staates“."
+     }
+    },
+    {
+     "id": "fugger",
+     "e": "💰",
+     "name": "Die Fugger",
+     "fact": "Die Augsburger Kaufmannsfamilie Fugger war um 1500 eine der reichsten der Welt. Jakob Fugger stiftete 1521 die Fuggerei, die älteste bestehende Sozialsiedlung der Welt.",
+     "qs": [
+      {
+       "q": "In welcher Stadt steht die Fuggerei?",
+       "a": "Augsburg",
+       "w": [
+        "Hamburg",
+        "Berlin",
+        "Dresden"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie viel Jahresmiete zahlt man in der Fuggerei?",
+       "a": "0,88 Euro",
+       "w": [
+        "880 Euro",
+        "88 Euro",
+        "8.800 Euro"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wessen Wahl zum Kaiser finanzierte Jakob Fugger 1519?",
+      "a": "Die von Karl V.",
+      "w": [
+       "Die von Karl dem Großen",
+       "Die von Napoleon",
+       "Die von Friedrich Barbarossa"
+      ],
+      "lv": 3,
+      "x": "Die Miete entspricht einem alten rheinischen Gulden. Dazu sollen die Bewohner täglich drei Gebete für die Stifter sprechen. Jakob Fugger nannte man „den Reichen“."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Auf dem Weg zur Demokratie",
+   "items": [
+    {
+     "id": "eisenbahn",
+     "e": "🚂",
+     "name": "Die erste deutsche Eisenbahn",
+     "fact": "Am 7. Dezember 1835 fuhr die erste deutsche Eisenbahn von Nürnberg nach Fürth. Die Lokomotive hieß „Adler“.",
+     "qs": [
+      {
+       "q": "Zwischen welchen Städten fuhr die erste deutsche Eisenbahn?",
+       "a": "Nürnberg und Fürth",
+       "w": [
+        "Berlin und Potsdam",
+        "Köln und Bonn",
+        "Hamburg und Lübeck"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie hieß die Lokomotive der ersten deutschen Eisenbahn?",
+       "a": "Adler",
+       "w": [
+        "Rakete",
+        "Blitz",
+        "Falke"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wo wurde die Lokomotive „Adler“ gebaut?",
+      "a": "In England, bei Robert Stephenson",
+      "w": [
+       "In Nürnberg",
+       "In Amerika",
+       "In Frankreich"
+      ],
+      "lv": 3,
+      "x": "Auch der Lokführer William Wilson kam aus England. Die Strecke war nur etwa 6 km lang. Ein Nachbau des Adlers steht im DB Museum in Nürnberg."
+     }
+    },
+    {
+     "id": "revolution1848",
+     "e": "🏛️",
+     "name": "Die Paulskirche 1848",
+     "fact": "1848 trat in der Frankfurter Paulskirche das erste frei gewählte gesamtdeutsche Parlament zusammen. Es schrieb eine Verfassung mit Grundrechten.",
+     "qs": [
+      {
+       "q": "In welcher Stadt tagte 1848 das erste deutsche Parlament?",
+       "a": "Frankfurt am Main",
+       "w": [
+        "Berlin",
+        "Wien",
+        "München"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Farben wurden 1848 zum Zeichen der Einheit und Freiheit?",
+       "a": "Schwarz-Rot-Gold",
+       "w": [
+        "Schwarz-Weiß-Rot",
+        "Blau-Weiß",
+        "Grün-Weiß-Rot"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wer lehnte 1849 die Kaiserkrone ab, die ihm das Parlament anbot?",
+      "a": "Friedrich Wilhelm IV. von Preußen",
+      "w": [
+       "Ludwig II. von Bayern",
+       "Wilhelm I.",
+       "Franz Joseph I."
+      ],
+      "lv": 3,
+      "x": "Der preußische König nannte die Krone aus dem Volk spöttisch einen „Reif aus Dreck und Letten“. Die Revolution scheiterte, doch ihre Grundrechte wurden Vorbild für spätere Verfassungen."
+     }
+    },
+    {
+     "id": "bismarck",
+     "e": "🎖️",
+     "name": "Otto von Bismarck",
+     "fact": "Otto von Bismarck einte Deutschland unter Preußens Führung. Am 18. Januar 1871 wurde der preußische König Wilhelm I. zum Deutschen Kaiser ausgerufen, und Bismarck wurde Reichskanzler.",
+     "qs": [
+      {
+       "q": "Wie nannte man Otto von Bismarck?",
+       "a": "Den Eisernen Kanzler",
+       "w": [
+        "Den Alten Fritz",
+        "Den Sonnenkönig",
+        "Den Großen Kurfürsten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wo wurde 1871 das Deutsche Kaiserreich ausgerufen?",
+       "a": "Im Spiegelsaal von Versailles",
+       "w": [
+        "Im Berliner Reichstag",
+        "In der Paulskirche",
+        "Im Kölner Dom"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was führte Bismarck in den 1880er Jahren als Erster ein?",
+      "a": "Die Kranken-, Unfall- und Rentenversicherung",
+      "w": [
+       "Das Frauenwahlrecht",
+       "Den Euro",
+       "Die Autobahn"
+      ],
+      "lv": 3,
+      "x": "Mit der Sozialversicherung wollte Bismarck die Arbeiter für den Staat gewinnen. Nach ihm sind Türme, Straßen und sogar der Bismarckhering benannt."
+     }
+    },
+    {
+     "id": "auswanderung",
+     "e": "🚢",
+     "name": "Auswanderung nach Amerika",
+     "fact": "Im 19. Jahrhundert wanderten über fünf Millionen Deutsche nach Amerika aus, vor allem in die USA. Viele fuhren von Bremerhaven und Hamburg ab.",
+     "qs": [
+      {
+       "q": "In welches Land wanderten im 19. Jahrhundert die meisten Deutschen aus?",
+       "a": "In die USA",
+       "w": [
+        "Nach Australien",
+        "Nach Japan",
+        "Nach Russland"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Von welchem Hafen fuhren viele Auswanderer ab?",
+       "a": "Bremerhaven",
+       "w": [
+        "München",
+        "Dresden",
+        "Frankfurt"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welche Herkunft geben in den USA bis heute die meisten Menschen an?",
+      "a": "Deutsche Vorfahren",
+      "w": [
+       "Italienische",
+       "Irische",
+       "Französische"
+      ],
+      "lv": 3,
+      "x": "Im Deutschen Auswandererhaus in Bremerhaven kann man die Reise nachempfinden. Die „Pennsylvania Dutch“ heißen so, weil „Dutch“ früher „Deutsch“ meinte."
+     }
+    },
+    {
+     "id": "kindergarten",
+     "e": "🧸",
+     "name": "Der Kindergarten",
+     "fact": "Friedrich Fröbel gründete 1840 in Bad Blankenburg in Thüringen den ersten Kindergarten. Kinder sollten dort spielen und lernen wie Pflanzen in einem Garten wachsen.",
+     "qs": [
+      {
+       "q": "Wer gründete den ersten Kindergarten?",
+       "a": "Friedrich Fröbel",
+       "w": [
+        "Maria Montessori",
+        "Martin Luther",
+        "Johann Pestalozzi"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt der Kindergarten auf Englisch?",
+       "a": "Kindergarten",
+       "w": [
+        "Kidsroom",
+        "Playhouse",
+        "Nursery Garden"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Welcher Staat verbot 1851 die Kindergärten?",
+      "a": "Preußen",
+      "w": [
+       "Bayern",
+       "Sachsen",
+       "Österreich"
+      ],
+      "lv": 4,
+      "x": "Preußen hielt die Kindergärten für gefährlich freigeistig; das Verbot galt bis 1860. Fröbel erfand auch Spielgaben wie Bauklötze, Kugeln und Würfel."
+     }
+    },
+    {
+     "id": "weimar",
+     "e": "🗳️",
+     "name": "Die Weimarer Republik",
+     "fact": "Nach dem Ersten Weltkrieg wurde Deutschland 1918 eine Republik. Im Januar 1919 durften Frauen zum ersten Mal wählen. Die Nationalversammlung tagte in Weimar.",
+     "qs": [
+      {
+       "q": "In welchem Jahr durften Frauen in Deutschland zum ersten Mal wählen?",
+       "a": "1919",
+       "w": [
+        "1871",
+        "1949",
+        "1968"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum heißt die erste deutsche Republik „Weimarer Republik“?",
+       "a": "Ihre Nationalversammlung tagte in Weimar",
+       "w": [
+        "Weimar war die Hauptstadt",
+        "Goethe gründete sie",
+        "Sie entstand in einem Hotel „Weimar“"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wer hielt 1919 als erste Frau eine Rede in einem deutschen Parlament?",
+      "a": "Marie Juchacz",
+      "w": [
+       "Rosa Luxemburg",
+       "Clara Zetkin",
+       "Sophie Scholl"
+      ],
+      "lv": 4,
+      "x": "Die Abgeordneten wichen den Unruhen in Berlin aus und tagten im Theater von Weimar. Marie Juchacz begann ihre Rede mit „Meine Herren und Damen!“, was den Saal zum Lachen brachte."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Erfindungen",
+   "items": [
+    {
+     "id": "wheel",
+     "e": "🛞",
+     "name": "Das Rad",
+     "fact": "Das Rad wurde vor etwa 5.500 Jahren in Mesopotamien erfunden, zwischen Euphrat und Tigris.",
+     "qs": [
+      {
+       "q": "Wo wurde das Rad nach Meinung der Forscher erfunden?",
+       "a": "In Mesopotamien",
+       "w": [
+        "In Amerika",
+        "In Australien",
+        "In Skandinavien"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie alt ist das Rad?",
+       "a": "Etwa 5.500 Jahre",
+       "w": [
+        "Etwa 500 Jahre",
+        "Etwa 100 Jahre",
+        "Etwa 50.000 Jahre"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "Wo fand man eines der ältesten Holzräder, etwa 5.100 Jahre alt?",
+      "a": "In einem Moor bei Ljubljana in Slowenien",
+      "w": [
+       "In der Großen Pyramide",
+       "In Stonehenge",
+       "In der Stadt Ur"
+      ],
+      "x": "Das Rad von Ljubljana blieb erhalten, weil das Moor keine Luft heranließ. Die Achse drehte sich mit dem Rad.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "paper",
+     "e": "📄",
+     "name": "Das Papier",
+     "fact": "Das Papier wurde vor etwa 2.000 Jahren im alten China erfunden. Vorher schrieben die Ägypter auf Papyrus.",
+     "qs": [
+      {
+       "q": "Wo wurde das Papier erfunden?",
+       "a": "In China",
+       "w": [
+        "In Ägypten",
+        "In Griechenland",
+        "In Rom"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Worauf schrieben die alten Ägypter?",
+       "a": "Papyrus",
+       "w": [
+        "Glas",
+        "Birkenrinde",
+        "Seide"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "Wem schreibt man die Erfindung des Papiers in China zu?",
+      "a": "Cai Lun",
+      "w": [
+       "Konfuzius",
+       "Qin Shihuangdi",
+       "Li Bai"
+      ],
+      "x": "Um das Jahr 105 beschrieb der Beamte Cai Lun, wie man Papier aus Rinde, Lumpen und alten Fischernetzen macht. Papier gab es schon vorher, aber er machte es billig. Die erste deutsche Papiermühle entstand 1390 in Nürnberg.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lamp",
+     "e": "💡",
+     "name": "Die Glühlampe",
+     "fact": "Viele Erfinder arbeiteten an der elektrischen Lampe. Thomas Edison baute 1879 in seinem Labor in Menlo Park in den USA eine praktische, langlebige Glühlampe.",
+     "qs": [
+      {
+       "q": "Welcher amerikanische Erfinder ist für die Glühlampe berühmt?",
+       "a": "Thomas Edison",
+       "w": [
+        "Henry Ford",
+        "Wilbur Wright",
+        "Samuel Morse"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie hieß Thomas Edisons Labor?",
+       "a": "Menlo Park",
+       "w": [
+        "Silicon Valley",
+        "Kitty Hawk",
+        "Cape Canaveral"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "Welches Problem der Glühlampe löste Edison?",
+      "a": "Sie leuchtete viele Stunden und war billig",
+      "w": [
+       "Sie leuchtete zum ersten Mal",
+       "Sie wurde bunt",
+       "Sie lief mit Batterien"
+      ],
+      "x": "Frühere Lampen brannten schnell durch. Edisons Team testete Tausende Stoffe und fand, dass verkohlter Bambus über 1.000 Stunden leuchten konnte.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "radio",
+     "e": "📻",
+     "name": "Das Radio",
+     "fact": "In den 1890er Jahren sandte Guglielmo Marconi Funksignale ohne Draht. 1901 schickte er ein Signal über den Atlantik. Die Grundlage hatte Heinrich Hertz gelegt, der in Karlsruhe die Funkwellen nachwies.",
+     "qs": [
+      {
+       "q": "Wer ist berühmt für die Erfindung des Radios?",
+       "a": "Guglielmo Marconi",
+       "w": [
+        "Thomas Edison",
+        "Alexander Graham Bell",
+        "Henry Ford"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welchen Ozean überquerte Marconis Funksignal 1901?",
+       "a": "Den Atlantik",
+       "w": [
+        "Den Pazifik",
+        "Den Indischen Ozean",
+        "Das Nordpolarmeer"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "Wegen wessen Arbeiten erklärte das Oberste Gericht der USA einige Radiopatente Marconis für ungültig?",
+      "a": "Nikola Tesla",
+      "w": [
+       "Thomas Edison",
+       "Albert Einstein",
+       "Benjamin Franklin"
+      ],
+      "x": "1943 entschied das Gericht, dass einige Ideen in Marconis Patenten nicht neu waren, teils wegen früherer Arbeiten von Tesla und anderen. Marconi hatte 1909 den Nobelpreis bekommen, zusammen mit dem Deutschen Ferdinand Braun.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "plane",
+     "e": "✈️",
+     "name": "Das Flugzeug",
+     "fact": "1903 flogen die Brüder Wright in den USA mit einem Motorflugzeug. Schon vorher hatte Otto Lilienthal Tausende Gleitflüge gemacht, von denen die Wrights lernten.",
+     "qs": [
+      {
+       "q": "Welche amerikanischen Brüder flogen 1903 mit einem Motorflugzeug?",
+       "a": "Die Brüder Wright",
+       "w": [
+        "Die Brüder Lumière",
+        "Die Brüder Grimm",
+        "Die Brüder Montgolfier"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher deutsche Graf baute ab 1900 lenkbare Luftschiffe?",
+       "a": "Ferdinand von Zeppelin",
+       "w": [
+        "Otto von Bismarck",
+        "Carl Benz",
+        "Gottlieb Daimler"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "Wie lange dauerte der erste Flug der Brüder Wright?",
+      "a": "12 Sekunden",
+      "w": [
+       "12 Minuten",
+       "2 Stunden",
+       "1 Minute"
+      ],
+      "x": "Am 17. Dezember 1903 flog Orville Wright 37 Meter in 12 Sekunden. Das erste Zeppelin-Luftschiff stieg 1900 über dem Bodensee auf.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "phone",
+     "e": "☎️",
+     "name": "Das Telefon",
+     "fact": "Alexander Graham Bell erhielt 1876 das Patent auf das Telefon. Die ersten Telefone übertrugen die Stimme über Drähte.",
+     "qs": [
+      {
+       "q": "Wer erhielt 1876 das Patent auf das Telefon?",
+       "a": "Alexander Graham Bell",
+       "w": [
+        "Thomas Edison",
+        "Guglielmo Marconi",
+        "Samuel Morse"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie übertrugen die ersten Telefone die Stimme?",
+       "a": "Über Drähte",
+       "w": [
+        "Über Funk",
+        "Über Satelliten",
+        "Mit der Post"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "Was waren Bells erste Worte am Telefon?",
+      "a": "„Mr. Watson, kommen Sie her, ich will Sie sehen“",
+      "w": [
+       "„Hallo, hören Sie mich, Mr. Watson?“",
+       "„Was hat Gott gewirkt!“",
+       "„Mary hatte ein kleines Lamm“"
+      ],
+      "x": "Im März 1876 rief Bell seinen Assistenten aus dem Nebenzimmer. „Was hat Gott gewirkt!“ war Morses erste Telegrafennachricht und „Mary hatte ein kleines Lamm“ die erste Aufnahme auf Edisons Phonograph.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Wunder der Geschichte",
+   "items": [
+    {
+     "id": "mendeleev",
+     "e": "🧪",
+     "name": "Das Periodensystem",
+     "fact": "1869 ordnete der russische Chemiker Dmitri Mendelejew die chemischen Elemente im Periodensystem.",
+     "qs": [
+      {
+       "q": "Wer schuf das Periodensystem der Elemente?",
+       "a": "Dmitri Mendelejew",
+       "w": [
+        "Isaac Newton",
+        "Marie Curie",
+        "Albert Einstein"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was ist im Periodensystem geordnet?",
+       "a": "Die chemischen Elemente",
+       "w": [
+        "Die Sterne",
+        "Die Pflanzen",
+        "Die Länder"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "Was war genial an Mendelejews Tabelle von 1869?",
+      "a": "Er ließ Lücken für unentdeckte Elemente und sagte ihre Eigenschaften voraus",
+      "w": [
+       "Sie enthielt schon alle Elemente",
+       "Sie folgte ausnahmslos dem Atomgewicht",
+       "Er sah sie vollständig im Traum"
+      ],
+      "x": "Mendelejew beschrieb das „Eka-Aluminium“ und das „Eka-Silicium“. Als Gallium und Germanium entdeckt wurden, passten ihre Eigenschaften zu seiner Vorhersage. Germanium fand 1886 der Deutsche Clemens Winkler in Freiberg.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "athens1896",
+     "e": "🏟️",
+     "name": "Die modernen Olympischen Spiele",
+     "fact": "Pierre de Coubertin ließ die Olympischen Spiele wieder aufleben. Die ersten modernen Spiele fanden 1896 in Athen statt.",
+     "qs": [
+      {
+       "q": "Wo fanden die ersten modernen Olympischen Spiele statt?",
+       "a": "In Athen",
+       "w": [
+        "In Paris",
+        "In London",
+        "In St. Louis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Jahr fanden die ersten modernen Olympischen Spiele statt?",
+       "a": "1896",
+       "w": [
+        "1776",
+        "1924",
+        "1980"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "Wer ließ die Olympischen Spiele wieder aufleben?",
+      "a": "Pierre de Coubertin",
+      "w": [
+       "König Georg I. von Griechenland",
+       "Die Vereinten Nationen",
+       "Baron Rothschild"
+      ],
+      "x": "Der französische Baron Pierre de Coubertin gründete 1894 das Internationale Olympische Komitee. Der US-Amerikaner James Connolly gewann 1896 den ersten Wettbewerb, den Dreisprung. Der Deutsche Carl Schuhmann siegte im Turnen und im Ringen.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "titanic",
+     "e": "🚢",
+     "name": "Die Titanic",
+     "fact": "Der riesige Ozeandampfer Titanic sank 1912 auf seiner ersten Fahrt nach New York, nachdem er einen Eisberg gerammt hatte.",
+     "qs": [
+      {
+       "q": "Warum sank die Titanic?",
+       "a": "Sie rammte einen Eisberg",
+       "w": [
+        "Ein Hurrikan erfasste sie",
+        "Piraten griffen sie an",
+        "Sie lief auf Grund"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Jahr sank die Titanic?",
+       "a": "1912",
+       "w": [
+        "1812",
+        "1945",
+        "1905"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Schiff kam als Erstes den Schiffbrüchigen der Titanic zu Hilfe?",
+       "a": "Die Carpathia",
+       "w": [
+        "Die Californian",
+        "Die Olympic",
+        "Die Lusitania"
+       ],
+       "x": "Die Carpathia fuhr mit voller Kraft durchs Eis und nahm etwa 700 Menschen aus den Rettungsbooten auf. Die Californian war näher, aber ihr Funker schlief.",
+       "lv": 4
+      }
+     ],
+     "pi": 32,
+     "qh": {
+      "q": "Wie viele Menschen starben ungefähr beim Untergang der Titanic?",
+      "a": "Etwa 1.500",
+      "w": [
+       "Etwa 300",
+       "Etwa 3.000",
+       "Etwa 700"
+      ],
+      "x": "An Bord waren etwa 2.200 Menschen, und die Rettungsboote hatten nur für die Hälfte Platz. Etwa 700 überlebten.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "eiffel",
+     "e": "🗼",
+     "name": "Der Eiffelturm",
+     "fact": "Der Eiffelturm wurde für die Weltausstellung 1889 in Paris gebaut. Nach 20 Jahren sollte er abgebaut werden, aber er blieb.",
+     "qs": [
+      {
+       "q": "Für welches Ereignis wurde der Eiffelturm gebaut?",
+       "a": "Für die Weltausstellung 1889",
+       "w": [
+        "Für die Olympischen Spiele",
+        "Für eine königliche Hochzeit",
+        "Für ein Kriegsende"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher Stadt steht der Eiffelturm?",
+       "a": "Paris",
+       "w": [
+        "London",
+        "Rom",
+        "Berlin"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "Wer zeichnete den ersten Entwurf des Eiffelturms?",
+      "a": "Zwei Ingenieure von Eiffels Firma, Koechlin und Nouguier",
+      "w": [
+       "Der Architekt Antoni Gaudí",
+       "Der Ingenieur Wladimir Schuchow",
+       "Der Architekt Le Corbusier"
+      ],
+      "x": "Die Ingenieure Maurice Koechlin und Émile Nouguier machten den ersten Entwurf. Eiffel kaufte die Rechte und setzte das Projekt durch. Eiffels Familie stammte ursprünglich aus der Eifel.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "liberty",
+     "e": "🗽",
+     "name": "Die Freiheitsstatue",
+     "fact": "Frankreich schenkte den USA 1886 die Freiheitsstatue. Sie steht auf Liberty Island im Hafen von New York.",
+     "qs": [
+      {
+       "q": "Welches Land schenkte den USA die Freiheitsstatue?",
+       "a": "Frankreich",
+       "w": [
+        "England",
+        "Italien",
+        "Spanien"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Im Hafen welcher Stadt steht die Freiheitsstatue?",
+       "a": "New York",
+       "w": [
+        "Washington",
+        "Boston",
+        "Chicago"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "Wer konstruierte das Eisengerüst im Inneren der Freiheitsstatue?",
+      "a": "Gustave Eiffel",
+      "w": [
+       "Auguste Rodin",
+       "Frédéric Bartholdi selbst",
+       "Thomas Edison"
+      ],
+      "x": "Der Bildhauer Bartholdi schuf die Kupferhaut, Eiffel das Eisengerüst. Die Haut hängt daran und kann im Wind schwingen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "pompeii",
+     "e": "🌋",
+     "name": "Pompeji",
+     "fact": "Im Jahr 79 begrub ein Ausbruch des Vesuvs die römische Stadt Pompeji unter Asche.",
+     "qs": [
+      {
+       "q": "Welcher Vulkan zerstörte Pompeji?",
+       "a": "Der Vesuv",
+       "w": [
+        "Der Ätna",
+        "Der Fuji",
+        "Der Krakatau"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Land liegt Pompeji heute?",
+       "a": "Italien",
+       "w": [
+        "Griechenland",
+        "Spanien",
+        "Türkei"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "Wie erhalten Archäologen die Gestalt der Bewohner von Pompeji?",
+      "a": "Sie gießen die Hohlräume in der Asche mit Gips aus",
+      "w": [
+       "Sie finden Mumien",
+       "Sie scannen Marmorstatuen",
+       "Sie kopieren Wandbilder"
+      ],
+      "x": "Die Körper zerfielen in der Asche und hinterließen Hohlräume. Seit 1863 gießen Archäologen sie mit Gips aus und erhalten genaue Abbilder.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Große Herrscher",
+   "items": [
+    {
+     "id": "alexander",
+     "e": "🗡️",
+     "name": "Alexander der Große",
+     "fact": "Mit 30 Jahren hatte Alexander der Große ein riesiges Reich von Griechenland bis Indien geschaffen. Sein Lehrer war der Philosoph Aristoteles.",
+     "qs": [
+      {
+       "q": "Wer war der Lehrer von Alexander dem Großen?",
+       "a": "Aristoteles",
+       "w": [
+        "Sokrates",
+        "Platon",
+        "Pythagoras"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie weit nach Osten kam das Heer Alexanders des Großen?",
+       "a": "Bis nach Indien",
+       "w": [
+        "Bis nach China",
+        "Bis nach Japan",
+        "Bis nach Sibirien"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "Wie hieß das berühmte Pferd Alexanders des Großen?",
+      "a": "Bukephalos",
+      "w": [
+       "Incitatus",
+       "Rosinante",
+       "Pegasus"
+      ],
+      "x": "Der Sage nach zähmte der junge Alexander das wilde Pferd, weil er merkte, dass es vor seinem eigenen Schatten scheute, und drehte es zur Sonne. Incitatus war das Pferd des Kaisers Caligula.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "caesar",
+     "e": "🏛️",
+     "name": "Julius Caesar",
+     "fact": "Julius Caesar war ein römischer Feldherr und Diktator. An den Iden des März 44 v. Chr. wurde er von Senatoren ermordet. Der Monat Juli ist nach ihm benannt.",
+     "qs": [
+      {
+       "q": "Welcher Monat ist nach Julius Caesar benannt?",
+       "a": "Juli",
+       "w": [
+        "Juni",
+        "März",
+        "August"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Von wem stammen die berühmten Worte „Ich kam, sah und siegte“?",
+       "a": "Von Julius Caesar",
+       "w": [
+        "Von Alexander dem Großen",
+        "Von Napoleon",
+        "Von Hannibal"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "Welchen Fluss überschritt Caesar 49 v. Chr. mit den Worten „Der Würfel ist gefallen“?",
+      "a": "Den Rubikon",
+      "w": [
+       "Den Tiber",
+       "Den Rhein",
+       "Den Po"
+      ],
+      "x": "Das römische Gesetz verbot einem Feldherrn, mit seinem Heer den Rubikon zu überschreiten. „Den Rubikon überschreiten“ heißt heute, eine Entscheidung ohne Rückweg zu treffen. Aus dem Namen „Caesar“ entstand das deutsche Wort „Kaiser“.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "genghis",
+     "e": "🏹",
+     "name": "Dschingis Khan",
+     "fact": "Dschingis Khan einte die mongolischen Stämme und schuf das größte zusammenhängende Landreich der Geschichte.",
+     "qs": [
+      {
+       "q": "Welches Volk einte Dschingis Khan?",
+       "a": "Die Mongolen",
+       "w": [
+        "Die Türken",
+        "Die Chinesen",
+        "Die Perser"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Enkel Dschingis Khans herrschte über China und empfing Marco Polo?",
+       "a": "Kublai Khan",
+       "w": [
+        "Batu Khan",
+        "Timur",
+        "Attila"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "Wie hieß Dschingis Khan, bevor er Großkhan wurde?",
+      "a": "Temüdschin",
+      "w": [
+       "Toktamisch",
+       "Ögedei",
+       "Subutai"
+      ],
+      "x": "Temüdschin erhielt 1206 den Titel Dschingis Khan. Ögedei war sein Sohn und Erbe, Subutai sein bester Feldherr.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "napoleon",
+     "e": "🎩",
+     "name": "Napoleon Bonaparte",
+     "fact": "Napoleon wurde auf Korsika geboren, wurde Kaiser der Franzosen und eroberte einen großen Teil Europas. In Deutschland ordnete er die Landkarte völlig neu.",
+     "qs": [
+      {
+       "q": "Auf welcher Insel wurde Napoleon geboren?",
+       "a": "Korsika",
+       "w": [
+        "Sizilien",
+        "Sardinien",
+        "Malta"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Reich endete 1806 unter Napoleons Druck?",
+       "a": "Das Heilige Römische Reich Deutscher Nation",
+       "w": [
+        "Das Römische Reich",
+        "Das Osmanische Reich",
+        "Das Britische Weltreich"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "In welcher Schlacht von 1815 wurde Napoleon endgültig besiegt?",
+      "a": "Waterloo",
+      "w": [
+       "Austerlitz",
+       "Borodino",
+       "Leipzig"
+      ],
+      "x": "Bei Waterloo in Belgien besiegten Wellingtons Heer und die Preußen unter Blücher Napoleon. 1813 hatte er schon die Völkerschlacht bei Leipzig verloren. Austerlitz war sein größter Sieg.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "cleopatra",
+     "e": "🐍",
+     "name": "Kleopatra",
+     "fact": "Kleopatra VII. war die letzte Herrscherin des alten Ägypten. Sie verbündete sich mit Julius Caesar und später mit Marcus Antonius und sprach viele Sprachen.",
+     "qs": [
+      {
+       "q": "Welches Land regierte Kleopatra?",
+       "a": "Ägypten",
+       "w": [
+        "Griechenland",
+        "Persien",
+        "Rom"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Mit welchem römischen Feldherrn verbündete sich Kleopatra nach Caesar?",
+       "a": "Marcus Antonius",
+       "w": [
+        "Augustus",
+        "Pompeius",
+        "Nero"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Von welchem Volk stammte Kleopatras Familie, die Ptolemäer?",
+      "a": "Von den Makedoniern",
+      "w": [
+       "Von den Ägyptern",
+       "Von den Römern",
+       "Von den Persern"
+      ],
+      "x": "Die Ptolemäer stammten von einem Feldherrn Alexanders des Großen ab. Kleopatra soll als Erste ihrer Familie Ägyptisch gelernt haben.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "adenauer",
+     "e": "🎩",
+     "name": "Konrad Adenauer",
+     "fact": "Konrad Adenauer war von 1949 bis 1963 der erste Bundeskanzler der Bundesrepublik Deutschland. Als er Kanzler wurde, war er schon 73 Jahre alt.",
+     "qs": [
+      {
+       "q": "Wer war der erste Bundeskanzler der Bundesrepublik?",
+       "a": "Konrad Adenauer",
+       "w": [
+        "Willy Brandt",
+        "Helmut Kohl",
+        "Ludwig Erhard"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher Stadt war Adenauer vorher Oberbürgermeister?",
+       "a": "Köln",
+       "w": [
+        "Berlin",
+        "München",
+        "Hamburg"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was erreichte Adenauer 1955 bei seiner Reise nach Moskau?",
+      "a": "Die Heimkehr der letzten deutschen Kriegsgefangenen",
+      "w": [
+       "Den Fall der Mauer",
+       "Die Gründung der EU",
+       "Die Olympischen Spiele für München"
+      ],
+      "lv": 3,
+      "x": "Etwa 10.000 Kriegsgefangene kehrten danach heim. Adenauer tüftelte auch gern und ließ sich im Ersten Weltkrieg eine Wurst aus Soja patentieren. Hauptstadt der Bundesrepublik wurde Bonn, nahe seinem Wohnort Rhöndorf."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Das 20. Jahrhundert",
+   "items": [
+    {
+     "id": "ww1",
+     "e": "💣",
+     "name": "Der Erste Weltkrieg",
+     "fact": "Der Erste Weltkrieg dauerte von 1914 bis 1918. Er begann nach der Ermordung des österreichischen Erzherzogs Franz Ferdinand in Sarajevo.",
+     "qs": [
+      {
+       "q": "In welchem Jahr begann der Erste Weltkrieg?",
+       "a": "1914",
+       "w": [
+        "1905",
+        "1917",
+        "1939"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wessen Ermordung löste den Ersten Weltkrieg aus?",
+       "a": "Die von Erzherzog Franz Ferdinand",
+       "w": [
+        "Die von Zar Nikolaus II.",
+        "Die von Kaiser Wilhelm II.",
+        "Die von Präsident Wilson"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Wo wurde der Waffenstillstand von 1918 unterzeichnet?",
+      "a": "In einem Eisenbahnwagen bei Compiègne",
+      "w": [
+       "Im Spiegelsaal von Versailles",
+       "In Berlin",
+       "In London"
+      ],
+      "x": "Die Kämpfe endeten am 11. November 1918 um 11 Uhr. Im selben Monat dankte Kaiser Wilhelm II. ab und ging in die Niederlande. Der Friedensvertrag wurde 1919 in Versailles unterzeichnet.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "dday",
+     "e": "🪖",
+     "name": "Der D-Day",
+     "fact": "Am 6. Juni 1944 landeten alliierte Truppen an den Stränden der Normandie in Frankreich. Der D-Day war die größte Landung über das Meer in der Geschichte.",
+     "qs": [
+      {
+       "q": "Wo landeten die Alliierten am D-Day?",
+       "a": "In der Normandie, Frankreich",
+       "w": [
+        "Auf Sizilien, Italien",
+        "In Pearl Harbor",
+        "In Berlin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "An welchem Tag war der D-Day?",
+       "a": "6. Juni 1944",
+       "w": [
+        "7. Dezember 1941",
+        "8. Mai 1945",
+        "4. Juli 1944"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welcher US-General führte die Landung am D-Day und wurde später Präsident?",
+      "a": "Dwight D. Eisenhower",
+      "w": [
+       "George Patton",
+       "Douglas MacArthur",
+       "Omar Bradley"
+      ],
+      "x": "Eisenhower führte die alliierten Truppen in Europa und wurde 1952 zum Präsidenten der USA gewählt. Seine Vorfahren stammten aus dem Saarland.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "weisserose",
+     "e": "🌹",
+     "name": "Die Weiße Rose",
+     "fact": "Die Weiße Rose war eine Widerstandsgruppe von Studenten in München. Mit Flugblättern riefen Sophie Scholl, ihr Bruder Hans und ihre Freunde 1942 und 1943 zum Widerstand gegen Hitler auf.",
+     "qs": [
+      {
+       "q": "In welcher Stadt wirkte die Weiße Rose?",
+       "a": "München",
+       "w": [
+        "Hamburg",
+        "Köln",
+        "Dresden"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Womit leisteten Sophie und Hans Scholl Widerstand?",
+       "a": "Mit Flugblättern",
+       "w": [
+        "Mit Waffen",
+        "Mit Radiosendungen",
+        "Mit Streiks"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Wo wurden die Geschwister Scholl im Februar 1943 entdeckt?",
+      "a": "Im Lichthof der Münchner Universität",
+      "w": [
+       "Am Hauptbahnhof",
+       "In einer Kirche",
+       "An der Grenze zur Schweiz"
+      ],
+      "lv": 3,
+      "x": "Die Geschwister warfen Flugblätter in den Lichthof und wurden vom Hausmeister erkannt. Wenige Tage später wurden sie hingerichtet. Viele Schulen in Deutschland tragen heute ihren Namen."
+     }
+    },
+    {
+     "id": "luftbruecke",
+     "e": "✈️",
+     "name": "Die Berliner Luftbrücke",
+     "fact": "1948 sperrte die Sowjetunion alle Land- und Wasserwege nach West-Berlin. Fast ein Jahr lang versorgten amerikanische und britische Flugzeuge die Stadt aus der Luft.",
+     "qs": [
+      {
+       "q": "Wie nannten die Berliner die Flugzeuge der Luftbrücke?",
+       "a": "Rosinenbomber",
+       "w": [
+        "Brotflieger",
+        "Himmelsbusse",
+        "Zuckervögel"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer sperrte 1948 die Wege nach West-Berlin?",
+       "a": "Die Sowjetunion",
+       "w": [
+        "Die USA",
+        "Frankreich",
+        "Großbritannien"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was warf der US-Pilot Gail Halvorsen für Kinder ab?",
+      "a": "Süßigkeiten an kleinen Fallschirmen",
+      "w": [
+       "Spielzeugflugzeuge",
+       "Bücher",
+       "Postkarten"
+      ],
+      "lv": 3,
+      "x": "In Spitzenzeiten landete in Berlin alle paar Minuten ein Flugzeug. Die Blockade endete im Mai 1949. Am Flughafen Tempelhof erinnert ein Denkmal an die Luftbrücke."
+     }
+    },
+    {
+     "id": "berlinwall",
+     "e": "🧱",
+     "name": "Die Berliner Mauer",
+     "fact": "Die Berliner Mauer teilte die Stadt von 1961 bis 1989 in Ost und West. Ihr Fall wurde zum Symbol für das Ende des Kalten Krieges.",
+     "qs": [
+      {
+       "q": "Welche Stadt wurde von 1961 bis 1989 durch eine Mauer geteilt?",
+       "a": "Berlin",
+       "w": [
+        "Wien",
+        "Warschau",
+        "Prag"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Jahr fiel die Berliner Mauer?",
+       "a": "1989",
+       "w": [
+        "1975",
+        "1991",
+        "1961"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Wie hieß der berühmteste Grenzübergang der Berliner Mauer für Ausländer?",
+      "a": "Checkpoint Charlie",
+      "w": [
+       "Brandenburger Tor",
+       "Checkpoint Alpha",
+       "Alexanderplatz"
+      ],
+      "x": "1961 standen sich am Checkpoint Charlie sowjetische und amerikanische Panzer gegenüber. 1987 sagte Präsident Reagan vor dem Brandenburger Tor: „Mr. Gorbachev, tear down this wall!“ Die Mauer fiel am Abend des 9. November 1989.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "einheit",
+     "e": "🤝",
+     "name": "Die Deutsche Einheit",
+     "fact": "Am 3. Oktober 1990 wurden die DDR und die Bundesrepublik wieder ein Staat. Dieser Tag ist seitdem Nationalfeiertag, der Tag der Deutschen Einheit.",
+     "qs": [
+      {
+       "q": "An welchem Tag ist der Tag der Deutschen Einheit?",
+       "a": "Am 3. Oktober",
+       "w": [
+        "Am 9. November",
+        "Am 1. Mai",
+        "Am 17. Juni"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele neue Bundesländer kamen 1990 dazu?",
+       "a": "Fünf",
+       "w": [
+        "Zwei",
+        "Zehn",
+        "Sechzehn"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welcher Vertrag mit den vier Siegermächten machte die Einheit möglich?",
+      "a": "Der Zwei-plus-Vier-Vertrag",
+      "w": [
+       "Der Versailler Vertrag",
+       "Der Westfälische Friede",
+       "Die Römischen Verträge"
+      ],
+      "lv": 3,
+      "x": "Die neuen Länder sind Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen; Berlin wurde wieder eine Stadt. Der 9. November kam als Feiertag nicht infrage, weil an ihm auch die Pogrome von 1938 geschahen."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Alte Kulturen",
+   "items": [
+    {
+     "id": "cuneiform",
+     "e": "🏺",
+     "name": "Die Sumerer",
+     "fact": "Die Sumerer lebten vor über 5.000 Jahren in Mesopotamien. Sie bauten die ersten Städte, erfanden die Keilschrift und teilten die Stunde in 60 Minuten.",
+     "qs": [
+      {
+       "q": "Welches Volk erfand die Keilschrift?",
+       "a": "Die Sumerer",
+       "w": [
+        "Die Ägypter",
+        "Die Phönizier",
+        "Die Hethiter"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Zwischen welchen Flüssen lag Mesopotamien?",
+       "a": "Euphrat und Tigris",
+       "w": [
+        "Nil und Jordan",
+        "Indus und Ganges",
+        "Gelber Fluss und Jangtse"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "Welches ist das berühmteste literarische Werk Mesopotamiens?",
+      "a": "Das Gilgamesch-Epos",
+      "w": [
+       "Das Totenbuch",
+       "Das Mahabharata",
+       "Die Ilias"
+      ],
+      "x": "Das Gedicht über Gilgamesch, König von Uruk, der das ewige Leben sucht, ist eine der ältesten Geschichten der Welt. Seine Tafeln fand man in der Bibliothek des assyrischen Königs Assurbanipal.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rosetta",
+     "e": "🪨",
+     "name": "Der Stein von Rosette",
+     "fact": "Der Stein von Rosette wurde 1799 in Ägypten gefunden. Er trägt denselben Text in drei Schriften und half, die ägyptischen Hieroglyphen zu lesen.",
+     "qs": [
+      {
+       "q": "Was half der Stein von Rosette zu entziffern?",
+       "a": "Die ägyptischen Hieroglyphen",
+       "w": [
+        "Die Maya-Schrift",
+        "Die Keilschrift",
+        "Die Wikingerrunen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Museum steht der Stein von Rosette?",
+       "a": "Im British Museum",
+       "w": [
+        "Im Louvre",
+        "Im Ägyptischen Museum in Kairo",
+        "Im Metropolitan Museum"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "Wer las 1822 als Erster die ägyptischen Hieroglyphen?",
+      "a": "Jean-François Champollion",
+      "w": [
+       "Howard Carter",
+       "Heinrich Schliemann",
+       "Thomas Young"
+      ],
+      "x": "Champollion verglich den griechischen Text mit den Hieroglyphen und erkannte, dass die Zeichen sowohl Laute als auch Wörter darstellen. Thomas Young war vorher schon weit gekommen, aber Champollion entschlüsselte das System.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "maya",
+     "e": "🌽",
+     "name": "Die Maya",
+     "fact": "Die Maya lebten in Mesoamerika. Sie bauten Stufenpyramiden, schufen eine Schrift und einen sehr genauen Kalender und kannten die Null.",
+     "qs": [
+      {
+       "q": "Wo lebten die alten Maya?",
+       "a": "In Mesoamerika",
+       "w": [
+        "Im Süden Afrikas",
+        "In Indien",
+        "In den Anden Perus"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Zahl nutzten die Maya lange vor den Europäern?",
+       "a": "Die Null",
+       "w": [
+        "Die Brüche",
+        "Die Logarithmen",
+        "Die negativen Zahlen"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "Welche Maya-Stadt mit der Kukulcán-Pyramide gehört zu den sieben neuen Weltwundern?",
+      "a": "Chichén Itzá",
+      "w": [
+       "Teotihuacán",
+       "Machu Picchu",
+       "Cusco"
+      ],
+      "x": "Zu den Tagundnachtgleichen bilden die Schatten der Pyramidenkanten eine Schlange, die die Treppe hinabzukriechen scheint. Eine der nur drei erhaltenen Maya-Handschriften, der Codex Dresdensis, liegt in Dresden.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "inca",
+     "e": "🦙",
+     "name": "Die Inka",
+     "fact": "Die Inka schufen ein riesiges Reich in den Anden. Ihre Stadt Machu Picchu liegt hoch in den Bergen Perus. Zahlen hielten sie mit Knoten in Schnüren fest, den Quipus.",
+     "qs": [
+      {
+       "q": "In welchem Land liegt Machu Picchu?",
+       "a": "Peru",
+       "w": [
+        "Mexiko",
+        "Chile",
+        "Bolivien"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie hielten die Inka Zahlen fest?",
+       "a": "Mit Knoten in Schnüren",
+       "w": [
+        "Mit Kerben in Stöcken",
+        "Mit Zeichen in Ton",
+        "Mit Perlen auf einem Abakus"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Welcher spanische Eroberer unterwarf das Inkareich?",
+      "a": "Francisco Pizarro",
+      "w": [
+       "Hernán Cortés",
+       "Vasco da Gama",
+       "Amerigo Vespucci"
+      ],
+      "x": "1532 nahm Pizarro mit weniger als 200 Mann den Inka-Herrscher Atahualpa gefangen. Cortés eroberte das Aztekenreich in Mexiko, nicht das der Inka.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "sparta",
+     "e": "🛡️",
+     "name": "Sparta",
+     "fact": "Sparta war ein griechischer Stadtstaat der Krieger. Jungen begannen mit sieben Jahren ihre militärische Ausbildung. König Leonidas und 300 Spartaner verteidigten den Pass der Thermopylen gegen die Perser.",
+     "qs": [
+      {
+       "q": "Wofür waren die Bewohner des alten Sparta berühmt?",
+       "a": "Für ihr Können im Krieg",
+       "w": [
+        "Für die Philosophie",
+        "Für den Seehandel",
+        "Für das Theater"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welchen Pass verteidigten die 300 Spartaner gegen die Perser?",
+       "a": "Die Thermopylen",
+       "w": [
+        "Marathon",
+        "Salamis",
+        "Die Dardanellen"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "Woher kommt das Wort „lakonisch“, das „wortkarg“ bedeutet?",
+      "a": "Von Lakonien, der Gegend um Sparta, wo man wenig sprach",
+      "w": [
+       "Vom Dichter Lakon",
+       "Vom lateinischen „lacus“",
+       "Von einem spartanischen Schwert"
+      ],
+      "x": "Als ein makedonischer König drohte: „Wenn ich in Lakonien einfalle, zerstöre ich Sparta“, antworteten die Spartaner mit einem einzigen Wort: „Wenn.“",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hannibal",
+     "e": "🐘",
+     "name": "Hannibal",
+     "fact": "218 v. Chr. überquerte der karthagische Feldherr Hannibal mit seinem Heer und Kriegselefanten die Alpen, um Rom anzugreifen.",
+     "qs": [
+      {
+       "q": "Welches Gebirge überquerte Hannibal mit seinen Elefanten?",
+       "a": "Die Alpen",
+       "w": [
+        "Die Pyrenäen",
+        "Den Kaukasus",
+        "Den Atlas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Aus welcher Stadt kam Hannibal?",
+       "a": "Aus Karthago",
+       "w": [
+        "Aus Athen",
+        "Aus Alexandria",
+        "Aus Sparta"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Wo schloss Hannibal 216 v. Chr. ein römisches Heer ein, in einer Schlacht, die Militärakademien bis heute studieren?",
+      "a": "Cannae",
+      "w": [
+       "Zama",
+       "Thermopylen",
+       "Actium"
+      ],
+      "x": "Bei Cannae umfasste Hannibals Heer die Römer von den Seiten und schloss eine doppelt so große Streitmacht ein. Bei Zama 202 v. Chr. besiegte Scipio Hannibal schließlich.",
+      "lv": 4
+     }
+    }
+   ]
+  }
+ ]
+}

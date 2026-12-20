@@ -1,0 +1,977 @@
+{
+ "quotes": [
+  {
+   "g": "lit",
+   "q": "Spieglein, Spieglein an der Wand, wer ist die Schönste im ganzen Land?",
+   "a": "Die Brüder Grimm",
+   "s": "„Schneewittchen“",
+   "lv": 1
+  },
+  {
+   "g": "lit",
+   "q": "Rapunzel, Rapunzel, lass mir dein Haar herunter!",
+   "a": "Die Brüder Grimm",
+   "s": "„Rapunzel“",
+   "lv": 1
+  },
+  {
+   "g": "lit",
+   "q": "Habe nun, ach! Philosophie, Juristerei und Medizin, und leider auch Theologie durchaus studiert, mit heißem Bemühn.",
+   "a": "Johann Wolfgang von Goethe",
+   "s": "„Faust I“, Fausts erster Monolog",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Das also war des Pudels Kern!",
+   "a": "Johann Wolfgang von Goethe",
+   "s": "„Faust I“, als Mephisto erscheint",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Wer reitet so spät durch Nacht und Wind? Es ist der Vater mit seinem Kind.",
+   "a": "Johann Wolfgang von Goethe",
+   "s": "Ballade „Erlkönig“, 1782",
+   "lv": 1
+  },
+  {
+   "g": "lit",
+   "q": "Die ich rief, die Geister, werd ich nun nicht los.",
+   "a": "Johann Wolfgang von Goethe",
+   "s": "Ballade „Der Zauberlehrling“, 1797",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Edel sei der Mensch, hilfreich und gut!",
+   "a": "Johann Wolfgang von Goethe",
+   "s": "Gedicht „Das Göttliche“",
+   "lv": 3
+  },
+  {
+   "g": "lit",
+   "q": "Freude, schöner Götterfunken, Tochter aus Elysium!",
+   "a": "Friedrich Schiller",
+   "s": "Gedicht „An die Freude“",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Die Axt im Haus erspart den Zimmermann.",
+   "a": "Friedrich Schiller",
+   "s": "„Wilhelm Tell“",
+   "lv": 3
+  },
+  {
+   "g": "lit",
+   "q": "Durch diese hohle Gasse muss er kommen.",
+   "a": "Friedrich Schiller",
+   "s": "„Wilhelm Tell“, Tell wartet auf Gessler",
+   "lv": 3
+  },
+  {
+   "g": "lit",
+   "q": "Der Mensch ist nur da ganz Mensch, wo er spielt.",
+   "a": "Friedrich Schiller",
+   "s": "„Über die ästhetische Erziehung des Menschen“",
+   "lv": 4
+  },
+  {
+   "g": "lit",
+   "q": "Dort, wo man Bücher verbrennt, verbrennt man auch am Ende Menschen.",
+   "a": "Heinrich Heine",
+   "s": "Tragödie „Almansor“, 1821",
+   "lv": 3
+  },
+  {
+   "g": "lit",
+   "q": "Ach, was muss man oft von bösen Kindern hören oder lesen!",
+   "a": "Wilhelm Busch",
+   "s": "„Max und Moritz“, Anfang",
+   "lv": 1
+  },
+  {
+   "g": "lit",
+   "q": "Dies war der erste Streich, doch der zweite folgt sogleich.",
+   "a": "Wilhelm Busch",
+   "s": "„Max und Moritz“",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Ich esse keine Suppe! Nein! Ich esse meine Suppe nicht!",
+   "a": "Heinrich Hoffmann",
+   "s": "„Der Struwwelpeter“, Suppen-Kaspar",
+   "lv": 1
+  },
+  {
+   "g": "lit",
+   "q": "Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt.",
+   "a": "Franz Kafka",
+   "s": "„Die Verwandlung“, erster Satz",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Jemand musste Josef K. verleumdet haben, denn ohne dass er etwas Böses getan hätte, wurde er eines Morgens verhaftet.",
+   "a": "Franz Kafka",
+   "s": "„Der Process“, erster Satz",
+   "lv": 3
+  },
+  {
+   "g": "lit",
+   "q": "Und der Haifisch, der hat Zähne.",
+   "a": "Bertolt Brecht",
+   "s": "„Die Moritat von Mackie Messer“",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Erst kommt das Fressen, dann kommt die Moral.",
+   "a": "Bertolt Brecht",
+   "s": "„Die Dreigroschenoper“",
+   "lv": 3
+  },
+  {
+   "g": "lit",
+   "q": "Es gibt nichts Gutes, außer: Man tut es.",
+   "a": "Erich Kästner",
+   "s": "Epigramm „Moral“",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Parole Emil!",
+   "a": "Erich Kästner",
+   "s": "„Emil und die Detektive“",
+   "lv": 1
+  },
+  {
+   "g": "lit",
+   "q": "Und jedem Anfang wohnt ein Zauber inne.",
+   "a": "Hermann Hesse",
+   "s": "Gedicht „Stufen“",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Kein Mensch muss müssen.",
+   "a": "Gotthold Ephraim Lessing",
+   "s": "„Nathan der Weise“",
+   "lv": 3
+  },
+  {
+   "g": "lit",
+   "q": "Aber das ist eine andere Geschichte und soll ein andermal erzählt werden.",
+   "a": "Michael Ende",
+   "s": "„Die unendliche Geschichte“",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Das ist ein weites Feld.",
+   "a": "Theodor Fontane",
+   "s": "„Effi Briest“, Lieblingssatz von Effis Vater",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Herr von Ribbeck auf Ribbeck im Havelland, ein Birnbaum in seinem Garten stand.",
+   "a": "Theodor Fontane",
+   "s": "Ballade, 1889",
+   "lv": 3
+  },
+  {
+   "g": "lit",
+   "q": "Ich lebe mein Leben in wachsenden Ringen.",
+   "a": "Rainer Maria Rilke",
+   "s": "„Das Stunden-Buch“",
+   "lv": 3
+  },
+  {
+   "g": "lit",
+   "q": "Weil, so schließt er messerscharf, nicht sein kann, was nicht sein darf.",
+   "a": "Christian Morgenstern",
+   "s": "Gedicht „Die unmögliche Tatsache“",
+   "lv": 4
+  },
+  {
+   "g": "lit",
+   "q": "Im Anfang war die Tat!",
+   "a": "Johann Wolfgang von Goethe",
+   "s": "„Faust I“, Faust übersetzt die Bibel",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "An einem Ort der Mancha, an dessen Namen ich mich nicht erinnern will …",
+   "a": "Miguel de Cervantes",
+   "s": "„Don Quijote“, erster Satz",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Man sieht nur mit dem Herzen gut. Das Wesentliche ist für die Augen unsichtbar.",
+   "a": "Antoine de Saint-Exupéry",
+   "s": "„Der kleine Prinz“, Worte des Fuchses",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Sein oder Nichtsein, das ist hier die Frage.",
+   "a": "William Shakespeare",
+   "s": "„Hamlet“",
+   "lv": 1
+  },
+  {
+   "g": "lit",
+   "q": "Die ganze Welt ist Bühne, und alle Fraun und Männer bloße Spieler.",
+   "a": "William Shakespeare",
+   "s": "„Wie es euch gefällt“",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Was ist ein Name? Was uns Rose heißt, wie es auch hieße, würde lieblich duften.",
+   "a": "William Shakespeare",
+   "s": "„Romeo und Julia“",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Nennt mich Ismael.",
+   "a": "Herman Melville",
+   "s": "„Moby Dick“, erster Satz",
+   "lv": 1
+  },
+  {
+   "g": "lit",
+   "q": "Es war die beste aller Zeiten, es war die schlechteste aller Zeiten.",
+   "a": "Charles Dickens",
+   "s": "„Eine Geschichte aus zwei Städten“, erster Satz",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Bitte, Sir, ich möchte noch etwas.",
+   "a": "Charles Dickens",
+   "s": "„Oliver Twist“",
+   "lv": 1
+  },
+  {
+   "g": "lit",
+   "q": "In einer Höhle in der Erde, da lebte ein Hobbit.",
+   "a": "J. R. R. Tolkien",
+   "s": "„Der Hobbit“, erster Satz",
+   "lv": 1
+  },
+  {
+   "g": "lit",
+   "q": "Nicht jeder, der wandert, ist verloren.",
+   "a": "J. R. R. Tolkien",
+   "s": "„Der Herr der Ringe“",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Der Große Bruder sieht dich.",
+   "a": "George Orwell",
+   "s": "„1984“",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Alle Tiere sind gleich, aber manche sind gleicher als andere.",
+   "a": "George Orwell",
+   "s": "„Farm der Tiere“",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Immer merkwürdiger!",
+   "a": "Lewis Carroll",
+   "s": "„Alice im Wunderland“",
+   "lv": 1
+  },
+  {
+   "g": "lit",
+   "q": "Wir sind hier alle verrückt.",
+   "a": "Lewis Carroll",
+   "s": "„Alice im Wunderland“, Worte der Grinsekatze",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Elementar, mein lieber Watson.",
+   "a": "Arthur Conan Doyle",
+   "s": "so schrieb er es nie; die Filme machten den Satz berühmt",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Wenn man das Unmögliche ausgeschlossen hat, muss das, was übrig bleibt, die Wahrheit sein, so unwahrscheinlich es auch ist.",
+   "a": "Arthur Conan Doyle",
+   "s": "„Das Zeichen der Vier“, Worte von Sherlock Holmes",
+   "lv": 3
+  },
+  {
+   "g": "lit",
+   "q": "Ein Mann kann vernichtet werden, aber nicht besiegt.",
+   "a": "Ernest Hemingway",
+   "s": "„Der alte Mann und das Meer“",
+   "lv": 3
+  },
+  {
+   "g": "lit",
+   "q": "Alle glücklichen Familien gleichen einander, jede unglückliche Familie ist auf ihre eigene Weise unglücklich.",
+   "a": "Lew Tolstoi",
+   "s": "„Anna Karenina“, erster Satz",
+   "lv": 4
+  },
+  {
+   "g": "lit",
+   "q": "Nirgends ist es so schön wie daheim.",
+   "a": "L. Frank Baum",
+   "s": "„Der Zauberer von Oz“, Worte von Dorothy",
+   "lv": 1
+  },
+  {
+   "g": "lit",
+   "q": "Es tut nicht gut, nur seinen Träumen nachzuhängen und zu vergessen zu leben.",
+   "a": "J. K. Rowling",
+   "s": "„Harry Potter und der Stein der Weisen“, Worte von Dumbledore",
+   "lv": 2
+  },
+  {
+   "g": "lit",
+   "q": "Sprach der Rabe: „Nimmermehr.“",
+   "a": "Edgar Allan Poe",
+   "s": "„Der Rabe“",
+   "lv": 1
+  },
+  {
+   "g": "lit",
+   "q": "Die Berichte über meinen Tod sind stark übertrieben.",
+   "a": "Mark Twain",
+   "s": "bekannte Fassung seiner Notiz an eine Zeitung, 1897",
+   "lv": 3
+  },
+  {
+   "g": "lit",
+   "q": "Viele Jahre später, vor dem Erschießungskommando, sollte Oberst Aureliano Buendía sich an jenen fernen Nachmittag erinnern, an dem sein Vater ihn mitnahm, um das Eis kennenzulernen.",
+   "a": "Gabriel García Márquez",
+   "s": "„Hundert Jahre Einsamkeit“, erster Satz",
+   "lv": 3
+  },
+  {
+   "g": "hist",
+   "q": "Ich bin ein Berliner.",
+   "a": "John F. Kennedy",
+   "s": "Rede vor dem Schöneberger Rathaus in West-Berlin, 1963",
+   "lv": 1
+  },
+  {
+   "g": "hist",
+   "q": "Niemand hat die Absicht, eine Mauer zu errichten.",
+   "a": "Walter Ulbricht",
+   "s": "Pressekonferenz, Juni 1961, zwei Monate vor dem Mauerbau",
+   "lv": 2
+  },
+  {
+   "g": "hist",
+   "q": "Das tritt nach meiner Kenntnis … ist das sofort, unverzüglich.",
+   "a": "Günter Schabowski",
+   "s": "Pressekonferenz am 9. November 1989 zur neuen Reiseregelung",
+   "lv": 2
+  },
+  {
+   "g": "hist",
+   "q": "Jetzt wächst zusammen, was zusammengehört.",
+   "a": "Willy Brandt",
+   "s": "nach dem Mauerfall, November 1989",
+   "lv": 2
+  },
+  {
+   "g": "hist",
+   "q": "Wir sind das Volk!",
+   "a": "Die Demonstranten in Leipzig",
+   "s": "Montagsdemonstrationen, 1989",
+   "lv": 2
+  },
+  {
+   "g": "hist",
+   "q": "Hier stehe ich, ich kann nicht anders.",
+   "a": "Martin Luther",
+   "s": "Reichstag zu Worms, 1521, so überliefert",
+   "lv": 3
+  },
+  {
+   "g": "hist",
+   "q": "Wer zu spät kommt, den bestraft das Leben.",
+   "a": "Michail Gorbatschow",
+   "s": "freie Wiedergabe seiner Worte in Ost-Berlin, Oktober 1989",
+   "lv": 3
+  },
+  {
+   "g": "hist",
+   "q": "Nicht durch Reden oder Majoritätsbeschlüsse werden die großen Fragen der Zeit entschieden, sondern durch Eisen und Blut.",
+   "a": "Otto von Bismarck",
+   "s": "Rede 1862",
+   "lv": 3
+  },
+  {
+   "g": "hist",
+   "q": "Nach Canossa gehen wir nicht.",
+   "a": "Otto von Bismarck",
+   "s": "Reichstag, 1872",
+   "lv": 3
+  },
+  {
+   "g": "hist",
+   "q": "Wir schaffen das.",
+   "a": "Angela Merkel",
+   "s": "Pressekonferenz, 2015",
+   "lv": 2
+  },
+  {
+   "g": "hist",
+   "q": "Ich bin der erste Diener meines Staates.",
+   "a": "Friedrich der Große",
+   "s": "nach seinen eigenen Schriften",
+   "lv": 3
+  },
+  {
+   "g": "hist",
+   "q": "Wir wollen mehr Demokratie wagen.",
+   "a": "Willy Brandt",
+   "s": "Regierungserklärung, 1969",
+   "lv": 3
+  },
+  {
+   "g": "hist",
+   "q": "Herr Gorbatschow, reißen Sie diese Mauer nieder!",
+   "a": "Ronald Reagan",
+   "s": "Rede vor dem Brandenburger Tor, 1987",
+   "lv": 2
+  },
+  {
+   "g": "hist",
+   "q": "Ich kam, sah und siegte.",
+   "a": "Julius Caesar",
+   "s": "Bericht über einen Sieg, 47 v. Chr.",
+   "lv": 1
+  },
+  {
+   "g": "hist",
+   "q": "Der Würfel ist gefallen.",
+   "a": "Julius Caesar",
+   "s": "beim Überschreiten des Rubikon, 49 v. Chr.",
+   "lv": 2
+  },
+  {
+   "g": "hist",
+   "q": "Ich habe einen Traum.",
+   "a": "Martin Luther King",
+   "s": "Rede in Washington, 1963",
+   "lv": 1
+  },
+  {
+   "g": "hist",
+   "q": "Ungerechtigkeit irgendwo ist eine Bedrohung der Gerechtigkeit überall.",
+   "a": "Martin Luther King",
+   "s": "„Brief aus dem Gefängnis in Birmingham“, 1963",
+   "lv": 3
+  },
+  {
+   "g": "hist",
+   "q": "Das ist ein kleiner Schritt für einen Menschen, aber ein riesiger Sprung für die Menschheit.",
+   "a": "Neil Armstrong",
+   "s": "erster Schritt auf dem Mond, 1969",
+   "lv": 1
+  },
+  {
+   "g": "hist",
+   "q": "Houston, hier ist Tranquility Base. Der Adler ist gelandet.",
+   "a": "Neil Armstrong",
+   "s": "Mondlandung, 1969",
+   "lv": 2
+  },
+  {
+   "g": "hist",
+   "q": "Wir werden an den Stränden kämpfen.",
+   "a": "Winston Churchill",
+   "s": "Rede im Parlament, 1940",
+   "lv": 2
+  },
+  {
+   "g": "hist",
+   "q": "Ich habe nichts zu bieten als Blut, Mühsal, Tränen und Schweiß.",
+   "a": "Winston Churchill",
+   "s": "erste Rede als Premierminister, 1940",
+   "lv": 2
+  },
+  {
+   "g": "hist",
+   "q": "Bildung ist die mächtigste Waffe, mit der man die Welt verändern kann.",
+   "a": "Nelson Mandela",
+   "s": "Rede, 2003",
+   "lv": 2
+  },
+  {
+   "g": "hist",
+   "q": "Es erscheint immer unmöglich, bis es getan ist.",
+   "a": "Nelson Mandela",
+   "s": "zugeschrieben",
+   "lv": 3
+  },
+  {
+   "g": "hist",
+   "q": "Sei du selbst die Veränderung, die du dir wünschst für diese Welt.",
+   "a": "Mahatma Gandhi",
+   "s": "bekannte Kurzfassung seiner Worte",
+   "lv": 2
+  },
+  {
+   "g": "hist",
+   "q": "Auf dieser Welt ist nichts sicher, außer dem Tod und den Steuern.",
+   "a": "Benjamin Franklin",
+   "s": "Brief, 1789",
+   "lv": 2
+  },
+  {
+   "g": "hist",
+   "q": "Frag nicht, was dein Land für dich tun kann, frag, was du für dein Land tun kannst.",
+   "a": "John F. Kennedy",
+   "s": "Antrittsrede, 1961",
+   "lv": 1
+  },
+  {
+   "g": "hist",
+   "q": "Das Einzige, was wir zu fürchten haben, ist die Furcht selbst.",
+   "a": "Franklin D. Roosevelt",
+   "s": "Antrittsrede, 1933",
+   "lv": 2
+  },
+  {
+   "g": "hist",
+   "q": "Paris ist eine Messe wert.",
+   "a": "Heinrich IV. von Frankreich",
+   "s": "zugeschrieben, als er 1593 katholisch wurde, um König zu sein",
+   "lv": 3
+  },
+  {
+   "g": "hist",
+   "q": "Der Staat bin ich.",
+   "a": "Ludwig XIV.",
+   "s": "dem „Sonnenkönig“ zugeschrieben",
+   "lv": 2
+  },
+  {
+   "g": "hist",
+   "q": "Sollen sie doch Kuchen essen.",
+   "a": "Marie Antoinette",
+   "s": "ihr ohne jeden Beweis zugeschrieben",
+   "lv": 2
+  },
+  {
+   "g": "hist",
+   "q": "Ein Haus, das in sich uneins ist, kann nicht bestehen.",
+   "a": "Abraham Lincoln",
+   "s": "Rede in Springfield, 1858",
+   "lv": 3
+  },
+  {
+   "g": "phil",
+   "q": "Ich denke, also bin ich.",
+   "a": "René Descartes",
+   "s": "„Abhandlung über die Methode“, 1637",
+   "lv": 1
+  },
+  {
+   "g": "phil",
+   "q": "Ich weiß, dass ich nichts weiß.",
+   "a": "Sokrates",
+   "s": "nach Platon",
+   "lv": 2
+  },
+  {
+   "g": "phil",
+   "q": "Ein Leben ohne Selbsterforschung ist nicht lebenswert.",
+   "a": "Sokrates",
+   "s": "Platons „Apologie“",
+   "lv": 2
+  },
+  {
+   "g": "phil",
+   "q": "Der Mensch ist von Natur aus ein politisches Lebewesen.",
+   "a": "Aristoteles",
+   "s": "„Politik“",
+   "lv": 2
+  },
+  {
+   "g": "phil",
+   "q": "Man kann nicht zweimal in denselben Fluss steigen.",
+   "a": "Heraklit",
+   "s": "Spruch aus dem antiken Griechenland",
+   "lv": 2
+  },
+  {
+   "g": "phil",
+   "q": "Auch eine Reise von tausend Meilen beginnt mit dem ersten Schritt.",
+   "a": "Laozi",
+   "s": "„Tao te king“",
+   "lv": 2
+  },
+  {
+   "g": "phil",
+   "q": "Es ist egal, wie langsam du gehst, solange du nicht stehen bleibst.",
+   "a": "Konfuzius",
+   "s": "zugeschrieben",
+   "lv": 2
+  },
+  {
+   "g": "phil",
+   "q": "Was mich nicht umbringt, macht mich stärker.",
+   "a": "Friedrich Nietzsche",
+   "s": "„Götzen-Dämmerung“",
+   "lv": 3
+  },
+  {
+   "g": "phil",
+   "q": "Gott ist tot.",
+   "a": "Friedrich Nietzsche",
+   "s": "„Die fröhliche Wissenschaft“",
+   "lv": 3
+  },
+  {
+   "g": "phil",
+   "q": "Habe Mut, dich deines eigenen Verstandes zu bedienen!",
+   "a": "Immanuel Kant",
+   "s": "„Was ist Aufklärung?“, 1784",
+   "lv": 2
+  },
+  {
+   "g": "phil",
+   "q": "Zwei Dinge erfüllen das Gemüt mit immer neuer Bewunderung: der bestirnte Himmel über mir und das moralische Gesetz in mir.",
+   "a": "Immanuel Kant",
+   "s": "„Kritik der praktischen Vernunft“, 1788",
+   "lv": 4
+  },
+  {
+   "g": "phil",
+   "q": "Proletarier aller Länder, vereinigt euch!",
+   "a": "Karl Marx und Friedrich Engels",
+   "s": "„Manifest der Kommunistischen Partei“, 1848",
+   "lv": 2
+  },
+  {
+   "g": "phil",
+   "q": "Wir leben in der besten aller möglichen Welten.",
+   "a": "Gottfried Wilhelm Leibniz",
+   "s": "Kernsatz seiner „Theodizee“, 1710",
+   "lv": 4
+  },
+  {
+   "g": "phil",
+   "q": "Der Mensch ist frei geboren, und überall liegt er in Ketten.",
+   "a": "Jean-Jacques Rousseau",
+   "s": "„Vom Gesellschaftsvertrag“",
+   "lv": 4
+  },
+  {
+   "g": "phil",
+   "q": "Das Leben des Menschen ist einsam, armselig, ekelhaft, tierisch und kurz.",
+   "a": "Thomas Hobbes",
+   "s": "„Leviathan“",
+   "lv": 4
+  },
+  {
+   "g": "phil",
+   "q": "Wissen ist Macht.",
+   "a": "Francis Bacon",
+   "s": "auf Latein „scientia potentia est“",
+   "lv": 2
+  },
+  {
+   "g": "phil",
+   "q": "Wer sich nicht an die Vergangenheit erinnern kann, ist dazu verurteilt, sie zu wiederholen.",
+   "a": "George Santayana",
+   "s": "„Das Leben der Vernunft“",
+   "lv": 3
+  },
+  {
+   "g": "phil",
+   "q": "Die Hölle, das sind die anderen.",
+   "a": "Jean-Paul Sartre",
+   "s": "Theaterstück „Geschlossene Gesellschaft“",
+   "lv": 3
+  },
+  {
+   "g": "phil",
+   "q": "Man kommt nicht als Frau zur Welt, man wird es.",
+   "a": "Simone de Beauvoir",
+   "s": "„Das andere Geschlecht“",
+   "lv": 4
+  },
+  {
+   "g": "phil",
+   "q": "Lebe, als würdest du morgen sterben. Lerne, als würdest du ewig leben.",
+   "a": "Mahatma Gandhi",
+   "s": "zugeschrieben",
+   "lv": 3
+  },
+  {
+   "g": "phil",
+   "q": "Nicht wer wenig hat, ist arm, sondern wer viel begehrt.",
+   "a": "Seneca",
+   "s": "bekannte Fassung seiner „Briefe an Lucilius“",
+   "lv": 3
+  },
+  {
+   "g": "phil",
+   "q": "Wir sind, was wir wiederholt tun.",
+   "a": "Aristoteles",
+   "s": "Zusammenfassung seiner Gedanken durch Will Durant",
+   "lv": 3
+  },
+  {
+   "g": "world",
+   "q": "E = mc²",
+   "a": "Albert Einstein",
+   "s": "Aufsatz von 1905 über Masse und Energie",
+   "lv": 1
+  },
+  {
+   "g": "world",
+   "q": "Fantasie ist wichtiger als Wissen.",
+   "a": "Albert Einstein",
+   "s": "Interview, 1929",
+   "lv": 2
+  },
+  {
+   "g": "world",
+   "q": "Wenn ich weiter gesehen habe, dann weil ich auf den Schultern von Riesen stand.",
+   "a": "Isaac Newton",
+   "s": "Brief an Robert Hooke, 1675",
+   "lv": 2
+  },
+  {
+   "g": "world",
+   "q": "Heureka!",
+   "a": "Archimedes",
+   "s": "in der Badewanne, so die Legende",
+   "lv": 1
+  },
+  {
+   "g": "world",
+   "q": "Gebt mir einen festen Punkt, und ich hebe die Welt aus den Angeln.",
+   "a": "Archimedes",
+   "s": "über den Hebel",
+   "lv": 2
+  },
+  {
+   "g": "world",
+   "q": "Und sie bewegt sich doch.",
+   "a": "Galileo Galilei",
+   "s": "Legende über seinen Prozess, 1633",
+   "lv": 3
+  },
+  {
+   "g": "world",
+   "q": "Genie ist 1 % Inspiration und 99 % Transpiration.",
+   "a": "Thomas Edison",
+   "s": "Interview, um 1903",
+   "lv": 2
+  },
+  {
+   "g": "world",
+   "q": "Man braucht nichts im Leben zu fürchten, man muss nur alles verstehen.",
+   "a": "Marie Curie",
+   "s": "zugeschrieben",
+   "lv": 3
+  },
+  {
+   "g": "world",
+   "q": "Houston, wir hatten ein Problem.",
+   "a": "Jack Swigert",
+   "s": "Apollo 13, 1970",
+   "lv": 1
+  },
+  {
+   "g": "world",
+   "q": "Pojechali! („Los geht's!“)",
+   "a": "Juri Gagarin",
+   "s": "beim Start, 1961",
+   "lv": 1
+  },
+  {
+   "g": "world",
+   "q": "Schwebe wie ein Schmetterling, stich wie eine Biene.",
+   "a": "Muhammad Ali",
+   "s": "vor einem Kampf, 1964",
+   "lv": 2
+  },
+  {
+   "g": "world",
+   "q": "Du verfehlst 100 % der Schüsse, die du nicht abgibst.",
+   "a": "Wayne Gretzky",
+   "s": "Interview, 1983",
+   "lv": 2
+  },
+  {
+   "g": "world",
+   "q": "Ich habe in meiner Karriere mehr als 9.000 Würfe verfehlt. Ich bin immer und immer wieder gescheitert. Und darum habe ich Erfolg.",
+   "a": "Michael Jordan",
+   "s": "Werbespot, 1997",
+   "lv": 2
+  },
+  {
+   "g": "world",
+   "q": "Bleibt hungrig, bleibt verrückt.",
+   "a": "Steve Jobs",
+   "s": "Rede in Stanford, 2005",
+   "lv": 3
+  },
+  {
+   "g": "world",
+   "q": "Aus! Aus! Aus! Das Spiel ist aus! Deutschland ist Weltmeister!",
+   "a": "Herbert Zimmermann",
+   "s": "Radioreportage vom WM-Finale in Bern, 1954",
+   "lv": 1
+  },
+  {
+   "g": "world",
+   "q": "Der Ball ist rund, und ein Spiel dauert 90 Minuten.",
+   "a": "Sepp Herberger",
+   "s": "Bundestrainer, Weltmeister 1954",
+   "lv": 2
+  },
+  {
+   "g": "world",
+   "q": "Geht's raus und spielt's Fußball!",
+   "a": "Franz Beckenbauer",
+   "s": "zu seinen Spielern vor dem WM-Finale 1990",
+   "lv": 2
+  },
+  {
+   "g": "world",
+   "q": "Fußball ist ein einfaches Spiel: 22 Männer jagen 90 Minuten lang einem Ball nach, und am Ende gewinnen immer die Deutschen.",
+   "a": "Gary Lineker",
+   "s": "nach dem WM-Halbfinale 1990",
+   "lv": 3
+  },
+  {
+   "g": "film",
+   "q": "Möge die Macht mit dir sein.",
+   "a": "„Star Wars“",
+   "s": "erster Film, 1977",
+   "lv": 1
+  },
+  {
+   "g": "film",
+   "q": "Bis zur Unendlichkeit und noch viel weiter!",
+   "a": "Buzz Lightyear",
+   "s": "„Toy Story“, 1995",
+   "lv": 1
+  },
+  {
+   "g": "film",
+   "q": "Hakuna Matata.",
+   "a": "„Der König der Löwen“",
+   "s": "Lied von Timon und Pumbaa, 1994",
+   "lv": 1
+  },
+  {
+   "g": "film",
+   "q": "Das Leben ist wie eine Schachtel Pralinen: Man weiß nie, was man kriegt.",
+   "a": "„Forrest Gump“",
+   "s": "Film, 1994",
+   "lv": 2
+  },
+  {
+   "g": "film",
+   "q": "Ich komme wieder.",
+   "a": "„Terminator“",
+   "s": "Film, 1984",
+   "lv": 2
+  },
+  {
+   "g": "film",
+   "q": "Hasta la vista, Baby.",
+   "a": "„Terminator 2“",
+   "s": "der Satz ist auch im englischen Original spanisch, 1991",
+   "lv": 2
+  },
+  {
+   "g": "film",
+   "q": "Uns bleibt immer noch Paris.",
+   "a": "„Casablanca“",
+   "s": "Film, 1942",
+   "lv": 2
+  },
+  {
+   "g": "film",
+   "q": "Toto, ich glaube, wir sind nicht mehr in Kansas.",
+   "a": "„Der Zauberer von Oz“",
+   "s": "Film, 1939",
+   "lv": 2
+  },
+  {
+   "g": "film",
+   "q": "Einfach schwimmen, einfach schwimmen.",
+   "a": "„Findet Nemo“",
+   "s": "Worte von Dorie, 2003",
+   "lv": 2
+  },
+  {
+   "g": "film",
+   "q": "Ohana heißt Familie. Familie heißt, dass alle zusammenhalten und keiner vergessen wird.",
+   "a": "„Lilo & Stitch“",
+   "s": "Film, 2002",
+   "lv": 2
+  },
+  {
+   "g": "film",
+   "q": "Warum so ernst?",
+   "a": "„The Dark Knight“",
+   "s": "Worte des Jokers, 2008",
+   "lv": 3
+  },
+  {
+   "g": "film",
+   "q": "Houston, wir haben ein Problem.",
+   "a": "„Apollo 13“",
+   "s": "Film, 1995",
+   "lv": 3
+  },
+  {
+   "g": "film",
+   "q": "Rosebud.",
+   "a": "„Citizen Kane“",
+   "s": "letztes Wort von Charles Foster Kane, 1941",
+   "lv": 4
+  },
+  {
+   "g": "film",
+   "q": "Da stelle mer uns janz dumm.",
+   "a": "„Die Feuerzangenbowle“",
+   "s": "Professor Bömmel erklärt die Dampfmaschine, 1944",
+   "lv": 2
+  },
+  {
+   "g": "film",
+   "q": "The same procedure as every year, James.",
+   "a": "„Dinner for One“",
+   "s": "Miss Sophie, Silvester-Sketch von 1963",
+   "lv": 1
+  },
+  {
+   "g": "film",
+   "q": "Früher war mehr Lametta.",
+   "a": "Loriot",
+   "s": "Sketch „Weihnachten bei Hoppenstedts“, 1978",
+   "lv": 2
+  }
+ ]
+}

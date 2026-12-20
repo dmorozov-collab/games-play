@@ -1,0 +1,1817 @@
+{
+ "lessons": [
+  {
+   "title": "Alte Erfindungen",
+   "items": [
+    {
+     "id": "wheel",
+     "e": "☸️",
+     "name": "Rad",
+     "fact": "Das Rad wurde vor etwa 5500 Jahren in Mesopotamien erfunden, zuerst als Töpferscheibe. Die Kulturen Amerikas kannten das Rad, nutzten es aber vor allem für Spielzeug.",
+     "qs": [
+      {
+       "q": "Wo tauchte das Rad zuerst auf?",
+       "a": "In Mesopotamien",
+       "w": [
+        "In Ägypten",
+        "In China",
+        "In Griechenland"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wofür nutzten die alten Völker Amerikas das Rad?",
+       "a": "Vor allem für Spielzeug",
+       "w": [
+        "Für Karren",
+        "Für Mühlen",
+        "Sie kannten es nicht"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 0
+    },
+    {
+     "id": "writing",
+     "e": "✍️",
+     "name": "Keilschrift",
+     "fact": "Die Keilschrift ist eine der ersten Schriften der Welt, über 5000 Jahre alt. Die ältesten Tafeln sind keine Gedichte, sondern Abrechnungen: wie viel Getreide und wie viele Schafe.",
+     "qs": [
+      {
+       "q": "Was stand auf den ersten Keilschrifttafeln?",
+       "a": "Abrechnungen",
+       "w": [
+        "Gedichte",
+        "Gesetze",
+        "Gebete"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Worauf schrieb man Keilschrift?",
+       "a": "Auf Tontafeln",
+       "w": [
+        "Auf Papyrus",
+        "Auf Birkenrinde",
+        "Auf Leder"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 1
+    },
+    {
+     "id": "paper",
+     "e": "📄",
+     "name": "Papier",
+     "fact": "Papier wurde um das Jahr 105 in China erfunden; als Erfinder gilt der Beamte Cai Lun. Das Geheimnis der Herstellung erreichte Europa etwa tausend Jahre später.",
+     "qs": [
+      {
+       "q": "Wer gilt als Erfinder des Papiers?",
+       "a": "Cai Lun",
+       "w": [
+        "Konfuzius",
+        "Marco Polo",
+        "Gutenberg"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wo wurde Papier erfunden?",
+       "a": "In China",
+       "w": [
+        "In Ägypten",
+        "In Indien",
+        "In Persien"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 2
+    },
+    {
+     "id": "compass2",
+     "e": "🧭",
+     "name": "Kompass",
+     "fact": "Der Kompass wurde in China erfunden: Der erste „Südweiser“ war ein Löffel aus Magneteisenstein auf einer glatten Platte.",
+     "qs": [
+      {
+       "q": "Wie sah der erste chinesische Kompass aus?",
+       "a": "Wie ein Löffel aus Magneteisenstein",
+       "w": [
+        "Eine Nadel im Wasser",
+        "Eine Kugel an einem Faden",
+        "Ein Eisenkreuz"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wohin zeigte der erste chinesische Kompass?",
+       "a": "Nach Süden",
+       "w": [
+        "Nach Norden",
+        "Nach Osten",
+        "Zur Sonne"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 3
+    },
+    {
+     "id": "clock",
+     "e": "🕰️",
+     "name": "Uhren",
+     "fact": "Vor den mechanischen Uhren maß man die Zeit mit Sonnen-, Wasser-, Sand- und Feueruhren, also Kerzen mit Markierungen.",
+     "qs": [
+      {
+       "q": "Was waren „Feueruhren“?",
+       "a": "Kerzen mit Markierungen",
+       "w": [
+        "Lagerfeuer",
+        "Vulkane",
+        "Leuchtturmfackeln"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was zeigte bei einer Sonnenuhr die Zeit an?",
+       "a": "Ein Schatten",
+       "w": [
+        "Ein Federzeiger",
+        "Tropfen",
+        "Sand"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 4
+    },
+    {
+     "id": "glass",
+     "e": "🪟",
+     "name": "Glas",
+     "fact": "In Mesopotamien konnte man schon vor etwa 4500 Jahren Glas herstellen. Die Glasmacherpfeife zum Glasblasen wurde viel später im Römischen Reich erfunden.",
+     "qs": [
+      {
+       "q": "Wo wurde die Glasmacherpfeife erfunden?",
+       "a": "Im Römischen Reich",
+       "w": [
+        "In Venedig im 15. Jahrhundert",
+        "In China",
+        "In England"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Woraus macht man Glas hauptsächlich?",
+       "a": "Aus Sand",
+       "w": [
+        "Aus Eis",
+        "Aus Salz",
+        "Aus Ton"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 5
+    }
+   ]
+  },
+  {
+   "title": "Nachrichten und Druck",
+   "items": [
+    {
+     "id": "printing",
+     "e": "🖨️",
+     "name": "Buchdruck",
+     "fact": "Um 1450 baute Johannes Gutenberg in Mainz eine Druckpresse mit beweglichen Lettern. Sein berühmtestes Buch ist die Gutenberg-Bibel; es gibt weniger als fünfzig Exemplare.",
+     "qs": [
+      {
+       "q": "Was war Gutenbergs große Neuerung?",
+       "a": "Die beweglichen Lettern",
+       "w": [
+        "Das Papier",
+        "Die Tinte",
+        "Der Bucheinband"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie viele Gutenberg-Bibeln gibt es noch?",
+       "a": "Weniger als fünfzig",
+       "w": [
+        "Eine",
+        "Etwa tausend",
+        "Keine"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 6
+    },
+    {
+     "id": "telegraph",
+     "e": "📡",
+     "name": "Telegraf",
+     "fact": "Samuel Morse schickte 1844 die erste Nachricht über seine Telegrafenleitung von Washington nach Baltimore. Es war ein Bibelsatz: „Was hat Gott gewirkt“.",
+     "qs": [
+      {
+       "q": "Wer schickte 1844 die erste Telegrafennachricht von Washington nach Baltimore?",
+       "a": "Samuel Morse",
+       "w": [
+        "Alexander Graham Bell",
+        "Thomas Edison",
+        "Benjamin Franklin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie wurden Nachrichten mit Morses Telegrafen übertragen?",
+       "a": "Mit Punkten und Strichen",
+       "w": [
+        "Mit der Stimme",
+        "Mit Bildern",
+        "Mit bunten Lichtern"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 7
+    },
+    {
+     "id": "phone",
+     "e": "☎️",
+     "name": "Telefon",
+     "fact": "Alexander Graham Bell erhielt 1876 das Patent auf das Telefon, Stunden vor dem Antrag von Elisha Gray. Bell schlug vor, sich am Telefon mit „Ahoy!“ zu melden. Schon 1861 hatte der Deutsche Philipp Reis in Frankfurt ein Gerät vorgeführt, das Töne übertrug.",
+     "qs": [
+      {
+       "q": "Wie wollte Alexander Graham Bell sich am Telefon melden?",
+       "a": "„Ahoy!“",
+       "w": [
+        "„Hallo!“",
+        "„Bitte?“",
+        "„Guten Tag!“"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Wer meldete fast gleichzeitig mit Bell ein Telefonpatent an?",
+       "a": "Elisha Gray",
+       "w": [
+        "Thomas Edison",
+        "Nikola Tesla",
+        "Guglielmo Marconi"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 8
+    },
+    {
+     "id": "radio",
+     "e": "📻",
+     "name": "Radio",
+     "fact": "Alexander Popow führte 1895 seinen Funkempfänger vor, Guglielmo Marconi patentierte 1896 das Radio. Den Nobelpreis von 1909 erhielt Marconi zusammen mit dem Deutschen Ferdinand Braun.",
+     "qs": [
+      {
+       "q": "Wer erhielt den Nobelpreis für das Radio?",
+       "a": "Marconi",
+       "w": [
+        "Popow",
+        "Tesla",
+        "Bell"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wann führte Alexander Popow seinen Funkempfänger vor?",
+       "a": "1895",
+       "w": [
+        "1855",
+        "1925",
+        "1905"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 9
+    },
+    {
+     "id": "tv",
+     "e": "📺",
+     "name": "Fernsehen",
+     "fact": "Das elektronische Fernsehen verdankt viel zwei Erfindern in den USA: Philo Farnsworth übertrug 1927 das erste vollelektronische Bild, und Wladimir Zworykin baute bei RCA die Kameraröhre Ikonoskop.",
+     "qs": [
+      {
+       "q": "Wer baute bei RCA die Kameraröhre Ikonoskop?",
+       "a": "Wladimir Zworykin",
+       "w": [
+        "Philo Farnsworth",
+        "Thomas Edison",
+        "Igor Sikorsky"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie waren die ersten Fernseher?",
+       "a": "Schwarz-weiß",
+       "w": [
+        "Farbig und flach",
+        "Holografisch",
+        "Mit Touchscreen"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 10
+    },
+    {
+     "id": "post",
+     "e": "✉️",
+     "name": "Briefmarke",
+     "fact": "Die erste Briefmarke, die Penny Black, erschien 1840 in England. Die erste deutsche Briefmarke war 1849 der „Schwarze Einser“ aus Bayern.",
+     "qs": [
+      {
+       "q": "Wie hieß die erste Briefmarke?",
+       "a": "Penny Black",
+       "w": [
+        "Roter Schilling",
+        "Blaue Mauritius",
+        "Blauer Cent"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wo erschien die erste Briefmarke?",
+       "a": "In England",
+       "w": [
+        "In Frankreich",
+        "In den USA",
+        "In Russland"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 11
+    }
+   ]
+  },
+  {
+   "title": "Verkehr",
+   "items": [
+    {
+     "id": "bicycle",
+     "e": "🚲",
+     "name": "Fahrrad",
+     "fact": "Das erste Fahrrad, die „Laufmaschine“ von Karl Drais aus Mannheim von 1817, hatte keine Pedale. Pedale am Vorderrad kamen erst in den 1860er-Jahren.",
+     "qs": [
+      {
+       "q": "Wie war das erste Fahrrad?",
+       "a": "Es hatte keine Pedale",
+       "w": [
+        "Es hatte einen Motor",
+        "Es hatte drei Räder",
+        "Es hatte eine Kette"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer erfand das erste Fahrrad?",
+       "a": "Karl Drais",
+       "w": [
+        "Carl Benz",
+        "Gottlieb Daimler",
+        "Die Brüder Wright"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 12
+    },
+    {
+     "id": "lilienthal",
+     "e": "🪽",
+     "name": "Otto Lilienthal",
+     "fact": "Otto Lilienthal flog ab 1891 mit selbst gebauten Gleitern und war der erste Mensch, der immer wieder erfolgreich durch die Luft glitt. Die Brüder Wright studierten seine Arbeiten genau.",
+     "qs": [
+      {
+       "q": "Womit flog Otto Lilienthal?",
+       "a": "Mit selbst gebauten Gleitern",
+       "w": [
+        "Mit einem Motorflugzeug",
+        "Mit einem Heißluftballon",
+        "Mit einem Hubschrauber"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was ließ Lilienthal in Berlin-Lichterfelde für seine Flugversuche aufschütten?",
+       "a": "Einen eigenen Hügel, den „Fliegeberg“",
+       "w": [
+        "Eine Startbahn aus Beton",
+        "Einen Turm aus Holz",
+        "Einen künstlichen See"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Wie viele Gleitflüge machte Lilienthal ungefähr?",
+      "a": "Etwa 2000",
+      "w": [
+       "Etwa 20",
+       "Etwa 200",
+       "Etwa 20.000"
+      ],
+      "lv": 3,
+      "x": "Lilienthal beobachtete jahrelang Störche und schrieb das Buch „Der Vogelflug als Grundlage der Fliegekunst“. 1896 stürzte er bei einem Flug ab und starb am nächsten Tag. Sieben Jahre später flogen die Brüder Wright mit Motor."
+     }
+    },
+    {
+     "id": "car",
+     "e": "🚗",
+     "name": "Automobil",
+     "fact": "Carl Benz baute 1885 das erste Auto mit Benzinmotor, und es hatte drei Räder. Die erste lange Fahrt damit machte seine Frau Bertha.",
+     "qs": [
+      {
+       "q": "Wer machte die erste lange Fahrt im Auto von Benz?",
+       "a": "Seine Frau Bertha",
+       "w": [
+        "Benz selbst",
+        "Henry Ford",
+        "Sein Sohn, ein Rennfahrer"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie viele Räder hatte das erste Auto von Benz?",
+       "a": "Drei",
+       "w": [
+        "Zwei",
+        "Vier",
+        "Sechs"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 14
+    },
+    {
+     "id": "plane",
+     "e": "✈️",
+     "name": "Flugzeug",
+     "fact": "Der erste Flug der Brüder Wright 1903 bei Kitty Hawk (North Carolina) dauerte 12 Sekunden und ging 37 Meter weit, weniger als die Spannweite eines heutigen Passagierflugzeugs. Ihr Flugzeug startete mit Hilfe einer Schiene.",
+     "qs": [
+      {
+       "q": "Wie lange dauerte der erste Flug der Brüder Wright?",
+       "a": "12 Sekunden",
+       "w": [
+        "12 Minuten",
+        "2 Stunden",
+        "1 Sekunde"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Jahr flogen die Brüder Wright bei Kitty Hawk?",
+       "a": "1903",
+       "w": [
+        "1873",
+        "1913",
+        "1927"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 15
+    },
+    {
+     "id": "helicopter",
+     "e": "🚁",
+     "name": "Hubschrauber",
+     "fact": "Den ersten in Serie gefertigten Hubschrauber baute Igor Sikorsky, ein Einwanderer aus Kiew, in Connecticut. Leonardo da Vinci zeichnete schon im 15. Jahrhundert Skizzen eines Hubschraubers.",
+     "qs": [
+      {
+       "q": "Wer baute den ersten in Serie gefertigten Hubschrauber?",
+       "a": "Igor Sikorsky",
+       "w": [
+        "Andrei Tupolew",
+        "Michail Mil",
+        "Die Brüder Wright"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer zeichnete im 15. Jahrhundert Skizzen eines Hubschraubers?",
+       "a": "Leonardo da Vinci",
+       "w": [
+        "Galileo",
+        "Michelangelo",
+        "Kopernikus"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 16
+    },
+    {
+     "id": "rocket",
+     "e": "🚀",
+     "name": "Rakete",
+     "fact": "Konstantin Ziolkowski leitete die Raketengleichung her, als er Lehrer in Kaluga in Russland war. Er schlug auch als Erster mehrstufige Raketen vor.",
+     "qs": [
+      {
+       "q": "Welchen Beruf hatte Ziolkowski in Kaluga?",
+       "a": "Lehrer",
+       "w": [
+        "Fabrikingenieur",
+        "Arzt",
+        "Briefträger"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was schlug Ziolkowski als Erster vor?",
+       "a": "Mehrstufige Raketen",
+       "w": [
+        "Pulverraketen",
+        "Das Düsenflugzeug",
+        "Den Fallschirm"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 17
+    }
+   ]
+  },
+  {
+   "title": "Haus und Alltag",
+   "items": [
+    {
+     "id": "bulb",
+     "e": "💡",
+     "name": "Glühbirne",
+     "fact": "Andere, wie Joseph Swan in England, bauten Glühbirnen schon vor Edison. Edison sorgte dafür, dass die Birne lange hielt: Er testete Tausende Materialien für den Glühfaden.",
+     "qs": [
+      {
+       "q": "Wer baute in England vor Edison eine Glühbirne?",
+       "a": "Joseph Swan",
+       "w": [
+        "Michael Faraday",
+        "Alexander Graham Bell",
+        "Nikola Tesla"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was verbesserte Edison an der Glühbirne?",
+       "a": "Die Lebensdauer des Glühfadens",
+       "w": [
+        "Die Farbe des Glases",
+        "Die Form der Fassung",
+        "Er machte sie 100-mal heller"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 18
+    },
+    {
+     "id": "microwave",
+     "e": "📦",
+     "name": "Mikrowelle",
+     "fact": "Der Ingenieur Percy Spencer bemerkte, dass ein Radargerät einen Schokoriegel in seiner Tasche geschmolzen hatte. Der erste Mikrowellenherd von 1947 wog etwa 340 kg.",
+     "qs": [
+      {
+       "q": "Was schmolz in Percy Spencers Tasche?",
+       "a": "Ein Schokoriegel",
+       "w": [
+        "Ein Eis",
+        "Butter",
+        "Eine Kerze"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie viel wog der erste Mikrowellenherd?",
+       "a": "Etwa 340 kg",
+       "w": [
+        "Etwa 3 kg",
+        "Etwa 34 kg",
+        "Etwa 3 Tonnen"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 19
+    },
+    {
+     "id": "fridge",
+     "e": "🧊",
+     "name": "Kühlschrank",
+     "fact": "Albert Einstein ließ zusammen mit Leo Szilard einen Kühlschrank ohne bewegliche Teile patentieren.",
+     "qs": [
+      {
+       "q": "Welcher Physiker ließ einen Kühlschrank patentieren?",
+       "a": "Albert Einstein",
+       "w": [
+        "Nikola Tesla",
+        "Niels Bohr",
+        "Max Planck"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Was war das Besondere an Einsteins Kühlschrank?",
+       "a": "Er hatte keine beweglichen Teile",
+       "w": [
+        "Er lief mit Sonnenlicht",
+        "Er war durchsichtig",
+        "Er kühlte mit Eis"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 20
+    },
+    {
+     "id": "zipper",
+     "e": "🤐",
+     "name": "Reißverschluss",
+     "fact": "Den modernen Reißverschluss erfand Gideon Sundback 1913. Den englischen Namen „zipper“ gab ihm die Firma B. F. Goodrich, die ihn an Gummistiefeln verwendete.",
+     "qs": [
+      {
+       "q": "Wer erfand den modernen Reißverschluss?",
+       "a": "Gideon Sundback",
+       "w": [
+        "Levi Strauss",
+        "Coco Chanel",
+        "Thomas Edison"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "An welchem Produkt wurde der englische Name „zipper“ bekannt?",
+       "a": "An Gummistiefeln",
+       "w": [
+        "An einem Lied",
+        "Am Namen der Frau des Erfinders",
+        "Am Klang des Donners"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 21
+    },
+    {
+     "id": "velcro",
+     "e": "🌿",
+     "name": "Klettverschluss",
+     "fact": "Den Klettverschluss erfand der Schweizer Ingenieur George de Mestral, nachdem er die Kletten im Fell seines Hundes unter dem Mikroskop betrachtet hatte.",
+     "qs": [
+      {
+       "q": "Was inspirierte den Erfinder des Klettverschlusses?",
+       "a": "Kletten",
+       "w": [
+        "Ein Spinnennetz",
+        "Gecko-Füße",
+        "Krakensaugnäpfe"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Aus welchem Land kam der Erfinder des Klettverschlusses?",
+       "a": "Schweiz",
+       "w": [
+        "Japan",
+        "USA",
+        "Italien"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 22
+    },
+    {
+     "id": "vacuum",
+     "e": "🧹",
+     "name": "Staubsauger",
+     "fact": "Der erste leistungsstarke Staubsauger von Hubert Booth aus dem Jahr 1901 war so groß wie eine Kutsche: Er parkte vor dem Haus, und die Schläuche wurden durch die Fenster geführt.",
+     "qs": [
+      {
+       "q": "Wie groß war der erste leistungsstarke Staubsauger?",
+       "a": "So groß wie eine Kutsche",
+       "w": [
+        "So klein wie ein Wasserkocher",
+        "Handlich",
+        "In die Wand eingebaut"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie reinigte Hubert Booth ein Haus mit seinem ersten Staubsauger?",
+       "a": "Er führte Schläuche durch die Fenster",
+       "w": [
+        "Er trug ihn von Zimmer zu Zimmer",
+        "Er fuhr von allein",
+        "Er stand auf dem Dach"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 23
+    }
+   ]
+  },
+  {
+   "title": "Energie und Wissenschaft",
+   "items": [
+    {
+     "id": "battery",
+     "e": "🔋",
+     "name": "Batterie",
+     "fact": "Alessandro Volta baute um 1800 die erste Batterie aus Zink- und Kupferscheiben. Die Idee entstand aus einem Streit mit Galvani über die „tierische Elektrizität“ der Frösche.",
+     "qs": [
+      {
+       "q": "Woraus bestand die erste Batterie?",
+       "a": "Aus Zink und Kupfer",
+       "w": [
+        "Aus Lithium",
+        "Aus Blei",
+        "Aus Graphit"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Mit wem stritt Alessandro Volta?",
+       "a": "Mit Galvani",
+       "w": [
+        "Mit Newton",
+        "Mit Faraday",
+        "Mit Franklin"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 24
+    },
+    {
+     "id": "lightningrod",
+     "e": "⚡",
+     "name": "Blitzableiter",
+     "fact": "Benjamin Franklin erfand den Blitzableiter und ließ der Legende nach bei einem Gewitter einen Drachen steigen. Er half auch, die Unabhängigkeitserklärung der USA zu verfassen.",
+     "qs": [
+      {
+       "q": "Was erfand Benjamin Franklin?",
+       "a": "Den Blitzableiter",
+       "w": [
+        "Den Elektromotor",
+        "Die Glühbirne",
+        "Den Dynamo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie erforschte Franklin der Legende nach Blitze?",
+       "a": "Er ließ bei Gewitter einen Drachen steigen",
+       "w": [
+        "Er fing sie in einem Glas",
+        "Er stieg auf einen Kirchturm",
+        "Er schoss auf Wolken"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 25
+    },
+    {
+     "id": "acdc",
+     "e": "🔌",
+     "name": "Stromkrieg",
+     "fact": "Im „Stromkrieg“ vertrat Edison den Gleichstrom, Tesla und Westinghouse den Wechselstrom. Der Wechselstrom gewann: Er kommt bis heute aus unseren Steckdosen.",
+     "qs": [
+      {
+       "q": "Welcher Strom gewann den „Stromkrieg“?",
+       "a": "Der Wechselstrom",
+       "w": [
+        "Der Gleichstrom",
+        "Es war unentschieden",
+        "Der gepulste Strom"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer vertrat im „Stromkrieg“ den Gleichstrom?",
+       "a": "Edison",
+       "w": [
+        "Tesla",
+        "Westinghouse",
+        "Marconi"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 26
+    },
+    {
+     "id": "telescope",
+     "e": "🔭",
+     "name": "Teleskop",
+     "fact": "Galileo hat das Fernrohr nicht erfunden, richtete es aber 1609 als Erster auf den Himmel und entdeckte vier Jupitermonde.",
+     "qs": [
+      {
+       "q": "Was entdeckte Galileo mit seinem Fernrohr?",
+       "a": "Jupitermonde",
+       "w": [
+        "Die vollständigen Saturnringe",
+        "Pluto",
+        "Schwarze Löcher"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Hat Galileo das Fernrohr erfunden?",
+       "a": "Nein, aber er richtete es als Erster auf den Himmel",
+       "w": [
+        "Ja, als Erster",
+        "Ja, mit Newton",
+        "Nein, er benutzte nie eins"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 27
+    },
+    {
+     "id": "periodic",
+     "e": "⚗️",
+     "name": "Periodensystem",
+     "fact": "Dmitri Mendelejew ließ in seinem Periodensystem Lücken und sagte die Eigenschaften noch unentdeckter Elemente voraus. Die Legende, er habe das System im Traum gesehen, ist wohl erfunden.",
+     "qs": [
+      {
+       "q": "Was tat Mendelejew mit den unbekannten Elementen?",
+       "a": "Er sagte ihre Eigenschaften voraus",
+       "w": [
+        "Er strich sie aus der Tabelle",
+        "Er gab ihnen lateinische Namen",
+        "Er erklärte sie für unmöglich"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Stimmt es, dass Mendelejew das Periodensystem im Traum sah?",
+       "a": "Wahrscheinlich ist es eine Legende",
+       "w": [
+        "Ja, das ist bewiesen",
+        "Nein, ein Schüler erfand es",
+        "Ja, aber 10 Jahre später"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 28
+    },
+    {
+     "id": "laser",
+     "e": "🔦",
+     "name": "Laser",
+     "fact": "1964 ging der Nobelpreis für die Grundlagen des Lasers an den Amerikaner Charles Townes und die sowjetischen Forscher Nikolai Bassow und Alexander Prochorow.",
+     "qs": [
+      {
+       "q": "Welcher Amerikaner teilte sich den Nobelpreis 1964 für die Grundlagen des Lasers?",
+       "a": "Charles Townes",
+       "w": [
+        "Richard Feynman",
+        "Enrico Fermi",
+        "Albert Einstein"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wo werden Laser heute benutzt?",
+       "a": "In Strichcode-Scannern",
+       "w": [
+        "In Backöfen",
+        "In Kühlschränken",
+        "In Batterien"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 29
+    }
+   ]
+  },
+  {
+   "title": "Die digitale Welt",
+   "items": [
+    {
+     "id": "computer",
+     "e": "💻",
+     "name": "Die ersten Computer",
+     "fact": "Der ENIAC, 1946 an der Universität von Pennsylvania gebaut, wog etwa 30 Tonnen und füllte einen ganzen Saal. Ein heutiges Smartphone ist Milliarden Mal leistungsfähiger.",
+     "qs": [
+      {
+       "q": "Wie viel wog der ENIAC?",
+       "a": "Etwa 30 Tonnen",
+       "w": [
+        "Etwa 30 kg",
+        "Etwa 300 kg",
+        "Etwa 3 Tonnen"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie viel leistungsfähiger als der ENIAC ist ein Smartphone?",
+       "a": "Milliarden Mal",
+       "w": [
+        "10-mal",
+        "1000-mal",
+        "Es ist schwächer"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 30
+    },
+    {
+     "id": "bug",
+     "e": "🪲",
+     "name": "Der Computer-„Bug“",
+     "fact": "Das Wort „Bug“ (Käfer) in der Programmierung wurde durch eine echte Motte berühmt, die 1947 in einem Relais des Computers Harvard Mark II steckte. Das Team von Grace Hopper klebte sie ins Logbuch.",
+     "qs": [
+      {
+       "q": "Woher kommt das Computerwort „Bug“?",
+       "a": "Von einer Motte in einem Relais",
+       "w": [
+        "Vom Namen eines Programmierers",
+        "Vom Wort „baggage“",
+        "Vom Geräusch eines Fehlers"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was geschah mit der Motte, die dem „Bug“ den Namen gab?",
+       "a": "Sie wurde ins Logbuch geklebt",
+       "w": [
+        "Sie wurde freigelassen",
+        "Eine Programmiersprache wurde nach ihr benannt",
+        "Sie wurde ein Logo"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 31
+    },
+    {
+     "id": "internet",
+     "e": "🌐",
+     "name": "Internet",
+     "fact": "Die erste Nachricht im ARPANET sollte 1969 LOGIN lauten, doch das System stürzte nach zwei Buchstaben ab: LO.",
+     "qs": [
+      {
+       "q": "Wie lautete die erste Nachricht im ARPANET?",
+       "a": "„LO“",
+       "w": [
+        "„HELLO“",
+        "„LOGIN“",
+        "„TEST“"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Warum wurde die erste ARPANET-Nachricht abgeschnitten?",
+       "a": "Das System stürzte ab",
+       "w": [
+        "Die Zeit war um",
+        "Der Strom fiel aus",
+        "Das war so geplant"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 32
+    },
+    {
+     "id": "www",
+     "e": "🕸️",
+     "name": "World Wide Web",
+     "fact": "Tim Berners-Lee erfand 1989 am CERN das World Wide Web und ließ es nicht patentieren, damit es für alle kostenlos ist.",
+     "qs": [
+      {
+       "q": "Wo wurde das World Wide Web erfunden?",
+       "a": "Am CERN",
+       "w": [
+        "Im Silicon Valley",
+        "Am MIT",
+        "Bei Microsoft"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum ließ Tim Berners-Lee das World Wide Web nicht patentieren?",
+       "a": "Damit es kostenlos ist",
+       "w": [
+        "Er hatte keine Zeit",
+        "Das Patent wurde abgelehnt",
+        "Es war verboten"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 33
+    },
+    {
+     "id": "tetris",
+     "e": "🧩",
+     "name": "Tetris",
+     "fact": "Tetris schuf der sowjetische Programmierer Alexei Paschitnow 1984. Es ist eines der meistverkauften Spiele der Geschichte.",
+     "qs": [
+      {
+       "q": "Wer schuf Tetris?",
+       "a": "Alexei Paschitnow",
+       "w": [
+        "Shigeru Miyamoto",
+        "Steve Jobs",
+        "Bill Gates"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Jahr erschien Tetris?",
+       "a": "1984",
+       "w": [
+        "1974",
+        "1994",
+        "2004"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 34
+    },
+    {
+     "id": "robot",
+     "e": "🤖",
+     "name": "Roboter",
+     "fact": "Das Wort „Roboter“ erfand Josef Čapek, der Bruder des tschechischen Schriftstellers Karel Čapek, für das Theaterstück R.U.R. von 1920. Es kommt vom tschechischen „robota“, Fronarbeit.",
+     "qs": [
+      {
+       "q": "Wer erfand das Wort „Roboter“?",
+       "a": "Josef Čapek",
+       "w": [
+        "Isaac Asimov",
+        "Jules Verne",
+        "Karl Marx"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Was bedeutet das tschechische Wort „robota“, aus dem „Roboter“ wurde?",
+       "a": "Fronarbeit",
+       "w": [
+        "Schneiden",
+        "Rätsel",
+        "Rotor"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 35
+    }
+   ]
+  },
+  {
+   "title": "Erfindungen aus Deutschland",
+   "items": [
+    {
+     "id": "diesel",
+     "e": "⚙️",
+     "name": "Dieselmotor",
+     "fact": "Rudolf Diesel erfand einen Motor, der den Kraftstoff ohne Zündkerze durch starke Verdichtung entzündet. Der erste funktionierende Dieselmotor lief 1897 in Augsburg.",
+     "qs": [
+      {
+       "q": "Wonach ist der Dieselmotor benannt?",
+       "a": "Nach seinem Erfinder Rudolf Diesel",
+       "w": [
+        "Nach einer Stadt",
+        "Nach einem Fluss",
+        "Nach einem griechischen Gott"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher Stadt lief 1897 der erste funktionierende Dieselmotor?",
+       "a": "Augsburg",
+       "w": [
+        "Hamburg",
+        "Köln",
+        "Dresden"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Wie entzündet sich der Kraftstoff im Dieselmotor?",
+      "a": "Durch die Hitze stark verdichteter Luft",
+      "w": [
+       "Durch eine Zündkerze",
+       "Durch eine offene Flamme",
+       "Durch Sonnenlicht"
+      ],
+      "lv": 3,
+      "x": "Wird Luft sehr stark zusammengedrückt, wird sie so heiß, dass eingespritzter Kraftstoff von selbst zündet. 1913 verschwand Rudolf Diesel bei einer nächtlichen Überfahrt nach England spurlos vom Dampfer „Dresden“."
+     }
+    },
+    {
+     "id": "mp3",
+     "e": "🎧",
+     "name": "MP3",
+     "fact": "Das Musikformat MP3 entwickelte ein Team um Karlheinz Brandenburg am Fraunhofer-Institut in Erlangen. Es macht Musikdateien etwa zehnmal kleiner, fast ohne hörbaren Verlust.",
+     "qs": [
+      {
+       "q": "Was macht das MP3-Format mit Musikdateien?",
+       "a": "Es macht sie viel kleiner",
+       "w": [
+        "Es macht sie lauter",
+        "Es übersetzt die Texte",
+        "Es druckt Noten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher Stadt wurde MP3 am Fraunhofer-Institut entwickelt?",
+       "a": "Erlangen",
+       "w": [
+        "Berlin",
+        "Stuttgart",
+        "Bremen"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Mit welchem Lied testete Karlheinz Brandenburg das MP3-Format immer wieder?",
+      "a": "„Tom’s Diner“ von Suzanne Vega",
+      "w": [
+       "„Yesterday“ von den Beatles",
+       "„Thriller“ von Michael Jackson",
+       "„99 Luftballons“ von Nena"
+      ],
+      "lv": 4,
+      "x": "Die leise, gesungene Stimme in „Tom’s Diner“ war für frühe Versionen schwer zu verarbeiten, darum taugte das Lied gut als Prüfstein. Das Kunstwort ist ein Kürzel für MPEG Audio Layer III; die Dateiendung „.mp3“ wurde 1995 festgelegt."
+     }
+    },
+    {
+     "id": "zuse",
+     "e": "💻",
+     "name": "Konrad Zuse",
+     "fact": "Der Ingenieur Konrad Zuse baute 1941 in Berlin die Z3, den ersten funktionierenden frei programmierbaren Computer der Welt. Die Rechenmaschine arbeitete mit Telefonrelais.",
+     "qs": [
+      {
+       "q": "Wie hieß der Computer, den Konrad Zuse 1941 vorstellte?",
+       "a": "Z3",
+       "w": [
+        "ENIAC",
+        "Mark I",
+        "Colossus"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Woraus bestand die Z3 hauptsächlich?",
+       "a": "Aus Telefonrelais",
+       "w": [
+        "Aus Transistoren",
+        "Aus Holzzahnrädern",
+        "Aus Mikrochips"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was geschah 1943 mit der Original-Z3?",
+      "a": "Sie wurde bei einem Bombenangriff auf Berlin zerstört",
+      "w": [
+       "Sie wurde in die USA gebracht",
+       "Sie steht bis heute im Bundestag",
+       "Sie wurde zu einem Kühlschrank umgebaut"
+      ],
+      "lv": 3,
+      "x": "Zuse baute seine ersten Rechner in der Wohnung seiner Eltern. Ein Nachbau der Z3 steht heute im Deutschen Museum in München. Zuse entwarf auch eine der ersten Programmiersprachen, den Plankalkül."
+     }
+    },
+    {
+     "id": "duebel",
+     "e": "🔩",
+     "name": "Dübel",
+     "fact": "Der Erfinder Artur Fischer brachte 1958 den grauen Spreizdübel aus Kunststoff heraus. Er hält Schrauben fest in der Wand, weil er sich beim Eindrehen aufspreizt.",
+     "qs": [
+      {
+       "q": "Wozu braucht man einen Dübel?",
+       "a": "Damit eine Schraube fest in der Wand hält",
+       "w": [
+        "Um Wasser abzudichten",
+        "Um Strom zu leiten",
+        "Um Holz zu kleben"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Baukastenspielzeug erfand Dübel-Erfinder Artur Fischer auch?",
+       "a": "fischertechnik",
+       "w": [
+        "LEGO",
+        "Playmobil",
+        "Märklin"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie viele Patente meldete Artur Fischer in seinem Leben ungefähr an?",
+      "a": "Über 1000",
+      "w": [
+       "Etwa 10",
+       "Etwa 50",
+       "Genau eins"
+      ],
+      "lv": 3,
+      "x": "Fischer erfand auch ein Blitzgerät für Kameras, das sich mit dem Verschluss auslöst. Mit seinen über tausend Patenten gehört er zu den fleißigsten Erfindern Deutschlands."
+     }
+    },
+    {
+     "id": "aspirin",
+     "e": "💊",
+     "name": "Aspirin",
+     "fact": "1897 stellte der Chemiker Felix Hoffmann bei der Firma Bayer reine Acetylsalicylsäure her. Ab 1899 kam sie als Aspirin auf den Markt und wurde eines der meistgenutzten Medikamente der Welt.",
+     "qs": [
+      {
+       "q": "Wofür nimmt man Aspirin meistens?",
+       "a": "Gegen Schmerzen und Fieber",
+       "w": [
+        "Gegen Schnupfen",
+        "Zum Einschlafen",
+        "Gegen Sonnenbrand"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Bei welcher Firma entstand Aspirin?",
+       "a": "Bayer",
+       "w": [
+        "Siemens",
+        "BASF",
+        "Bosch"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Aus welcher Pflanze kannten schon antike Ärzte ein schmerzlinderndes Mittel, das dem Aspirin ähnelt?",
+      "a": "Aus Weidenrinde",
+      "w": [
+       "Aus Brennnesseln",
+       "Aus Kartoffeln",
+       "Aus Tannennadeln"
+      ],
+      "lv": 3,
+      "x": "Weidenrinde enthält Salicin, das der Körper in Salicylsäure umwandelt. Die Säure selbst reizte den Magen, die Acetyl-Form ist verträglicher. Der Name Salicin kommt vom lateinischen Salix, „Weide“."
+     }
+    },
+    {
+     "id": "filter",
+     "e": "☕",
+     "name": "Kaffeefilter",
+     "fact": "1908 ließ die Dresdner Hausfrau Melitta Bentz einen Kaffeefilter schützen. Sie hatte Löschpapier aus dem Schulheft ihres Sohnes in einen durchlöcherten Messingtopf gelegt, damit kein Kaffeesatz in der Tasse landet.",
+     "qs": [
+      {
+       "q": "Was wollte Melitta Bentz mit ihrem Filter verhindern?",
+       "a": "Kaffeesatz in der Tasse",
+       "w": [
+        "Zu heißen Kaffee",
+        "Zu starken Kaffee",
+        "Verschütteten Kaffee"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Woraus bestand Melitta Bentz’ erster Filter?",
+       "a": "Aus Löschpapier in einem durchlöcherten Topf",
+       "w": [
+        "Aus einem Stofftaschentuch",
+        "Aus Sand",
+        "Aus einem Sieb aus Draht"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In welcher Stadt gründete Melitta Bentz 1908 ihre Firma?",
+      "a": "Dresden",
+      "w": [
+       "Leipzig",
+       "Bremen",
+       "Minden"
+      ],
+      "lv": 3,
+      "x": "Die Firma startete mit einem Kapital von 73 Pfennig. Später zog sie nach Minden in Westfalen, wo sie bis heute sitzt, und Filtertüten heißen noch immer oft einfach „Melitta“."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Spielzeug und Spiele",
+   "items": [
+    {
+     "id": "rubik",
+     "e": "🧊",
+     "name": "Zauberwürfel",
+     "fact": "Den Zauberwürfel erfand der ungarische Architekt Ernő Rubik 1974, um Studenten den Raum zu erklären. Der Würfel hat über 43 Trillionen Kombinationen.",
+     "qs": [
+      {
+       "q": "Aus welchem Land kam der Erfinder des Zauberwürfels?",
+       "a": "Ungarn",
+       "w": [
+        "Japan",
+        "Tschechien",
+        "Schweden"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welchen Beruf hatte Ernő Rubik, als er den Würfel erfand?",
+       "a": "Architekturdozent",
+       "w": [
+        "Spielzeugmacher",
+        "Mathematiker und Schachspieler",
+        "Uhrmacher"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "In wie vielen Zügen lässt sich der Zauberwürfel nachweislich aus jeder Stellung höchstens lösen?",
+      "a": "20",
+      "w": [
+       "7",
+       "50",
+       "100"
+      ],
+      "x": "2010 bewiesen Forscher mit Computern von Google, dass jede Kombination in höchstens 20 Drehungen lösbar ist. Diese Zahl heißt „Gottes Zahl“.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "lego",
+     "e": "🧱",
+     "name": "LEGO",
+     "fact": "LEGO wurde in Dänemark erfunden. Der Name kommt vom dänischen „leg godt“, „spiel gut“. Die Kunststoffsteine mit Noppen gibt es seit 1958, und alte und neue passen noch zusammen.",
+     "qs": [
+      {
+       "q": "In welchem Land wurde LEGO erfunden?",
+       "a": "Dänemark",
+       "w": [
+        "Deutschland",
+        "Schweden",
+        "USA"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was bedeutet der Name LEGO?",
+       "a": "„Spiel gut“ auf Dänisch",
+       "w": [
+        "„Bau selbst“ auf Latein",
+        "Der Name des Gründers",
+        "„Ziegel“ auf Schwedisch"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Woraus machte LEGO-Gründer Ole Kirk Christiansen Spielzeug vor dem Kunststoff?",
+      "a": "Aus Holz",
+      "w": [
+       "Aus Ton",
+       "Aus Blech",
+       "Aus Pappe"
+      ],
+      "x": "Christiansen war Tischler und baute in den 1930er-Jahren Holzspielzeug: Enten, Autos und Jo-Jos. Die Kunststoffsteine kamen nach dem Krieg, und der heutige Stein mit Röhren innen wurde 1958 patentiert.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "kaleidoscope",
+     "e": "🔮",
+     "name": "Kaleidoskop",
+     "fact": "Das Kaleidoskop erfand der schottische Physiker David Brewster 1816. Im Rohr sind Spiegel und bunte Glasstückchen, die Muster bilden.",
+     "qs": [
+      {
+       "q": "Was bildet die Muster in einem Kaleidoskop?",
+       "a": "Spiegel und bunte Glasstückchen",
+       "w": [
+        "Eine Lampe und Linsen",
+        "Salzkristalle",
+        "Wassertropfen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was bedeutet das griechische Wort „Kaleidoskop“?",
+       "a": "„Schöne Formen sehen“",
+       "w": [
+        "„Das Rohr drehen“",
+        "„Buntes Glas“",
+        "„Zauberauge“"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Was war David Brewster, der Erfinder des Kaleidoskops?",
+      "a": "Ein Physiker, der das Licht erforschte",
+      "w": [
+       "Ein Juwelier",
+       "Ein Glaser",
+       "Ein Glasmaler"
+      ],
+      "x": "Brewster erforschte Spiegelung und Polarisation des Lichts; das brewstersche Gesetz ist nach ihm benannt. Das Kaleidoskop erfand er fast zufällig bei Experimenten, und in wenigen Monaten wurden Hunderttausende verkauft.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "monopoly",
+     "e": "🎲",
+     "name": "Monopoly",
+     "fact": "Das Brettspiel Monopoly entstand aus einem Spiel, das die Amerikanerin Elizabeth Magie 1904 erfand, um die Übel von Monopolen zu zeigen. Später überarbeitete Charles Darrow es und machte es berühmt.",
+     "qs": [
+      {
+       "q": "Was kaufen die Spieler bei Monopoly?",
+       "a": "Straßen, Werke und Grundstücke",
+       "w": [
+        "Schiffe",
+        "Grundstücke auf dem Mond",
+        "Fußballvereine"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wozu erfand die Erfinderin das Spiel, aus dem Monopoly wurde?",
+       "a": "Um zu zeigen, wie Monopole Menschen ruinieren",
+       "w": [
+        "Um Kindern das Zählen beizubringen",
+        "Als Werbung für eine Bank",
+        "Um das Gedächtnis zu trainieren"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Wie hieß Elizabeth Magies Spiel, der Vorläufer von Monopoly?",
+      "a": "The Landlord's Game",
+      "w": [
+       "Capital",
+       "The Banker",
+       "Big Business"
+      ],
+      "x": "Magie ließ The Landlord's Game („Das Spiel des Grundbesitzers“) 1904 patentieren. In den 1930er-Jahren verkaufte Charles Darrow eine verbesserte Fassung unter dem Namen Monopoly an Parker Brothers und wurde reich.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "yoyo",
+     "e": "🪀",
+     "name": "Jo-Jo",
+     "fact": "Das Jo-Jo ist eines der ältesten Spielzeuge: Auf griechischen Vasen von vor 2500 Jahren sind schon Scheiben an einer Schnur zu sehen. Die weltweite Jo-Jo-Mode begann Pedro Flores von den Philippinen.",
+     "qs": [
+      {
+       "q": "Wie alt ist das Jo-Jo?",
+       "a": "Mindestens 2500 Jahre",
+       "w": [
+        "Etwa 50 Jahre",
+        "Etwa 100 Jahre",
+        "Etwa 300 Jahre"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wo fand man die ältesten Darstellungen eines Jo-Jos?",
+       "a": "Auf Vasen aus dem alten Griechenland",
+       "w": [
+        "An Pyramidenwänden",
+        "Auf chinesischer Seide",
+        "Auf aztekischen Steinen"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Aus welchem Land kam der Mann, der in den 1920er-Jahren in den USA eine Jo-Jo-Fabrik gründete und eine weltweite Mode auslöste?",
+      "a": "Philippinen",
+      "w": [
+       "Japan",
+       "China",
+       "Mexiko"
+      ],
+      "x": "Pedro Flores eröffnete seine Fabrik 1928 in Kalifornien. Den Namen „Yo-yo“ nahm er aus der Sprache Tagalog.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chesslock",
+     "e": "♟️",
+     "name": "Schachuhr",
+     "fact": "Die Schachuhr hat zwei Zifferblätter und misst die Zeit jedes Spielers. Drückt man den Knopf, hält man die eigene Uhr an und startet die des Gegners.",
+     "qs": [
+      {
+       "q": "Was macht ein Spieler, wenn er den Knopf der Schachuhr drückt?",
+       "a": "Er stoppt seine Uhr und startet die des Gegners",
+       "w": [
+        "Er startet die Partie neu",
+        "Er nimmt den letzten Zug zurück",
+        "Er bietet dem Schiedsrichter Remis an"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Zifferblätter hat eine Schachuhr?",
+       "a": "Zwei",
+       "w": [
+        "Eins",
+        "Drei",
+        "Vier"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Wie nennen Schachspieler das Verlieren, weil die Zeit abgelaufen ist?",
+      "a": "Zeitüberschreitung, „das Fallblättchen fällt“",
+      "w": [
+       "Patt",
+       "Gambit",
+       "Zugzwang"
+      ],
+      "x": "Bei der mechanischen Uhr zeigt ein rotes Fallblättchen die Zeit an: Der Minutenzeiger hebt es kurz vor der 12 an, dann fällt es. Patt ist ein Remis, ein Gambit ein Opfer in der Eröffnung und Zugzwang eine Stellung, in der jeder Zug alles verschlechtert.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Essen und Kleidung",
+   "items": [
+    {
+     "id": "canned",
+     "e": "🥫",
+     "name": "Konserven",
+     "fact": "Konserven erfand der Franzose Nicolas Appert 1810 für Napoleons Armee: Das Essen wurde gekocht und in Gläser verschlossen. Die Blechdose kam kurz darauf in England auf.",
+     "qs": [
+      {
+       "q": "Für welche Armee wurden Konserven erfunden?",
+       "a": "Für die Napoleons",
+       "w": [
+        "Für die Julius Caesars",
+        "Für die George Washingtons",
+        "Für die Dschingis Khans"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Worin bewahrte Nicolas Appert seine ersten Konserven auf?",
+       "a": "In Glasflaschen",
+       "w": [
+        "In Blechdosen",
+        "In Lederbeuteln",
+        "In Tontöpfen"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "Was war an den ersten Blechdosen lange Zeit lästig?",
+      "a": "Es gab keinen Dosenöffner: Man öffnete sie mit Hammer und Meißel",
+      "w": [
+       "Sie explodierten in der Sonne",
+       "Das Essen verdarb in einer Woche",
+       "Sie wogen mehr als das Essen"
+      ],
+      "x": "Blechdosen gab es ab den 1810er-Jahren, einen praktischen Dosenöffner erst ein halbes Jahrhundert später. Soldaten öffneten sie mit Bajonetten, Messern und sogar mit Schüssen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "jeans",
+     "e": "👖",
+     "name": "Jeans",
+     "fact": "Die Jeans mit Metallnieten erfanden der Schneider Jacob Davis und der Stoffhändler Levi Strauss in San Francisco. Das Patent erhielten sie 1873. Zuerst trugen sie Goldsucher und Arbeiter. Levi Strauss stammte aus Buttenheim in Franken.",
+     "qs": [
+      {
+       "q": "Für wen wurden Jeans zuerst gemacht?",
+       "a": "Für Arbeiter und Goldsucher",
+       "w": [
+        "Für Seeleute",
+        "Für Balletttänzer",
+        "Für Studenten"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wozu haben Jeans Metallnieten?",
+       "a": "Um Taschen und Nähte zu verstärken",
+       "w": [
+        "Als Schmuck",
+        "Gegen Schlangen",
+        "Um Arbeitstage zu zählen"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "Von welcher Stadt kommt das englische Wort „jeans“ wahrscheinlich?",
+      "a": "Genua",
+      "w": [
+       "Nîmes",
+       "New York",
+       "Madras"
+      ],
+      "x": "In Frankreich hieß der robuste Stoff der Hosen genuesischer Seeleute „jean“, nach Genua. Das Wort „Denim“ kommt vom französischen „de Nîmes“, Stoff aus der Stadt Nîmes.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "teabag",
+     "e": "🫖",
+     "name": "Teebeutel",
+     "fact": "Teebeutel entstanden um 1908 zufällig: Der amerikanische Händler Thomas Sullivan verschickte Teeproben in Seidenbeuteln, und die Kunden brühten den Tee samt Beutel auf.",
+     "qs": [
+      {
+       "q": "Wie entstanden Teebeutel?",
+       "a": "Kunden brühten Tee in den Probenbeuteln auf",
+       "w": [
+        "Sie wurden für Soldaten erfunden",
+        "Man fütterte damit Pferde",
+        "Sie wurden für Tee im Zug erfunden"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Aus welchem Stoff waren Thomas Sullivans erste Teebeutel?",
+       "a": "Aus Seide",
+       "w": [
+        "Aus Baumwolle",
+        "Aus Leinen",
+        "Aus Wolle"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "Welches Land ist die Heimat des Tees?",
+      "a": "China",
+      "w": [
+       "Indien",
+       "England",
+       "Sri Lanka"
+      ],
+      "x": "Der Legende nach entdeckte der chinesische Kaiser Shennong um 2737 v. Chr. den Tee, als Blätter in sein kochendes Wasser fielen. Die Briten brachten den Teeanbau im 19. Jahrhundert nach Indien und Ceylon.",
+      "lv": 1
+     }
+    },
+    {
+     "id": "icecream",
+     "e": "🍦",
+     "name": "Eiswaffel",
+     "fact": "Die Eiswaffel wurde auf der Weltausstellung in St. Louis 1904 berühmt: Dem Eisverkäufer gingen die Schälchen aus, und ein Waffelverkäufer daneben rollte seine Waffeln zu Tüten.",
+     "qs": [
+      {
+       "q": "Wo wurde die Eiswaffel berühmt?",
+       "a": "Auf der Weltausstellung in St. Louis 1904",
+       "w": [
+        "Bei den Spielen in Paris",
+        "Bei einer Krönung in London",
+        "Auf einer Messe in Chicago 1950"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Wie entstand der Legende nach die Eistüte?",
+       "a": "Einem Eisverkäufer gingen die Schälchen aus, und man rollte Waffeln",
+       "w": [
+        "Sie wurde für Astronauten erfunden",
+        "Der Hofkonditor der Königin erfand sie",
+        "Schälchen wurden verboten"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Welche Eisnascherei erfand Frank Epperson 1905 mit 11 Jahren, als er ein Getränk mit Stäbchen in einer kalten Nacht draußen stehen ließ?",
+      "a": "Das Eis am Stiel",
+      "w": [
+       "Das Eis-Sandwich",
+       "Das Wassereis im Becher",
+       "Den Eisbecher"
+      ],
+      "x": "Epperson aus der Gegend von San Francisco ließ das „Epsicle“ 1923 patentieren. Seine Kinder nannten es „Pop's 'sicle“, daraus wurde der Name Popsicle.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "umbrella",
+     "e": "☂️",
+     "name": "Regenschirm",
+     "fact": "Sonnenschirme kannte man in China und Ägypten schon vor Jahrtausenden. Im 18. Jahrhundert spazierte der Engländer Jonas Hanway als Erster mit einem Regenschirm durch London, und die Leute lachten ihn aus.",
+     "qs": [
+      {
+       "q": "Wovor schützten die ersten Schirme im alten Ägypten und in China?",
+       "a": "Vor der Sonne",
+       "w": [
+        "Vor Regen",
+        "Vor Pfeilen",
+        "Vor Schnee"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie nennt man einen kleinen, zierlichen Schirm, oft gegen die Sonne?",
+       "a": "Sonnenschirm",
+       "w": [
+        "Hut",
+        "Fächer",
+        "Markise"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "Wer spazierte als Erster mit einem Regenschirm durch London und wurde verspottet?",
+      "a": "Jonas Hanway",
+      "w": [
+       "Charles Dickens",
+       "Isaac Newton",
+       "William Shakespeare"
+      ],
+      "x": "Ab den 1750er-Jahren trug Hanway etwa 30 Jahre lang einen Schirm im regnerischen London. Die Kutscher ärgerten sich, denn Regen brachte ihnen Kundschaft. Bald war der Schirm Mode, und man nannte ihn sogar „einen Hanway“.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sewing",
+     "e": "🪡",
+     "name": "Nähmaschine",
+     "fact": "Die ersten praktischen Nähmaschinen kamen Mitte des 19. Jahrhunderts auf. Der Amerikaner Isaac Singer machte sie zum Massenprodukt und verkaufte sie auf Raten.",
+     "qs": [
+      {
+       "q": "Wer machte Nähmaschinen zum Massenprodukt und verkaufte sie auf Raten?",
+       "a": "Isaac Singer",
+       "w": [
+        "Thomas Edison",
+        "Henry Ford",
+        "Samuel Morse"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo ist das Nadelöhr bei einer Nähmaschinennadel?",
+       "a": "Nahe der Spitze",
+       "w": [
+        "Am Ende, wie bei einer Handnadel",
+        "In der Mitte",
+        "Sie hat kein Öhr"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Welcher Amerikaner ließ 1846 die Steppstich-Nähmaschine patentieren und gewann später einen Prozess gegen Singer?",
+      "a": "Elias Howe",
+      "w": [
+       "Eli Whitney",
+       "Samuel Morse",
+       "Thomas Edison"
+      ],
+      "x": "Elias Howes Patent umfasste die Nadel mit dem Öhr nahe der Spitze. 1854 gab ihm das Gericht recht, und Singer musste ihm Lizenzgebühren zahlen.",
+      "lv": 4
+     }
+    }
+   ]
+  }
+ ]
+}

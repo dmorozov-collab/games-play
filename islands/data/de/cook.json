@@ -1,0 +1,1958 @@
+{
+ "lessons": [
+  {
+   "title": "Italien und das Mittelmeer",
+   "items": [
+    {
+     "id": "pizza",
+     "e": "🍕",
+     "name": "Pizza",
+     "fact": "Die moderne Pizza entstand in Neapel. Die klassische Margherita hat Tomate, Mozzarella und Basilikum, die Farben der italienischen Flagge.",
+     "qs": [
+      {
+       "q": "Welche Stadt gilt als Heimat der Pizza?",
+       "a": "Neapel",
+       "w": [
+        "Rom",
+        "Mailand",
+        "Venedig"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was gehört auf eine klassische Pizza Margherita?",
+       "a": "Tomate, Mozzarella und Basilikum",
+       "w": [
+        "Schinken und Champignons",
+        "Salami und Oliven",
+        "Ananas und Hähnchen"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "Was von der neapolitanischen Pizza kam 2017 auf die UNESCO-Liste des Kulturerbes?",
+      "a": "Die Kunst des neapolitanischen Pizzabäckers",
+      "w": [
+       "Das Rezept der Margherita",
+       "Der Holzofen",
+       "Die Pizza als Gericht"
+      ],
+      "x": "Die UNESCO erkannte das Handwerk des Pizzaiolo als immaterielles Erbe an: Teig kneten, von Hand ausbreiten und im Holzofen backen. Das Gericht selbst steht nicht auf der Liste.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pasta",
+     "e": "🍝",
+     "name": "Nudeln",
+     "fact": "Die Italiener kennen Hunderte Nudelformen. Sie kochen sie al dente, „auf den Zahn“: innen noch etwas fest.",
+     "qs": [
+      {
+       "q": "Was bedeutet „al dente“?",
+       "a": "Noch etwas fest, „auf den Zahn“",
+       "w": [
+        "Ganz weich",
+        "In Brühe gekocht",
+        "Nach dem Kochen gebraten"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Aus welchem Mehl macht man klassische getrocknete Nudeln?",
+       "a": "Aus Hartweizen",
+       "w": [
+        "Aus Reis",
+        "Aus Mais",
+        "Aus Buchweizen"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "Was gehört NICHT in eine klassische römische Carbonara?",
+      "a": "Sahne",
+      "w": [
+       "Eigelb",
+       "Pecorino-Käse",
+       "Schwarzer Pfeffer"
+      ],
+      "x": "Die Carbonara-Soße besteht aus Eigelb, geriebenem Pecorino, Pfeffer und dem Fett von Guanciale, gepökelter Schweinebacke. Sahne gibt man außerhalb Italiens dazu; in Rom gilt das als Fehler.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "olive",
+     "e": "🫒",
+     "name": "Olivenöl",
+     "fact": "Olivenöl ist die Grundlage der Mittelmeerküche. Spanien produziert am meisten.",
+     "qs": [
+      {
+       "q": "Welches Land produziert das meiste Olivenöl?",
+       "a": "Spanien",
+       "w": [
+        "Italien",
+        "Griechenland",
+        "Türkei"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie heißt das beste Olivenöl, das nur mechanisch gewonnen wird?",
+       "a": "Nativ extra",
+       "w": [
+        "Raffiniert",
+        "Tresteröl",
+        "Lampantöl"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "In welchem Land isst man pro Kopf das meiste Olivenöl?",
+      "a": "Griechenland",
+      "w": [
+       "Spanien",
+       "Italien",
+       "USA"
+      ],
+      "x": "Die Griechen verbrauchen weltweit am meisten: über 10 Liter Olivenöl pro Person im Jahr. Sie geben es an fast jedes Gericht.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "paella",
+     "e": "🥘",
+     "name": "Paella",
+     "fact": "Die Paella stammt aus Valencia in Spanien. Man kocht sie in einer breiten, flachen Pfanne, die ebenfalls Paella heißt.",
+     "qs": [
+      {
+       "q": "Aus welcher Region Spaniens stammt die Paella?",
+       "a": "Valencia",
+       "w": [
+        "Katalonien",
+        "Andalusien",
+        "Madrid"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Gewürz gibt der Paella ihre goldene Farbe?",
+       "a": "Safran",
+       "w": [
+        "Curry",
+        "Zimt",
+        "Ingwer"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "Was gehört in die traditionelle Paella valenciana?",
+      "a": "Hähnchen, Kaninchen und grüne Bohnen",
+      "w": [
+       "Garnelen, Muscheln und Tintenfisch",
+       "Chorizo und Paprika",
+       "Stockfisch und Zwiebeln"
+      ],
+      "x": "Paella war ein Bauernessen: Reis mit dem, was gerade da war. Paella mit Meeresfrüchten ist ein anderes Gericht, und Chorizo darin gilt den Valencianern als Fehler.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "tiramisu",
+     "e": "🍰",
+     "name": "Tiramisu",
+     "fact": "Tiramisu ist eine Nachspeise aus Löffelbiskuits, Kaffee, Mascarponecreme und Kakao. Sein Name bedeutet „zieh mich hoch“.",
+     "qs": [
+      {
+       "q": "Was bedeutet „Tiramisu“?",
+       "a": "„Zieh mich hoch“",
+       "w": [
+        "„Süßer Traum“",
+        "„Kaffeewolke“",
+        "„Mamas Kuchen“"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher Käse gehört ins Tiramisu?",
+       "a": "Mascarpone",
+       "w": [
+        "Mozzarella",
+        "Ricotta",
+        "Parmesan"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "In welcher Region Italiens wurde Tiramisu wahrscheinlich erfunden?",
+      "a": "Venetien",
+      "w": [
+       "Sizilien",
+       "Toskana",
+       "Latium"
+      ],
+      "x": "Als Geburtsort gilt meist ein Restaurant in Treviso in Venetien, in den 1960er- oder 1970er-Jahren. Die Nachbarregion Friaul erhebt ebenfalls Anspruch auf das Rezept.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "parmesan",
+     "e": "🧀",
+     "name": "Parmesan",
+     "fact": "Echter Parmigiano Reggiano reift mindestens 12 Monate, und ein Laib wiegt etwa 40 kg.",
+     "qs": [
+      {
+       "q": "Aus welcher Milch macht man Parmesan?",
+       "a": "Aus Kuhmilch",
+       "w": [
+        "Aus Ziegenmilch",
+        "Aus Schafsmilch",
+        "Aus Büffelmilch"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie viel wiegt ein Parmesanlaib ungefähr?",
+       "a": "Etwa 40 kg",
+       "w": [
+        "Etwa 4 kg",
+        "Ein Kilo",
+        "Etwa 200 kg"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "Was nimmt die italienische Bank Credem als Sicherheit für Kredite an?",
+      "a": "Parmesanlaibe",
+      "w": [
+       "Olivenölflaschen",
+       "Schinken",
+       "Fässer mit Balsamico"
+      ],
+      "x": "Die Käsereien nehmen einen Kredit auf, während der Käse im Lager der Bank fertig reift. Dort lagern Hunderttausende Laibe.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Frankreich und Europa",
+   "items": [
+    {
+     "id": "croissant",
+     "e": "🥐",
+     "name": "Croissant",
+     "fact": "Das Croissant wurde zum Symbol Frankreichs, sein Vorfahr aber ist ein österreichisches Gebäck, das Kipferl. Die Franzosen machten es blättrig und buttrig.",
+     "qs": [
+      {
+       "q": "Welches Land gab dem Croissant seinen Vorfahren, das Kipferl?",
+       "a": "Österreich",
+       "w": [
+        "Deutschland",
+        "Polen",
+        "Türkei"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was bedeutet das französische Wort „croissant“?",
+       "a": "„Zunehmender“ (Mond)",
+       "w": [
+        "„Schnecke“",
+        "„Krone“",
+        "„Morgen“"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "Woran erkennen viele Pariser Bäckereien das Croissant aus reiner Butter?",
+      "a": "Es ist gerade, das einfache ist gebogen",
+      "w": [
+       "Es ist dunkler",
+       "Es ist schwerer",
+       "Es hat mehr Schichten"
+      ],
+      "x": "Nach altem Brauch backt man das Croissant aus reiner Butter gerade und das billigere „ordinaire“ als Halbmond. Das ist kein Gesetz, aber viele Bäcker halten sich daran.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baguette",
+     "e": "🥖",
+     "name": "Baguette",
+     "fact": "2022 nahm die UNESCO das Handwerk und die Kultur des französischen Baguettes in ihre Liste des Kulturerbes auf.",
+     "qs": [
+      {
+       "q": "Welche Organisation erkannte das Baguette 2022 als Kulturerbe an?",
+       "a": "Die UNESCO",
+       "w": [
+        "Die FIFA",
+        "Die Europäische Union",
+        "Die FAO"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie viele Baguettes isst man in Frankreich ungefähr pro Jahr?",
+       "a": "Etwa 6 Milliarden",
+       "w": [
+        "Etwa 6 Millionen",
+        "Etwa 60 Millionen",
+        "Etwa 600 Milliarden"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "Was darf laut einem Erlass von 1993 in das „pain de tradition française“?",
+      "a": "Mehl, Wasser, Salz und Hefe",
+      "w": [
+       "Etwas Zucker und Butter",
+       "Milch und Eier",
+       "Beliebige Zusätze"
+      ],
+      "x": "Der Brot-Erlass erlaubt in diesem Brot nur Mehl, Wasser, Salz und Hefe oder Sauerteig, ohne Zusätze und ohne Einfrieren.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "fondue",
+     "e": "🫕",
+     "name": "Fondue",
+     "fact": "Fondue ist ein Schweizer Gericht: In einem gemeinsamen Topf mit geschmolzenem Käse und Wein tunkt man Brotstücke.",
+     "qs": [
+      {
+       "q": "Aus welchem Land kommt das Fondue?",
+       "a": "Schweiz",
+       "w": [
+        "Frankreich",
+        "Österreich",
+        "Niederlande"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was tunkt man ins Käsefondue?",
+       "a": "Brotstücke",
+       "w": [
+        "Kekse",
+        "Liebesäpfel",
+        "Pfannkuchen"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "Wie heißt die Käsekruste am Boden des Fonduetopfs?",
+      "a": "La religieuse",
+      "w": [
+       "Raclette",
+       "Gruyère",
+       "Rösti"
+      ],
+      "x": "Die Schweizer nennen die Kruste am Boden „la religieuse“, die Nonne, und halten sie für eine Delikatesse. Raclette und Rösti sind andere Schweizer Gerichte, Gruyère ist ein Käse.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "fishchips",
+     "e": "🐟",
+     "name": "Fish and Chips",
+     "fact": "Panierter Fisch mit Pommes ist das Straßenessen Nummer eins in England. Man isst es mit Salz und Essig.",
+     "qs": [
+      {
+       "q": "Welcher Fisch wird für Fish and Chips am häufigsten verwendet?",
+       "a": "Kabeljau",
+       "w": [
+        "Lachs",
+        "Makrele",
+        "Forelle"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was gibt man in England traditionell auf Fish and Chips?",
+       "a": "Malzessig",
+       "w": [
+        "Sojasoße",
+        "Zitronensirup",
+        "Olivenöl"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "Was tat Großbritannien im Zweiten Weltkrieg mit Fish and Chips?",
+      "a": "Es rationierte sie nicht, um die Moral zu stärken",
+      "w": [
+       "Es verbot sie, um Öl zu sparen",
+       "Es verkaufte sie nur an Soldaten",
+       "Es ersetzte sie durch Bohnen"
+      ],
+      "x": "Fish and Chips wurden nie rationiert: Die Regierung hielt sie für wichtig für die Moral der Menschen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chocolate",
+     "e": "🍫",
+     "name": "Milchschokolade",
+     "fact": "Die Milchschokolade erfand der Schweizer Chocolatier Daniel Peter 1875. Dabei half ihm die Kondensmilch seines Nachbarn Henri Nestlé.",
+     "qs": [
+      {
+       "q": "In welchem Land wurde die Milchschokolade erfunden?",
+       "a": "Schweiz",
+       "w": [
+        "Belgien",
+        "Frankreich",
+        "England"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was machte Milchschokolade möglich?",
+       "a": "Kondensmilch",
+       "w": [
+        "Ziegenkäse",
+        "Honig",
+        "Eipulver"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "Was erfand Rodolphe Lindt 1879?",
+      "a": "Das Conchieren der Schokolade",
+      "w": [
+       "Die Schokoladentafel",
+       "Die weiße Schokolade",
+       "Die Milchschokolade"
+      ],
+      "x": "Der Legende nach vergaß Lindt, seine Maschine abzuschalten, und sie rührte die Schokolade tagelang. Sie wurde glatt und schmolz auf der Zunge; vorher war Schokolade sandig.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "bliny",
+     "e": "🥞",
+     "name": "Bliny",
+     "fact": "Bliny sind dünne russische Pfannkuchen, ein uraltes slawisches Gericht. In der Masleniza, einem einwöchigen Fest, backt man sie täglich, um den Winter zu verabschieden.",
+     "qs": [
+      {
+       "q": "Bei welchem russischen Fest backt man eine Woche lang Bliny?",
+       "a": "Masleniza",
+       "w": [
+        "Iwan-Kupala-Nacht",
+        "Ostern",
+        "Weihnachten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Woran erinnert ein runder, heißer Blin laut Volksglauben?",
+       "a": "An die Sonne",
+       "w": [
+        "An den Mond",
+        "An ein Rad",
+        "An eine Münze"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "Aus welchem Mehl machte man alte russische Bliny oft?",
+      "a": "Aus Buchweizenmehl",
+      "w": [
+       "Aus Maismehl",
+       "Aus Reismehl",
+       "Aus Kichererbsenmehl"
+      ],
+      "x": "Alte Bliny wurden oft aus Buchweizenmehl mit Hefe gebacken, dick und locker. Dünne aus Weizenmehl verbreiteten sich später.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Asien",
+   "items": [
+    {
+     "id": "sushi",
+     "e": "🍣",
+     "name": "Sushi",
+     "fact": "Sushi entstand aus einer alten Methode, Fisch in gegorenem Reis haltbar zu machen. Nigiri, Reis mit Fisch obendrauf, wurde im 19. Jahrhundert in Edo, dem heutigen Tokio, zum schnellen Straßenessen.",
+     "qs": [
+      {
+       "q": "Was ist die Hauptzutat von Sushi?",
+       "a": "Reis mit Reisessig",
+       "w": [
+        "Roher Fisch",
+        "Nori-Alge",
+        "Sojasoße"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt Sushi mit Fisch auf einem Reisbällchen?",
+       "a": "Nigiri",
+       "w": [
+        "Maki",
+        "Sashimi",
+        "Tempura"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "Warum soll man Nigiri mit der Fischseite in die Sojasoße tunken?",
+      "a": "Der Reis würde zu viel aufsaugen und zerfallen",
+      "w": [
+       "Ein alter Brauch verlangt es",
+       "Der Reis ist schon salzig",
+       "Sonst geht der Wasabi-Geschmack verloren"
+      ],
+      "x": "Der Reis im Nigiri ist locker gepresst und schon mit Essig gewürzt. Taucht man ihn in die Soße, saugt er zu viel auf und zerfällt, und der Fischgeschmack geht verloren.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "ramen",
+     "e": "🍜",
+     "name": "Ramen",
+     "fact": "Ramen kamen aus China nach Japan. Heute hat jede Region ihre eigene Brühe: mit Schwein, Sojasoße oder Miso.",
+     "qs": [
+      {
+       "q": "Woher kamen Ramen nach Japan?",
+       "a": "Aus China",
+       "w": [
+        "Aus Korea",
+        "Aus Thailand",
+        "Aus Vietnam"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer erfand die Instantnudeln?",
+       "a": "Momofuku Ando",
+       "w": [
+        "Akio Morita",
+        "Soichiro Honda",
+        "Kiichiro Toyoda"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "Warum muss man Instantnudeln nicht kochen?",
+      "a": "Sie sind vorgegart, frittiert und getrocknet",
+      "w": [
+       "Sie sind aus Reispapier",
+       "Sie sind tiefgefroren",
+       "Sie enthalten Backpulver"
+      ],
+      "x": "1958 kam Ando auf die Idee, die Nudeln zu frittieren: Das Wasser entweicht und hinterlässt winzige Poren. Kochendes Wasser füllt sie schnell, und die Nudeln sind in drei Minuten fertig.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "kimchi",
+     "e": "🥬",
+     "name": "Kimchi",
+     "fact": "Kimchi ist fermentierter Chinakohl mit Chili, Knoblauch und Ingwer. In Korea isst man ihn fast täglich.",
+     "qs": [
+      {
+       "q": "Aus welchem Land kommt Kimchi?",
+       "a": "Korea",
+       "w": [
+        "China",
+        "Japan",
+        "Vietnam"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie macht man Kimchi?",
+       "a": "Man lässt Gemüse mit Chili und Knoblauch gären",
+       "w": [
+        "Man kocht Gemüse in Brühe",
+        "Man brät Gemüse in Öl",
+        "Man trocknet Gemüse in der Sonne"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "Wie heißt die herbstliche Tradition, in der Familien gemeinsam Kimchi machen?",
+      "a": "Kimjang",
+      "w": [
+       "Chuseok",
+       "Seollal",
+       "Hanbok"
+      ],
+      "x": "Beim Kimjang bereiten Verwandte und Nachbarn gemeinsam den Kimchi für den ganzen Winter zu. Die UNESCO nahm ihn 2013 in die Liste des Kulturerbes auf. Chuseok und Seollal sind Feste, der Hanbok ist ein Kleidungsstück.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pelmeni",
+     "e": "🥟",
+     "name": "Teigtaschen der Welt",
+     "fact": "Viele Völker kennen gekochte Teigtaschen: Jiaozi in China, Chinkali in Georgien, Ravioli in Italien, Piroggen in Polen und Pelmeni in Russland, die aus dem Ural und Sibirien stammen. In Schwaben heißen sie Maultaschen.",
+     "qs": [
+      {
+       "q": "Wie heißt das georgische Gericht, das wie eine große gekochte Teigtasche voller Brühe aussieht?",
+       "a": "Chinkali",
+       "w": [
+        "Chatschapuri",
+        "Tschachochbili",
+        "Saziwi"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Woher verbreiteten sich die russischen Pelmeni?",
+       "a": "Aus dem Ural und Sibirien",
+       "w": [
+        "Aus dem Kaukasus",
+        "Von der Krim",
+        "Von der Ostseeküste"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "Was bedeutet das Wort „Pelmeni“ in den Sprachen der Komi und Udmurten?",
+      "a": "„Brotohr“",
+      "w": [
+       "„Fleischkugel“",
+       "„Winteressen“",
+       "„Säckchen“"
+      ],
+      "x": "Das Wort stammt aus den permischen Sprachen: „pel“ heißt Ohr und „nian“ Brot. Ein richtiger Pelmen sieht aus wie ein Ohr.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "curry",
+     "e": "🍛",
+     "name": "Curry",
+     "fact": "Das Wort „Curry“ haben Europäer erfunden: In Indien hat jedes Gericht mit Soße einen eigenen Namen und eine eigene Gewürzmischung.",
+     "qs": [
+      {
+       "q": "Welches Gewürz gibt dem Curry seine gelbe Farbe?",
+       "a": "Kurkuma",
+       "w": [
+        "Paprika",
+        "Kardamom",
+        "Zimt"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt in Indien eine Mischung gemahlener Gewürze?",
+       "a": "Masala",
+       "w": [
+        "Chutney",
+        "Tandur",
+        "Paneer"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "Woher kommt das Wort „Curry“ wahrscheinlich?",
+      "a": "Vom tamilischen Wort „kari“, Soße",
+      "w": [
+       "Vom Namen eines britischen Kochs",
+       "Vom Namen einer Stadt",
+       "Vom Hindi-Wort für „scharf“"
+      ],
+      "x": "Portugiesen und Briten hörten das tamilische Wort „kari“ für eine Soße zum Reis und benutzten es für alle indischen Gerichte mit Soße.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tea",
+     "e": "🍵",
+     "name": "Tee",
+     "fact": "In China trinkt man seit Jahrtausenden Tee. Schwarzer, grüner und weißer Tee stammen von den Blättern derselben Pflanze.",
+     "qs": [
+      {
+       "q": "Woher kommt der Tee?",
+       "a": "Aus China",
+       "w": [
+        "Aus Indien",
+        "Aus Japan",
+        "Aus Sri Lanka"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Worin unterscheidet sich schwarzer von grünem Tee?",
+       "a": "Seine Blätter lässt man oxidieren",
+       "w": [
+        "Es ist eine andere Pflanze",
+        "Er wird im Winter geerntet",
+        "Er wächst im Schatten"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "In welchem Land trinkt man pro Kopf am meisten Tee?",
+      "a": "Türkei",
+      "w": [
+       "China",
+       "Großbritannien",
+       "Indien"
+      ],
+      "x": "Die Türken trinken etwa 3 kg Tee pro Person im Jahr, mehr als jedes andere Volk. Sie trinken ihn den ganzen Tag aus tulpenförmigen Gläschen. In Deutschland sind die Ostfriesen besonders große Teetrinker.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Geschenke aus Amerika und Afrika",
+   "items": [
+    {
+     "id": "potato",
+     "e": "🥔",
+     "name": "Kartoffel",
+     "fact": "Die Kartoffel wurde vor etwa 8000 Jahren in den Anden kultiviert. Nach Europa kam sie im 16. Jahrhundert, zuerst nach Spanien.",
+     "qs": [
+      {
+       "q": "Wo liegt die Heimat der Kartoffel?",
+       "a": "In den Anden",
+       "w": [
+        "In Indien",
+        "In Mexiko",
+        "In Afrika"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Kartoffelsorten baut man in Peru ungefähr an?",
+       "a": "Etwa 3000",
+       "w": [
+        "Etwa 30",
+        "Etwa 300",
+        "Etwa 300.000"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "Wie lagerten die Andenvölker Kartoffeln jahrelang?",
+      "a": "Sie gefriertrockneten sie mit Frost und Sonne",
+      "w": [
+       "Sie pökelten sie in Fässern",
+       "Sie vergruben sie in Salz",
+       "Sie räucherten sie über dem Feuer"
+      ],
+      "x": "Nachts gefrieren die Kartoffeln, tagsüber werden sie zertreten und in der Sonne getrocknet. Heraus kommt Chuño, leicht und trocken, der jahrelang hält.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "tomato",
+     "e": "🍅",
+     "name": "Tomate",
+     "fact": "Die Tomate stammt aus Amerika. In Europa hielt man sie lange für giftig und baute sie nur als Zierpflanze an.",
+     "qs": [
+      {
+       "q": "Woher stammt die Tomate?",
+       "a": "Aus Amerika",
+       "w": [
+        "Aus Italien",
+        "Aus Indien",
+        "Aus Ägypten"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum fürchteten Europäer die Tomate anfangs?",
+       "a": "Viele ihrer Verwandten, die Nachtschattengewächse, sind giftig",
+       "w": [
+        "Ihr Saft machte Flecken",
+        "Sie galt als Essen für Arme und Vieh",
+        "Die Kirche verbot sie"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "Was entschied der Oberste Gerichtshof der USA 1893 über die Tomate?",
+      "a": "Sie als Gemüse zu behandeln",
+      "w": [
+       "Sie als Beere zu behandeln",
+       "Sie als Obst zu behandeln",
+       "Ihren Import zu verbieten"
+      ],
+      "x": "Botanisch ist die Tomate eine Beere. Das Gericht entschied aber, sie als Gemüse zu behandeln, denn auf eingeführtes Gemüse gab es Zoll, auf Obst nicht.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cocoa",
+     "e": "🫘",
+     "name": "Kakao",
+     "fact": "Maya und Azteken schätzten Kakao sehr: Sie machten daraus ein bitteres Getränk mit Gewürzen und benutzten die Bohnen als Geld.",
+     "qs": [
+      {
+       "q": "Was machten die Azteken aus Kakao?",
+       "a": "Ein bitteres Getränk",
+       "w": [
+        "Süße Riegel",
+        "Mehl für Tortillas",
+        "Öl für Lampen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wofür dienten den Azteken Kakaobohnen außerdem?",
+       "a": "Als Geld",
+       "w": [
+        "Als Schmuck",
+        "Als Würfel",
+        "Als Vogelfutter"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "Welches Land baut heute am meisten Kakao an?",
+      "a": "Elfenbeinküste",
+      "w": [
+       "Mexiko",
+       "Brasilien",
+       "Schweiz"
+      ],
+      "x": "Fast 40 % des Kakaos der Welt wachsen in der Elfenbeinküste, viel auch in Ghana. Die Heimat des Kakaos ist Amerika, die großen Plantagen liegen heute aber in Westafrika.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "corn",
+     "e": "🌽",
+     "name": "Mais",
+     "fact": "Mais wurde vor etwa 9000 Jahren in Mexiko aus einem wilden Gras namens Teosinte gezüchtet.",
+     "qs": [
+      {
+       "q": "Aus welcher Pflanze wurde Mais gezüchtet?",
+       "a": "Aus einem wilden Gras, der Teosinte",
+       "w": [
+        "Aus wildem Reis",
+        "Aus Weizen",
+        "Aus Bambus"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie heißt der dünne Fladen aus Maisteig aus Mexiko?",
+       "a": "Tortilla",
+       "w": [
+        "Lavash",
+        "Pita",
+        "Naan"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "Warum kocht man den Mais für Tortillas mit Kalk?",
+      "a": "Es macht Vitamin B3 für den Körper verfügbar",
+      "w": [
+       "Damit er süßer wird",
+       "Damit er die Farbe ändert",
+       "Damit er länger hält"
+      ],
+      "x": "Dieses Verfahren, die Nixtamalisation, setzt Niacin, Vitamin B3, frei. Als Mais ohne diesen Schritt nach Europa kam, erkrankten Arme, die fast nur Mais aßen, an Pellagra.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "vanilla",
+     "e": "🍦",
+     "name": "Vanille",
+     "fact": "Vanille stammt aus den Schoten einer mexikanischen Orchidee. Sie ist nach Safran das zweitteuerste Gewürz.",
+     "qs": [
+      {
+       "q": "Die Vanille ist die Frucht welcher Pflanze?",
+       "a": "Einer Orchidee",
+       "w": [
+        "Einer Palme",
+        "Einer Bohne",
+        "Einer Pfefferranke"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Gewürz ist teurer als Vanille?",
+       "a": "Safran",
+       "w": [
+        "Zimt",
+        "Nelken",
+        "Schwarzer Pfeffer"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "Wer entdeckte, wie man Vanilleblüten von Hand bestäubt?",
+      "a": "Edmond Albius, ein versklavter 12-jähriger Junge",
+      "w": [
+       "Der Botaniker Carl von Linné",
+       "Mönche aus Madagaskar",
+       "Ein spanischer König"
+      ],
+      "x": "1841 zeigte der 12-jährige Edmond Albius auf der Insel Réunion, wie man die Blüte mit einem Stäbchen bestäubt. Seitdem kann man Vanille fern von Mexiko anbauen, wo heimische Bienen sie bestäuben.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "coffee",
+     "e": "☕",
+     "name": "Kaffee",
+     "fact": "Kaffee stammt aus Äthiopien. Der Legende nach sah ein Ziegenhirte namens Kaldi seine Ziegen tanzen, nachdem sie rote Beeren gefressen hatten.",
+     "qs": [
+      {
+       "q": "Welches Land ist die Heimat des Kaffees?",
+       "a": "Äthiopien",
+       "w": [
+        "Brasilien",
+        "Kolumbien",
+        "Indonesien"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Land baut am meisten Kaffee an?",
+       "a": "Brasilien",
+       "w": [
+        "Kolumbien",
+        "Äthiopien",
+        "Vietnam"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "Was ist Kopi Luwak?",
+      "a": "Bohnen aus dem Kot eines Tieres, der Zibetkatze",
+      "w": [
+       "Kaffee von der Insel Luwak",
+       "Kaffee, der in einem Vulkan geröstet wird",
+       "Die Sorte mit den kleinsten Bohnen"
+      ],
+      "x": "Zibetkatzen fressen die Kaffeekirschen, und die Bohnen kommen unverdaut wieder heraus. Man sammelt, wäscht und röstet sie. Es ist einer der teuersten Kaffees der Welt.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Gewürze, Salz und Honig",
+   "items": [
+    {
+     "id": "pepper",
+     "e": "🫙",
+     "name": "Schwarzer Pfeffer",
+     "fact": "Schwarzer Pfeffer wächst an einer Kletterpflanze aus Indien. Im Mittelalter war er so wertvoll, dass man damit Steuern und Lösegeld bezahlte. Reiche Händler nannte man „Pfeffersäcke“.",
+     "qs": [
+      {
+       "q": "Wo liegt die Heimat des schwarzen Pfeffers?",
+       "a": "In Indien",
+       "w": [
+        "In Mexiko",
+        "In China",
+        "In Ägypten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was ist weißer Pfeffer?",
+       "a": "Dieselben Körner ohne die dunkle Schale",
+       "w": [
+        "Eine andere Pflanze",
+        "Mit Essig gebleichter Pfeffer",
+        "Pfeffer mit Salz gemischt"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "Wie viel Pfeffer verlangte der Gotenkönig Alarich 408 als Lösegeld für Rom?",
+      "a": "Etwa 1400 kg",
+      "w": [
+       "Etwa 14 kg",
+       "Etwa 140 kg",
+       "Etwa 14 Tonnen"
+      ],
+      "x": "Alarich nahm aus Rom Gold, Silber, Seide und 3000 Pfund, etwa 1400 kg, Pfeffer mit. Pfeffer wurde damals fast wie ein Edelstein geschätzt.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "saffron",
+     "e": "🌸",
+     "name": "Safran",
+     "fact": "Safran sind die Narben der Blüte eines Krokus. Für ein Kilo braucht man über 150.000 von Hand gepflückte Blüten.",
+     "qs": [
+      {
+       "q": "Aus welchem Teil der Pflanze stammt Safran?",
+       "a": "Aus den Blütennarben eines Krokus",
+       "w": [
+        "Aus der Wurzel",
+        "Aus den Samen",
+        "Aus den Blütenblättern"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum ist Safran so teuer?",
+       "a": "Er wird von Hand aus sehr vielen Blüten gewonnen",
+       "w": [
+        "Er wächst nur in einem Tal",
+        "Er wird aus Muscheln gemacht",
+        "Die Pflanze ist fast ausgestorben"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "Welches Land produziert etwa 90 % des Safrans der Welt?",
+      "a": "Iran",
+      "w": [
+       "Spanien",
+       "Indien",
+       "Marokko"
+      ],
+      "x": "Der Iran baut etwa 90 % des weltweiten Safrans an. „Safran macht den Kuchen gel“, heißt es im Kinderlied „Backe, backe Kuchen“.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cinnamon",
+     "e": "🪵",
+     "name": "Zimt",
+     "fact": "Zimt ist die getrocknete Rinde eines Baumes. Der Ceylon-Zimt aus Sri Lanka gilt als der beste.",
+     "qs": [
+      {
+       "q": "Was ist Zimt?",
+       "a": "Getrocknete Baumrinde",
+       "w": [
+        "Gemahlene Samen",
+        "Eine Pflanzenwurzel",
+        "Eine getrocknete Blüte"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo wächst Ceylon-Zimt?",
+       "a": "In Sri Lanka",
+       "w": [
+        "In Mexiko",
+        "In Marokko",
+        "Auf Madagaskar"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "Worin unterscheidet sich der billigere Cassia-Zimt vom Ceylon-Zimt?",
+      "a": "Seine Rinde ist dicker und enthält mehr Cumarin",
+      "w": [
+       "Er wird aus Blättern gemacht",
+       "Er ist künstlich",
+       "Er ist nicht getrocknet"
+      ],
+      "x": "Cassia wächst in China und Indonesien; ihre Stangen sind dick und hart. Sie enthält viel Cumarin, das in großen Mengen der Leber schadet. Darum gibt es in Deutschland Grenzwerte für Cumarin in Zimtsternen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "chili",
+     "e": "🌶️",
+     "name": "Chili",
+     "fact": "Scharfe Chilischoten stammen aus Amerika. Ihre Schärfe misst man mit der Scoville-Skala.",
+     "qs": [
+      {
+       "q": "Wie heißt die Skala, die die Schärfe von Chilis misst?",
+       "a": "Scoville-Skala",
+       "w": [
+        "Beaufort-Skala",
+        "Mohs-Skala",
+        "Richter-Skala"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher Stoff macht Chili scharf?",
+       "a": "Capsaicin",
+       "w": [
+        "Koffein",
+        "Menthol",
+        "Tannin"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "Warum können Vögel scharfe Chilis problemlos fressen?",
+      "a": "Ihre Rezeptoren spüren Capsaicin nicht",
+      "w": [
+       "Sie haben keine Zunge",
+       "Sie schlucken ohne zu kauen",
+       "Sie fressen nur milde"
+      ],
+      "x": "Die Rezeptoren der Vögel reagieren nicht auf Capsaicin. Das nützt der Chili: Vögel verbreiten die Samen unzerkaut, und Tiere, die sie zermahlen würden, bleiben fern.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "salt",
+     "e": "🧂",
+     "name": "Salz",
+     "fact": "Jahrhundertelang war Salz sehr wertvoll. Vom lateinischen Wort sal stammen die Wörter „Salat“, „Salami“ und „Salär“.",
+     "qs": [
+      {
+       "q": "Woher kommt das Wort „Salär“?",
+       "a": "Vom lateinischen Wort für „Salz“",
+       "w": [
+        "Von „Soldat“",
+        "Von „Sonne“",
+        "Von „Silber“"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie gewinnt man Meersalz?",
+       "a": "Durch Verdunsten von Meerwasser",
+       "w": [
+        "In Bergwerken",
+        "Durch Kochen von Algen",
+        "Durch Mahlen von Muscheln"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "Welcher berühmte Protestmarsch von 1930 in Indien, angeführt von Gandhi, richtete sich gegen eine Salzsteuer?",
+      "a": "Der Salzmarsch",
+      "w": [
+       "Der Lange Marsch",
+       "Der Marsch auf Rom",
+       "Der Grüne Marsch"
+      ],
+      "x": "Gandhi und seine Anhänger liefen etwa 390 km ans Meer, um entgegen dem britischen Gesetz selbst Salz zu gewinnen. Der Marsch war ein Schlüsselmoment im Kampf Indiens um die Unabhängigkeit.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "honey",
+     "e": "🍯",
+     "name": "Honig",
+     "fact": "Honig verdirbt fast nie: In ägyptischen Gräbern fand man Jahrtausende alten Honig.",
+     "qs": [
+      {
+       "q": "Warum hält Honig so lange?",
+       "a": "Er enthält wenig Wasser und viel Zucker",
+       "w": [
+        "Er enthält Alkohol",
+        "Die Bienen geben Salz dazu",
+        "Er ist zu dick für Luft"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was sammeln Bienen in Blüten, um Honig zu machen?",
+       "a": "Nektar",
+       "w": [
+        "Pollen",
+        "Wachs",
+        "Pflanzensaft aus Stängeln"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "Warum soll man Babys unter einem Jahr keinen Honig geben?",
+      "a": "Er kann Botulismus-Sporen enthalten",
+      "w": [
+       "Er ist zu süß",
+       "Er löst Husten aus",
+       "Er ist unverdaulich"
+      ],
+      "x": "Botulismus-Sporen schaden Erwachsenen nicht, können aber im Darm eines Babys auskeimen. Darum raten Ärzte, bis zum ersten Geburtstag zu warten.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Deutsche Küche",
+   "items": [
+    {
+     "id": "brezel",
+     "e": "🥨",
+     "name": "Brezel",
+     "fact": "Die Laugenbrezel bekommt ihre braune, glänzende Kruste, weil man sie vor dem Backen kurz in Natronlauge taucht. Ihre Form mit den verschlungenen Armen ist seit dem Mittelalter das Zeichen der Bäcker.",
+     "qs": [
+      {
+       "q": "Worin taucht man eine Laugenbrezel vor dem Backen?",
+       "a": "In Natronlauge",
+       "w": [
+        "In Zuckerwasser",
+        "In Milch",
+        "In Olivenöl"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wofür ist die Brezel seit dem Mittelalter das Zeichen?",
+       "a": "Für das Bäckerhandwerk",
+       "w": [
+        "Für die Post",
+        "Für Apotheken",
+        "Für Gasthäuser"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Woran erinnert die Form der Brezel einer verbreiteten Deutung nach?",
+      "a": "An verschränkte, betende Arme",
+      "w": [
+       "An zwei Schlangen",
+       "An eine Acht als Glückszahl",
+       "An einen Knoten im Seil"
+      ],
+      "lv": 3,
+      "x": "Der Name kommt vom lateinischen „bracchium“, Arm. Die Lauge macht die Oberfläche beim Backen braun und gibt den typischen Geschmack; nach dem Backen ist sie völlig harmlos."
+     }
+    },
+    {
+     "id": "currywurst",
+     "e": "🌭",
+     "name": "Currywurst",
+     "fact": "Die Currywurst ist eine gebratene Wurst mit Soße aus Tomate und Currypulver. Als Erfinderin gilt Herta Heuwer, die sie 1949 an ihrem Imbissstand in Berlin verkaufte.",
+     "qs": [
+      {
+       "q": "In welcher Stadt verkaufte Herta Heuwer 1949 die erste Currywurst?",
+       "a": "Berlin",
+       "w": [
+        "Hamburg",
+        "München",
+        "Köln"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Woraus besteht die Soße der Currywurst vor allem?",
+       "a": "Aus Tomate und Currypulver",
+       "w": [
+        "Aus Senf und Honig",
+        "Aus Sahne und Kräutern",
+        "Aus Essig und Zwiebeln"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Von wem bekam Herta Heuwer der Überlieferung nach Currypulver und Ketchup?",
+      "a": "Von britischen Soldaten",
+      "w": [
+       "Von einem indischen Koch",
+       "Aus einem Kochbuch",
+       "Von einem Gewürzhändler aus Hamburg"
+      ],
+      "lv": 3,
+      "x": "Im Berlin der Nachkriegszeit waren Gewürze knapp. Heuwer mischte Zutaten, die sie wohl von britischen Soldaten bekam, und ließ ihre Soße 1959 als „Chillup“ schützen. Auch Hamburg erhebt Anspruch auf die Erfindung."
+     }
+    },
+    {
+     "id": "blackforest",
+     "e": "🍒",
+     "name": "Schwarzwälder Kirschtorte",
+     "fact": "Die Schwarzwälder Kirschtorte besteht aus Schokoladenbiskuit, Sahne und Sauerkirschen und wird mit Kirschwasser getränkt. Obendrauf kommen Schokoladenraspel und Kirschen.",
+     "qs": [
+      {
+       "q": "Welcher Schnaps gehört in eine Schwarzwälder Kirschtorte?",
+       "a": "Kirschwasser",
+       "w": [
+        "Rum",
+        "Korn",
+        "Obstler aus Birnen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Früchte gehören in die Schwarzwälder Kirschtorte?",
+       "a": "Sauerkirschen",
+       "w": [
+        "Erdbeeren",
+        "Äpfel",
+        "Pflaumen"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Was soll die Torte laut einer Deutung nachahmen?",
+      "a": "Die Schwarzwälder Tracht mit rotem Bollenhut",
+      "w": [
+       "Einen verschneiten Berg",
+       "Einen Kirschbaum im Frühling",
+       "Eine Kuckucksuhr"
+      ],
+      "lv": 3,
+      "x": "Der Bollenhut mit roten Wollkugeln gehört zur Tracht einiger Schwarzwalddörfer. Ob die Torte daher ihren Namen hat oder vom Kirschwasser der Region, ist nicht sicher."
+     }
+    },
+    {
+     "id": "spaetzle",
+     "e": "🍝",
+     "name": "Spätzle",
+     "fact": "Spätzle sind Eiernudeln aus Schwaben. Man schabt den weichen Teig traditionell von einem Brett direkt ins kochende Wasser. Mit Käse und Röstzwiebeln werden daraus Käsespätzle.",
+     "qs": [
+      {
+       "q": "Aus welcher Gegend Deutschlands stammen Spätzle?",
+       "a": "Aus Schwaben",
+       "w": [
+        "Aus Ostfriesland",
+        "Aus Sachsen",
+        "Aus Mecklenburg"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie macht man Spätzle traditionell?",
+       "a": "Man schabt den Teig vom Brett ins kochende Wasser",
+       "w": [
+        "Man rollt den Teig zu Kugeln",
+        "Man schneidet den Teig mit der Schere",
+        "Man backt den Teig im Ofen"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was bedeutet der Name „Spätzle“ wörtlich?",
+      "a": "Kleine Spatzen",
+      "w": [
+       "Kleine Späne",
+       "Späte Nudeln",
+       "Kleine Spieße"
+      ],
+      "lv": 3,
+      "x": "Woher der Name kommt, ist umstritten: Vielleicht erinnerten die ersten Spätzle an kleine Vögel. Seit 2012 ist „Schwäbische Spätzle“ eine in der EU geschützte Bezeichnung."
+     }
+    },
+    {
+     "id": "schnitzel",
+     "e": "🍖",
+     "name": "Wiener Schnitzel",
+     "fact": "Das Wiener Schnitzel ist dünn geklopftes Kalbfleisch, paniert und in Fett ausgebacken. In Österreich darf nur Kalbfleisch so heißen; aus Schwein heißt es „Schnitzel Wiener Art“.",
+     "qs": [
+      {
+       "q": "Aus welchem Fleisch ist ein echtes Wiener Schnitzel?",
+       "a": "Aus Kalbfleisch",
+       "w": [
+        "Aus Schweinefleisch",
+        "Aus Hähnchen",
+        "Aus Rindfleisch"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was isst man in Österreich klassisch zum Wiener Schnitzel?",
+       "a": "Erdäpfelsalat und eine Zitronenscheibe",
+       "w": [
+        "Reis und Sojasoße",
+        "Pommes mit Mayonnaise",
+        "Sauerkraut und Senf"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie heißt ein Schnitzel aus Schweinefleisch nach österreichischen Regeln?",
+      "a": "„Schnitzel Wiener Art“",
+      "w": [
+       "„Wiener Schnitzel light“",
+       "„Hamburger Schnitzel“",
+       "„Jägerschnitzel“"
+      ],
+      "lv": 3,
+      "x": "Eine gute Panade soll sich wellen und sich vom Fleisch lösen, man sagt, sie „souffliert“. Dafür schwimmt das Schnitzel in reichlich heißem Fett."
+     }
+    },
+    {
+     "id": "sauerkraut",
+     "e": "🥬",
+     "name": "Sauerkraut",
+     "fact": "Sauerkraut ist fein gehobelter Weißkohl, der mit Salz gärt. Dabei bilden Milchsäurebakterien die Säure, die den Kohl monatelang haltbar macht.",
+     "qs": [
+      {
+       "q": "Aus welchem Gemüse macht man Sauerkraut?",
+       "a": "Aus Weißkohl",
+       "w": [
+        "Aus Rotkohl",
+        "Aus Spinat",
+        "Aus Lauch"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was macht Sauerkraut haltbar?",
+       "a": "Die Milchsäure aus der Gärung",
+       "w": [
+        "Viel Zucker",
+        "Essig aus der Flasche",
+        "Einfrieren"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welche Mikroben säuern das Sauerkraut?",
+      "a": "Milchsäurebakterien",
+      "w": [
+       "Hefepilze",
+       "Schimmelpilze",
+       "Essigsäurebakterien"
+      ],
+      "lv": 3,
+      "x": "Weil Sauerkraut Vitamin C enthält und lange hält, nahmen Seefahrer es mit auf lange Reisen. Kimchi aus Korea entsteht auf ähnliche Weise."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Kaukasus und Naher Osten",
+   "items": [
+    {
+     "id": "khachapuri",
+     "e": "🧀",
+     "name": "Chatschapuri",
+     "fact": "Chatschapuri ist ein georgisches Käsebrot. Am berühmtesten ist das adscharische: bootförmig, mit Ei und Butter in der Mitte.",
+     "qs": [
+      {
+       "q": "Aus welchem Land kommt Chatschapuri?",
+       "a": "Georgien",
+       "w": [
+        "Armenien",
+        "Aserbaidschan",
+        "Türkei"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was kommt in die Mitte des adscharischen Chatschapuri?",
+       "a": "Ein Ei und Butter",
+       "w": [
+        "Honig und Nüsse",
+        "Tomate und Kräuter",
+        "Hackfleisch"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "Warum ist das adscharische Chatschapuri einer Deutung nach bootförmig?",
+      "a": "Adscharien liegt am Meer, und das Ei ist die Sonne über dem Meer",
+      "w": [
+       "Fischer backten es auf Booten",
+       "So passt es besser in den Ofen",
+       "Der erste Bäcker aus Batumi formte es so"
+      ],
+      "x": "Adscharien liegt an der Schwarzmeerküste. Der Legende nach ist die Form ein Boot und das Eigelb die Sonne. Man isst es, indem man die „Ränder“ abreißt und in die Füllung tunkt.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "plov",
+     "e": "🍚",
+     "name": "Plov",
+     "fact": "Plov ist ein Gericht aus Reis mit Fleisch, Möhren und Zwiebeln, gekocht in einem großen Kessel namens Kasan. Der usbekische Plov steht auf der UNESCO-Liste des immateriellen Kulturerbes.",
+     "qs": [
+      {
+       "q": "In welchem Topf kocht man echten Plov?",
+       "a": "In einem Kasan",
+       "w": [
+        "In einem Schnellkochtopf",
+        "In einer Pfanne",
+        "In einem Tontopf im Ofen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches in Streifen geschnittene Gemüse gehört immer in usbekischen Plov?",
+       "a": "Gelbe Möhren",
+       "w": [
+        "Rote Bete",
+        "Kartoffeln",
+        "Auberginen"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "Wie heißt die Grundlage des usbekischen Plov, das Fleisch mit Zwiebeln und Möhren, auf das der Reis kommt?",
+      "a": "Sirwak",
+      "w": [
+       "Kasan",
+       "Kurdjuk",
+       "Tandur"
+      ],
+      "x": "Der Sirwak ist das Herz des Plov. Fleisch, Zwiebeln und Möhren werden mit Gewürzen geschmort, dann kommt der Reis obendrauf, ohne Umrühren. Kurdjuk ist das verwendete Fett, Tandur ein Lehmofen für Brot.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hummus",
+     "e": "🫘",
+     "name": "Hummus",
+     "fact": "Hummus ist eine Paste aus Kichererbsen mit Tahini, Zitrone und Knoblauch. Man isst ihn im ganzen Nahen Osten und tunkt Fladenbrot hinein.",
+     "qs": [
+      {
+       "q": "Woraus macht man Hummus?",
+       "a": "Aus Kichererbsen",
+       "w": [
+        "Aus Erbsen",
+        "Aus Bohnen",
+        "Aus Auberginen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt die Sesampaste, die man in Hummus gibt?",
+       "a": "Tahini",
+       "w": [
+        "Pesto",
+        "Guacamole",
+        "Tkemali"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "Was bedeutet das Wort „Hummus“ auf Arabisch?",
+      "a": "Kichererbse",
+      "w": [
+       "Paste",
+       "Brot",
+       "Öl"
+      ],
+      "x": "Auf Arabisch heißt „Hummus“ einfach Kichererbse, und der volle Name „hummus bi tahina“ Kichererbse mit Tahini.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baklava",
+     "e": "🍯",
+     "name": "Baklava",
+     "fact": "Baklava ist ein Gebäck aus hauchdünnen Teigschichten mit Nüssen, getränkt in Honig oder Sirup. Man liebt sie in der Türkei, im Iran, im Kaukasus und auf dem Balkan.",
+     "qs": [
+      {
+       "q": "Worin wird Baklava getränkt?",
+       "a": "In Honig oder Sirup",
+       "w": [
+        "In Milch",
+        "In Kaffee",
+        "In Kirschmarmelade"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was kommt zwischen die Schichten der Baklava?",
+       "a": "Gehackte Nüsse",
+       "w": [
+        "Rosinen",
+        "Quark",
+        "Mohn"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "Wie viele hauchdünne Teigschichten kann traditionelle türkische Baklava haben?",
+      "a": "Etwa 40",
+      "w": [
+       "3",
+       "7",
+       "1000"
+      ],
+      "x": "Meister ziehen den Yufka-Teig so dünn, dass man eine Zeitung hindurch lesen könnte. Festliche Baklava hat bis zu 40 Schichten. Besonders berühmt dafür ist die Stadt Gaziantep.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "shashlik",
+     "e": "🍢",
+     "name": "Schaschlik",
+     "fact": "Schaschlik sind Fleischstücke, die auf Spießen über Glut gegrillt werden. Das Wort kam über die Krimtataren: „schisch“ heißt Spieß, wie in „Schisch Kebab“.",
+     "qs": [
+      {
+       "q": "Worüber grillt man Schaschlik?",
+       "a": "Über Glut",
+       "w": [
+        "Über offener Flamme",
+        "Im Ofen",
+        "Im Dampf"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was bedeutet „schisch“, wie in „Schisch Kebab“?",
+       "a": "Spieß",
+       "w": [
+        "Fleisch",
+        "Feuer",
+        "Fest"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "Wie heißt das kaukasische Gericht aus Hackfleisch, das auf einen flachen Spieß gedrückt wird?",
+      "a": "Ljulja-Kebab",
+      "w": [
+       "Dolma",
+       "Chinkali",
+       "Tschebureki"
+      ],
+      "x": "Ljulja-Kebab ist Lammhack mit Zwiebeln und Fett, auf einen breiten Spieß gedrückt. Dolma ist eine in Weinblätter gewickelte Füllung, Chinkali sind Teigtaschen mit Fleisch und Brühe.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "churchkhela",
+     "e": "🍇",
+     "name": "Tschurtschchela",
+     "fact": "Tschurtschchela ist eine georgische Süßigkeit: Nüsse auf einem Faden, mehrmals in eingedickten Traubensaft getaucht. Krieger nahmen sie mit auf Feldzüge.",
+     "qs": [
+      {
+       "q": "Woraus macht man Tschurtschchela?",
+       "a": "Aus Nüssen und Traubensaft",
+       "w": [
+        "Aus Honig und Mohn",
+        "Aus Schokolade und Rosinen",
+        "Aus Zucker und Mehl"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Aus welchem Land kommt Tschurtschchela?",
+       "a": "Georgien",
+       "w": [
+        "Griechenland",
+        "Usbekistan",
+        "Türkei"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "Warum nannte man Tschurtschchela das Essen georgischer Krieger?",
+      "a": "Sie hält monatelang und macht satt",
+      "w": [
+       "Sie machte mutig",
+       "Man warf sie auf Feinde",
+       "Sie wurde aus Kriegsbeute gemacht"
+      ],
+      "x": "Getrocknete Tschurtschchela hält monatelang, wiegt wenig und gibt viel Energie: Nüsse liefern Fett und Eiweiß, der Traubensaft Zucker. Man nahm sie auf lange Feldzüge mit.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Wissenschaft in der Küche",
+   "items": [
+    {
+     "id": "yeast",
+     "e": "🍞",
+     "name": "Hefe",
+     "fact": "Hefe ist ein lebender, winziger Pilz. Sie frisst Zucker und gibt Kohlendioxid ab, dessen Bläschen den Teig aufgehen lassen.",
+     "qs": [
+      {
+       "q": "Was ist Hefe?",
+       "a": "Ein Pilz",
+       "w": [
+        "Ein Bakterium",
+        "Eine Alge",
+        "Ein Virus"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was lässt Hefeteig aufgehen?",
+       "a": "Kohlendioxid",
+       "w": [
+        "Die Ofenhitze",
+        "Die Luft im Mehl",
+        "Salz und Zucker"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Wer zeigte 1857, dass Gärung von lebender Hefe verursacht wird?",
+      "a": "Louis Pasteur",
+      "w": [
+       "Robert Koch",
+       "Antoni van Leeuwenhoek",
+       "Alexander Fleming"
+      ],
+      "x": "Vor Pasteur hielten viele die Gärung für eine bloße chemische Reaktion. Pasteur zeigte, dass lebende Zellen sie bewirken, und seine Arbeit rettete französische Winzer vor saurem Wein.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "popcorn",
+     "e": "🍿",
+     "name": "Popcorn",
+     "fact": "Popcorn entsteht aus einer besonderen Maissorte. In jedem Korn steckt ein Tröpfchen Wasser: Beim Erhitzen wird es zu Dampf und stülpt das Korn mit einem Knall um.",
+     "qs": [
+      {
+       "q": "Warum platzt ein Maiskorn zu Popcorn auf?",
+       "a": "Das Wasser darin wird zu Dampf",
+       "w": [
+        "Innen sammelt sich Luft",
+        "Das Korn schmilzt im Öl",
+        "Der Zucker kocht"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo fand man in Höhlen Jahrtausende alte Popcornkörner?",
+       "a": "In Amerika",
+       "w": [
+        "In China",
+        "In Ägypten",
+        "In Indien"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Warum begannen Kinos, Popcorn zu verkaufen?",
+      "a": "Es war in der Großen Depression billig",
+      "w": [
+       "Stummfilmschauspieler erfanden es",
+       "Man kann es leise essen",
+       "Hollywood-Studios verlangten es"
+      ],
+      "x": "In den 1930er-Jahren kostete Popcorn in den USA nur wenige Cent, und Popcornverkäufer standen mit Wägelchen vor den Kinos. Bald stellten die Kinos eigene Maschinen auf, und Popcorn brachte mehr Gewinn als die Eintrittskarten.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "mayo",
+     "e": "🥚",
+     "name": "Mayonnaise",
+     "fact": "Mayonnaise ist eine Soße aus Eigelb und Öl, aufgeschlagen zu einer Emulsion. Der Legende nach erfand sie der Koch des Herzogs von Richelieu in Mahón auf Menorca.",
+     "qs": [
+      {
+       "q": "Woraus macht man Mayonnaise?",
+       "a": "Aus Eigelb und Öl",
+       "w": [
+        "Aus Sahne und Mehl",
+        "Aus Milch und Zucker",
+        "Aus Käse und Wasser"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt eine Mischung, in der sich Öltröpfchen im Wasser verteilen, wie bei Mayonnaise?",
+       "a": "Emulsion",
+       "w": [
+        "Suspension",
+        "Lösung",
+        "Schaum"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Mit welcher Insel ist der Name der Mayonnaise verbunden?",
+      "a": "Menorca",
+      "w": [
+       "Malta",
+       "Korsika",
+       "Sizilien"
+      ],
+      "x": "Der Legende nach eroberten die Franzosen 1756 das damals britische Mahón auf Menorca, und der Koch des Herzogs von Richelieu nannte die neue Soße „mahonnaise“. Es gibt auch andere Theorien zum Namen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sugar",
+     "e": "🍬",
+     "name": "Zucker",
+     "fact": "Lange gewann man Zucker nur aus Zuckerrohr, und er war teuer. Im 19. Jahrhundert lernte man, ihn aus Zuckerrüben zu gewinnen, und Zucker wurde für alle erschwinglich.",
+     "qs": [
+      {
+       "q": "Aus welchen Pflanzen gewinnt man Zucker?",
+       "a": "Aus Zuckerrohr und Zuckerrüben",
+       "w": [
+        "Aus Weizen und Roggen",
+        "Aus Kartoffeln und Möhren",
+        "Aus Trauben und Äpfeln"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was war Zucker im mittelalterlichen Europa?",
+       "a": "Ein teures Gewürz und Heilmittel",
+       "w": [
+        "Arme-Leute-Essen",
+        "Ein Baumaterial",
+        "Salz für Fisch"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Wer fand 1747 als Erster Zucker in der Runkelrübe?",
+      "a": "Andreas Marggraf",
+      "w": [
+       "Louis Pasteur",
+       "Michail Lomonossow",
+       "Antoine Lavoisier"
+      ],
+      "x": "Der Berliner Chemiker Marggraf fand in der Rübe dieselben Kristalle wie im Zuckerrohr. Sein Schüler Franz Carl Achard baute 1801 in Schlesien die erste Rübenzuckerfabrik, und Napoleon, von den Kolonien abgeschnitten, förderte die neue Industrie stark.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "cheesemaking",
+     "e": "🧀",
+     "name": "Wie Käse entsteht",
+     "fact": "Für Käse lässt man Milch mit einem Enzym namens Lab gerinnen, die Molke läuft ab, dann wird der Käse gepresst und reift eine Woche bis mehrere Jahre.",
+     "qs": [
+      {
+       "q": "Was lässt man beim Käsemachen vom Bruch ablaufen?",
+       "a": "Die Molke",
+       "w": [
+        "Die Sahne",
+        "Die Butter",
+        "Den Zucker"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Woher kommen die Löcher im Emmentaler?",
+       "a": "Bakterien bilden Gasbläschen",
+       "w": [
+        "Eine Maschine bohrt sie",
+        "Mäuse",
+        "Der Käse trocknet auf einem Gitter"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Wo reift der berühmte französische Roquefort?",
+      "a": "In den Kalksteinhöhlen des Combalou",
+      "w": [
+       "In den Kellern des Louvre",
+       "Hoch in den Alpen",
+       "In Meereshöhlen der Bretagne"
+      ],
+      "x": "Roquefort reift in den Höhlen des Combalou-Bergs im Dorf Roquefort-sur-Soulzon. Dort ist es immer kühl und feucht, und früher züchtete man den Blauschimmel auf Roggenbrot.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "jam",
+     "e": "🍓",
+     "name": "Marmelade",
+     "fact": "Konfitüre ist mit Zucker gekochtes Obst. Bevor Zucker billig wurde, machte man Obst mit Honig oder durch langsames Einkochen haltbar.",
+     "qs": [
+      {
+       "q": "Warum kann Marmelade jahrelang halten?",
+       "a": "Sie enthält so viel Zucker, dass sich Mikroben nicht vermehren",
+       "w": [
+        "Sie enthält Essig",
+        "Man lagert sie kalt",
+        "Obst verdirbt nicht von allein"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt die norddeutsche Nachspeise aus roten Beeren, mit Stärke angedickt?",
+       "a": "Rote Grütze",
+       "w": [
+        "Kaiserschmarrn",
+        "Apfelstrudel",
+        "Bienenstich"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Welcher natürliche Stoff im Obst lässt Marmelade fest werden?",
+      "a": "Pektin",
+      "w": [
+       "Gelatine",
+       "Stärke",
+       "Kollagen"
+      ],
+      "x": "Pektin steckt reichlich in Äpfeln, Quitten und den Schalen von Zitrusfrüchten. Gelatine, tierischen Ursprungs, verwendet man für Gummibärchen, nicht für klassische Marmelade.",
+      "lv": 3
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1813 @@
+{
+ "lessons": [
+  {
+   "title": "Ozeane der Welt",
+   "items": [
+    {
+     "id": "pacific",
+     "e": "🌊",
+     "name": "Pazifischer Ozean",
+     "fact": "Der Pazifik ist größer als alles Land der Erde zusammen. Ferdinand Magellan nannte ihn „friedlich“, weil er Glück mit dem Wetter hatte.",
+     "qs": [
+      {
+       "q": "Warum bekam der Pazifische Ozean diesen Namen?",
+       "a": "Ferdinand Magellan hatte Glück mit dem Wetter",
+       "w": [
+        "Er hat keine Wellen",
+        "Er ist der tiefste",
+        "Es gibt dort keine Wale"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was ist größer: der Pazifik oder alles Land der Erde?",
+       "a": "Der Pazifik",
+       "w": [
+        "Alles Land",
+        "Sie sind gleich groß",
+        "Der Atlantik plus das Land"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 0
+    },
+    {
+     "id": "atlantic",
+     "e": "⛵",
+     "name": "Atlantischer Ozean",
+     "fact": "Der Atlantik wird jedes Jahr ein paar Zentimeter breiter: Amerika auf der einen und Europa und Afrika auf der anderen Seite driften langsam auseinander.",
+     "qs": [
+      {
+       "q": "Was passiert mit dem Atlantik?",
+       "a": "Er wird breiter",
+       "w": [
+        "Er wird schmaler",
+        "Er wird flacher",
+        "Er friert zu"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Um wie viel wird der Atlantik pro Jahr breiter?",
+       "a": "Ein paar Zentimeter",
+       "w": [
+        "Einen Meter",
+        "Einen Kilometer",
+        "Gar nicht"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 1
+    },
+    {
+     "id": "indian",
+     "e": "🐢",
+     "name": "Indischer Ozean",
+     "fact": "Der Indische Ozean ist der wärmste Ozean: Das Oberflächenwasser hat oft über 28 °C. Er ist der einzige Ozean, der nach einem Land benannt ist.",
+     "qs": [
+      {
+       "q": "Welcher Ozean ist nach einem Land benannt?",
+       "a": "Der Indische",
+       "w": [
+        "Der Atlantische",
+        "Der Pazifische",
+        "Der Südliche"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Ozean ist der wärmste?",
+       "a": "Der Indische",
+       "w": [
+        "Der Pazifik",
+        "Der Atlantik",
+        "Der Südliche"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 2
+    },
+    {
+     "id": "arctic",
+     "e": "🧊",
+     "name": "Arktischer Ozean",
+     "fact": "Der Arktische Ozean ist der kleinste und flachste. Unter dem Nordpol gibt es kein Land, nur Eis, das auf dem Wasser schwimmt.",
+     "qs": [
+      {
+       "q": "Was liegt unter dem Nordpol?",
+       "a": "Ozean unter dem Eis",
+       "w": [
+        "Ein Kontinent",
+        "Eine Insel",
+        "Berge"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Ozean ist der kleinste?",
+       "a": "Der Arktische",
+       "w": [
+        "Der Indische",
+        "Der Südliche",
+        "Der Atlantik"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 3
+    },
+    {
+     "id": "southern",
+     "e": "🐧",
+     "name": "Südlicher Ozean",
+     "fact": "Der Südliche Ozean rund um die Antarktis wurde erst im 21. Jahrhundert offiziell als fünfter Ozean anerkannt. Dort wehen die stärksten Winde der Erde.",
+     "qs": [
+      {
+       "q": "Wo liegt der Südliche Ozean?",
+       "a": "Rund um die Antarktis",
+       "w": [
+        "Rund um Australien",
+        "Vor Südamerika",
+        "Vor Afrika"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wann wurde der Südliche Ozean offiziell als fünfter Ozean anerkannt?",
+       "a": "Im 21. Jahrhundert",
+       "w": [
+        "Im 15. Jahrhundert",
+        "Im 18. Jahrhundert",
+        "In der Antike"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 4
+    },
+    {
+     "id": "tides",
+     "e": "🌕",
+     "name": "Gezeiten",
+     "fact": "Ebbe und Flut entstehen durch den Mond, und die Sonne verstärkt sie. In der Bay of Fundy in Kanada kann sich der Wasserstand um etwa 16 Meter ändern.",
+     "qs": [
+      {
+       "q": "Wo gibt es den höchsten Tidenhub?",
+       "a": "In der Bay of Fundy",
+       "w": [
+        "Im Schwarzen Meer",
+        "In der Ostsee",
+        "Im Roten Meer"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Was verursacht die Gezeiten?",
+       "a": "Die Schwerkraft des Mondes",
+       "w": [
+        "Der Wind",
+        "Die Drehung der Sonne",
+        "Unterwasservulkane"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 5
+    }
+   ]
+  },
+  {
+   "title": "Wale und Delfine",
+   "items": [
+    {
+     "id": "bluewhale",
+     "e": "🐋",
+     "name": "Blauwal",
+     "fact": "Der Blauwal ist das größte Tier der Erdgeschichte: bis zu 30 Meter und 150 Tonnen. Sein Herz ist so groß wie ein kleines Auto.",
+     "qs": [
+      {
+       "q": "Womit vergleicht man das Herz des Blauwals?",
+       "a": "Mit einem kleinen Auto",
+       "w": [
+        "Mit einem Ball",
+        "Mit einem Kühlschrank",
+        "Mit einem Haus"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was frisst der Blauwal?",
+       "a": "Krill",
+       "w": [
+        "Haie",
+        "Robben",
+        "Tintenfische"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 6
+    },
+    {
+     "id": "dolphin",
+     "e": "🐬",
+     "name": "Delfin",
+     "fact": "Delfine schlafen immer nur mit einer Gehirnhälfte. Jeder Delfin hat seinen eigenen Pfiff, eine Art Namen.",
+     "qs": [
+      {
+       "q": "Wie schlafen Delfine?",
+       "a": "Immer mit einer Gehirnhälfte",
+       "w": [
+        "Sie schlafen nie",
+        "Auf dem Meeresgrund",
+        "Liegend im flachen Wasser"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was hat jeder Delfin?",
+       "a": "Seinen eigenen Pfiff, wie einen Namen",
+       "w": [
+        "Seine eigene Farbe",
+        "Seine eigene Nummer",
+        "Seine eigene Höhle"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 7
+    },
+    {
+     "id": "orca",
+     "e": "🐼",
+     "name": "Orca",
+     "fact": "Der Orca (Schwertwal) ist der größte Delfin, kein Wal. Jede Orca-Gruppe hat ihren eigenen Dialekt und ihre eigenen Jagdtricks.",
+     "qs": [
+      {
+       "q": "Der Orca ist ein …",
+       "a": "Delfin",
+       "w": [
+        "Wal",
+        "Hai",
+        "Robbe"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Worin unterscheidet sich eine Orca-Gruppe von einer anderen?",
+       "a": "Im Dialekt und in den Jagdtricks",
+       "w": [
+        "In der Schwanzfarbe",
+        "In der Schlafenszeit",
+        "In der Zahl der Zähne"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 8
+    },
+    {
+     "id": "whalesong",
+     "e": "🎵",
+     "name": "Walgesang",
+     "fact": "Buckelwalmännchen singen komplexe Lieder, die sich jede Saison ändern und sich wie eine Mode durch den Ozean verbreiten.",
+     "qs": [
+      {
+       "q": "Welche Wale singen komplexe Lieder?",
+       "a": "Die Buckelwale",
+       "w": [
+        "Die Blauwale",
+        "Die Pottwale",
+        "Die Narwale"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was passiert mit den Liedern der Buckelwale?",
+       "a": "Sie ändern sich und verbreiten sich",
+       "w": [
+        "Sie ändern sich nie",
+        "Sie werden nur nachts gesungen",
+        "Man hört sie nur aus der Nähe"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 9
+    },
+    {
+     "id": "narwhal",
+     "e": "🦄",
+     "name": "Narwal",
+     "fact": "Der Stoßzahn des Narwals ist ein Zahn, der durch die Lippe wächst und bis zu 3 Meter lang wird. Im Mittelalter verkaufte man ihn als Horn des Einhorns.",
+     "qs": [
+      {
+       "q": "Was ist der Stoßzahn des Narwals?",
+       "a": "Ein Zahn",
+       "w": [
+        "Ein Horn",
+        "Ein Teil des Schädels",
+        "Eine Flosse"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wofür hielt man den Narwalzahn im Mittelalter?",
+       "a": "Für das Horn eines Einhorns",
+       "w": [
+        "Für einen Drachenknochen",
+        "Für einen Mammutstoßzahn",
+        "Für einen Zauberstab"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 10
+    },
+    {
+     "id": "spermwhale",
+     "e": "🦑",
+     "name": "Pottwal",
+     "fact": "Der Pottwal taucht über anderthalb Kilometer tief, um Riesenkalmare zu jagen. Er hat das größte Gehirn aller Tiere.",
+     "qs": [
+      {
+       "q": "Was jagt der Pottwal?",
+       "a": "Riesenkalmare",
+       "w": [
+        "Robben",
+        "Krill",
+        "Pinguine"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was ist am Gehirn des Pottwals besonders?",
+       "a": "Es ist das größte aller Tiere",
+       "w": [
+        "Es ist das kleinste",
+        "Er hat keines",
+        "Er hat zwei"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 11
+    }
+   ]
+  },
+  {
+   "title": "Fische und Haie",
+   "items": [
+    {
+     "id": "shark",
+     "e": "🦈",
+     "name": "Haie",
+     "fact": "Haie gab es schon vor den Bäumen, vor etwa 450 Millionen Jahren. Ihr Skelett besteht aus Knorpel, und sie wechseln ihr Leben lang die Zähne.",
+     "qs": [
+      {
+       "q": "Was gab es zuerst: Haie oder Bäume?",
+       "a": "Haie",
+       "w": [
+        "Bäume",
+        "Beide gleichzeitig",
+        "Dinosaurier vor beiden"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Woraus besteht das Skelett eines Hais?",
+       "a": "Aus Knorpel",
+       "w": [
+        "Aus Knochen",
+        "Aus Horn",
+        "Er hat keins"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 12
+    },
+    {
+     "id": "whaleshark",
+     "e": "🐟",
+     "name": "Walhai",
+     "fact": "Der Walhai ist der größte Fisch, bis zu 18 Meter lang. Trotz seiner Größe frisst er Plankton und ist für Menschen harmlos.",
+     "qs": [
+      {
+       "q": "Welcher Fisch ist der größte?",
+       "a": "Der Walhai",
+       "w": [
+        "Der Weiße Hai",
+        "Der Mondfisch",
+        "Der Hausen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was frisst der Walhai?",
+       "a": "Plankton",
+       "w": [
+        "Robben",
+        "Delfine",
+        "Schildkröten"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 13
+    },
+    {
+     "id": "clownfish",
+     "e": "🐠",
+     "name": "Clownfisch",
+     "fact": "Alle Clownfische schlüpfen als Männchen. Stirbt das Weibchen der Gruppe, wird das größte Männchen zum Weibchen.",
+     "qs": [
+      {
+       "q": "Als was schlüpfen Clownfische?",
+       "a": "Als Männchen",
+       "w": [
+        "Als Weibchen",
+        "Ohne Geschlecht",
+        "Als Zwillinge"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Warum nesselt die Anemone den Clownfisch nicht?",
+       "a": "Wegen seiner schützenden Schleimschicht",
+       "w": [
+        "Der Fisch ist zu schnell",
+        "Der Fisch ist giftig",
+        "Die Anemone schläft tagsüber"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 14
+    },
+    {
+     "id": "seahorse",
+     "e": "🐴",
+     "name": "Seepferdchen",
+     "fact": "Beim Seepferdchen trägt das Männchen die Jungen in einer Bauchtasche aus. Es können über tausend Junge auf einmal schlüpfen.",
+     "qs": [
+      {
+       "q": "Wer trägt bei den Seepferdchen die Jungen aus?",
+       "a": "Das Männchen",
+       "w": [
+        "Das Weibchen",
+        "Beide abwechselnd",
+        "Die Eier treiben allein"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Seepferdchenjunge können auf einmal schlüpfen?",
+       "a": "Über tausend",
+       "w": [
+        "Eins",
+        "Etwa zehn",
+        "Eine Million"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 15
+    },
+    {
+     "id": "pufferfish",
+     "e": "🎈",
+     "name": "Kugelfisch",
+     "fact": "Das Gift des Kugelfischs, Tetrodotoxin, ist viel tödlicher als Zyanid. In Japan dürfen nur Köche mit besonderer Lizenz Fugu zubereiten.",
+     "qs": [
+      {
+       "q": "Wie gefährlich ist das Gift des Kugelfischs?",
+       "a": "Tödlicher als Zyanid",
+       "w": [
+        "Wie ein Bienenstich",
+        "Wie eine Brennnessel",
+        "Harmlos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer darf in Japan Fugu zubereiten?",
+       "a": "Köche mit Lizenz",
+       "w": [
+        "Jeder Koch",
+        "Nur der Kaiser",
+        "Essen ist verboten"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 16
+    },
+    {
+     "id": "sunfish",
+     "e": "🌞",
+     "name": "Mondfisch",
+     "fact": "Der Mondfisch ist der schwerste Knochenfisch: Der Rekordhalter wog etwa 2,7 Tonnen. Ein Weibchen kann bis zu 300 Millionen Eier legen, Rekord unter den Wirbeltieren.",
+     "qs": [
+      {
+       "q": "Wie viele Eier legt ein Mondfisch?",
+       "a": "Bis zu 300 Millionen",
+       "w": [
+        "Etwa 300",
+        "Etwa 3000",
+        "Eins"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Welchen Rekord hält der Mondfisch?",
+       "a": "Schwerster Knochenfisch",
+       "w": [
+        "Schnellster Fisch",
+        "Längster Fisch",
+        "Ältester Fisch"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 17
+    }
+   ]
+  },
+  {
+   "title": "Erstaunliche Wesen",
+   "items": [
+    {
+     "id": "octopus",
+     "e": "🐙",
+     "name": "Krake",
+     "fact": "Der Krake hat drei Herzen und blaues Blut, und zwei Drittel seiner Nervenzellen sitzen in den Armen. Er kann Gläser öffnen und aus Aquarien ausbrechen.",
+     "qs": [
+      {
+       "q": "Wo sitzen die meisten Nervenzellen des Kraken?",
+       "a": "In den Armen",
+       "w": [
+        "Im Kopf",
+        "In den Herzen",
+        "In den Augen"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche Farbe hat das Blut des Kraken?",
+       "a": "Blau",
+       "w": [
+        "Rot",
+        "Grün",
+        "Durchsichtig"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 18
+    },
+    {
+     "id": "jellyfish",
+     "e": "🎐",
+     "name": "Unsterbliche Qualle",
+     "fact": "Die Qualle Turritopsis dohrnii kann sich „verjüngen“, indem sie wieder zum Polypen wird. Man nennt sie die unsterbliche Qualle.",
+     "qs": [
+      {
+       "q": "Warum heißt Turritopsis die unsterbliche Qualle?",
+       "a": "Sie kann sich verjüngen",
+       "w": [
+        "Sie hat keine Feinde",
+        "Sie ist giftig",
+        "Sie ist aus Stein"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Hat eine Qualle ein Gehirn?",
+       "a": "Nein",
+       "w": [
+        "Ja, ein winziges",
+        "Ja, zwei",
+        "Nur die unsterbliche"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 19
+    },
+    {
+     "id": "starfish",
+     "e": "⭐",
+     "name": "Seestern",
+     "fact": "Der Seestern stülpt seinen Magen aus dem Körper und verdaut die Beute in ihrer Muschelschale. Er hat kein Blut: Meerwasser übernimmt diese Aufgabe.",
+     "qs": [
+      {
+       "q": "Wie frisst der Seestern?",
+       "a": "Er stülpt den Magen aus",
+       "w": [
+        "Er schluckt die Beute ganz",
+        "Er saugt mit einem Rüssel",
+        "Er kaut mit Zähnen"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was benutzt der Seestern statt Blut?",
+       "a": "Meerwasser",
+       "w": [
+        "Schleim",
+        "Luft",
+        "Algensaft"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 20
+    },
+    {
+     "id": "mantis",
+     "e": "🌈",
+     "name": "Fangschreckenkrebs",
+     "fact": "Der Fangschreckenkrebs schlägt so schnell wie eine Pistolenkugel zu und zertrümmert Muscheln und in Aquarien sogar Glas. Seine Augen sehen ultraviolettes Licht.",
+     "qs": [
+      {
+       "q": "Was kann ein Fangschreckenkrebs im Aquarium zerschlagen?",
+       "a": "Das Glas",
+       "w": [
+        "Einen Felsen",
+        "Ein Plastikrohr",
+        "Ein Thermometer"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was können die Augen des Fangschreckenkrebses sehen?",
+       "a": "Ultraviolettes Licht",
+       "w": [
+        "Nur Schwarz-Weiß",
+        "Infrarote Wärme",
+        "Radiowellen"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 21
+    },
+    {
+     "id": "seaotter",
+     "e": "🦦",
+     "name": "Seeotter",
+     "fact": "Seeotter schlafen Hand in Hand und benutzen Steine als Werkzeug: Sie knacken Muscheln auf ihrem Bauch. Sie haben das dichteste Fell der Welt.",
+     "qs": [
+      {
+       "q": "Womit knackt der Seeotter Muscheln?",
+       "a": "Mit einem Stein",
+       "w": [
+        "Mit den Zähnen",
+        "Mit dem Schwanz",
+        "Mit einer anderen Muschel"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welchen Rekord haben Seeotter?",
+       "a": "Das dichteste Fell",
+       "w": [
+        "Den längsten Schwanz",
+        "Die lauteste Stimme",
+        "Die höchste Geschwindigkeit"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 22
+    },
+    {
+     "id": "tardigrade",
+     "e": "🐻",
+     "name": "Bärtierchen",
+     "fact": "Bärtierchen, etwa einen Millimeter groß, überleben im Weltraum, in kochendem Wasser und nahe dem absoluten Nullpunkt. Sie leben im Ozean und im Moos.",
+     "qs": [
+      {
+       "q": "Wo können Bärtierchen überleben?",
+       "a": "Sogar im Weltraum",
+       "w": [
+        "Nur in lauwarmem Wasser",
+        "Nur in Wüsten",
+        "Nur im Labor"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie groß ist ein Bärtierchen?",
+       "a": "Etwa einen Millimeter",
+       "w": [
+        "Etwa einen Zentimeter",
+        "Etwa 10 Mikrometer",
+        "Etwa 5 cm"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 23
+    }
+   ]
+  },
+  {
+   "title": "Tiefsee und Riffe",
+   "items": [
+    {
+     "id": "mariana",
+     "e": "🕳️",
+     "name": "Marianengraben",
+     "fact": "Der Marianengraben ist fast 11 km tief: Der Mount Everest hätte darin Platz, und es blieben noch über 2 km Wasser darüber.",
+     "qs": [
+      {
+       "q": "Hätte der Mount Everest im Marianengraben Platz?",
+       "a": "Ja, mit Platz nach oben",
+       "w": [
+        "Nein",
+        "Genau bis zur Oberfläche",
+        "Der Gipfel würde herausragen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Ozean liegt der Marianengraben?",
+       "a": "Im Pazifik",
+       "w": [
+        "Im Indischen Ozean",
+        "Im Atlantik",
+        "Im Südlichen Ozean"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 24
+    },
+    {
+     "id": "anglerfish",
+     "e": "🏮",
+     "name": "Tiefseeanglerfisch",
+     "fact": "Beim Tiefseeanglerfisch verwächst das winzige Männchen mit dem Weibchen und lebt als Teil von ihm. Die „Laterne“ des Weibchens leuchtet dank Bakterien.",
+     "qs": [
+      {
+       "q": "Warum leuchtet die „Laterne“ des Anglerfischs?",
+       "a": "Dank Bakterien",
+       "w": [
+        "Durch Strom",
+        "Sie spiegelt den Mond",
+        "Sie brennt"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was macht das Männchen des Tiefseeanglerfischs?",
+       "a": "Es verwächst mit dem Weibchen",
+       "w": [
+        "Es bewacht die Eier",
+        "Es baut ein Nest",
+        "Es lebt allein"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 25
+    },
+    {
+     "id": "coral",
+     "e": "🪸",
+     "name": "Korallen",
+     "fact": "Korallen sind Kolonien winziger Tiere. Ihre Farbe stammt von Algen, die in ihnen leben; ohne sie bleichen die Korallen aus und sterben.",
+     "qs": [
+      {
+       "q": "Was sind Korallen?",
+       "a": "Tierkolonien",
+       "w": [
+        "Pflanzen",
+        "Mineralien",
+        "Pilze"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was bedeutet „Korallenbleiche“?",
+       "a": "Sie verlieren ihre Algen",
+       "w": [
+        "Menschen streichen sie an",
+        "Sie schlafen",
+        "Sie wachsen"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 26
+    },
+    {
+     "id": "barrier",
+     "e": "🏝️",
+     "name": "Great Barrier Reef",
+     "fact": "Das Great Barrier Reef, über 2300 km lang, ist das größte Bauwerk von Lebewesen. Man sieht es aus dem Weltall.",
+     "qs": [
+      {
+       "q": "Wie lang ist das Great Barrier Reef?",
+       "a": "Über 2300 km",
+       "w": [
+        "Etwa 23 km",
+        "Etwa 230 km",
+        "Etwa 23 000 km"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Vor welchem Land liegt das Great Barrier Reef?",
+       "a": "Australien",
+       "w": [
+        "Indonesien",
+        "Neuseeland",
+        "Mexiko"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 27
+    },
+    {
+     "id": "bioluminescence",
+     "e": "✨",
+     "name": "Biolumineszenz",
+     "fact": "Etwa drei Viertel der Tiefseetiere erzeugen ihr eigenes Licht. Das nachts leuchtende Meer kommt von winzigen Algen, den Dinoflagellaten.",
+     "qs": [
+      {
+       "q": "Welcher Anteil der Tiefseetiere erzeugt eigenes Licht?",
+       "a": "Etwa drei Viertel",
+       "w": [
+        "Ein Viertel",
+        "Etwa 1 %",
+        "Die Hälfte"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was lässt Wellen am Strand oft leuchten?",
+       "a": "Winzige Algen",
+       "w": [
+        "Quallen",
+        "Fische",
+        "Schiffstreibstoff"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 28
+    },
+    {
+     "id": "seaweed",
+     "e": "🌿",
+     "name": "Phytoplankton",
+     "fact": "Die mikroskopisch kleinen Algen im Ozean erzeugen etwa die Hälfte des Sauerstoffs der Erde, mehr als der ganze Amazonas-Regenwald.",
+     "qs": [
+      {
+       "q": "Wie viel vom Sauerstoff der Erde erzeugen Meeresalgen?",
+       "a": "Etwa die Hälfte",
+       "w": [
+        "Etwa 1 %",
+        "Fast alles",
+        "Ein Zehntel"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was erzeugt mehr Sauerstoff?",
+       "a": "Das Phytoplankton im Ozean",
+       "w": [
+        "Der Amazonas-Regenwald",
+        "Die Wälder des Nordens",
+        "Die Wüsten"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 29
+    }
+   ]
+  },
+  {
+   "title": "Der Ozean und die Menschen",
+   "items": [
+    {
+     "id": "lighthouse",
+     "e": "🗼",
+     "name": "Leuchtturm von Alexandria",
+     "fact": "Der Leuchtturm von Alexandria, etwa 100 Meter hoch, war eines der Sieben Weltwunder. Er stand über 1500 Jahre und stürzte durch Erdbeben ein.",
+     "qs": [
+      {
+       "q": "Wie lange stand der Leuchtturm von Alexandria?",
+       "a": "Über 1500 Jahre",
+       "w": [
+        "Etwa 50 Jahre",
+        "Etwa 300 Jahre",
+        "Er steht noch"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was zerstörte den Leuchtturm von Alexandria?",
+       "a": "Erdbeben",
+       "w": [
+        "Ein Krieg",
+        "Ein Sturm",
+        "Ein Feuer durch Blitzschlag"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 30
+    },
+    {
+     "id": "titanic",
+     "e": "🚢",
+     "name": "Titanic",
+     "fact": "Die Titanic sank 1912 auf ihrer ersten Fahrt. Das Wrack wurde erst 1985 gefunden, in fast 4 km Tiefe.",
+     "qs": [
+      {
+       "q": "Wann wurde das Wrack der Titanic gefunden?",
+       "a": "1985",
+       "w": [
+        "1912",
+        "1950",
+        "Nie"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Auf welcher Fahrt sank die Titanic?",
+       "a": "Auf der ersten",
+       "w": [
+        "Auf der zehnten",
+        "Auf der geplanten letzten",
+        "Auf der hundertsten"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 31
+    },
+    {
+     "id": "diving",
+     "e": "🤿",
+     "name": "Aqualunge",
+     "fact": "Das Tauchgerät mit Pressluft, die Aqualunge, erfanden Jacques-Yves Cousteau und Émile Gagnan 1943. Cousteaus Film „Die schweigende Welt“ gewann einen Oscar und die Goldene Palme.",
+     "qs": [
+      {
+       "q": "Wer erfand das Tauchgerät mit Pressluft?",
+       "a": "Cousteau und Gagnan",
+       "w": [
+        "Die Brüder Wright",
+        "Jules Verne",
+        "Piccard und Walsh"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt Jacques Cousteaus berühmter Film, der einen Oscar gewann?",
+       "a": "Die schweigende Welt",
+       "w": [
+        "Im Rausch der Tiefe",
+        "Der Amphibienmensch",
+        "Unterwasser-Odyssee"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 32
+    },
+    {
+     "id": "plastic",
+     "e": "♻️",
+     "name": "Müllstrudel",
+     "fact": "Der Große Pazifische Müllteppich ist mehrmals so groß wie Frankreich. Eine Plastikflasche braucht etwa 450 Jahre, um zu zerfallen.",
+     "qs": [
+      {
+       "q": "Wie lange braucht eine Plastikflasche, um zu zerfallen?",
+       "a": "Etwa 450 Jahre",
+       "w": [
+        "Etwa 5 Jahre",
+        "Etwa 50 Jahre",
+        "Mindestens 10 000 Jahre"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wo liegt der größte Müllteppich?",
+       "a": "Im Pazifik",
+       "w": [
+        "Im Mittelmeer",
+        "Im Atlantik vor Afrika",
+        "In der Ostsee"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 33
+    },
+    {
+     "id": "trieste",
+     "e": "🛸",
+     "name": "Tauchboot Trieste",
+     "fact": "1960 tauchten Jacques Piccard und US-Marineleutnant Don Walsh mit dem Tauchboot Trieste bis auf den Grund des Marianengrabens. Der Abstieg dauerte fast 5 Stunden.",
+     "qs": [
+      {
+       "q": "Wer erreichte als Erster den Grund des Marianengrabens?",
+       "a": "Piccard und Walsh",
+       "w": [
+        "Cousteau und Gagnan",
+        "Gagarin und Titow",
+        "Thor Heyerdahl"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie hieß das Tauchboot von Piccard und Walsh?",
+       "a": "Trieste",
+       "w": [
+        "Nautilus",
+        "Calypso",
+        "Kon-Tiki"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 34
+    },
+    {
+     "id": "kontiki",
+     "e": "🛶",
+     "name": "Kon-Tiki",
+     "fact": "1947 überquerte Thor Heyerdahl den Pazifik auf dem Balsaholzfloß Kon-Tiki, um zu beweisen, dass alte Völker das geschafft haben könnten.",
+     "qs": [
+      {
+       "q": "Wie überquerte Thor Heyerdahl den Pazifik?",
+       "a": "Auf einem Balsaholzfloß",
+       "w": [
+        "Mit einer Jacht",
+        "Mit einem U-Boot",
+        "Mit einem Kanu"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was wollte Thor Heyerdahl mit der Kon-Tiki beweisen?",
+       "a": "Dass alte Völker den Ozean überqueren konnten",
+       "w": [
+        "Dass Flöße schneller sind als Schiffe",
+        "Dass der Ozean flach ist",
+        "Dass die Erde rund ist"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 35
+    }
+   ]
+  },
+  {
+   "title": "Leben an der Küste",
+   "items": [
+    {
+     "id": "crab",
+     "e": "🦀",
+     "name": "Krabbe",
+     "fact": "Die Krabbe läuft seitwärts, weil sich ihre Beine so am besten beugen. Die größte ist die Japanische Riesenkrabbe: Mit ausgestreckten Beinen misst sie bis zu 3,7 Meter.",
+     "qs": [
+      {
+       "q": "Wie läuft eine Krabbe meistens?",
+       "a": "Seitwärts",
+       "w": [
+        "Nur rückwärts",
+        "Hüpfend",
+        "Nur vorwärts"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Krabbe ist die größte der Welt?",
+       "a": "Die Japanische Riesenkrabbe",
+       "w": [
+        "Die Königskrabbe",
+        "Der Palmendieb",
+        "Die Blaukrabbe"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "Welcher Krebs klettert auf Palmen und knackt Kokosnüsse mit den Scheren?",
+      "a": "Der Palmendieb",
+      "w": [
+       "Der Einsiedlerkrebs",
+       "Die Winkerkrabbe",
+       "Die Wollhandkrabbe"
+      ],
+      "x": "Der Palmendieb ist der größte Gliederfüßer an Land, bis etwa 4 kg schwer. Seine Scheren drücken fast so stark zu wie die Kiefer eines Löwen. Er lebt auf Inseln im Indischen Ozean und im Pazifik.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pearl",
+     "e": "🦪",
+     "name": "Perlen",
+     "fact": "Die Perle wächst in der Schale einer Muschel: Sie umhüllt ein eingedrungenes Teilchen mit Schichten aus Perlmutt. Heute werden fast alle Perlen auf Farmen gezüchtet.",
+     "qs": [
+      {
+       "q": "Wo entsteht eine Perle?",
+       "a": "In der Schale einer Muschel",
+       "w": [
+        "Im Sand am Grund",
+        "In einem Korallenriff",
+        "In einem Fisch"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Woraus besteht eine Perle?",
+       "a": "Aus Perlmuttschichten",
+       "w": [
+        "Aus gehärtetem Harz",
+        "Aus Quarzsand",
+        "Aus Fischschuppen"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "Wer züchtete als Erster runde Perlen auf Farmen?",
+      "a": "Der Japaner Kokichi Mikimoto",
+      "w": [
+       "Der Franzose Jacques Cousteau",
+       "Der Italiener Marco Polo",
+       "Der Engländer James Cook"
+      ],
+      "x": "1893 gewann Mikimoto die erste Zuchtperle und 1905 eine runde. Seine Farmen machten Perlen weltweit billiger.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "nerpa",
+     "e": "🦭",
+     "name": "Baikalrobbe",
+     "fact": "Die Baikalrobbe ist die einzige Robbe, die nur im Süßwasser lebt. Forscher streiten noch, wie sie vom Ozean in den Baikalsee in Sibirien kam.",
+     "qs": [
+      {
+       "q": "In welchem See lebt die Süßwasserrobbe Nerpa?",
+       "a": "Im Baikalsee",
+       "w": [
+        "Im Oberen See",
+        "Im Victoriasee",
+        "Im Kaspischen Meer"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was ist an der Baikalrobbe erstaunlich?",
+       "a": "Sie ist eine Robbe im Süßwasser",
+       "w": [
+        "Sie kann fliegen",
+        "Sie lebt auf Bäumen",
+        "Sie leuchtet im Dunkeln"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "Wie kamen die Robben laut der wichtigsten Theorie in den Baikalsee?",
+      "a": "Sie schwammen in einer Eiszeit Flüsse vom Nordpolarmeer hinauf",
+      "w": [
+       "Menschen brachten sie im 18. Jahrhundert",
+       "Sie kamen über Land vom Ochotskischen Meer",
+       "Sie lebten schon vor den Eiszeiten als eigene Art im Baikal"
+      ],
+      "x": "Die nächste Verwandte der Baikalrobbe ist die Ringelrobbe der Arktis. Man nimmt an, dass ihre Vorfahren vor Hunderttausenden Jahren Jenissei und Angara hinaufschwammen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "albatross",
+     "e": "🕊️",
+     "name": "Albatros",
+     "fact": "Der Wanderalbatros hat die längsten Flügel aller Vögel: bis zu 3,5 Meter. Er kann monatelang über dem Ozean segeln, fast ohne mit den Flügeln zu schlagen.",
+     "qs": [
+      {
+       "q": "Welcher Vogel hat die größte Spannweite?",
+       "a": "Der Wanderalbatros",
+       "w": [
+        "Der Steinadler",
+        "Der Andenkondor",
+        "Der Pelikan"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie fliegt der Albatros Tausende Kilometer fast ohne Flügelschlag?",
+       "a": "Er segelt mit dem Wind über den Wellen",
+       "w": [
+        "Er schläft in den Wolken",
+        "Er lässt sich von Strömungen treiben",
+        "Er reist auf Schiffen mit"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "Wie alt ist Wisdom, das Albatrosweibchen, das als ältester wilder Vogel gilt?",
+      "a": "Über 70 Jahre",
+      "w": [
+       "Etwa 20 Jahre",
+       "Etwa 40 Jahre",
+       "Etwa 150 Jahre"
+      ],
+      "x": "Wisdom wurde 1956 auf dem Midway-Atoll beringt, schon erwachsen. In den 2020er-Jahren legte sie mit über 70 Jahren immer noch Eier.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "kelp",
+     "e": "🌿",
+     "name": "Seetang (Kelp)",
+     "fact": "Kelp ist eine Braunalge. Im Ozean bildet er Unterwasserwälder, so hoch wie ein Hochhaus. Er ist reich an Jod.",
+     "qs": [
+      {
+       "q": "Was ist Kelp?",
+       "a": "Eine Braunalge",
+       "w": [
+        "Ein Inselkohl",
+        "Eine Meeresmuschel",
+        "Eine Koralle"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "An welchem nützlichen Stoff ist Kelp besonders reich?",
+       "a": "Jod",
+       "w": [
+        "Eisen",
+        "Zucker",
+        "Koffein"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "Wie heißen die Unterwasserwälder aus riesigen Braunalgen vor Kalifornien?",
+      "a": "Kelpwälder",
+      "w": [
+       "Mangroven",
+       "Sargassowiesen",
+       "Korallengärten"
+      ],
+      "x": "Riesentang kann einen halben Meter am Tag wachsen und 40 Meter lang werden. Darin verstecken sich Fische, Seeigel und Seeotter.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "urchin",
+     "e": "🟣",
+     "name": "Seeigel",
+     "fact": "Der Seeigel ist mit dem Seestern verwandt. Er hat kein Gehirn, aber fünf Zähne, mit denen er Algen von Steinen raspelt.",
+     "qs": [
+      {
+       "q": "Mit welchem Tier ist der Seeigel verwandt?",
+       "a": "Mit dem Seestern",
+       "w": [
+        "Mit dem Igel",
+        "Mit der Krabbe",
+        "Mit der Qualle"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was fressen die meisten Seeigel?",
+       "a": "Algen",
+       "w": [
+        "Fische",
+        "Quallen",
+        "Kleine Haie"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "Wie heißt das Kauorgan des Seeigels mit fünf Zähnen?",
+      "a": "Laterne des Aristoteles",
+      "w": [
+       "Kugel des Pythagoras",
+       "Wabe des Neptun",
+       "Krone des Poseidon"
+      ],
+      "x": "Aristoteles beschrieb das Maul des Seeigels und verglich es mit einer Laterne. Die fünf Zähne wachsen ständig nach und schärfen sich selbst, deshalb kann ein Seeigel sogar Stein abnagen.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Strömungen und Wellen",
+   "items": [
+    {
+     "id": "gulfstream",
+     "e": "🌡️",
+     "name": "Golfstrom",
+     "fact": "Der Golfstrom ist eine warme Strömung, die im Golf von Mexiko beginnt, an der Ostküste der USA entlangzieht und den Atlantik überquert. Dank ihm ist Europa wärmer und die Häfen Nordnorwegens frieren nicht zu.",
+     "qs": [
+      {
+       "q": "Welche Strömung wärmt Europa?",
+       "a": "Der Golfstrom",
+       "w": [
+        "Der Kuroshio",
+        "Der Labradorstrom",
+        "Der Antarktische Zirkumpolarstrom"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "An welcher Küste der USA zieht der Golfstrom nach Norden?",
+       "a": "An der Ostküste",
+       "w": [
+        "An der Westküste",
+        "An der Küste von Texas",
+        "An der Küste Alaskas"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Wer zeichnete die erste Karte des Golfstroms, um die Post nach Amerika zu beschleunigen?",
+      "a": "Benjamin Franklin",
+      "w": [
+       "Christoph Kolumbus",
+       "James Cook",
+       "Ferdinand Magellan"
+      ],
+      "x": "Als stellvertretender Postmeister bemerkte Franklin, dass britische Postschiffe langsamer waren als amerikanische Handelsschiffe. Walfangkapitäne erzählten ihm von der Strömung, und 1770 veröffentlichte er eine Karte des Golfstroms.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tsunami",
+     "e": "🌊",
+     "name": "Tsunami",
+     "fact": "Tsunamis sind Riesenwellen, die durch Seebeben entstehen. Auf offener See bemerkt man sie kaum, aber an der Küste können sie Dutzende Meter hoch werden.",
+     "qs": [
+      {
+       "q": "Was löst meistens einen Tsunami aus?",
+       "a": "Ein Seebeben",
+       "w": [
+        "Ein starker Wind",
+        "Die Anziehung des Mondes",
+        "Ein großes vorbeifahrendes Schiff"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Aus welcher Sprache kommt das Wort „Tsunami“?",
+       "a": "Aus dem Japanischen",
+       "w": [
+        "Aus dem Chinesischen",
+        "Aus dem Hawaiischen",
+        "Aus dem Indonesischen"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Warum kann sich das Meer vor einem Tsunami plötzlich von der Küste zurückziehen?",
+      "a": "Zuerst kommt das Wellental an",
+      "w": [
+       "Das Wasser fließt durch einen Spalt im Boden ab",
+       "Ein Unterwasservulkan schluckt es",
+       "Es ist der Beginn der Ebbe"
+      ],
+      "x": "Erreicht das Wellental zuerst die Küste, weicht das Wasser zurück und legt den Grund frei. Der Wellenkamm folgt Minuten später. Zieht sich das Meer zurück, muss man sofort auf eine Anhöhe laufen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sargasso",
+     "e": "🪸",
+     "name": "Sargassosee",
+     "fact": "Die Sargassosee im Atlantik ist das einzige Meer ohne Küste. Ihre Grenzen sind Meeresströmungen, und ihre Oberfläche ist mit treibendem Sargassotang bedeckt.",
+     "qs": [
+      {
+       "q": "Was ist an der Sargassosee seltsam?",
+       "a": "Sie hat keine Küste",
+       "w": [
+        "Sie hat Süßwasser",
+        "Sie ist immer zugefroren",
+        "Sie liegt in einer Wüste"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was treibt auf der Oberfläche der Sargassosee?",
+       "a": "Braunalgen (Sargassum)",
+       "w": [
+        "Eisberge",
+        "Bimsstein",
+        "Ölteppiche"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Welche Fische schwimmen aus Flüssen Europas und Nordamerikas zum Laichen in die Sargassosee?",
+      "a": "Aale",
+      "w": [
+       "Lachse",
+       "Störe",
+       "Welse"
+      ],
+      "x": "Der Europäische Aal schwimmt bis zu 6000 km bis in die Sargassosee, laicht und stirbt. Die durchsichtigen Larven treiben in einer jahrelangen Reise mit den Strömungen zurück. Auch der Amerikanische Aal laicht dort.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "deadsea",
+     "e": "🧂",
+     "name": "Totes Meer",
+     "fact": "Das Tote Meer ist ein Salzsee etwa 430 Meter unter dem Meeresspiegel, der tiefste Punkt an Land. Sein Wasser ist fast zehnmal salziger als der Ozean, deshalb kann man nicht untergehen.",
+     "qs": [
+      {
+       "q": "Warum kann man im Toten Meer nicht untergehen?",
+       "a": "Das sehr salzige Wasser drückt nach oben",
+       "w": [
+        "Es ist sehr flach",
+        "Das Wasser ist dick wie Gelee",
+        "Überall gibt es Rettungsschwimmer"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Warum heißt das Tote Meer „tot“?",
+       "a": "In seinem Salzwasser leben keine Fische und Pflanzen",
+       "w": [
+        "Dort starb ein ägyptisches Heer",
+        "Es ist fast ausgetrocknet und hat keine Wellen",
+        "Das Wasser ist dunkel vom Öl"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Zwischen welchen Ländern liegt das Tote Meer?",
+      "a": "Israel und Jordanien",
+      "w": [
+       "Ägypten und Syrien",
+       "Türkei und Libanon",
+       "Saudi-Arabien und Irak"
+      ],
+      "x": "Das Tote Meer liegt an der Grenze von Israel, Jordanien und den palästinensischen Gebieten. Sein Spiegel sinkt jedes Jahr um über einen Meter, weil das Wasser des Jordan zur Bewässerung genutzt wird.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "bermuda",
+     "e": "🔺",
+     "name": "Bermudadreieck",
+     "fact": "Das Bermudadreieck zwischen Florida, den Bermudas und Puerto Rico ist für verschwundene Schiffe berühmt. Forscher sagen, dass dort nicht mehr Schiffe verschwinden als in anderen stark befahrenen Gebieten.",
+     "qs": [
+      {
+       "q": "Welche drei Orte gelten meist als Ecken des Bermudadreiecks?",
+       "a": "Florida, Bermudas und Puerto Rico",
+       "w": [
+        "Kuba, Jamaika und Haiti",
+        "Island, Grönland und Norwegen",
+        "Kanaren, Azoren und Madeira"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was sagen Forscher zum Rätsel des Bermudadreiecks?",
+       "a": "Dort verschwinden nicht mehr Schiffe als in anderen stark befahrenen Gebieten",
+       "w": [
+        "Dort wirkt eine unbekannte magnetische Anomalie",
+        "Dort entstehen jede Woche Riesenwellen",
+        "Ein Gas vom Grund versenkt jedes Jahr Schiffe"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Wie hieß die Gruppe von fünf Bombern der US-Marine, die 1945 über dem Bermudadreieck verschwand?",
+      "a": "Flug 19",
+      "w": [
+       "Staffel Alpha",
+       "Staffel Phönix",
+       "Flug 666"
+      ],
+      "x": "Im Dezember 1945 verirrten sich fünf Avenger-Torpedobomber und stürzten ins Meer, als der Treibstoff ausging. Auch ein Suchflugzeug ging verloren. Aus dieser Geschichte entstand die Legende vom Dreieck.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "bigwave",
+     "e": "🏄",
+     "name": "Die größten Wellen",
+     "fact": "Die größten surfbaren Wellen brechen beim Ort Nazaré in Portugal: Ein Unterwassercanyon türmt sie auf 25–30 Meter auf.",
+     "qs": [
+      {
+       "q": "In welchem Land surft man Riesenwellen beim Ort Nazaré?",
+       "a": "Portugal",
+       "w": [
+        "Australien",
+        "Hawaii (USA)",
+        "Chile"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Was erzeugt normalerweise die Wellen im Meer?",
+       "a": "Der Wind",
+       "w": [
+        "Die Fische",
+        "Flussströmungen",
+        "Die Erddrehung"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Wie hoch war die größte bekannte Welle, 1958 in der Lituya Bay (Alaska)?",
+      "a": "Etwa 520 m",
+      "w": [
+       "Etwa 50 m",
+       "Etwa 100 m",
+       "Etwa 2 km"
+      ],
+      "x": "Ein Erdbeben ließ einen riesigen Bergsturz in die enge Bucht stürzen. Das Wasser schoss 524 Meter den Hang hinauf und riss den Wald weg. Zwei Fischer in einem Boot überlebten, indem sie auf der Welle über eine Landzunge ritten.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Jäger des Meeres",
+   "items": [
+    {
+     "id": "squid",
+     "e": "🦑",
+     "name": "Riesenkalmar",
+     "fact": "Der Riesenkalmar wird etwa 13 Meter lang. Er hat die größten Augen im Tierreich, so groß wie ein Fußball. Lebend fotografiert wurde er erst 2004.",
+     "qs": [
+      {
+       "q": "Welches Tier hat die größten Augen?",
+       "a": "Der Riesenkalmar",
+       "w": [
+        "Der Blauwal",
+        "Der Strauß",
+        "Die Eule"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie lang kann ein Riesenkalmar werden?",
+       "a": "Etwa 13 m",
+       "w": [
+        "Etwa 2 m",
+        "Etwa 50 m",
+        "Etwa 100 m"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "In welchem Jahr wurde ein lebender Riesenkalmar erstmals in der Natur fotografiert?",
+      "a": "2004",
+      "w": [
+       "1904",
+       "1954",
+       "1984"
+      ],
+      "x": "2004 fotografierten die japanischen Forscher Tsunemi Kubodera und Kyoichi Mori einen Riesenkalmar in etwa 900 Metern Tiefe bei den Ogasawara-Inseln. Das erste Video in seinem Lebensraum entstand erst 2012.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moray",
+     "e": "🐍",
+     "name": "Muräne",
+     "fact": "Die Muräne ist ein schlangenförmiger Raubfisch. Sie versteckt sich in Riffspalten. Im Schlund hat sie ein zweites Kieferpaar, das die Beute hineinzieht.",
+     "qs": [
+      {
+       "q": "Welchem Tier ähnelt eine Muräne?",
+       "a": "Einer Schlange",
+       "w": [
+        "Einem Rochen",
+        "Einer Krabbe",
+        "Einer Schildkröte"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wo versteckt sich eine Muräne meistens?",
+       "a": "In Spalten von Riffen und Felsen",
+       "w": [
+        "Im Sand am Strand",
+        "An der Wasseroberfläche",
+        "In Schwämmen"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "Was ist an den Kiefern der Muräne erstaunlich?",
+      "a": "Sie hat ein zweites Paar im Schlund",
+      "w": [
+       "Sie haben keine Zähne",
+       "Sie leuchten im Dunkeln",
+       "Sie sondern starkes Gift ab"
+      ],
+      "x": "Die Schlundkiefer schnellen nach vorn, packen die Beute und ziehen sie in die Speiseröhre. So kann die Muräne in einer engen Höhle einen Fisch schlucken, den sie nicht mit Wasser einsaugen könnte.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "electricray",
+     "e": "⚡",
+     "name": "Zitterrochen",
+     "fact": "Der Zitterrochen betäubt seine Beute mit Stromstößen von bis zu 200 Volt. Alte Griechen und Römer behandelten damit Kopfschmerzen.",
+     "qs": [
+      {
+       "q": "Wie betäubt der Zitterrochen seine Beute?",
+       "a": "Mit einem Stromschlag",
+       "w": [
+        "Mit Gift",
+        "Mit einem lauten Ton",
+        "Mit einem Tintenstrahl"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wofür benutzten die alten Römer den Zitterrochen?",
+       "a": "Gegen Kopfschmerzen",
+       "w": [
+        "Um Häuser zu beleuchten",
+        "Zum Angeln",
+        "Um Feinde zu erschrecken"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "Welcher Süßwasserfisch gibt den stärksten Stromschlag ab, bis zu 860 Volt?",
+      "a": "Der Zitteraal",
+      "w": [
+       "Der Zitterrochen",
+       "Der Wels",
+       "Der Piranha"
+      ],
+      "x": "Der Zitteraal aus dem Amazonas ist eigentlich kein Aal, sondern mit den Welsen verwandt. Der Stromstoß von 860 Volt wurde bei einer 2019 beschriebenen Art gemessen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "swordfish",
+     "e": "🗡️",
+     "name": "Schwertfisch",
+     "fact": "Der Schwertfisch ist einer der schnellsten Fische. Mit dem langen „Schwert“ sticht er nicht, sondern schlägt Beute in einem Schwarm. Er wärmt Augen und Gehirn, um im kalten Wasser besser zu sehen.",
+     "qs": [
+      {
+       "q": "Wie jagt der Schwertfisch mit seinem „Schwert“?",
+       "a": "Er schlägt Fische in einem Schwarm",
+       "w": [
+        "Er spießt Beute auf wie mit einer Lanze",
+        "Er gräbt im Sand",
+        "Er sägt Korallen"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welcher Fisch gilt als der schnellste im Ozean?",
+       "a": "Der Segelfisch",
+       "w": [
+        "Der Schwertfisch",
+        "Der Makohai",
+        "Der Thunfisch"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Wozu wärmt der Schwertfisch Augen und Gehirn?",
+      "a": "Um in der kalten Tiefe besser zu sehen",
+      "w": [
+       "Um Haie zu erschrecken",
+       "Um zu leuchten",
+       "Um an der Oberfläche nicht zu erfrieren"
+      ],
+      "x": "Ein besonderes Organ aus umgebautem Muskel wärmt die Augen 10–15 °C über die Wassertemperatur. Ein warmes Auge reagiert schneller auf bewegte Beute.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "whiteshark",
+     "e": "🦈",
+     "name": "Weißer Hai",
+     "fact": "Der Weiße Hai ist der größte Raubfisch, bis zu 6 Meter lang. Er riecht einen Tropfen Blut in sehr viel Wasser und spürt das elektrische Feld seiner Beute.",
+     "qs": [
+      {
+       "q": "Mit welchem Organ spürt der Hai das elektrische Feld der Beute?",
+       "a": "Mit den Lorenzinischen Ampullen an der Schnauze",
+       "w": [
+        "Mit der Seitenlinie am Schwanz",
+        "Mit den Flossen",
+        "Mit den Kiemen"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Wie viele Zahnreihen kann ein Hai haben?",
+       "a": "Mehrere: Jeder verlorene Zahn wird ersetzt",
+       "w": [
+        "Nur eine fürs ganze Leben",
+        "Genau zwei, oben und unten",
+        "Keine, er hat Knochenplatten"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "Was passiert mit einem Weißen Hai, den man auf den Rücken dreht?",
+      "a": "Er fällt in eine Starre, die tonische Immobilität",
+      "w": [
+       "Er sinkt sofort",
+       "Er beginnt zu leuchten",
+       "Nichts"
+      ],
+      "x": "Ein Hai auf dem Rücken bleibt einige Minuten reglos. Forscher nutzen das, und offenbar auch Orcas: Sie drehen Weiße Haie um und fressen ihre Leber.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "lionfish",
+     "e": "🐟",
+     "name": "Rotfeuerfisch",
+     "fact": "Der Rotfeuerfisch ist ein giftiger Fisch mit langen, federartigen Flossen. Nachdem er aus Aquarien in die Karibik und nach Florida gelangte, wurde er dort zu einem gefährlichen Eindringling.",
+     "qs": [
+      {
+       "q": "Was macht den Rotfeuerfisch gefährlich?",
+       "a": "Die giftigen Flossenstacheln",
+       "w": [
+        "Stromschläge",
+        "Scharfe Zähne",
+        "Er spuckt kochendes Wasser"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie kam der Rotfeuerfisch in die Karibik, wo er früher nicht lebte?",
+       "a": "Er wurde aus Aquarien freigelassen",
+       "w": [
+        "Man brachte ihn gegen Haie",
+        "Ein Hurrikan brachte ihn aus Afrika",
+        "Er schwamm durch einen Kanal"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Wie will Florida die Invasion des Rotfeuerfischs bekämpfen?",
+      "a": "Ihn fangen und essen",
+      "w": [
+       "Ihn vergiften",
+       "Haie aussetzen",
+       "Unterwassernetze entlang der Küste"
+      ],
+      "x": "Das Fleisch des Rotfeuerfischs ist lecker und sicher; das Gift steckt nur in den Stacheln. Florida veranstaltet Angelturniere auf Rotfeuerfische, und Restaurants setzen ihn auf die Karte.",
+      "lv": 3
+     }
+    }
+   ]
+  }
+ ]
+}

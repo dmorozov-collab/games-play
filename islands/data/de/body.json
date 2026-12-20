@@ -1,0 +1,1822 @@
+{
+ "lessons": [
+  {
+   "title": "Knochen und Muskeln",
+   "items": [
+    {
+     "id": "skeleton",
+     "e": "🦴",
+     "name": "Skelett",
+     "fact": "Ein Erwachsener hat 206 Knochen, ein Neugeborenes etwa 300: Manche wachsen mit der Zeit zusammen. Mehr als die Hälfte deiner Knochen steckt in Händen und Füßen.",
+     "qs": [
+      {
+       "q": "Wie viele Knochen hat ein erwachsener Mensch?",
+       "a": "206",
+       "w": [
+        "186",
+        "230",
+        "312"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo steckt mehr als die Hälfte deiner Knochen?",
+       "a": "In Händen und Füßen",
+       "w": [
+        "In der Wirbelsäule",
+        "Im Schädel",
+        "Im Brustkorb"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 0
+    },
+    {
+     "id": "femur",
+     "e": "🦵",
+     "name": "Oberschenkelknochen",
+     "fact": "Der Oberschenkelknochen ist der längste und stabilste Knochen. Er hält Druck fast so gut aus wie Beton.",
+     "qs": [
+      {
+       "q": "Welcher Knochen ist der längste?",
+       "a": "Der Oberschenkelknochen",
+       "w": [
+        "Das Schienbein",
+        "Der Oberarmknochen",
+        "Die Wirbelsäule"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Womit vergleicht man die Festigkeit des Oberschenkelknochens?",
+       "a": "Mit Beton",
+       "w": [
+        "Mit Holz",
+        "Mit Aluminium",
+        "Mit Gummi"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 1
+    },
+    {
+     "id": "stapes",
+     "e": "👂",
+     "name": "Steigbügel",
+     "fact": "Der kleinste Knochen ist der Steigbügel im Mittelohr, etwa 3 mm groß. Zusammen mit Hammer und Amboss überträgt er den Schall.",
+     "qs": [
+      {
+       "q": "Wo sitzt der kleinste Knochen des Körpers?",
+       "a": "Im Mittelohr",
+       "w": [
+        "Im kleinen Zeh",
+        "In der Nase",
+        "Im Hals"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Knochen übertragen zusammen mit dem Steigbügel den Schall?",
+       "a": "Hammer und Amboss",
+       "w": [
+        "Zungenbein und Schlüsselbein",
+        "Schulterblatt und Steißbein",
+        "Eine Rippe und das Brustbein"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 2
+    },
+    {
+     "id": "muscles",
+     "e": "💪",
+     "name": "Muskeln",
+     "fact": "Der Körper hat etwa 640 Muskeln. Der stärkste im Verhältnis zu seiner Größe ist der Kaumuskel, der größte der große Gesäßmuskel.",
+     "qs": [
+      {
+       "q": "Welcher Muskel ist im Verhältnis zu seiner Größe der stärkste?",
+       "a": "Der Kaumuskel",
+       "w": [
+        "Der Bizeps",
+        "Die Wade",
+        "Das Herz"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welcher Muskel ist der größte?",
+       "a": "Der große Gesäßmuskel",
+       "w": [
+        "Der breite Rückenmuskel",
+        "Der Oberschenkelstrecker",
+        "Das Zwerchfell"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 3
+    },
+    {
+     "id": "tendon",
+     "e": "🦶",
+     "name": "Achillessehne",
+     "fact": "Die Achillessehne ist die stärkste Sehne des Körpers: Sie hält ein Vielfaches des Körpergewichts aus. Sie ist nach Achilles benannt, einem Helden der griechischen Sagen.",
+     "qs": [
+      {
+       "q": "Warum heißt die Achillessehne so?",
+       "a": "Nach einem Helden der griechischen Sagen",
+       "w": [
+        "Nach einem Arzt namens Achilles",
+        "Nach dem griechischen Wort für „Ferse“",
+        "Nach einem berühmten Läufer"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo liegt die Achillessehne?",
+       "a": "Über der Ferse",
+       "w": [
+        "Am Handgelenk",
+        "Hinter dem Knie",
+        "An der Schulter"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 4
+    },
+    {
+     "id": "joints",
+     "e": "🦿",
+     "name": "Gelenke",
+     "fact": "Das beweglichste Gelenk ist die Schulter: Der Arm kann fast einen ganzen Kreis beschreiben. Dafür kugelt sie sich auch am leichtesten aus.",
+     "qs": [
+      {
+       "q": "Welches Gelenk ist am beweglichsten?",
+       "a": "Die Schulter",
+       "w": [
+        "Das Knie",
+        "Die Hüfte",
+        "Der Ellbogen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welchen Nachteil hat das beweglichste Gelenk?",
+       "a": "Es kugelt sich am leichtesten aus",
+       "w": [
+        "Es altert früher",
+        "Es beugt sich im Winter nicht",
+        "Es stört beim Atmen"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 5
+    }
+   ]
+  },
+  {
+   "title": "Herz und Blut",
+   "items": [
+    {
+     "id": "heart",
+     "e": "🫀",
+     "name": "Herz",
+     "fact": "Das Herz schlägt etwa 100.000-mal am Tag und pumpt etwa 7000 Liter Blut, so viel wie in einen Tanklaster passt.",
+     "qs": [
+      {
+       "q": "Wie oft schlägt das Herz am Tag?",
+       "a": "Etwa 100.000-mal",
+       "w": [
+        "Etwa 10.000-mal",
+        "Eine Million Mal",
+        "Etwa 1000-mal"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie viel Blut pumpt das Herz an einem Tag?",
+       "a": "Etwa 7000 Liter",
+       "w": [
+        "Etwa 70 Liter",
+        "Etwa 700 Liter",
+        "Etwa 70.000 Liter"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 6
+    },
+    {
+     "id": "blood",
+     "e": "🩸",
+     "name": "Blut",
+     "fact": "Ein Erwachsener hat etwa 5 Liter Blut. Rote Blutkörperchen leben etwa 120 Tage und werden dann in Milz und Leber abgebaut.",
+     "qs": [
+      {
+       "q": "Wie viel Blut hat ein Erwachsener?",
+       "a": "Etwa 5 Liter",
+       "w": [
+        "Einen Liter",
+        "Etwa 12 Liter",
+        "Etwa 20 Liter"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie lange lebt ein rotes Blutkörperchen?",
+       "a": "Etwa 120 Tage",
+       "w": [
+        "Einen Tag",
+        "Etwa 10 Jahre",
+        "Ein ganzes Leben"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 7
+    },
+    {
+     "id": "vessels",
+     "e": "🛣️",
+     "name": "Blutgefäße",
+     "fact": "Legte man alle Blutgefäße eines Erwachsenen hintereinander, reichten sie etwa zweieinhalbmal um die Erde: rund 100.000 km.",
+     "qs": [
+      {
+       "q": "Wie lang sind alle Blutgefäße eines Erwachsenen zusammen?",
+       "a": "Etwa 100.000 km",
+       "w": [
+        "Etwa 100 km",
+        "Etwa 1000 km",
+        "Eine Million km"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie heißen die feinsten Blutgefäße?",
+       "a": "Kapillaren",
+       "w": [
+        "Arterien",
+        "Venen",
+        "Aorten"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 8
+    },
+    {
+     "id": "bloodtypes",
+     "e": "🧪",
+     "name": "Blutgruppen",
+     "fact": "Die Blutgruppen entdeckte der Wiener Arzt Karl Landsteiner 1901, wofür er den Nobelpreis erhielt. Menschen mit Blutgruppe 0 nennt man Universalspender.",
+     "qs": [
+      {
+       "q": "Wer entdeckte die Blutgruppen?",
+       "a": "Karl Landsteiner",
+       "w": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Iwan Pawlow"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Welches Blut kann man fast jedem Menschen geben?",
+       "a": "Blutgruppe 0",
+       "w": [
+        "Blutgruppe AB",
+        "Blutgruppe A",
+        "Blutgruppe B"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 9
+    },
+    {
+     "id": "lungs",
+     "e": "🫁",
+     "name": "Lunge",
+     "fact": "Breitete man alle winzigen Lungenbläschen aus, bedeckten sie etwa 70 m², so viel wie eine kleine Wohnung. Der rechte Lungenflügel ist größer als der linke, weil links das Herz Platz braucht.",
+     "qs": [
+      {
+       "q": "Welcher Lungenflügel ist größer?",
+       "a": "Der rechte",
+       "w": [
+        "Der linke",
+        "Beide gleich",
+        "Das ist bei jedem anders"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Warum ist der linke Lungenflügel kleiner?",
+       "a": "Daneben liegt das Herz",
+       "w": [
+        "Dort liegt die Leber",
+        "Dort liegt der Magen",
+        "Wir atmen weniger damit"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 10
+    },
+    {
+     "id": "aorta",
+     "e": "🚰",
+     "name": "Aorta",
+     "fact": "Die Aorta ist die größte Schlagader, fast so dick wie ein Gartenschlauch. Das Blut fließt darin mit etwa einem Meter pro Sekunde.",
+     "qs": [
+      {
+       "q": "Welche Arterie ist die größte?",
+       "a": "Die Aorta",
+       "w": [
+        "Die Halsschlagader",
+        "Die Oberschenkelarterie",
+        "Die Lungenvene"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Womit vergleicht man die Dicke der Aorta?",
+       "a": "Mit einem Gartenschlauch",
+       "w": [
+        "Mit einem Haar",
+        "Mit einem Bleistift",
+        "Mit einem Baumstamm"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 11
+    }
+   ]
+  },
+  {
+   "title": "Die Sinne",
+   "items": [
+    {
+     "id": "eyes",
+     "e": "👁️",
+     "name": "Augen",
+     "fact": "Das Auge unterscheidet etwa eine Million Farbtöne. Die Netzhaut hat einen blinden Fleck, doch das Gehirn „füllt“ das Bild auf, ohne dass wir es merken.",
+     "qs": [
+      {
+       "q": "Wie viele Farbtöne unterscheidet das menschliche Auge ungefähr?",
+       "a": "Etwa eine Million",
+       "w": [
+        "Etwa tausend",
+        "Etwa 100",
+        "Etwa eine Milliarde"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was macht das Gehirn mit dem blinden Fleck?",
+       "a": "Es füllt das Bild auf",
+       "w": [
+        "Es lässt ihn schwarz",
+        "Es malt ihn weiß",
+        "Nichts, wir sehen ihn"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 12
+    },
+    {
+     "id": "ears",
+     "e": "👂",
+     "name": "Ohren",
+     "fact": "Menschen hören Töne von etwa 20 bis 20.000 Hertz. Mit dem Alter sinkt die obere Grenze, darum hören Jugendliche ein hohes „Piepen“, das Erwachsene nicht hören.",
+     "qs": [
+      {
+       "q": "Welchen Bereich umfasst das menschliche Gehör?",
+       "a": "20–20.000 Hz",
+       "w": [
+        "2–2000 Hz",
+        "200–200.000 Hz",
+        "1–100 Hz"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was passiert mit dem Gehör im Alter?",
+       "a": "Wir hören hohe Töne nicht mehr",
+       "w": [
+        "Wir hören Ultraschall",
+        "Nichts ändert sich",
+        "Wir hören tiefe Töne nicht mehr"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 13
+    },
+    {
+     "id": "nose",
+     "e": "👃",
+     "name": "Nase",
+     "fact": "Die Nase unterscheidet je nach Schätzung 10.000 bis eine Billion Gerüche. Bis zu 80 % dessen, was wir Geschmack nennen, ist eigentlich Geruch.",
+     "qs": [
+      {
+       "q": "Welcher Teil des „Geschmacks“ ist eigentlich Geruch?",
+       "a": "Bis zu 80 %",
+       "w": [
+        "Etwa 5 %",
+        "Genau die Hälfte",
+        "Etwa 20 %"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Warum schmeckt Essen bei Schnupfen fade?",
+       "a": "Der Geruchssinn arbeitet nicht",
+       "w": [
+        "Die Zunge schwillt an",
+        "Der Speichel wird dick",
+        "Die Zähne werden empfindlich"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 14
+    },
+    {
+     "id": "tongue",
+     "e": "👅",
+     "name": "Zunge",
+     "fact": "Die Zungenkarte mit Zonen für Süßes und Bitteres ist ein Mythos: Alle Geschmäcker spürt man auf der ganzen Zunge. Der fünfte Geschmack, Umami, ist der von Fleischbrühe und Parmesan.",
+     "qs": [
+      {
+       "q": "Stimmt es, dass jeder Geschmack in einer eigenen Zone der Zunge liegt?",
+       "a": "Nein, das ist ein Mythos",
+       "w": [
+        "Ja, süß an der Spitze",
+        "Ja, bitter an den Seiten",
+        "Nur bei Kindern"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt der fünfte Geschmack?",
+       "a": "Umami",
+       "w": [
+        "Scharf",
+        "Herb",
+        "Würzig"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 15
+    },
+    {
+     "id": "skin",
+     "e": "✋",
+     "name": "Haut",
+     "fact": "Die Haut ist das größte Organ: Bei einem Erwachsenen wiegt sie 3–4 kg. Ein Mensch verliert etwa 30.000–40.000 abgestorbene Hautzellen pro Minute.",
+     "qs": [
+      {
+       "q": "Welches Organ ist das größte?",
+       "a": "Die Haut",
+       "w": [
+        "Die Leber",
+        "Das Gehirn",
+        "Die Lunge"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viel wiegt die Haut eines Erwachsenen?",
+       "a": "3–4 kg",
+       "w": [
+        "Weniger als ein halbes Kilo",
+        "Ein Kilo",
+        "10–12 kg"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 16
+    },
+    {
+     "id": "fingerprints",
+     "e": "🔍",
+     "name": "Fingerabdrücke",
+     "fact": "Das Muster der Fingerabdrücke bildet sich vor der Geburt. Eineiige Zwillinge haben fast dieselbe DNA, aber verschiedene Fingerabdrücke. Koalas haben Fingerabdrücke, die unseren sehr ähnlich sind.",
+     "qs": [
+      {
+       "q": "Haben Zwillinge dieselben Fingerabdrücke?",
+       "a": "Nein, sie sind verschieden",
+       "w": [
+        "Ja, immer",
+        "Ja, wenn sie eineiig sind",
+        "Nur an den Daumen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Tier hat Fingerabdrücke wie ein Mensch?",
+       "a": "Der Koala",
+       "w": [
+        "Der Hund",
+        "Die Katze",
+        "Der Delfin"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 17
+    }
+   ]
+  },
+  {
+   "title": "Gehirn und Nerven",
+   "items": [
+    {
+     "id": "brain",
+     "e": "🧠",
+     "name": "Gehirn",
+     "fact": "Das Gehirn wiegt etwa 1,4 kg, 2 % des Körpergewichts, verbraucht aber etwa 20 % der Energie. Die Idee, dass wir nur 10 % des Gehirns nutzen, ist ein Mythos.",
+     "qs": [
+      {
+       "q": "Welchen Anteil der Körperenergie verbraucht das Gehirn?",
+       "a": "Etwa 20 %",
+       "w": [
+        "Etwa 2 %",
+        "Die Hälfte",
+        "Etwa 10 %"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Nutzen wir nur 10 % unseres Gehirns?",
+       "a": "Nein, das ist ein Mythos",
+       "w": [
+        "Ja",
+        "Nur im Schlaf",
+        "Nur Kinder"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 18
+    },
+    {
+     "id": "neurons",
+     "e": "⚡",
+     "name": "Nervenzellen",
+     "fact": "Das Gehirn hat etwa 86 Milliarden Nervenzellen. Signale der schnellsten Nerven sausen mit über 100 m/s, schneller als ein Rennwagen.",
+     "qs": [
+      {
+       "q": "Wie viele Nervenzellen hat das Gehirn?",
+       "a": "Etwa 86 Milliarden",
+       "w": [
+        "Etwa 86 Millionen",
+        "Etwa 8000",
+        "Eine Billiarde"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie schnell ist ein Nervensignal?",
+       "a": "Über 100 m/s",
+       "w": [
+        "Einen Zentimeter pro Sekunde",
+        "So schnell wie Schall in Luft",
+        "So schnell wie Licht"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 19
+    },
+    {
+     "id": "hemispheres",
+     "e": "🌗",
+     "name": "Gehirnhälften",
+     "fact": "Die linke Gehirnhälfte steuert die rechte Körperseite, die rechte die linke. Die Einteilung in „Links-“ und „Rechtshirner“ ist ein Mythos.",
+     "qs": [
+      {
+       "q": "Was steuert die linke Gehirnhälfte?",
+       "a": "Die rechte Körperseite",
+       "w": [
+        "Die linke Körperseite",
+        "Nur die Sprache",
+        "Nur das Sehen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Stimmt es, dass es „Rechtshirner“ gibt?",
+       "a": "Nein, das ist ein Mythos",
+       "w": [
+        "Ja, die Kreativen",
+        "Ja, die Linkshänder",
+        "Ja, jeder Zweite"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 20
+    },
+    {
+     "id": "sleep",
+     "e": "😴",
+     "name": "Schlaf",
+     "fact": "Im Schlaf überträgt das Gehirn Erinnerungen vom Kurzzeit- ins Langzeitgedächtnis. Nach einem Tag ohne Schlaf denkt man fast so schlecht wie nach zwei Gläsern Wein.",
+     "qs": [
+      {
+       "q": "Was macht das Gehirn im Schlaf mit Erinnerungen?",
+       "a": "Es festigt sie",
+       "w": [
+        "Es löscht alles",
+        "Es schaltet ab",
+        "Es wächst"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Womit vergleicht man einen ganzen Tag ohne Schlaf?",
+       "a": "Mit einem leichten Rausch",
+       "w": [
+        "Mit Erholung",
+        "Mit Training",
+        "Mit nichts"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 21
+    },
+    {
+     "id": "memory",
+     "e": "📚",
+     "name": "Vergessenskurve",
+     "fact": "Hermann Ebbinghaus zeigte, dass wir ohne Wiederholung mehr als die Hälfte von Neuem innerhalb eines Tages vergessen. Wiederholen in Abständen bremst das Vergessen stark.",
+     "qs": [
+      {
+       "q": "Wer entdeckte die Vergessenskurve?",
+       "a": "Ebbinghaus",
+       "w": [
+        "Freud",
+        "Pawlow",
+        "Jung"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Was hilft am besten gegen das Vergessen?",
+       "a": "Wiederholen in Abständen",
+       "w": [
+        "Die Nacht durchlernen",
+        "Einmal lesen",
+        "Kaffee"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 22
+    },
+    {
+     "id": "reflex",
+     "e": "🔔",
+     "name": "Bedingter Reflex",
+     "fact": "Iwan Pawlow brachte Hunden bei, beim Klang einer Glocke Speichel zu bilden. 1904 erhielt er als erster Russe den Nobelpreis, für seine Arbeit über die Verdauung.",
+     "qs": [
+      {
+       "q": "Was ließ Pawlows Hunden das Wasser im Mund zusammenlaufen?",
+       "a": "Der Klang einer Glocke",
+       "w": [
+        "Das Licht einer Lampe",
+        "Der Geruch von Kaffee",
+        "Das Wort „Gassi“"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wofür erhielt Iwan Pawlow den Nobelpreis 1904?",
+       "a": "Für seine Forschung zur Verdauung",
+       "w": [
+        "Für die Entdeckung der Blutgruppen",
+        "Für die Erfindung des Stethoskops",
+        "Für die Entdeckung des Penicillins"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 23
+    }
+   ]
+  },
+  {
+   "title": "Essen und Stoffwechsel",
+   "items": [
+    {
+     "id": "teeth",
+     "e": "🦷",
+     "name": "Zähne",
+     "fact": "Zahnschmelz ist der härteste Stoff im Körper, wächst aber nicht nach. Haie wechseln ihr Leben lang die Zähne, Menschen nur einmal.",
+     "qs": [
+      {
+       "q": "Was ist der härteste Stoff im Körper?",
+       "a": "Der Zahnschmelz",
+       "w": [
+        "Der Oberschenkelknochen",
+        "Der Fingernagel",
+        "Der Knorpel"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie oft wechselt ein Mensch im Leben die Zähne?",
+       "a": "Einmal",
+       "w": [
+        "Nie",
+        "Dreimal",
+        "Alle 10 Jahre"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 24
+    },
+    {
+     "id": "stomach",
+     "e": "🍲",
+     "name": "Magen",
+     "fact": "Die Magensäure ist so stark, dass sie Metall auflösen kann, darum erneuert sich die Magenwand alle paar Tage. Satt fühlen wir uns erst etwa 20 Minuten nach dem Essen.",
+     "qs": [
+      {
+       "q": "Wie lange dauert es, bis man sich satt fühlt?",
+       "a": "Etwa 20 Minuten",
+       "w": [
+        "Sofort",
+        "2 Stunden",
+        "Einen ganzen Tag"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum erneuert sich die Magenwand so oft?",
+       "a": "Die Säure greift sie an",
+       "w": [
+        "Sie wächst",
+        "Um besser zu sehen",
+        "Mikroben fressen sie"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 25
+    },
+    {
+     "id": "intestine",
+     "e": "🌀",
+     "name": "Darm",
+     "fact": "Der Darm ist etwa 7 Meter lang. In ihm leben etwa 40 Billionen Bakterien, ungefähr so viele wie unser Körper Zellen hat.",
+     "qs": [
+      {
+       "q": "Wie lang ist der Darm?",
+       "a": "Etwa 7 Meter",
+       "w": [
+        "Etwa 70 cm",
+        "Etwa 70 Meter",
+        "Ein Meter"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie viele Bakterien leben im Darm?",
+       "a": "Etwa 40 Billionen",
+       "w": [
+        "Etwa 40",
+        "Etwa 4000",
+        "Keine"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 26
+    },
+    {
+     "id": "vitamins",
+     "e": "🍊",
+     "name": "Vitamine",
+     "fact": "Skorbut, die Krankheit der Seeleute, kommt von Vitamin-C-Mangel. Die Briten gaben ihren Seeleuten Limetten, daher deren Spitzname „Limeys“.",
+     "qs": [
+      {
+       "q": "Der Mangel an welchem Vitamin verursacht Skorbut?",
+       "a": "Vitamin C",
+       "w": [
+        "Vitamin D",
+        "Vitamin A",
+        "Vitamin B12"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was gaben die Briten ihren Seeleuten gegen Skorbut?",
+       "a": "Limetten",
+       "w": [
+        "Rum",
+        "Honig",
+        "Knoblauch"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 27
+    },
+    {
+     "id": "water",
+     "e": "💧",
+     "name": "Wasser",
+     "fact": "Der Körper eines Erwachsenen besteht zu etwa 60 % aus Wasser. Schon ein Verlust von 2 % verschlechtert Aufmerksamkeit und Gedächtnis.",
+     "qs": [
+      {
+       "q": "Welcher Anteil des Körpers ist Wasser?",
+       "a": "Etwa 60 %",
+       "w": [
+        "Etwa 10 %",
+        "Etwa 90 %",
+        "Etwa 30 %"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Ab welchem Wasserverlust lässt die Aufmerksamkeit nach?",
+       "a": "Ab etwa 2 %",
+       "w": [
+        "Ab etwa 20 %",
+        "Ab der Hälfte",
+        "Sie lässt nie nach"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 28
+    },
+    {
+     "id": "liver",
+     "e": "🫘",
+     "name": "Leber",
+     "fact": "Die Leber kann nachwachsen, selbst wenn nur ein Viertel von ihr übrig ist. Sie erledigt über 500 verschiedene Aufgaben.",
+     "qs": [
+      {
+       "q": "Wie viel Leber genügt, damit sie nachwächst?",
+       "a": "Ein Viertel",
+       "w": [
+        "Die ganze",
+        "Die Hälfte",
+        "Sie wächst nicht nach"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie viele Aufgaben erledigt die Leber?",
+       "a": "Über 500",
+       "w": [
+        "Eine",
+        "Etwa 10",
+        "Genau 50"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 29
+    }
+   ]
+  },
+  {
+   "title": "Medizin und Entdeckungen",
+   "items": [
+    {
+     "id": "penicillin",
+     "e": "🧫",
+     "name": "Penicillin",
+     "fact": "1928 sah Alexander Fleming, dass ein Schimmelpilz die Bakterien in einer vergessenen Petrischale getötet hatte. So wurde das erste Antibiotikum entdeckt.",
+     "qs": [
+      {
+       "q": "Wie wurde Penicillin entdeckt?",
+       "a": "Durch Schimmel in einer vergessenen Schale",
+       "w": [
+        "Bei einer Explosion",
+        "Im Traum",
+        "In einer Baumrinde"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer entdeckte das Penicillin?",
+       "a": "Alexander Fleming",
+       "w": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Edward Jenner"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 30
+    },
+    {
+     "id": "vaccine",
+     "e": "💉",
+     "name": "Die erste Impfung",
+     "fact": "1796 schützte Edward Jenner einen Jungen mit Kuhpocken vor den Pocken. Daher kommt das Wort „Vakzine“ für Impfstoff: vom lateinischen Wort für „Kuh“.",
+     "qs": [
+      {
+       "q": "Woher kommt das Wort „Vakzine“?",
+       "a": "Vom lateinischen Wort für „Kuh“",
+       "w": [
+        "Vom Wort „Stich“",
+        "Vom Wort „Schutz“",
+        "Vom Namen eines Arztes"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Gegen welche Krankheit schützte die erste Impfung?",
+       "a": "Gegen die Pocken",
+       "w": [
+        "Gegen die Grippe",
+        "Gegen die Masern",
+        "Gegen die Pest"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 31
+    },
+    {
+     "id": "xray",
+     "e": "🩻",
+     "name": "Röntgenstrahlen",
+     "fact": "Wilhelm Conrad Röntgen entdeckte 1895 zufällig in Würzburg die nach ihm benannten Strahlen. Die erste Röntgenaufnahme zeigte die Hand seiner Frau mit dem Ehering.",
+     "qs": [
+      {
+       "q": "Was war auf der ersten Röntgenaufnahme zu sehen?",
+       "a": "Die Hand seiner Frau mit dem Ehering",
+       "w": [
+        "Ein Hundeschädel",
+        "Der Fuß des Forschers",
+        "Eine Münze"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie nannte Röntgen selbst seine Strahlen?",
+       "a": "X-Strahlen",
+       "w": [
+        "Röntgenstrahlen",
+        "Alpha-Strahlen",
+        "Wärmestrahlen"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 32
+    },
+    {
+     "id": "dna",
+     "e": "🧬",
+     "name": "DNA",
+     "fact": "Würde man die DNA aller Zellen eines Menschen ausrollen, reichte sie Hunderte Male zur Sonne und zurück. Mit Schimpansen teilen wir etwa 98 % der Gene.",
+     "qs": [
+      {
+       "q": "Wie viele Gene teilen Menschen und Schimpansen?",
+       "a": "Etwa 98 %",
+       "w": [
+        "Die Hälfte",
+        "Etwa 10 %",
+        "Genau 100 %"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche Form hat ein DNA-Molekül?",
+       "a": "Doppelhelix",
+       "w": [
+        "Quadrat",
+        "Ring",
+        "Stern"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 33
+    },
+    {
+     "id": "behring",
+     "e": "🐎",
+     "name": "Emil von Behring",
+     "fact": "Der Arzt Emil von Behring entwickelte um 1890 ein Heilserum gegen Diphtherie, eine Krankheit, an der damals viele Kinder starben. Man nannte ihn den „Retter der Kinder“.",
+     "qs": [
+      {
+       "q": "Wogegen entwickelte Emil von Behring ein Heilserum?",
+       "a": "Gegen Diphtherie",
+       "w": [
+        "Gegen Tuberkulose",
+        "Gegen Pocken",
+        "Gegen Malaria"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Aus dem Blut welcher Tiere gewann man Behrings Serum?",
+       "a": "Aus Pferdeblut",
+       "w": [
+        "Aus Hühnerblut",
+        "Aus Fischblut",
+        "Aus Froschblut"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welchen Preis erhielt Emil von Behring 1901 als allererster?",
+      "a": "Den ersten Nobelpreis für Medizin",
+      "w": [
+       "Den ersten Oscar",
+       "Die erste Fields-Medaille",
+       "Den ersten Pulitzer-Preis"
+      ],
+      "lv": 3,
+      "x": "Pferde bekamen kleine Mengen Gift der Diphtherie-Bakterien und bildeten Abwehrstoffe in ihrem Blut. Aus diesem Blut gewann man das Serum. Behring arbeitete dafür mit dem Japaner Kitasato Shibasaburō in Robert Kochs Institut in Berlin."
+     }
+    },
+    {
+     "id": "stethoscope",
+     "e": "🩺",
+     "name": "Stethoskop",
+     "fact": "Das Stethoskop erfand René Laennec 1816: Es war ihm peinlich, das Ohr an die Brust einer Patientin zu legen, also rollte er ein Blatt Papier zu einer Röhre.",
+     "qs": [
+      {
+       "q": "Woraus bestand das erste Stethoskop?",
+       "a": "Aus gerolltem Papier",
+       "w": [
+        "Aus Horn",
+        "Aus Metall",
+        "Aus Glas"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer erfand das Stethoskop?",
+       "a": "René Laennec",
+       "w": [
+        "Hippokrates",
+        "Avicenna",
+        "Andreas Vesalius"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 35
+    }
+   ]
+  },
+  {
+   "title": "Immunsystem",
+   "items": [
+    {
+     "id": "immunity",
+     "e": "🛡️",
+     "name": "Immunsystem",
+     "fact": "Das Immunsystem schützt den Körper vor Mikroben. Weiße Blutkörperchen spüren Eindringlinge auf, zerstören sie und „merken“ sie sich, um beim nächsten Mal schneller zu sein.",
+     "qs": [
+      {
+       "q": "Welche Blutzellen bekämpfen Mikroben?",
+       "a": "Die weißen Blutkörperchen",
+       "w": [
+        "Die roten Blutkörperchen",
+        "Die Blutplättchen",
+        "Die Nervenzellen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum bekommt man Windpocken meist nur einmal?",
+       "a": "Das Immunsystem erinnert sich an das Virus",
+       "w": [
+        "Das Virus stirbt für immer",
+        "Die Haut wird dicker",
+        "Alle werden bei der Geburt geimpft"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "Wie heißen die Eiweiße, die das Immunsystem gegen einen bestimmten Erreger bildet?",
+      "a": "Antikörper",
+      "w": [
+       "Hormone",
+       "Enzyme",
+       "Vitamine"
+      ],
+      "x": "Antikörper sind Y-förmige Eiweiße. Jeder passt zu seinem Erreger wie ein Schlüssel ins Schloss und markiert ihn zur Zerstörung. Eine Impfung bringt dem Körper bei, Antikörper schon vorher zu bilden.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "fever",
+     "e": "🌡️",
+     "name": "Körpertemperatur",
+     "fact": "Die normale Körpertemperatur liegt bei etwa 37 °C. Bei Krankheit erhöht der Körper sie absichtlich: Viele Mikroben mögen keine Hitze, und das Immunsystem arbeitet schneller.",
+     "qs": [
+      {
+       "q": "Welche Körpertemperatur gilt beim Menschen als normal?",
+       "a": "Etwa 37 °C",
+       "w": [
+        "Etwa 34 °C",
+        "Etwa 38,5 °C",
+        "Etwa 40 °C"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Warum erhöht der Körper bei Krankheit die Temperatur?",
+       "a": "Wärme bremst Mikroben und beschleunigt die Abwehr",
+       "w": [
+        "Um früher einzuschlafen",
+        "Es ist immer ein Fehler des Körpers",
+        "Um abzunehmen"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "Welcher Teil des Gehirns arbeitet als „Thermostat“ des Körpers?",
+      "a": "Der Hypothalamus",
+      "w": [
+       "Das Kleinhirn",
+       "Die Stirnrinde",
+       "Das verlängerte Mark"
+      ],
+      "x": "Der Hypothalamus misst die Bluttemperatur und gibt Befehle: zittern zum Aufwärmen oder schwitzen zum Abkühlen. Bei Krankheit stellen Stoffe des Immunsystems seinen Sollwert höher.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "antibiotics",
+     "e": "💊",
+     "name": "Antibiotika und Viren",
+     "fact": "Antibiotika töten Bakterien, helfen aber nicht gegen Viren. Darum behandelt man Erkältung und Grippe nicht mit Antibiotika.",
+     "qs": [
+      {
+       "q": "Helfen Antibiotika gegen Grippe?",
+       "a": "Nein: Grippe ist ein Virus, Antibiotika wirken gegen Bakterien",
+       "w": [
+        "Ja, immer",
+        "Nur bei Kindern",
+        "Nur mit zwei Tabletten auf einmal"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was ist kleiner: ein Virus oder ein Bakterium?",
+       "a": "Ein Virus",
+       "w": [
+        "Ein Bakterium",
+        "Beide gleich groß",
+        "Das hängt vom Wetter ab"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "Warum ist es gefährlich, eine Antibiotika-Behandlung mittendrin abzubrechen?",
+      "a": "Überlebende Bakterien können resistent werden",
+      "w": [
+       "Das Antibiotikum schadet dann der Leber",
+       "Die Krankheit wird zum Virus",
+       "Die Abwehr wird für immer schwächer"
+      ],
+      "x": "Die stärksten Bakterien überleben eine kurze Behandlung und vermehren sich. So entstehen multiresistente Keime, die gewöhnliche Antibiotika nicht mehr stoppen. Die Weltgesundheitsorganisation zählt das zu den größten Gefahren für die Gesundheit.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "allergy",
+     "e": "🤧",
+     "name": "Allergien",
+     "fact": "Eine Allergie ist ein Fehler des Immunsystems: Es greift Pollen, Tierhaare oder harmlose Lebensmittel an, als wären sie Feinde. Das führt zu Niesen, Juckreiz und Schnupfen.",
+     "qs": [
+      {
+       "q": "Was ist eine Allergie?",
+       "a": "Das Immunsystem greift etwas Harmloses an",
+       "w": [
+        "Eine ansteckende Viruskrankheit",
+        "Vitaminmangel im Frühling",
+        "Eine Lebensmittelvergiftung"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie nennt man die jahreszeitliche Pollenallergie umgangssprachlich?",
+       "a": "Heuschnupfen",
+       "w": [
+        "Gastritis",
+        "Mandelentzündung",
+        "Bronchitis"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "Welchen Stoff schütten Zellen bei einer Allergie aus, der Schwellungen und Juckreiz verursacht?",
+      "a": "Histamin",
+      "w": [
+       "Adrenalin",
+       "Insulin",
+       "Serotonin"
+      ],
+      "x": "Zellen des Immunsystems, die Mastzellen, schütten Histamin aus. Es weitet die Blutgefäße und verursacht Schwellung, Niesen und Juckreiz. Darum heißen viele Allergiemittel Antihistaminika.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "ehrlich",
+     "e": "💊",
+     "name": "Paul Ehrlich",
+     "fact": "Der Arzt Paul Ehrlich träumte von einer „Zauberkugel“: einem Mittel, das nur die Krankheitserreger trifft und nicht den Menschen. 1910 brachte er mit Salvarsan das erste moderne Chemotherapeutikum heraus.",
+     "qs": [
+      {
+       "q": "Wie nannte Paul Ehrlich seine Idee eines Mittels, das nur die Erreger trifft?",
+       "a": "„Zauberkugel“",
+       "w": [
+        "„Wunderpille“",
+        "„Goldener Pfeil“",
+        "„Heilstrahl“"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Mittel brachte Paul Ehrlich 1910 heraus?",
+       "a": "Salvarsan",
+       "w": [
+        "Aspirin",
+        "Penicillin",
+        "Insulin"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Auf welchem deutschen Geldschein war Paul Ehrlich abgebildet?",
+      "a": "Auf dem 200-D-Mark-Schein",
+      "w": [
+       "Auf dem 10-Euro-Schein",
+       "Auf dem 5-D-Mark-Schein",
+       "Auf dem 1000-D-Mark-Schein"
+      ],
+      "lv": 4,
+      "x": "Salvarsan wirkte gegen die Syphilis, damals eine gefürchtete Krankheit. Ehrlich und sein japanischer Mitarbeiter Hata Sahachirō hatten dafür Hunderte Verbindungen getestet; die erfolgreiche hatte die Nummer 606. Den Nobelpreis bekam Ehrlich schon 1908, für seine Forschung zur Immunität."
+     }
+    },
+    {
+     "id": "handwash",
+     "e": "🧼",
+     "name": "Händewaschen",
+     "fact": "Händewaschen mit Seife ist einer der besten Schutzwege gegen Infektionen. Man sollte mindestens 20 Sekunden waschen, so lange, wie man zweimal „Happy Birthday“ singt.",
+     "qs": [
+      {
+       "q": "Wie viele Sekunden sollte man die Hände mit Seife waschen?",
+       "a": "Mindestens 20",
+       "w": [
+        "2–3",
+        "5",
+        "120"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie hilft Seife gegen viele Viren?",
+       "a": "Sie zerstört ihre äußere Fetthülle",
+       "w": [
+        "Sie verscheucht sie mit dem Geruch",
+        "Sie friert sie ein",
+        "Sie färbt sie"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "Welcher Arzt des 19. Jahrhunderts zeigte, dass Händewaschen junge Mütter rettete, wurde aber von Kollegen verspottet?",
+      "a": "Ignaz Semmelweis",
+      "w": [
+       "Louis Pasteur",
+       "Edward Jenner",
+       "Robert Koch"
+      ],
+      "x": "1847 ließ Semmelweis die Ärzte einer Wiener Klinik die Hände mit Chlorwasser waschen, und die Todesfälle der Mütter sanken drastisch. Die Kollegen glaubten ihm nicht, Anerkennung kam erst nach seinem Tod.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Wachstum und Gene",
+   "items": [
+    {
+     "id": "cell",
+     "e": "🔬",
+     "name": "Zellen",
+     "fact": "Der menschliche Körper besteht aus Dutzenden Billionen Zellen. Jeden Tag sterben Milliarden alter Zellen und werden durch neue ersetzt.",
+     "qs": [
+      {
+       "q": "Woraus bestehen alle Lebewesen?",
+       "a": "Aus Zellen",
+       "w": [
+        "Aus Eisenatomen",
+        "Aus Wasser und Luft",
+        "Aus Kristallen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Zellen hat der Körper eines Erwachsenen ungefähr?",
+       "a": "Etwa 30 Billionen",
+       "w": [
+        "Etwa tausend",
+        "Eine Million",
+        "Eine Milliarde"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Welche Zellen des menschlichen Körpers sind die größten?",
+      "a": "Die Eizellen",
+      "w": [
+       "Die Nervenzellen",
+       "Die roten Blutkörperchen",
+       "Die Hautzellen"
+      ],
+      "x": "Eine Eizelle misst etwa 0,1 Millimeter, man kann sie ohne Mikroskop sehen. Die längsten Zellen aber sind Nervenzellen: Eine kann vom Rückenmark bis zu den Zehen reichen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "genes",
+     "e": "🧬",
+     "name": "Gene und Chromosomen",
+     "fact": "Gene sind die Bauanleitung des Körpers, geschrieben in der DNA. Sie sind in 46 Chromosomen verpackt: die Hälfte von der Mutter, die andere Hälfte vom Vater.",
+     "qs": [
+      {
+       "q": "Wie viele Chromosomen hat eine normale menschliche Zelle?",
+       "a": "46",
+       "w": [
+        "23",
+        "48",
+        "64"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Von wem bekommt ein Kind seine Gene?",
+       "a": "Halb von der Mutter, halb vom Vater",
+       "w": [
+        "Nur von der Mutter",
+        "Nur vom Vater",
+        "Direkt von den Großeltern"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Welche Chromosomen entscheiden, ob ein Baby ein Junge oder ein Mädchen wird?",
+      "a": "X und Y",
+      "w": [
+       "A und B",
+       "Das erste und das zweite",
+       "Alpha und Beta"
+      ],
+      "x": "Mädchen haben zwei X-Chromosomen, Jungen ein X und ein Y. Die Mutter gibt immer ein X weiter, der Vater ein X oder ein Y, also hängt das Geschlecht von der Zelle des Vaters ab.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "twins",
+     "e": "👯",
+     "name": "Zwillinge",
+     "fact": "Eineiige Zwillinge entstehen aus einer befruchteten Zelle, die sich in zwei teilt. Ihre Gene sind fast gleich, ihre Fingerabdrücke aber verschieden.",
+     "qs": [
+      {
+       "q": "Haben eineiige Zwillinge dieselben Fingerabdrücke?",
+       "a": "Nein, sie sind verschieden",
+       "w": [
+        "Ja, genau gleich",
+        "Nur an den Daumen",
+        "Man kann keine nehmen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie entstehen eineiige Zwillinge?",
+       "a": "Eine Zelle des Embryos teilt sich in zwei",
+       "w": [
+        "Aus zwei verschiedenen Zellen",
+        "Einer wird später geboren",
+        "Nur bei Drillingen"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Wie nennt man Zwillinge, die zusammengewachsen geboren werden?",
+      "a": "Siamesische Zwillinge",
+      "w": [
+       "Thailändische Zwillinge",
+       "Chinesische Zwillinge",
+       "Ägyptische Zwillinge"
+      ],
+      "x": "Der Name stammt von den Brüdern Chang und Eng Bunker, 1811 in Siam (heute Thailand) geboren. Sie zogen nach North Carolina, wurden 62 Jahre alt und hatten 21 Kinder.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "growth",
+     "e": "📏",
+     "name": "Körpergröße",
+     "fact": "Wir wachsen dank Wachstumsfugen an den Enden der Knochen. Mit etwa 20–25 Jahren schließen sie sich, und wir hören auf zu wachsen. Morgens sind wir größer als abends.",
+     "qs": [
+      {
+       "q": "Wann ist ein Mensch größer, morgens oder abends?",
+       "a": "Morgens",
+       "w": [
+        "Abends",
+        "Gleich",
+        "Nachts kleiner"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum messen wir abends 1–2 cm weniger?",
+       "a": "Die Bandscheiben werden tagsüber zusammengedrückt",
+       "w": [
+        "Die Knochen trocknen an der Luft",
+        "Die Muskeln werden dünner",
+        "Die Haut an den Fersen nutzt sich ab"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Welches Hormon steuert in der Kindheit das Körperwachstum?",
+      "a": "Das Wachstumshormon",
+      "w": [
+       "Insulin",
+       "Adrenalin",
+       "Melatonin"
+      ],
+      "x": "Das Wachstumshormon bildet die Hirnanhangdrüse, vor allem nachts im Tiefschlaf. Darum sagt man, Kinder wachsen im Schlaf.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "hair",
+     "e": "💇",
+     "name": "Haare und Nägel",
+     "fact": "Haare wachsen etwa 1 cm im Monat, Nägel etwa 3 mm. Fingernägel wachsen schneller als Zehennägel.",
+     "qs": [
+      {
+       "q": "Wo wachsen Nägel schneller?",
+       "a": "An den Händen",
+       "w": [
+        "An den Füßen",
+        "Gleich schnell",
+        "An den Füßen im Winter"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie viel wachsen Haare ungefähr in einem Monat?",
+       "a": "Etwa 1 cm",
+       "w": [
+        "1 mm",
+        "5 cm",
+        "10 cm"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Aus welchem Eiweiß bestehen Haare und Nägel?",
+      "a": "Keratin",
+      "w": [
+       "Kollagen",
+       "Hämoglobin",
+       "Kasein"
+      ],
+      "x": "Keratin ist ein zähes Eiweiß; aus ihm bestehen auch Hörner, Hufe, Federn und Schuppen. Haare und Nägel sind abgestorbene Zellen, darum tut Schneiden nicht weh.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lefthand",
+     "e": "✋",
+     "name": "Linkshänder",
+     "fact": "Etwa 10 % der Menschen sind Linkshänder. Linkshändigkeit ist zum Teil erblich. Früher wurden Linkshänder gezwungen, die rechte Hand zu benutzen, das macht man heute nicht mehr.",
+     "qs": [
+      {
+       "q": "Welcher Anteil der Menschen ist linkshändig?",
+       "a": "Etwa 10 %",
+       "w": [
+        "Etwa 1 %",
+        "Etwa 30 %",
+        "Die Hälfte"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Gehirnhälfte steuert die rechte Hand?",
+       "a": "Die linke",
+       "w": [
+        "Die rechte",
+        "Beide gleich",
+        "Das Kleinhirn"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Wann ist der Internationale Linkshändertag?",
+      "a": "Am 13. August",
+      "w": [
+       "Am 1. April",
+       "Am 29. Februar",
+       "Am 31. Dezember"
+      ],
+      "x": "Den Internationalen Linkshändertag gibt es seit 1976 am 13. August. An diesem Tag geht es um Scheren, Hefte und Werkzeuge für Linkshänder.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Kuriositäten des Körpers",
+   "items": [
+    {
+     "id": "goosebumps",
+     "e": "🥶",
+     "name": "Gänsehaut",
+     "fact": "Gänsehaut ist ein Überbleibsel unserer behaarten Vorfahren. Winzige Muskeln richten die Haare auf, um das Fell aufzuplustern, das wärmte oder das Tier größer wirken ließ.",
+     "qs": [
+      {
+       "q": "Was verursacht Gänsehaut?",
+       "a": "Winzige Muskeln richten die Haare auf",
+       "w": [
+        "Nerven, die unter der Haut laufen",
+        "Blut verlässt die Haut",
+        "Trockene Haut zieht sich zusammen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wozu diente Gänsehaut unseren behaarten Vorfahren?",
+       "a": "Das aufgeplusterte Fell wärmte und ließ sie größer wirken",
+       "w": [
+        "Um sich besser zu kratzen",
+        "Um Gefahr zu hören",
+        "Um Wasser abzuschütteln"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "Wie heißt Gänsehaut in der Fachsprache?",
+      "a": "Piloerektion",
+      "w": [
+       "Hypothermie",
+       "Tachykardie",
+       "Hyperämie"
+      ],
+      "x": "Pilus ist lateinisch für „Haar“. Jedes Haar wird von einem eigenen Muskel aufgerichtet. Gänsehaut bekommt man bei Kälte, Angst und sogar bei seiner Lieblingsmusik.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hiccup",
+     "e": "😮",
+     "name": "Schluckauf",
+     "fact": "Schluckauf ist ein plötzliches Zusammenziehen des Zwerchfells, des Muskels unter der Lunge. Die Stimmbänder schließen sich ruckartig, und es macht „hicks“.",
+     "qs": [
+      {
+       "q": "Welcher Muskel zieht sich beim Schluckauf zusammen?",
+       "a": "Das Zwerchfell",
+       "w": [
+        "Das Herz",
+        "Die Zunge",
+        "Die Bauchmuskeln"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Woher kommt das „Hicks“ beim Schluckauf?",
+       "a": "Die Stimmbänder schließen sich plötzlich",
+       "w": [
+        "Luft kommt aus dem Magen",
+        "Der Kiefer knackt",
+        "Die Wirbelsäule knackt"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "Wie lange dauerte der Schluckauf von Charles Osborne aus Iowa, der Guinness-Rekord?",
+      "a": "68 Jahre",
+      "w": [
+       "3 Monate",
+       "2 Jahre",
+       "10 Jahre"
+      ],
+      "x": "Charles Osborne bekam 1922 Schluckauf und hörte erst 1990 auf, ein Jahr vor seinem Tod. Nach einer Schätzung hickste er etwa 430 Millionen Mal, führte aber ein normales Leben.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "yawn",
+     "e": "🥱",
+     "name": "Gähnen",
+     "fact": "Gähnen ist ansteckend: Sehen wir jemanden gähnen, gähnen wir mit. Forscher glauben, dass Gähnen das Gehirn kühlt.",
+     "qs": [
+      {
+       "q": "Warum gähnen wir, wenn wir jemand anderen gähnen sehen?",
+       "a": "Gähnen ist ansteckend und mit Mitgefühl verbunden",
+       "w": [
+        "Es schützt das Gehirn vor Viren",
+        "Das ist reiner Zufall",
+        "Im Zimmer fehlt Sauerstoff"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was ist nach Meinung der Forscher die Hauptaufgabe des Gähnens?",
+       "a": "Das Gehirn zu kühlen",
+       "w": [
+        "Die Lunge mit Sauerstoff zu versorgen",
+        "Die Ohren zu dehnen",
+        "Den Magen zu wecken"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "Stecken sich Hunde am Gähnen von Menschen an?",
+      "a": "Ja, vor allem an dem ihres Besitzers",
+      "w": [
+       "Nein, nur an dem anderer Hunde",
+       "Nein, Hunde gähnen nicht",
+       "Nur Welpen"
+      ],
+      "x": "Experimente zeigten, dass Hunde gähnen, nachdem sie einen Menschen gähnen sahen, vor allem ihren Besitzer. Man hält das für ein Zeichen ihrer Bindung an Menschen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "sneeze",
+     "e": "🌬️",
+     "name": "Niesen",
+     "fact": "Beim Niesen schießt die Luft mit bis zu etwa 150 km/h heraus, und Tröpfchen fliegen mehrere Meter weit. Im Schlaf niesen wir fast nie.",
+     "qs": [
+      {
+       "q": "Kann man mit offenen Augen niesen?",
+       "a": "Ja, aber die Augen schließen sich fast immer von selbst",
+       "w": [
+        "Nein, die Augen würden herausfallen",
+        "Nur im Schlaf",
+        "Nur beim leisen Niesen"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Warum kann man im Schlaf kaum niesen?",
+       "a": "Die Nerven für den Niesreflex sind im Schlaf ruhiggestellt",
+       "w": [
+        "Nachts gibt es keinen Staub",
+        "Die Nase atmet im Schlaf nicht",
+        "Man wacht vorher auf"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Warum niesen manche Menschen, wenn sie ins Sonnenlicht treten?",
+      "a": "Es ist ein erblicher Licht-Niesreflex",
+      "w": [
+       "Eine UV-Allergie",
+       "Die Sonne trocknet die Nase aus",
+       "So wärmt sich der Körper auf"
+      ],
+      "x": "Jeder vierte bis fünfte Mensch hat den Licht-Niesreflex. Das Signal des grellen Lichts im Sehnerv springt auf einen benachbarten Nerv über, der das Niesen auslöst. Der Reflex ist erblich.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "appendix",
+     "e": "🧩",
+     "name": "Blinddarm",
+     "fact": "Der Wurmfortsatz, im Alltag „Blinddarm“ genannt, ist ein kleiner Anhang am Darm. Früher hielt man ihn für nutzlos, heute weiß man, dass er nützliche Darmbakterien speichert.",
+     "qs": [
+      {
+       "q": "Wozu dient der Wurmfortsatz nach heutigem Wissen?",
+       "a": "Er speichert nützliche Darmbakterien",
+       "w": [
+        "Er verdaut harte Pflanzen",
+        "Er bildet rote Blutkörperchen",
+        "Er speichert Fett für Hungerzeiten"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie heißt die Entzündung des Wurmfortsatzes umgangssprachlich?",
+       "a": "Blinddarmentzündung",
+       "w": [
+        "Magenschleimhautentzündung",
+        "Dickdarmentzündung",
+        "Bronchitis"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "Auf welcher Seite des Bauches liegt der Wurmfortsatz bei den meisten Menschen?",
+      "a": "Unten rechts",
+      "w": [
+       "Unten links",
+       "Oben in der Mitte",
+       "Oben links"
+      ],
+      "x": "Der Wurmfortsatz geht unten rechts im Bauch vom Dickdarm ab. Darum sitzt der Schmerz bei einer Blinddarmentzündung meist dort.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "blush",
+     "e": "😊",
+     "name": "Erröten",
+     "fact": "Wenn wir vor Scham rot werden, weitet Adrenalin die Blutgefäße im Gesicht. Forscher glauben, es ist ein Signal an andere: „Das ist mir peinlich.“",
+     "qs": [
+      {
+       "q": "Warum wird das Gesicht rot, wenn man sich schämt?",
+       "a": "Die Gefäße im Gesicht weiten sich und füllen sich mit Blut",
+       "w": [
+        "Die Haut wird von Gedanken warm",
+        "Eine Allergie tritt auf",
+        "Die Gesichtsmuskeln spannen sich an"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Stresshormon lässt uns erröten?",
+       "a": "Adrenalin",
+       "w": [
+        "Insulin",
+        "Melatonin",
+        "Wachstumshormon"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Welcher Forscher nannte das Erröten „den eigentümlichsten und menschlichsten aller Ausdrücke“?",
+      "a": "Charles Darwin",
+      "w": [
+       "Sigmund Freud",
+       "Iwan Pawlow",
+       "Aristoteles"
+      ],
+      "x": "Darwin widmete dem Erröten ein ganzes Kapitel in seinem Buch von 1872 „Der Ausdruck der Gemütsbewegungen bei dem Menschen und den Tieren“. Er stellte fest, dass Menschen aller Völker erröten, sogar von Geburt an Blinde.",
+      "lv": 4
+     }
+    }
+   ]
+  }
+ ]
+}
