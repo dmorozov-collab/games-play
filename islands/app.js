@@ -314,7 +314,7 @@
   let REAL_EN = null;
   function realPic(key, cls) {
     const u = REAL_EN && REAL_EN.items && REAL_EN.items[key];
-    if (u !== undefined && REAL_EN.sheet) { const c = REAL_EN.cols || 12; return '<span class="pic real ' + cls + '" style="background-image:url(' + REAL_EN.sheet + ');background-size:' + c * 100 + '% ' + c * 100 + '%;background-position:' + (u % c) / (c - 1) * 100 + '% ' + Math.floor(u / c) / (c - 1) * 100 + '%"></span>'; }
+    if (u != null && REAL_EN.sheet) { const c = REAL_EN.cols || 12; return '<span class="pic real ' + cls + '" style="background-image:url(' + REAL_EN.sheet + ');background-size:' + c * 100 + '% ' + c * 100 + '%;background-position:' + (u % c) / (c - 1) * 100 + '% ' + Math.floor(u / c) / (c - 1) * 100 + '%"></span>'; }
     const r = REAL[key];
     if (r) { const p = GALLERY.find((x) => x.id === r); if (!p || !ART.gal_a) return null; const k = p.idx % 36; return '<span class="pic real ' + cls + '" style="background-image:url(' + (p.idx < 36 ? ART.gal_a : ART.gal_b) + ');background-size:600% 600%;background-position:' + (k % 6) / 5 * 100 + '% ' + Math.floor(k / 6) / 5 * 100 + '%"></span>'; }
     const i = REAL_PHOTO[key];
