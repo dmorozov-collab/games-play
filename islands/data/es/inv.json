@@ -612,25 +612,25 @@
      "id": "fridge",
      "e": "🧊",
      "name": "Frigorífico",
-     "fact": "Albert Einstein, junto con Leo Szilard, patentó un frigorífico sin piezas móviles.",
+     "fact": "El frigorífico no fabrica frío: saca el calor de dentro hacia fuera, por eso la rejilla de atrás está caliente. El congelador suele estar a −18 °C.",
      "qs": [
       {
-       "q": "¿Qué físico patentó un frigorífico?",
-       "a": "Albert Einstein",
+       "q": "¿Adónde lleva el frigorífico el calor de su interior?",
+       "a": "Afuera, por la rejilla de atrás",
        "w": [
-        "Nikola Tesla",
-        "Niels Bohr",
-        "Max Planck"
+        "Lo convierte en electricidad",
+        "Lo disuelve en el hielo",
+        "Lo guarda en una batería"
        ],
-       "lv": 4
+       "lv": 3
       },
       {
-       "q": "¿Qué tenía de especial el frigorífico de Einstein?",
-       "a": "No tenía piezas móviles",
+       "q": "¿A qué temperatura suele estar un congelador doméstico?",
+       "a": "−18 °C",
        "w": [
-        "Funcionaba con luz solar",
-        "Era transparente",
-        "Enfriaba con hielo"
+        "0 °C",
+        "−5 °C",
+        "−40 °C"
        ],
        "lv": 3
       }
@@ -886,7 +886,7 @@
        "w": [
         "Richard Feynman",
         "Enrico Fermi",
-        "Albert Einstein"
+        "Max Planck"
        ],
        "lv": 3
       },

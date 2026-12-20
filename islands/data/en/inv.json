@@ -613,25 +613,25 @@
      "id": "fridge",
      "e": "🧊",
      "name": "Refrigerator",
-     "fact": "Albert Einstein, together with Leo Szilard, patented a refrigerator with no moving parts.",
+     "fact": "A refrigerator doesn't make cold: it pumps heat out of the box, which is why the coils at the back feel warm. A freezer is usually kept at 0 °F.",
      "qs": [
       {
-       "q": "Which physicist patented a refrigerator?",
-       "a": "Albert Einstein",
+       "q": "Where does a refrigerator put the heat from inside it?",
+       "a": "Out through the coils at the back",
        "w": [
-        "Nikola Tesla",
-        "Niels Bohr",
-        "Max Planck"
+        "It turns it into electricity",
+        "It melts it into the ice",
+        "It stores it in a battery"
        ],
-       "lv": 4
+       "lv": 3
       },
       {
-       "q": "What was special about Einstein's refrigerator?",
-       "a": "No moving parts",
+       "q": "What temperature is a home freezer usually kept at?",
+       "a": "0 °F",
        "w": [
-        "It ran on sunlight",
-        "It was see-through",
-        "It cooled with ice"
+        "32 °F",
+        "20 °F",
+        "−40 °F"
        ],
        "lv": 3
       }
@@ -887,7 +887,7 @@
        "w": [
         "Richard Feynman",
         "Enrico Fermi",
-        "Albert Einstein"
+        "Max Planck"
        ],
        "lv": 3
       },

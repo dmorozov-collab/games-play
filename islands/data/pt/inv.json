@@ -612,25 +612,25 @@
      "id": "fridge",
      "e": "🧊",
      "name": "Geladeira",
-     "fact": "Albert Einstein, junto com Leo Szilard, patenteou uma geladeira sem peças móveis.",
+     "fact": "A geladeira não fabrica frio: ela tira o calor de dentro e joga para fora, por isso a grade de trás fica quente. O freezer costuma ficar a −18 °C.",
      "qs": [
       {
-       "q": "Que físico patenteou uma geladeira?",
-       "a": "Albert Einstein",
+       "q": "Para onde a geladeira leva o calor de dentro dela?",
+       "a": "Para fora, pela grade de trás",
        "w": [
-        "Nikola Tesla",
-        "Niels Bohr",
-        "Max Planck"
+        "Transforma em eletricidade",
+        "Dissolve no gelo",
+        "Guarda numa bateria"
        ],
-       "lv": 4
+       "lv": 3
       },
       {
-       "q": "O que a geladeira de Einstein tinha de especial?",
-       "a": "Não tinha peças móveis",
+       "q": "A que temperatura costuma ficar um freezer doméstico?",
+       "a": "−18 °C",
        "w": [
-        "Funcionava com luz solar",
-        "Era transparente",
-        "Esfriava com gelo"
+        "0 °C",
+        "−5 °C",
+        "−40 °C"
        ],
        "lv": 3
       }
@@ -886,7 +886,7 @@
        "w": [
         "Richard Feynman",
         "Enrico Fermi",
-        "Albert Einstein"
+        "Max Planck"
        ],
        "lv": 3
       },

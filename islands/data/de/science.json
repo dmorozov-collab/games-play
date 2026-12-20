@@ -1835,42 +1835,42 @@
      }
     },
     {
-     "id": "einstein",
-     "e": "🧠",
-     "name": "Albert Einstein",
-     "fact": "Albert Einstein wurde 1879 in Ulm geboren und entwickelte die Relativitätstheorie. Seine Formel E = mc² zeigt, dass Masse und Energie zusammenhängen.",
+     "id": "gauss",
+     "e": "📐",
+     "name": "Carl Friedrich Gauß",
+     "fact": "Carl Friedrich Gauß wurde 1777 in Braunschweig geboren und gilt als einer der größten Mathematiker. Sein Bild war auf dem 10-DM-Schein.",
      "qs": [
       {
-       "q": "Welche berühmte Formel stammt von Albert Einstein?",
-       "a": "E = mc²",
+       "q": "Welcher Mathematiker war auf dem 10-DM-Schein abgebildet?",
+       "a": "Carl Friedrich Gauß",
        "w": [
-        "a² + b² = c²",
-        "F = m × a",
-        "U = R × I"
-       ],
-       "lv": 1
-      },
-      {
-       "q": "In welcher deutschen Stadt wurde Albert Einstein geboren?",
-       "a": "Ulm",
-       "w": [
-        "Berlin",
-        "München",
-        "Hamburg"
+        "Leonhard Euler",
+        "Gottfried Wilhelm Leibniz",
+        "Bernhard Riemann"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welcher Stadt wurde Carl Friedrich Gauß geboren?",
+       "a": "Braunschweig",
+       "w": [
+        "Göttingen",
+        "Hannover",
+        "Leipzig"
+       ],
+       "lv": 3
       }
      ],
      "qh": {
-      "q": "Wofür erhielt Einstein 1921 den Nobelpreis für Physik?",
-      "a": "Für die Erklärung des photoelektrischen Effekts",
+      "q": "Welche Summe soll der junge Gauß in der Schule blitzschnell ausgerechnet haben, als er alle Zahlen von 1 bis 100 addieren sollte?",
+      "a": "5050",
       "w": [
-       "Für die Relativitätstheorie",
-       "Für die Formel E = mc²",
-       "Für die Entdeckung der Schwarzen Löcher"
+       "5000",
+       "10 000",
+       "10 100"
       ],
       "lv": 4,
-      "x": "Die Relativitätstheorie war dem Nobelkomitee damals zu umstritten. Den Preis gab es darum für die Erklärung, wie Licht Elektronen aus Metall herausschlägt. Seine wichtigsten Arbeiten schrieb Einstein 1905 als Angestellter des Patentamts in Bern."
+      "x": "Er bildete Paare: 1 + 100, 2 + 99 und so weiter. Das sind 50 Paare zu je 101, also 5050. Ob es genau so war, weiß niemand, aber die Geschichte wird seit fast 200 Jahren erzählt."
      }
     },
     {

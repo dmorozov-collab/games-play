@@ -612,25 +612,25 @@
      "id": "fridge",
      "e": "🧊",
      "name": "Kühlschrank",
-     "fact": "Albert Einstein ließ zusammen mit Leo Szilard einen Kühlschrank ohne bewegliche Teile patentieren.",
+     "fact": "Ein Kühlschrank erzeugt keine Kälte, sondern pumpt Wärme aus dem Innenraum nach außen. Deshalb ist das Gitter hinten warm. Im Gefrierfach sind es meist −18 °C.",
      "qs": [
       {
-       "q": "Welcher Physiker ließ einen Kühlschrank patentieren?",
-       "a": "Albert Einstein",
+       "q": "Wohin bringt ein Kühlschrank die Wärme aus seinem Innenraum?",
+       "a": "Nach außen, über das Gitter hinten",
        "w": [
-        "Nikola Tesla",
-        "Niels Bohr",
-        "Max Planck"
+        "Er macht daraus Strom",
+        "Er löst sie im Eis auf",
+        "Er speichert sie in einem Akku"
        ],
-       "lv": 4
+       "lv": 3
       },
       {
-       "q": "Was war das Besondere an Einsteins Kühlschrank?",
-       "a": "Er hatte keine beweglichen Teile",
+       "q": "Welche Temperatur hat ein Gefrierfach im Haushalt meistens?",
+       "a": "−18 °C",
        "w": [
-        "Er lief mit Sonnenlicht",
-        "Er war durchsichtig",
-        "Er kühlte mit Eis"
+        "0 °C",
+        "−5 °C",
+        "−40 °C"
        ],
        "lv": 3
       }
@@ -886,7 +886,7 @@
        "w": [
         "Richard Feynman",
         "Enrico Fermi",
-        "Albert Einstein"
+        "Max Planck"
        ],
        "lv": 3
       },
