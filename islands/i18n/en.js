@@ -1,5 +1,7 @@
 /* English UI strings for the American set (generated from tools/i18n; key = Russian text in the code) */
 window.I18N_EN = {
+"Политика конфиденциальности": "Privacy Policy",
+"Поддержка": "Support",
 "Кино": "Movies",
 "Музыка": "Music",
 "Кухня мира": "World Kitchen",

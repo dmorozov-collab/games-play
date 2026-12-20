@@ -43,9 +43,27 @@ final class Monetization: NSObject, WKScriptMessageHandler, MARewardedAdDelegate
         }
     }
 
+    // ATT prompt. iOS shows it only while the app is active, so ask after launch
+    // and again whenever the app becomes active, until the user has answered.
+    private var trackingObserver: NSObjectProtocol?
     func requestTracking() {
-        guard #available(iOS 14, *), ATTrackingManager.trackingAuthorizationStatus == .notDetermined else { return }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) { ATTrackingManager.requestTrackingAuthorization { _ in } }
+        guard #available(iOS 14, *) else { return }
+        let ask = {
+            guard UIApplication.shared.applicationState == .active,
+                  ATTrackingManager.trackingAuthorizationStatus == .notDetermined else { return }
+            ATTrackingManager.requestTrackingAuthorization { _ in }
+        }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.5, execute: ask)
+        guard trackingObserver == nil else { return }
+        trackingObserver = NotificationCenter.default.addObserver(forName: UIApplication.didBecomeActiveNotification, object: nil, queue: .main) { _ in
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.0, execute: ask)
+        }
+    }
+
+    // Opens an https page (privacy policy, support) in Safari instead of inside the game view.
+    private func openExternal(_ s: String?) {
+        guard let s = s, let u = URL(string: s), u.scheme == "https" else { return }
+        DispatchQueue.main.async { UIApplication.shared.open(u) }
     }
 
     // MARK: JS bridge
@@ -57,6 +75,7 @@ final class Monetization: NSObject, WKScriptMessageHandler, MARewardedAdDelegate
         case "inter": showInter(id)
         case "buyNoAds": Task { await buyNoAds(id) }
         case "restore": Task { await restore(id) }
+        case "open": openExternal(body["url"] as? String)
         default: break
         }
     }

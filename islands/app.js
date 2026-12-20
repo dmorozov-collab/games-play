@@ -2392,9 +2392,20 @@
     };
     // switch the content set: Russian (Pushkin, New Year till Jan 14) or American (Mark Twain, Thanksgiving, Christmas). Progress of each set is kept apart
     scr.querySelector('[data-lang]').onclick = () => { const to = EN ? 'ru' : 'en'; const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">' + (EN ? 'Перейти на русский?' : 'Switch to English (US)?') + '</div><div class="sub">' + (EN ? 'Игра откроется на русском, с русскими островами: Пушкин, Новый год и другие. Прогресс английской версии сохранится.' : 'The game opens in English with American islands: Mark Twain, US history, Christmas and more. Your Russian progress stays saved.') + '</div><button class="btn primary">' + (EN ? 'Перейти' : 'Switch') + '</button><button class="btn">' + (EN ? 'Cancel' : 'Отмена') + '</button></div></div>'); const [ok, no] = m.querySelectorAll('.btn'); ok.onclick = () => window.setLang(to); no.onclick = () => m.remove(); app.appendChild(m); };
+    // privacy policy + support (App Store requires the policy to be reachable inside the app)
+    const legal = document.createElement('div'); legal.className = 'sub credits';
+    legal.innerHTML = '<a href="#" data-site="privacy">' + _t('Политика конфиденциальности') + '</a> · <a href="#" data-site="support">' + _t('Поддержка') + '</a>' + (window.ISLANDS_APP_VERSION ? ' · ' + esc(window.ISLANDS_APP_VERSION) : '');
+    legal.querySelectorAll('a').forEach((a) => (a.onclick = (e) => { e.preventDefault(); openSite(a.dataset.site); }));
+    scr.querySelector('.profile').appendChild(legal);
     scr.querySelector('[data-reset]').onclick = () => { const m = $(_t('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Сбросить прогресс?</div><div class="sub">Уровень, звёзды и карточки удалятся.</div><button class="btn c1">Сбросить</button><button class="btn">Отмена</button></div></div>')); const [ok, no] = m.querySelectorAll('.btn'); ok.onclick = () => { state = fresh(); save(); m.remove(); mapScroll = null; renderMap(); }; no.onclick = () => m.remove(); app.appendChild(m); };
     show(scr);
     app.appendChild(navbar('profile'));
+  }
+
+  function openSite(page) {
+    const url = 'https://dmorozov-collab.github.io/knowledge-islands/' + (EN ? 'en' : 'ru') + '/' + page + '/';
+    const h = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.islands;
+    if (window.ISLANDS_NATIVE && h) h.postMessage({ cmd: 'open', id: '', url: url }); else window.open(url, '_blank', 'noopener');
   }
 
   // ---------- ads: AppLovin MAX via the iOS shell (window.ISLANDS_ADS), stubs on the web ----------
