@@ -1,0 +1,684 @@
+{
+"paintings": [
+{
+"id": "mona",
+"t": "Mona Lisa",
+"a": "Leonardo da Vinci",
+"y": 1503,
+"s": "High Renaissance",
+"tier": 1,
+"f": "Leonardo worked on the Mona Lisa for years and carried it with him. In 1911 it was stolen from the Louvre and was missing for two years.",
+"lv": 1
+},
+{
+"id": "starry",
+"t": "The Starry Night",
+"a": "Vincent van Gogh",
+"y": 1889,
+"s": "Post-Impressionism",
+"tier": 1,
+"f": "Van Gogh painted The Starry Night from memory, based on the view from his window at the asylum in Saint-Rémy. He himself thought it was a failure.",
+"lv": 1
+},
+{
+"id": "sunflowers",
+"t": "Sunflowers",
+"a": "Vincent van Gogh",
+"y": 1888,
+"s": "Post-Impressionism",
+"tier": 1,
+"f": "Van Gogh painted his Sunflowers series to decorate a room for his friend Paul Gauguin in Arles.",
+"lv": 1
+},
+{
+"id": "impression",
+"t": "Impression, Sunrise",
+"a": "Claude Monet",
+"y": 1872,
+"s": "Impressionism",
+"tier": 1,
+"f": "A critic mocked the title of this painting and called the artists \"Impressionists.\" That's how a whole movement got its name.",
+"lv": 1
+},
+{
+"id": "pearl",
+"t": "Girl with a Pearl Earring",
+"a": "Johannes Vermeer",
+"y": 1665,
+"s": "Dutch Golden Age",
+"tier": 1,
+"f": "It isn't a portrait of a real girl but a \"tronie,\" a study of a face in an exotic costume. No one knows who posed for it.",
+"lv": 1
+},
+{
+"id": "scream",
+"t": "The Scream",
+"a": "Edvard Munch",
+"y": 1893,
+"s": "Expressionism",
+"tier": 1,
+"f": "Munch made several versions of The Scream in paint, pastel and print. One pastel sold for about $120 million.",
+"lv": 1
+},
+{
+"id": "kiss",
+"t": "The Kiss",
+"a": "Gustav Klimt",
+"y": 1908,
+"s": "Art Nouveau",
+"tier": 1,
+"f": "Klimt used real gold leaf in The Kiss. It is the high point of his \"Golden Period.\"",
+"lv": 1
+},
+{
+"id": "nightwatch",
+"t": "The Night Watch",
+"a": "Rembrandt",
+"y": 1642,
+"s": "Baroque",
+"tier": 1,
+"f": "It's actually a daytime scene: people called it The Night Watch because the old varnish had grown very dark.",
+"lv": 1
+},
+{
+"id": "ninthwave",
+"t": "The Ninth Wave",
+"a": "Ivan Aivazovsky",
+"y": 1850,
+"s": "Romanticism",
+"tier": 1,
+"f": "Sailors believed the ninth wave in a storm is the most dangerous. Aivazovsky painted the sea from memory.",
+"lv": 1
+},
+{
+"id": "pinemorning",
+"t": "Morning in a Pine Forest",
+"a": "Ivan Shishkin",
+"y": 1889,
+"s": "Realism",
+"tier": 1,
+"f": "The bears in Shishkin's painting were painted by Konstantin Savitsky, but his signature was later removed.",
+"lv": 1
+},
+{
+"id": "blacksquare",
+"t": "Black Square",
+"a": "Kazimir Malevich",
+"y": 1915,
+"s": "Suprematism",
+"tier": 1,
+"f": "Malevich showed Black Square in 1915 and hung it high in a corner, where Russian homes traditionally kept icons.",
+"lv": 1
+},
+{
+"id": "greatwave",
+"t": "The Great Wave off Kanagawa",
+"a": "Katsushika Hokusai",
+"y": 1831,
+"s": "Ukiyo-e",
+"tier": 1,
+"f": "It isn't an oil painting but a color woodblock print. Thousands of copies were printed.",
+"lv": 1
+},
+{
+"id": "lastsupper",
+"t": "The Last Supper",
+"a": "Leonardo da Vinci",
+"y": 1498,
+"s": "High Renaissance",
+"tier": 1,
+"f": "Leonardo painted The Last Supper directly on a wall of a dining hall in Milan, and the paint began flaking in his lifetime.",
+"lv": 1
+},
+{
+"id": "pompeii",
+"t": "The Last Day of Pompeii",
+"a": "Karl Bryullov",
+"y": 1833,
+"s": "Academic art",
+"tier": 1,
+"f": "Bryullov worked on the canvas for six years. Among the people of Pompeii he painted himself, an artist carrying a box of paints.",
+"lv": 1
+},
+{
+"id": "bogatyrs",
+"t": "Bogatyrs",
+"a": "Viktor Vasnetsov",
+"y": 1898,
+"s": "Russian Revival",
+"tier": 1,
+"f": "Vasnetsov worked on Bogatyrs for almost 20 years. It shows three heroes of Russian legends on horseback.",
+"lv": 1
+},
+{
+"id": "burlaki",
+"t": "Barge Haulers on the Volga",
+"a": "Ilya Repin",
+"y": 1873,
+"s": "Realism",
+"tier": 1,
+"f": "Repin painted the barge haulers from life on the Volga River. A grand duke bought the painting before it was even finished.",
+"lv": 1
+},
+{
+"id": "cafeterrace",
+"t": "Café Terrace at Night",
+"a": "Vincent van Gogh",
+"y": 1888,
+"s": "Post-Impressionism",
+"tier": 1,
+"f": "This is Van Gogh's first painting with a starry sky. He painted the night sky without a drop of black paint.",
+"lv": 1
+},
+{
+"id": "waterlilies",
+"t": "Water Lilies",
+"a": "Claude Monet",
+"y": 1906,
+"s": "Impressionism",
+"tier": 1,
+"f": "Monet built a water lily pond in his garden at Giverny and painted it for the last 30 years of his life.",
+"lv": 1
+},
+{
+"id": "peaches",
+"t": "Girl with Peaches",
+"a": "Valentin Serov",
+"y": 1887,
+"s": "Impressionism",
+"tier": 1,
+"f": "The painting shows Vera Mamontova, the daughter of the art patron Savva Mamontov. Serov was only 22.",
+"lv": 1
+},
+{
+"id": "galette",
+"t": "Bal du moulin de la Galette",
+"a": "Pierre-Auguste Renoir",
+"y": 1876,
+"s": "Impressionism",
+"tier": 2,
+"f": "Renoir painted the dances in Montmartre on the spot, and his friends posed for him. It is one of the most expensive paintings in the world.",
+"lv": 2
+},
+{
+"id": "jatte",
+"t": "A Sunday on La Grande Jatte",
+"a": "Georges Seurat",
+"y": 1886,
+"s": "Pointillism",
+"tier": 2,
+"f": "Seurat spent two years painting it with tiny dots of pure color. The technique is called pointillism. The painting hangs in the Art Institute of Chicago.",
+"lv": 2
+},
+{
+"id": "cardplayers",
+"t": "The Card Players",
+"a": "Paul Cézanne",
+"y": 1894,
+"s": "Post-Impressionism",
+"tier": 2,
+"f": "Cézanne painted five versions of The Card Players. One sold for about $250 million.",
+"lv": 2
+},
+{
+"id": "hunterssnow",
+"t": "The Hunters in the Snow",
+"a": "Pieter Bruegel the Elder",
+"y": 1565,
+"s": "Northern Renaissance",
+"tier": 2,
+"f": "The painting is part of a series about the seasons. Bruegel invented the landscape: there are no such mountains in the Netherlands.",
+"lv": 2
+},
+{
+"id": "babel",
+"t": "The Tower of Babel",
+"a": "Pieter Bruegel the Elder",
+"y": 1563,
+"s": "Northern Renaissance",
+"tier": 2,
+"f": "Bruegel made the Tower of Babel look like the Roman Colosseum. It is being built and falling apart at the same time.",
+"lv": 2
+},
+{
+"id": "meninas",
+"t": "Las Meninas",
+"a": "Diego Velázquez",
+"y": 1656,
+"s": "Baroque",
+"tier": 2,
+"f": "Velázquez painted himself in the picture holding a brush. The king and queen appear in the mirror in the background.",
+"lv": 2
+},
+{
+"id": "wanderer",
+"t": "Wanderer above the Sea of Fog",
+"a": "Caspar David Friedrich",
+"y": 1818,
+"s": "Romanticism",
+"tier": 2,
+"f": "It is a symbol of Romanticism: a man stands with his back to us, and we see the world through his eyes.",
+"lv": 2
+},
+{
+"id": "haywain",
+"t": "The Hay Wain",
+"a": "John Constable",
+"y": 1821,
+"s": "Romanticism",
+"tier": 2,
+"f": "At first the painting wasn't appreciated in England, but in Paris it won a gold medal and inspired French artists.",
+"lv": 2
+},
+{
+"id": "temeraire",
+"t": "The Fighting Temeraire",
+"a": "J. M. W. Turner",
+"y": 1839,
+"s": "Romanticism",
+"tier": 2,
+"f": "The warship Temeraire fought at Trafalgar. Turner showed her last trip to be broken up, pulled by a little tugboat.",
+"lv": 2
+},
+{
+"id": "rooks",
+"t": "The Rooks Have Come Back",
+"a": "Alexei Savrasov",
+"y": 1871,
+"s": "Realism",
+"tier": 2,
+"f": "Savrasov painted his sketches in the village of Molvitino. This painting began the Russian \"mood landscape.\"",
+"lv": 2
+},
+{
+"id": "alyonushka",
+"t": "Alyonushka",
+"a": "Viktor Vasnetsov",
+"y": 1881,
+"s": "Russian Revival",
+"tier": 2,
+"f": "Vasnetsov was inspired by a fairy tale about a sister and brother, but he painted an ordinary village girl from life.",
+"lv": 2
+},
+{
+"id": "ivanwolf",
+"t": "Ivan Tsarevich Riding the Gray Wolf",
+"a": "Viktor Vasnetsov",
+"y": 1889,
+"s": "Russian Revival",
+"tier": 2,
+"f": "The story comes from a Russian fairy tale. The blooming apple tree in the painting is a symbol of hope.",
+"lv": 2
+},
+{
+"id": "morozova",
+"t": "Boyarynya Morozova",
+"a": "Vasily Surikov",
+"y": 1887,
+"s": "Realism",
+"tier": 2,
+"f": "Surikov searched a long time for the noblewoman's face and found it in his aunt, who visited from the Urals.",
+"lv": 2
+},
+{
+"id": "snowtown",
+"t": "Taking the Snow Fortress",
+"a": "Vasily Surikov",
+"y": 1891,
+"s": "Realism",
+"tier": 2,
+"f": "The painting shows an old Siberian winter game: a rider must break through a fortress made of snow.",
+"lv": 2
+},
+{
+"id": "eternal",
+"t": "Above Eternal Peace",
+"a": "Isaac Levitan",
+"y": 1894,
+"s": "Realism",
+"tier": 2,
+"f": "Levitan called this painting the most personal of all: \"I am all in it.\"",
+"lv": 2
+},
+{
+"id": "composition8",
+"t": "Composition VIII",
+"a": "Wassily Kandinsky",
+"y": 1923,
+"s": "Abstract art",
+"tier": 2,
+"f": "Kandinsky believed painting could sound like music. He said he heard colors and saw sounds.",
+"lv": 2
+},
+{
+"id": "adele",
+"t": "Portrait of Adele Bloch-Bauer I",
+"a": "Gustav Klimt",
+"y": 1907,
+"s": "Art Nouveau",
+"tier": 2,
+"f": "The Nazis seized the painting, and a court returned it to the family in 2006. It now hangs in the Neue Galerie in New York. The film Woman in Gold tells this story.",
+"lv": 2
+},
+{
+"id": "fifer",
+"t": "The Fifer",
+"a": "Édouard Manet",
+"y": 1866,
+"s": "Realism",
+"tier": 2,
+"f": "The Paris Salon rejected The Fifer: viewers didn't like its flat background without depth. Now it's a classic.",
+"lv": 2
+},
+{
+"id": "folies",
+"t": "A Bar at the Folies-Bergère",
+"a": "Édouard Manet",
+"y": 1882,
+"s": "Impressionism",
+"tier": 2,
+"f": "It was Manet's last major painting. The reflection in the mirror behind the barmaid is shown \"wrong\" on purpose.",
+"lv": 2
+},
+{
+"id": "napoleon",
+"t": "Napoleon Crossing the Alps",
+"a": "Jacques-Louis David",
+"y": 1801,
+"s": "Neoclassicism",
+"tier": 2,
+"f": "In reality Napoleon crossed the Alps on a mule, not on a rearing horse. David painted five versions.",
+"lv": 2
+},
+{
+"id": "thirdmay",
+"t": "The Third of May 1808",
+"a": "Francisco Goya",
+"y": 1814,
+"s": "Romanticism",
+"tier": 2,
+"f": "Goya showed French soldiers shooting Spanish rebels. It is one of the first anti-war paintings.",
+"lv": 2
+},
+{
+"id": "zaporozhian",
+"t": "Reply of the Zaporozhian Cossacks",
+"a": "Ilya Repin",
+"y": 1891,
+"s": "Realism",
+"tier": 2,
+"f": "Repin worked on the painting for more than 10 years. He painted the Cossacks from his friends, professors and even a general.",
+"lv": 2
+},
+{
+"id": "dnieper",
+"t": "Moonlit Night on the Dnieper",
+"a": "Arkhip Kuindzhi",
+"y": 1880,
+"s": "Realism",
+"tier": 2,
+"f": "Kuindzhi showed this single painting in a dark room lit by a lamp. Viewers looked behind the canvas for a hidden light.",
+"lv": 2
+},
+{
+"id": "arnolfini",
+"t": "The Arnolfini Portrait",
+"a": "Jan van Eyck",
+"y": 1434,
+"s": "Northern Renaissance",
+"tier": 3,
+"f": "Above the mirror the artist wrote, \"Jan van Eyck was here.\" Two more figures are seen in the mirror.",
+"lv": 3
+},
+{
+"id": "rocks",
+"t": "Virgin of the Rocks",
+"a": "Leonardo da Vinci",
+"y": 1486,
+"s": "High Renaissance",
+"tier": 3,
+"f": "There are two versions of Virgin of the Rocks: one in the Louvre and one in the National Gallery in London.",
+"lv": 3
+},
+{
+"id": "athens",
+"t": "The School of Athens",
+"a": "Raphael",
+"y": 1511,
+"s": "High Renaissance",
+"tier": 3,
+"f": "Raphael gathered the great thinkers of ancient Greece in one fresco. Plato is said to have Leonardo's face.",
+"lv": 3
+},
+{
+"id": "sistine",
+"t": "Sistine Madonna",
+"a": "Raphael",
+"y": 1513,
+"s": "High Renaissance",
+"tier": 3,
+"f": "The two thoughtful little angels at the bottom became so popular that they're printed on cards by themselves.",
+"lv": 3
+},
+{
+"id": "matthew",
+"t": "The Calling of Saint Matthew",
+"a": "Caravaggio",
+"y": 1600,
+"s": "Baroque",
+"tier": 3,
+"f": "Caravaggio made a beam of light the main character: it falls on Matthew, following the gesture of Christ.",
+"lv": 3
+},
+{
+"id": "fruitbasket",
+"t": "Basket of Fruit",
+"a": "Caravaggio",
+"y": 1599,
+"s": "Baroque",
+"tier": 3,
+"f": "It is one of the first still lifes in Italian painting. The fruit has spots and wormholes, all on purpose.",
+"lv": 3
+},
+{
+"id": "prodigal",
+"t": "The Return of the Prodigal Son",
+"a": "Rembrandt",
+"y": 1668,
+"s": "Baroque",
+"tier": 3,
+"f": "It is one of Rembrandt's last paintings. It is kept in the Hermitage in St. Petersburg.",
+"lv": 3
+},
+{
+"id": "milkmaid",
+"t": "The Milkmaid",
+"a": "Johannes Vermeer",
+"y": 1658,
+"s": "Dutch Golden Age",
+"tier": 3,
+"f": "Vermeer worked very slowly and made only about 35 paintings in his life. The milk pours from the jug in a thin stream.",
+"lv": 3
+},
+{
+"id": "horatii",
+"t": "Oath of the Horatii",
+"a": "Jacques-Louis David",
+"y": 1784,
+"s": "Neoclassicism",
+"tier": 3,
+"f": "The painting became a manifesto of Neoclassicism: strict lines, an ancient Roman story and a sense of duty.",
+"lv": 3
+},
+{
+"id": "rainsteam",
+"t": "Rain, Steam and Speed",
+"a": "J. M. W. Turner",
+"y": 1844,
+"s": "Romanticism",
+"tier": 3,
+"f": "Turner was one of the first to paint a train. Look closely and you'll see a hare running ahead of the engine.",
+"lv": 3
+},
+{
+"id": "isledead",
+"t": "Isle of the Dead",
+"a": "Arnold Böcklin",
+"y": 1880,
+"s": "Symbolism",
+"tier": 3,
+"f": "Böcklin painted five versions. The painting inspired Rachmaninoff's symphonic poem of the same name.",
+"lv": 3
+},
+{
+"id": "bluedancers",
+"t": "Blue Dancers",
+"a": "Edgar Degas",
+"y": 1897,
+"s": "Impressionism",
+"tier": 3,
+"f": "Late in life Degas's eyesight failed, and he worked more and more in pastel: bright colored chalks.",
+"lv": 3
+},
+{
+"id": "rouen",
+"t": "Rouen Cathedral",
+"a": "Claude Monet",
+"y": 1894,
+"s": "Impressionism",
+"tier": 3,
+"f": "Monet painted Rouen Cathedral more than 30 times at different times of day to capture how the light changed.",
+"lv": 3
+},
+{
+"id": "montmartre",
+"t": "Boulevard Montmartre at Night",
+"a": "Camille Pissarro",
+"y": 1897,
+"s": "Impressionism",
+"tier": 3,
+"f": "It is Pissarro's only night scene. He painted the boulevard from his hotel room window.",
+"lv": 3
+},
+{
+"id": "goulue",
+"t": "Moulin Rouge: La Goulue",
+"a": "Henri de Toulouse-Lautrec",
+"y": 1891,
+"s": "Post-Impressionism",
+"tier": 3,
+"f": "It's a poster for the Moulin Rouge cabaret. Toulouse-Lautrec turned advertising posters into real art.",
+"lv": 3
+},
+{
+"id": "gypsy",
+"t": "The Sleeping Gypsy",
+"a": "Henri Rousseau",
+"y": 1897,
+"s": "Naïve art",
+"tier": 3,
+"f": "Rousseau was a customs officer who taught himself to paint. People laughed at him, but today he is a master of naïve art. The painting hangs in MoMA in New York.",
+"lv": 3
+},
+{
+"id": "demon",
+"t": "The Demon Seated",
+"a": "Mikhail Vrubel",
+"y": 1890,
+"s": "Symbolism",
+"tier": 3,
+"f": "Vrubel painted the Demon for many years, inspired by a poem by Lermontov. This is the first painting of his \"Demon\" series.",
+"lv": 3
+},
+{
+"id": "major",
+"t": "The Major's Marriage Proposal",
+"a": "Pavel Fedotov",
+"y": 1848,
+"s": "Realism",
+"tier": 3,
+"f": "Fedotov was an army officer who quit to paint. In the painting the major, the groom, twirls his mustache behind the door.",
+"lv": 3
+},
+{
+"id": "huntersrest",
+"t": "Hunters at Rest",
+"a": "Vasily Perov",
+"y": 1871,
+"s": "Realism",
+"tier": 3,
+"f": "The hunter in the middle tells tall tales, and his listeners believe him in different ways. All three were painted from Perov's friends.",
+"lv": 3
+},
+{
+"id": "unknown",
+"t": "Portrait of an Unknown Woman",
+"a": "Ivan Kramskoi",
+"y": 1883,
+"s": "Realism",
+"tier": 3,
+"f": "Kramskoi never said who the woman in the painting was.",
+"lv": 3
+},
+{
+"id": "merchantwife",
+"t": "Merchant's Wife at Tea",
+"a": "Boris Kustodiev",
+"y": 1918,
+"s": "Art Nouveau",
+"tier": 3,
+"f": "Kustodiev painted this bright picture in the hungry year of 1918, while confined to a wheelchair.",
+"lv": 3
+},
+{
+"id": "shower",
+"t": "Sudden Shower over Ōhashi Bridge",
+"a": "Utagawa Hiroshige",
+"y": 1857,
+"s": "Ukiyo-e",
+"tier": 3,
+"f": "Van Gogh admired this print so much that he copied it in oil.",
+"lv": 3
+},
+{
+"id": "gleaners",
+"t": "The Gleaners",
+"a": "Jean-François Millet",
+"y": 1857,
+"s": "Realism",
+"tier": 3,
+"f": "Millet showed poor peasant women gathering leftover grain after the harvest. Wealthy viewers were outraged.",
+"lv": 3
+},
+{
+"id": "courbet",
+"t": "Bonjour, Monsieur Courbet",
+"a": "Gustave Courbet",
+"y": 1854,
+"s": "Realism",
+"tier": 3,
+"f": "Courbet painted himself with a backpack and walking stick, while his patron greets him with a respectful bow.",
+"lv": 3
+},
+{
+"id": "hare",
+"t": "Young Hare",
+"a": "Albrecht Dürer",
+"y": 1502,
+"s": "Northern Renaissance",
+"tier": 3,
+"f": "Dürer painted the hare in watercolor so precisely that you can see every hair. The studio window is reflected in its eye.",
+"lv": 3
+},
+{
+"id": "vision",
+"t": "Vision after the Sermon",
+"a": "Paul Gauguin",
+"y": 1888,
+"s": "Post-Impressionism",
+"tier": 3,
+"f": "Gauguin painted the ground red to show that it is a vision, not reality.",
+"lv": 3
+}
+]
+}

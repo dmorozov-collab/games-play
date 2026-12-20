@@ -20,7 +20,31 @@ def stems(name):
     # short names (Тот, Ра) must stand as a whole word; longer ones may change their ending
     return [w.lower()[:min(6, max(4, len(w) - 2))] for w in words if len(w) >= 4] + [' ' + w.lower() + ' ' for w in words if len(w) < 4 and w[0].isupper()]
 
+# English set (data/en): the same rule with English pointing words and kinds of work
+POINT_EN = re.compile(r"(?<![A-Za-z'])(this|that|these|those|he|she|it|they|him|her|his|its|their|them|here|there)(?![A-Za-z'])", re.I)
+GENERIC_EN = re.compile(r"(?<![A-Za-z])(the (film|movie|painting|picture|song|book|novel|play|poem|statue|monument|battle|story|cartoon|opera|ballet))(?![A-Za-z])", re.I)
+OK_EN = re.compile(r"\b(what is it|is it|it is|it's|that is|there is|there are|there was|there were|that's)\b", re.I)
+
+# checked by hand: the pointing word refers to something named in the same question
+GENERAL_EN = set('''en/animals:bat:1 en/animals:mole:h en/body:hemispheres:1 en/body:stomach:0 en/body:sneeze:h en/cinema:princessbride:0 en/dino:extinct:h en/dino:megatherium:h en/inv:x1:h en/inv:icecream:h en/lit:uncletom:h en/lit:miserables:0 en/lit:miserables:h en/lit:dante:1 en/music:yankee:h en/music:mussorgsky:0 en/myth:zeus:h en/myth:hades:0 en/myth:hades:h en/myth:theseus:h en/ocean:bioluminescence:0 en/science:pasteur:1 en/science:states:0 en/science:celsius:h en/science:helium:0 en/space:uranus:0 en/space:meteor:1 en/space:redgiant:0 en/sport:bolt:0 en/sport:pele:0'''.split())
+
 bad = []
+for f in sorted(glob.glob(os.path.join(ROOT, 'data', 'en', '*.json'))):
+    d = json.load(open(f, encoding='utf-8'))
+    if not isinstance(d, dict) or 'lessons' not in d:
+        continue
+    deck = 'en/' + os.path.basename(f)[:-5]
+    for L in d['lessons']:
+        for it in L.get('items', []):
+            qs = [(str(i), q) for i, q in enumerate(it['qs'])] + ([('h', it['qh'])] if it.get('qh') else [])
+            for k, q in qs:
+                text = OK_EN.sub(' ', q['q'])
+                if not POINT_EN.search(text) and not GENERIC_EN.search(q['q']):
+                    continue
+                low = ' ' + re.sub(r'[^\w\s]', ' ', q['q'].lower()) + ' '
+                if any(s in low for s in stems(it['name'])) or f'{deck}:{it["id"]}:{k}' in GENERAL_EN:
+                    continue
+                bad.append(f'{deck}:{it["id"]}:{k}  [{it["name"]}]  {q["q"]}')
 for f in sorted(glob.glob(os.path.join(ROOT, 'data', '*.json'))):
     d = json.load(open(f, encoding='utf-8'))
     if not isinstance(d, dict) or 'lessons' not in d:

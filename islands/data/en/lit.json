@@ -1,0 +1,2162 @@
+{
+ "lessons": [
+  {
+   "title": "Classic Children's Books",
+   "items": [
+    {
+     "id": "seuss",
+     "e": "🎩",
+     "name": "Dr. Seuss",
+     "fact": "Dr. Seuss, the pen name of Theodor Geisel, wrote The Cat in the Hat, Green Eggs and Ham and How the Grinch Stole Christmas! His birthday, March 2, is Read Across America Day.",
+     "qs": [
+      {
+       "q": "Which book is by Dr. Seuss?",
+       "a": "The Cat in the Hat",
+       "w": [
+        "Charlotte's Web",
+        "Where the Wild Things Are",
+        "Goodnight Moon"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What did the Grinch steal?",
+       "a": "Christmas",
+       "w": [
+        "The Moon",
+        "A golden egg",
+        "The town's cat"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "How many different words did Dr. Seuss use in Green Eggs and Ham, written on a bet?",
+      "a": "50",
+      "w": [
+       "10",
+       "236",
+       "500"
+      ],
+      "lv": 4,
+      "x": "His publisher bet him $50 that he couldn't write a book using only 50 different words. Green Eggs and Ham (1960) became one of the best-selling children's books ever. The Cat in the Hat uses 236 words."
+     }
+    },
+    {
+     "id": "oz",
+     "e": "🌪️",
+     "name": "The Wonderful Wizard of Oz",
+     "fact": "In L. Frank Baum's 1900 book, a cyclone carries Dorothy from Kansas to the Land of Oz. She follows the yellow brick road with the Scarecrow, the Tin Woodman and the Cowardly Lion.",
+     "qs": [
+      {
+       "q": "From which state does a cyclone carry Dorothy to Oz?",
+       "a": "Kansas",
+       "w": [
+        "Texas",
+        "Ohio",
+        "Nebraska"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does the Scarecrow want from the Wizard of Oz?",
+       "a": "A brain",
+       "w": [
+        "A heart",
+        "Courage",
+        "A way home"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What color are Dorothy's magic shoes in Baum's original book?",
+      "a": "Silver",
+      "w": [
+       "Ruby red",
+       "Gold",
+       "Emerald green"
+      ],
+      "lv": 4,
+      "x": "In the book the shoes are silver. The 1939 movie made them ruby red to show off its Technicolor."
+     }
+    },
+    {
+     "id": "charlotte",
+     "e": "🕸️",
+     "name": "Charlotte's Web",
+     "fact": "In E. B. White's Charlotte's Web (1952), a spider named Charlotte saves the pig Wilbur by weaving words into her web, like \"SOME PIG.\"",
+     "qs": [
+      {
+       "q": "What kind of animal is Charlotte in Charlotte's Web?",
+       "a": "A spider",
+       "w": [
+        "A pig",
+        "A goose",
+        "A rat"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How does Charlotte save Wilbur the pig?",
+       "a": "She weaves words into her web",
+       "w": [
+        "She hides him in the barn",
+        "She bites the farmer",
+        "She teaches him to talk"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What is the name of the girl who first saves Wilbur in Charlotte's Web?",
+      "a": "Fern",
+      "w": [
+       "Wendy",
+       "Lucy",
+       "Matilda"
+      ],
+      "lv": 3,
+      "x": "Fern Arable stops her father from killing the runt of the litter and raises Wilbur herself. E. B. White also wrote Stuart Little."
+     }
+    },
+    {
+     "id": "wildthings",
+     "e": "👹",
+     "name": "Where the Wild Things Are",
+     "fact": "In Maurice Sendak's picture book (1963), Max is sent to bed without supper and sails to an island of monsters, who make him their king.",
+     "qs": [
+      {
+       "q": "What do the Wild Things make Max?",
+       "a": "Their king",
+       "w": [
+        "Their dinner",
+        "Their prisoner",
+        "Their teacher"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is Max wearing when he goes to the land of the Wild Things?",
+       "a": "A wolf suit",
+       "w": [
+        "A pirate costume",
+        "Pajamas with stars",
+        "A crown and cape"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In Where the Wild Things Are, what is waiting for Max when he gets back to his room?",
+      "a": "His supper, still hot",
+      "w": [
+       "His mother, angry",
+       "A Wild Thing",
+       "A new wolf suit"
+      ],
+      "lv": 3,
+      "x": "The book ends with Max's supper waiting for him, \"and it was still hot.\" Sendak won the Caldecott Medal for the book in 1964."
+     }
+    },
+    {
+     "id": "pooh",
+     "e": "🍯",
+     "name": "Winnie-the-Pooh",
+     "fact": "A. A. Milne wrote about Winnie-the-Pooh in 1926. The bear was named after his son Christopher Robin's teddy, and the teddy was named after Winnipeg, a real black bear at the London Zoo.",
+     "qs": [
+      {
+       "q": "What is Winnie-the-Pooh's favorite food?",
+       "a": "Honey",
+       "w": [
+        "Fish",
+        "Berries",
+        "Bread"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who is the boy who is friends with Winnie-the-Pooh?",
+       "a": "Christopher Robin",
+       "w": [
+        "Peter Pan",
+        "Tom Sawyer",
+        "Charlie Bucket"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Where did the real bear that Winnie-the-Pooh was named after come from?",
+      "a": "Canada",
+      "w": [
+       "India",
+       "Russia",
+       "Africa"
+      ],
+      "lv": 4,
+      "x": "A Canadian soldier bought a bear cub in Ontario in 1914 and named it Winnipeg after his hometown. It ended up in the London Zoo, where young Christopher Robin Milne loved visiting it."
+     }
+    },
+    {
+     "id": "alice",
+     "e": "🐇",
+     "name": "Alice's Adventures in Wonderland",
+     "fact": "Lewis Carroll's Alice falls down a rabbit hole into Wonderland (1865). She meets the Cheshire Cat, the Mad Hatter and the Queen of Hearts.",
+     "qs": [
+      {
+       "q": "What does Alice follow down the hole into Wonderland?",
+       "a": "A White Rabbit",
+       "w": [
+        "A black cat",
+        "A caterpillar",
+        "A playing card"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which Wonderland character can vanish, leaving only its grin?",
+       "a": "The Cheshire Cat",
+       "w": [
+        "The Mad Hatter",
+        "The March Hare",
+        "The Dormouse"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "What was Lewis Carroll's real job?",
+      "a": "Mathematics lecturer at Oxford",
+      "w": [
+       "Doctor",
+       "Sea captain",
+       "Bookseller"
+      ],
+      "lv": 3,
+      "x": "Lewis Carroll was the pen name of Charles Dodgson, a math lecturer at Christ Church, Oxford. He made up the story for Alice Liddell, the daughter of the college dean."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Mark Twain",
+   "items": [
+    {
+     "id": "twain",
+     "e": "🚣",
+     "name": "Mark Twain",
+     "fact": "Mark Twain was the pen name of Samuel Clemens (1835–1910). As a young man he was a steamboat pilot on the Mississippi River.",
+     "qs": [
+      {
+       "q": "What was Mark Twain's real name?",
+       "a": "Samuel Clemens",
+       "w": [
+        "Thomas Sawyer",
+        "Henry James",
+        "William Faulkner"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "On which river did Mark Twain work as a steamboat pilot?",
+       "a": "The Mississippi",
+       "w": [
+        "The Hudson",
+        "The Colorado",
+        "The Ohio"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "What did the riverboat call \"mark twain\" mean?",
+      "a": "Two fathoms deep, safe water",
+      "w": [
+       "Turn the boat twice",
+       "Slow down by half",
+       "Two miles to port"
+      ],
+      "lv": 3,
+      "x": "\"Mark twain\" meant the water was two fathoms, about 12 feet (3.7 m) deep, enough for a steamboat. Clemens took it as his pen name in 1863."
+     }
+    },
+    {
+     "id": "tomsawyer",
+     "e": "🪣",
+     "name": "Tom Sawyer",
+     "fact": "In The Adventures of Tom Sawyer (1876), Tom tricks his friends into painting Aunt Polly's fence for him and even makes them pay for the chance.",
+     "qs": [
+      {
+       "q": "How did Tom Sawyer get his friends to paint the fence?",
+       "a": "He made it look like fun",
+       "w": [
+        "He paid them",
+        "He asked Aunt Polly to order them",
+        "He lost a bet"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which town does Tom Sawyer live?",
+       "a": "St. Petersburg, Missouri",
+       "w": [
+        "Springfield, Illinois",
+        "Hannibal, Texas",
+        "Concord, Massachusetts"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which real town was Tom Sawyer's St. Petersburg based on?",
+      "a": "Hannibal, Missouri, Twain's boyhood home",
+      "w": [
+       "St. Louis",
+       "New Orleans",
+       "Memphis"
+      ],
+      "lv": 3,
+      "x": "Twain grew up in Hannibal, Missouri, on the Mississippi. Today the town has the Mark Twain Boyhood Home and a white fence for tourists."
+     }
+    },
+    {
+     "id": "huckfinn",
+     "e": "🛶",
+     "name": "Huckleberry Finn",
+     "fact": "In Adventures of Huckleberry Finn (1884), Huck escapes his cruel father and floats down the Mississippi on a raft with Jim, a man escaping slavery.",
+     "qs": [
+      {
+       "q": "How do Huck and Jim travel down the Mississippi?",
+       "a": "On a raft",
+       "w": [
+        "On a steamboat",
+        "In a canoe",
+        "On horseback"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who travels with Huck Finn?",
+       "a": "Jim, a man escaping slavery",
+       "w": [
+        "Tom Sawyer the whole way",
+        "His father",
+        "A runaway prince"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which famous writer said that all modern American literature comes from Huckleberry Finn?",
+      "a": "Ernest Hemingway",
+      "w": [
+       "Charles Dickens",
+       "Edgar Allan Poe",
+       "Stephen King"
+      ],
+      "lv": 4,
+      "x": "In 1935 Hemingway wrote, \"All modern American literature comes from one book by Mark Twain called Huckleberry Finn.\" The book is told in Huck's own everyday voice."
+     }
+    },
+    {
+     "id": "frog",
+     "e": "🐸",
+     "name": "The Jumping Frog",
+     "fact": "Twain became famous in 1865 with a funny story about a gambler's frog in a jumping contest in Calaveras County, California.",
+     "qs": [
+      {
+       "q": "What animal competes in Twain's famous story about Calaveras County?",
+       "a": "A frog",
+       "w": [
+        "A horse",
+        "A dog",
+        "A rooster"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which state is Calaveras County, where Twain's frog story takes place?",
+       "a": "California",
+       "w": [
+        "Missouri",
+        "Nevada",
+        "Texas"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "How does a stranger make the frog Dan'l Webster lose the jumping contest?",
+      "a": "He fills it with quail shot",
+      "w": [
+       "He scares it",
+       "He hides it",
+       "He paints it"
+      ],
+      "lv": 4,
+      "x": "While the owner isn't looking, the stranger pours lead shot into the frog, which becomes too heavy to jump. Calaveras County still holds a frog jumping contest every year."
+     }
+    },
+    {
+     "id": "princepauper",
+     "e": "👑",
+     "name": "The Prince and the Pauper",
+     "fact": "In The Prince and the Pauper (1881), two look-alike boys in Tudor England, Prince Edward and the poor Tom Canty, switch places.",
+     "qs": [
+      {
+       "q": "What do the two boys in The Prince and the Pauper do?",
+       "a": "Switch places",
+       "w": [
+        "Run away to sea",
+        "Fight a duel",
+        "Become pirates"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which country does The Prince and the Pauper take place?",
+       "a": "England",
+       "w": [
+        "France",
+        "America",
+        "Spain"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which king's son is the prince in The Prince and the Pauper?",
+      "a": "Henry VIII",
+      "w": [
+       "Richard the Lionheart",
+       "George III",
+       "Charles I"
+      ],
+      "lv": 4,
+      "x": "The prince is the future Edward VI, son of Henry VIII. Twain dedicated the book to his daughters."
+     }
+    },
+    {
+     "id": "halley",
+     "e": "☄️",
+     "name": "Twain and Halley's Comet",
+     "fact": "Mark Twain was born in 1835, when Halley's Comet appeared, and he predicted he would \"go out with it.\" He died in 1910, the day after the comet's closest approach to the Sun.",
+     "qs": [
+      {
+       "q": "Which comet appeared both when Mark Twain was born and when he died?",
+       "a": "Halley's Comet",
+       "w": [
+        "Comet Hale-Bopp",
+        "Comet Shoemaker",
+        "Comet Encke"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "About how often does Halley's Comet return?",
+       "a": "Every 75–76 years",
+       "w": [
+        "Every year",
+        "Every 10 years",
+        "Every 1,000 years"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which humor book did Twain write about a trip through Europe and the Holy Land?",
+      "a": "The Innocents Abroad",
+      "w": [
+       "A Tramp Abroad",
+       "Roughing It",
+       "Life on the Mississippi"
+      ],
+      "lv": 4,
+      "x": "The Innocents Abroad (1869) made fun of American tourists and was Twain's best-selling book in his lifetime. Roughing It is about the Wild West, and A Tramp Abroad about a later trip."
+     }
+    }
+   ]
+  },
+  {
+   "title": "American Classics",
+   "items": [
+    {
+     "id": "gatsby",
+     "e": "💚",
+     "name": "The Great Gatsby",
+     "fact": "F. Scott Fitzgerald's The Great Gatsby (1925) tells of the mysterious millionaire Jay Gatsby and his lavish parties on Long Island in the Jazz Age.",
+     "qs": [
+      {
+       "q": "Who wrote The Great Gatsby?",
+       "a": "F. Scott Fitzgerald",
+       "w": [
+        "Ernest Hemingway",
+        "John Steinbeck",
+        "William Faulkner"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does Gatsby stare at across the bay?",
+       "a": "A green light on Daisy's dock",
+       "w": [
+        "A lighthouse",
+        "The Statue of Liberty",
+        "A burning ship"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Who narrates The Great Gatsby?",
+      "a": "Nick Carraway",
+      "w": [
+       "Jay Gatsby",
+       "Daisy Buchanan",
+       "Tom Buchanan"
+      ],
+      "lv": 3,
+      "x": "Nick Carraway, Daisy's cousin, rents a small house next to Gatsby's mansion. The Great Gatsby entered the US public domain in 2021."
+     }
+    },
+    {
+     "id": "mockingbird",
+     "e": "🐦",
+     "name": "To Kill a Mockingbird",
+     "fact": "Harper Lee's To Kill a Mockingbird (1960) is told by young Scout Finch. Her father, lawyer Atticus Finch, defends a Black man falsely accused in a small Alabama town.",
+     "qs": [
+      {
+       "q": "Who wrote To Kill a Mockingbird?",
+       "a": "Harper Lee",
+       "w": [
+        "Toni Morrison",
+        "Maya Angelou",
+        "Flannery O'Connor"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is the job of Scout's father, Atticus Finch?",
+       "a": "Lawyer",
+       "w": [
+        "Doctor",
+        "Sheriff",
+        "Teacher"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "What is the name of the town where To Kill a Mockingbird takes place?",
+      "a": "Maycomb, Alabama",
+      "w": [
+       "Monroeville, Alabama",
+       "Macon, Georgia",
+       "Selma, Alabama"
+      ],
+      "lv": 3,
+      "x": "Maycomb is fictional but based on Lee's hometown, Monroeville. The novel won the Pulitzer Prize in 1961."
+     }
+    },
+    {
+     "id": "mobydick",
+     "e": "🐋",
+     "name": "Moby-Dick",
+     "fact": "Herman Melville's Moby-Dick (1851) opens with \"Call me Ishmael.\" Captain Ahab hunts the white whale that took his leg.",
+     "qs": [
+      {
+       "q": "What kind of animal is Moby Dick?",
+       "a": "A white whale",
+       "w": [
+        "A giant squid",
+        "A shark",
+        "A sea serpent"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is the first line of Moby-Dick?",
+       "a": "\"Call me Ishmael.\"",
+       "w": [
+        "\"It was a dark and stormy night.\"",
+        "\"Once upon a time.\"",
+        "\"All happy families are alike.\""
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What is the name of Captain Ahab's ship?",
+      "a": "The Pequod",
+      "w": [
+       "The Nautilus",
+       "The Mayflower",
+       "The Hispaniola"
+      ],
+      "lv": 3,
+      "x": "The Pequod sails from Nantucket. Its first mate, Starbuck, later gave his name to a famous coffee chain."
+     }
+    },
+    {
+     "id": "scarlet",
+     "e": "🅰️",
+     "name": "The Scarlet Letter",
+     "fact": "In Nathaniel Hawthorne's The Scarlet Letter (1850), Hester Prynne in Puritan Boston must wear a red letter A on her dress as a punishment.",
+     "qs": [
+      {
+       "q": "What letter must Hester Prynne wear?",
+       "a": "A",
+       "w": [
+        "S",
+        "H",
+        "P"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who wrote The Scarlet Letter?",
+       "a": "Nathaniel Hawthorne",
+       "w": [
+        "Herman Melville",
+        "Edgar Allan Poe",
+        "Henry David Thoreau"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Where does The Scarlet Letter take place?",
+      "a": "Puritan Boston",
+      "w": [
+       "Colonial Virginia",
+       "New York in the 1800s",
+       "Philadelphia in 1776"
+      ],
+      "lv": 3,
+      "x": "The novel is set in the 1640s. Hawthorne, from Salem, Massachusetts, added a \"w\" to his family name, possibly to distance himself from an ancestor who was a judge at the Salem witch trials."
+     }
+    },
+    {
+     "id": "grapes",
+     "e": "🍇",
+     "name": "The Grapes of Wrath",
+     "fact": "John Steinbeck's The Grapes of Wrath (1939) follows the Joad family, who leave the Dust Bowl in Oklahoma for California during the Great Depression.",
+     "qs": [
+      {
+       "q": "Where does the Joad family travel in The Grapes of Wrath?",
+       "a": "From Oklahoma to California",
+       "w": [
+        "From New York to Chicago",
+        "From Texas to Mexico",
+        "From Maine to Florida"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who wrote The Grapes of Wrath?",
+       "a": "John Steinbeck",
+       "w": [
+        "Mark Twain",
+        "F. Scott Fitzgerald",
+        "Jack London"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Which other famous Steinbeck novel is about two farmhands, George and Lennie?",
+      "a": "Of Mice and Men",
+      "w": [
+       "East of Eden",
+       "Cannery Row",
+       "The Pearl"
+      ],
+      "lv": 2,
+      "x": "Of Mice and Men (1937) is short and often read in schools. Steinbeck won the Nobel Prize in Literature in 1962."
+     }
+    },
+    {
+     "id": "littlewomen",
+     "e": "📖",
+     "name": "Little Women",
+     "fact": "Louisa May Alcott's Little Women (1868) follows the four March sisters, Meg, Jo, Beth and Amy, in Massachusetts during the Civil War.",
+     "qs": [
+      {
+       "q": "How many March sisters are there in Little Women?",
+       "a": "Four",
+       "w": [
+        "Two",
+        "Three",
+        "Six"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which March sister wants to be a writer?",
+       "a": "Jo",
+       "w": [
+        "Meg",
+        "Beth",
+        "Amy"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In which Massachusetts town did Louisa May Alcott live and set Little Women?",
+      "a": "Concord",
+      "w": [
+       "Salem",
+       "Plymouth",
+       "Lexington"
+      ],
+      "lv": 4,
+      "x": "The Alcott family home, Orchard House, is in Concord. Their neighbors and friends included Ralph Waldo Emerson and Henry David Thoreau."
+     }
+    }
+   ]
+  },
+  {
+   "title": "American Poets",
+   "items": [
+    {
+     "id": "poe",
+     "e": "🐦‍⬛",
+     "name": "Edgar Allan Poe",
+     "fact": "Edgar Allan Poe wrote dark stories and poems. In \"The Raven\" (1845), a raven answers every question with one word: \"Nevermore.\" He also invented the detective story.",
+     "qs": [
+      {
+       "q": "What word does the raven keep saying in Poe's poem?",
+       "a": "\"Nevermore\"",
+       "w": [
+        "\"Goodbye\"",
+        "\"Forever\"",
+        "\"Beware\""
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which kind of story is Edgar Allan Poe said to have invented?",
+       "a": "The detective story",
+       "w": [
+        "The western",
+        "The science fiction novel",
+        "The fairy tale"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which NFL team is named after Poe's poem?",
+      "a": "The Baltimore Ravens",
+      "w": [
+       "The Philadelphia Eagles",
+       "The Seattle Seahawks",
+       "The Atlanta Falcons"
+      ],
+      "lv": 3,
+      "x": "Poe died and is buried in Baltimore. When the city got a new team in 1996, fans voted to name it the Ravens."
+     }
+    },
+    {
+     "id": "whitman",
+     "e": "🌿",
+     "name": "Walt Whitman",
+     "fact": "Walt Whitman's book Leaves of Grass (1855) celebrated America and ordinary people in free verse. His poem \"O Captain! My Captain!\" mourns Abraham Lincoln.",
+     "qs": [
+      {
+       "q": "What is Walt Whitman's most famous book of poems called?",
+       "a": "Leaves of Grass",
+       "w": [
+        "The Raven",
+        "Paradise Lost",
+        "Songs of Innocence"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Whom does Whitman's poem \"O Captain! My Captain!\" mourn?",
+       "a": "Abraham Lincoln",
+       "w": [
+        "George Washington",
+        "A ship's captain",
+        "His father"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What is special about the form of Whitman's poems?",
+      "a": "They are free verse, without fixed rhyme or meter",
+      "w": [
+       "They are all sonnets",
+       "They are written in Latin",
+       "They are only one line long"
+      ],
+      "lv": 3,
+      "x": "Whitman kept rewriting and expanding Leaves of Grass all his life: the first edition had 12 poems, the last more than 400."
+     }
+    },
+    {
+     "id": "dickinson",
+     "e": "🌸",
+     "name": "Emily Dickinson",
+     "fact": "Emily Dickinson wrote nearly 1,800 poems in her house in Amherst, Massachusetts, but fewer than a dozen were published in her lifetime.",
+     "qs": [
+      {
+       "q": "How many of Emily Dickinson's poems were published in her lifetime?",
+       "a": "Fewer than a dozen",
+       "w": [
+        "About half",
+        "All of them",
+        "None at all"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In which Massachusetts town did Emily Dickinson live?",
+       "a": "Amherst",
+       "w": [
+        "Boston",
+        "Concord",
+        "Salem"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which punctuation mark is especially typical of Emily Dickinson's poems?",
+      "a": "The dash",
+      "w": [
+       "The exclamation point",
+       "The semicolon",
+       "The question mark"
+      ],
+      "lv": 4,
+      "x": "Dickinson used many dashes and odd capital letters. Her sister found the poems in a box after her death in 1886."
+     }
+    },
+    {
+     "id": "frost",
+     "e": "🍂",
+     "name": "Robert Frost",
+     "fact": "Robert Frost wrote about rural New England. His poem \"The Road Not Taken\" (1916) begins: \"Two roads diverged in a yellow wood.\"",
+     "qs": [
+      {
+       "q": "Which Robert Frost poem begins \"Two roads diverged in a yellow wood\"?",
+       "a": "\"The Road Not Taken\"",
+       "w": [
+        "\"Fire and Ice\"",
+        "\"Mending Wall\"",
+        "\"Birches\""
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which region of the US did Robert Frost write about?",
+       "a": "New England",
+       "w": [
+        "The Deep South",
+        "California",
+        "Texas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "At which president's inauguration did Robert Frost recite a poem in 1961?",
+      "a": "John F. Kennedy",
+      "w": [
+       "Dwight Eisenhower",
+       "Lyndon Johnson",
+       "Franklin Roosevelt"
+      ],
+      "lv": 3,
+      "x": "The sun's glare kept the 86-year-old Frost from reading his new poem, so he recited \"The Gift Outright\" from memory. He won four Pulitzer Prizes, more than any other poet."
+     }
+    },
+    {
+     "id": "hughes",
+     "e": "🎷",
+     "name": "Langston Hughes",
+     "fact": "Langston Hughes was a leading voice of the Harlem Renaissance in the 1920s. He brought the rhythms of jazz and blues into poetry.",
+     "qs": [
+      {
+       "q": "Which cultural movement of the 1920s was Langston Hughes a leader of?",
+       "a": "The Harlem Renaissance",
+       "w": [
+        "The Beat Generation",
+        "Romanticism",
+        "The Lost Generation"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which kinds of music did Langston Hughes bring into his poems?",
+       "a": "Jazz and blues",
+       "w": [
+        "Opera and ballet",
+        "Rock and roll",
+        "Country and western"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which poem by Langston Hughes asks, \"What happens to a dream deferred?\"",
+      "a": "\"Harlem\"",
+      "w": [
+       "\"I, Too\"",
+       "\"The Weary Blues\"",
+       "\"Mother to Son\""
+      ],
+      "lv": 4,
+      "x": "The poem compares a postponed dream to a raisin in the sun. Playwright Lorraine Hansberry took the title of her play A Raisin in the Sun from it."
+     }
+    },
+    {
+     "id": "angelou",
+     "e": "🕊️",
+     "name": "Maya Angelou",
+     "fact": "Maya Angelou's memoir I Know Why the Caged Bird Sings (1969) tells of her childhood in Arkansas. In 1993 she read a poem at President Clinton's inauguration.",
+     "qs": [
+      {
+       "q": "What is the title of Maya Angelou's famous memoir?",
+       "a": "I Know Why the Caged Bird Sings",
+       "w": [
+        "The Color Purple",
+        "Beloved",
+        "Their Eyes Were Watching God"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "At whose presidential inauguration did Maya Angelou read a poem in 1993?",
+       "a": "Bill Clinton's",
+       "w": [
+        "Barack Obama's",
+        "Ronald Reagan's",
+        "John F. Kennedy's"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "In 2022, Maya Angelou became the first Black woman to appear on which US coin?",
+      "a": "The quarter",
+      "w": [
+       "The penny",
+       "The dime",
+       "The dollar coin"
+      ],
+      "lv": 4,
+      "x": "Her quarter was the first in the American Women Quarters series. The 1993 poem was \"On the Pulse of Morning.\""
+     }
+    }
+   ]
+  },
+  {
+   "title": "British Classics",
+   "items": [
+    {
+     "id": "shakespeare",
+     "e": "🎭",
+     "name": "William Shakespeare",
+     "fact": "William Shakespeare (1564–1616) wrote about 37 plays, including Romeo and Juliet, Hamlet and Macbeth. Many were performed at the Globe Theatre in London.",
+     "qs": [
+      {
+       "q": "Who wrote Romeo and Juliet?",
+       "a": "William Shakespeare",
+       "w": [
+        "Charles Dickens",
+        "Jane Austen",
+        "Christopher Marlowe"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which Shakespeare character says \"To be, or not to be\"?",
+       "a": "Hamlet",
+       "w": [
+        "Macbeth",
+        "Romeo",
+        "King Lear"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "What was the name of the London theater where many of Shakespeare's plays were first performed?",
+      "a": "The Globe",
+      "w": [
+       "The Royal Albert Hall",
+       "The Old Vic",
+       "The Lyceum"
+      ],
+      "lv": 2,
+      "x": "The Globe opened in 1599 and burned down in 1613 when a cannon fired during a play set the thatched roof alight. A copy, Shakespeare's Globe, opened in 1997."
+     }
+    },
+    {
+     "id": "dickens",
+     "e": "🎄",
+     "name": "Charles Dickens",
+     "fact": "Charles Dickens wrote Oliver Twist, Great Expectations and A Christmas Carol (1843), in which the miser Ebenezer Scrooge is visited by three ghosts.",
+     "qs": [
+      {
+       "q": "In A Christmas Carol, what does Scrooge say about Christmas?",
+       "a": "\"Bah! Humbug!\"",
+       "w": [
+        "\"Ho ho ho!\"",
+        "\"Merry Christmas to all!\"",
+        "\"Never again!\""
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many spirits visit Scrooge after Marley's ghost?",
+       "a": "Three",
+       "w": [
+        "One",
+        "Two",
+        "Seven"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Which Dickens orphan asks, \"Please, sir, I want some more\"?",
+      "a": "Oliver Twist",
+      "w": [
+       "David Copperfield",
+       "Pip",
+       "Tiny Tim"
+      ],
+      "lv": 2,
+      "x": "Oliver asks for more gruel at the workhouse and is thrown out for it. Dickens himself worked in a factory as a child when his father went to debtors' prison."
+     }
+    },
+    {
+     "id": "austen",
+     "e": "💌",
+     "name": "Jane Austen",
+     "fact": "Jane Austen wrote Pride and Prejudice (1813), the story of Elizabeth Bennet and the proud Mr. Darcy.",
+     "qs": [
+      {
+       "q": "Who wrote Pride and Prejudice?",
+       "a": "Jane Austen",
+       "w": [
+        "Charlotte Brontë",
+        "Mary Shelley",
+        "Emily Dickinson"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who is the hero Elizabeth Bennet first dislikes in Pride and Prejudice?",
+       "a": "Mr. Darcy",
+       "w": [
+        "Mr. Rochester",
+        "Mr. Knightley",
+        "Heathcliff"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "How were Jane Austen's novels signed when they first came out?",
+      "a": "\"By a Lady\"",
+      "w": [
+       "With her full name",
+       "With a man's name",
+       "With her initials J. A."
+      ],
+      "lv": 4,
+      "x": "Women writers often hid their names. Pride and Prejudice was credited to \"the Author of Sense and Sensibility.\" Austen's portrait is now on the British £10 note."
+     }
+    },
+    {
+     "id": "holmes",
+     "e": "🔍",
+     "name": "Sherlock Holmes",
+     "fact": "Arthur Conan Doyle created the detective Sherlock Holmes in 1887. Holmes lives at 221B Baker Street in London with his friend Dr. Watson.",
+     "qs": [
+      {
+       "q": "At what address does Sherlock Holmes live?",
+       "a": "221B Baker Street",
+       "w": [
+        "10 Downing Street",
+        "12 Grimmauld Place",
+        "4 Privet Drive"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who is Sherlock Holmes's friend and the narrator of most of the stories?",
+       "a": "Dr. Watson",
+       "w": [
+        "Inspector Lestrade",
+        "Professor Moriarty",
+        "Mycroft Holmes"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Where did Conan Doyle have Holmes \"die\" in 1893, before bringing him back?",
+      "a": "At the Reichenbach Falls",
+      "w": [
+       "In the Thames",
+       "On the Titanic",
+       "In a London fire"
+      ],
+      "lv": 3,
+      "x": "Doyle was tired of Holmes and had him fall into the Reichenbach Falls in Switzerland, fighting Moriarty. Readers protested so loudly that he brought Holmes back in 1903."
+     }
+    },
+    {
+     "id": "tolkien",
+     "e": "💍",
+     "name": "J. R. R. Tolkien",
+     "fact": "J. R. R. Tolkien, an Oxford professor, wrote The Hobbit (1937) and The Lord of the Rings. He invented whole languages for his elves.",
+     "qs": [
+      {
+       "q": "What kind of creature is Bilbo Baggins?",
+       "a": "A hobbit",
+       "w": [
+        "An elf",
+        "A dwarf",
+        "A wizard"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What was J. R. R. Tolkien's job?",
+       "a": "Professor at Oxford",
+       "w": [
+        "Soldier",
+        "Bookseller",
+        "Doctor"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What did Tolkien write on a blank exam page, which became the first line of The Hobbit?",
+      "a": "\"In a hole in the ground there lived a hobbit.\"",
+      "w": [
+       "\"One Ring to rule them all.\"",
+       "\"Not all those who wander are lost.\"",
+       "\"Once upon a time there was a dragon.\""
+      ],
+      "lv": 3,
+      "x": "Tolkien was grading exams when he found a blank page and wrote that line. Then, he said, he had to find out what a hobbit was."
+     }
+    },
+    {
+     "id": "frankenstein",
+     "e": "⚡",
+     "name": "Frankenstein",
+     "fact": "Mary Shelley began Frankenstein (1818) when she was 18, during a ghost-story contest with Lord Byron at Lake Geneva. Victor Frankenstein brings a creature to life.",
+     "qs": [
+      {
+       "q": "In Mary Shelley's novel, who is Frankenstein?",
+       "a": "The scientist who makes the creature",
+       "w": [
+        "The monster",
+        "A village doctor",
+        "A count in Transylvania"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How old was Mary Shelley when she began writing Frankenstein?",
+       "a": "18",
+       "w": [
+        "12",
+        "35",
+        "60"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What contest led Mary Shelley to write Frankenstein?",
+      "a": "Lord Byron challenged his friends to write ghost stories",
+      "w": [
+       "A newspaper prize for horror stories",
+       "A bet with her father",
+       "A school essay contest"
+      ],
+      "lv": 3,
+      "x": "In the rainy summer of 1816 at Lake Geneva, Byron suggested that everyone write a ghost story. Shelley's idea came to her in a waking dream. Frankenstein is often called the first science fiction novel."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Adventure Stories",
+   "items": [
+    {
+     "id": "treasure",
+     "e": "🏴‍☠️",
+     "name": "Treasure Island",
+     "fact": "In Robert Louis Stevenson's Treasure Island (1883), young Jim Hawkins sails to find pirate treasure. The cook Long John Silver, with a parrot on his shoulder, is secretly the pirate leader.",
+     "qs": [
+      {
+       "q": "Which pirate in Treasure Island has a parrot and one leg?",
+       "a": "Long John Silver",
+       "w": [
+        "Captain Hook",
+        "Blackbeard",
+        "Captain Flint"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is the name of the boy hero of Treasure Island?",
+       "a": "Jim Hawkins",
+       "w": [
+        "Tom Sawyer",
+        "Peter Pan",
+        "David Balfour"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "What does Long John Silver's parrot keep shouting?",
+      "a": "\"Pieces of eight!\"",
+      "w": [
+       "\"Pretty Polly!\"",
+       "\"Shiver me timbers!\"",
+       "\"Treasure ahoy!\""
+      ],
+      "lv": 3,
+      "x": "\"Pieces of eight\" were Spanish silver coins worth eight reales. The parrot is named Captain Flint, after Silver's old pirate captain."
+     }
+    },
+    {
+     "id": "crusoe",
+     "e": "🏝️",
+     "name": "Robinson Crusoe",
+     "fact": "Daniel Defoe's Robinson Crusoe (1719) is about a sailor shipwrecked on an island for 28 years. He names his companion Friday.",
+     "qs": [
+      {
+       "q": "What does Robinson Crusoe name his companion on the island?",
+       "a": "Friday",
+       "w": [
+        "Sunday",
+        "Monday",
+        "Saturday"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many years does Robinson Crusoe spend on the island?",
+       "a": "28",
+       "w": [
+        "2",
+        "8",
+        "50"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which real sailor's story may have inspired Robinson Crusoe?",
+      "a": "Alexander Selkirk",
+      "w": [
+       "James Cook",
+       "Francis Drake",
+       "Henry Hudson"
+      ],
+      "lv": 3,
+      "x": "The Scottish sailor Selkirk lived alone for more than four years on an island off Chile. One of the Juan Fernández Islands is now called Robinson Crusoe Island."
+     }
+    },
+    {
+     "id": "verne",
+     "e": "🐙",
+     "name": "Jules Verne",
+     "fact": "French writer Jules Verne imagined submarines and trips to the Moon. In Twenty Thousand Leagues Under the Seas (1870), Captain Nemo travels in the submarine Nautilus.",
+     "qs": [
+      {
+       "q": "What is Captain Nemo's submarine called?",
+       "a": "The Nautilus",
+       "w": [
+        "The Pequod",
+        "The Hispaniola",
+        "The Octopus"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In Jules Verne's novel, how many days does Phileas Fogg need to go around the world?",
+       "a": "80",
+       "w": [
+        "8",
+        "30",
+        "365"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "What does the name \"Nemo\" mean in Latin?",
+      "a": "\"No one\"",
+      "w": [
+       "\"Captain\"",
+       "\"Fish\"",
+       "\"Hidden\""
+      ],
+      "lv": 4,
+      "x": "Like Odysseus calling himself \"Nobody,\" Nemo hides who he is. The first real nuclear submarine, USS Nautilus (1954), was named after Verne's."
+     }
+    },
+    {
+     "id": "callwild",
+     "e": "🐕",
+     "name": "The Call of the Wild",
+     "fact": "Jack London's The Call of the Wild (1903) is about Buck, a big dog stolen from California and sold as a sled dog during the Klondike Gold Rush.",
+     "qs": [
+      {
+       "q": "What kind of animal is Buck in The Call of the Wild?",
+       "a": "A dog",
+       "w": [
+        "A wolf",
+        "A horse",
+        "A bear"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "During which gold rush is The Call of the Wild set?",
+       "a": "The Klondike Gold Rush",
+       "w": [
+        "The California Gold Rush",
+        "The Australian Gold Rush",
+        "The Georgia Gold Rush"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which other Jack London novel is about a wild wolf-dog that becomes tame?",
+      "a": "White Fang",
+      "w": [
+       "Black Beauty",
+       "Old Yeller",
+       "Lassie Come-Home"
+      ],
+      "lv": 2,
+      "x": "White Fang (1906) tells the opposite story from The Call of the Wild: a wild animal comes to live with people. London went to the Klondike himself in 1897."
+     }
+    },
+    {
+     "id": "mohicans",
+     "e": "🌲",
+     "name": "The Last of the Mohicans",
+     "fact": "James Fenimore Cooper's The Last of the Mohicans (1826) is set during the French and Indian War. The frontier scout Hawkeye travels with the Mohicans Chingachgook and Uncas.",
+     "qs": [
+      {
+       "q": "In which war is The Last of the Mohicans set?",
+       "a": "The French and Indian War",
+       "w": [
+        "The Civil War",
+        "The Revolutionary War",
+        "The War of 1812"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is the nickname of the frontier scout in The Last of the Mohicans?",
+       "a": "Hawkeye",
+       "w": [
+        "Eagle Eye",
+        "Wolf",
+        "Daniel Boone"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "In the novel, who is \"the last of the Mohicans\" at the end?",
+      "a": "Chingachgook",
+      "w": [
+       "Uncas",
+       "Hawkeye",
+       "Magua"
+      ],
+      "lv": 4,
+      "x": "Uncas, Chingachgook's son, is killed, leaving his father the last of his people. The novel is part of the Leatherstocking Tales about the scout Natty Bumppo, called Hawkeye."
+     }
+    },
+    {
+     "id": "gulliver",
+     "e": "🧭",
+     "name": "Gulliver's Travels",
+     "fact": "In Jonathan Swift's Gulliver's Travels (1726), Lemuel Gulliver is shipwrecked in Lilliput, where the people are only six inches tall.",
+     "qs": [
+      {
+       "q": "How tall are the people of Lilliput?",
+       "a": "About six inches",
+       "w": [
+        "About six feet",
+        "About sixty feet",
+        "As tall as Gulliver"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What do the Lilliputians do to Gulliver when he first wakes up?",
+       "a": "Tie him down with ropes",
+       "w": [
+        "Make him king",
+        "Put him in a cage",
+        "Throw him into the sea"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In Gulliver's Travels, what do Lilliput and Blefuscu go to war over?",
+      "a": "Which end of an egg to crack",
+      "w": [
+       "A stolen princess",
+       "The color of their flag",
+       "A gold mine"
+      ],
+      "lv": 3,
+      "x": "The \"Big-Endians\" and \"Little-Endians\" fight over whether to break eggs at the big or small end. Swift was mocking pointless religious and political quarrels."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Modern Favorites",
+   "items": [
+    {
+     "id": "potter",
+     "e": "⚡",
+     "name": "Harry Potter",
+     "fact": "J. K. Rowling's first Harry Potter book came out in 1997. In the US it was called Harry Potter and the Sorcerer's Stone. Harry studies at Hogwarts School of Witchcraft and Wizardry.",
+     "qs": [
+      {
+       "q": "What is the name of Harry Potter's school?",
+       "a": "Hogwarts",
+       "w": [
+        "Durmstrang",
+        "Beauxbatons",
+        "Narnia Academy"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What was the first Harry Potter book called in the US?",
+       "a": "Harry Potter and the Sorcerer's Stone",
+       "w": [
+        "Harry Potter and the Philosopher's Stone",
+        "Harry Potter and the Magic Stone",
+        "Harry Potter and the Chamber of Secrets"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Where in the UK did J. K. Rowling write much of the first Harry Potter book?",
+      "a": "In cafés in Edinburgh",
+      "w": [
+       "On a train to London",
+       "In an Oxford library",
+       "In a castle in Wales"
+      ],
+      "lv": 3,
+      "x": "Rowling, a single mother, wrote in Edinburgh cafés. She said the idea for Harry came to her on a delayed train from Manchester to London in 1990."
+     }
+    },
+    {
+     "id": "hungergames",
+     "e": "🏹",
+     "name": "The Hunger Games",
+     "fact": "In Suzanne Collins's The Hunger Games (2008), Katniss Everdeen volunteers to take her sister's place in a deadly televised contest in the country of Panem.",
+     "qs": [
+      {
+       "q": "Why does Katniss enter the Hunger Games?",
+       "a": "To take her younger sister's place",
+       "w": [
+        "To win money",
+        "She is chosen by lottery",
+        "To find her father"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What weapon is Katniss best with?",
+       "a": "A bow and arrows",
+       "w": [
+        "A sword",
+        "A spear",
+        "A slingshot"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Which district is Katniss Everdeen from?",
+      "a": "District 12",
+      "w": [
+       "District 1",
+       "District 7",
+       "District 13"
+      ],
+      "lv": 3,
+      "x": "District 12 is a poor coal-mining district. The mockingjay, a bird that copies songs, becomes the symbol of the rebellion."
+     }
+    },
+    {
+     "id": "wonka",
+     "e": "🍫",
+     "name": "Charlie and the Chocolate Factory",
+     "fact": "In Roald Dahl's Charlie and the Chocolate Factory (1964), Charlie Bucket finds a golden ticket and visits Willy Wonka's factory.",
+     "qs": [
+      {
+       "q": "What does Charlie need to visit Willy Wonka's factory?",
+       "a": "A golden ticket",
+       "w": [
+        "A silver key",
+        "A secret password",
+        "A chocolate coin"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who works in Willy Wonka's factory?",
+       "a": "The Oompa-Loompas",
+       "w": [
+        "Elves",
+        "Robots",
+        "Gnomes"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "How many golden tickets are there in Charlie and the Chocolate Factory?",
+      "a": "Five",
+      "w": [
+       "One",
+       "Three",
+       "Ten"
+      ],
+      "lv": 2,
+      "x": "The five winners are Augustus Gloop, Veruca Salt, Violet Beauregarde, Mike Teavee and Charlie. Each of the other four leaves the tour because of a bad habit."
+     }
+    },
+    {
+     "id": "narnia",
+     "e": "🦁",
+     "name": "The Chronicles of Narnia",
+     "fact": "In C. S. Lewis's The Lion, the Witch and the Wardrobe (1950), four children step through a wardrobe into Narnia, ruled by the White Witch, where it is always winter.",
+     "qs": [
+      {
+       "q": "How do the children get into Narnia?",
+       "a": "Through a wardrobe",
+       "w": [
+        "Through a mirror",
+        "Down a well",
+        "On a flying ship"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is the great lion of Narnia called?",
+       "a": "Aslan",
+       "w": [
+        "Simba",
+        "Leo",
+        "Mufasa"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "What is it like in Narnia under the White Witch?",
+      "a": "Always winter, never Christmas",
+      "w": [
+       "Always night",
+       "Always raining",
+       "Always summer"
+      ],
+      "lv": 2,
+      "x": "The White Witch's spell keeps Narnia frozen. Lewis was a close friend of Tolkien, and both taught at Oxford."
+     }
+    },
+    {
+     "id": "wrinkle",
+     "e": "🌌",
+     "name": "A Wrinkle in Time",
+     "fact": "Madeleine L'Engle's A Wrinkle in Time (1962) follows Meg Murry as she travels through space and time to rescue her father.",
+     "qs": [
+      {
+       "q": "Whom does Meg Murry go to rescue in A Wrinkle in Time?",
+       "a": "Her father",
+       "w": [
+        "Her mother",
+        "Her best friend",
+        "Her dog"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a \"tesseract\" in A Wrinkle in Time?",
+       "a": "A way to fold space and travel far",
+       "w": [
+        "A magic sword",
+        "A talking star",
+        "A spaceship"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which prize for American children's books did A Wrinkle in Time win in 1963?",
+      "a": "The Newbery Medal",
+      "w": [
+       "The Pulitzer Prize",
+       "The Caldecott Medal",
+       "The Nobel Prize"
+      ],
+      "lv": 3,
+      "x": "The book was rejected by more than two dozen publishers before it came out. The Newbery Medal is given each year for the best American children's book."
+     }
+    },
+    {
+     "id": "percy",
+     "e": "🔱",
+     "name": "Percy Jackson",
+     "fact": "In Rick Riordan's The Lightning Thief (2005), Percy Jackson learns he is the son of a Greek god and trains at Camp Half-Blood.",
+     "qs": [
+      {
+       "q": "Which Greek god is Percy Jackson's father?",
+       "a": "Poseidon",
+       "w": [
+        "Zeus",
+        "Hades",
+        "Apollo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is the camp for demigods called in Percy Jackson?",
+       "a": "Camp Half-Blood",
+       "w": [
+        "Camp Olympus",
+        "Camp Hero",
+        "Camp Titan"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What is Percy accused of stealing in The Lightning Thief?",
+      "a": "Zeus's master bolt",
+      "w": [
+       "Poseidon's trident",
+       "Hades's helmet",
+       "Athena's shield"
+      ],
+      "lv": 3,
+      "x": "Percy must find the stolen lightning bolt to prevent a war among the gods. Riordan first made up the stories for his son."
+     }
+    }
+   ]
+  },
+  {
+   "title": "20th-Century Novels",
+   "items": [
+    {
+     "id": "orwell",
+     "e": "👁️",
+     "name": "1984",
+     "fact": "George Orwell's 1984 (1949) shows a country where the Party watches everyone. Posters warn: \"Big Brother is watching you.\"",
+     "qs": [
+      {
+       "q": "What warning appears on posters in Orwell's 1984?",
+       "a": "\"Big Brother is watching you\"",
+       "w": [
+        "\"Keep calm and carry on\"",
+        "\"Winter is coming\"",
+        "\"Don't panic\""
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who wrote 1984?",
+       "a": "George Orwell",
+       "w": [
+        "Aldous Huxley",
+        "Ray Bradbury",
+        "H. G. Wells"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Which other Orwell book is a fable about farm animals who rebel?",
+      "a": "Animal Farm",
+      "w": [
+       "Watership Down",
+       "Charlotte's Web",
+       "Black Beauty"
+      ],
+      "lv": 2,
+      "x": "In Animal Farm (1945), the pigs take power and declare that \"all animals are equal, but some animals are more equal than others.\""
+     }
+    },
+    {
+     "id": "fahrenheit",
+     "e": "🔥",
+     "name": "Fahrenheit 451",
+     "fact": "In Ray Bradbury's Fahrenheit 451 (1953), firemen don't put out fires: they burn books, which are forbidden.",
+     "qs": [
+      {
+       "q": "What do firemen do in Fahrenheit 451?",
+       "a": "Burn books",
+       "w": [
+        "Put out fires",
+        "Guard libraries",
+        "Fight robots"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does the title Fahrenheit 451 refer to?",
+       "a": "The temperature at which paper burns",
+       "w": [
+        "The year the story is set",
+        "A street address",
+        "A fireman's badge number"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What do the \"book people\" do at the end of Fahrenheit 451?",
+      "a": "Memorize whole books",
+      "w": [
+       "Hide books underground",
+       "Print new books",
+       "Write books in code"
+      ],
+      "lv": 3,
+      "x": "Each member of the group memorizes a book so it won't be lost. Bradbury typed the first draft on a rented typewriter in a library basement, paying 10 cents per half hour."
+     }
+    },
+    {
+     "id": "oldman",
+     "e": "🎣",
+     "name": "The Old Man and the Sea",
+     "fact": "Ernest Hemingway's The Old Man and the Sea (1952) is about Santiago, an old Cuban fisherman who battles a giant marlin for days.",
+     "qs": [
+      {
+       "q": "What huge fish does Santiago catch in The Old Man and the Sea?",
+       "a": "A marlin",
+       "w": [
+        "A shark",
+        "A tuna",
+        "A whale"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which country does The Old Man and the Sea take place?",
+       "a": "Cuba",
+       "w": [
+        "Spain",
+        "Mexico",
+        "The USA"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What happens to Santiago's marlin on the way back to shore?",
+      "a": "Sharks eat it",
+      "w": [
+       "It escapes",
+       "He sells it at sea",
+       "He lets it go"
+      ],
+      "lv": 2,
+      "x": "Only the skeleton reaches the shore. The book won the Pulitzer Prize in 1953, and Hemingway won the Nobel Prize in Literature in 1954."
+     }
+    },
+    {
+     "id": "catcher",
+     "e": "🧢",
+     "name": "The Catcher in the Rye",
+     "fact": "J. D. Salinger's The Catcher in the Rye (1951) is narrated by 16-year-old Holden Caulfield, who wanders New York after being kicked out of school.",
+     "qs": [
+      {
+       "q": "Who narrates The Catcher in the Rye?",
+       "a": "Holden Caulfield",
+       "w": [
+        "Nick Carraway",
+        "Scout Finch",
+        "Huck Finn"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which city does Holden Caulfield wander?",
+       "a": "New York",
+       "w": [
+        "Chicago",
+        "Boston",
+        "San Francisco"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What does Holden keep wondering about the ducks in Central Park?",
+      "a": "Where they go in winter",
+      "w": [
+       "Why they quack",
+       "Who feeds them",
+       "How old they are"
+      ],
+      "lv": 4,
+      "x": "Holden's question about where the ducks go when the pond freezes shows his worry about change and growing up. He wears a red hunting cap."
+     }
+    },
+    {
+     "id": "beloved",
+     "e": "🕯️",
+     "name": "Toni Morrison",
+     "fact": "Toni Morrison wrote Beloved (1987), about a woman who escaped slavery. In 1993 she became the first Black woman to win the Nobel Prize in Literature.",
+     "qs": [
+      {
+       "q": "What was Toni Morrison the first Black woman to win, in 1993?",
+       "a": "The Nobel Prize in Literature",
+       "w": [
+        "An Oscar",
+        "A Grammy",
+        "An Olympic medal"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is Toni Morrison's novel Beloved about?",
+       "a": "A woman who escaped slavery",
+       "w": [
+        "A Civil War general",
+        "A jazz musician",
+        "A New York detective"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which prize did Beloved win in 1988?",
+      "a": "The Pulitzer Prize for Fiction",
+      "w": [
+       "The Newbery Medal",
+       "The Booker Prize",
+       "The Hugo Award"
+      ],
+      "lv": 3,
+      "x": "Beloved was inspired by the true story of Margaret Garner. Morrison also worked for years as a book editor in New York."
+     }
+    },
+    {
+     "id": "uncletom",
+     "e": "📕",
+     "name": "Uncle Tom's Cabin",
+     "fact": "Harriet Beecher Stowe's Uncle Tom's Cabin (1852) showed the cruelty of slavery and became the best-selling novel of the 19th century in America.",
+     "qs": [
+      {
+       "q": "What issue did Uncle Tom's Cabin bring to millions of readers?",
+       "a": "The cruelty of slavery",
+       "w": [
+        "Factory work",
+        "Women's right to vote",
+        "The gold rush"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who wrote Uncle Tom's Cabin?",
+       "a": "Harriet Beecher Stowe",
+       "w": [
+        "Louisa May Alcott",
+        "Harper Lee",
+        "Emily Dickinson"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "According to a famous story, what did Lincoln say when he met Stowe?",
+      "a": "\"So you're the little woman who wrote the book that started this great war\"",
+      "w": [
+       "\"Your book freed the slaves\"",
+       "\"I have never read a better book\"",
+       "\"You should run for Congress\""
+      ],
+      "lv": 4,
+      "x": "The story was told by Stowe's family, and historians aren't sure Lincoln really said it. But the book did turn many Northerners against slavery in the years before the Civil War."
+     }
+    }
+   ]
+  },
+  {
+   "title": "World Literature",
+   "items": [
+    {
+     "id": "quixote",
+     "e": "🐴",
+     "name": "Don Quixote",
+     "fact": "In Miguel de Cervantes's Don Quixote (1605), a Spanish gentleman reads too many knight stories and sets out to be a knight himself with his squire Sancho Panza.",
+     "qs": [
+      {
+       "q": "What does Don Quixote attack, thinking they are giants?",
+       "a": "Windmills",
+       "w": [
+        "Trees",
+        "Castles",
+        "Sheep"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who is Don Quixote's squire?",
+       "a": "Sancho Panza",
+       "w": [
+        "Rocinante",
+        "Dulcinea",
+        "Pancho Villa"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "What is the name of Don Quixote's old horse?",
+      "a": "Rocinante",
+      "w": [
+       "Bucephalus",
+       "Silver",
+       "Babieca"
+      ],
+      "lv": 4,
+      "x": "Rocinante means roughly \"formerly a nag.\" Dulcinea is the farm girl Don Quixote imagines as his noble lady."
+     }
+    },
+    {
+     "id": "miserables",
+     "e": "🥖",
+     "name": "Les Misérables",
+     "fact": "Victor Hugo's Les Misérables (1862) follows Jean Valjean, who spent 19 years in prison after stealing bread, and the policeman Javert, who hunts him.",
+     "qs": [
+      {
+       "q": "What did Jean Valjean steal that sent him to prison?",
+       "a": "A loaf of bread",
+       "w": [
+        "A horse",
+        "Silver candlesticks",
+        "A watch"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who wrote Les Misérables?",
+       "a": "Victor Hugo",
+       "w": [
+        "Alexandre Dumas",
+        "Jules Verne",
+        "Gustave Flaubert"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What does the bishop give Valjean after Valjean steals his silver?",
+      "a": "The silver candlesticks too",
+      "w": [
+       "A prison sentence",
+       "A job",
+       "Nothing"
+      ],
+      "lv": 3,
+      "x": "The bishop tells the police the silver was a gift and adds the candlesticks. This act of mercy changes Valjean's life. Hugo also wrote The Hunchback of Notre-Dame."
+     }
+    },
+    {
+     "id": "warpeace",
+     "e": "⚔️",
+     "name": "War and Peace",
+     "fact": "Leo Tolstoy's War and Peace (1869) follows Russian families during Napoleon's invasion of Russia in 1812. It's one of the longest famous novels.",
+     "qs": [
+      {
+       "q": "Whose invasion of Russia is at the center of War and Peace?",
+       "a": "Napoleon's",
+       "w": [
+        "Hitler's",
+        "Genghis Khan's",
+        "Charles XII's"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who wrote War and Peace?",
+       "a": "Leo Tolstoy",
+       "w": [
+        "Fyodor Dostoevsky",
+        "Anton Chekhov",
+        "Alexander Pushkin"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "About how many characters appear in War and Peace?",
+      "a": "More than 500",
+      "w": [
+       "About 20",
+       "About 50",
+       "About 5,000"
+      ],
+      "lv": 4,
+      "x": "War and Peace has more than 500 characters, many based on real people. Tolstoy's wife copied the huge manuscript by hand several times."
+     }
+    },
+    {
+     "id": "crime",
+     "e": "🪓",
+     "name": "Crime and Punishment",
+     "fact": "In Fyodor Dostoevsky's Crime and Punishment (1866), the poor student Raskolnikov commits a murder in St. Petersburg and is tormented by guilt.",
+     "qs": [
+      {
+       "q": "Who wrote Crime and Punishment?",
+       "a": "Fyodor Dostoevsky",
+       "w": [
+        "Leo Tolstoy",
+        "Nikolai Gogol",
+        "Ivan Turgenev"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which city does Crime and Punishment take place?",
+       "a": "St. Petersburg",
+       "w": [
+        "Moscow",
+        "Paris",
+        "Vienna"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What is the name of the student who commits the crime in Crime and Punishment?",
+      "a": "Raskolnikov",
+      "w": [
+       "Karamazov",
+       "Oblomov",
+       "Onegin"
+      ],
+      "lv": 3,
+      "x": "Rodion Raskolnikov thinks great people may break rules for a higher goal. The detective Porfiry Petrovich catches him not with evidence but with psychology."
+     }
+    },
+    {
+     "id": "littleprince",
+     "e": "🌹",
+     "name": "The Little Prince",
+     "fact": "In Antoine de Saint-Exupéry's The Little Prince (1943), a pilot stranded in the Sahara meets a boy from a tiny asteroid who loves a single rose.",
+     "qs": [
+      {
+       "q": "What does the Little Prince love on his tiny planet?",
+       "a": "A rose",
+       "w": [
+        "A sheep",
+        "A fox",
+        "A baobab"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where does the pilot meet the Little Prince?",
+       "a": "In the Sahara Desert",
+       "w": [
+        "In Paris",
+        "On the Moon",
+        "At sea"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In which city was The Little Prince first published?",
+      "a": "New York",
+      "w": [
+       "Paris",
+       "London",
+       "Montreal"
+      ],
+      "lv": 4,
+      "x": "Saint-Exupéry wrote the book while living in the US during World War II. He was a pilot himself and once crashed in the Sahara. \"What is essential is invisible to the eye,\" says the fox."
+     }
+    },
+    {
+     "id": "dante",
+     "e": "🔥",
+     "name": "The Divine Comedy",
+     "fact": "Dante Alighieri's The Divine Comedy (early 1300s) describes a journey through Hell, Purgatory and Paradise. The Roman poet Virgil guides Dante through Hell.",
+     "qs": [
+      {
+       "q": "Who guides Dante through Hell in The Divine Comedy?",
+       "a": "The poet Virgil",
+       "w": [
+        "Homer",
+        "Julius Caesar",
+        "Saint Peter"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How many circles of Hell are there in Dante's Inferno?",
+       "a": "Nine",
+       "w": [
+        "Three",
+        "Seven",
+        "Twelve"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which language did Dante write The Divine Comedy in, unusually for his time?",
+      "a": "Italian",
+      "w": [
+       "Latin",
+       "Greek",
+       "French"
+      ],
+      "lv": 4,
+      "x": "Serious books were usually written in Latin, but Dante used the Tuscan dialect of everyday people. His poem helped make it the basis of modern Italian."
+     }
+    }
+   ]
+  }
+ ]
+}

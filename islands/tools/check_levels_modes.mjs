@@ -26,7 +26,7 @@ const port = server.address().port;
 const browser = await puppeteer.launch({ executablePath: chrome, headless: true, args: ['--no-sandbox'] });
 const page = await browser.newPage();
 page.on('pageerror', (e) => console.log('page error:', e.message));
-await page.goto('http://127.0.0.1:' + port + '/index.html#test', { waitUntil: 'domcontentloaded' });
+await page.goto('http://127.0.0.1:' + port + '/index.html#test' + (process.env.ISL_LANG === 'en' ? '&lang=en' : ''), { waitUntil: 'domcontentloaded' });
 await page.waitForFunction(() => window.ISL && window.ISL.LESSONS && window.ISL.LESSONS.math && window.Compete, { timeout: 60000 });
 
 const report = await page.evaluate(() => {

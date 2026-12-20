@@ -1,0 +1,2453 @@
+{
+ "lessons": [
+  {
+   "title": "The Ancient World",
+   "items": [
+    {
+     "id": "pyramid",
+     "e": "🏜️",
+     "name": "Great Pyramid of Giza",
+     "fact": "The Great Pyramid of Giza was built in Egypt about 4,500 years ago. It is the only one of the Seven Wonders of the Ancient World still standing.",
+     "qs": [
+      {
+       "q": "In which country is the Great Pyramid of Giza?",
+       "a": "Egypt",
+       "w": [
+        "Mexico",
+        "Greece",
+        "Iraq"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which of the Seven Wonders of the Ancient World still stands today?",
+       "a": "The Great Pyramid of Giza",
+       "w": [
+        "The Colossus of Rhodes",
+        "The Hanging Gardens",
+        "The Lighthouse of Alexandria"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "For about how long was the Great Pyramid the tallest building in the world?",
+       "a": "About 3,800 years",
+       "w": [
+        "About 100 years",
+        "About 500 years",
+        "About 10,000 years"
+       ],
+       "lv": 4,
+       "x": "The pyramid was built around 2560 BC. Only the spire of Lincoln Cathedral in England, finished around 1311, rose higher."
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "What was the name of the pharaoh for whom the Great Pyramid was built?",
+      "a": "Khufu",
+      "w": [
+       "Tutankhamun",
+       "Ramesses II",
+       "Akhenaten"
+      ],
+      "lv": 3,
+      "x": "Cheops is the Greek form of the Egyptian name Khufu. The pyramid is about 4,500 years old."
+     }
+    },
+    {
+     "id": "pharaoh",
+     "e": "👑",
+     "name": "Pharaohs",
+     "fact": "The rulers of ancient Egypt were called pharaohs. The tomb of Tutankhamun was found almost untouched in 1922.",
+     "qs": [
+      {
+       "q": "What were the kings of ancient Egypt called?",
+       "a": "Pharaohs",
+       "w": [
+        "Emperors",
+        "Sultans",
+        "Consuls"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Whose tomb was found almost untouched in 1922?",
+       "a": "Tutankhamun's",
+       "w": [
+        "Ramesses's",
+        "Cleopatra's",
+        "Khufu's"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "How were Egyptian hieroglyphs finally deciphered?",
+      "a": "Champollion read them using the Rosetta Stone",
+      "w": [
+       "From a dictionary in the Library of Alexandria",
+       "Arab scholars translated them in the Middle Ages",
+       "They still can't be read"
+      ],
+      "lv": 3,
+      "x": "The Rosetta Stone has the same decree in hieroglyphs, Demotic script and Greek. By comparing them, Champollion read the hieroglyphs in 1822."
+     }
+    },
+    {
+     "id": "olympia",
+     "e": "🏅",
+     "name": "The Ancient Olympics",
+     "fact": "The first recorded Olympic Games were held in ancient Greece in 776 BC at Olympia.",
+     "qs": [
+      {
+       "q": "Where did the Olympic Games begin?",
+       "a": "In ancient Greece",
+       "w": [
+        "In ancient Rome",
+        "In Egypt",
+        "In China"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What was the name of the place where the ancient Olympic Games were held?",
+       "a": "Olympia",
+       "w": [
+        "Athens",
+        "Sparta",
+        "Troy"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "To which god were the ancient Olympic Games dedicated?",
+      "a": "Zeus",
+      "w": [
+       "Apollo",
+       "Ares",
+       "Poseidon"
+      ],
+      "lv": 2,
+      "x": "The games were held at the sanctuary of Zeus in Olympia. Its temple held Phidias's statue of Zeus, one of the Seven Wonders."
+     }
+    },
+    {
+     "id": "rome",
+     "e": "🏛️",
+     "name": "Ancient Rome",
+     "fact": "According to legend, Rome was founded by the twins Romulus and Remus, who were raised by a she-wolf. The Colosseum held about 50,000 spectators.",
+     "qs": [
+      {
+       "q": "According to legend, what animal fed Romulus and Remus?",
+       "a": "A she-wolf",
+       "w": [
+        "A bear",
+        "A lioness",
+        "A goat"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is the giant amphitheater in Rome called?",
+       "a": "The Colosseum",
+       "w": [
+        "The Parthenon",
+        "The Acropolis",
+        "The Pantheon"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "Who was the first Roman emperor?",
+      "a": "Augustus",
+      "w": [
+       "Julius Caesar",
+       "Nero",
+       "Romulus"
+      ],
+      "lv": 3,
+      "x": "Octavian, Caesar's adopted son, defeated his rivals and took the title Augustus in 27 BC. Caesar himself was never emperor."
+     }
+    },
+    {
+     "id": "wall",
+     "e": "🧱",
+     "name": "Great Wall of China",
+     "fact": "The Great Wall was built and rebuilt over more than 2,000 years. It stretches for thousands of miles and protected China from nomads.",
+     "qs": [
+      {
+       "q": "What did the Great Wall of China protect against?",
+       "a": "Nomad raiders",
+       "w": [
+        "Floods",
+        "Pirates",
+        "Wild animals"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "For how long was the Great Wall of China built?",
+       "a": "More than 2,000 years",
+       "w": [
+        "10 years",
+        "100 years",
+        "50 years"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "What was added to the mortar of some parts of the Great Wall of China?",
+      "a": "Sticky rice",
+      "w": [
+       "Tar",
+       "Volcanic ash cement",
+       "Straw and clay only"
+      ],
+      "lv": 4,
+      "x": "Ming dynasty builders mixed sticky rice soup into lime mortar. It turned out stronger and more water-resistant."
+     }
+    },
+    {
+     "id": "troy",
+     "e": "🐎",
+     "name": "The Trojan Horse",
+     "fact": "The Greeks hid inside a huge wooden horse to capture the city of Troy. Homer told of the Trojan War.",
+     "qs": [
+      {
+       "q": "What did the Greeks leave for the Trojans as a \"gift\"?",
+       "a": "A wooden horse",
+       "w": [
+        "A golden statue",
+        "A ship",
+        "An elephant"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which poet told the story of the Trojan War?",
+       "a": "Homer",
+       "w": [
+        "Aesop",
+        "Socrates",
+        "Plato"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "Who found the ruins of Troy in the 1800s?",
+      "a": "Heinrich Schliemann",
+      "w": [
+       "Howard Carter",
+       "Arthur Evans",
+       "Jean-François Champollion"
+      ],
+      "lv": 3,
+      "x": "The German businessman Schliemann trusted Homer and dug at the hill of Hisarlik in Turkey. He found Troy but damaged the upper layers with his digging."
+     }
+    }
+   ]
+  },
+  {
+   "title": "The Middle Ages",
+   "items": [
+    {
+     "id": "knights",
+     "e": "🛡️",
+     "name": "Knights",
+     "fact": "Knights were warriors in armor who served a king or lord. Many lived in castles surrounded by a moat.",
+     "qs": [
+      {
+       "q": "What surrounded many castles for protection?",
+       "a": "A moat filled with water",
+       "w": [
+        "A garden",
+        "A field",
+        "A forest"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What was a knight's protective metal clothing called?",
+       "a": "Armor",
+       "w": [
+        "A robe",
+        "A tunic",
+        "A toga"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "About how much did a full suit of plate armor weigh?",
+      "a": "45–55 pounds",
+      "w": [
+       "180–220 pounds",
+       "10 pounds",
+       "110–130 pounds"
+      ],
+      "lv": 3,
+      "x": "The weight was spread over the whole body, so a knight could run and mount a horse on his own. The story that knights were lifted onto horses with a crane is a myth."
+     }
+    },
+    {
+     "id": "vikings",
+     "e": "⛵",
+     "name": "Vikings",
+     "fact": "The Vikings were seafarers from Scandinavia. Around the year 1000, Leif Erikson reached North America, 500 years before Columbus.",
+     "qs": [
+      {
+       "q": "Where did the Vikings come from?",
+       "a": "Scandinavia",
+       "w": [
+        "Spain",
+        "Africa",
+        "India"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which Viking was the first to reach North America?",
+       "a": "Leif Erikson",
+       "w": [
+        "Rurik",
+        "Erik the Red",
+        "Ragnar"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "What was the name of the Viking guard of the emperors in Constantinople?",
+      "a": "The Varangian Guard",
+      "w": [
+       "The Praetorian Guard",
+       "The Janissaries",
+       "The Mamluks"
+      ],
+      "lv": 3,
+      "x": "Byzantine emperors trusted the Varangians more than local guards. The Vikings even carved runes into the marble of the Hagia Sophia."
+     }
+    },
+    {
+     "id": "magnacarta",
+     "e": "📜",
+     "name": "Magna Carta",
+     "fact": "In 1215, English barons forced King John to sign the Magna Carta, which said that even the king must obey the law. It inspired the US Constitution and Bill of Rights.",
+     "qs": [
+      {
+       "q": "Which English king had to accept the Magna Carta in 1215?",
+       "a": "King John",
+       "w": [
+        "Richard the Lionheart",
+        "Henry VIII",
+        "William the Conqueror"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What big idea did the Magna Carta establish?",
+       "a": "Even the king must obey the law",
+       "w": [
+        "Kings rule by God's will",
+        "Everyone must pay the same tax",
+        "Women can vote"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In which year was the Magna Carta sealed?",
+      "a": "1215",
+      "w": [
+       "1066",
+       "1492",
+       "1415"
+      ],
+      "lv": 3,
+      "x": "King John sealed it at Runnymede, near the Thames. One of the four surviving 1297 copies is on display at the National Archives in Washington, D.C."
+     }
+    },
+    {
+     "id": "blackdeath",
+     "e": "🐀",
+     "name": "The Black Death",
+     "fact": "The Black Death, a plague, swept through Europe from 1347 to 1351 and killed about a third of its people. Fleas on rats spread the disease.",
+     "qs": [
+      {
+       "q": "About what share of Europe's people died in the Black Death?",
+       "a": "About a third",
+       "w": [
+        "About one in a hundred",
+        "About half of all children only",
+        "Almost everyone"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What spread the Black Death?",
+       "a": "Fleas carried by rats",
+       "w": [
+        "Bad water",
+        "Mosquitoes",
+        "Spoiled bread"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What does the word \"quarantine\" come from?",
+      "a": "The Italian for \"forty days\" of isolation",
+      "w": [
+       "The Latin for \"plague\"",
+       "The name of a doctor",
+       "The French for \"closed door\""
+      ],
+      "lv": 4,
+      "x": "During plague outbreaks, Venice made arriving ships wait 40 days, \"quaranta giorni,\" before landing."
+     }
+    },
+    {
+     "id": "crusades",
+     "e": "⚔️",
+     "name": "The Crusades",
+     "fact": "The Crusades were a series of religious wars from 1096 to 1291 in which European armies fought for control of Jerusalem.",
+     "qs": [
+      {
+       "q": "Which city were the Crusades mainly fought over?",
+       "a": "Jerusalem",
+       "w": [
+        "Rome",
+        "Constantinople",
+        "Paris"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which English king was called \"the Lionheart\" and fought in the Crusades?",
+       "a": "Richard I",
+       "w": [
+        "John",
+        "Henry II",
+        "Edward I"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which Muslim leader recaptured Jerusalem in 1187?",
+      "a": "Saladin",
+      "w": [
+       "Suleiman the Magnificent",
+       "Genghis Khan",
+       "Harun al-Rashid"
+      ],
+      "lv": 3,
+      "x": "Saladin, Sultan of Egypt and Syria, won Jerusalem back from the crusaders. Even his enemies praised him for his mercy."
+     }
+    },
+    {
+     "id": "joan",
+     "e": "🏳️",
+     "name": "Joan of Arc",
+     "fact": "Joan of Arc was a French peasant girl who led the French army to victory at Orléans in 1429, during the Hundred Years' War with England.",
+     "qs": [
+      {
+       "q": "Which country did Joan of Arc fight for?",
+       "a": "France",
+       "w": [
+        "England",
+        "Spain",
+        "Italy"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which city did Joan of Arc help free in 1429?",
+       "a": "Orléans",
+       "w": [
+        "Paris",
+        "London",
+        "Rome"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "About how old was Joan of Arc when she died in 1431?",
+      "a": "19",
+      "w": [
+       "12",
+       "35",
+       "50"
+      ],
+      "lv": 3,
+      "x": "Joan was captured, tried by a pro-English court and burned at the stake in Rouen. In 1920 she was declared a saint."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Great Explorers",
+   "items": [
+    {
+     "id": "columbus",
+     "e": "🧭",
+     "name": "Columbus",
+     "fact": "In 1492, Christopher Columbus sailed across the Atlantic and reached the Americas, believing he had reached Asia.",
+     "qs": [
+      {
+       "q": "In which year did Columbus first reach the Americas?",
+       "a": "1492",
+       "w": [
+        "1242",
+        "1612",
+        "1812"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where did Columbus think he had arrived?",
+       "a": "Asia, the \"Indies\"",
+       "w": [
+        "Africa",
+        "Australia",
+        "Antarctica"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "What was the name of Columbus's flagship?",
+      "a": "The Santa María",
+      "w": [
+       "The Victoria",
+       "The Pinta",
+       "The Mayflower"
+      ],
+      "lv": 2,
+      "x": "The Santa María was the largest ship of the voyage. On Christmas 1492 it ran aground off Haiti and was lost."
+     }
+    },
+    {
+     "id": "magellan",
+     "e": "🌍",
+     "name": "Magellan",
+     "fact": "Ferdinand Magellan's expedition made the first voyage around the world (1519–1522).",
+     "qs": [
+      {
+       "q": "Whose expedition first sailed around the world?",
+       "a": "Magellan's",
+       "w": [
+        "Columbus's",
+        "Cook's",
+        "Vasco da Gama's"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "About how long did the first voyage around the world take?",
+       "a": "About 3 years",
+       "w": [
+        "3 months",
+        "10 years",
+        "1 month"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "What happened to Magellan himself during the voyage?",
+      "a": "He was killed in the Philippines",
+      "w": [
+       "He returned to Spain a hero",
+       "He stayed in Brazil",
+       "He drowned off Cape Horn"
+      ],
+      "lv": 2,
+      "x": "Magellan was killed in 1521 in a battle on the island of Mactan. Juan Sebastián Elcano completed the voyage."
+     }
+    },
+    {
+     "id": "printing",
+     "e": "📖",
+     "name": "The Printing Press",
+     "fact": "Around 1450, Johannes Gutenberg invented a printing press with movable metal type in Germany. Books became cheap enough for many people.",
+     "qs": [
+      {
+       "q": "Who invented the printing press in Europe?",
+       "a": "Johannes Gutenberg",
+       "w": [
+        "Isaac Newton",
+        "Thomas Edison",
+        "Galileo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which country did Gutenberg build his printing press?",
+       "a": "Germany",
+       "w": [
+        "Italy",
+        "England",
+        "France"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "What was the first major book Gutenberg printed?",
+      "a": "The Bible",
+      "w": [
+       "The Quran",
+       "The Iliad",
+       "A Latin dictionary"
+      ],
+      "lv": 3,
+      "x": "The Gutenberg Bible came out around 1455 in about 180 copies. About 50 survive, and each is worth millions of dollars."
+     }
+    },
+    {
+     "id": "lewisclark",
+     "e": "🛶",
+     "name": "Lewis and Clark",
+     "fact": "In 1804–1806, Meriwether Lewis and William Clark led an expedition across the American West to the Pacific Ocean, sent by President Thomas Jefferson.",
+     "qs": [
+      {
+       "q": "Which president sent Lewis and Clark to explore the West?",
+       "a": "Thomas Jefferson",
+       "w": [
+        "George Washington",
+        "Abraham Lincoln",
+        "John Adams"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which ocean did Lewis and Clark reach?",
+       "a": "The Pacific",
+       "w": [
+        "The Atlantic",
+        "The Arctic",
+        "The Indian"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Which Shoshone woman guided and translated for Lewis and Clark?",
+      "a": "Sacagawea",
+      "w": [
+       "Pocahontas",
+       "Squanto",
+       "Tecumseh"
+      ],
+      "lv": 2,
+      "x": "Sacagawea traveled with her baby son. Her face appears on the US golden dollar coin issued in 2000."
+     }
+    },
+    {
+     "id": "southpole",
+     "e": "❄️",
+     "name": "The South Pole",
+     "fact": "The Norwegian explorer Roald Amundsen was the first to reach the South Pole, in 1911.",
+     "qs": [
+      {
+       "q": "Who was first to reach the South Pole?",
+       "a": "Roald Amundsen",
+       "w": [
+        "Robert Scott",
+        "Fridtjof Nansen",
+        "James Cook"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which country was Roald Amundsen from?",
+       "a": "Norway",
+       "w": [
+        "England",
+        "Sweden",
+        "Russia"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "Who reached the South Pole second and died on the way back?",
+      "a": "Robert Falcon Scott",
+      "w": [
+       "Ernest Shackleton",
+       "Fridtjof Nansen",
+       "Roald Amundsen"
+      ],
+      "lv": 3,
+      "x": "Scott arrived a month after Amundsen and found the Norwegian flag. All five men of his team died of cold and hunger on the return trip."
+     }
+    },
+    {
+     "id": "everest",
+     "e": "🏔️",
+     "name": "Mount Everest",
+     "fact": "In 1953, Edmund Hillary and Tenzing Norgay became the first to climb Mount Everest, the highest mountain on Earth.",
+     "qs": [
+      {
+       "q": "Who first climbed Mount Everest?",
+       "a": "Hillary and Tenzing",
+       "w": [
+        "Amundsen and Scott",
+        "Gagarin and Titov",
+        "Armstrong and Aldrin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which year was Mount Everest first climbed?",
+       "a": "1953",
+       "w": [
+        "1911",
+        "1961",
+        "1890"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "Who climbed Everest together with Edmund Hillary?",
+      "a": "Tenzing Norgay",
+      "w": [
+       "Reinhold Messner",
+       "George Mallory",
+       "Jim Whittaker"
+      ],
+      "lv": 3,
+      "x": "On May 29, 1953, New Zealander Hillary and the Sherpa Tenzing Norgay reached the summit. For years they wouldn't say which of them stepped on top first."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Birth of the United States",
+   "items": [
+    {
+     "id": "mayflower",
+     "e": "⛵",
+     "name": "The Mayflower",
+     "fact": "In 1620, the Pilgrims sailed from England on the Mayflower and founded Plymouth Colony in Massachusetts. In 1621 they shared a harvest feast with the Wampanoag people.",
+     "qs": [
+      {
+       "q": "Which ship carried the Pilgrims to America in 1620?",
+       "a": "The Mayflower",
+       "w": [
+        "The Santa María",
+        "The Titanic",
+        "The Constitution"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which colony did the Pilgrims found?",
+       "a": "Plymouth",
+       "w": [
+        "Jamestown",
+        "New Amsterdam",
+        "Boston"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which Native American people shared the 1621 harvest feast with the Pilgrims?",
+      "a": "The Wampanoag",
+      "w": [
+       "The Cherokee",
+       "The Sioux",
+       "The Apache"
+      ],
+      "lv": 3,
+      "x": "The Wampanoag leader Massasoit came with about 90 men. This feast is remembered as the first Thanksgiving."
+     }
+    },
+    {
+     "id": "teaparty",
+     "e": "☕",
+     "name": "The Boston Tea Party",
+     "fact": "In 1773, colonists protesting British taxes dumped 342 chests of tea into Boston Harbor. Their slogan was \"No taxation without representation.\"",
+     "qs": [
+      {
+       "q": "What did colonists throw into Boston Harbor in 1773?",
+       "a": "Tea",
+       "w": [
+        "Coffee",
+        "Gold",
+        "Guns"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What was the colonists' famous slogan?",
+       "a": "\"No taxation without representation\"",
+       "w": [
+        "\"Liberty or death to all kings\"",
+        "\"Tea for two\"",
+        "\"Remember the Alamo\""
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "How many chests of tea were dumped in the Boston Tea Party?",
+      "a": "342",
+      "w": [
+       "12",
+       "1,000",
+       "76"
+      ],
+      "lv": 4,
+      "x": "The tea belonged to the British East India Company. Some of the protesters were disguised as Mohawk warriors."
+     }
+    },
+    {
+     "id": "declaration",
+     "e": "🖋️",
+     "name": "Declaration of Independence",
+     "fact": "On July 4, 1776, the Continental Congress adopted the Declaration of Independence, written mainly by Thomas Jefferson. Americans celebrate this day as Independence Day.",
+     "qs": [
+      {
+       "q": "Who was the main author of the Declaration of Independence?",
+       "a": "Thomas Jefferson",
+       "w": [
+        "George Washington",
+        "Benjamin Franklin",
+        "Abraham Lincoln"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "On what date do Americans celebrate Independence Day?",
+       "a": "July 4",
+       "w": [
+        "June 14",
+        "November 11",
+        "February 22"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Whose signature on the Declaration of Independence is the largest?",
+      "a": "John Hancock's",
+      "w": [
+       "Thomas Jefferson's",
+       "Benjamin Franklin's",
+       "John Adams's"
+      ],
+      "lv": 3,
+      "x": "Hancock, the president of Congress, signed first and very big. \"Put your John Hancock here\" still means \"sign here.\""
+     }
+    },
+    {
+     "id": "washington",
+     "e": "🎖️",
+     "name": "George Washington",
+     "fact": "George Washington led the Continental Army in the Revolutionary War and became the first president of the United States in 1789.",
+     "qs": [
+      {
+       "q": "Who was the first president of the United States?",
+       "a": "George Washington",
+       "w": [
+        "Thomas Jefferson",
+        "John Adams",
+        "Benjamin Franklin"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which army did George Washington lead in the Revolutionary War?",
+       "a": "The Continental Army",
+       "w": [
+        "The Union Army",
+        "The British Army",
+        "The Confederate Army"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which icy river did Washington cross on Christmas night 1776 to attack Trenton?",
+      "a": "The Delaware",
+      "w": [
+       "The Potomac",
+       "The Hudson",
+       "The Mississippi"
+      ],
+      "lv": 3,
+      "x": "After the surprise crossing, Washington's troops captured about 900 Hessian soldiers at Trenton, New Jersey. The victory lifted the spirit of the army."
+     }
+    },
+    {
+     "id": "constitution",
+     "e": "📜",
+     "name": "The Constitution",
+     "fact": "The US Constitution was written in Philadelphia in 1787. It is the oldest written national constitution still in use. The first ten amendments are called the Bill of Rights.",
+     "qs": [
+      {
+       "q": "In which city was the US Constitution written?",
+       "a": "Philadelphia",
+       "w": [
+        "Boston",
+        "New York",
+        "Washington, D.C."
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What are the first ten amendments to the Constitution called?",
+       "a": "The Bill of Rights",
+       "w": [
+        "The Magna Carta",
+        "The Federalist Papers",
+        "The Articles of Confederation"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What are the three branches of the US government?",
+      "a": "Legislative, executive and judicial",
+      "w": [
+       "Army, navy and air force",
+       "Federal, state and city",
+       "House, Senate and Cabinet"
+      ],
+      "lv": 2,
+      "x": "Congress makes the laws, the president carries them out and the courts interpret them. Each branch can check the others."
+     }
+    },
+    {
+     "id": "franklin",
+     "e": "🪁",
+     "name": "Benjamin Franklin",
+     "fact": "Benjamin Franklin was a printer, inventor and Founding Father. He flew a kite in a storm to show that lightning is electricity and invented the lightning rod.",
+     "qs": [
+      {
+       "q": "What did Benjamin Franklin show with his kite experiment?",
+       "a": "That lightning is electricity",
+       "w": [
+        "That wind can lift people",
+        "That the Earth is round",
+        "That storms come from the ocean"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which invention of Benjamin Franklin protects buildings in storms?",
+       "a": "The lightning rod",
+       "w": [
+        "The umbrella",
+        "The fire hydrant",
+        "The barometer"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Whose portrait is on the US $100 bill?",
+      "a": "Benjamin Franklin's",
+      "w": [
+       "George Washington's",
+       "Abraham Lincoln's",
+       "Alexander Hamilton's"
+      ],
+      "lv": 2,
+      "x": "Franklin was never president, but he is one of only two non-presidents on current US paper money. The other is Alexander Hamilton on the $10 bill."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Civil War and the West",
+   "items": [
+    {
+     "id": "lincoln",
+     "e": "🎩",
+     "name": "Abraham Lincoln",
+     "fact": "Abraham Lincoln, the 16th president, led the United States through the Civil War. He grew up in a log cabin and was largely self-taught.",
+     "qs": [
+      {
+       "q": "Which war did Abraham Lincoln lead the country through?",
+       "a": "The Civil War",
+       "w": [
+        "The Revolutionary War",
+        "World War I",
+        "The War of 1812"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which number president was Abraham Lincoln?",
+       "a": "16th",
+       "w": [
+        "1st",
+        "10th",
+        "32nd"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which short speech did Lincoln give in 1863, beginning \"Four score and seven years ago\"?",
+      "a": "The Gettysburg Address",
+      "w": [
+       "The Emancipation Proclamation",
+       "His first inaugural address",
+       "The House Divided speech"
+      ],
+      "lv": 2,
+      "x": "The Gettysburg Address is only about 270 words and took about two minutes. \"Four score and seven\" means 87 years: back to 1776."
+     }
+    },
+    {
+     "id": "civilwar",
+     "e": "🇺🇸",
+     "name": "The Civil War",
+     "fact": "The American Civil War (1861–1865) was fought between the Union in the North and the Confederacy in the South, mainly over slavery. The Union won.",
+     "qs": [
+      {
+       "q": "Who fought in the American Civil War?",
+       "a": "The North and the South",
+       "w": [
+        "The US and Britain",
+        "The East and the West",
+        "The US and Mexico"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which side won the Civil War?",
+       "a": "The Union",
+       "w": [
+        "The Confederacy",
+        "Neither",
+        "Britain"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "At which courthouse did General Lee surrender to General Grant in 1865?",
+      "a": "Appomattox Court House",
+      "w": [
+       "Gettysburg",
+       "Fort Sumter",
+       "Yorktown"
+      ],
+      "lv": 3,
+      "x": "Lee surrendered in April 1865 in Appomattox, Virginia. Grant let the Confederate soldiers keep their horses for spring planting."
+     }
+    },
+    {
+     "id": "tubman",
+     "e": "🕯️",
+     "name": "Harriet Tubman",
+     "fact": "Harriet Tubman escaped slavery in 1849 and then went back about 13 times to guide others to freedom on the Underground Railroad.",
+     "qs": [
+      {
+       "q": "What was the Underground Railroad?",
+       "a": "A secret network that helped people escape slavery",
+       "w": [
+        "The first subway in America",
+        "A railroad built by miners",
+        "A tunnel under the Mississippi"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What was Harriet Tubman famous for?",
+       "a": "Guiding enslaved people to freedom",
+       "w": [
+        "Writing the national anthem",
+        "Inventing the telephone",
+        "Exploring the West"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "What did Harriet Tubman do during the Civil War?",
+      "a": "She worked as a Union spy and scout",
+      "w": [
+       "She was a Confederate general",
+       "She was a newspaper editor in Boston",
+       "She sailed to England for help"
+      ],
+      "lv": 3,
+      "x": "In 1863 Tubman helped lead the Combahee River Raid in South Carolina, which freed more than 700 enslaved people."
+     }
+    },
+    {
+     "id": "goldrush",
+     "e": "⛏️",
+     "name": "The California Gold Rush",
+     "fact": "After gold was found at Sutter's Mill in 1848, about 300,000 people rushed to California. The newcomers of 1849 were called \"forty-niners.\"",
+     "qs": [
+      {
+       "q": "What were the gold seekers who came to California in 1849 called?",
+       "a": "Forty-niners",
+       "w": [
+        "Pioneers",
+        "Cowboys",
+        "Pilgrims"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where was gold found in 1848, starting the Gold Rush?",
+       "a": "At Sutter's Mill, California",
+       "w": [
+        "In Alaska",
+        "In Texas",
+        "In the Black Hills"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which San Francisco NFL team is named after the gold seekers?",
+      "a": "The 49ers",
+      "w": [
+       "The Raiders",
+       "The Chargers",
+       "The Rams"
+      ],
+      "lv": 2,
+      "x": "San Francisco grew from about 1,000 people to about 25,000 in a few years. Its football team, the 49ers, honors the gold seekers."
+     }
+    },
+    {
+     "id": "oregontrail",
+     "e": "🐂",
+     "name": "The Oregon Trail",
+     "fact": "From the 1840s, hundreds of thousands of settlers crossed the continent in covered wagons along the Oregon Trail, a journey of about 2,000 miles.",
+     "qs": [
+      {
+       "q": "How did most settlers travel on the Oregon Trail?",
+       "a": "In covered wagons",
+       "w": [
+        "By train",
+        "By steamboat",
+        "On foot only"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "About how long was the Oregon Trail?",
+       "a": "About 2,000 miles",
+       "w": [
+        "About 200 miles",
+        "About 10,000 miles",
+        "About 500 miles"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "About how long did the trip on the Oregon Trail usually take?",
+      "a": "About 4 to 6 months",
+      "w": [
+       "About 2 weeks",
+       "About 2 years",
+       "About 3 days"
+      ],
+      "lv": 3,
+      "x": "Wagons usually traveled 15 to 20 miles a day, pulled by oxen. Many settlers walked beside the wagon most of the way."
+     }
+    },
+    {
+     "id": "alaska",
+     "e": "🐻",
+     "name": "The Alaska Purchase",
+     "fact": "In 1867, the United States bought Alaska from Russia for $7.2 million, about two cents an acre.",
+     "qs": [
+      {
+       "q": "From which country did the US buy Alaska?",
+       "a": "Russia",
+       "w": [
+        "Canada",
+        "Britain",
+        "France"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "For how much did the US buy Alaska in 1867?",
+       "a": "$7.2 million",
+       "w": [
+        "$7.2 billion",
+        "$72,000",
+        "$720 million"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What did critics call the Alaska Purchase?",
+      "a": "\"Seward's Folly\"",
+      "w": [
+       "\"Lincoln's Mistake\"",
+       "\"The Ice Box Deal\"",
+       "\"The Polar Bargain\""
+      ],
+      "lv": 3,
+      "x": "Secretary of State William Seward arranged the deal. Critics laughed, but in 1896 gold was found in the Klondike next door, and later oil in Alaska itself."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Inventions",
+   "items": [
+    {
+     "id": "wheel",
+     "e": "🛞",
+     "name": "The Wheel",
+     "fact": "The wheel was invented about 5,500 years ago in Mesopotamia, between the Tigris and Euphrates rivers.",
+     "qs": [
+      {
+       "q": "Where do scientists think the wheel was invented?",
+       "a": "Mesopotamia",
+       "w": [
+        "America",
+        "Australia",
+        "Scandinavia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How old is the wheel?",
+       "a": "About 5,500 years",
+       "w": [
+        "About 500 years",
+        "About 100 years",
+        "About 50,000 years"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "Where was one of the oldest wooden wheels, about 5,100 years old, found?",
+      "a": "In a marsh near Ljubljana, Slovenia",
+      "w": [
+       "In the Great Pyramid",
+       "At Stonehenge",
+       "In the city of Ur"
+      ],
+      "lv": 4,
+      "x": "The Ljubljana wheel survived because the marsh kept the air out. Its axle turned together with the wheel."
+     }
+    },
+    {
+     "id": "paper",
+     "e": "📄",
+     "name": "Paper",
+     "fact": "Paper was invented in ancient China about 2,000 years ago. Before that, Egyptians wrote on papyrus.",
+     "qs": [
+      {
+       "q": "Where was paper invented?",
+       "a": "China",
+       "w": [
+        "Egypt",
+        "Greece",
+        "Rome"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What did ancient Egyptians write on?",
+       "a": "Papyrus",
+       "w": [
+        "Glass",
+        "Birch bark",
+        "Silk"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "Who is credited with inventing paper in China?",
+      "a": "Cai Lun",
+      "w": [
+       "Confucius",
+       "Qin Shi Huang",
+       "Li Bai"
+      ],
+      "lv": 3,
+      "x": "Around AD 105, the official Cai Lun described making paper from bark, rags and old fishing nets. Paper existed before, but he made it cheap."
+     }
+    },
+    {
+     "id": "lamp",
+     "e": "💡",
+     "name": "The Light Bulb",
+     "fact": "Many inventors worked on the electric light bulb. Thomas Edison made a practical, long-lasting bulb in 1879 at his lab in Menlo Park, New Jersey.",
+     "qs": [
+      {
+       "q": "Which American inventor is famous for the light bulb?",
+       "a": "Thomas Edison",
+       "w": [
+        "Henry Ford",
+        "Wilbur Wright",
+        "Samuel Morse"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What was Thomas Edison's lab in New Jersey called?",
+       "a": "Menlo Park",
+       "w": [
+        "Silicon Valley",
+        "Kitty Hawk",
+        "Cape Canaveral"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "What was the problem Edison solved with the light bulb?",
+      "a": "Making it glow for many hours cheaply",
+      "w": [
+       "Making it glow at all",
+       "Making it colored",
+       "Making it run on batteries"
+      ],
+      "lv": 3,
+      "x": "Earlier bulbs burned out fast. Edison's team tested thousands of materials and found that carbonized bamboo could glow for over 1,000 hours."
+     }
+    },
+    {
+     "id": "radio",
+     "e": "📻",
+     "name": "Radio",
+     "fact": "In the 1890s, Guglielmo Marconi sent radio signals without wires. In 1901 he sent a signal across the Atlantic Ocean.",
+     "qs": [
+      {
+       "q": "Who is famous for inventing the radio?",
+       "a": "Guglielmo Marconi",
+       "w": [
+        "Thomas Edison",
+        "Alexander Graham Bell",
+        "Henry Ford"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Across which ocean did Marconi send a radio signal in 1901?",
+       "a": "The Atlantic",
+       "w": [
+        "The Pacific",
+        "The Indian",
+        "The Arctic"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "Which scientist's work later led the US Supreme Court to overturn some of Marconi's radio patents?",
+      "a": "Nikola Tesla's",
+      "w": [
+       "Thomas Edison's",
+       "Albert Einstein's",
+       "Benjamin Franklin's"
+      ],
+      "lv": 4,
+      "x": "In 1943 the Supreme Court ruled that some of Marconi's patent claims were not new, partly because of earlier work by Tesla and others. Marconi had won the Nobel Prize in 1909."
+     }
+    },
+    {
+     "id": "plane",
+     "e": "✈️",
+     "name": "The Airplane",
+     "fact": "In 1903, the Wright brothers made the first controlled flight in a powered airplane at Kitty Hawk, North Carolina.",
+     "qs": [
+      {
+       "q": "Who made the first powered airplane flight?",
+       "a": "The Wright brothers",
+       "w": [
+        "The Lumière brothers",
+        "The Grimm brothers",
+        "The Montgolfier brothers"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which year did the first powered airplane fly?",
+       "a": "1903",
+       "w": [
+        "1803",
+        "1957",
+        "1869"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "How long did the Wright brothers' first flight last?",
+      "a": "12 seconds",
+      "w": [
+       "12 minutes",
+       "2 hours",
+       "1 minute"
+      ],
+      "lv": 3,
+      "x": "On December 17, 1903, Orville Wright flew 120 feet in 12 seconds. The longest flight that day lasted 59 seconds."
+     }
+    },
+    {
+     "id": "phone",
+     "e": "☎️",
+     "name": "The Telephone",
+     "fact": "Alexander Graham Bell received a patent for the telephone in 1876. The first telephones sent voices along wires.",
+     "qs": [
+      {
+       "q": "Who received a patent for the telephone in 1876?",
+       "a": "Alexander Graham Bell",
+       "w": [
+        "Thomas Edison",
+        "Guglielmo Marconi",
+        "Samuel Morse"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How did the first telephone carry a voice?",
+       "a": "Along wires",
+       "w": [
+        "By radio",
+        "By satellite",
+        "By mail"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "What were the first words Bell spoke over the telephone?",
+      "a": "\"Mr. Watson, come here, I want to see you.\"",
+      "w": [
+       "\"Hello, can you hear me, Mr. Watson?\"",
+       "\"What hath God wrought!\"",
+       "\"Mary had a little lamb.\""
+      ],
+      "lv": 4,
+      "x": "In March 1876 Bell called his assistant from the next room. \"What hath God wrought\" was Morse's first telegraph message, and \"Mary had a little lamb\" was Edison's first phonograph recording."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Wonders of History",
+   "items": [
+    {
+     "id": "mendeleev",
+     "e": "🧪",
+     "name": "The Periodic Table",
+     "fact": "In 1869, the Russian chemist Dmitri Mendeleev arranged the chemical elements into the periodic table.",
+     "qs": [
+      {
+       "q": "Who created the periodic table of elements?",
+       "a": "Dmitri Mendeleev",
+       "w": [
+        "Isaac Newton",
+        "Marie Curie",
+        "Albert Einstein"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is arranged in the periodic table?",
+       "a": "Chemical elements",
+       "w": [
+        "Stars",
+        "Plants",
+        "Countries"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "What was brilliant about Mendeleev's 1869 table?",
+      "a": "He left gaps for undiscovered elements and predicted their properties",
+      "w": [
+       "It already had every element",
+       "It followed atomic weight with no exceptions",
+       "He saw the whole table in a dream"
+      ],
+      "lv": 2,
+      "x": "Mendeleev described \"eka-aluminium\" and \"eka-silicon.\" When gallium and germanium were found, their properties matched his predictions."
+     }
+    },
+    {
+     "id": "athens1896",
+     "e": "🏟️",
+     "name": "The Modern Olympics",
+     "fact": "Pierre de Coubertin revived the Olympic Games. The first modern Olympics were held in Athens in 1896.",
+     "qs": [
+      {
+       "q": "Where were the first modern Olympic Games held?",
+       "a": "Athens",
+       "w": [
+        "Paris",
+        "London",
+        "St. Louis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which year were the first modern Olympic Games held?",
+       "a": "1896",
+       "w": [
+        "1776",
+        "1924",
+        "1980"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "Who revived the Olympic Games?",
+      "a": "Pierre de Coubertin",
+      "w": [
+       "King George I of Greece",
+       "The United Nations",
+       "Baron Rothschild"
+      ],
+      "lv": 2,
+      "x": "The French baron Pierre de Coubertin founded the International Olympic Committee in 1894. An American, James Connolly, won the first event of the 1896 Games, the triple jump."
+     }
+    },
+    {
+     "id": "titanic",
+     "e": "🚢",
+     "name": "The Titanic",
+     "fact": "The giant ocean liner Titanic sank in 1912 on its first voyage, after hitting an iceberg on its way to New York.",
+     "qs": [
+      {
+       "q": "Why did the Titanic sink?",
+       "a": "It hit an iceberg",
+       "w": [
+        "It was caught in a hurricane",
+        "Pirates attacked it",
+        "It ran aground"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which year did the Titanic sink?",
+       "a": "1912",
+       "w": [
+        "1812",
+        "1945",
+        "1905"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which ship first came to the rescue of the sinking Titanic?",
+       "a": "The Carpathia",
+       "w": [
+        "The Californian",
+        "The Olympic",
+        "The Lusitania"
+       ],
+       "lv": 4,
+       "x": "The Carpathia raced through the ice at full speed and picked up about 700 people from the lifeboats. The Californian was closer, but its radio operator was asleep."
+      }
+     ],
+     "pi": 32,
+     "qh": {
+      "q": "About how many people died on the Titanic?",
+      "a": "About 1,500",
+      "w": [
+       "About 300",
+       "About 3,000",
+       "About 700"
+      ],
+      "lv": 3,
+      "x": "About 2,200 people were on board, and there were lifeboats for only about half. About 700 survived."
+     }
+    },
+    {
+     "id": "eiffel",
+     "e": "🗼",
+     "name": "The Eiffel Tower",
+     "fact": "The Eiffel Tower was built in Paris for the World's Fair of 1889. It was supposed to be taken down after 20 years but was kept.",
+     "qs": [
+      {
+       "q": "For which event was the Eiffel Tower built?",
+       "a": "The 1889 World's Fair",
+       "w": [
+        "The Olympics",
+        "A royal wedding",
+        "The end of a war"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which city is the Eiffel Tower?",
+       "a": "Paris",
+       "w": [
+        "London",
+        "Rome",
+        "Berlin"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "Who first sketched the design of the Eiffel Tower?",
+      "a": "Engineers in Eiffel's company, Koechlin and Nouguier",
+      "w": [
+       "The architect Antoni Gaudí",
+       "The engineer Vladimir Shukhov",
+       "The architect Le Corbusier"
+      ],
+      "lv": 4,
+      "x": "Engineers Maurice Koechlin and Émile Nouguier made the first sketch. Eiffel bought the rights and saw the project through."
+     }
+    },
+    {
+     "id": "liberty",
+     "e": "🗽",
+     "name": "The Statue of Liberty",
+     "fact": "France gave the Statue of Liberty to the United States in 1886. It stands on Liberty Island in New York Harbor.",
+     "qs": [
+      {
+       "q": "Which country gave the Statue of Liberty to the United States?",
+       "a": "France",
+       "w": [
+        "England",
+        "Italy",
+        "Spain"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which city's harbor does the Statue of Liberty stand?",
+       "a": "New York",
+       "w": [
+        "Washington",
+        "Boston",
+        "Chicago"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "Who designed the iron framework inside the Statue of Liberty?",
+      "a": "Gustave Eiffel",
+      "w": [
+       "Auguste Rodin",
+       "Frédéric Bartholdi himself",
+       "Thomas Edison"
+      ],
+      "lv": 3,
+      "x": "The sculptor Bartholdi made the copper skin, and Eiffel designed the iron frame inside. The skin hangs on it and can sway in the wind."
+     }
+    },
+    {
+     "id": "pompeii",
+     "e": "🌋",
+     "name": "Pompeii",
+     "fact": "In AD 79, the eruption of Mount Vesuvius buried the Roman city of Pompeii in ash.",
+     "qs": [
+      {
+       "q": "Which volcano destroyed Pompeii?",
+       "a": "Vesuvius",
+       "w": [
+        "Etna",
+        "Mount Fuji",
+        "Krakatoa"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which country is Pompeii today?",
+       "a": "Italy",
+       "w": [
+        "Greece",
+        "Spain",
+        "Turkey"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "How do archaeologists capture the shapes of the people of Pompeii?",
+      "a": "They fill hollows in the ash with plaster",
+      "w": [
+       "They find mummies",
+       "They scan marble statues",
+       "They copy wall paintings"
+      ],
+      "lv": 3,
+      "x": "The bodies decayed in the ash and left hollow spaces. Since 1863, archaeologists have filled them with plaster to make exact casts."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Great Rulers",
+   "items": [
+    {
+     "id": "alexander",
+     "e": "🗡️",
+     "name": "Alexander the Great",
+     "fact": "By age 30, Alexander the Great had built a huge empire from Greece to India. His teacher was the philosopher Aristotle.",
+     "qs": [
+      {
+       "q": "Who was Alexander the Great's teacher?",
+       "a": "Aristotle",
+       "w": [
+        "Socrates",
+        "Plato",
+        "Pythagoras"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How far east did Alexander the Great's army reach?",
+       "a": "India",
+       "w": [
+        "China",
+        "Japan",
+        "Siberia"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "What was the name of Alexander the Great's famous horse?",
+      "a": "Bucephalus",
+      "w": [
+       "Incitatus",
+       "Rocinante",
+       "Pegasus"
+      ],
+      "lv": 4,
+      "x": "Legend says young Alexander tamed the wild horse by noticing it was afraid of its own shadow and turning it toward the sun. Incitatus was the emperor Caligula's horse."
+     }
+    },
+    {
+     "id": "caesar",
+     "e": "🏛️",
+     "name": "Julius Caesar",
+     "fact": "Julius Caesar was a Roman general and dictator. He was killed by senators on the Ides of March, 44 BC. The month of July is named after him.",
+     "qs": [
+      {
+       "q": "Which month is named after Julius Caesar?",
+       "a": "July",
+       "w": [
+        "June",
+        "March",
+        "August"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Whose famous words were \"I came, I saw, I conquered\"?",
+       "a": "Julius Caesar's",
+       "w": [
+        "Alexander the Great's",
+        "Napoleon's",
+        "Hannibal's"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "Which river did Caesar cross in 49 BC, saying \"The die is cast\"?",
+      "a": "The Rubicon",
+      "w": [
+       "The Tiber",
+       "The Rhine",
+       "The Po"
+      ],
+      "lv": 3,
+      "x": "Roman law forbade a general to bring his army across the Rubicon. Today \"crossing the Rubicon\" means making a decision you can't take back. August is named after Augustus."
+     }
+    },
+    {
+     "id": "genghis",
+     "e": "🏹",
+     "name": "Genghis Khan",
+     "fact": "Genghis Khan united the Mongol tribes and built the largest land empire in history.",
+     "qs": [
+      {
+       "q": "Which people did Genghis Khan unite?",
+       "a": "The Mongols",
+       "w": [
+        "The Turks",
+        "The Chinese",
+        "The Persians"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which grandson of Genghis Khan ruled China and welcomed Marco Polo?",
+       "a": "Kublai Khan",
+       "w": [
+        "Batu Khan",
+        "Tamerlane",
+        "Attila"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "What was Genghis Khan's name before he became Great Khan?",
+      "a": "Temujin",
+      "w": [
+       "Tokhtamysh",
+       "Ögedei",
+       "Subutai"
+      ],
+      "lv": 3,
+      "x": "Temujin took the title Genghis Khan in 1206. Ögedei was his son and heir, and Subutai his best general."
+     }
+    },
+    {
+     "id": "napoleon",
+     "e": "🎩",
+     "name": "Napoleon Bonaparte",
+     "fact": "Napoleon was born on Corsica, became Emperor of France and conquered much of Europe. In 1803 he sold the Louisiana Territory to the United States.",
+     "qs": [
+      {
+       "q": "On which island was Napoleon born?",
+       "a": "Corsica",
+       "w": [
+        "Sicily",
+        "Sardinia",
+        "Malta"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What huge territory did Napoleon sell to the United States in 1803?",
+       "a": "Louisiana",
+       "w": [
+        "Florida",
+        "Texas",
+        "Alaska"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "At which 1815 battle was Napoleon finally defeated?",
+      "a": "Waterloo",
+      "w": [
+       "Austerlitz",
+       "Borodino",
+       "Leipzig"
+      ],
+      "lv": 2,
+      "x": "At Waterloo in Belgium, Wellington's army and Blücher's Prussians beat Napoleon. \"Meeting your Waterloo\" means a final defeat. Austerlitz was his greatest victory."
+     }
+    },
+    {
+     "id": "cleopatra",
+     "e": "🐍",
+     "name": "Cleopatra",
+     "fact": "Cleopatra VII was the last active ruler of ancient Egypt. She was an ally of Julius Caesar and then Mark Antony, and spoke many languages.",
+     "qs": [
+      {
+       "q": "Which country did Cleopatra rule?",
+       "a": "Egypt",
+       "w": [
+        "Greece",
+        "Persia",
+        "Rome"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which Roman general did Cleopatra ally with after Julius Caesar?",
+       "a": "Mark Antony",
+       "w": [
+        "Augustus",
+        "Pompey",
+        "Nero"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which people did Cleopatra's family, the Ptolemies, originally come from?",
+      "a": "The Macedonian Greeks",
+      "w": [
+       "The Egyptians",
+       "The Romans",
+       "The Persians"
+      ],
+      "lv": 4,
+      "x": "The Ptolemies descended from one of Alexander the Great's generals. Cleopatra was said to be the first of them to learn Egyptian."
+     }
+    },
+    {
+     "id": "elizabeth1",
+     "e": "👑",
+     "name": "Queen Elizabeth I",
+     "fact": "Elizabeth I ruled England from 1558 to 1603. Her navy defeated the Spanish Armada in 1588, and Shakespeare wrote plays during her reign.",
+     "qs": [
+      {
+       "q": "Which great fleet did Elizabeth I's navy defeat in 1588?",
+       "a": "The Spanish Armada",
+       "w": [
+        "The French navy",
+        "The Viking fleet",
+        "The Ottoman fleet"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which famous playwright worked during the reign of Elizabeth I?",
+       "a": "William Shakespeare",
+       "w": [
+        "Charles Dickens",
+        "Oscar Wilde",
+        "Molière"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which American state was named in honor of Elizabeth I, the \"Virgin Queen\"?",
+      "a": "Virginia",
+      "w": [
+       "Georgia",
+       "Maryland",
+       "Carolina"
+      ],
+      "lv": 3,
+      "x": "Walter Raleigh named the land Virginia around 1584. Maryland was named after a different queen, Henrietta Maria, and Georgia after King George II."
+     }
+    }
+   ]
+  },
+  {
+   "title": "The 20th Century",
+   "items": [
+    {
+     "id": "ww1",
+     "e": "💣",
+     "name": "World War I",
+     "fact": "World War I lasted from 1914 to 1918. It began after Archduke Franz Ferdinand of Austria was assassinated in Sarajevo. The US joined in 1917.",
+     "qs": [
+      {
+       "q": "In which year did World War I begin?",
+       "a": "1914",
+       "w": [
+        "1905",
+        "1917",
+        "1939"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Whose assassination started World War I?",
+       "a": "Archduke Franz Ferdinand",
+       "w": [
+        "Tsar Nicholas II",
+        "Kaiser Wilhelm II",
+        "President Wilson"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Which US holiday began as Armistice Day, marking the end of fighting in World War I?",
+      "a": "Veterans Day",
+      "w": [
+       "Memorial Day",
+       "Labor Day",
+       "Independence Day"
+      ],
+      "lv": 3,
+      "x": "The fighting stopped at 11 a.m. on November 11, 1918. Since 1954 the US has called November 11 Veterans Day, to honor all who served."
+     }
+    },
+    {
+     "id": "depression",
+     "e": "📉",
+     "name": "The Great Depression",
+     "fact": "The Great Depression began with the stock market crash of 1929. Millions lost their jobs. President Franklin D. Roosevelt answered with the New Deal.",
+     "qs": [
+      {
+       "q": "What event in 1929 started the Great Depression?",
+       "a": "The stock market crash",
+       "w": [
+        "A great flood",
+        "A world war",
+        "An earthquake in San Francisco"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What was President Franklin D. Roosevelt's program to fight the Depression called?",
+       "a": "The New Deal",
+       "w": [
+        "The Fair Deal",
+        "The Great Society",
+        "The Square Deal"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "How many times was Franklin D. Roosevelt elected president?",
+      "a": "Four",
+      "w": [
+       "Two",
+       "Three",
+       "One"
+      ],
+      "lv": 3,
+      "x": "FDR was elected in 1932, 1936, 1940 and 1944. The 22nd Amendment of 1951 now limits presidents to two terms."
+     }
+    },
+    {
+     "id": "pearlharbor",
+     "e": "⚓",
+     "name": "Pearl Harbor",
+     "fact": "On December 7, 1941, Japan made a surprise attack on the US naval base at Pearl Harbor in Hawaii. The next day the US entered World War II.",
+     "qs": [
+      {
+       "q": "In which state is Pearl Harbor?",
+       "a": "Hawaii",
+       "w": [
+        "California",
+        "Alaska",
+        "Washington"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which country attacked Pearl Harbor in 1941?",
+       "a": "Japan",
+       "w": [
+        "Germany",
+        "Italy",
+        "The Soviet Union"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "What did President Roosevelt call December 7, 1941?",
+      "a": "\"A date which will live in infamy\"",
+      "w": [
+       "\"Our darkest hour\"",
+       "\"The day the world changed\"",
+       "\"The day of reckoning\""
+      ],
+      "lv": 3,
+      "x": "Roosevelt said it in his speech to Congress the next day. Congress declared war on Japan less than an hour later."
+     }
+    },
+    {
+     "id": "dday",
+     "e": "🪖",
+     "name": "D-Day",
+     "fact": "On June 6, 1944, Allied troops landed on the beaches of Normandy in France. D-Day was the largest seaborne invasion in history.",
+     "qs": [
+      {
+       "q": "Where did the Allies land on D-Day?",
+       "a": "Normandy, France",
+       "w": [
+        "Sicily, Italy",
+        "Pearl Harbor",
+        "Berlin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "On what date was D-Day?",
+       "a": "June 6, 1944",
+       "w": [
+        "December 7, 1941",
+        "May 8, 1945",
+        "July 4, 1944"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which American general was the supreme commander of the D-Day invasion and later became president?",
+      "a": "Dwight D. Eisenhower",
+      "w": [
+       "George Patton",
+       "Douglas MacArthur",
+       "Omar Bradley"
+      ],
+      "lv": 2,
+      "x": "Eisenhower commanded the Allied forces in Europe and was elected the 34th president in 1952."
+     }
+    },
+    {
+     "id": "mlk",
+     "e": "✊",
+     "name": "Martin Luther King Jr.",
+     "fact": "Martin Luther King Jr. led the civil rights movement using nonviolent protest. In 1963 he gave his \"I Have a Dream\" speech in Washington, D.C.",
+     "qs": [
+      {
+       "q": "What is Martin Luther King Jr.'s most famous speech called?",
+       "a": "\"I Have a Dream\"",
+       "w": [
+        "\"The Gettysburg Address\"",
+        "\"Ask Not\"",
+        "\"Four Freedoms\""
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which kind of protest did Martin Luther King Jr. use?",
+       "a": "Nonviolent protest",
+       "w": [
+        "Armed rebellion",
+        "Secret sabotage",
+        "Hunger strikes only"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Whose 1955 refusal to give up her bus seat led to the Montgomery bus boycott, which King led?",
+      "a": "Rosa Parks",
+      "w": [
+       "Harriet Tubman",
+       "Maya Angelou",
+       "Coretta Scott King"
+      ],
+      "lv": 2,
+      "x": "Rosa Parks was arrested in Montgomery, Alabama. The boycott lasted 381 days, and the Supreme Court ended bus segregation there."
+     }
+    },
+    {
+     "id": "berlinwall",
+     "e": "🧱",
+     "name": "The Berlin Wall",
+     "fact": "The Berlin Wall divided Berlin into East and West from 1961 to 1989. Its fall became a symbol of the end of the Cold War.",
+     "qs": [
+      {
+       "q": "Which city was divided by a wall from 1961 to 1989?",
+       "a": "Berlin",
+       "w": [
+        "Vienna",
+        "Warsaw",
+        "Prague"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which year did the Berlin Wall fall?",
+       "a": "1989",
+       "w": [
+        "1975",
+        "1991",
+        "1961"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "What was the most famous crossing point in the Berlin Wall for foreigners?",
+      "a": "Checkpoint Charlie",
+      "w": [
+       "The Brandenburg Gate",
+       "Checkpoint Alpha",
+       "Alexanderplatz"
+      ],
+      "lv": 4,
+      "x": "In 1961, Soviet and American tanks faced each other at Checkpoint Charlie. In 1987, President Reagan stood at the Brandenburg Gate and said, \"Mr. Gorbachev, tear down this wall!\""
+     }
+    }
+   ]
+  },
+  {
+   "title": "Ancient Civilizations",
+   "items": [
+    {
+     "id": "cuneiform",
+     "e": "🏺",
+     "name": "The Sumerians",
+     "fact": "The Sumerians lived in Mesopotamia more than 5,000 years ago. They built the first cities, invented cuneiform writing and divided the hour into 60 minutes.",
+     "qs": [
+      {
+       "q": "Which people invented cuneiform writing?",
+       "a": "The Sumerians",
+       "w": [
+        "The Egyptians",
+        "The Phoenicians",
+        "The Hittites"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Between which rivers was Mesopotamia?",
+       "a": "The Tigris and Euphrates",
+       "w": [
+        "The Nile and Jordan",
+        "The Indus and Ganges",
+        "The Yellow and Yangtze"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "What is the most famous work of literature from Mesopotamia?",
+      "a": "The Epic of Gilgamesh",
+      "w": [
+       "The Book of the Dead",
+       "The Mahabharata",
+       "The Iliad"
+      ],
+      "lv": 3,
+      "x": "The poem about King Gilgamesh of Uruk, who searches for eternal life, is one of the oldest stories in the world. Its tablets were found in the library of the Assyrian king Ashurbanipal."
+     }
+    },
+    {
+     "id": "rosetta",
+     "e": "🪨",
+     "name": "The Rosetta Stone",
+     "fact": "The Rosetta Stone was found in Egypt in 1799. It has one text in three scripts, which helped scholars read Egyptian hieroglyphs.",
+     "qs": [
+      {
+       "q": "What did the Rosetta Stone help decipher?",
+       "a": "Egyptian hieroglyphs",
+       "w": [
+        "Maya writing",
+        "Cuneiform",
+        "Viking runes"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which museum is the Rosetta Stone kept?",
+       "a": "The British Museum",
+       "w": [
+        "The Louvre",
+        "The Egyptian Museum in Cairo",
+        "The Metropolitan Museum"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "Who first read Egyptian hieroglyphs in 1822?",
+      "a": "Jean-François Champollion",
+      "w": [
+       "Howard Carter",
+       "Heinrich Schliemann",
+       "Thomas Young"
+      ],
+      "lv": 4,
+      "x": "Champollion compared the Greek text with the hieroglyphs and saw that the signs stood for both sounds and words. Thomas Young made progress earlier, but Champollion cracked the system."
+     }
+    },
+    {
+     "id": "maya",
+     "e": "🌽",
+     "name": "The Maya",
+     "fact": "The Maya lived in Central America. They built step pyramids, created a writing system and a very accurate calendar, and used the number zero.",
+     "qs": [
+      {
+       "q": "Where did the ancient Maya live?",
+       "a": "Central America",
+       "w": [
+        "Southern Africa",
+        "India",
+        "The Andes of Peru"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which number did the Maya use long before Europeans?",
+       "a": "Zero",
+       "w": [
+        "Fractions",
+        "Logarithms",
+        "Negative numbers"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "Which Maya city with the pyramid of Kukulcán is one of the New Seven Wonders of the World?",
+      "a": "Chichén Itzá",
+      "w": [
+       "Teotihuacán",
+       "Machu Picchu",
+       "Cusco"
+      ],
+      "lv": 4,
+      "x": "At the equinoxes, the shadows of the pyramid's corners make a snake that seems to crawl down the stairs. Teotihuacán was built by a different people, not the Maya."
+     }
+    },
+    {
+     "id": "inca",
+     "e": "🦙",
+     "name": "The Inca",
+     "fact": "The Inca built a huge empire in the Andes. Their city of Machu Picchu sits high in the mountains of Peru. They recorded numbers with knots on cords called quipu.",
+     "qs": [
+      {
+       "q": "In which country is Machu Picchu?",
+       "a": "Peru",
+       "w": [
+        "Mexico",
+        "Chile",
+        "Bolivia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How did the Inca record numbers?",
+       "a": "With knots on cords",
+       "w": [
+        "With notches on sticks",
+        "With marks on clay",
+        "With beads on an abacus"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Which Spanish conquistador conquered the Inca Empire?",
+      "a": "Francisco Pizarro",
+      "w": [
+       "Hernán Cortés",
+       "Vasco da Gama",
+       "Amerigo Vespucci"
+      ],
+      "lv": 3,
+      "x": "In 1532, Pizarro, with fewer than 200 men, captured the Inca ruler Atahualpa. Cortés conquered the Aztecs in Mexico, not the Inca."
+     }
+    },
+    {
+     "id": "sparta",
+     "e": "🛡️",
+     "name": "Sparta",
+     "fact": "Sparta was an ancient Greek city-state of warriors. Boys began military training at age seven. King Leonidas and 300 Spartans held the pass of Thermopylae against the Persians.",
+     "qs": [
+      {
+       "q": "What were the people of ancient Sparta famous for?",
+       "a": "Their skill in war",
+       "w": [
+        "Philosophy",
+        "Sea trade",
+        "Theater"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which mountain pass did the 300 Spartans defend against the Persians?",
+       "a": "Thermopylae",
+       "w": [
+        "Marathon",
+        "Salamis",
+        "The Dardanelles"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "Where does the word \"laconic,\" meaning using few words, come from?",
+      "a": "Laconia, the region of Sparta, where short speech was prized",
+      "w": [
+       "The poet Lacon",
+       "The Latin for \"lake\"",
+       "The name of a Spartan sword"
+      ],
+      "lv": 4,
+      "x": "When a Macedonian king threatened, \"If I enter Laconia, I will destroy Sparta,\" the Spartans answered with one word: \"If.\""
+     }
+    },
+    {
+     "id": "hannibal",
+     "e": "🐘",
+     "name": "Hannibal",
+     "fact": "In 218 BC, the Carthaginian general Hannibal crossed the Alps with his army and war elephants to attack Rome.",
+     "qs": [
+      {
+       "q": "Which mountains did Hannibal cross with his elephants?",
+       "a": "The Alps",
+       "w": [
+        "The Pyrenees",
+        "The Caucasus",
+        "The Atlas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which city was Hannibal from?",
+       "a": "Carthage",
+       "w": [
+        "Athens",
+        "Alexandria",
+        "Sparta"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Where did Hannibal surround and destroy a Roman army in 216 BC, a battle still studied at military academies?",
+      "a": "Cannae",
+      "w": [
+       "Zama",
+       "Thermopylae",
+       "Actium"
+      ],
+      "lv": 4,
+      "x": "At Cannae, Hannibal's army closed in on the Romans from the sides and surrounded a force twice its size. At Zama in 202 BC, Scipio finally defeated Hannibal."
+     }
+    }
+   ]
+  }
+ ]
+}

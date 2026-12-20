@@ -1,0 +1,532 @@
+{
+"riddles": [
+{
+"cat": "Country",
+"a": "Japan",
+"e": "🗾",
+"clues": [
+"People here eat with chopsticks and value precision.",
+"It's called the Land of the Rising Sun.",
+"Its capital is Tokyo."
+],
+"lv": 1
+},
+{
+"cat": "Country",
+"a": "Egypt",
+"e": "🏜️",
+"clues": [
+"Most of this country is desert.",
+"The longest river in Africa, the Nile, flows through it.",
+"The pyramids stand here."
+],
+"lv": 1
+},
+{
+"cat": "Country",
+"a": "Australia",
+"e": "🦘",
+"clues": [
+"It's a country and a whole continent at the same time.",
+"Koalas and platypuses live here.",
+"Its symbol is the kangaroo."
+],
+"lv": 1
+},
+{
+"cat": "Country",
+"a": "Italy",
+"e": "🍕",
+"clues": [
+"On the map, this country looks like a boot.",
+"The Colosseum stands here.",
+"It's the home of pizza and spaghetti."
+],
+"lv": 1
+},
+{
+"cat": "Country",
+"a": "Brazil",
+"e": "⚽",
+"clues": [
+"It's the biggest country in South America.",
+"The Amazon rainforest grows here.",
+"It has won the soccer World Cup five times."
+],
+"lv": 1
+},
+{
+"cat": "Country",
+"a": "France",
+"e": "🥐",
+"clues": [
+"Croissants and baguettes come from here.",
+"Its symbol is the rooster.",
+"The Eiffel Tower stands in its capital."
+],
+"lv": 1
+},
+{
+"cat": "Country",
+"a": "China",
+"e": "🐉",
+"clues": [
+"More than a billion people live here.",
+"Paper and the compass were invented here.",
+"The Great Wall was built here."
+],
+"lv": 1
+},
+{
+"cat": "Country",
+"a": "Canada",
+"e": "🍁",
+"clues": [
+"It's the second-largest country in the world.",
+"It has lots of lakes, and hockey is the top sport.",
+"Its flag has a maple leaf."
+],
+"lv": 1
+},
+{
+"cat": "Country",
+"a": "India",
+"e": "🐘",
+"clues": [
+"Hundreds of languages are spoken here.",
+"The Taj Mahal stands here.",
+"The cow is a sacred animal here."
+],
+"lv": 1
+},
+{
+"cat": "Country",
+"a": "Mexico",
+"e": "🌮",
+"clues": [
+"It shares a long border with the United States.",
+"The ancient Maya and Aztecs lived here.",
+"Tacos and the sombrero come from here."
+],
+"lv": 1
+},
+{
+"cat": "Animal",
+"a": "Giraffe",
+"e": "🦒",
+"clues": [
+"Its heart weighs about 25 pounds.",
+"It has a dark blue-purple tongue about 20 inches long.",
+"It's the tallest animal on Earth."
+],
+"lv": 2
+},
+{
+"cat": "Animal",
+"a": "Penguin",
+"e": "🐧",
+"clues": [
+"This bird can't fly, but it's a great diver.",
+"Almost all of them live in the Southern Hemisphere.",
+"It waddles around in a black-and-white \"tuxedo.\""
+],
+"lv": 1
+},
+{
+"cat": "Animal",
+"a": "Chameleon",
+"e": "🦎",
+"clues": [
+"Its eyes can look in two different directions at once.",
+"It catches insects with a long, sticky tongue.",
+"It can change color."
+],
+"lv": 2
+},
+{
+"cat": "Animal",
+"a": "Elephant",
+"e": "🐘",
+"clues": [
+"It can \"hear\" low sounds through its feet.",
+"It's the largest land animal.",
+"It has a trunk."
+],
+"lv": 1
+},
+{
+"cat": "Animal",
+"a": "Owl",
+"e": "🦉",
+"clues": [
+"It can turn its head about three-quarters of the way around.",
+"It flies in total silence.",
+"It's a night bird known as wise."
+],
+"lv": 1
+},
+{
+"cat": "Animal",
+"a": "Whale",
+"e": "🐋",
+"clues": [
+"It breathes air even though it lives in water.",
+"It blows a spout when it breathes out.",
+"It's the biggest animal on the planet."
+],
+"lv": 1
+},
+{
+"cat": "Animal",
+"a": "Bee",
+"e": "🐝",
+"clues": [
+"It dances to tell its friends where the flowers are.",
+"It lives in a hive with a queen.",
+"It makes honey."
+],
+"lv": 1
+},
+{
+"cat": "Animal",
+"a": "Octopus",
+"e": "🐙",
+"clues": [
+"It has three hearts and blue blood.",
+"It can squirt ink.",
+"It has eight arms."
+],
+"lv": 2
+},
+{
+"cat": "Animal",
+"a": "Camel",
+"e": "🐫",
+"clues": [
+"It can go for weeks without water.",
+"It's called the \"ship of the desert.\"",
+"It has one or two humps."
+],
+"lv": 1
+},
+{
+"cat": "Animal",
+"a": "Sloth",
+"e": "🦥",
+"clues": [
+"It climbs down from its tree about once a week.",
+"It's one of the slowest mammals.",
+"It spends almost all its time hanging upside down from a branch."
+],
+"lv": 2
+},
+{
+"cat": "Space",
+"a": "Moon",
+"e": "🌙",
+"clues": [
+"It always shows the same side to Earth.",
+"Twelve people have walked on it.",
+"It's Earth's natural satellite."
+],
+"lv": 1
+},
+{
+"cat": "Space",
+"a": "Mars",
+"e": "🔴",
+"clues": [
+"The tallest volcano in the solar system, Olympus Mons, is here.",
+"Rovers drive across it.",
+"It's the Red Planet."
+],
+"lv": 2
+},
+{
+"cat": "Space",
+"a": "Saturn",
+"e": "🪐",
+"clues": [
+"This planet is less dense than water and could float in a giant bathtub.",
+"It's the sixth planet from the Sun.",
+"It has the most beautiful rings."
+],
+"lv": 2
+},
+{
+"cat": "Space",
+"a": "Sun",
+"e": "☀️",
+"clues": [
+"Its light takes about 8 minutes to reach Earth.",
+"It's a star, not a planet.",
+"It's the center of our solar system."
+],
+"lv": 1
+},
+{
+"cat": "Space",
+"a": "Jupiter",
+"e": "🌀",
+"clues": [
+"A storm bigger than Earth, the Great Red Spot, rages on it.",
+"It's a gas giant.",
+"It's the largest planet in the solar system."
+],
+"lv": 1
+},
+{
+"cat": "Space",
+"a": "Comet",
+"e": "☄️",
+"clues": [
+"It's a \"dirty snowball\" of ice and dust.",
+"When it gets close to the Sun, it grows a tail.",
+"It's a visitor with a tail in the night sky."
+],
+"lv": 2
+},
+{
+"cat": "Invention",
+"a": "Telephone",
+"e": "📞",
+"clues": [
+"The first words were spoken on it in 1876.",
+"Alexander Graham Bell invented it.",
+"You can use it to talk to a faraway friend."
+],
+"lv": 2
+},
+{
+"cat": "Invention",
+"a": "Wheel",
+"e": "🛞",
+"clues": [
+"It's about 5,500 years old.",
+"Without it there would be no carts or bicycles.",
+"It's round and it turns."
+],
+"lv": 2
+},
+{
+"cat": "Invention",
+"a": "Light bulb",
+"e": "💡",
+"clues": [
+"The first ones had a thin thread inside that glowed hot.",
+"Edison made it practical for homes.",
+"It shines when you flip a switch."
+],
+"lv": 2
+},
+{
+"cat": "Invention",
+"a": "Airplane",
+"e": "✈️",
+"clues": [
+"Its first flight lasted only 12 seconds.",
+"The Wright brothers built it.",
+"It flies passengers through the sky."
+],
+"lv": 2
+},
+{
+"cat": "Invention",
+"a": "Compass",
+"e": "🧭",
+"clues": [
+"It was invented in ancient China.",
+"Inside is a magnetized needle.",
+"It shows which way is north."
+],
+"lv": 2
+},
+{
+"cat": "Invention",
+"a": "Clock",
+"e": "⏰",
+"clues": [
+"Long ago, people made them with sand and water.",
+"It has a face and hands.",
+"It tells the time."
+],
+"lv": 1
+},
+{
+"cat": "Person",
+"a": "Yuri Gagarin",
+"e": "🚀",
+"clues": [
+"His flight lasted 108 minutes.",
+"Before liftoff he said, \"Let's go!\"",
+"He was the first person in space."
+],
+"lv": 1
+},
+{
+"cat": "Person",
+"a": "Mark Twain",
+"e": "🪶",
+"clues": [
+"He once worked as a steamboat pilot on the Mississippi.",
+"His real name was Samuel Clemens.",
+"He wrote The Adventures of Tom Sawyer."
+],
+"lv": 2
+},
+{
+"cat": "Person",
+"a": "Christopher Columbus",
+"e": "⛵",
+"clues": [
+"He was looking for a way to Asia and found something else.",
+"He sailed with three ships, and the biggest was the Santa María.",
+"In 1492 he reached the Americas."
+],
+"lv": 1
+},
+{
+"cat": "Person",
+"a": "Dmitri Mendeleev",
+"e": "🧪",
+"clues": [
+"Legend says he saw his discovery in a dream.",
+"He was a great Russian chemist.",
+"He created the periodic table of elements."
+],
+"lv": 1
+},
+{
+"cat": "Person",
+"a": "Mozart",
+"e": "🎼",
+"clues": [
+"He composed music from the age of five.",
+"He was born in Salzburg, Austria.",
+"He wrote the opera The Magic Flute."
+],
+"lv": 1
+},
+{
+"cat": "Person",
+"a": "Leonardo da Vinci",
+"e": "🎨",
+"clues": [
+"He wrote his notes in mirror writing.",
+"He designed flying machines.",
+"He painted the Mona Lisa."
+],
+"lv": 2
+},
+{
+"cat": "Fairy tale",
+"a": "The Gingerbread Man",
+"e": "🍪",
+"clues": [
+"He ran away from the old woman and the old man.",
+"He sang \"Run, run, as fast as you can!\" to everyone he met.",
+"In the end, a fox ate him."
+],
+"lv": 1
+},
+{
+"cat": "Fairy tale",
+"a": "Jack and the Beanstalk",
+"e": "🌱",
+"clues": [
+"He traded the family cow for a handful of beans.",
+"A giant shouted \"Fee-fi-fo-fum!\"",
+"He climbed a huge plant up into the clouds."
+],
+"lv": 1
+},
+{
+"cat": "Fairy tale",
+"a": "Cinderella",
+"e": "👠",
+"clues": [
+"Her fairy godmother could do magic.",
+"A pumpkin turned into a coach.",
+"She lost a glass slipper at the ball."
+],
+"lv": 1
+},
+{
+"cat": "Fairy tale",
+"a": "Pinocchio",
+"e": "🪵",
+"clues": [
+"A woodcarver named Geppetto made him.",
+"A cricket tried to be his conscience.",
+"His wooden nose grows when he lies."
+],
+"lv": 1
+},
+{
+"cat": "Fairy tale",
+"a": "Little Red Riding Hood",
+"e": "🧺",
+"clues": [
+"She was bringing food to her grandmother.",
+"She met a wolf in the woods.",
+"She wore a red hood."
+],
+"lv": 1
+},
+{
+"cat": "Fairy tale",
+"a": "Goldilocks",
+"e": "🐻",
+"clues": [
+"She went into a house in the woods while no one was home.",
+"She tried three bowls of porridge.",
+"She met the three bears."
+],
+"lv": 1
+},
+{
+"cat": "Nature",
+"a": "Rainbow",
+"e": "🌈",
+"clues": [
+"It has seven colors.",
+"It appears after rain when the sun comes out.",
+"It's a colorful arc in the sky."
+],
+"lv": 1
+},
+{
+"cat": "Nature",
+"a": "Volcano",
+"e": "🌋",
+"clues": [
+"Inside it there is a vent and magma.",
+"Sometimes it erupts.",
+"It's a mountain that throws out lava."
+],
+"lv": 1
+},
+{
+"cat": "Nature",
+"a": "Iceberg",
+"e": "🧊",
+"clues": [
+"About nine-tenths of it is hidden under water.",
+"The Titanic sank after hitting one.",
+"It's a huge floating mountain of ice."
+],
+"lv": 1
+},
+{
+"cat": "Nature",
+"a": "Cactus",
+"e": "🌵",
+"clues": [
+"Its leaves have turned into spines.",
+"It stores water in its thick stem.",
+"It grows in the desert and is prickly."
+],
+"lv": 1
+}
+]
+}
