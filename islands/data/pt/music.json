@@ -1,0 +1,1959 @@
+{
+ "lessons": [
+  {
+   "title": "Grandes compositores",
+   "items": [
+    {
+     "id": "bach",
+     "e": "🎹",
+     "name": "Johann Sebastian Bach",
+     "fact": "Bach foi um compositor e organista alemão do século XVIII. Sua música é considerada o auge do Barroco.",
+     "qs": [
+      {
+       "q": "Que instrumento Bach tocava como virtuose?",
+       "a": "O órgão",
+       "w": [
+        "O violino",
+        "A flauta",
+        "A harpa"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De que país era Bach?",
+       "a": "Alemanha",
+       "w": [
+        "Áustria",
+        "Itália",
+        "França"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "Quantos filhos Bach teve?",
+      "a": "Cerca de 20",
+      "w": [
+       "Dois",
+       "Cerca de 7",
+       "Nenhum"
+      ],
+      "x": "Bach teve 20 filhos de dois casamentos; cerca de metade sobreviveu. Vários filhos também foram compositores conhecidos e, em vida de Bach, eram mais famosos que ele.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "mozart",
+     "e": "🎻",
+     "name": "Wolfgang Amadeus Mozart",
+     "fact": "Mozart foi um menino prodígio austríaco. Viveu só 35 anos e escreveu mais de 600 obras.",
+     "qs": [
+      {
+       "q": "Com que idade Mozart começou a compor?",
+       "a": "Aos 5",
+       "w": [
+        "Aos 12",
+        "Aos 18",
+        "Aos 25"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Em que cidade Mozart nasceu?",
+       "a": "Salzburgo",
+       "w": [
+        "Viena",
+        "Praga",
+        "Munique"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "Que obra Mozart não chegou a terminar?",
+      "a": "Seu Réquiem",
+      "w": [
+       "A flauta mágica",
+       "As bodas de Fígaro",
+       "Pequena serenata noturna"
+      ],
+      "x": "Um conde anônimo encomendou o Réquiem a Mozart, e o compositor morreu antes de terminá-lo. Quem o concluiu foi seu aluno Franz Süssmayr.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "beethoven",
+     "e": "🎼",
+     "name": "Ludwig van Beethoven",
+     "fact": "Beethoven foi um compositor alemão que escreveu 9 sinfonias. Adulto, ficou quase totalmente surdo, mas continuou compondo.",
+     "qs": [
+      {
+       "q": "Que problema Beethoven teve na vida adulta?",
+       "a": "A surdez",
+       "w": [
+        "A cegueira",
+        "A manqueira",
+        "A gagueira"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quantas sinfonias Beethoven escreveu?",
+       "a": "9",
+       "w": [
+        "5",
+        "12",
+        "41"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "Que melodia de Beethoven é o hino da União Europeia?",
+      "a": "A «Ode à alegria»",
+      "w": [
+       "«Para Elisa»",
+       "«Ao luar»",
+       "A «Patética»"
+      ],
+      "x": "A «Ode à alegria» é o final da Nona Sinfonia, sobre um poema de Schiller. Beethoven a escreveu quando quase não ouvia nada. Quem escreveu 41 sinfonias foi Mozart.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "tchaikovsky",
+     "e": "🩰",
+     "name": "Piotr Tchaikovsky",
+     "fact": "Tchaikovsky foi um compositor russo do século XIX. Seus balés «O lago dos cisnes» e «O quebra-nozes» são apresentados no mundo todo.",
+     "qs": [
+      {
+       "q": "Que balé Tchaikovsky NÃO escreveu?",
+       "a": "Giselle",
+       "w": [
+        "O lago dos cisnes",
+        "O quebra-nozes",
+        "A bela adormecida"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chama o ciclo de Tchaikovsky de 12 peças para piano, uma para cada mês?",
+       "a": "As estações",
+       "w": [
+        "Quadros de uma exposição",
+        "O carnaval dos animais",
+        "O canto das crianças"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "Que instrumento incomum soa na «Dança da Fada Açucarada»?",
+      "a": "A celesta",
+      "w": [
+       "A harpa",
+       "O xilofone",
+       "O cravo"
+      ],
+      "x": "Tchaikovsky ouviu a celesta em Paris e a levou em segredo para São Petersburgo, para que outros compositores não a usassem antes. Seu som lembra gotas caindo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "vivaldi",
+     "e": "🍂",
+     "name": "Antonio Vivaldi",
+     "fact": "Vivaldi foi um compositor barroco italiano de Veneza. Sua obra mais famosa é «As quatro estações».",
+     "qs": [
+      {
+       "q": "Quantos concertos formam As quatro estações de Vivaldi?",
+       "a": "4",
+       "w": [
+        "12",
+        "2",
+        "6"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que instrumento é o solista em As quatro estações?",
+       "a": "O violino",
+       "w": [
+        "A flauta",
+        "O violoncelo",
+        "O cravo"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "Qual era o apelido de Vivaldi?",
+      "a": "O padre ruivo",
+      "w": [
+       "O leão de Veneza",
+       "O pequeno mestre",
+       "O senhor violino"
+      ],
+      "x": "Vivaldi era ruivo e foi ordenado padre. Por muitos anos ensinou música às meninas de um orfanato de Veneza, cuja orquestra era famosa em toda a Europa.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "villalobos",
+     "e": "🎼",
+     "name": "Heitor Villa-Lobos",
+     "fact": "Heitor Villa-Lobos foi o maior compositor erudito do Brasil. Misturou a música clássica com o choro, o folclore e os sons indígenas, e escreveu as «Bachianas Brasileiras».",
+     "qs": [
+      {
+       "q": "Em que cidade nasceu Heitor Villa-Lobos?",
+       "a": "Rio de Janeiro",
+       "w": [
+        "São Paulo",
+        "Salvador",
+        "Recife"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que compositor europeu Villa-Lobos homenageou nas suas Bachianas Brasileiras?",
+       "a": "Bach",
+       "w": [
+        "Mozart",
+        "Beethoven",
+        "Chopin"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que trecho das Bachianas Brasileiras n.º 2 imita uma pequena locomotiva?",
+      "a": "O Trenzinho do Caipira",
+      "w": [
+       "O Voo do Besouro",
+       "A Valsa da Dor",
+       "O Canto do Uirapuru"
+      ],
+      "lv": 3,
+      "x": "Villa-Lobos tocava violoncelo e violão, viajou pelo interior do Brasil ouvindo música popular e escreveu mais de mil obras. Também levou o canto coral às escolas de todo o país."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Instrumentos",
+   "items": [
+    {
+     "id": "piano",
+     "e": "🎹",
+     "name": "Piano",
+     "fact": "O piano é um instrumento de teclado em que martelinhos batem nas cordas. Um piano de cauda tem 88 teclas.",
+     "qs": [
+      {
+       "q": "Quantas teclas tem um piano de cauda moderno?",
+       "a": "88",
+       "w": [
+        "64",
+        "76",
+        "100"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que significa «pianoforte» em italiano?",
+       "a": "Suave-forte",
+       "w": [
+        "Harpa grande",
+        "Órgão de teclado",
+        "Caixa de madeira"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "Quem inventou o piano?",
+      "a": "Bartolomeo Cristofori",
+      "w": [
+       "Antonio Stradivari",
+       "Adolphe Sax",
+       "Johannes Gutenberg"
+      ],
+      "x": "Por volta de 1700 o artesão florentino Cristofori inventou um mecanismo de martelinhos. Diferente do cravo, o volume dependia da força com que se apertava a tecla, daí o nome «suave-forte».",
+      "lv": 4
+     }
+    },
+    {
+     "id": "violin",
+     "e": "🎻",
+     "name": "Violino",
+     "fact": "O violino é o instrumento mais agudo do naipe de cordas. Tem 4 cordas, e o som é tirado com um arco.",
+     "qs": [
+      {
+       "q": "Quantas cordas tem um violino?",
+       "a": "4",
+       "w": [
+        "5",
+        "6",
+        "3"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Com que se faz tradicionalmente a crina do arco do violino?",
+       "a": "Com crina de cavalo",
+       "w": [
+        "Com náilon",
+        "Com seda",
+        "Com cabelo humano"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "Por que os violinos Stradivarius são famosos?",
+      "a": "Por um som cujo segredo ainda se procura",
+      "w": [
+       "São os mais altos do mundo",
+       "São feitos sem cola",
+       "Têm cinco cordas"
+      ],
+      "x": "Antonio Stradivari fez cerca de mil instrumentos, e uns 650 sobreviveram. Os cientistas ainda discutem o segredo: a madeira, o verniz ou a mão do mestre.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "sax",
+     "e": "🎷",
+     "name": "Saxofone",
+     "fact": "O saxofone foi inventado pelo fabricante de instrumentos belga Adolphe Sax nos anos 1840. É de metal, mas é considerado um instrumento de madeira.",
+     "qs": [
+      {
+       "q": "De onde vem o nome do saxofone?",
+       "a": "Do seu inventor, Adolphe Sax",
+       "w": [
+        "Da região da Saxônia",
+        "De um rei saxão",
+        "Da palavra grega para «som»"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "A que família pertence o saxofone, mesmo sendo de metal?",
+       "a": "Madeiras",
+       "w": [
+        "Metais",
+        "Percussão",
+        "Cordas"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "Por que o saxofone é considerado um instrumento de madeira?",
+      "a": "O som é feito por uma palheta, como no clarinete",
+      "w": [
+       "Seu corpo é forrado de madeira",
+       "Foi inventado por um marceneiro",
+       "Por um erro do primeiro manual"
+      ],
+      "x": "O som do saxofone nasce de uma palheta de cana que vibra no bocal, como no clarinete. A família depende de como o som é produzido, não do material.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "organ",
+     "e": "⛪",
+     "name": "Órgão",
+     "fact": "O órgão é um enorme instrumento de sopro com milhares de tubos. Os órgãos costumam ficar em catedrais e salas de concerto.",
+     "qs": [
+      {
+       "q": "Como um órgão produz som?",
+       "a": "O ar passa por tubos",
+       "w": [
+        "Martelinhos batem em cordas",
+        "Um arco esfrega cordas",
+        "Alto-falantes tocam"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Onde os órgãos são encontrados com mais frequência na Europa?",
+       "a": "Nas catedrais",
+       "w": [
+        "No metrô",
+        "Nas escolas",
+        "Nos navios"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "Com que mais os organistas tocam, além das mãos?",
+      "a": "Com os pés, num teclado de pedais",
+      "w": [
+       "Com os cotovelos",
+       "Com o sopro",
+       "Com os joelhos em alavancas"
+      ],
+      "x": "O órgão tem um teclado para os pés, que toca as notas mais graves. Por isso os organistas usam sapatos finos especiais.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "berimbau",
+     "e": "🏹",
+     "name": "Berimbau",
+     "fact": "O berimbau é um arco musical com uma cabaça que serve de caixa de som. Ele comanda a roda de capoeira: o ritmo diz como se joga.",
+     "qs": [
+      {
+       "q": "Em que roda o berimbau comanda o ritmo?",
+       "a": "Na roda de capoeira",
+       "w": [
+        "No samba de roda",
+        "Na ciranda",
+        "No forró"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que serve de caixa de ressonância no berimbau?",
+       "a": "Uma cabaça",
+       "w": [
+        "Uma lata",
+        "Um casco de tatu",
+        "Uma caixa de madeira"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Como se chama o chocalho de palha que o tocador de berimbau segura junto com a baqueta?",
+      "a": "Caxixi",
+      "w": [
+       "Agogô",
+       "Ganzá",
+       "Pandeiro"
+      ],
+      "lv": 3,
+      "x": "O berimbau veio da África, provavelmente da região de Angola. O tocador bate no arame com uma baqueta, segura o caxixi na mesma mão e encosta uma moeda ou pedra, o dobrão, para mudar a nota."
+     }
+    },
+    {
+     "id": "theremin",
+     "e": "🖐️",
+     "name": "Teremim",
+     "fact": "O teremim é um instrumento eletrônico que se toca sem tocar. Foi inventado por Léon Theremin na Rússia em 1920.",
+     "qs": [
+      {
+       "q": "Como se toca um teremim?",
+       "a": "Sem tocar nele",
+       "w": [
+        "Soprando um tubo",
+        "Com baquetas",
+        "Com um arco"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem inventou o teremim?",
+       "a": "Léon Theremin",
+       "w": [
+        "Alexander Popov",
+        "Vladimir Zworykin",
+        "Robert Moog"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "Onde o teremim era especialmente ouvido?",
+      "a": "Em filmes de ficção científica",
+      "w": [
+       "Em bandas militares",
+       "Em jogos de futebol",
+       "Em corais de igreja"
+      ],
+      "x": "Seu som trêmulo e «espacial» era perfeito para os filmes de alienígenas dos anos 1950. O músico muda a nota aproximando a mão de uma antena.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Rock e pop",
+   "items": [
+    {
+     "id": "beatles",
+     "e": "🎸",
+     "name": "The Beatles",
+     "fact": "Os Beatles foram uma banda britânica de Liverpool, a mais influente da história do pop. Tocaram juntos de 1960 a 1970.",
+     "qs": [
+      {
+       "q": "De que cidade eram os Beatles?",
+       "a": "Liverpool",
+       "w": [
+        "Londres",
+        "Manchester",
+        "Birmingham"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quantos integrantes tinha a formação clássica dos Beatles?",
+       "a": "4",
+       "w": [
+        "3",
+        "5",
+        "6"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "Onde os Beatles gravaram quase todas as suas músicas?",
+      "a": "Nos estúdios Abbey Road",
+      "w": [
+       "No Sun Studio",
+       "Na Motown",
+       "No Olympic Studios"
+      ],
+      "x": "A banda gravou quase tudo no estúdio da EMI em Abbey Road, Londres. Depois do disco de mesmo nome, de 1969, o estúdio mudou de nome.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "elvis",
+     "e": "🕺",
+     "name": "Elvis Presley",
+     "fact": "Elvis Presley foi um cantor americano chamado de Rei do Rock. Seus primeiros sucessos saíram em meados dos anos 1950.",
+     "qs": [
+      {
+       "q": "Quem é chamado de Rei do Rock?",
+       "a": "Elvis Presley",
+       "w": [
+        "Chuck Berry",
+        "Little Richard",
+        "Johnny Cash"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como se chamava a mansão de Elvis em Memphis?",
+       "a": "Graceland",
+       "w": [
+        "Neverland",
+        "La Paz",
+        "Glenwood"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "Em que estúdio Elvis gravou suas primeiras músicas?",
+      "a": "Sun Records, em Memphis",
+      "w": [
+       "Motown, em Detroit",
+       "Abbey Road, em Londres",
+       "Capitol, em Los Angeles"
+      ],
+      "x": "Em 1953 um jovem caminhoneiro foi à Sun Records em Memphis gravar uma música para a mãe. Um ano depois gravou lá seus primeiros sucessos. Neverland, aliás, era o rancho de Michael Jackson.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "queen",
+     "e": "⚡",
+     "name": "Queen",
+     "fact": "O Queen foi uma banda de rock britânica. Sua música de 1975 «Bohemian Rhapsody» dura quase 6 minutos e mistura rock com ópera. Em 1985 a banda fez um show histórico no primeiro Rock in Rio.",
+     "qs": [
+      {
+       "q": "Que música do Queen de 1975 é como uma pequena ópera?",
+       "a": "Bohemian Rhapsody",
+       "w": [
+        "We Will Rock You",
+        "Hotel California",
+        "Stairway to Heaven"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que estilo se mistura ao rock em Bohemian Rhapsody?",
+       "a": "A ópera",
+       "w": [
+        "O jazz",
+        "O rap",
+        "O country"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "O que o guitarrista do Queen, Brian May, estudou na universidade?",
+      "a": "Astrofísica",
+      "w": [
+       "Medicina",
+       "Direito",
+       "Arquitetura"
+      ],
+      "x": "Brian May largou o doutorado em astrofísica pela banda e só o terminou em 2007, mais de 30 anos depois.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "abba",
+     "e": "🎤",
+     "name": "ABBA",
+     "fact": "O ABBA foi um grupo pop sueco dos anos 1970. A fama mundial veio depois de vencer o Eurovision em 1974.",
+     "qs": [
+      {
+       "q": "De que país era o ABBA?",
+       "a": "Suécia",
+       "w": [
+        "Noruega",
+        "Dinamarca",
+        "Finlândia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Com que música o ABBA venceu o Eurovision?",
+       "a": "Waterloo",
+       "w": [
+        "Dancing Queen",
+        "Mamma Mia",
+        "Money, Money, Money"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "De onde vem o nome ABBA?",
+      "a": "Das iniciais dos integrantes",
+      "w": [
+       "De um bolo sueco",
+       "Da sigla da gravadora",
+       "Da palavra aramaica para «pai»"
+      ],
+      "x": "Agnetha, Björn, Benny e Anni-Frid juntaram as iniciais. Uma fábrica sueca de conservas de peixe já se chamava assim, e o grupo pediu permissão de brincadeira.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "garota",
+     "e": "🌊",
+     "name": "Garota de Ipanema",
+     "fact": "«Garota de Ipanema», de Tom Jobim e Vinicius de Moraes, é a canção mais famosa da bossa nova e uma das mais gravadas do mundo. Foi composta em 1962.",
+     "qs": [
+      {
+       "q": "Quem compôs a música de Garota de Ipanema?",
+       "a": "Tom Jobim",
+       "w": [
+        "Caetano Veloso",
+        "Gilberto Gil",
+        "Chico Buarque"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que estilo musical brasileiro Garota de Ipanema tornou famoso no mundo?",
+       "a": "Bossa nova",
+       "w": [
+        "Samba-enredo",
+        "Forró",
+        "Sertanejo"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Que saxofonista americano gravou Garota de Ipanema com João e Astrud Gilberto?",
+      "a": "Stan Getz",
+      "w": [
+       "Charlie Parker",
+       "John Coltrane",
+       "Sonny Rollins"
+      ],
+      "lv": 3,
+      "x": "O disco Getz/Gilberto, de 1964, levou a bossa nova ao mundo, e a gravação ganhou o Grammy de gravação do ano. O bar onde a canção nasceu, em Ipanema, hoje se chama Garota de Ipanema."
+     }
+    },
+    {
+     "id": "vinyl",
+     "e": "💿",
+     "name": "Discos de vinil",
+     "fact": "Os LPs giram a 33⅓ rotações por minuto. Hoje o vinil voltou à moda.",
+     "qs": [
+      {
+       "q": "A que velocidade gira um LP?",
+       "a": "33⅓ rotações por minuto",
+       "w": [
+        "45 rpm",
+        "78 rpm",
+        "100 rpm"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que é um «single»?",
+       "a": "Uma música lançada sozinha",
+       "w": [
+        "Um disco de um só artista",
+        "Uma música sem letra",
+        "Um show sem público"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "De que eram feitos os antigos discos de 78 rpm?",
+      "a": "De goma-laca",
+      "w": [
+       "De vinil",
+       "De cera",
+       "De alumínio"
+      ],
+      "x": "Os primeiros discos eram prensados com goma-laca, uma resina produzida por insetos minúsculos. Eram pesados e quebravam fácil; o vinil veio depois.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Teoria musical",
+   "items": [
+    {
+     "id": "notes",
+     "e": "🎶",
+     "name": "Notas",
+     "fact": "Uma oitava tem 7 notas básicas: dó, ré, mi, fá, sol, lá, si. Em inglês e alemão elas são escritas com letras: C, D, E, F, G, A, B.",
+     "qs": [
+      {
+       "q": "Quantas notas básicas há numa oitava?",
+       "a": "7",
+       "w": [
+        "5",
+        "8",
+        "12"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que letra representa a nota «dó» na notação inglesa?",
+       "a": "C",
+       "w": [
+        "A",
+        "D",
+        "G"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "De onde vêm os nomes das notas ré, mi e fá?",
+      "a": "Das primeiras sílabas dos versos de um hino latino",
+      "w": [
+       "Dos nomes dos planetas",
+       "Do alfabeto grego",
+       "Dos nomes dos alunos de Bach"
+      ],
+      "x": "No século XI o monge Guido de Arezzo tirou as primeiras sílabas dos versos de um hino a São João Batista: ut, re, mi, fa, sol, la. Depois ut virou «dó».",
+      "lv": 3
+     }
+    },
+    {
+     "id": "octave",
+     "e": "🎹",
+     "name": "Oitava",
+     "fact": "Uma oitava é a distância entre duas notas de mesmo nome. Tem 12 semitons: 7 teclas brancas e 5 pretas.",
+     "qs": [
+      {
+       "q": "Como muda a frequência de um som uma oitava acima?",
+       "a": "Dobra",
+       "w": [
+        "É multiplicada por 10",
+        "É multiplicada por 1,5",
+        "É multiplicada por 12"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quantos semitons há numa oitava?",
+       "a": "12",
+       "w": [
+        "7",
+        "8",
+        "10"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "Qual é a frequência padrão do lá central?",
+      "a": "440 hertz",
+      "w": [
+       "100 hertz",
+       "1000 hertz",
+       "256 hertz"
+      ],
+      "x": "Desde meados do século XX as orquestras afinam pelo lá a 440 Hz. Antes a afinação mudava de cidade para cidade, e a mesma nota podia soar bem mais alta ou mais baixa.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "orchestra",
+     "e": "🎺",
+     "name": "Orquestra sinfônica",
+     "fact": "Uma grande orquestra sinfônica tem cerca de 80 a 100 músicos: cordas, sopros e percussão.",
+     "qs": [
+      {
+       "q": "Que instrumento dá à orquestra o lá para afinar?",
+       "a": "O oboé",
+       "w": [
+        "O violino",
+        "O trompete",
+        "O piano"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Quantos músicos tem uma grande orquestra sinfônica?",
+       "a": "Cerca de 80 a 100",
+       "w": [
+        "Cerca de 20",
+        "Cerca de 300",
+        "Exatamente 40"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "Por que a orquestra afina pelo oboé?",
+      "a": "Sua afinação é difícil de mudar e seu som se ouve bem",
+      "w": [
+       "É o mais alto",
+       "Beethoven quis assim",
+       "O oboísta é o chefe"
+      ],
+      "x": "O oboé quase não pode ser reafinado na hora, e seu som penetrante é ouvido por toda a orquestra. Por isso todos os outros afinam por ele.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tempo",
+     "e": "⏱️",
+     "name": "Andamento",
+     "fact": "O andamento é indicado com palavras italianas: adagio significa devagar e allegro, rápido. O metrônomo marca a pulsação.",
+     "qs": [
+      {
+       "q": "O que significa «adagio»?",
+       "a": "Devagar",
+       "w": [
+        "Rápido",
+        "Forte",
+        "Alegre"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chama o aparelho que marca o andamento com seu tique-taque?",
+       "a": "Metrônomo",
+       "w": [
+        "Diapasão",
+        "Afinador",
+        "Cronômetro"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "Por que mais ficou famoso Johann Maelzel, que patenteou o metrônomo?",
+      "a": "Viajava com uma «máquina que jogava xadrez»",
+      "w": [
+       "Construiu o primeiro gramofone",
+       "Escreveu uma ópera",
+       "Inventou o saxofone"
+      ],
+      "x": "Maelzel patenteou o metrônomo em 1815. Também fazia turnês com «o Turco», uma «máquina» que ganhava das pessoas no xadrez. Dentro dela se escondia um enxadrista de verdade.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "fork",
+     "e": "🔔",
+     "name": "Diapasão",
+     "fact": "O diapasão é um pequeno garfo de metal que dá uma nota exata, normalmente o lá. Com ele se afinam os instrumentos.",
+     "qs": [
+      {
+       "q": "Para que serve um diapasão?",
+       "a": "Para dar uma nota de referência na afinação",
+       "w": [
+        "Para marcar o compasso da orquestra",
+        "Para o violino soar mais alto",
+        "Para abafar harmônicos"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que nota um diapasão costuma dar?",
+       "a": "Lá",
+       "w": [
+        "Dó",
+        "Mi",
+        "Si"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "O que era John Shore, o inventor do diapasão?",
+      "a": "Trompetista",
+      "w": [
+       "Relojoeiro",
+       "Ferreiro",
+       "Padre"
+      ],
+      "x": "John Shore tocava trompete para Händel e Purcell. Inventou o diapasão em 1711 e brincava que andava com um «garfo de afinar» no bolso.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "anthem",
+     "e": "🇧🇷",
+     "name": "Hino Nacional Brasileiro",
+     "fact": "A música do Hino Nacional Brasileiro foi composta por Francisco Manuel da Silva por volta de 1831. A letra, de Joaquim Osório Duque Estrada, só virou oficial em 1922.",
+     "qs": [
+      {
+       "q": "Como começa a letra do Hino Nacional Brasileiro?",
+       "a": "«Ouviram do Ipiranga…»",
+       "w": [
+        "«Já podeis da pátria filhos…»",
+        "«Liberdade, liberdade…»",
+        "«Salve, lindo pendão…»"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quem compôs a música do Hino Nacional Brasileiro?",
+       "a": "Francisco Manuel da Silva",
+       "w": [
+        "Carlos Gomes",
+        "Villa-Lobos",
+        "Ary Barroso"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "Em que ano a letra do Hino Nacional se tornou oficial, perto do centenário da Independência?",
+      "a": "1922",
+      "w": [
+       "1889",
+       "1831",
+       "1960"
+      ],
+      "lv": 4,
+      "x": "Por quase cem anos o hino foi tocado sem letra oficial. Ipiranga é o riacho de São Paulo onde Dom Pedro proclamou a Independência em 1822. «Já podeis da pátria filhos» é o Hino da Independência."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Canções e discos",
+   "items": [
+    {
+     "id": "birthday",
+     "e": "🎂",
+     "name": "«Parabéns pra você»",
+     "fact": "A melodia de «Parabéns pra você» é uma das mais conhecidas do mundo. Foi composta no fim do século XIX pelas irmãs Hill, duas professoras do Kentucky (EUA).",
+     "qs": [
+      {
+       "q": "Como se chamava no início a canção que virou «Parabéns pra você»?",
+       "a": "«Bom dia a todos»",
+       "w": [
+        "«Feliz Natal»",
+        "«Olá a todos»",
+        "«Boa noite, crianças»"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quem compôs a melodia de «Parabéns pra você»?",
+       "a": "As irmãs Hill, duas professoras",
+       "w": [
+        "Os Beatles",
+        "Mozart",
+        "Irving Berlin"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "O que aconteceu com os direitos de «Happy Birthday» em 2015–2016?",
+      "a": "Um tribunal disse que a empresa não os tinha",
+      "w": [
+       "A Disney os comprou",
+       "A música foi proibida na TV",
+       "Os direitos foram estendidos por 100 anos"
+      ],
+      "x": "A Warner cobrou por décadas cada vez que a música aparecia num filme. Em 2015 um tribunal decidiu que a empresa não tinha direitos válidos sobre a letra, e em 2016 a canção entrou em domínio público. A letra brasileira foi escolhida num concurso de rádio em 1942.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "aquarela",
+     "e": "🎶",
+     "name": "Aquarela do Brasil",
+     "fact": "«Aquarela do Brasil», de Ary Barroso, é de 1939 e é um dos sambas mais gravados do mundo. Criou o estilo «samba-exaltação», que canta as belezas do país.",
+     "qs": [
+      {
+       "q": "Quem compôs Aquarela do Brasil?",
+       "a": "Ary Barroso",
+       "w": [
+        "Noel Rosa",
+        "Cartola",
+        "Pixinguinha"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como começa Aquarela do Brasil?",
+       "a": "«Brasil, meu Brasil brasileiro…»",
+       "w": [
+        "«Ouviram do Ipiranga…»",
+        "«Moro num país tropical…»",
+        "«Olha que coisa mais linda…»"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Em que filme da Disney Aquarela do Brasil apresentou o mundo ao Zé Carioca?",
+      "a": "Alô, Amigos",
+      "w": [
+       "Fantasia",
+       "Dumbo",
+       "Bambi"
+      ],
+      "lv": 3,
+      "x": "O filme Alô, Amigos, de 1942, mostrou o papagaio Zé Carioca levando o Pato Donald pelo Rio ao som da canção. Depois disso, o samba de Ary Barroso correu o mundo."
+     }
+    },
+    {
+     "id": "eurovision",
+     "e": "🎙️",
+     "name": "Eurovision",
+     "fact": "O Eurovision é um festival de música realizado desde 1956. O país vencedor organiza o festival no ano seguinte.",
+     "qs": [
+      {
+       "q": "Em que ano foi realizado o primeiro Eurovision?",
+       "a": "1956",
+       "w": [
+        "1946",
+        "1966",
+        "1972"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que país venceu o primeiro Eurovision?",
+       "a": "Suíça",
+       "w": [
+        "França",
+        "Itália",
+        "Reino Unido"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "Que cantora canadense venceu o Eurovision em 1988 cantando pela Suíça?",
+      "a": "Céline Dion",
+      "w": [
+       "Shania Twain",
+       "Alanis Morissette",
+       "Avril Lavigne"
+      ],
+      "x": "Céline Dion venceu com a canção francesa «Ne partez pas sans moi». Dez anos depois, sua música de Titanic, «My Heart Will Go On», fez dela uma superestrela.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moonlight",
+     "e": "🌙",
+     "name": "Sonata «Ao luar»",
+     "fact": "A sonata «Ao luar» é a Sonata n.º 14 de Beethoven. O nome «Ao luar» não foi dado pelo compositor.",
+     "qs": [
+      {
+       "q": "Como o próprio Beethoven chamou a sonata «Ao luar»?",
+       "a": "Sonata quase uma fantasia",
+       "w": [
+        "«Ao luar»",
+        "«Sonata para a Lua»",
+        "«Sonata noturna»"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Quem inventou o nome «Ao luar»?",
+       "a": "O crítico Ludwig Rellstab",
+       "w": [
+        "O próprio Beethoven",
+        "Mozart",
+        "O editor de Beethoven"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "Com o que Rellstab comparou o primeiro movimento da sonata?",
+      "a": "Com o luar sobre o lago de Lucerna",
+      "w": [
+       "Com o céu noturno de Viena",
+       "Com um eclipse lunar",
+       "Com uma canção de ninar"
+      ],
+      "x": "Depois da morte de Beethoven, o poeta e crítico Rellstab comparou o primeiro movimento ao luar sobre o lago de Lucerna, e o nome pegou.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "silence",
+     "e": "🤫",
+     "name": "4′33″",
+     "fact": "4′33″ é uma obra de 1952 do compositor americano John Cage em que os músicos não tocam nenhuma nota.",
+     "qs": [
+      {
+       "q": "O que se ouve em 4′33″ de John Cage?",
+       "a": "Nada: os músicos ficam em silêncio",
+       "w": [
+        "Um acorde longo",
+        "Uma sirene",
+        "A voz do compositor"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quanto dura 4′33″ de John Cage?",
+       "a": "4 minutos e 33 segundos",
+       "w": [
+        "43 minutos",
+        "4 horas",
+        "33 segundos"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "O que Cage queria que fosse a música em 4′33″?",
+      "a": "Os sons da sala e da rua",
+      "w": [
+       "O silêncio nos fones",
+       "Os pensamentos do pianista",
+       "Vento gravado"
+      ],
+      "x": "Cage queria que o público ouvisse as tosses, os rangidos e a chuva lá fora. Ele acreditava que o silêncio total não existe.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "longest",
+     "e": "⛪",
+     "name": "O concerto mais longo",
+     "fact": "Na cidade alemã de Halberstadt, um órgão está tocando a obra de John Cage «O mais lento possível». A execução vai durar 639 anos.",
+     "qs": [
+      {
+       "q": "Quanto vai durar a execução da obra de John Cage em Halberstadt?",
+       "a": "639 anos",
+       "w": [
+        "24 horas",
+        "10 anos",
+        "99 anos"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Onde é tocada a obra de John Cage que vai durar 639 anos?",
+       "a": "Numa antiga igreja da Alemanha",
+       "w": [
+        "No Carnegie Hall",
+        "No Teatro Bolshoi",
+        "Na Notre-Dame"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "Quando vai terminar a execução da obra de Cage em Halberstadt?",
+      "a": "Em 2640",
+      "w": [
+       "Em 2100",
+       "Em 3000",
+       "Em 2222"
+      ],
+      "x": "A execução começou em 2001 num órgão construído especialmente, e os acordes mudam uma vez a cada poucos anos. Se tudo correr como previsto, o final soará em 2640.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Compositores russos",
+   "items": [
+    {
+     "id": "mussorgsky",
+     "e": "🖼️",
+     "name": "Modest Mussorgsky",
+     "fact": "Modest Mussorgsky escreveu a ópera «Boris Godunov» e o ciclo para piano «Quadros de uma exposição», inspirado em desenhos do seu amigo, o artista Viktor Hartmann.",
+     "qs": [
+      {
+       "q": "Quem escreveu a ópera Boris Godunov?",
+       "a": "Modest Mussorgsky",
+       "w": [
+        "Piotr Tchaikovsky",
+        "Mikhail Glinka",
+        "Alexander Borodin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que inspirou os Quadros de uma exposição de Mussorgsky?",
+       "a": "Uma exposição em memória de um amigo artista",
+       "w": [
+        "Uma visita ao Louvre",
+        "Os quadros de uma galeria de Moscou",
+        "As ilustrações dos contos de Púchkin"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "Quem fez em 1922 a famosa versão para orquestra de Quadros de uma exposição?",
+      "a": "Maurice Ravel",
+      "w": [
+       "Nikolai Rimsky-Korsakov",
+       "Igor Stravinsky",
+       "Claude Debussy"
+      ],
+      "x": "Mussorgsky escreveu os Quadros para piano. O compositor francês Maurice Ravel os orquestrou, e essa versão é a mais tocada nas salas de concerto.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rimsky",
+     "e": "🐝",
+     "name": "Nikolai Rimsky-Korsakov",
+     "fact": "Nikolai Rimsky-Korsakov escreveu óperas de conto de fadas, entre elas «O conto do czar Saltan», de onde vem o famoso «O voo do besouro». Na juventude foi oficial da Marinha.",
+     "qs": [
+      {
+       "q": "De que ópera de Rimsky-Korsakov vem o famoso «O voo do besouro»?",
+       "a": "O conto do czar Saltan",
+       "w": [
+        "Sadko",
+        "A donzela da neve",
+        "O galo de ouro"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que Rimsky-Korsakov foi antes de se dedicar à música?",
+       "a": "Oficial da Marinha",
+       "w": [
+        "Médico",
+        "Padre",
+        "Professor de matemática"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "Como se chamava o grupo de cinco compositores russos ao qual pertenciam Rimsky-Korsakov e Mussorgsky?",
+      "a": "O Grupo dos Cinco",
+      "w": [
+       "Os Ambulantes",
+       "O Mundo da Arte",
+       "Les Six"
+      ],
+      "x": "O crítico Vladimir Stassov chamou esse círculo de cinco compositores de «o punhado poderoso». Eles queriam fazer música com histórias e canções populares russas. Les Six foi um grupo de compositores franceses do século XX.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rachmaninoff",
+     "e": "🎹",
+     "name": "Serguei Rachmaninoff",
+     "fact": "Serguei Rachmaninoff foi compositor e um dos maiores pianistas da história. Depois de 1917 viveu sobretudo nos Estados Unidos. Seu Concerto para piano n.º 2 é uma das obras mais amadas do mundo.",
+     "qs": [
+      {
+       "q": "Além de compositor, pelo que Serguei Rachmaninoff era famoso?",
+       "a": "Um grande pianista",
+       "w": [
+        "Um cantor de ópera",
+        "Um fabricante de violinos",
+        "Um regente de banda militar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "A quem Rachmaninoff dedicou seu Concerto para piano n.º 2?",
+       "a": "Ao seu médico e hipnotizador Nikolai Dahl",
+       "w": [
+        "À esposa",
+        "A Tchaikovsky",
+        "Ao czar Nicolau II"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 32,
+     "qh": {
+      "q": "Por que as mãos de Rachmaninoff eram famosas?",
+      "a": "Pela enorme abertura",
+      "w": [
+       "Por ter seis dedos na direita",
+       "Por nunca se cansarem",
+       "Tocava só com a esquerda"
+      ],
+      "x": "Rachmaninoff alcançava uma décima segunda com uma mão, quase uma oitava e meia. Por isso alguns de seus acordes são difíceis para pianistas de mãos normais.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "shostakovich",
+     "e": "🎻",
+     "name": "Dmitri Shostakovich",
+     "fact": "Dmitri Shostakovich escreveu 15 sinfonias. A Sétima, «Leningrado», foi tocada pela primeira vez na cidade sitiada em 1942. Ele também compôs música para cinema.",
+     "qs": [
+      {
+       "q": "Quantas sinfonias Dmitri Shostakovich escreveu?",
+       "a": "15",
+       "w": [
+        "5",
+        "9",
+        "30"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como se chama a Sétima Sinfonia de Shostakovich?",
+       "a": "«Leningrado»",
+       "w": [
+        "«Heroica»",
+        "«Patética»",
+        "«Inacabada»"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "Que valsa de Shostakovich ficou famosa no mundo com o filme De Olhos Bem Fechados, de Kubrick?",
+      "a": "A Valsa n.º 2",
+      "w": [
+       "As ondas do Amur",
+       "O Danúbio azul",
+       "A valsa das flores"
+      ],
+      "x": "A Valsa n.º 2 da Suíte para orquestra de variedades toca no filme de Kubrick de 1999. Desde então é muitas vezes confundida com uma valsa de Johann Strauss.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "prokofiev",
+     "e": "🐺",
+     "name": "Serguei Prokofiev",
+     "fact": "Serguei Prokofiev escreveu «Pedro e o lobo», um conto musical em que cada personagem é tocado por um instrumento, e o balé «Romeu e Julieta».",
+     "qs": [
+      {
+       "q": "Que instrumento faz o passarinho em Pedro e o lobo de Prokofiev?",
+       "a": "A flauta",
+       "w": [
+        "O tambor",
+        "A tuba",
+        "O fagote"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que balé Serguei Prokofiev escreveu?",
+       "a": "Romeu e Julieta",
+       "w": [
+        "O lago dos cisnes",
+        "Giselle",
+        "Spartacus"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "Que instrumentos fazem o lobo em Pedro e o lobo de Prokofiev?",
+      "a": "Três trompas",
+      "w": [
+       "Os contrabaixos",
+       "Os tímpanos",
+       "Trompete e trombone"
+      ],
+      "x": "Cada personagem tem sua voz: Pedro são as cordas, o passarinho a flauta, o pato o oboé, o gato o clarinete, o avô o fagote, o lobo três trompas, e os tiros dos caçadores, os tímpanos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "stravinsky",
+     "e": "🔥",
+     "name": "Igor Stravinsky",
+     "fact": "Igor Stravinsky escreveu os balés «O pássaro de fogo», «Petrushka» e «A sagração da primavera». A estreia da «Sagração» em Paris, em 1913, acabou em escândalo e brigas na plateia. Mais tarde ele virou cidadão americano.",
+     "qs": [
+      {
+       "q": "Que balé de Stravinsky sobre um pássaro mágico o tornou famoso?",
+       "a": "O pássaro de fogo",
+       "w": [
+        "O lago dos cisnes",
+        "A bela adormecida",
+        "Raymonda"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como terminou a estreia de A sagração da primavera em 1913?",
+       "a": "Com escândalo e brigas na plateia",
+       "w": [
+        "Com ovação e flores",
+        "Com um incêndio no teatro",
+        "A apresentação foi cancelada"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "Para que companhia Stravinsky escreveu seus primeiros balés?",
+      "a": "Os Balés Russos de Serguei Diaghilev",
+      "w": [
+       "O Teatro Mariinsky",
+       "O Teatro Bolshoi",
+       "A Ópera de Monte Carlo"
+      ],
+      "x": "O empresário Serguei Diaghilev levou o balé russo a Paris. Encomendou O pássaro de fogo (1910) ao jovem Stravinsky e, depois do sucesso, Petrushka e A sagração da primavera.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Clássicos do mundo",
+   "items": [
+    {
+     "id": "chopin",
+     "e": "🌙",
+     "name": "Frédéric Chopin",
+     "fact": "Frédéric Chopin foi um compositor e pianista polonês que escreveu quase só para piano: noturnos, valsas, mazurcas e polonesas. Morreu em Paris aos 39 anos.",
+     "qs": [
+      {
+       "q": "Para que instrumento Chopin escreveu quase todas as suas obras?",
+       "a": "O piano",
+       "w": [
+        "O violino",
+        "O órgão",
+        "O violão"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De que país era Frédéric Chopin?",
+       "a": "Polônia",
+       "w": [
+        "Áustria",
+        "França",
+        "Tchéquia"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "Onde está guardado o coração de Chopin, como ele quis?",
+      "a": "Na Igreja da Santa Cruz de Varsóvia",
+      "w": [
+       "No cemitério Père-Lachaise de Paris",
+       "Na sua casa em Żelazowa Wola",
+       "Na Ópera de Viena"
+      ],
+      "x": "O corpo de Chopin está enterrado em Paris, no cemitério Père-Lachaise. Sua irmã levou o coração dele em segredo para a Polônia, e hoje ele está selado num pilar da Igreja da Santa Cruz de Varsóvia.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "verdi",
+     "e": "🎭",
+     "name": "Giuseppe Verdi",
+     "fact": "O italiano Giuseppe Verdi escreveu as óperas «Aida», «La traviata» e «Rigoletto». «Aida» foi encomendada para comemorar o canal de Suez e estreou no Cairo em 1871.",
+     "qs": [
+      {
+       "q": "De que país era o compositor de óperas Giuseppe Verdi?",
+       "a": "Itália",
+       "w": [
+        "Espanha",
+        "Áustria",
+        "França"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Onde se passa a ópera Aida de Verdi?",
+       "a": "No antigo Egito",
+       "w": [
+        "Na Grécia antiga",
+        "Na Índia",
+        "Em Roma"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "Para que acontecimento Aida foi encomendada?",
+      "a": "A inauguração do canal de Suez",
+      "w": [
+       "A coroação da rainha Vitória",
+       "A inauguração da Torre Eiffel",
+       "A unificação da Itália"
+      ],
+      "x": "O governante do Egito, Ismail Paxá, queria celebrar o canal de Suez e um novo teatro de ópera no Cairo. Aida estreou no Cairo em 1871, dois anos depois da abertura do canal.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "wagner",
+     "e": "🐉",
+     "name": "Richard Wagner",
+     "fact": "O compositor alemão Richard Wagner escreveu «O anel do nibelungo», um ciclo de quatro óperas que dura cerca de 15 horas. Construiu seu próprio teatro em Bayreuth para suas óperas.",
+     "qs": [
+      {
+       "q": "Quantas óperas formam O anel do nibelungo de Wagner?",
+       "a": "Quatro",
+       "w": [
+        "Duas",
+        "Sete",
+        "Doze"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que música de Wagner toca em muitos casamentos?",
+       "a": "O coro nupcial de Lohengrin",
+       "w": [
+        "A marcha de Aida",
+        "Uma valsa de A bela adormecida",
+        "A «Ode à alegria»"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "Que peça de Wagner toca durante o ataque de helicópteros em Apocalypse Now?",
+      "a": "A cavalgada das valquírias",
+      "w": [
+       "A marcha fúnebre de Siegfried",
+       "A abertura de Tannhäuser",
+       "Tristão e Isolda"
+      ],
+      "x": "A cavalgada das valquírias abre o terceiro ato da ópera A valquíria. No filme de Coppola ela troveja dos alto-falantes dos helicópteros. A marcha nupcial da saída costuma ser a de Mendelssohn.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "strauss",
+     "e": "💃",
+     "name": "Johann Strauss",
+     "fact": "Johann Strauss filho é chamado de rei da valsa. Sua valsa «O Danúbio azul» toca todo ano no Concerto de Ano-Novo de Viena.",
+     "qs": [
+      {
+       "q": "Como é chamado Johann Strauss filho?",
+       "a": "O rei da valsa",
+       "w": [
+        "O pai da sinfonia",
+        "O príncipe da ópera",
+        "O mestre das marchas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que valsa de Strauss toca no Concerto de Ano-Novo da Filarmônica de Viena?",
+       "a": "O Danúbio azul",
+       "w": [
+        "A valsa das flores",
+        "As ondas do Amur",
+        "Mascarada"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "Que peça de Johann Strauss pai o público acompanha com palmas no fim do Concerto de Ano-Novo de Viena?",
+      "a": "A Marcha Radetzky",
+      "w": [
+       "O Danúbio azul",
+       "A Marcha persa",
+       "A Polca pizzicato"
+      ],
+      "x": "A Marcha Radetzky de Johann Strauss pai encerra o concerto, e o público bate palmas seguindo o maestro. O concerto acontece na Sala Dourada do Musikverein; a tradição vem de 1939.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "paganini",
+     "e": "🎻",
+     "name": "Niccolò Paganini",
+     "fact": "O violinista Niccolò Paganini tocava tão bem que se dizia que tinha vendido a alma ao diabo. Conseguia terminar uma obra com uma corda só.",
+     "qs": [
+      {
+       "q": "Que instrumento Niccolò Paganini tocava?",
+       "a": "O violino",
+       "w": [
+        "O violoncelo",
+        "O piano",
+        "A harpa"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que diziam os supersticiosos sobre o talento de Paganini?",
+       "a": "Que ele tinha vendido a alma ao diabo",
+       "w": [
+        "Que anjos o ensinaram",
+        "Que tinha três mãos",
+        "Que tocava dormindo"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "Como se chama o violino de Paganini, que ele deixou para sua cidade natal, Gênova?",
+      "a": "«O Canhão»",
+      "w": [
+       "«O Messias»",
+       "«Lady Blunt»",
+       "«O Rei»"
+      ],
+      "x": "O violino Guarneri del Gesù ganhou o apelido de «o Canhão» pelo som potente. Fica guardado em Gênova, e uma vez por ano o vencedor do Concurso Paganini pode tocá-lo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "handel",
+     "e": "👑",
+     "name": "Georg Friedrich Händel",
+     "fact": "O compositor alemão Händel ficou famoso na Inglaterra. Seu oratório «O Messias», com o coro do «Aleluia», é apresentado há quase 300 anos, e ele escreveu «Música aquática» para um passeio real pelo rio.",
+     "qs": [
+      {
+       "q": "Onde Georg Friedrich Händel passou a maior parte da vida?",
+       "a": "Na Inglaterra",
+       "w": [
+        "Na Alemanha",
+        "Na Itália",
+        "Na Áustria"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Para que Händel escreveu Música aquática?",
+       "a": "Para um passeio de barco do rei pelo Tâmisa",
+       "w": [
+        "Para a inauguração de um porto em Liverpool",
+        "Por uma vitória naval",
+        "Pelo lançamento de um navio"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "Segundo a lenda, que tradição está ligada ao coro do «Aleluia» de O Messias de Händel?",
+      "a": "O público fica de pé",
+      "w": [
+       "Só homens cantam",
+       "É cantado no escuro",
+       "É cantado de trás para a frente"
+      ],
+      "x": "Segundo a lenda, o rei Jorge II ficou de pé durante o «Aleluia» na estreia londrina de 1743, e toda a sala o imitou. Desde então o público muitas vezes se levanta.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Jazz e século XX",
+   "items": [
+    {
+     "id": "armstrong_music",
+     "e": "🎺",
+     "name": "Louis Armstrong",
+     "fact": "Louis Armstrong, trompetista e cantor, é um dos gigantes do jazz. Tinha a voz rouca e foi um dos primeiros a cantar scat, com sílabas no lugar de palavras.",
+     "qs": [
+      {
+       "q": "Que instrumento Louis Armstrong tocava?",
+       "a": "O trompete",
+       "w": [
+        "O saxofone",
+        "O piano",
+        "O contrabaixo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como se chama cantar jazz com sílabas no lugar de palavras?",
+       "a": "Scat",
+       "w": [
+        "Rap",
+        "Iodel",
+        "Recitativo"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Em que cidade, «o berço do jazz», nasceu Louis Armstrong?",
+      "a": "Nova Orleans",
+      "w": [
+       "Chicago",
+       "Nova York",
+       "Memphis"
+      ],
+      "x": "No começo do século XX Nova Orleans misturava ritmos africanos, blues, marchas e música crioula. Hoje o aeroporto da cidade leva o nome de Louis Armstrong.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "gershwin",
+     "e": "🌆",
+     "name": "George Gershwin",
+     "fact": "George Gershwin misturou jazz e música clássica em «Rhapsody in Blue» e escreveu a ópera «Porgy and Bess». Sua canção «Summertime» é uma das mais gravadas do mundo.",
+     "qs": [
+      {
+       "q": "O que Gershwin misturou em Rhapsody in Blue?",
+       "a": "Jazz e música clássica",
+       "w": [
+        "Ópera e balé",
+        "Rock e folk",
+        "Música sacra e marchas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De que ópera de Gershwin vem a famosa canção Summertime?",
+       "a": "Porgy and Bess",
+       "w": [
+        "West Side Story",
+        "Cats",
+        "O fantasma da ópera"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Com que som começa Rhapsody in Blue de Gershwin?",
+      "a": "Um longo glissando de clarinete",
+      "w": [
+       "Um gongo",
+       "Um solo de bateria",
+       "Um acorde de órgão"
+      ],
+      "x": "O clarinete começa com um trinado e sobe deslizando em glissando. A ideia foi do clarinetista da orquestra num ensaio, e Gershwin gostou tanto que virou a assinatura da obra.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "jackson",
+     "e": "🕺",
+     "name": "Michael Jackson",
+     "fact": "Michael Jackson é chamado de Rei do Pop. Seu disco «Thriller» (1982) é o mais vendido da história, e seu «moonwalk» é conhecido no mundo todo. Em 1996 gravou um clipe no Pelourinho, em Salvador, com o Olodum.",
+     "qs": [
+      {
+       "q": "Como Michael Jackson é chamado?",
+       "a": "O Rei do Pop",
+       "w": [
+        "O Rei do Rock",
+        "O Rei do Blues",
+        "O Rei da Disco"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como se chama o famoso passo de dança de Michael Jackson que parece deslizar para trás?",
+       "a": "Moonwalk",
+       "w": [
+        "Robô",
+        "Twist",
+        "Breakdance"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Que disco de Michael Jackson é o mais vendido da história?",
+      "a": "Thriller",
+      "w": [
+       "Bad",
+       "Dangerous",
+       "Off the Wall"
+      ],
+      "x": "Thriller (1982) vendeu cerca de 70 milhões de cópias, segundo diferentes estimativas. O clipe de 14 minutos da faixa-título é considerado um dos melhores da história.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "chiquinha",
+     "e": "🎹",
+     "name": "Chiquinha Gonzaga",
+     "fact": "Chiquinha Gonzaga foi compositora, pianista e a primeira mulher a reger uma orquestra no Brasil. Escreveu «Ó Abre Alas» em 1899, a primeira marchinha feita para o Carnaval.",
+     "qs": [
+      {
+       "q": "Que canção de Carnaval Chiquinha Gonzaga compôs em 1899?",
+       "a": "Ó Abre Alas",
+       "w": [
+        "Mamãe Eu Quero",
+        "Cidade Maravilhosa",
+        "Allah-la-ô"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que Chiquinha Gonzaga foi pioneira no Brasil?",
+       "a": "Foi a primeira mulher a reger uma orquestra",
+       "w": [
+        "Foi a primeira mulher a votar",
+        "Gravou o primeiro disco",
+        "Fundou a primeira escola de samba"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Por que causa Chiquinha Gonzaga lutou, vendendo partituras para comprar a liberdade de um músico?",
+      "a": "A abolição da escravatura",
+      "w": [
+       "O voto feminino",
+       "A Independência",
+       "A República"
+      ],
+      "lv": 3,
+      "x": "Chiquinha se separou do marido numa época em que isso era escândalo e viveu de música. Ajudou a fundar em 1917 a primeira sociedade de direitos autorais do Brasil, a SBAT."
+     }
+    },
+    {
+     "id": "marley",
+     "e": "🇯🇲",
+     "name": "Bob Marley",
+     "fact": "Bob Marley, da Jamaica, tornou o reggae famoso no mundo todo. Suas canções sobre amor, liberdade e paz continuam sendo ouvidas.",
+     "qs": [
+      {
+       "q": "Que estilo de música Bob Marley tornou famoso?",
+       "a": "O reggae",
+       "w": [
+        "O blues",
+        "O country",
+        "O flamenco"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De que ilha era Bob Marley?",
+       "a": "Jamaica",
+       "w": [
+        "Cuba",
+        "Haiti",
+        "Barbados"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Como se chamava a banda de Bob Marley?",
+      "a": "The Wailers",
+      "w": [
+       "The Rolling Stones",
+       "The Doors",
+       "The Who"
+      ],
+      "x": "Marley fundou os Wailers em 1963 em Kingston com Peter Tosh e Bunny Wailer. Depois a banda passou a se apresentar como Bob Marley & The Wailers. O Maranhão, apaixonado por reggae, é chamado de «Jamaica brasileira».",
+      "lv": 3
+     }
+    },
+    {
+     "id": "piaf",
+     "e": "🌹",
+     "name": "Édith Piaf",
+     "fact": "Édith Piaf foi uma cantora francesa de voz dramática que cresceu na pobreza. Era chamada de «pardalzinho». Sua canção «Non, je ne regrette rien» virou um símbolo da França.",
+     "qs": [
+      {
+       "q": "De que país era a cantora Édith Piaf?",
+       "a": "França",
+       "w": [
+        "Itália",
+        "Bélgica",
+        "Espanha"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que apelido Édith Piaf tinha por ser tão miudinha?",
+       "a": "O pardalzinho",
+       "w": [
+        "A andorinha",
+        "O passarinho",
+        "A ratinha"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Onde Édith Piaf começou a cantar antes de ser descoberta pelo dono de um cabaré?",
+      "a": "Nas ruas de Paris",
+      "w": [
+       "Num coro de igreja",
+       "Na Ópera de Paris",
+       "No rádio"
+      ],
+      "x": "A jovem Édith cantava em ruas e praças de Paris. Em 1935 o dono de um cabaré, Louis Leplée, a ouviu e lhe deu o nome artístico «La Môme Piaf», «o pardalzinho» na gíria de Paris.",
+      "lv": 3
+     }
+    }
+   ]
+  }
+ ]
+}

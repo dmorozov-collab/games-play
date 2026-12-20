@@ -40,7 +40,7 @@ LX = {
            r"(der|dieser) (film|roman)|(das|dieses) (bild|gemälde|lied|buch|gedicht|denkmal|märchen|ballett)|(die|diese) (oper|statue|schlacht)",
            r"gibt es|ist es|es ist|es gibt"),
 }
-GENERAL_X = set('''es/music:longest:0 es/music:longest:1 es/music:longest:h es/music:mussorgsky:0 es/hist:cuneiform:h'''.split())
+GENERAL_X = set('''es/music:longest:0 es/music:longest:1 es/music:longest:h es/music:mussorgsky:0 es/hist:cuneiform:h pt/art:carlosgomes:1 pt/art:carlosgomes:h pt/lit:joaocabral:h pt/lit:miserables:h pt/music:octave:h pt/music:silence:h pt/music:mussorgsky:0 pt/myth:theseus:h pt/science:pasteur:1 pt/science:rust:1'''.split())
 def stems_x(name):
     words = re.findall(r'[^\W\d_]+', name)
     return [w.lower()[:min(6, max(4, len(w) - 2))] for w in words if len(w) >= 4] + [' ' + w.lower() + ' ' for w in words if len(w) < 4 and w[0].isupper()]

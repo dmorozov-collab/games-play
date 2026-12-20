@@ -1,0 +1,684 @@
+{
+ "paintings": [
+  {
+   "id": "mona",
+   "t": "A Gioconda (Mona Lisa)",
+   "a": "Leonardo da Vinci",
+   "y": 1503,
+   "s": "Alta Renascença",
+   "tier": 1,
+   "f": "Leonardo trabalhou na Gioconda durante anos e a levava sempre consigo. Em 1911 ela foi roubada do Louvre e ficou desaparecida por dois anos.",
+   "lv": 1
+  },
+  {
+   "id": "starry",
+   "t": "A Noite Estrelada",
+   "a": "Vincent van Gogh",
+   "y": 1889,
+   "s": "Pós-impressionismo",
+   "tier": 1,
+   "f": "Van Gogh pintou «A Noite Estrelada» de memória, a partir da vista da janela do sanatório de Saint-Rémy. Ele mesmo achava o quadro um fracasso.",
+   "lv": 1
+  },
+  {
+   "id": "sunflowers",
+   "t": "Os Girassóis",
+   "a": "Vincent van Gogh",
+   "y": 1888,
+   "s": "Pós-impressionismo",
+   "tier": 1,
+   "f": "Van Gogh pintou a série de girassóis para decorar o quarto do amigo Paul Gauguin em Arles.",
+   "lv": 1
+  },
+  {
+   "id": "impression",
+   "t": "Impressão, Sol Nascente",
+   "a": "Claude Monet",
+   "y": 1872,
+   "s": "Impressionismo",
+   "tier": 1,
+   "f": "Um crítico zombou do título deste quadro e chamou os pintores de «impressionistas». Assim nasceu o nome de todo um movimento.",
+   "lv": 1
+  },
+  {
+   "id": "pearl",
+   "t": "Moça com Brinco de Pérola",
+   "a": "Johannes Vermeer",
+   "y": 1665,
+   "s": "Século de Ouro holandês",
+   "tier": 1,
+   "f": "Não é o retrato de uma moça real, mas uma «tronie», um estudo de rosto com roupa exótica. Ninguém sabe quem posou.",
+   "lv": 1
+  },
+  {
+   "id": "scream",
+   "t": "O Grito",
+   "a": "Edvard Munch",
+   "y": 1893,
+   "s": "Expressionismo",
+   "tier": 1,
+   "f": "Munch fez várias versões de «O Grito» em óleo, pastel e gravura. Uma versão em pastel foi vendida por uns 120 milhões de dólares.",
+   "lv": 1
+  },
+  {
+   "id": "kiss",
+   "t": "O Beijo",
+   "a": "Gustav Klimt",
+   "y": 1908,
+   "s": "Art nouveau",
+   "tier": 1,
+   "f": "Klimt usou folha de ouro de verdade em «O Beijo». É o auge da sua «fase dourada».",
+   "lv": 1
+  },
+  {
+   "id": "nightwatch",
+   "t": "A Ronda Noturna",
+   "a": "Rembrandt",
+   "y": 1642,
+   "s": "Barroco",
+   "tier": 1,
+   "f": "Na verdade é uma cena de dia: o quadro ganhou o nome «A Ronda Noturna» porque o verniz velho tinha escurecido muito.",
+   "lv": 1
+  },
+  {
+   "id": "ninthwave",
+   "t": "A Nona Onda",
+   "a": "Ivan Aivazovsky",
+   "y": 1850,
+   "s": "Romantismo",
+   "tier": 1,
+   "f": "Os marinheiros acreditavam que a nona onda de uma tempestade é a mais perigosa. Aivazovsky pintava o mar de memória.",
+   "lv": 1
+  },
+  {
+   "id": "pinemorning",
+   "t": "Manhã num Bosque de Pinheiros",
+   "a": "Ivan Shishkin",
+   "y": 1889,
+   "s": "Realismo",
+   "tier": 1,
+   "f": "Os ursos do quadro de Shishkin foram pintados por Konstantin Savitsky, mas depois a assinatura dele foi apagada.",
+   "lv": 1
+  },
+  {
+   "id": "blacksquare",
+   "t": "Quadrado Negro",
+   "a": "Kazimir Malevich",
+   "y": 1915,
+   "s": "Suprematismo",
+   "tier": 1,
+   "f": "Malevich expôs o «Quadrado Negro» em 1915 e o pendurou no alto de um canto, onde as casas russas punham os ícones.",
+   "lv": 1
+  },
+  {
+   "id": "greatwave",
+   "t": "A Grande Onda de Kanagawa",
+   "a": "Katsushika Hokusai",
+   "y": 1831,
+   "s": "Ukiyo-e",
+   "tier": 1,
+   "f": "Não é uma pintura a óleo, mas uma xilogravura colorida. Foram impressas milhares de cópias.",
+   "lv": 1
+  },
+  {
+   "id": "lastsupper",
+   "t": "A Última Ceia",
+   "a": "Leonardo da Vinci",
+   "y": 1498,
+   "s": "Alta Renascença",
+   "tier": 1,
+   "f": "Leonardo pintou «A Última Ceia» direto numa parede do refeitório de um convento de Milão, e a pintura começou a descascar ainda em vida dele.",
+   "lv": 1
+  },
+  {
+   "id": "pompeii",
+   "t": "O Último Dia de Pompeia",
+   "a": "Karl Briullov",
+   "y": 1833,
+   "s": "Academicismo",
+   "tier": 1,
+   "f": "Briullov trabalhou seis anos na tela. Entre os moradores de Pompeia, ele pintou a si mesmo, como um pintor carregando uma caixa de tintas.",
+   "lv": 1
+  },
+  {
+   "id": "bogatyrs",
+   "t": "Os Bogatyrs",
+   "a": "Viktor Vasnetsov",
+   "y": 1898,
+   "s": "Estilo neorrusso",
+   "tier": 1,
+   "f": "Vasnetsov trabalhou neste quadro quase 20 anos. Ele mostra a cavalo três heróis das lendas russas.",
+   "lv": 1
+  },
+  {
+   "id": "burlaki",
+   "t": "Os Barqueiros do Volga",
+   "a": "Ilya Repin",
+   "y": 1873,
+   "s": "Realismo",
+   "tier": 1,
+   "f": "Repin pintou ao vivo os barqueiros que puxavam barcos pelo rio Volga. Um grão-duque comprou o quadro antes de ficar pronto.",
+   "lv": 1
+  },
+  {
+   "id": "cafeterrace",
+   "t": "Terraço do Café à Noite",
+   "a": "Vincent van Gogh",
+   "y": 1888,
+   "s": "Pós-impressionismo",
+   "tier": 1,
+   "f": "É o primeiro quadro de Van Gogh com céu estrelado. Ele pintou o céu noturno sem uma gota de preto.",
+   "lv": 1
+  },
+  {
+   "id": "waterlilies",
+   "t": "As Ninfeias",
+   "a": "Claude Monet",
+   "y": 1906,
+   "s": "Impressionismo",
+   "tier": 1,
+   "f": "Monet construiu um lago de ninfeias no seu jardim em Giverny e o pintou nos últimos 30 anos de vida.",
+   "lv": 1
+  },
+  {
+   "id": "peaches",
+   "t": "Menina com Pêssegos",
+   "a": "Valentin Serov",
+   "y": 1887,
+   "s": "Impressionismo",
+   "tier": 1,
+   "f": "O quadro mostra Vera Mamontova, filha do mecenas Savva Mamontov. Serov tinha só 22 anos.",
+   "lv": 1
+  },
+  {
+   "id": "galette",
+   "t": "Baile no Moulin de la Galette",
+   "a": "Pierre-Auguste Renoir",
+   "y": 1876,
+   "s": "Impressionismo",
+   "tier": 2,
+   "f": "Renoir pintou os bailes de Montmartre ao ar livre, e os amigos posaram para ele. É um dos quadros mais caros do mundo.",
+   "lv": 2
+  },
+  {
+   "id": "jatte",
+   "t": "Uma Tarde de Domingo na Ilha de Grande Jatte",
+   "a": "Georges Seurat",
+   "y": 1886,
+   "s": "Pontilhismo",
+   "tier": 2,
+   "f": "Seurat passou dois anos pintando o quadro com pontinhos de cor pura. A técnica se chama pontilhismo.",
+   "lv": 2
+  },
+  {
+   "id": "cardplayers",
+   "t": "Os Jogadores de Cartas",
+   "a": "Paul Cézanne",
+   "y": 1894,
+   "s": "Pós-impressionismo",
+   "tier": 2,
+   "f": "Cézanne pintou cinco versões de «Os Jogadores de Cartas». Uma foi vendida por uns 250 milhões de dólares.",
+   "lv": 2
+  },
+  {
+   "id": "hunterssnow",
+   "t": "Caçadores na Neve",
+   "a": "Pieter Bruegel, o Velho",
+   "y": 1565,
+   "s": "Renascença do Norte",
+   "tier": 2,
+   "f": "O quadro faz parte de uma série sobre as estações do ano. Bruegel inventou a paisagem: em Flandres não há montanhas assim.",
+   "lv": 2
+  },
+  {
+   "id": "babel",
+   "t": "A Torre de Babel",
+   "a": "Pieter Bruegel, o Velho",
+   "y": 1563,
+   "s": "Renascença do Norte",
+   "tier": 2,
+   "f": "Bruegel fez a Torre de Babel parecer o Coliseu romano. Ela está sendo construída e desmoronando ao mesmo tempo.",
+   "lv": 2
+  },
+  {
+   "id": "meninas",
+   "t": "As Meninas",
+   "a": "Diego Velázquez",
+   "y": 1656,
+   "s": "Barroco",
+   "tier": 2,
+   "f": "Velázquez pintou a si mesmo no quadro com o pincel na mão. O rei e a rainha aparecem refletidos no espelho do fundo.",
+   "lv": 2
+  },
+  {
+   "id": "wanderer",
+   "t": "O Viajante sobre o Mar de Névoa",
+   "a": "Caspar David Friedrich",
+   "y": 1818,
+   "s": "Romantismo",
+   "tier": 2,
+   "f": "É um símbolo do Romantismo: um homem está de costas para nós, e vemos o mundo pelos olhos dele.",
+   "lv": 2
+  },
+  {
+   "id": "haywain",
+   "t": "A Carroça de Feno",
+   "a": "John Constable",
+   "y": 1821,
+   "s": "Romantismo",
+   "tier": 2,
+   "f": "No começo o quadro não agradou na Inglaterra, mas em Paris ganhou uma medalha de ouro e inspirou os pintores franceses.",
+   "lv": 2
+  },
+  {
+   "id": "temeraire",
+   "t": "O Temerário Rebocado para o Desmanche",
+   "a": "J. M. W. Turner",
+   "y": 1839,
+   "s": "Romantismo",
+   "tier": 2,
+   "f": "O navio de guerra Temerário lutou em Trafalgar. Turner pintou a sua última viagem para o desmanche, rebocado por um pequeno barco a vapor.",
+   "lv": 2
+  },
+  {
+   "id": "rooks",
+   "t": "As Gralhas Voltaram",
+   "a": "Aleksei Savrasov",
+   "y": 1871,
+   "s": "Realismo",
+   "tier": 2,
+   "f": "Savrasov fez os esboços na aldeia de Molvitino. Este quadro deu início à «paisagem de estado de espírito» russa.",
+   "lv": 2
+  },
+  {
+   "id": "alyonushka",
+   "t": "Alionushka",
+   "a": "Viktor Vasnetsov",
+   "y": 1881,
+   "s": "Estilo neorrusso",
+   "tier": 2,
+   "f": "Vasnetsov se inspirou num conto sobre uma irmã e um irmão, mas pintou ao vivo uma moça comum de uma aldeia.",
+   "lv": 2
+  },
+  {
+   "id": "ivanwolf",
+   "t": "Ivan Tsarevich sobre o Lobo Cinzento",
+   "a": "Viktor Vasnetsov",
+   "y": 1889,
+   "s": "Estilo neorrusso",
+   "tier": 2,
+   "f": "A história vem de um conto popular russo. A macieira em flor do quadro é um símbolo de esperança.",
+   "lv": 2
+  },
+  {
+   "id": "morozova",
+   "t": "A Boiarda Morozova",
+   "a": "Vasily Surikov",
+   "y": 1887,
+   "s": "Realismo",
+   "tier": 2,
+   "f": "Surikov procurou por muito tempo o rosto da nobre e o encontrou na própria tia, que veio visitá-lo dos Urais.",
+   "lv": 2
+  },
+  {
+   "id": "snowtown",
+   "t": "A Tomada da Cidade de Neve",
+   "a": "Vasily Surikov",
+   "y": 1891,
+   "s": "Realismo",
+   "tier": 2,
+   "f": "O quadro mostra um antigo jogo siberiano de inverno: um cavaleiro precisa derrubar uma fortaleza feita de neve.",
+   "lv": 2
+  },
+  {
+   "id": "eternal",
+   "t": "Sobre a Paz Eterna",
+   "a": "Isaac Levitan",
+   "y": 1894,
+   "s": "Realismo",
+   "tier": 2,
+   "f": "Levitan dizia que era o seu quadro mais pessoal: «Estou todo nele».",
+   "lv": 2
+  },
+  {
+   "id": "composition8",
+   "t": "Composição VIII",
+   "a": "Wassily Kandinsky",
+   "y": 1923,
+   "s": "Arte abstrata",
+   "tier": 2,
+   "f": "Kandinsky acreditava que a pintura podia soar como música. Ele dizia que ouvia as cores e via os sons.",
+   "lv": 2
+  },
+  {
+   "id": "adele",
+   "t": "Retrato de Adele Bloch-Bauer I",
+   "a": "Gustav Klimt",
+   "y": 1907,
+   "s": "Art nouveau",
+   "tier": 2,
+   "f": "Os nazistas tomaram o quadro, e um tribunal o devolveu à família em 2006. Hoje ele está na Neue Galerie, em Nova York.",
+   "lv": 2
+  },
+  {
+   "id": "fifer",
+   "t": "O Tocador de Pífaro",
+   "a": "Édouard Manet",
+   "y": 1866,
+   "s": "Realismo",
+   "tier": 2,
+   "f": "O Salão de Paris recusou «O Tocador de Pífaro»: o público não gostou do fundo plano e sem profundidade. Hoje é um clássico.",
+   "lv": 2
+  },
+  {
+   "id": "folies",
+   "t": "Um Bar no Folies-Bergère",
+   "a": "Édouard Manet",
+   "y": 1882,
+   "s": "Impressionismo",
+   "tier": 2,
+   "f": "Foi o último grande quadro de Manet. O reflexo no espelho atrás da garçonete foi pintado «errado» de propósito.",
+   "lv": 2
+  },
+  {
+   "id": "napoleon",
+   "t": "Napoleão Cruzando os Alpes",
+   "a": "Jacques-Louis David",
+   "y": 1801,
+   "s": "Neoclassicismo",
+   "tier": 2,
+   "f": "Na verdade Napoleão atravessou os Alpes numa mula, não num cavalo empinado. David pintou cinco versões.",
+   "lv": 2
+  },
+  {
+   "id": "thirdmay",
+   "t": "Os Fuzilamentos de 3 de Maio",
+   "a": "Francisco de Goya",
+   "y": 1814,
+   "s": "Romantismo",
+   "tier": 2,
+   "f": "Goya pintou soldados franceses fuzilando rebeldes espanhóis em Madri em 1808. É uma das primeiras pinturas contra a guerra e está no Museu do Prado.",
+   "lv": 2
+  },
+  {
+   "id": "zaporozhian",
+   "t": "Os Cossacos Zaporozhianos Escrevem uma Carta ao Sultão",
+   "a": "Ilya Repin",
+   "y": 1891,
+   "s": "Realismo",
+   "tier": 2,
+   "f": "Repin trabalhou no quadro mais de 10 anos. Para pintar os cossacos, posaram amigos, professores e até um general.",
+   "lv": 2
+  },
+  {
+   "id": "dnieper",
+   "t": "Noite de Luar no Dnieper",
+   "a": "Arkhip Kuindzhi",
+   "y": 1880,
+   "s": "Realismo",
+   "tier": 2,
+   "f": "Kuindzhi expôs só este quadro numa sala escura iluminada por uma lâmpada. Os visitantes procuravam uma luz escondida atrás da tela.",
+   "lv": 2
+  },
+  {
+   "id": "arnolfini",
+   "t": "O Casal Arnolfini",
+   "a": "Jan van Eyck",
+   "y": 1434,
+   "s": "Renascença do Norte",
+   "tier": 3,
+   "f": "Acima do espelho o pintor escreveu: «Jan van Eyck esteve aqui». No espelho aparecem mais duas figuras. O quadro está na National Gallery de Londres.",
+   "lv": 3
+  },
+  {
+   "id": "rocks",
+   "t": "A Virgem das Rochas",
+   "a": "Leonardo da Vinci",
+   "y": 1486,
+   "s": "Alta Renascença",
+   "tier": 3,
+   "f": "Existem duas versões de «A Virgem das Rochas»: uma no Louvre e outra na National Gallery de Londres.",
+   "lv": 3
+  },
+  {
+   "id": "athens",
+   "t": "A Escola de Atenas",
+   "a": "Rafael",
+   "y": 1511,
+   "s": "Alta Renascença",
+   "tier": 3,
+   "f": "Rafael reuniu num afresco os grandes pensadores da Grécia Antiga. Dizem que Platão tem o rosto de Leonardo.",
+   "lv": 3
+  },
+  {
+   "id": "sistine",
+   "t": "A Madona Sistina",
+   "a": "Rafael",
+   "y": 1513,
+   "s": "Alta Renascença",
+   "tier": 3,
+   "f": "Os dois anjinhos pensativos da parte de baixo ficaram tão populares que são impressos sozinhos em cartões-postais.",
+   "lv": 3
+  },
+  {
+   "id": "matthew",
+   "t": "A Vocação de São Mateus",
+   "a": "Caravaggio",
+   "y": 1600,
+   "s": "Barroco",
+   "tier": 3,
+   "f": "Caravaggio transformou um raio de luz no protagonista: ele cai sobre Mateus seguindo o gesto de Cristo.",
+   "lv": 3
+  },
+  {
+   "id": "fruitbasket",
+   "t": "Cesto de Frutas",
+   "a": "Caravaggio",
+   "y": 1599,
+   "s": "Barroco",
+   "tier": 3,
+   "f": "É uma das primeiras naturezas-mortas da pintura italiana. As frutas têm manchas e furos de bicho, tudo de propósito.",
+   "lv": 3
+  },
+  {
+   "id": "prodigal",
+   "t": "O Retorno do Filho Pródigo",
+   "a": "Rembrandt",
+   "y": 1668,
+   "s": "Barroco",
+   "tier": 3,
+   "f": "É um dos últimos quadros de Rembrandt. Ele está no Hermitage, em São Petersburgo.",
+   "lv": 3
+  },
+  {
+   "id": "milkmaid",
+   "t": "A Leiteira",
+   "a": "Johannes Vermeer",
+   "y": 1658,
+   "s": "Século de Ouro holandês",
+   "tier": 3,
+   "f": "Vermeer trabalhava muito devagar e pintou só uns 35 quadros na vida. O leite cai da jarra num fio fino.",
+   "lv": 3
+  },
+  {
+   "id": "horatii",
+   "t": "O Juramento dos Horácios",
+   "a": "Jacques-Louis David",
+   "y": 1784,
+   "s": "Neoclassicismo",
+   "tier": 3,
+   "f": "O quadro virou o manifesto do Neoclassicismo: linhas rigorosas, uma história da Roma Antiga e o senso de dever.",
+   "lv": 3
+  },
+  {
+   "id": "rainsteam",
+   "t": "Chuva, Vapor e Velocidade",
+   "a": "J. M. W. Turner",
+   "y": 1844,
+   "s": "Romantismo",
+   "tier": 3,
+   "f": "Turner foi um dos primeiros a pintar um trem. Olhando com atenção, dá para ver uma lebre correndo na frente da locomotiva.",
+   "lv": 3
+  },
+  {
+   "id": "isledead",
+   "t": "A Ilha dos Mortos",
+   "a": "Arnold Böcklin",
+   "y": 1880,
+   "s": "Simbolismo",
+   "tier": 3,
+   "f": "Böcklin pintou cinco versões. O quadro inspirou o poema sinfônico de Rachmaninov com o mesmo nome.",
+   "lv": 3
+  },
+  {
+   "id": "bluedancers",
+   "t": "Bailarinas Azuis",
+   "a": "Edgar Degas",
+   "y": 1897,
+   "s": "Impressionismo",
+   "tier": 3,
+   "f": "No fim da vida Degas estava perdendo a visão e trabalhava cada vez mais com pastel, giz de cores vivas.",
+   "lv": 3
+  },
+  {
+   "id": "rouen",
+   "t": "A Catedral de Rouen",
+   "a": "Claude Monet",
+   "y": 1894,
+   "s": "Impressionismo",
+   "tier": 3,
+   "f": "Monet pintou a catedral de Rouen mais de 30 vezes, em horas diferentes do dia, para captar como a luz mudava.",
+   "lv": 3
+  },
+  {
+   "id": "montmartre",
+   "t": "O Boulevard Montmartre à Noite",
+   "a": "Camille Pissarro",
+   "y": 1897,
+   "s": "Impressionismo",
+   "tier": 3,
+   "f": "É a única cena noturna de Pissarro. Ele pintou o bulevar da janela do quarto de hotel.",
+   "lv": 3
+  },
+  {
+   "id": "goulue",
+   "t": "Moulin Rouge: La Goulue",
+   "a": "Henri de Toulouse-Lautrec",
+   "y": 1891,
+   "s": "Pós-impressionismo",
+   "tier": 3,
+   "f": "É um cartaz para o cabaré Moulin Rouge. Toulouse-Lautrec transformou os cartazes de propaganda em arte de verdade.",
+   "lv": 3
+  },
+  {
+   "id": "gypsy",
+   "t": "A Cigana Adormecida",
+   "a": "Henri Rousseau",
+   "y": 1897,
+   "s": "Arte naïf",
+   "tier": 3,
+   "f": "Rousseau era um fiscal da alfândega que aprendeu a pintar sozinho. Riam dele, mas hoje ele é um mestre da arte naïf.",
+   "lv": 3
+  },
+  {
+   "id": "demon",
+   "t": "O Demônio Sentado",
+   "a": "Mikhail Vrubel",
+   "y": 1890,
+   "s": "Simbolismo",
+   "tier": 3,
+   "f": "Vrubel pintou o Demônio durante anos, inspirado num poema de Lermontov. É o primeiro quadro da sua série do «Demônio».",
+   "lv": 3
+  },
+  {
+   "id": "major",
+   "t": "O Pedido de Casamento do Major",
+   "a": "Pavel Fedotov",
+   "y": 1848,
+   "s": "Realismo",
+   "tier": 3,
+   "f": "Fedotov era oficial do exército e saiu para pintar. No quadro, o major, que é o noivo, torce o bigode atrás da porta.",
+   "lv": 3
+  },
+  {
+   "id": "huntersrest",
+   "t": "Caçadores em Repouso",
+   "a": "Vasily Perov",
+   "y": 1871,
+   "s": "Realismo",
+   "tier": 3,
+   "f": "O caçador do meio conta histórias exageradas, e cada ouvinte acredita nelas do seu jeito. Os três eram amigos de Perov.",
+   "lv": 3
+  },
+  {
+   "id": "unknown",
+   "t": "Retrato de uma Desconhecida",
+   "a": "Ivan Kramskoi",
+   "y": 1883,
+   "s": "Realismo",
+   "tier": 3,
+   "f": "Kramskoi nunca contou quem era a mulher do quadro.",
+   "lv": 3
+  },
+  {
+   "id": "merchantwife",
+   "t": "A Mulher do Comerciante Tomando Chá",
+   "a": "Boris Kustodiev",
+   "y": 1918,
+   "s": "Modernismo",
+   "tier": 3,
+   "f": "Kustodiev pintou este quadro tão alegre em 1918, um ano de fome, quando já não conseguia sair da cadeira de rodas.",
+   "lv": 3
+  },
+  {
+   "id": "shower",
+   "t": "Chuva Repentina sobre a Ponte Ohashi",
+   "a": "Utagawa Hiroshige",
+   "y": 1857,
+   "s": "Ukiyo-e",
+   "tier": 3,
+   "f": "Van Gogh gostava tanto desta gravura que a copiou a óleo.",
+   "lv": 3
+  },
+  {
+   "id": "gleaners",
+   "t": "As Respigadeiras",
+   "a": "Jean-François Millet",
+   "y": 1857,
+   "s": "Realismo",
+   "tier": 3,
+   "f": "Millet pintou camponesas pobres catando as espigas que sobravam depois da colheita. O público rico achou o quadro escandaloso.",
+   "lv": 3
+  },
+  {
+   "id": "courbet",
+   "t": "Bom Dia, Senhor Courbet",
+   "a": "Gustave Courbet",
+   "y": 1854,
+   "s": "Realismo",
+   "tier": 3,
+   "f": "Courbet pintou a si mesmo com mochila e bengala, enquanto o seu mecenas o cumprimenta com uma reverência respeitosa.",
+   "lv": 3
+  },
+  {
+   "id": "hare",
+   "t": "A Lebre Jovem",
+   "a": "Albrecht Dürer",
+   "y": 1502,
+   "s": "Renascença do Norte",
+   "tier": 3,
+   "f": "Dürer pintou a lebre em aquarela com tantos detalhes que dá para ver cada pelo. No olho dela se reflete a janela do ateliê.",
+   "lv": 3
+  },
+  {
+   "id": "vision",
+   "t": "A Visão Depois do Sermão",
+   "a": "Paul Gauguin",
+   "y": 1888,
+   "s": "Pós-impressionismo",
+   "tier": 3,
+   "f": "Gauguin pintou o chão de vermelho para mostrar que é uma visão, e não a realidade.",
+   "lv": 3
+  }
+ ]
+}

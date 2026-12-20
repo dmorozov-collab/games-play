@@ -1,0 +1,576 @@
+{
+ "riddles": [
+  {
+   "cat": "País",
+   "a": "Japão",
+   "e": "🗾",
+   "clues": [
+    "Aqui se come com palitinhos e se dá muito valor à precisão.",
+    "É chamado de País do Sol Nascente.",
+    "A capital é Tóquio."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "País",
+   "a": "Egito",
+   "e": "🏜️",
+   "clues": [
+    "Quase todo este país é deserto.",
+    "Ele é atravessado pelo Nilo, o rio mais longo da África.",
+    "Aqui ficam as pirâmides."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "País",
+   "a": "Austrália",
+   "e": "🦘",
+   "clues": [
+    "É um país e ao mesmo tempo um continente inteiro.",
+    "Aqui vivem os coalas e os ornitorrincos.",
+    "O símbolo é o canguru."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "País",
+   "a": "Itália",
+   "e": "🍕",
+   "clues": [
+    "No mapa parece uma bota.",
+    "Aqui fica o Coliseu.",
+    "É a terra da pizza e do espaguete."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "País",
+   "a": "Portugal",
+   "e": "⛵",
+   "clues": [
+    "Daqui partiram Vasco da Gama e Pedro Álvares Cabral.",
+    "Aqui nasceu Cristiano Ronaldo.",
+    "A capital é Lisboa, e aqui se fala português."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "País",
+   "a": "França",
+   "e": "🥐",
+   "clues": [
+    "Daqui vêm o croissant e a baguete.",
+    "O símbolo é o galo.",
+    "Na capital fica a Torre Eiffel."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "País",
+   "a": "China",
+   "e": "🐉",
+   "clues": [
+    "Aqui vivem mais de um bilhão de pessoas.",
+    "Aqui foram inventados o papel e a bússola.",
+    "Aqui foi construída a Grande Muralha."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "País",
+   "a": "Canadá",
+   "e": "🍁",
+   "clues": [
+    "É o segundo maior país do mundo.",
+    "Tem muitíssimos lagos, e o esporte favorito é o hóquei.",
+    "Na bandeira há uma folha de bordo."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "País",
+   "a": "Índia",
+   "e": "🐘",
+   "clues": [
+    "Aqui se falam centenas de línguas.",
+    "Aqui fica o Taj Mahal.",
+    "A vaca é um animal sagrado."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "País",
+   "a": "México",
+   "e": "🌮",
+   "clues": [
+    "Tem uma longa fronteira com os Estados Unidos.",
+    "Aqui viveram os antigos maias e astecas.",
+    "Daqui vêm os tacos e o sombreiro."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "País",
+   "a": "Argentina",
+   "e": "🧉",
+   "clues": [
+    "Aqui nasceram o tango e Lionel Messi.",
+    "A ponta sul, a Terra do Fogo, fica perto da Antártida.",
+    "A capital é Buenos Aires."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "País",
+   "a": "Peru",
+   "e": "🦙",
+   "clues": [
+    "Aqui fica o lago Titicaca, que divide com a Bolívia.",
+    "O prato mais famoso é o ceviche.",
+    "Aqui fica Machu Picchu."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Animal",
+   "a": "Girafa",
+   "e": "🦒",
+   "clues": [
+    "O coração dela pesa uns 11 quilos.",
+    "Tem uma língua azul-escura de uns 50 centímetros.",
+    "É o animal mais alto da Terra."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Animal",
+   "a": "Pinguim",
+   "e": "🐧",
+   "clues": [
+    "É uma ave que não voa, mas mergulha muito bem.",
+    "Quase todos vivem no hemisfério sul.",
+    "Anda balançando com o seu «fraque» preto e branco."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Animal",
+   "a": "Camaleão",
+   "e": "🦎",
+   "clues": [
+    "Consegue olhar com cada olho para um lado ao mesmo tempo.",
+    "Caça insetos com uma língua longa e grudenta.",
+    "Consegue mudar de cor."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Animal",
+   "a": "Elefante",
+   "e": "🐘",
+   "clues": [
+    "Consegue «ouvir» sons graves pelas patas.",
+    "É o maior animal terrestre.",
+    "Tem tromba."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Animal",
+   "a": "Coruja",
+   "e": "🦉",
+   "clues": [
+    "Consegue girar a cabeça uns três quartos de volta.",
+    "Voa em completo silêncio.",
+    "É uma ave noturna com fama de sábia."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Animal",
+   "a": "Baleia",
+   "e": "🐋",
+   "clues": [
+    "Respira ar, embora viva na água.",
+    "Solta um esguicho quando expira.",
+    "É o maior animal do planeta."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Animal",
+   "a": "Abelha",
+   "e": "🐝",
+   "clues": [
+    "Dança para mostrar às companheiras onde há flores.",
+    "Vive numa colmeia com uma rainha.",
+    "Faz mel."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Animal",
+   "a": "Polvo",
+   "e": "🐙",
+   "clues": [
+    "Tem três corações e sangue azul.",
+    "Consegue soltar tinta.",
+    "Tem oito braços."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Animal",
+   "a": "Camelo",
+   "e": "🐫",
+   "clues": [
+    "Consegue passar semanas sem beber.",
+    "É chamado de «navio do deserto».",
+    "Tem uma ou duas corcovas."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Animal",
+   "a": "Bicho-preguiça",
+   "e": "🦥",
+   "clues": [
+    "Desce da árvore mais ou menos uma vez por semana.",
+    "É um dos mamíferos mais lentos.",
+    "Passa quase o tempo todo pendurado de cabeça para baixo num galho."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Espaço",
+   "a": "Lua",
+   "e": "🌙",
+   "clues": [
+    "Sempre mostra a mesma face para a Terra.",
+    "Doze pessoas já andaram nela.",
+    "É o satélite natural da Terra."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Espaço",
+   "a": "Marte",
+   "e": "🔴",
+   "clues": [
+    "Aqui fica o vulcão mais alto do sistema solar, o monte Olimpo.",
+    "Robôs exploradores andam por ele.",
+    "É o planeta vermelho."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Espaço",
+   "a": "Saturno",
+   "e": "🪐",
+   "clues": [
+    "Este planeta é menos denso que a água e flutuaria numa banheira gigante.",
+    "É o sexto planeta a partir do Sol.",
+    "Tem os anéis mais bonitos."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Espaço",
+   "a": "Sol",
+   "e": "☀️",
+   "clues": [
+    "A luz dele leva uns 8 minutos para chegar à Terra.",
+    "É uma estrela, não um planeta.",
+    "É o centro do nosso sistema solar."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Espaço",
+   "a": "Júpiter",
+   "e": "🌀",
+   "clues": [
+    "Nele há uma tempestade maior que a Terra, a Grande Mancha Vermelha.",
+    "É um gigante gasoso.",
+    "É o maior planeta do sistema solar."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Espaço",
+   "a": "Cometa",
+   "e": "☄️",
+   "clues": [
+    "É uma «bola de neve suja» de gelo e poeira.",
+    "Quando se aproxima do Sol, cresce uma cauda.",
+    "É um visitante com cauda no céu noturno."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Invenção",
+   "a": "Telefone",
+   "e": "📞",
+   "clues": [
+    "Por ele foram ditas as primeiras palavras em 1876.",
+    "Foi inventado por Alexander Graham Bell.",
+    "Serve para falar com um amigo que está longe."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Invenção",
+   "a": "Roda",
+   "e": "🛞",
+   "clues": [
+    "Tem uns 5500 anos.",
+    "Sem ela não haveria carroças nem bicicletas.",
+    "É redonda e gira."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Invenção",
+   "a": "Lâmpada",
+   "e": "💡",
+   "clues": [
+    "As primeiras tinham dentro um fio fino que brilhava ao esquentar.",
+    "Edison a tornou prática para as casas.",
+    "Acende quando você aperta o interruptor."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Invenção",
+   "a": "Avião",
+   "e": "✈️",
+   "clues": [
+    "Santos Dumont e os irmãos Wright disputam o título do seu inventor.",
+    "O 14-bis foi um dos primeiros.",
+    "Leva passageiros pelo céu."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Invenção",
+   "a": "Bússola",
+   "e": "🧭",
+   "clues": [
+    "Foi inventada na China antiga.",
+    "Dentro tem uma agulha imantada.",
+    "Mostra onde fica o norte."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Invenção",
+   "a": "Relógio",
+   "e": "⏰",
+   "clues": [
+    "Muito tempo atrás, eram feitos com areia e com água.",
+    "Tem mostrador e ponteiros.",
+    "Diz as horas."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Invenção",
+   "a": "Rede de dormir",
+   "e": "🌴",
+   "clues": [
+    "Os indígenas das Américas já a usavam antes da chegada dos europeus.",
+    "No Nordeste, muita gente dorme nela em vez de cama.",
+    "É presa entre dois ganchos ou duas árvores e balança."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Pessoa",
+   "a": "Iuri Gagárin",
+   "e": "🚀",
+   "clues": [
+    "O voo dele durou 108 minutos.",
+    "Antes de decolar, disse: «Vamos lá!».",
+    "Foi a primeira pessoa no espaço."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Pessoa",
+   "a": "Santos Dumont",
+   "e": "🎩",
+   "clues": [
+    "Nasceu em Minas Gerais e viveu muitos anos em Paris.",
+    "Ajudou a popularizar o relógio de pulso.",
+    "Voou com o 14-bis em 1906."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Pessoa",
+   "a": "Cristóvão Colombo",
+   "e": "⛵",
+   "clues": [
+    "Procurava um caminho para a Ásia e encontrou outra coisa.",
+    "Navegou com três navios, e o maior era a Santa María.",
+    "Em 1492 chegou à América."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Pessoa",
+   "a": "Dmitri Mendeleiev",
+   "e": "🧪",
+   "clues": [
+    "Segundo a lenda, viu a sua descoberta num sonho.",
+    "Foi um grande químico russo.",
+    "Criou a tabela periódica dos elementos."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Pessoa",
+   "a": "Mozart",
+   "e": "🎼",
+   "clues": [
+    "Compunha música desde os cinco anos.",
+    "Nasceu em Salzburgo, na Áustria.",
+    "Escreveu a ópera «A Flauta Mágica»."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Pessoa",
+   "a": "Leonardo da Vinci",
+   "e": "🎨",
+   "clues": [
+    "Escrevia as suas anotações em escrita espelhada.",
+    "Projetou máquinas voadoras.",
+    "Pintou a Mona Lisa."
+   ],
+   "lv": 2
+  },
+  {
+   "cat": "Pessoa",
+   "a": "Pelé",
+   "e": "⚽",
+   "clues": [
+    "O nome verdadeiro era Edson Arantes do Nascimento.",
+    "Jogou quase toda a carreira no Santos.",
+    "É o único jogador que ganhou três Copas do Mundo."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Conto",
+   "a": "Saci-Pererê",
+   "e": "🔴",
+   "clues": [
+    "Dizem que ele dá nó na crina dos cavalos.",
+    "Usa uma carapuça vermelha mágica.",
+    "É um menino de uma perna só que fuma cachimbo."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Conto",
+   "a": "João e o Pé de Feijão",
+   "e": "🌱",
+   "clues": [
+    "Trocou a vaca da família por um punhado de feijões.",
+    "Um gigante gritava que sentia cheiro de gente.",
+    "Subiu por uma planta enorme até as nuvens."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Conto",
+   "a": "Cinderela",
+   "e": "👠",
+   "clues": [
+    "A fada madrinha sabia fazer mágica.",
+    "Uma abóbora virou carruagem.",
+    "Perdeu um sapatinho de cristal no baile."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Conto",
+   "a": "Pinóquio",
+   "e": "🪵",
+   "clues": [
+    "Foi esculpido por um carpinteiro chamado Gepeto.",
+    "Um grilo tentava ser a sua consciência.",
+    "O nariz de madeira cresce quando ele mente."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Conto",
+   "a": "Chapeuzinho Vermelho",
+   "e": "🧺",
+   "clues": [
+    "Levava comida para a vovó.",
+    "Encontrou um lobo na floresta.",
+    "Usava uma capa vermelha com capuz."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Conto",
+   "a": "Cachinhos Dourados",
+   "e": "🐻",
+   "clues": [
+    "Entrou numa casa da floresta quando não havia ninguém.",
+    "Provou três pratos de mingau.",
+    "Conheceu os três ursos."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Natureza",
+   "a": "Arco-íris",
+   "e": "🌈",
+   "clues": [
+    "Tem sete cores.",
+    "Aparece depois da chuva, quando o sol sai.",
+    "É um arco colorido no céu."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Natureza",
+   "a": "Vulcão",
+   "e": "🌋",
+   "clues": [
+    "Por dentro tem uma chaminé e magma.",
+    "Às vezes entra em erupção.",
+    "É uma montanha que solta lava."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Natureza",
+   "a": "Iceberg",
+   "e": "🧊",
+   "clues": [
+    "Uns nove décimos ficam escondidos debaixo da água.",
+    "O Titanic afundou depois de bater em um.",
+    "É uma enorme montanha de gelo flutuante."
+   ],
+   "lv": 1
+  },
+  {
+   "cat": "Natureza",
+   "a": "Cacto",
+   "e": "🌵",
+   "clues": [
+    "As folhas viraram espinhos.",
+    "Guarda água no caule grosso.",
+    "Cresce no deserto e espeta."
+   ],
+   "lv": 1
+  }
+ ]
+}

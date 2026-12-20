@@ -1,0 +1,1948 @@
+{
+ "lessons": [
+  {
+   "title": "O nascimento do cinema",
+   "items": [
+    {
+     "id": "lumiere",
+     "e": "🎞️",
+     "name": "Os irmãos Lumière",
+     "fact": "Em 28 de dezembro de 1895 os irmãos Lumière fizeram em Paris a primeira sessão de cinema paga. Esse dia é considerado o aniversário do cinema.",
+     "qs": [
+      {
+       "q": "Onde foi a primeira sessão paga dos irmãos Lumière?",
+       "a": "Paris",
+       "w": [
+        "Londres",
+        "Berlim",
+        "Nova York"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que ano foi a primeira sessão paga dos Lumière?",
+       "a": "1895",
+       "w": [
+        "1885",
+        "1905",
+        "1912"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "Onde exatamente foi a primeira sessão paga dos Lumière?",
+      "a": "No Grand Café de Paris",
+      "w": [
+       "Na Ópera de Paris",
+       "No Louvre",
+       "No Teatro de Variedades"
+      ],
+      "x": "Os Lumière projetaram 10 filmes curtos no «Salão Indiano», no subsolo do Grand Café. Foram umas 30 pessoas, mas em poucas semanas havia filas na rua. No Rio, a primeira sessão de cinema foi em julho de 1896.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "train",
+     "e": "🚂",
+     "name": "A chegada de um trem",
+     "fact": "Um filme curto dos Lumière mostra um trem chegando a uma estação. Segundo a lenda, o público saiu correndo da sala assustado.",
+     "qs": [
+      {
+       "q": "Que filme dos Lumière, segundo a lenda, assustou o público?",
+       "a": "A chegada de um trem",
+       "w": [
+        "O regador regado",
+        "A saída dos operários da fábrica",
+        "O café da manhã do bebê"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "É verdade que o público fugiu em pânico com o filme do trem dos Lumière?",
+       "a": "Provavelmente é uma lenda",
+       "w": [
+        "Sim, consta em relatórios da polícia",
+        "Sim, a sessão teve de parar",
+        "O filme nunca foi exibido em público"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "Em que estação os Lumière filmaram A chegada de um trem?",
+      "a": "La Ciotat",
+      "w": [
+       "Lyon",
+       "Marselha",
+       "Le Havre"
+      ],
+      "x": "O trem foi filmado na estação de La Ciotat, no sul da França, onde os Lumière tinham uma casa. Os testemunhos da época não confirmam o público fugindo; é considerada uma bela lenda.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "melies",
+     "e": "🌙",
+     "name": "Georges Méliès",
+     "fact": "O mágico Georges Méliès foi o primeiro a fazer contos de fadas e ficção científica no cinema. Sua «Viagem à Lua» estreou em 1902.",
+     "qs": [
+      {
+       "q": "O que Georges Méliès era antes de fazer cinema?",
+       "a": "Mágico",
+       "w": [
+        "Pintor",
+        "Engenheiro",
+        "Fotógrafo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Para onde viajam os heróis do filme de Méliès de 1902?",
+       "a": "Para a Lua",
+       "w": [
+        "Para Marte",
+        "Para o centro da Terra",
+        "Para o fundo do oceano"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "Onde o foguete pousa na cena mais famosa de «Viagem à Lua» de Méliès?",
+      "a": "No olho da Lua",
+      "w": [
+       "Na cratera de um vulcão",
+       "Nos anéis de Saturno",
+       "No Sol"
+      ],
+      "x": "Méliès desenhou a Lua com rosto humano, e a cápsula dos astrônomos se crava bem no olho dela. Essa imagem virou um símbolo do cinema dos primórdios.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sound",
+     "e": "🎙️",
+     "name": "O cinema falado",
+     "fact": "«O Cantor de Jazz», de 1927, é considerado o primeiro longa-metragem com diálogos sincronizados. Antes, o cinema era mudo.",
+     "qs": [
+      {
+       "q": "Que filme de 1927 é considerado o primeiro longa falado?",
+       "a": "O Cantor de Jazz",
+       "w": [
+        "Luzes da Cidade",
+        "E o Vento Levou",
+        "Metrópolis"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como se chamava o cinema antes da chegada do som?",
+       "a": "Cinema mudo",
+       "w": [
+        "Cinema de mão",
+        "Cinema tranquilo",
+        "Escrita de luz"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "Como soava a música nas sessões de cinema mudo?",
+      "a": "Um pianista ou uma orquestra tocava na sala",
+      "w": [
+       "Vinha gravada no filme",
+       "Não havia música",
+       "O público cantava"
+      ],
+      "x": "O cinema mudo quase nunca era silencioso: na sala tocava um pianista, e os grandes cinemas tinham uma orquestra inteira. «Luzes da Cidade», de Chaplin, saiu em 1931, ainda sem diálogos.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "color",
+     "e": "🌈",
+     "name": "O cinema em cores",
+     "fact": "Os primeiros filmes coloridos eram pintados à mão, quadro a quadro. A cor de verdade chegou nos anos 1930 com o Technicolor.",
+     "qs": [
+      {
+       "q": "Como eram feitos os primeiros filmes coloridos?",
+       "a": "A película era pintada à mão",
+       "w": [
+        "Filmava-se com óculos coloridos",
+        "Pintavam-se mais os cenários",
+        "Eram impressos em papel colorido"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chamava a famosa técnica americana de cor dos anos 1930?",
+       "a": "Technicolor",
+       "w": [
+        "CinemaScope",
+        "Dolby",
+        "IMAX"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "Que filme de 1939 é famoso por passar do sépia para a cor?",
+      "a": "O Mágico de Oz",
+      "w": [
+       "E o Vento Levou",
+       "Branca de Neve e os Sete Anões",
+       "Casablanca"
+      ],
+      "x": "O começo de «O Mágico de Oz» é filmado em tons de sépia, e o mundo mágico de Oz explode em Technicolor. Assim o público «entra» no conto junto com Dorothy.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "oscar",
+     "e": "🏆",
+     "name": "O Oscar",
+     "fact": "O Oscar é o prêmio da Academia de Artes e Ciências Cinematográficas de Hollywood. A primeira cerimônia foi em 1929.",
+     "qs": [
+      {
+       "q": "Como se chama oficialmente o Oscar?",
+       "a": "Prêmio da Academia",
+       "w": [
+        "Globo de Ouro",
+        "Prêmio do Sindicato dos Diretores",
+        "Prêmio da Crítica"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que ano foram entregues os primeiros Oscars?",
+       "a": "1929",
+       "w": [
+        "1919",
+        "1939",
+        "1950"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "O que a estatueta do Oscar segura?",
+      "a": "Uma espada",
+      "w": [
+       "Uma câmera de cinema",
+       "Uma tocha",
+       "Uma coroa de louros"
+      ],
+      "x": "A estatueta é um cavaleiro com uma espada, de pé sobre um rolo de filme. Os cinco raios do rolo representam os cinco ramos originais da Academia: atores, diretores, produtores, roteiristas e técnicos.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Clássicos do cinema",
+   "items": [
+    {
+     "id": "potemkin",
+     "e": "⚓",
+     "name": "O Encouraçado Potemkin",
+     "fact": "Este filme soviético de Serguei Eisenstein, de 1925, é sobre um motim de marinheiros. Sua cena do carrinho de bebê na escadaria de Odessa ainda é copiada, por exemplo em «Os Intocáveis».",
+     "qs": [
+      {
+       "q": "Quem dirigiu O Encouraçado Potemkin?",
+       "a": "Serguei Eisenstein",
+       "w": [
+        "Andrei Tarkovsky",
+        "Dziga Vertov",
+        "Vsevolod Pudovkin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Onde acontece a famosa cena do carrinho de bebê de O Encouraçado Potemkin?",
+       "a": "Na escadaria de Odessa",
+       "w": [
+        "Na Praça do Palácio",
+        "Num cais de Sebastopol",
+        "Numa ponte de São Petersburgo"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "Pelo que Eisenstein é mais famoso?",
+      "a": "Pela montagem",
+      "w": [
+       "Pelos planos longos sem cortes",
+       "Pela câmera na mão",
+       "Pelos efeitos especiais em cor"
+      ],
+      "x": "Eisenstein juntava planos de modo que a combinação criava uma emoção que não estava em nenhum deles. Sua teoria da montagem é ensinada em todas as escolas de cinema.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "pagador",
+     "e": "✝️",
+     "name": "O Pagador de Promessas",
+     "fact": "Em «O Pagador de Promessas» (1962), de Anselmo Duarte, Zé do Burro carrega uma cruz pesada até uma igreja de Salvador para pagar uma promessa feita pela saúde do seu burro. É o único filme brasileiro a ganhar a Palma de Ouro em Cannes.",
+     "qs": [
+      {
+       "q": "Que prêmio O Pagador de Promessas ganhou em 1962?",
+       "a": "A Palma de Ouro de Cannes",
+       "w": [
+        "O Oscar de melhor filme",
+        "O Urso de Ouro de Berlim",
+        "O Leão de Ouro de Veneza"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que Zé do Burro carrega para pagar sua promessa?",
+       "a": "Uma cruz",
+       "w": [
+        "Uma pedra",
+        "Um sino",
+        "Uma imagem de santo"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Em que cidade se passa O Pagador de Promessas?",
+      "a": "Salvador",
+      "w": [
+       "Rio de Janeiro",
+       "Recife",
+       "Ouro Preto"
+      ],
+      "lv": 3,
+      "x": "O filme se baseia na peça de Dias Gomes. O padre não deixa Zé do Burro entrar na Igreja de Santa Bárbara, porque a promessa foi feita num terreiro de candomblé. Foi também o primeiro filme brasileiro indicado ao Oscar."
+     }
+    },
+    {
+     "id": "compadecida",
+     "e": "🎭",
+     "name": "O Auto da Compadecida",
+     "fact": "«O Auto da Compadecida» (2000), de Guel Arraes, adapta a peça de Ariano Suassuna. Os amigos João Grilo e Chicó vivem de esperteza no sertão da Paraíba e acabam num julgamento diante de Jesus e de Nossa Senhora.",
+     "qs": [
+      {
+       "q": "Quem escreveu a peça O Auto da Compadecida?",
+       "a": "Ariano Suassuna",
+       "w": [
+        "Jorge Amado",
+        "Nelson Rodrigues",
+        "Monteiro Lobato"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chamam os dois amigos espertos de O Auto da Compadecida?",
+       "a": "João Grilo e Chicó",
+       "w": [
+        "Zé do Burro e Dedé",
+        "Macunaíma e Jiguê",
+        "Pedro Bala e Sem-Pernas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que frase Chicó repete sempre que conta suas histórias incríveis?",
+      "a": "«Não sei, só sei que foi assim»",
+      "w": [
+       "«Ninguém segura este país»",
+       "«É pau, é pedra»",
+       "«Quem sabe faz a hora»"
+      ],
+      "lv": 3,
+      "x": "Antes de virar filme, a história foi uma minissérie de TV em 1999. Matheus Nachtergaele fez João Grilo e Selton Mello, Chicó. Em 2024 os dois voltaram em O Auto da Compadecida 2."
+     }
+    },
+    {
+     "id": "central",
+     "e": "🚉",
+     "name": "Central do Brasil",
+     "fact": "Em «Central do Brasil» (1998), de Walter Salles, Dora escreve cartas para quem não sabe ler na estação Central do Brasil, no Rio. Ela acaba levando o menino Josué ao sertão, atrás do pai dele.",
+     "qs": [
+      {
+       "q": "O que Dora faz para ganhar a vida em Central do Brasil?",
+       "a": "Escreve cartas para quem não sabe ler",
+       "w": [
+        "Vende bilhetes de trem",
+        "Engraxa sapatos",
+        "Conserta relógios"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que atriz interpretou Dora em Central do Brasil?",
+       "a": "Fernanda Montenegro",
+       "w": [
+        "Sônia Braga",
+        "Regina Casé",
+        "Glória Pires"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que prêmio Central do Brasil ganhou no Festival de Berlim de 1998?",
+      "a": "O Urso de Ouro",
+      "w": [
+       "A Palma de Ouro",
+       "O Leão de Ouro",
+       "A Concha de Ouro"
+      ],
+      "lv": 3,
+      "x": "Fernanda Montenegro também ganhou o prêmio de atriz em Berlim e foi a primeira brasileira indicada ao Oscar de melhor atriz. O menino Vinícius de Oliveira foi descoberto engraxando sapatos no aeroporto."
+     }
+    },
+    {
+     "id": "orfeu",
+     "e": "🎺",
+     "name": "Orfeu Negro",
+     "fact": "«Orfeu Negro» (1959), do francês Marcel Camus, leva o mito grego de Orfeu e Eurídice para o Carnaval do Rio de Janeiro. Baseia-se na peça «Orfeu da Conceição», de Vinicius de Moraes.",
+     "qs": [
+      {
+       "q": "Em que festa se passa o filme Orfeu Negro?",
+       "a": "No Carnaval do Rio",
+       "w": [
+        "No São João",
+        "No Réveillon",
+        "Na Festa do Divino"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que mito grego Orfeu Negro reconta?",
+       "a": "Orfeu e Eurídice",
+       "w": [
+        "Teseu e o Minotauro",
+        "Ícaro",
+        "Perseu e a Medusa"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que canção de Luiz Bonfá, feita para Orfeu Negro, virou um clássico da bossa nova?",
+      "a": "Manhã de Carnaval",
+      "w": [
+       "Garota de Ipanema",
+       "Chega de Saudade",
+       "Aquarela do Brasil"
+      ],
+      "lv": 4,
+      "x": "Orfeu Negro ganhou a Palma de Ouro e o Oscar de filme estrangeiro, mas pela França, país do diretor. A trilha de Tom Jobim e Luiz Bonfá ajudou a levar a bossa nova ao mundo."
+     }
+    },
+    {
+     "id": "solaris",
+     "e": "🪐",
+     "name": "Solaris",
+     "fact": "«Solaris» é um filme soviético de 1972 de Andrei Tarkovsky, baseado num romance de Stanisław Lem. Ganhou o Grande Prêmio do Festival de Cannes.",
+     "qs": [
+      {
+       "q": "Em que romance se baseia o filme Solaris?",
+       "a": "Num de Stanisław Lem",
+       "w": [
+        "Num de Isaac Asimov",
+        "Num dos irmãos Strugatsky",
+        "Num de Ray Bradbury"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem dirigiu o filme Solaris de 1972?",
+       "a": "Andrei Tarkovsky",
+       "w": [
+        "Andrei Konchalovsky",
+        "Serguei Eisenstein",
+        "Gueorgui Danelia"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "O que é Solaris?",
+      "a": "Um planeta com um oceano que pensa",
+      "w": [
+       "Uma estação espacial",
+       "Uma estrela gigante",
+       "Uma nave alienígena"
+      ],
+      "x": "Solaris é um planeta coberto por um oceano que se revela um ser pensante. Ele dá vida às lembranças das pessoas da estação, e esse é o grande mistério do filme.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Clássicos do mundo",
+   "items": [
+    {
+     "id": "kane",
+     "e": "🛷",
+     "name": "Cidadão Kane",
+     "fact": "O filme de Orson Welles de 1941 é sobre um magnata da imprensa. Muitas vezes é chamado de o melhor filme da história.",
+     "qs": [
+      {
+       "q": "O que significa «Rosebud» em Cidadão Kane?",
+       "a": "O nome de um trenó da infância",
+       "w": [
+        "O nome da primeira esposa",
+        "O nome de um iate",
+        "O nome de um cavalo"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Quem dirigiu e estrelou Cidadão Kane?",
+       "a": "Orson Welles",
+       "w": [
+        "Charlie Chaplin",
+        "Alfred Hitchcock",
+        "Frank Capra"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "Que idade Orson Welles tinha quando fez Cidadão Kane?",
+      "a": "Cerca de 25 anos",
+      "w": [
+       "Cerca de 40",
+       "Cerca de 18",
+       "Cerca de 60"
+      ],
+      "x": "Welles tinha 25 anos, e era seu primeiro longa. Ele também escreveu o roteiro com Herman Mankiewicz e interpretou Kane de jovem a velho. No ano seguinte foi filmar no Brasil «It's All True», que nunca terminou.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "chaplin",
+     "e": "🎩",
+     "name": "Charlie Chaplin",
+     "fact": "Charlie Chaplin foi o grande comediante do cinema mudo. Seu vagabundo Carlitos, com a bengala, é conhecido no mundo todo.",
+     "qs": [
+      {
+       "q": "Como se chama o famoso personagem de Chaplin no Brasil?",
+       "a": "Carlitos, o vagabundo",
+       "w": [
+        "O garoto",
+        "O ditador",
+        "O palhaço"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que objeto NÃO faz parte do visual de Carlitos?",
+       "a": "Uma cartola",
+       "w": [
+        "Um chapéu-coco",
+        "Uma bengala",
+        "Uns sapatões"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "Em que filme Chaplin falou pela primeira vez com diálogos de verdade?",
+      "a": "O Grande Ditador",
+      "w": [
+       "Tempos Modernos",
+       "Luzes da Cidade",
+       "Em Busca do Ouro"
+      ],
+      "x": "Em «Tempos Modernos» (1936) Chaplin só cantou uma canção numa língua inventada. Os diálogos de verdade foram ouvidos pela primeira vez em «O Grande Ditador» (1940), em que ele zombava de Hitler.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hitchcock",
+     "e": "🔪",
+     "name": "Alfred Hitchcock",
+     "fact": "Alfred Hitchcock foi o mestre do suspense. Seu filme «Psicose», de 1960, mudou o cinema de terror.",
+     "qs": [
+      {
+       "q": "Que gênero tornou Alfred Hitchcock famoso?",
+       "a": "O suspense",
+       "w": [
+        "O musical",
+        "O faroeste",
+        "A comédia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que Hitchcock fazia em quase todos os seus filmes?",
+       "a": "Aparecia por um instante",
+       "w": [
+        "Dublava o vilão",
+        "Fazia o protagonista",
+        "Escrevia a música"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "O que foi usado como sangue na cena do chuveiro de Psicose?",
+      "a": "Calda de chocolate",
+      "w": [
+       "Suco de tomate",
+       "Tinta vermelha",
+       "Geleia de cereja"
+      ],
+      "x": "O filme é em preto e branco, e a calda grossa de chocolate parecia mais real na tela que o sangue falso. A cena dura menos de um minuto, mas levou uma semana para ser filmada.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "samurai",
+     "e": "🗡️",
+     "name": "Os Sete Samurais",
+     "fact": "O filme de Akira Kurosawa de 1954 conta como samurais pobres defendem uma aldeia de bandidos.",
+     "qs": [
+      {
+       "q": "Quem dirigiu Os Sete Samurais?",
+       "a": "Akira Kurosawa",
+       "w": [
+        "Takeshi Kitano",
+        "Hayao Miyazaki",
+        "Yasujirō Ozu"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que faroeste é uma nova versão de Os Sete Samurais?",
+       "a": "Sete Homens e um Destino",
+       "w": [
+        "Três Homens em Conflito",
+        "No Tempo das Diligências",
+        "Matar ou Morrer"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "Quem os samurais protegem em Os Sete Samurais?",
+      "a": "Uma aldeia de camponeses contra bandidos",
+      "w": [
+       "O imperador",
+       "O castelo de um xogum",
+       "Uma caravana de mercadores"
+      ],
+      "x": "Os camponeses contratam samurais pobres em troca de comida para enfrentar os bandidos. A trama de «reunir uma equipe para uma missão» foi repetida depois em centenas de filmes.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "godfather",
+     "e": "🍊",
+     "name": "O Poderoso Chefão",
+     "fact": "O filme de Francis Ford Coppola de 1972, baseado no romance de Mario Puzo, é sobre a família mafiosa Corleone.",
+     "qs": [
+      {
+       "q": "Em que romance se baseia O Poderoso Chefão?",
+       "a": "No de Mario Puzo",
+       "w": [
+        "Num de Stephen King",
+        "Num de John Grisham",
+        "Num de Truman Capote"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quem dirigiu O Poderoso Chefão?",
+       "a": "Francis Ford Coppola",
+       "w": [
+        "Martin Scorsese",
+        "Steven Spielberg",
+        "Brian De Palma"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "Quantos filmes da trilogia O Poderoso Chefão ganharam o Oscar de melhor filme?",
+      "a": "Dois",
+      "w": [
+       "Um",
+       "Três",
+       "Nenhum"
+      ],
+      "x": "O primeiro (1972) e o segundo (1974) ganharam o Oscar de melhor filme. O terceiro foi indicado, mas não ganhou.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "titanic",
+     "e": "🚢",
+     "name": "Titanic",
+     "fact": "O filme de James Cameron de 1997 foi por muito tempo a maior bilheteria do mundo.",
+     "qs": [
+      {
+       "q": "Quantos Oscars Titanic ganhou?",
+       "a": "11",
+       "w": [
+        "7",
+        "9",
+        "14"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quem dirigiu o filme Titanic de 1997?",
+       "a": "James Cameron",
+       "w": [
+        "Steven Spielberg",
+        "Ridley Scott",
+        "Robert Zemeckis"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "Que filmes dividem com Titanic o recorde de Oscars?",
+      "a": "Ben-Hur e O Retorno do Rei",
+      "w": [
+       "E o Vento Levou e Casablanca",
+       "Avatar e Star Wars",
+       "O Poderoso Chefão e Forrest Gump"
+      ],
+      "x": "Os três ganharam 11 Oscars. E 14 é o número de indicações de Titanic, também um recorde; por isso é tão fácil confundir com essa resposta.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Como se faz um filme",
+   "items": [
+    {
+     "id": "clapper",
+     "e": "🎬",
+     "name": "Claquete",
+     "fact": "Antes de cada tomada, um assistente bate a claquete. Nela se escrevem os números da cena e da tomada.",
+     "qs": [
+      {
+       "q": "Para que se bate a claquete numa filmagem?",
+       "a": "Para sincronizar o som com a imagem",
+       "w": [
+        "Para acordar os atores",
+        "Para espantar passarinhos",
+        "Para acender as luzes"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que se escreve na claquete?",
+       "a": "Os números da cena e da tomada",
+       "w": [
+        "O nome do protagonista",
+        "As falas dos atores",
+        "O orçamento do filme"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "Quem cuida da claquete na filmagem?",
+      "a": "O assistente de câmera",
+      "w": [
+       "O diretor",
+       "O produtor",
+       "O maquiador"
+      ],
+      "x": "A claquete fica com o segundo assistente de câmera. A batida seca deixa uma marca no som, e a imagem mostra quando as tábuas se juntam. O montador usa isso para sincronizar som e imagem.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "fps",
+     "e": "🎞️",
+     "name": "24 quadros por segundo",
+     "fact": "Um filme é uma série de imagens paradas que passam muito rápido. O padrão do cinema sonoro é de 24 quadros por segundo.",
+     "qs": [
+      {
+       "q": "Quantos quadros por segundo tem o padrão do cinema?",
+       "a": "24",
+       "w": [
+        "12",
+        "30",
+        "60"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Por que vemos movimento num filme e não imagens soltas?",
+       "a": "O cérebro junta as imagens que mudam rápido",
+       "w": [
+        "As imagens se colam numa só",
+        "A película se move sem parar",
+        "O projetor desenha com um raio"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "Por que 24 quadros por segundo virou o padrão?",
+      "a": "Era o mínimo para o som do filme ser bem ouvido",
+      "w": [
+       "Thomas Edison decidiu",
+       "Corresponde às horas do dia",
+       "Era o mais barato de copiar"
+      ],
+      "x": "Com o som, a película tinha de passar a uma velocidade constante. 24 quadros por segundo foi o mínimo com que a trilha sonora ficava clara sem gastar película demais.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chroma",
+     "e": "🟩",
+     "name": "Tela verde",
+     "fact": "Os atores são filmados diante de um fundo de uma só cor, e depois um computador troca esse fundo por qualquer outro. Esse truque se chama chroma key.",
+     "qs": [
+      {
+       "q": "Por que os atores são filmados na frente de um fundo verde?",
+       "a": "Para trocar o fundo depois",
+       "w": [
+        "Para não cansar os olhos",
+        "A tinta verde é mais barata",
+        "Para a câmera não ofuscar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chama filmar no verde e trocar o fundo?",
+       "a": "Chroma key",
+       "w": [
+        "Rotoscopia",
+        "Steadicam",
+        "Captura de movimento"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "Por que o fundo costuma ser verde e não vermelho?",
+      "a": "Na pele e no cabelo quase não há verde",
+      "w": [
+       "A tinta vermelha é mais cara",
+       "A lei obriga",
+       "O vermelho incomoda os atores"
+      ],
+      "x": "O computador recorta tudo de uma cor. Na pele e no cabelo quase não há verde, e as câmeras digitais são especialmente sensíveis a ele. O azul também é usado, por exemplo em cenas noturnas.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "gaffer",
+     "e": "💡",
+     "name": "A equipe de filmagem",
+     "fact": "Num filme trabalham centenas de pessoas: o diretor de fotografia, o diretor de arte, os maquiadores, os eletricistas e os dublês.",
+     "qs": [
+      {
+       "q": "Quem faz as cenas perigosas no lugar de um ator?",
+       "a": "Um dublê",
+       "w": [
+        "Um figurante",
+        "Um ponto",
+        "Um chefe de eletricistas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que é um dublê de corpo?",
+       "a": "Alguém que substitui o ator em alguns planos",
+       "w": [
+        "Um segundo diretor",
+        "Alguém que traduz o filme",
+        "Um montador de reprises"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "O que é o «gaffer» numa filmagem?",
+      "a": "O chefe dos eletricistas",
+      "w": [
+       "O chefe dos dublês",
+       "O técnico de som",
+       "O assistente de direção"
+      ],
+      "x": "O gaffer cuida da iluminação na filmagem. A palavra vem de um velho termo inglês para «o mais velho» ou «o chefe». Seu nome sempre aparece nos créditos finais.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "foley",
+     "e": "👣",
+     "name": "Artistas de foley",
+     "fact": "A maioria dos sons de um filme é gravada depois da filmagem: passos, roçar de roupa, portas batendo. Quem faz isso são os artistas de foley.",
+     "qs": [
+      {
+       "q": "Como os artistas de foley fazem o som dos cascos de um cavalo?",
+       "a": "Com duas metades de coco",
+       "w": [
+        "Com garrafas vazias",
+        "Com saltos numa mesa",
+        "Com martelos numa bigorna"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quando é gravada a maioria dos efeitos sonoros de um filme?",
+       "a": "Depois da filmagem, em estúdio",
+       "w": [
+        "Só na filmagem",
+        "Antes da filmagem",
+        "A própria câmera faz"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "Como os artistas de foley fazem o ranger da neve?",
+      "a": "Apertando um saco de amido de milho",
+      "w": [
+       "Rasgando papel",
+       "Esfregando sal",
+       "Quebrando biscoitos"
+      ],
+      "x": "O amido de milho num saco range ao ser apertado quase como neve recém-caída. Os artistas de foley colecionam essas «receitas» de som por anos. O ofício leva o nome de Jack Foley, pioneiro do som em Hollywood.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "dubbing",
+     "e": "🎧",
+     "name": "Dublagem",
+     "fact": "Na dublagem, as vozes dos atores são trocadas por vozes em outra língua. As palavras são escolhidas para combinar com o movimento dos lábios. A dublagem brasileira é famosa pela qualidade.",
+     "qs": [
+      {
+       "q": "O que é a dublagem?",
+       "a": "Trocar as vozes dos atores por outra língua",
+       "w": [
+        "Refilmar uma cena",
+        "As legendas",
+        "Gravar a música"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Em que a voz sobreposta difere da dublagem?",
+       "a": "As vozes originais continuam audíveis por baixo",
+       "w": [
+        "É só para desenhos animados",
+        "Só as canções são traduzidas",
+        "Não há diferença"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "O que é a «sincronia labial» na dublagem?",
+      "a": "Adaptar as palavras ao movimento dos lábios",
+      "w": [
+       "Acelerar a fala",
+       "Gravar em coro",
+       "Ler as legendas em voz alta"
+      ],
+      "x": "O adaptador escolhe palavras para que os sons dos lábios combinem com a boca do ator. Por isso as falas dubladas muitas vezes diferem bastante de uma tradução literal.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Gêneros e animação",
+   "items": [
+    {
+     "id": "snowwhite",
+     "e": "🍎",
+     "name": "O primeiro longa da Disney",
+     "fact": "«Branca de Neve e os Sete Anões» (1937) foi o primeiro longa-metragem de animação da Disney.",
+     "qs": [
+      {
+       "q": "O que Branca de Neve e os Sete Anões (1937) teve de especial?",
+       "a": "Foi o primeiro longa de animação da Disney",
+       "w": [
+        "O primeiro desenho animado com som",
+        "O primeiro filme feito por computador",
+        "O último desenho feito à mão"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quantos anões há na Branca de Neve da Disney?",
+       "a": "Sete",
+       "w": [
+        "Cinco",
+        "Seis",
+        "Nove"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "Como Hollywood chamava Branca de Neve enquanto a Disney a fazia?",
+      "a": "«A loucura de Disney»",
+      "w": [
+       "«O sonho de Disney»",
+       "«Projeto X»",
+       "«A maçã de ouro»"
+      ],
+      "x": "Os céticos não acreditavam que o público aguentaria uma hora e meia de desenho, por isso chamavam o projeto de «a loucura de Disney». O filme foi um sucesso e se pagou muitas vezes.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hedgehog",
+     "e": "🦔",
+     "name": "O Ouriço na Névoa",
+     "fact": "«O Ouriço na Névoa» é um curta soviético de animação de 1975, de Yuri Norstein. Muitas vezes é considerado um dos melhores filmes de animação da história.",
+     "qs": [
+      {
+       "q": "Quem fez o filme de animação O Ouriço na Névoa?",
+       "a": "Yuri Norstein",
+       "w": [
+        "Fiódor Khitruk",
+        "Garri Bardin",
+        "Hayao Miyazaki"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Onde o ouriço se perde no famoso curta de Yuri Norstein?",
+       "a": "Na névoa",
+       "w": [
+        "Numa nevasca",
+        "Numa caverna",
+        "Numa cidade"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "Como foi feito O Ouriço na Névoa?",
+      "a": "Com recortes sobre camadas de vidro",
+      "w": [
+       "Com bonecos de massinha",
+       "Por computador",
+       "Desenhando com areia"
+      ],
+      "x": "Norstein movia recortes planos sobre várias camadas de vidro e fazia a névoa com papel vegetal. Por isso a imagem parece tão profunda e trêmula.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "toystory",
+     "e": "🧸",
+     "name": "O primeiro filme feito por computador",
+     "fact": "«Toy Story» (1995), da Pixar, foi o primeiro longa feito inteiramente por computador.",
+     "qs": [
+      {
+       "q": "Que filme de animação foi o primeiro feito inteiramente por computador?",
+       "a": "Toy Story",
+       "w": [
+        "Shrek",
+        "Madagascar",
+        "Monstros S.A."
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que estúdio fez Toy Story?",
+       "a": "Pixar",
+       "w": [
+        "DreamWorks",
+        "Blue Sky",
+        "Illumination"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "Em que ano Toy Story estreou?",
+      "a": "1995",
+      "w": [
+       "1989",
+       "1999",
+       "2001"
+      ],
+      "x": "Toy Story saiu em 1995. Os computadores eram tão lentos que um único quadro podia levar horas para ser gerado.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "western",
+     "e": "🤠",
+     "name": "Faroestes",
+     "fact": "Um faroeste é um filme sobre o Velho Oeste: caubóis, xerifes e tiroteios. Nos anos 1960 a Itália começou a fazer seus próprios «westerns spaghetti».",
+     "qs": [
+      {
+       "q": "Sobre o que é um faroeste?",
+       "a": "Sobre o Velho Oeste",
+       "w": [
+        "Sobre cavaleiros",
+        "Sobre o espaço",
+        "Sobre marinheiros"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Por que os faroestes italianos foram chamados de «westerns spaghetti»?",
+       "a": "Eram feitos por italianos",
+       "w": [
+        "Os heróis sempre comiam espaguete",
+        "A película era muito fina",
+        "Eram filmados numa fábrica de massas"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "Quem é o diretor mais famoso de westerns spaghetti?",
+      "a": "Sergio Leone",
+      "w": [
+       "Federico Fellini",
+       "John Ford",
+       "Bernardo Bertolucci"
+      ],
+      "x": "Sergio Leone fez a «trilogia dos dólares» com Clint Eastwood como um solitário calado. John Ford também foi um grande diretor de faroestes, mas dos clássicos americanos.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "noir",
+     "e": "🕵️",
+     "name": "Filme noir",
+     "fact": "O filme noir são os filmes policiais sombrios americanos dos anos 1940 e 1950, com sombras marcadas, chuva e mulheres fatais.",
+     "qs": [
+      {
+       "q": "O que é o filme noir?",
+       "a": "Filmes policiais sombrios com sombras marcadas",
+       "w": [
+        "Comédias sobre Paris",
+        "Cinema mudo",
+        "Filmes de vampiro"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que significa «noir» em francês?",
+       "a": "Negro",
+       "w": [
+        "Noite",
+        "Segredo",
+        "Medo"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "Quem inventou o nome «filme noir»?",
+      "a": "Críticos franceses",
+      "w": [
+       "Os produtores de Hollywood",
+       "Os próprios diretores",
+       "A polícia de Los Angeles"
+      ],
+      "x": "Em 1946 o crítico francês Nino Frank percebeu como os filmes policiais americanos tinham ficado sombrios e os chamou de «film noir». Hollywood na época não usava esse nome.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "odyssey",
+     "e": "🛰️",
+     "name": "2001: Uma Odisseia no Espaço",
+     "fact": "«2001: Uma Odisseia no Espaço», de Stanley Kubrick, estreou em 1968, antes de o homem pisar na Lua.",
+     "qs": [
+      {
+       "q": "Como se chama o computador da nave em 2001: Uma Odisseia no Espaço?",
+       "a": "HAL 9000",
+       "w": [
+        "Skynet",
+        "JARVIS",
+        "Matrix"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quem dirigiu 2001: Uma Odisseia no Espaço?",
+       "a": "Stanley Kubrick",
+       "w": [
+        "Steven Spielberg",
+        "George Lucas",
+        "Ridley Scott"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "Que música toca na famosa abertura de 2001: Uma Odisseia no Espaço?",
+      "a": "Assim Falou Zaratustra, de Richard Strauss",
+      "w": [
+       "A cavalgada das valquírias, de Wagner",
+       "O Bolero, de Ravel",
+       "Ao luar, de Beethoven"
+      ],
+      "x": "Kubrick usou música clássica em vez de uma trilha nova. A fanfarra de Richard Strauss e a valsa «O Danúbio azul», de Johann Strauss, ficaram ligadas para sempre ao filme.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Cinema do Brasil",
+   "items": [
+    {
+     "id": "carmen",
+     "e": "🍍",
+     "name": "Carmen Miranda",
+     "fact": "Carmen Miranda foi a primeira estrela brasileira de Hollywood. Cantava sambas e marchinhas com turbantes cheios de frutas e virou a «Pequena Notável».",
+     "qs": [
+      {
+       "q": "O que Carmen Miranda usava na cabeça nos filmes?",
+       "a": "Turbantes cheios de frutas",
+       "w": [
+        "Cartola",
+        "Chapéu de cangaceiro",
+        "Coroa de flores"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Em que país Carmen Miranda nasceu?",
+       "a": "Portugal",
+       "w": [
+        "Brasil",
+        "Espanha",
+        "Argentina"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que canção de Dorival Caymmi Carmen Miranda cantou vestida de baiana no filme Banana da Terra (1939)?",
+      "a": "O que é que a baiana tem?",
+      "w": [
+       "Aquarela do Brasil",
+       "Tico-tico no fubá",
+       "Cidade Maravilhosa"
+      ],
+      "lv": 4,
+      "x": "Carmen nasceu em Portugal em 1909 e chegou ao Brasil ainda bebê. Nos anos 1940 foi uma das artistas mais bem pagas dos Estados Unidos, e seu visual de baiana estilizada ficou famoso no mundo todo."
+     }
+    },
+    {
+     "id": "mazzaropi",
+     "e": "🤠",
+     "name": "Mazzaropi",
+     "fact": "Amácio Mazzaropi foi o grande comediante caipira do cinema brasileiro. Produzia seus próprios filmes e lotava os cinemas do interior por décadas.",
+     "qs": [
+      {
+       "q": "Que tipo de personagem Mazzaropi fazia?",
+       "a": "O caipira do interior",
+       "w": [
+        "O malandro carioca",
+        "O gaúcho",
+        "O cangaceiro"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que personagem de Monteiro Lobato Mazzaropi levou ao cinema em 1959?",
+       "a": "Jeca Tatu",
+       "w": [
+        "Pedrinho",
+        "Visconde de Sabugosa",
+        "Saci"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Em que cidade do interior paulista Mazzaropi montou seu próprio estúdio de cinema?",
+      "a": "Taubaté",
+      "w": [
+       "Campinas",
+       "Ribeirão Preto",
+       "Sorocaba"
+      ],
+      "lv": 4,
+      "x": "Mazzaropi fez 32 filmes e cuidava de tudo: produção, roteiro e distribuição. Os críticos torciam o nariz, mas o público adorava, e muitos filmes dele lançados no mesmo dia em várias cidades quebravam recordes."
+     }
+    },
+    {
+     "id": "glauber",
+     "e": "🎥",
+     "name": "Glauber Rocha",
+     "fact": "Glauber Rocha, da Bahia, foi o líder do Cinema Novo nos anos 1960. Seu lema era: «Uma câmera na mão e uma ideia na cabeça».",
+     "qs": [
+      {
+       "q": "Que movimento do cinema brasileiro Glauber Rocha liderou?",
+       "a": "O Cinema Novo",
+       "w": [
+        "A Chanchada",
+        "A Pornochanchada",
+        "A Retomada"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Qual era o lema de Glauber Rocha?",
+       "a": "«Uma câmera na mão e uma ideia na cabeça»",
+       "w": [
+        "«Luz, câmera, ação»",
+        "«Ordem e progresso»",
+        "«Cinema é a maior diversão»"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que filme de Glauber Rocha de 1964 se passa no sertão, entre um beato e um cangaceiro?",
+      "a": "Deus e o Diabo na Terra do Sol",
+      "w": [
+       "Vidas Secas",
+       "O Cangaceiro",
+       "Terra em Transe"
+      ],
+      "lv": 3,
+      "x": "O Cinema Novo queria filmar o Brasil real, com pouco dinheiro e câmera na mão. Glauber ganhou o prêmio de melhor diretor em Cannes em 1969 por O Dragão da Maldade contra o Santo Guerreiro."
+     }
+    },
+    {
+     "id": "cidadedeus",
+     "e": "🏘️",
+     "name": "Cidade de Deus",
+     "fact": "«Cidade de Deus» (2002), de Fernando Meirelles e Kátia Lund, conta a história de um bairro do Rio através de Buscapé, um menino que sonha ser fotógrafo. Foi indicado a quatro Oscars.",
+     "qs": [
+      {
+       "q": "O que Buscapé sonha ser em Cidade de Deus?",
+       "a": "Fotógrafo",
+       "w": [
+        "Jogador de futebol",
+        "Policial",
+        "Cantor"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que cidade fica o bairro Cidade de Deus?",
+       "a": "Rio de Janeiro",
+       "w": [
+        "São Paulo",
+        "Salvador",
+        "Belo Horizonte"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Em que livro se baseia o filme Cidade de Deus?",
+      "a": "No romance de Paulo Lins",
+      "w": [
+       "Num de Jorge Amado",
+       "Num de Rubem Fonseca",
+       "Num de Clarice Lispector"
+      ],
+      "lv": 4,
+      "x": "Paulo Lins cresceu no próprio bairro. Muitos atores do filme eram jovens de comunidades do Rio que nunca tinham atuado, preparados numa oficina de teatro. Meirelles foi indicado ao Oscar de melhor diretor."
+     }
+    },
+    {
+     "id": "rio",
+     "e": "🦜",
+     "name": "Rio",
+     "fact": "«Rio» (2011), do brasileiro Carlos Saldanha, é uma animação sobre Blu, uma ararinha-azul criada nos Estados Unidos que volta ao Rio de Janeiro para salvar sua espécie.",
+     "qs": [
+      {
+       "q": "Que ave é Blu, o herói da animação Rio?",
+       "a": "Uma ararinha-azul",
+       "w": [
+        "Um tucano",
+        "Um papagaio",
+        "Um beija-flor"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quem dirigiu a animação Rio?",
+       "a": "Carlos Saldanha",
+       "w": [
+        "Walter Salles",
+        "Fernando Meirelles",
+        "José Padilha"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Onde a ararinha-azul de verdade foi reintroduzida na natureza em 2022?",
+      "a": "No sertão da Bahia",
+      "w": [
+       "Na Amazônia",
+       "No Pantanal",
+       "Na Mata Atlântica do Rio"
+      ],
+      "lv": 3,
+      "x": "A ararinha-azul foi declarada extinta na natureza em 2019. Aves criadas em cativeiro foram soltas em Curaçá, na caatinga da Bahia. Saldanha também dirigiu filmes da série A Era do Gelo."
+     }
+    },
+    {
+     "id": "aindaestou",
+     "e": "🏆",
+     "name": "Ainda Estou Aqui",
+     "fact": "«Ainda Estou Aqui» (2024), de Walter Salles, conta a luta de Eunice Paiva depois que seu marido, o deputado Rubens Paiva, foi levado pela ditadura em 1971. Foi o primeiro filme brasileiro a ganhar o Oscar.",
+     "qs": [
+      {
+       "q": "Que Oscar Ainda Estou Aqui ganhou em 2025?",
+       "a": "O de melhor filme internacional",
+       "w": [
+        "O de melhor filme",
+        "O de melhor animação",
+        "O de melhor trilha sonora"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que atriz interpretou Eunice Paiva e ganhou o Globo de Ouro?",
+       "a": "Fernanda Torres",
+       "w": [
+        "Fernanda Montenegro",
+        "Alice Braga",
+        "Taís Araújo"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Quem escreveu o livro que inspirou Ainda Estou Aqui?",
+      "a": "Marcelo Rubens Paiva, filho de Eunice",
+      "w": [
+       "Chico Buarque",
+       "Fernanda Montenegro",
+       "Paulo Coelho"
+      ],
+      "lv": 4,
+      "x": "Fernanda Torres é filha de Fernanda Montenegro, que aparece no fim do filme como a Eunice idosa. Mãe e filha foram indicadas ao Oscar de melhor atriz, com 26 anos de diferença."
+     }
+    },
+    {
+     "id": "coco",
+     "e": "💀",
+     "name": "Viva – A Vida é uma Festa",
+     "fact": "«Viva – A Vida é uma Festa» (Coco, 2017), da Pixar, se passa no Dia dos Mortos mexicano. O menino Miguel sonha ser músico e vai parar na Terra dos Mortos, onde conhece seus antepassados.",
+     "qs": [
+      {
+       "q": "Que festa mexicana está no centro de Viva – A Vida é uma Festa?",
+       "a": "O Dia dos Mortos",
+       "w": [
+        "O Natal",
+        "O Carnaval",
+        "A Independência"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que Miguel, o herói de Viva – A Vida é uma Festa, sonha ser?",
+       "a": "Músico",
+       "w": [
+        "Jogador de futebol",
+        "Pintor",
+        "Astronauta"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "De que raça é Dante, o cachorro de Viva – A Vida é uma Festa?",
+      "a": "Xoloitzcuintle",
+      "w": [
+       "Chihuahua",
+       "Pug",
+       "Dálmata"
+      ],
+      "lv": 3,
+      "x": "O xoloitzcuintle é um cão mexicano quase sem pelo, e os astecas acreditavam que ele guiava as almas ao mundo dos mortos. O filme ganhou o Oscar de melhor animação e o de melhor canção, por «Lembre de Mim»."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Desenhos famosos",
+   "items": [
+    {
+     "id": "steamboat",
+     "e": "🐭",
+     "name": "Steamboat Willie",
+     "fact": "«Steamboat Willie» (1928) fez de Mickey Mouse uma estrela. Foi um dos primeiros desenhos com som sincronizado. Desde 2024 está em domínio público nos Estados Unidos.",
+     "qs": [
+      {
+       "q": "Que personagem famoso virou estrela com Steamboat Willie?",
+       "a": "Mickey Mouse",
+       "w": [
+        "Pernalonga",
+        "Pato Donald",
+        "Popeye"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que Steamboat Willie tinha de novo em 1928?",
+       "a": "Som sincronizado",
+       "w": [
+        "Cor",
+        "Animação por computador",
+        "3D"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Em que ano Steamboat Willie entrou em domínio público nos Estados Unidos?",
+      "a": "2024",
+      "w": [
+       "1998",
+       "2010",
+       "2030"
+      ],
+      "x": "Os direitos autorais das obras de 1928 expiraram nos EUA em 1º de janeiro de 2024. Só o primeiro Mickey de Steamboat Willie ficou livre; as versões posteriores continuam protegidas, e Mickey segue sendo marca da Disney.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tomjerry",
+     "e": "🐱",
+     "name": "Tom e Jerry",
+     "fact": "Tom e Jerry, um gato e um rato que nunca param de brigar, foram criados em 1940 por William Hanna e Joseph Barbera no estúdio MGM. Seus curtas ganharam sete Oscars.",
+     "qs": [
+      {
+       "q": "Quem é quem em Tom e Jerry?",
+       "a": "Tom é um gato e Jerry, um rato",
+       "w": [
+        "Tom é um rato e Jerry, um gato",
+        "Os dois são gatos",
+        "Tom é um cachorro e Jerry, um gato"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quantos Oscars os curtas clássicos de Tom e Jerry ganharam?",
+       "a": "Sete",
+       "w": [
+        "Nenhum",
+        "Um",
+        "Doze"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que dupla criou Tom e Jerry e depois Os Flintstones?",
+      "a": "William Hanna e Joseph Barbera",
+      "w": [
+       "Walt Disney e Ub Iwerks",
+       "Chuck Jones e Tex Avery",
+       "Matt Groening e Sam Simon"
+      ],
+      "x": "Hanna e Barbera fizeram Tom e Jerry na MGM por 17 anos. Depois fundaram seu próprio estúdio e criaram Os Flintstones, Scooby-Doo e o Zé Colmeia.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "simpsons",
+     "e": "🍩",
+     "name": "Os Simpsons",
+     "fact": "«Os Simpsons», criados por Matt Groening, estão no ar desde 1989. É a série de animação mais longa da TV americana. A família mora em Springfield.",
+     "qs": [
+      {
+       "q": "Em que cidade moram os Simpsons?",
+       "a": "Springfield",
+       "w": [
+        "Shelbyville",
+        "Bedrock",
+        "South Park"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quem criou Os Simpsons?",
+       "a": "Matt Groening",
+       "w": [
+        "Seth MacFarlane",
+        "Walt Disney",
+        "Trey Parker"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "De onde Matt Groening tirou muitos nomes da família Simpson?",
+      "a": "Da própria família",
+      "w": [
+       "De presidentes dos EUA",
+       "De peças de Shakespeare",
+       "De uma lista telefônica"
+      ],
+      "x": "Os pais de Groening se chamavam Homer e Margaret, e suas irmãs, Lisa e Maggie. Bart é um anagrama de «brat», «pirralho» em inglês.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "shrek",
+     "e": "🧅",
+     "name": "Shrek",
+     "fact": "«Shrek» (2001), da DreamWorks, é sobre um ogro verde e ranzinza que resgata a princesa Fiona. Ganhou o primeiro Oscar da história de melhor filme de animação.",
+     "qs": [
+      {
+       "q": "Que tipo de criatura é Shrek?",
+       "a": "Um ogro",
+       "w": [
+        "Um troll",
+        "Um dragão",
+        "Um sapo gigante"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que prêmio Shrek ganhou antes de qualquer outro filme?",
+       "a": "O Oscar de melhor animação",
+       "w": [
+        "O Globo de Ouro de comédia",
+        "A Palma de Ouro",
+        "O Grammy"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Com o que Shrek diz que os ogros se parecem, porque têm camadas?",
+      "a": "Com cebolas",
+      "w": [
+       "Com tortas",
+       "Com bolos de creme",
+       "Com repolhos"
+      ],
+      "x": "Shrek explica: «Ogros são como cebolas», e o Burro sugere os bolos, porque todo mundo gosta. Na versão original, Eddie Murphy dublou o Burro e Mike Myers, o Shrek.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "frozen",
+     "e": "❄️",
+     "name": "Frozen",
+     "fact": "«Frozen» (2013), da Disney, é sobre duas irmãs, Elsa e Anna. Elsa tem poderes de gelo. Sua canção «Livre Estou» («Let It Go») ganhou um Oscar.",
+     "qs": [
+      {
+       "q": "Como se chamam as irmãs de Frozen?",
+       "a": "Elsa e Anna",
+       "w": [
+        "Bela e Ariel",
+        "Moana e Mulan",
+        "Rapunzel e Merida"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que canção de Frozen ganhou um Oscar?",
+       "a": "Livre Estou",
+       "w": [
+        "Hakuna Matata",
+        "Você quer brincar na neve?",
+        "Um mundo ideal"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Em que conto de Hans Christian Andersen Frozen se inspirou?",
+      "a": "A Rainha da Neve",
+      "w": [
+       "A Pequena Sereia",
+       "O Patinho Feio",
+       "A Polegarzinha"
+      ],
+      "x": "A Disney tentou adaptar «A Rainha da Neve» por décadas. No filme final, a «rainha da neve» Elsa passou de vilã a heroína.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Hollywood",
+   "items": [
+    {
+     "id": "starwars",
+     "e": "🌌",
+     "name": "Star Wars",
+     "fact": "O primeiro «Star Wars», de George Lucas, estreou em 1977 (no Brasil, «Guerra nas Estrelas»). Mudou o cinema com seus efeitos especiais e iniciou uma das maiores sagas da história.",
+     "qs": [
+      {
+       "q": "Quem dirigiu o primeiro Star Wars?",
+       "a": "George Lucas",
+       "w": [
+        "Steven Spielberg",
+        "James Cameron",
+        "Ridley Scott"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que ano estreou o primeiro Star Wars?",
+       "a": "1977",
+       "w": [
+        "1967",
+        "1987",
+        "1999"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Que número de episódio o primeiro filme de 1977 recebeu oficialmente?",
+      "a": "Episódio IV",
+      "w": [
+       "Episódio I",
+       "Episódio III",
+       "Episódio VI"
+      ],
+      "x": "Lucas depois o rebatizou de «Episódio IV: Uma Nova Esperança». As prequelas, os episódios I–III, só saíram em 1999–2005.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "backfuture",
+     "e": "⏱️",
+     "name": "De Volta para o Futuro",
+     "fact": "Em «De Volta para o Futuro» (1985), de Robert Zemeckis, o adolescente Marty McFly viaja até 1955 numa máquina do tempo feita com um carro DeLorean.",
+     "qs": [
+      {
+       "q": "Com o que é feita a máquina do tempo de De Volta para o Futuro?",
+       "a": "Com um carro esportivo DeLorean",
+       "w": [
+        "Com uma cabine telefônica",
+        "Com uma geladeira",
+        "Com um trem"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Para que ano Marty McFly viaja no primeiro De Volta para o Futuro?",
+       "a": "1955",
+       "w": [
+        "1885",
+        "1925",
+        "2015"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "A que velocidade o DeLorean precisa chegar para viajar no tempo em De Volta para o Futuro?",
+      "a": "88 milhas por hora",
+      "w": [
+       "100 milhas por hora",
+       "60 milhas por hora",
+       "141 milhas por hora"
+      ],
+      "x": "88 milhas por hora são cerca de 141 km/h. Os 1,21 gigawatts para o «capacitor de fluxo» vinham do plutônio e, em 1955, de um raio que cai na torre do relógio.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "lotr",
+     "e": "💍",
+     "name": "O Senhor dos Anéis",
+     "fact": "Peter Jackson filmou na Nova Zelândia a trilogia «O Senhor dos Anéis», baseada em Tolkien. O último filme, «O Retorno do Rei» (2003), ganhou todos os 11 Oscars a que foi indicado.",
+     "qs": [
+      {
+       "q": "Em que país foi filmada a trilogia O Senhor dos Anéis?",
+       "a": "Nova Zelândia",
+       "w": [
+        "Irlanda",
+        "Noruega",
+        "Canadá"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem dirigiu a trilogia O Senhor dos Anéis?",
+       "a": "Peter Jackson",
+       "w": [
+        "Steven Spielberg",
+        "Ridley Scott",
+        "Christopher Nolan"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Quantos Oscars O Senhor dos Anéis: O Retorno do Rei ganhou?",
+      "a": "11",
+      "w": [
+       "5",
+       "7",
+       "14"
+      ],
+      "x": "O Retorno do Rei ganhou os 11 Oscars a que foi indicado e igualou o recorde de Ben-Hur e Titanic.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "jaws",
+     "e": "🦈",
+     "name": "Tubarão",
+     "fact": "«Tubarão» (1975), de Steven Spielberg, é considerado o primeiro grande sucesso de verão. O tubarão mecânico quebrava o tempo todo durante as filmagens, então ele aparece muito pouco, e isso deixou o filme ainda mais assustador.",
+     "qs": [
+      {
+       "q": "Quem dirigiu Tubarão?",
+       "a": "Steven Spielberg",
+       "w": [
+        "George Lucas",
+        "Alfred Hitchcock",
+        "James Cameron"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Por que o tubarão aparece tão pouco em Tubarão?",
+       "a": "O tubarão mecânico quebrava o tempo todo",
+       "w": [
+        "Esqueceram de filmá-lo antes da estreia",
+        "A censura proibiu as cenas de medo",
+        "Os atores não quiseram trabalhar com ele"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Quem compôs a famosa música de duas notas de Tubarão?",
+      "a": "John Williams",
+      "w": [
+       "Hans Zimmer",
+       "Ennio Morricone",
+       "Howard Shore"
+      ],
+      "x": "John Williams ganhou um Oscar por Tubarão. Ele também compôs as trilhas de Star Wars, Indiana Jones e dos primeiros filmes de Harry Potter.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lionking",
+     "e": "🦁",
+     "name": "O Rei Leão",
+     "fact": "«O Rei Leão» (1994), da Disney, é a história do filhote Simba, cujo tio Scar rouba o trono. As canções são de Elton John.",
+     "qs": [
+      {
+       "q": "Como se chama o filhote de O Rei Leão?",
+       "a": "Simba",
+       "w": [
+        "Nala",
+        "Mufasa",
+        "Scar"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quem escreveu as canções de O Rei Leão?",
+       "a": "Elton John",
+       "w": [
+        "Michael Jackson",
+        "Freddie Mercury",
+        "Paul McCartney"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Com que peça de Shakespeare a história de O Rei Leão costuma ser comparada?",
+      "a": "Hamlet",
+      "w": [
+       "Romeu e Julieta",
+       "Macbeth",
+       "Rei Lear"
+      ],
+      "x": "Como em Hamlet, um tio mata o rei e fica com o trono, e o espírito do pai aparece para o filho. Os autores reconheceram que se inspiraram nessa história.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "avatar",
+     "e": "🌿",
+     "name": "Avatar",
+     "fact": "«Avatar» (2009), de James Cameron, é sobre o planeta Pandora e o povo na'vi, de pele azul. Tornou-se a maior bilheteria da história, com mais de 2,9 bilhões de dólares.",
+     "qs": [
+      {
+       "q": "Quem dirigiu Avatar?",
+       "a": "James Cameron",
+       "w": [
+        "Steven Spielberg",
+        "Peter Jackson",
+        "George Lucas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chama o planeta de Avatar?",
+       "a": "Pandora",
+       "w": [
+        "Tatooine",
+        "Arrakis",
+        "Solaris"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Que filme de James Cameron era a maior bilheteria da história antes de Avatar?",
+      "a": "Titanic",
+      "w": [
+       "O Exterminador do Futuro 2",
+       "Aliens, o Resgate",
+       "O Segredo do Abismo"
+      ],
+      "x": "Titanic (1997) teve o recorde de bilheteria por 12 anos, até ser superado por Avatar, do próprio Cameron. Em 2019 Vingadores: Ultimato passou Avatar por pouco tempo, mas um relançamento devolveu Avatar ao primeiro lugar.",
+      "lv": 3
+     }
+    }
+   ]
+  }
+ ]
+}

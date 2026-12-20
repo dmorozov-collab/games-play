@@ -1,0 +1,2193 @@
+{
+ "lessons": [
+  {
+   "title": "Grandes quadros",
+   "items": [
+    {
+     "id": "mona",
+     "e": "🖼️",
+     "name": "A Mona Lisa",
+     "fact": "Leonardo da Vinci trabalhou vários anos na Mona Lisa, também chamada de Gioconda. O quadro está no Louvre, em Paris, e é famoso pelo sorriso misterioso.",
+     "qs": [
+      {
+       "q": "Quem pintou a Mona Lisa?",
+       "a": "Leonardo da Vinci",
+       "w": [
+        "Rafael",
+        "Michelangelo",
+        "Rembrandt"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quanto tempo a Mona Lisa ficou fora do Louvre depois de ser roubada em 1911?",
+       "a": "Cerca de dois anos",
+       "w": [
+        "Cerca de um mês",
+        "Cerca de dez anos",
+        "Cerca de seis meses"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "Em que museu está a Mona Lisa?",
+      "a": "No Louvre",
+      "w": [
+       "Na Galeria Uffizi",
+       "No Prado",
+       "No Hermitage"
+      ],
+      "x": "Ela foi comprada pelo rei francês Francisco I. Hoje fica no Louvre atrás de um vidro à prova de balas.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "starry",
+     "e": "🌌",
+     "name": "A Noite Estrelada",
+     "fact": "Vincent van Gogh pintou A Noite Estrelada em 1889. O céu do quadro gira em redemoinhos brilhantes. Está no Museu de Arte Moderna (MoMA) de Nova York.",
+     "qs": [
+      {
+       "q": "Quem pintou A Noite Estrelada?",
+       "a": "Van Gogh",
+       "w": [
+        "Claude Monet",
+        "Pablo Picasso",
+        "Salvador Dalí"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que A Noite Estrelada de Van Gogh mostra?",
+       "a": "Um céu noturno cheio de redemoinhos",
+       "w": [
+        "Uma tempestade no mar",
+        "O retrato de uma menina",
+        "Flores num vaso"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "Onde Van Gogh pintou A Noite Estrelada?",
+      "a": "Num sanatório em Saint-Rémy",
+      "w": [
+       "Em Paris, em Montmartre",
+       "Em Amsterdã",
+       "Em Arles, na Casa Amarela"
+      ],
+      "x": "Em 1889 Van Gogh se internou por vontade própria num sanatório em Saint-Rémy. Pintou a vila de memória: da janela dele não dava para vê-la.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "independencia",
+     "e": "🐎",
+     "name": "Independência ou Morte!",
+     "fact": "Pedro Américo pintou «Independência ou Morte!» em 1888. O quadro mostra Dom Pedro erguendo a espada às margens do riacho Ipiranga, em 7 de setembro de 1822. Está no Museu do Ipiranga, em São Paulo.",
+     "qs": [
+      {
+       "q": "Quem pintou Independência ou Morte!?",
+       "a": "Pedro Américo",
+       "w": [
+        "Victor Meirelles",
+        "Candido Portinari",
+        "Di Cavalcanti"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que acontecimento o quadro Independência ou Morte! mostra?",
+       "a": "O Grito do Ipiranga, de Dom Pedro",
+       "w": [
+        "A chegada de Cabral",
+        "A abolição da escravatura",
+        "A Proclamação da República"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Em que cidade Pedro Américo pintou Independência ou Morte!?",
+      "a": "Florença, na Itália",
+      "w": [
+       "São Paulo",
+       "Rio de Janeiro",
+       "Lisboa"
+      ],
+      "lv": 4,
+      "x": "O quadro tem mais de 7 metros de largura e idealiza a cena: na viagem real, Dom Pedro e sua comitiva iam em mulas, não em belos cavalos, e com roupas simples de viagem."
+     }
+    },
+    {
+     "id": "missa",
+     "e": "⛪",
+     "name": "Primeira Missa no Brasil",
+     "fact": "Victor Meirelles pintou «Primeira Missa no Brasil» em 1860, em Paris. A cena se baseia na carta de Pero Vaz de Caminha sobre a missa de 1500, assistida pelos indígenas. Está no Museu Nacional de Belas Artes, no Rio.",
+     "qs": [
+      {
+       "q": "Quem pintou Primeira Missa no Brasil?",
+       "a": "Victor Meirelles",
+       "w": [
+        "Pedro Américo",
+        "Almeida Júnior",
+        "Tarsila do Amaral"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que documento Victor Meirelles se baseou para pintar a Primeira Missa?",
+       "a": "Na carta de Pero Vaz de Caminha",
+       "w": [
+        "Nos Lusíadas",
+        "Num diário de Dom Pedro II",
+        "Num jornal de 1822"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Em que ano foi celebrada a primeira missa no Brasil mostrada no quadro?",
+      "a": "1500",
+      "w": [
+       "1492",
+       "1530",
+       "1808"
+      ],
+      "lv": 2,
+      "x": "A missa foi rezada em abril de 1500, no litoral do sul da Bahia. O quadro foi o primeiro de um pintor brasileiro aceito no Salão de Paris, em 1861."
+     }
+    },
+    {
+     "id": "wave",
+     "e": "🌊",
+     "name": "A Nona Onda",
+     "fact": "O pintor russo Ivan Aivazovsky pintava o mar. A Nona Onda mostra marinheiros agarrados a um mastro quebrado depois de uma tempestade. Ele pintou cerca de 6000 quadros no total.",
+     "qs": [
+      {
+       "q": "O que Ivan Aivazovsky adorava pintar?",
+       "a": "O mar",
+       "w": [
+        "Florestas",
+        "Montanhas",
+        "Cidades"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que é a «nona onda» do quadro de Aivazovsky?",
+       "a": "A onda mais forte de uma tempestade",
+       "w": [
+        "O nome de um navio",
+        "O nono dia no mar",
+        "Um recife submerso"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "O que A Nona Onda de Aivazovsky mostra?",
+      "a": "Pessoas num mastro quebrado depois de uma tempestade",
+      "w": [
+       "Uma batalha naval",
+       "O naufrágio do Titanic",
+       "Um mar calmo ao amanhecer"
+      ],
+      "x": "Os marinheiros acreditavam que a nona onda é a mais forte. Aivazovsky a pintou ao amanhecer, com as pessoas no mastro cheias de esperança sob os raios do sol.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "caipira",
+     "e": "🚬",
+     "name": "Caipira picando fumo",
+     "fact": "Almeida Júnior pintou «Caipira picando fumo» em 1893. O quadro mostra um homem do interior paulista sentado na porta de casa, sob o sol forte. Está na Pinacoteca de São Paulo.",
+     "qs": [
+      {
+       "q": "Quem pintou Caipira picando fumo?",
+       "a": "Almeida Júnior",
+       "w": [
+        "Pedro Américo",
+        "Anita Malfatti",
+        "Victor Meirelles"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que museu está Caipira picando fumo?",
+       "a": "Na Pinacoteca de São Paulo",
+       "w": [
+        "No MASP",
+        "No Louvre",
+        "No Museu Nacional"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "O que tornou Almeida Júnior diferente dos pintores acadêmicos do seu tempo?",
+      "a": "Pintou a gente simples do interior em vez de heróis e reis",
+      "w": [
+       "Pintou só paisagens europeias",
+       "Usou só preto e branco",
+       "Pintava com os dedos"
+      ],
+      "lv": 3,
+      "x": "Almeida Júnior nasceu em Itu e estudou em Paris, mas preferiu pintar o caipira paulista com luz e cor brasileiras. Por isso é considerado um precursor da arte com temas do Brasil."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Artistas",
+   "items": [
+    {
+     "id": "leonardo",
+     "e": "✍️",
+     "name": "Leonardo da Vinci",
+     "fact": "Leonardo foi pintor, cientista e inventor. Desenhou projetos de máquinas voadoras e escrevia de trás para a frente, em escrita espelhada.",
+     "qs": [
+      {
+       "q": "Como Leonardo da Vinci escrevia suas anotações?",
+       "a": "Em escrita espelhada",
+       "w": [
+        "Em hieróglifos",
+        "Só com números",
+        "Em código Morse"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que pintura mural Leonardo fez em Milão?",
+       "a": "A Última Ceia",
+       "w": [
+        "A Criação de Adão",
+        "A Ronda Noturna",
+        "O Nascimento de Vênus"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "Onde fica A Última Ceia de Leonardo?",
+      "a": "Em Milão",
+      "w": [
+       "Em Roma",
+       "Em Florença",
+       "Em Veneza"
+      ],
+      "x": "Leonardo a pintou na parede do refeitório do convento de Santa Maria delle Grazie, em Milão. Usou têmpera sobre gesso seco, e a pintura começou a descascar quando ele ainda era vivo.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "michelangelo",
+     "e": "🗿",
+     "name": "Michelangelo",
+     "fact": "Michelangelo pintou o teto da Capela Sistina e esculpiu em mármore a estátua de Davi.",
+     "qs": [
+      {
+       "q": "O que Michelangelo pintou?",
+       "a": "O teto da Capela Sistina",
+       "w": [
+        "As paredes do Kremlin",
+        "O topo da Torre Eiffel",
+        "O Coliseu"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De que é feita a estátua de Davi de Michelangelo?",
+       "a": "De mármore",
+       "w": [
+        "De bronze",
+        "De madeira",
+        "De granito"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "De que é feito o Davi de Michelangelo?",
+      "a": "De um único bloco de mármore",
+      "w": [
+       "De bronze",
+       "De gesso",
+       "De vários blocos de calcário"
+      ],
+      "x": "Antes dele, dois escultores tinham estragado o bloco de mármore de Carrara e o abandonaram por 25 anos. Aos 26 anos, Michelangelo esculpiu nele uma figura de 5 m.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rembrandt",
+     "e": "🌗",
+     "name": "Rembrandt",
+     "fact": "O pintor holandês Rembrandt era um mestre da luz e da sombra. Seu maior quadro é A Ronda Noturna.",
+     "qs": [
+      {
+       "q": "De que país era Rembrandt?",
+       "a": "Dos Países Baixos",
+       "w": [
+        "Da Itália",
+        "Da Espanha",
+        "Da França"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que quadro é de Rembrandt?",
+       "a": "A Ronda Noturna",
+       "w": [
+        "A Noite Estrelada",
+        "Os Girassóis",
+        "A Mona Lisa"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "Que hora do dia A Ronda Noturna de Rembrandt mostra na verdade?",
+      "a": "O dia: o quadro escureceu sob o verniz",
+      "w": [
+       "Plena noite à luz de tochas",
+       "O amanhecer, na volta da guarda",
+       "O fim da tarde antes da ronda"
+      ],
+      "x": "Rembrandt deu outro título ao quadro; o apelido «Ronda Noturna» surgiu quando o verniz escuro fez a cena parecer noturna. Depois da limpeza, viu-se que a ação acontece de dia.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "monet",
+     "e": "🪷",
+     "name": "Claude Monet",
+     "fact": "O pintor francês Monet pintava a luz e as impressões. Um movimento inteiro, o impressionismo, tirou seu nome do quadro dele Impressão, nascer do sol.",
+     "qs": [
+      {
+       "q": "Que movimento artístico tirou seu nome de um quadro de Monet?",
+       "a": "O impressionismo",
+       "w": [
+        "O cubismo",
+        "O surrealismo",
+        "O classicismo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que Monet pintou muitas vezes no seu jardim?",
+       "a": "Ninfeias",
+       "w": [
+        "Girassóis num vaso",
+        "Amendoeiras em flor",
+        "Um céu estrelado sobre ciprestes"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "Em que vila ficam a casa e o jardim de Monet com o lago de ninfeias?",
+      "a": "Giverny",
+      "w": [
+       "Arles",
+       "Nice",
+       "Barbizon"
+      ],
+      "x": "Monet comprou a casa de Giverny em 1890 e cavou um lago com uma ponte japonesa. Nos últimos 30 anos de vida pintou suas ninfeias cerca de 250 vezes.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "picasso",
+     "e": "🕊️",
+     "name": "Pablo Picasso",
+     "fact": "O artista espanhol Picasso, nascido em Málaga, inventou o cubismo: pintava os objetos com ângulos e formas geométricas. Desenhou a Pomba da Paz.",
+     "qs": [
+      {
+       "q": "Que estilo artístico Picasso inventou?",
+       "a": "O cubismo",
+       "w": [
+        "O impressionismo",
+        "A aquarela",
+        "A pintura de ícones"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que ave Picasso desenhou como símbolo da paz?",
+       "a": "Uma pomba",
+       "w": [
+        "Uma águia",
+        "Uma andorinha",
+        "Uma cegonha"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "Que quadro de Picasso trata do bombardeio de uma cidade espanhola?",
+      "a": "Guernica",
+      "w": [
+       "As Senhoritas de Avignon",
+       "Acrobata na bola",
+       "O velho guitarrista"
+      ],
+      "x": "Em 1937 aviões alemães e italianos bombardearam a cidade basca de Guernica. Picasso pintou a enorme tela em preto e branco em um mês para uma exposição em Paris. Hoje ela está no Museu Reina Sofía, em Madri.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "malevich",
+     "e": "⬛",
+     "name": "Quadrado Negro",
+     "fact": "Kazimir Malevich pintou o Quadrado Negro em 1915. Esse quadro tão simples virou um dos mais discutidos do mundo.",
+     "qs": [
+      {
+       "q": "Quem pintou o Quadrado Negro?",
+       "a": "Malevich",
+       "w": [
+        "Kandinsky",
+        "Chagall",
+        "Repin"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De que cor é o famoso quadrado de Malevich?",
+       "a": "Preto",
+       "w": [
+        "Vermelho",
+        "Azul",
+        "Branco"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "O que os pesquisadores encontraram sob o Quadrado Negro com raios X?",
+      "a": "Composições coloridas anteriores",
+      "w": [
+       "Um retrato da esposa do pintor",
+       "Nada, a tela estava em branco",
+       "Um ícone do século XVI"
+      ],
+      "x": "Malevich pintou o quadrado sobre obras anteriores. Em 2015 foram encontradas por baixo duas composições coloridas e uma inscrição de brincadeira que lembra um velho quadro humorístico de Alphonse Allais.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Música",
+   "items": [
+    {
+     "id": "mozart",
+     "e": "🎼",
+     "name": "Wolfgang Mozart",
+     "fact": "O compositor austríaco Mozart escrevia música desde os cinco anos e, criança, tocou para reis. Escreveu a ópera A Flauta Mágica.",
+     "qs": [
+      {
+       "q": "Com que idade Mozart começou a compor?",
+       "a": "Aos cinco",
+       "w": [
+        "Aos quinze",
+        "Aos vinte",
+        "Aos trinta"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que ópera Mozart escreveu?",
+       "a": "A Flauta Mágica",
+       "w": [
+        "Eugene Onegin",
+        "Carmen",
+        "Aida"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "Que obra Mozart não chegou a terminar?",
+      "a": "Seu Réquiem",
+      "w": [
+       "As Bodas de Fígaro",
+       "Pequena Serenata Noturna",
+       "Don Giovanni"
+      ],
+      "x": "Um conde anônimo encomendou o Réquiem, e Mozart morreu em 1791 sem terminá-lo. Quem o completou foi seu aluno Franz Süssmayr.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "beethoven",
+     "e": "🎹",
+     "name": "Ludwig van Beethoven",
+     "fact": "Beethoven ficou surdo, mas continuou compondo. A «Ode à Alegria» da sua Nona Sinfonia virou o hino da União Europeia.",
+     "qs": [
+      {
+       "q": "O que aconteceu com a audição de Beethoven?",
+       "a": "Ele ficou surdo",
+       "w": [
+        "Melhorou",
+        "Nada",
+        "Ele só ouvia sons agudos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que melodia de Beethoven é o hino da União Europeia?",
+       "a": "A «Ode à Alegria»",
+       "w": [
+        "A «Sonata ao Luar»",
+        "«Para Elisa»",
+        "«As Quatro Estações»"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "Que tipo de peça é «Para Elisa» de Beethoven?",
+      "a": "Uma bagatela em lá menor",
+      "w": [
+       "A Sonata n.º 14",
+       "A Fúria por um vintém perdido",
+       "Uma valsa em dó maior"
+      ],
+      "x": "«Para Elisa» é uma peça curta, uma bagatela em lá menor. O manuscrito apareceu depois da morte de Beethoven, e ainda se discute quem era Elisa.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tchaikovsky",
+     "e": "🩰",
+     "name": "Piotr Tchaikovsky",
+     "fact": "O compositor russo Tchaikovsky escreveu os balés O Quebra-Nozes e O Lago dos Cisnes. O Quebra-Nozes é uma tradição de Natal em muitos países.",
+     "qs": [
+      {
+       "q": "Que balé Tchaikovsky escreveu?",
+       "a": "O Quebra-Nozes",
+       "w": [
+        "Giselle",
+        "Spartacus",
+        "Cinderela"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quem escreveu O Lago dos Cisnes?",
+       "a": "Tchaikovsky",
+       "w": [
+        "Glinka",
+        "Rimsky-Korsakov",
+        "Prokofiev"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "Que abertura Tchaikovsky escreveu sobre a vitória da Rússia contra Napoleão?",
+      "a": "A Abertura 1812",
+      "w": [
+       "Romeu e Julieta",
+       "A Tempestade",
+       "Francesca da Rimini"
+      ],
+      "x": "Na Abertura 1812, «A Marselhesa» luta contra o hino russo, e o final tem sinos e tiros de canhão. O próprio Tchaikovsky a achava barulhenta.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "carlosgomes",
+     "e": "🎼",
+     "name": "Carlos Gomes",
+     "fact": "O campineiro Carlos Gomes foi um dos primeiros compositores das Américas a fazer sucesso na Europa. Sua ópera «Il Guarany» estreou em 1870 no Teatro alla Scala, em Milão.",
+     "qs": [
+      {
+       "q": "Em que teatro italiano estreou a ópera Il Guarany, de Carlos Gomes?",
+       "a": "No Teatro alla Scala de Milão",
+       "w": [
+        "No Coliseu de Roma",
+        "Na Ópera de Paris",
+        "No Teatro Colón"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Em que romance brasileiro se baseia a ópera Il Guarany?",
+       "a": "O Guarani, de José de Alencar",
+       "w": [
+        "Iracema, de Machado de Assis",
+        "Macunaíma",
+        "Dom Casmurro"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que programa de rádio brasileiro abre com a música de O Guarani?",
+      "a": "A Voz do Brasil",
+      "w": [
+       "O Jornal Nacional",
+       "O Fantástico",
+       "O Repórter Esso"
+      ],
+      "lv": 3,
+      "x": "Carlos Gomes nasceu em Campinas em 1836 e estudou em Milão com uma bolsa de Dom Pedro II. A abertura de O Guarani é uma das músicas mais conhecidas do país."
+     }
+    },
+    {
+     "id": "orchestra",
+     "e": "🎺",
+     "name": "Orquestra",
+     "fact": "Uma orquestra sinfônica tem cordas, madeiras, metais e percussão. Quem a conduz é o maestro, com uma batuta.",
+     "qs": [
+      {
+       "q": "Quem conduz uma orquestra?",
+       "a": "O maestro",
+       "w": [
+        "O compositor",
+        "O solista",
+        "O ponto"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que o maestro usa para conduzir a orquestra?",
+       "a": "Uma batuta",
+       "w": [
+        "Um apito",
+        "Uma bandeira",
+        "Um sino"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "Que instrumento dá à orquestra o lá para afinar?",
+      "a": "O oboé",
+      "w": [
+       "O violino",
+       "O trompete",
+       "Os tímpanos"
+      ],
+      "x": "A afinação do oboé quase não muda com o calor, e seu som se destaca na orquestra. Por isso todos afinam por ele.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "notes",
+     "e": "🎵",
+     "name": "Notas musicais",
+     "fact": "Há só sete notas: dó, ré, mi, fá, sol, lá e si. Elas são escritas em cinco linhas chamadas pauta.",
+     "qs": [
+      {
+       "q": "Quantas notas musicais básicas existem?",
+       "a": "Sete",
+       "w": [
+        "Cinco",
+        "Dez",
+        "Doze"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quantas linhas tem uma pauta musical?",
+       "a": "Cinco",
+       "w": [
+        "Três",
+        "Quatro",
+        "Sete"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "De onde vêm os nomes das notas dó, ré, mi?",
+      "a": "Das primeiras sílabas dos versos de um hino em latim",
+      "w": [
+       "Dos números arábicos",
+       "Dos nomes das musas gregas",
+       "Mozart os inventou"
+      ],
+      "x": "No século XI o monge Guido de Arezzo tirou as primeiras sílabas dos versos de um hino a São João Batista: Ut, Re, Mi, Fa, Sol, La. Depois Ut virou «dó», e o «si» veio das palavras Sancte Ioannes.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Instrumentos",
+   "items": [
+    {
+     "id": "violin",
+     "e": "🎻",
+     "name": "Violino",
+     "fact": "O violino tem quatro cordas e é tocado com um arco. Os violinos de Stradivari custam milhões.",
+     "qs": [
+      {
+       "q": "Quantas cordas tem um violino?",
+       "a": "Quatro",
+       "w": [
+        "Seis",
+        "Três",
+        "Sete"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Com que se toca o violino?",
+       "a": "Com um arco",
+       "w": [
+        "Com uma palheta",
+        "Com baquetas",
+        "Com um martelo"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "Que fabricante de violinos de Cremona é considerado o melhor de todos?",
+      "a": "Antonio Stradivari",
+      "w": [
+       "Niccolò Paganini",
+       "Giuseppe Verdi",
+       "Antonio Vivaldi"
+      ],
+      "x": "Stradivari fez mais de mil instrumentos, e cerca de 650 sobreviveram. Ainda se discute o segredo do seu som: a madeira, o verniz ou o tratamento.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "piano",
+     "e": "🎹",
+     "name": "Piano",
+     "fact": "O piano foi inventado na Itália por volta de 1700. Seu nome completo, pianoforte, significa «suave-forte». Costuma ter 88 teclas.",
+     "qs": [
+      {
+       "q": "Quantas teclas tem um piano?",
+       "a": "88",
+       "w": [
+        "52",
+        "64",
+        "100"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que significa a palavra «pianoforte»?",
+       "a": "Suave-forte",
+       "w": [
+        "Grande música",
+        "Preto e branco",
+        "Caixa de madeira"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "Por que o piano recebeu esse nome?",
+      "a": "Pode soar suave (piano) e forte (forte)",
+      "w": [
+       "Por causa do inventor italiano",
+       "Era para palácios e fortes",
+       "De «forma» e «piano», que significa suave"
+      ],
+      "x": "O volume do cravo quase não muda. Por volta de 1700 Cristofori construiu um instrumento com martelos, em que a força do som dependia de quão forte se apertava a tecla.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cavaquinho",
+     "e": "🪕",
+     "name": "Cavaquinho",
+     "fact": "O cavaquinho é um pequeno violão de quatro cordas que veio de Portugal. No Brasil virou a alma do choro e do samba.",
+     "qs": [
+      {
+       "q": "Quantas cordas tem um cavaquinho?",
+       "a": "Quatro",
+       "w": [
+        "Seis",
+        "Doze",
+        "Duas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De que país o cavaquinho veio para o Brasil?",
+       "a": "Portugal",
+       "w": [
+        "Espanha",
+        "Itália",
+        "Angola"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que instrumento havaiano nasceu de um parente do cavaquinho levado da ilha da Madeira?",
+      "a": "O ukulele",
+      "w": [
+       "O banjo",
+       "A cítara",
+       "O bandolim"
+      ],
+      "lv": 3,
+      "x": "Em 1879 imigrantes da Madeira levaram ao Havaí o machete, primo do cavaquinho, e os havaianos o transformaram no ukulele. Waldir Azevedo, autor de «Brasileirinho», foi um dos grandes mestres do cavaquinho."
+     }
+    },
+    {
+     "id": "harp",
+     "e": "🪉",
+     "name": "Harpa",
+     "fact": "A harpa é um dos instrumentos mais antigos. É tocada beliscando as cordas com os dedos.",
+     "qs": [
+      {
+       "q": "Como se toca a harpa?",
+       "a": "Beliscando as cordas com os dedos",
+       "w": [
+        "Soprando num tubo",
+        "Batendo com baquetas",
+        "Com um arco"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "A que grupo de instrumentos pertence a harpa?",
+       "a": "Às cordas",
+       "w": [
+        "Aos sopros",
+        "À percussão",
+        "Aos teclados elétricos"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "Quantos pedais tem uma harpa de concerto?",
+      "a": "Sete",
+      "w": [
+       "Dois",
+       "Doze",
+       "Nenhum"
+      ],
+      "x": "Cada um dos sete pedais controla uma nota da escala em todas as oitavas e pode subi-la ou baixá-la meio tom.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "organ",
+     "e": "⛪",
+     "name": "Órgão",
+     "fact": "O órgão é o maior instrumento musical. Seu som sai de tubos, e é tocado com as mãos e com os pés.",
+     "qs": [
+      {
+       "q": "De onde sai o som de um órgão?",
+       "a": "De tubos",
+       "w": [
+        "De cordas",
+        "De tambores",
+        "De alto-falantes"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Além das mãos, com o que o organista toca?",
+       "a": "Com os pés",
+       "w": [
+        "Com os cotovelos",
+        "Com a cabeça",
+        "Com mais nada"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "Que instrumento é chamado de «o rei dos instrumentos»?",
+      "a": "O órgão",
+      "w": [
+       "O piano de cauda",
+       "O violino",
+       "A harpa"
+      ],
+      "x": "Um grande órgão tem milhares de tubos, do tamanho de um lápis até a altura de três andares, e vários teclados, incluindo um para os pés. Pode substituir uma orquestra inteira.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "flute",
+     "e": "🪈",
+     "name": "Flauta",
+     "fact": "A flauta é um instrumento de sopro. Seu som é produzido quando o músico sopra sobre um orifício.",
+     "qs": [
+      {
+       "q": "Que tipo de instrumento é a flauta?",
+       "a": "De sopro",
+       "w": [
+        "De corda",
+        "De percussão",
+        "De teclado"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como uma flauta soa?",
+       "a": "O músico sopra sobre um orifício",
+       "w": [
+        "Batem no corpo dela",
+        "Belisca-se uma corda",
+        "Pisa-se num pedal"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "De que eram feitas as flautas mais antigas, de cerca de 40 000 anos?",
+      "a": "De osso",
+      "w": [
+       "De bambu",
+       "De barro cozido",
+       "De bronze"
+      ],
+      "x": "Foram encontradas flautas em cavernas do sul da Alemanha. Eram feitas de ossos de aves e de marfim de mamute; o marfim precisava ser partido e colado de novo.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Escultura e arquitetura",
+   "items": [
+    {
+     "id": "venus",
+     "e": "🏺",
+     "name": "Vênus de Milo",
+     "fact": "Esta estátua da Grécia antiga foi encontrada na ilha de Milo. Não tem braços e fica no Louvre.",
+     "qs": [
+      {
+       "q": "O que falta à Vênus de Milo?",
+       "a": "Os braços",
+       "w": [
+        "A cabeça",
+        "As pernas",
+        "O rosto"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Onde foi encontrada a Vênus de Milo?",
+       "a": "Na ilha de Milo",
+       "w": [
+        "Em Roma",
+        "No Egito",
+        "Em Atenas"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "Em que museu está a Vênus de Milo?",
+      "a": "No Louvre",
+      "w": [
+       "No Museu Britânico",
+       "No Hermitage",
+       "Nos Museus Vaticanos"
+      ],
+      "x": "Um camponês encontrou a estátua em 1820, e a França a comprou pouco depois. Os braços nunca foram achados.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "thinker",
+     "e": "🤔",
+     "name": "O Pensador",
+     "fact": "O escultor francês Auguste Rodin fez uma estátua de bronze de um homem mergulhado em pensamentos.",
+     "qs": [
+      {
+       "q": "Quem fez O Pensador?",
+       "a": "Rodin",
+       "w": [
+        "Michelangelo",
+        "Falconet",
+        "Canova"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que a postura de O Pensador mostra?",
+       "a": "Ele está pensando profundamente",
+       "w": [
+        "Está dormindo",
+        "Está chorando",
+        "Está dançando"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "De que obra maior de Rodin O Pensador fazia parte no início?",
+      "a": "A Porta do Inferno",
+      "w": [
+       "Os Burgueses de Calais",
+       "O Beijo",
+       "O Monumento a Balzac"
+      ],
+      "x": "Rodin estava fazendo portas de bronze baseadas no Inferno de Dante. O Pensador ficava sentado em cima e representava o próprio Dante; depois virou uma escultura à parte.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "cristo",
+     "e": "🙏",
+     "name": "Cristo Redentor",
+     "fact": "O Cristo Redentor, no alto do Corcovado, no Rio de Janeiro, foi inaugurado em 1931. A estátua tem 30 metros, fica sobre um pedestal de 8 metros e é coberta por um mosaico de pedra-sabão.",
+     "qs": [
+      {
+       "q": "Em que morro do Rio fica o Cristo Redentor?",
+       "a": "Corcovado",
+       "w": [
+        "Pão de Açúcar",
+        "Morro da Urca",
+        "Pedra da Gávea"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De que pedra é o mosaico que cobre o Cristo Redentor?",
+       "a": "Pedra-sabão",
+       "w": [
+        "Mármore",
+        "Granito",
+        "Ardósia"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que escultor francês projetou o Cristo Redentor?",
+      "a": "Paul Landowski",
+      "w": [
+       "Auguste Rodin",
+       "Aleijadinho",
+       "Victor Brecheret"
+      ],
+      "lv": 3,
+      "x": "O projeto foi do engenheiro brasileiro Heitor da Silva Costa, com a estátua de Landowski e o rosto feito pelo romeno Gheorghe Leonida. Em 2007 o Cristo foi eleito uma das sete novas maravilhas do mundo."
+     }
+    },
+    {
+     "id": "arcos",
+     "e": "🌉",
+     "name": "Arcos da Lapa",
+     "fact": "Os Arcos da Lapa, no Rio de Janeiro, são um antigo aqueduto concluído em 1750. Levavam a água do rio Carioca até o centro da cidade. Hoje o bondinho de Santa Teresa passa por cima deles.",
+     "qs": [
+      {
+       "q": "Para que foram construídos os Arcos da Lapa?",
+       "a": "Para levar água ao centro do Rio",
+       "w": [
+        "Para ser uma ponte de trem",
+        "Para defender a cidade",
+        "Para enfeitar o porto"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que passa hoje por cima dos Arcos da Lapa?",
+       "a": "O bondinho de Santa Teresa",
+       "w": [
+        "Um metrô",
+        "Um rio",
+        "Uma rodovia"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que rio abastecia de água os Arcos da Lapa?",
+      "a": "O rio Carioca",
+      "w": [
+       "O rio Paraíba do Sul",
+       "O rio Maracanã",
+       "O rio Tietê"
+      ],
+      "lv": 3,
+      "x": "O aqueduto tem 42 arcos e cerca de 17 metros de altura. A palavra «carioca», usada para quem nasce no Rio, vem desse rio. Em 1896 o aqueduto virou viaduto para os bondes."
+     }
+    },
+    {
+     "id": "basil",
+     "e": "🕌",
+     "name": "Catedral de São Basílio",
+     "fact": "A colorida catedral da Praça Vermelha de Moscou foi construída na época de Ivan, o Terrível, para comemorar a conquista de Kazan. Todas as suas cúpulas são diferentes.",
+     "qs": [
+      {
+       "q": "Onde fica a Catedral de São Basílio?",
+       "a": "Na Praça Vermelha",
+       "w": [
+        "Na Praça do Palácio",
+        "Em Suzdal",
+        "Em Novgorod"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Sob que czar a Catedral de São Basílio foi construída?",
+       "a": "Ivan, o Terrível",
+       "w": [
+        "Pedro, o Grande",
+        "Catarina, a Grande",
+        "Nicolau II"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "Qual é o nome oficial da Catedral de São Basílio?",
+      "a": "Catedral da Intercessão junto ao Fosso",
+      "w": [
+       "Catedral da Dormição",
+       "Catedral de Cristo Salvador",
+       "Catedral do Arcanjo"
+      ],
+      "x": "A catedral foi construída para celebrar a tomada de Kazan, que caiu no dia da festa da Intercessão. Junto à muralha do Kremlin havia um fosso. O nome popular vem de Basílio, um «louco por Cristo» enterrado junto à igreja.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tajmahal",
+     "e": "🤍",
+     "name": "Taj Mahal",
+     "fact": "O branquíssimo mausoléu da Índia foi construído pelo soberano Shah Jahan em memória da sua amada esposa.",
+     "qs": [
+      {
+       "q": "Em que país fica o Taj Mahal?",
+       "a": "Na Índia",
+       "w": [
+        "No Egito",
+        "Na Turquia",
+        "Na China"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De que é construído o Taj Mahal?",
+       "a": "De mármore branco",
+       "w": [
+        "De tijolo vermelho",
+        "De madeira",
+        "De vidro"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "Para quem o Taj Mahal foi construído?",
+      "a": "Para a esposa do imperador Shah Jahan",
+      "w": [
+       "Como palácio de um rajá",
+       "Como templo do deus Shiva",
+       "Como fortaleza contra os britânicos"
+      ],
+      "x": "Shah Jahan construiu o mausoléu para sua esposa Mumtaz Mahal, que morreu em 1631. Cerca de 20 000 pessoas trabalharam nele por mais de vinte anos.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Museus e teatro",
+   "items": [
+    {
+     "id": "hermitage",
+     "e": "🐈",
+     "name": "Hermitage",
+     "fact": "O Hermitage de São Petersburgo, na Rússia, é um dos maiores museus do mundo. Seu prédio principal é o Palácio de Inverno. O museu tem até seus próprios gatos.",
+     "qs": [
+      {
+       "q": "Em que cidade fica o museu Hermitage?",
+       "a": "São Petersburgo",
+       "w": [
+        "Moscou",
+        "Paris",
+        "Kazan"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que animais «trabalham» no museu Hermitage?",
+       "a": "Gatos",
+       "w": [
+        "Cachorros",
+        "Papagaios",
+        "Corujas"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "Quem fundou a coleção do Hermitage?",
+      "a": "Catarina, a Grande",
+      "w": [
+       "Pedro, o Grande",
+       "Nicolau I",
+       "A imperatriz Isabel"
+      ],
+      "x": "Em 1764 Catarina, a Grande, comprou 225 quadros de um comerciante de Berlim, Gotzkowsky. Esse ano é considerado o da fundação do Hermitage.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "louvre",
+     "e": "🔺",
+     "name": "Louvre",
+     "fact": "O Louvre, em Paris, é o museu mais visitado do mundo. Na frente dele há uma pirâmide de vidro.",
+     "qs": [
+      {
+       "q": "O que há na frente da entrada do Louvre?",
+       "a": "Uma pirâmide de vidro",
+       "w": [
+        "Um arco dourado",
+        "Uma fonte com uma baleia gigante",
+        "Uma roda-gigante"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Em que cidade fica o Louvre?",
+       "a": "Paris",
+       "w": [
+        "Londres",
+        "Roma",
+        "Madri"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "O que o Louvre era antes de virar museu?",
+      "a": "Uma fortaleza e um palácio",
+      "w": [
+       "Um mosteiro beneditino",
+       "A prisão da cidade",
+       "Os estábulos reais"
+      ],
+      "x": "Por volta de 1200 o rei Filipe Augusto construiu uma fortaleza para proteger Paris. Depois ela virou palácio e, em 1793, museu.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "masp",
+     "e": "🏛️",
+     "name": "MASP",
+     "fact": "O Museu de Arte de São Paulo, o MASP, fica na Avenida Paulista. Seu prédio, de 1968, projetado por Lina Bo Bardi, parece flutuar: fica suspenso sobre um enorme vão livre de 74 metros.",
+     "qs": [
+      {
+       "q": "Em que avenida fica o MASP?",
+       "a": "Avenida Paulista",
+       "w": [
+        "Avenida Atlântica",
+        "Avenida Brasil",
+        "Avenida Ipiranga"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que arquiteta projetou o prédio do MASP?",
+       "a": "Lina Bo Bardi",
+       "w": [
+        "Zaha Hadid",
+        "Tarsila do Amaral",
+        "Ruth Cardoso"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Como o MASP expõe muitos quadros, em vez de pendurá-los nas paredes?",
+      "a": "Em cavaletes de vidro",
+      "w": [
+       "No teto",
+       "No chão",
+       "Em telas de TV"
+      ],
+      "lv": 3,
+      "x": "Lina Bo Bardi criou os «cavaletes de cristal» para que os quadros parecessem soltos no ar. O MASP tem obras de Rafael, Van Gogh, Renoir e Portinari, e o vão livre embaixo vira praça para feiras e manifestações."
+     }
+    },
+    {
+     "id": "amazonas",
+     "e": "🎭",
+     "name": "Teatro Amazonas",
+     "fact": "O Teatro Amazonas, em Manaus, foi inaugurado em 1896, no auge do ciclo da borracha. Sua cúpula é coberta por milhares de telhas nas cores da bandeira do Brasil.",
+     "qs": [
+      {
+       "q": "Em que cidade fica o Teatro Amazonas?",
+       "a": "Manaus",
+       "w": [
+        "Belém",
+        "Rio de Janeiro",
+        "Salvador"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que riqueza pagou a construção do Teatro Amazonas?",
+       "a": "A borracha",
+       "w": [
+        "O ouro",
+        "O café",
+        "O açúcar"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "De onde vieram as telhas coloridas da cúpula do Teatro Amazonas?",
+      "a": "Da Europa, da região da Alsácia",
+      "w": [
+       "Da China",
+       "Feitas por indígenas em Manaus",
+       "De Portugal"
+      ],
+      "lv": 4,
+      "x": "Quase tudo veio da Europa: telhas da Alsácia, mármore da Itália, ferro da Escócia e lustres de Murano, na Itália. Uma lenda diz que o tenor Enrico Caruso cantou lá, mas ela não é verdadeira."
+     }
+    },
+    {
+     "id": "ballet",
+     "e": "🩰",
+     "name": "Balé",
+     "fact": "O balé não tem palavras: a história é contada dançando. As bailarinas dançam na ponta dos pés com sapatilhas especiais chamadas sapatilhas de ponta.",
+     "qs": [
+      {
+       "q": "Como se chamam as sapatilhas especiais de uma bailarina?",
+       "a": "Sapatilhas de ponta",
+       "w": [
+        "Tênis",
+        "Sapatos de sapateado",
+        "Botas de feltro"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como se conta uma história no balé?",
+       "a": "Dançando",
+       "w": [
+        "Cantando",
+        "Com palavras",
+        "Com mágica"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "Que balé de Tchaikovsky fracassou na primeira estreia?",
+      "a": "O Lago dos Cisnes",
+      "w": [
+       "O Quebra-Nozes",
+       "A Bela Adormecida",
+       "Giselle"
+      ],
+      "x": "A estreia de 1877 no Teatro Bolshoi deu errado por causa de uma montagem fraca. O sucesso veio em 1895, depois da morte do compositor, com a versão de Petipa e Ivanov.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cartoon",
+     "e": "🎞️",
+     "name": "Desenhos animados",
+     "fact": "Um desenho animado é feito de muitos desenhos que mudam rapidamente. No cinema são mostrados 24 quadros por segundo.",
+     "qs": [
+      {
+       "q": "Quantos quadros por segundo são mostrados no cinema?",
+       "a": "24",
+       "w": [
+        "5",
+        "100",
+        "1000"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De que são feitos os desenhos animados tradicionais?",
+       "a": "De muitos desenhos",
+       "w": [
+        "De uma imagem só",
+        "De fotos de estrelas",
+        "De canções"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "Qual foi o primeiro longa de animação de Walt Disney, lançado em 1937?",
+      "a": "Branca de Neve e os Sete Anões",
+      "w": [
+       "Pinóquio",
+       "Bambi",
+       "Cinderela"
+      ],
+      "x": "As pessoas o chamavam de «a loucura de Disney» e esperavam um fracasso. Foi um enorme sucesso, e Disney ganhou um Oscar honorário: uma estatueta normal e sete pequeninas.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Artistas do Brasil",
+   "items": [
+    {
+     "id": "tarsila",
+     "e": "🌵",
+     "name": "Tarsila do Amaral",
+     "fact": "Tarsila do Amaral pintou o «Abaporu» em 1928: uma figura de pés e mãos enormes, sentada ao lado de um cacto, sob o sol. O quadro inspirou o Movimento Antropofágico.",
+     "qs": [
+      {
+       "q": "Quem pintou o Abaporu?",
+       "a": "Tarsila do Amaral",
+       "w": [
+        "Anita Malfatti",
+        "Portinari",
+        "Di Cavalcanti"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que significa «Abaporu» em tupi?",
+       "a": "Homem que come gente",
+       "w": [
+        "Sol do sertão",
+        "Pé grande",
+        "Flor do cacto"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Para quem Tarsila pintou o Abaporu, como presente de aniversário?",
+      "a": "Para o marido, o escritor Oswald de Andrade",
+      "w": [
+       "Para Monteiro Lobato",
+       "Para Getúlio Vargas",
+       "Para a mãe"
+      ],
+      "lv": 4,
+      "x": "Oswald de Andrade se inspirou no quadro para escrever o Manifesto Antropófago: a cultura brasileira deveria «devorar» o que vem de fora e criar algo novo. Hoje o Abaporu está no museu MALBA, em Buenos Aires."
+     }
+    },
+    {
+     "id": "portinari",
+     "e": "🌾",
+     "name": "Candido Portinari",
+     "fact": "Candido Portinari, nascido em Brodowski, no interior de São Paulo, pintou a vida do povo brasileiro: lavradores de café, retirantes da seca e brincadeiras de criança.",
+     "qs": [
+      {
+       "q": "Que painéis gigantes de Portinari estão na sede da ONU, em Nova York?",
+       "a": "Guerra e Paz",
+       "w": [
+        "Dia e Noite",
+        "Terra e Mar",
+        "Céu e Inferno"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem Portinari mostra em Os Retirantes?",
+       "a": "Uma família fugindo da seca",
+       "w": [
+        "Soldados voltando da guerra",
+        "Imigrantes chegando ao porto",
+        "Reis e rainhas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "O que causou a morte de Portinari em 1962?",
+      "a": "O chumbo das tintas que ele usava",
+      "w": [
+       "Uma queda de andaime",
+       "Um naufrágio",
+       "Uma picada de cobra"
+      ],
+      "lv": 4,
+      "x": "Os painéis Guerra e Paz têm cerca de 14 metros de altura cada um e foram um presente do Brasil à ONU em 1957. Os médicos tinham proibido Portinari de usar certas tintas, mas ele continuou pintando."
+     }
+    },
+    {
+     "id": "anita",
+     "e": "🎨",
+     "name": "Anita Malfatti",
+     "fact": "Anita Malfatti fez em 1917 uma exposição com cores fortes e formas modernas que chocou São Paulo. A polêmica ajudou a criar a Semana de Arte Moderna de 1922.",
+     "qs": [
+      {
+       "q": "Em que ano aconteceu a Semana de Arte Moderna?",
+       "a": "1922",
+       "w": [
+        "1889",
+        "1950",
+        "1964"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Onde aconteceu a Semana de Arte Moderna?",
+       "a": "No Theatro Municipal de São Paulo",
+       "w": [
+        "No Maracanã",
+        "Na Praça dos Três Poderes",
+        "No Teatro Amazonas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que escritor criticou duramente a exposição de Anita Malfatti em 1917?",
+      "a": "Monteiro Lobato",
+      "w": [
+       "Machado de Assis",
+       "Oswald de Andrade",
+       "Mário de Andrade"
+      ],
+      "lv": 3,
+      "x": "O artigo de Lobato, chamado depois de «Paranoia ou mistificação?», abalou Anita, mas uniu os jovens modernistas em sua defesa. Na Semana de 22 estavam também Mário e Oswald de Andrade, Di Cavalcanti e Villa-Lobos."
+     }
+    },
+    {
+     "id": "aleijadinho",
+     "e": "🗿",
+     "name": "Aleijadinho",
+     "fact": "Aleijadinho, Antônio Francisco Lisboa, foi o maior escultor do Barroco mineiro. Esculpiu em pedra-sabão os Doze Profetas do Santuário de Bom Jesus de Matosinhos, em Congonhas.",
+     "qs": [
+      {
+       "q": "Em que estado ficam as principais obras de Aleijadinho?",
+       "a": "Minas Gerais",
+       "w": [
+        "Bahia",
+        "Pernambuco",
+        "São Paulo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quantos profetas Aleijadinho esculpiu em Congonhas?",
+       "a": "Doze",
+       "w": [
+        "Quatro",
+        "Sete",
+        "Vinte"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Como Aleijadinho continuou trabalhando quando uma doença deformou suas mãos?",
+      "a": "Amarrava as ferramentas aos braços",
+      "w": [
+       "Ditava para os alunos",
+       "Esculpia com os pés",
+       "Parou de esculpir"
+      ],
+      "lv": 3,
+      "x": "Seu apelido vem da doença que o deixou com dificuldade para andar e usar as mãos. Os profetas de Congonhas e as igrejas de Ouro Preto são Patrimônio Mundial da UNESCO."
+     }
+    },
+    {
+     "id": "burlemarx",
+     "e": "🌊",
+     "name": "Roberto Burle Marx",
+     "fact": "Roberto Burle Marx foi um grande paisagista. Desenhou jardins com plantas nativas do Brasil e as famosas ondas do calçadão de Copacabana.",
+     "qs": [
+      {
+       "q": "Que calçadão famoso tem o desenho de ondas de Burle Marx?",
+       "a": "O de Copacabana",
+       "w": [
+        "O da Avenida Paulista",
+        "O de Ipanema",
+        "O de Brasília"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que tipo de plantas Burle Marx gostava de usar nos jardins?",
+       "a": "Plantas nativas do Brasil",
+       "w": [
+        "Só rosas europeias",
+        "Só cactos mexicanos",
+        "Plantas de plástico"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "De onde veio o desenho de ondas em pedras portuguesas que Burle Marx aproveitou em Copacabana?",
+      "a": "De uma praça de Lisboa",
+      "w": [
+       "De um tapete persa",
+       "De um quadro de Hokusai",
+       "De um mosaico romano"
+      ],
+      "lv": 4,
+      "x": "O desenho de ondas pretas e brancas lembra o «mar largo» da praça do Rossio, em Lisboa. Em 1970 Burle Marx o virou paralelo ao mar. Seu sítio no Rio é Patrimônio Mundial da UNESCO desde 2021."
+     }
+    },
+    {
+     "id": "niemeyer",
+     "e": "🏗️",
+     "name": "Oscar Niemeyer",
+     "fact": "Oscar Niemeyer desenhou os principais prédios de Brasília, inaugurada em 1960, como o Congresso Nacional e a Catedral. Gostava de curvas e dizia que a reta era dura e inflexível.",
+     "qs": [
+      {
+       "q": "Que cidade tem os principais prédios de Niemeyer?",
+       "a": "Brasília",
+       "w": [
+        "Salvador",
+        "Manaus",
+        "Curitiba"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Em que ano Brasília foi inaugurada?",
+       "a": "1960",
+       "w": [
+        "1822",
+        "1889",
+        "1930"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que prêmio, o mais importante da arquitetura, Niemeyer ganhou em 1988?",
+      "a": "O Pritzker",
+      "w": [
+       "O Nobel",
+       "O Oscar",
+       "O Leão de Ouro"
+      ],
+      "lv": 3,
+      "x": "Niemeyer trabalhou até perto dos 105 anos e morreu em 2012. Ele também fez o conjunto da Pampulha, em Belo Horizonte, e participou do projeto da sede da ONU em Nova York."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Obras-primas do mundo",
+   "items": [
+    {
+     "id": "vermeer",
+     "e": "💎",
+     "name": "Moça com Brinco de Pérola",
+     "fact": "A Moça com Brinco de Pérola foi pintada pelo holandês Johannes Vermeer por volta de 1665. É chamada de «a Mona Lisa do Norte». Está no museu Mauritshuis, em Haia.",
+     "qs": [
+      {
+       "q": "Quem pintou Moça com Brinco de Pérola?",
+       "a": "Johannes Vermeer",
+       "w": [
+        "Rembrandt",
+        "Frans Hals",
+        "Pieter Bruegel"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Qual é o apelido da Moça com Brinco de Pérola de Vermeer?",
+       "a": "A Mona Lisa do Norte",
+       "w": [
+        "A Vênus holandesa",
+        "A filha do moleiro",
+        "A Virgem silenciosa"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Em que cidade está a Moça com Brinco de Pérola de Vermeer?",
+      "a": "Haia",
+      "w": [
+       "Amsterdã",
+       "Delft",
+       "Londres"
+      ],
+      "x": "O quadro está no museu Mauritshuis, em Haia. Vermeer vivia na vizinha Delft e pintou só cerca de 35 quadros na vida toda.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hokusai",
+     "e": "🌊",
+     "name": "A Grande Onda de Kanagawa",
+     "fact": "A Grande Onda de Kanagawa foi gravada em madeira pelo artista japonês Katsushika Hokusai por volta de 1831. Atrás da onda se vê ao longe o monte Fuji.",
+     "qs": [
+      {
+       "q": "Que montanha aparece atrás da onda em A Grande Onda de Kanagawa?",
+       "a": "O monte Fuji",
+       "w": [
+        "O Everest",
+        "O Kilimanjaro",
+        "O Vesúvio"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que técnica Hokusai usou em A Grande Onda de Kanagawa?",
+       "a": "Xilogravura colorida",
+       "w": [
+        "Óleo sobre tela",
+        "Afresco",
+        "Mosaico"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "A que série de gravuras pertence A Grande Onda de Hokusai?",
+      "a": "Trinta e seis vistas do monte Fuji",
+      "w": [
+       "As 53 estações do Tōkaidō",
+       "Cem vistas famosas de Edo",
+       "Cem aspectos da Lua"
+      ],
+      "x": "Hokusai tinha mais de 70 anos quando publicou Trinta e seis vistas do monte Fuji. Fez tanto sucesso que foram acrescentadas mais 10 gravuras. As 53 estações do Tōkaidō é uma série de outro mestre, Hiroshige.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "munch",
+     "e": "😱",
+     "name": "O Grito",
+     "fact": "O Grito, do norueguês Edvard Munch, mostra uma figura com as mãos na cabeça numa ponte sob um céu vermelho. Munch fez várias versões; uma foi vendida em 2012 por quase 120 milhões de dólares.",
+     "qs": [
+      {
+       "q": "Quem pintou O Grito?",
+       "a": "Edvard Munch",
+       "w": [
+        "Vincent van Gogh",
+        "Pablo Picasso",
+        "Salvador Dalí"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De que país era Edvard Munch, autor de O Grito?",
+       "a": "Da Noruega",
+       "w": [
+        "Da Suécia",
+        "Da Dinamarca",
+        "Dos Países Baixos"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Quantas versões principais de O Grito Edvard Munch fez?",
+      "a": "Quatro",
+      "w": [
+       "Uma",
+       "Duas",
+       "Dez"
+      ],
+      "x": "Munch fez O Grito em pintura e em pastel, e também como litografia. As duas versões pintadas estão em Oslo; foram roubadas em 1994 e em 2004, mas ambas foram recuperadas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "raphael",
+     "e": "👼",
+     "name": "A Madona Sistina",
+     "fact": "Rafael pintou a Madona Sistina por volta de 1513. Embaixo há dois anjinhos pensativos que ficaram famosos sozinhos. O quadro está em Dresden.",
+     "qs": [
+      {
+       "q": "Quem pintou a Madona Sistina?",
+       "a": "Rafael",
+       "w": [
+        "Leonardo da Vinci",
+        "Michelangelo",
+        "Ticiano"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que cidade está a Madona Sistina de Rafael?",
+       "a": "Dresden",
+       "w": [
+        "Roma",
+        "Vaticano",
+        "Paris"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Para onde a Madona Sistina de Rafael foi levada depois da Segunda Guerra Mundial?",
+      "a": "Para Moscou; voltou a Dresden em 1955",
+      "w": [
+       "Para Londres",
+       "Para Nova York",
+       "Queimou num bombardeio"
+      ],
+      "x": "Soldados soviéticos encontraram os quadros da Galeria de Dresden em minas e os levaram para Moscou. Em 1955 a Madona Sistina foi exposta no Museu Púchkin e devolvida à Alemanha.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "klimt",
+     "e": "✨",
+     "name": "O Beijo",
+     "fact": "O Beijo, do pintor austríaco Gustav Klimt, foi pintado em 1908 com folha de ouro de verdade. É o quadro principal da sua «fase dourada» e está em Viena.",
+     "qs": [
+      {
+       "q": "Quem pintou O Beijo com ouro de verdade?",
+       "a": "Gustav Klimt",
+       "w": [
+        "Egon Schiele",
+        "Alfons Mucha",
+        "Pierre-Auguste Renoir"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que Gustav Klimt usou em O Beijo além de tinta?",
+       "a": "Folha de ouro",
+       "w": [
+        "Cacos de vidro",
+        "Conchas",
+        "Fio de prata"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Em que museu está O Beijo de Klimt?",
+      "a": "No Belvedere, em Viena",
+      "w": [
+       "No Louvre",
+       "No Prado",
+       "Na Galeria Uffizi"
+      ],
+      "x": "A Galeria Austríaca comprou o quadro em 1908, antes mesmo de ele estar terminado. Desde então O Beijo nunca saiu de Viena e fica no palácio Belvedere.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "botticelli",
+     "e": "🐚",
+     "name": "O Nascimento de Vênus",
+     "fact": "Sandro Botticelli pintou O Nascimento de Vênus por volta de 1485: a deusa chega à praia sobre uma enorme concha. O quadro está em Florença.",
+     "qs": [
+      {
+       "q": "Sobre o que a deusa chega à praia em O Nascimento de Vênus de Botticelli?",
+       "a": "Sobre uma concha",
+       "w": [
+        "Sobre um golfinho",
+        "Sobre uma nuvem",
+        "Num barco"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quem pintou O Nascimento de Vênus?",
+       "a": "Sandro Botticelli",
+       "w": [
+        "Ticiano",
+        "Rafael",
+        "Giotto"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Que galeria guarda O Nascimento de Vênus de Botticelli?",
+      "a": "A Uffizi, em Florença",
+      "w": [
+       "O Louvre, em Paris",
+       "O Vaticano",
+       "O Prado, em Madri"
+      ],
+      "x": "A Galeria Uffizi, em Florença, guarda os melhores quadros de Botticelli, O Nascimento de Vênus e A Primavera. Foram pintados para a família Médici.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Maravilhas da arquitetura",
+   "items": [
+    {
+     "id": "colosseum",
+     "e": "🏟️",
+     "name": "Coliseu",
+     "fact": "O Coliseu de Roma foi inaugurado no ano 80. Cabiam cerca de 50 000 espectadores, que assistiam a lutas de gladiadores. Sobre a arena se estendia um toldo contra o sol.",
+     "qs": [
+      {
+       "q": "Quem lutava na arena do Coliseu?",
+       "a": "Gladiadores",
+       "w": [
+        "Cavaleiros",
+        "Mosqueteiros",
+        "Samurais"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quantos espectadores cabiam no Coliseu?",
+       "a": "Cerca de 50 000",
+       "w": [
+        "Cerca de 5000",
+        "Cerca de 200 000",
+        "Cerca de 1000"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "Como se chamava o enorme toldo estendido sobre o Coliseu?",
+      "a": "Velarium",
+      "w": [
+       "Pórtico",
+       "Aqueduto",
+       "Átrio"
+      ],
+      "x": "O velarium pendia de 240 mastros no alto do muro. Era manejado por marinheiros da frota de Miseno, que sabiam lidar com velas e cordas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "parthenon",
+     "e": "🏛️",
+     "name": "Partenon",
+     "fact": "O Partenon é o templo da deusa Atena na Acrópole de Atenas. Foi construído em mármore branco no século V a.C. Suas colunas se inclinam e se curvam um pouco para parecerem retas.",
+     "qs": [
+      {
+       "q": "A que deusa o Partenon é dedicado?",
+       "a": "A Atena",
+       "w": [
+        "A Afrodite",
+        "A Hera",
+        "A Ártemis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que colina fica o Partenon?",
+       "a": "Na Acrópole",
+       "w": [
+        "No Palatino",
+        "No Olimpo",
+        "No Capitólio"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "Por que as colunas do Partenon são um pouco mais grossas no meio e se inclinam para dentro?",
+      "a": "Para parecerem perfeitamente retas de longe",
+      "w": [
+       "Eram mais fáceis de pôr",
+       "Para resistir a terremotos",
+       "Foi um erro dos construtores"
+      ],
+      "x": "Os gregos sabiam que, de longe, colunas retas parecem curvadas para dentro. O engrossamento do meio, chamado êntase, corrige essa ilusão de ótica. No Partenon quase não há linhas realmente retas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sagrada",
+     "e": "🏗️",
+     "name": "Sagrada Família",
+     "fact": "A Sagrada Família, em Barcelona, está em obras desde 1882, pelo projeto do arquiteto Antoni Gaudí. Está sendo construída há mais de 140 anos.",
+     "qs": [
+      {
+       "q": "Em que cidade está sendo construída a Sagrada Família?",
+       "a": "Barcelona",
+       "w": [
+        "Madri",
+        "Lisboa",
+        "Roma"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que arquiteto projetou a Sagrada Família?",
+       "a": "Antoni Gaudí",
+       "w": [
+        "Le Corbusier",
+        "Frank Lloyd Wright",
+        "Zaha Hadid"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "Por que Gaudí não tinha pressa de terminar a Sagrada Família?",
+      "a": "Dizia: «Meu cliente não tem pressa»",
+      "w": [
+       "Esperava árvores crescerem para as vigas",
+       "Faltava mármore na Espanha",
+       "O governo proibiu"
+      ],
+      "x": "Quando lhe perguntavam sobre prazos, Gaudí dizia que seu cliente, Deus, não tinha pressa. Nos últimos anos morava na própria obra; morreu em 1926 depois de ser atropelado por um bonde.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pisa",
+     "e": "🗼",
+     "name": "Torre inclinada de Pisa",
+     "fact": "A torre inclinada de Pisa é o campanário da catedral de Pisa. Começou a inclinar durante a construção, no século XII, por causa do terreno mole.",
+     "qs": [
+      {
+       "q": "Em que país fica a torre inclinada?",
+       "a": "Itália",
+       "w": [
+        "Espanha",
+        "França",
+        "Grécia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Por que a torre de Pisa é inclinada?",
+       "a": "O terreno mole afundou sob ela durante a obra",
+       "w": [
+        "Um terremoto a danificou",
+        "O arquiteto planejou",
+        "Uma tempestade a empurrou"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Segundo a lenda, que experimento Galileu fez na torre de Pisa?",
+      "a": "Soltou bolas de pesos diferentes",
+      "w": [
+       "Jogou pedras na água",
+       "Mediu um pêndulo no alto",
+       "Soltou uma pipa"
+      ],
+      "x": "Segundo um aluno de Galileu, ele soltou da torre bolas de massas diferentes, e elas chegaram juntas ao chão. Os historiadores duvidam que o experimento tenha acontecido, mas a lenda ficou famosa.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "selaron",
+     "e": "🧱",
+     "name": "Escadaria Selarón",
+     "fact": "A Escadaria Selarón, no Rio de Janeiro, liga os bairros da Lapa e de Santa Teresa. O artista chileno Jorge Selarón a cobriu com mais de 2000 azulejos de dezenas de países.",
+     "qs": [
+      {
+       "q": "Que bairros do Rio a Escadaria Selarón liga?",
+       "a": "Lapa e Santa Teresa",
+       "w": [
+        "Copacabana e Ipanema",
+        "Leblon e Gávea",
+        "Botafogo e Urca"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De onde era o artista Jorge Selarón?",
+       "a": "Do Chile",
+       "w": [
+        "Do Brasil",
+        "Da Argentina",
+        "De Portugal"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Quantos degraus tem a Escadaria Selarón?",
+      "a": "215",
+      "w": [
+       "12",
+       "50",
+       "1000"
+      ],
+      "lv": 3,
+      "x": "Selarón começou o trabalho em 1990 em frente à sua casa e o considerava uma obra sem fim. Turistas de todo o mundo passaram a lhe mandar azulejos dos seus países."
+     }
+    },
+    {
+     "id": "bigben",
+     "e": "🕰️",
+     "name": "Big Ben",
+     "fact": "O Big Ben não é uma torre, mas o maior sino da torre do relógio do Palácio de Westminster, em Londres. Desde 2012 a torre se chama Torre Elizabeth.",
+     "qs": [
+      {
+       "q": "O que é realmente o Big Ben?",
+       "a": "O grande sino da torre do relógio",
+       "w": [
+        "A própria torre",
+        "O mostrador do relógio",
+        "O prédio do Parlamento"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Em que cidade fica o Big Ben?",
+       "a": "Londres",
+       "w": [
+        "Edimburgo",
+        "Dublin",
+        "Manchester"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Como se chama oficialmente, desde 2012, a torre do relógio do Big Ben?",
+      "a": "Torre Elizabeth",
+      "w": [
+       "Torre Vitória",
+       "Torre de Santo Estêvão",
+       "Torre Real"
+      ],
+      "x": "A torre foi rebatizada pelo jubileu de diamante da rainha Elizabeth II. A Torre Vitória é outra torre, maior, do mesmo Palácio de Westminster.",
+      "lv": 4
+     }
+    }
+   ]
+  }
+ ]
+}

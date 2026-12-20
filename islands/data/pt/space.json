@@ -1,0 +1,2220 @@
+{
+ "lessons": [
+  {
+   "title": "O Sol e seus vizinhos",
+   "items": [
+    {
+     "id": "sun",
+     "e": "☀️",
+     "name": "Sol",
+     "fact": "O Sol é a estrela em volta da qual a Terra gira. Sua luz leva uns 8 minutos para chegar até nós.",
+     "qs": [
+      {
+       "q": "O que é o Sol?",
+       "a": "Uma estrela",
+       "w": [
+        "Um planeta",
+        "Um cometa",
+        "Uma lua da Terra"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quanto tempo, mais ou menos, a luz do Sol leva para chegar à Terra?",
+       "a": "Uns 8 minutos",
+       "w": [
+        "Cerca de 1 segundo",
+        "Umas 8 horas",
+        "Uns 8 dias"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "Que parte da massa do Sistema Solar está no Sol?",
+      "a": "Cerca de 99,8%",
+      "w": [
+       "Cerca de 75%",
+       "Cerca de 90%",
+       "Cerca de 50%"
+      ],
+      "x": "Quase toda a massa do sistema está no Sol: todos os planetas juntos pesam menos de 0,2% dela, e mais da metade disso é Júpiter.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "mercury",
+     "e": "🪨",
+     "name": "Mercúrio",
+     "fact": "Mercúrio é o planeta mais perto do Sol e o menor do Sistema Solar. Lá um ano dura só 88 dias terrestres.",
+     "qs": [
+      {
+       "q": "Qual planeta fica mais perto do Sol?",
+       "a": "Mercúrio",
+       "w": [
+        "Vênus",
+        "Marte",
+        "A Terra"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Qual é o menor planeta do Sistema Solar?",
+       "a": "Mercúrio",
+       "w": [
+        "Marte",
+        "Vênus",
+        "Netuno"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "Por que Mercúrio quase não tem atmosfera, mesmo estando perto do Sol?",
+      "a": "Sua gravidade é fraca e o vento solar a leva embora",
+      "w": [
+       "O gelo dos polos a absorveu",
+       "Os cometas a queimaram",
+       "Ele gira rápido demais"
+      ],
+      "x": "Mercúrio é pequeno, então sua gravidade é fraca, e perto do Sol o vento solar é muito forte. O gás aquecido a centenas de graus escapa facilmente para o espaço.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "venus",
+     "e": "🌕",
+     "name": "Vênus",
+     "fact": "Vênus é o planeta mais quente: uns 460 °C na superfície por causa da atmosfera densa. No céu noturno só a Lua brilha mais que ele.",
+     "qs": [
+      {
+       "q": "Qual é o planeta mais quente do Sistema Solar?",
+       "a": "Vênus",
+       "w": [
+        "Mercúrio",
+        "Marte",
+        "Júpiter"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Por que faz tanto calor em Vênus?",
+       "a": "A atmosfera densa prende o calor",
+       "w": [
+        "Por dentro arde um fogo",
+        "É o planeta mais perto do Sol",
+        "É feito de lava"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "O que a rotação de Vênus tem de estranho?",
+      "a": "Gira ao contrário, e seu dia dura mais que seu ano",
+      "w": [
+       "Não gira nada",
+       "Gira mais rápido que qualquer planeta",
+       "Seu eixo fica no plano da órbita"
+      ],
+      "x": "Vênus gira ao contrário e muito devagar: uma volta leva 243 dias terrestres, e seu ano dura só 225 dias. Lá o Sol nasce no oeste.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "earth",
+     "e": "🌍",
+     "name": "Terra",
+     "fact": "A Terra é o terceiro planeta a partir do Sol e o único lugar onde se conhece vida. Cerca de 70% da sua superfície é coberta de água.",
+     "qs": [
+      {
+       "q": "Que número de planeta a partir do Sol é a Terra?",
+       "a": "O terceiro",
+       "w": [
+        "O primeiro",
+        "O segundo",
+        "O quarto"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que parte da superfície da Terra é coberta de água?",
+       "a": "Cerca de 70%",
+       "w": [
+        "Cerca de 10%",
+        "Cerca de 30%",
+        "Cerca de 95%"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "Que gás forma a maior parte da atmosfera terrestre?",
+      "a": "Nitrogênio",
+      "w": [
+       "Oxigênio",
+       "Dióxido de carbono",
+       "Argônio"
+      ],
+      "x": "O ar tem 78% de nitrogênio e 21% de oxigênio. O dióxido de carbono é menos de 0,05%, embora influencie muito o clima.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "mars",
+     "e": "🔴",
+     "name": "Marte",
+     "fact": "Marte é chamado de planeta vermelho: seu solo tem muito óxido de ferro, ou seja, ferrugem. Marte tem duas luas, Fobos e Deimos.",
+     "qs": [
+      {
+       "q": "Por que Marte é vermelho?",
+       "a": "O solo tem muito óxido de ferro",
+       "w": [
+        "Faz muito calor lá",
+        "Uma estrela vermelha o ilumina",
+        "É coberto de plantas vermelhas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quantas luas Marte tem?",
+       "a": "Duas",
+       "w": [
+        "Nenhuma",
+        "Uma",
+        "Doze"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "Como se chama o vulcão mais alto de Marte e do Sistema Solar?",
+      "a": "Monte Olimpo",
+      "w": [
+       "Mauna Kea",
+       "Tharsis",
+       "Elysium"
+      ],
+      "x": "O Monte Olimpo tem uns 22 km de altura, quase 2,5 vezes o Everest. Em Marte os vulcões são enormes porque não há placas que se movem e a lava saiu no mesmo lugar por eras.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "moon",
+     "e": "🌙",
+     "name": "Lua",
+     "fact": "A Lua é o único satélite natural da Terra. Ela sempre nos mostra a mesma face.",
+     "qs": [
+      {
+       "q": "Quantos satélites naturais a Terra tem?",
+       "a": "Um",
+       "w": [
+        "Dois",
+        "Nenhum",
+        "Quatro"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que face da Lua vemos da Terra?",
+       "a": "Sempre a mesma",
+       "w": [
+        "Uma diferente a cada noite",
+        "Uma diferente a cada mês",
+        "A face oculta durante o dia"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "Por que vemos sempre a mesma face da Lua?",
+      "a": "Sua rotação coincide com sua volta em torno da Terra",
+      "w": [
+       "A Lua não gira",
+       "A face oculta está sempre na sombra",
+       "A Terra a encobre"
+      ],
+      "x": "Durante bilhões de anos a gravidade da Terra “freou” a Lua: agora uma volta em torno do próprio eixo dura o mesmo que uma volta em torno da Terra. Isso se chama acoplamento de maré.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Os gigantes",
+   "items": [
+    {
+     "id": "jupiter",
+     "e": "🟠",
+     "name": "Júpiter",
+     "fact": "Júpiter é o maior planeta do Sistema Solar, um gigante gasoso. Sua Grande Mancha Vermelha é uma tempestade enorme, maior que a Terra.",
+     "qs": [
+      {
+       "q": "Qual é o maior planeta do Sistema Solar?",
+       "a": "Júpiter",
+       "w": [
+        "Saturno",
+        "A Terra",
+        "Netuno"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que é a Grande Mancha Vermelha de Júpiter?",
+       "a": "Uma tempestade gigante",
+       "w": [
+        "Um vulcão",
+        "Um oceano",
+        "A sombra de uma lua"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "O que é exatamente a Grande Mancha Vermelha de Júpiter?",
+      "a": "Uma tempestade gigante de alta pressão, maior que a Terra",
+      "w": [
+       "Um vulcão ativo",
+       "A cicatriz do choque de um cometa",
+       "Um oceano de metal líquido"
+      ],
+      "x": "É um redemoinho gigante na atmosfera de Júpiter observado há mais de 150 anos, talvez desde o século XVII. Hoje ele é um pouco mais largo que a Terra e encolhe aos poucos.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "saturn",
+     "e": "🪐",
+     "name": "Saturno",
+     "fact": "Saturno é famoso pelos brilhantes anéis de gelo e rocha. Ele é tão leve para o seu tamanho que sua densidade média é menor que a da água.",
+     "qs": [
+      {
+       "q": "De que são feitos os anéis de Saturno?",
+       "a": "De gelo e rocha",
+       "w": [
+        "De ouro",
+        "De nuvens",
+        "De fogo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Qual planeta é famoso pelos anéis mais brilhantes?",
+       "a": "Saturno",
+       "w": [
+        "Marte",
+        "Vênus",
+        "Mercúrio"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "Qual lua de Saturno tem atmosfera densa e lagos de metano?",
+      "a": "Titã",
+      "w": [
+       "Encélado",
+       "Io",
+       "Europa"
+      ],
+      "x": "Titã é tão frio que o metano e o etano são líquidos: caem como chuva e se acumulam em lagos. A atmosfera de Titã é mais densa que a da Terra.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "uranus",
+     "e": "🔵",
+     "name": "Urano",
+     "fact": "Urano gira “deitado de lado”: seu eixo é inclinado quase 98 graus. É um gigante gelado de cor azul.",
+     "qs": [
+      {
+       "q": "Qual planeta gira como se estivesse deitado de lado?",
+       "a": "Urano",
+       "w": [
+        "A Terra",
+        "Júpiter",
+        "Marte"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Urano é um…",
+       "a": "Gigante gelado",
+       "w": [
+        "Planeta rochoso",
+        "Planeta anão",
+        "Estrela"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "O que a inclinação de Urano tem de famoso?",
+      "a": "Ele quase “está deitado”, uns 98°",
+      "w": [
+       "Seu eixo é quase vertical, 0°",
+       "Seu eixo muda todo ano",
+       "É inclinado como a Terra, 23°"
+      ],
+      "x": "Urano é inclinado quase 98°, então rola pela órbita como um barril. Cada polo tem 42 anos de luz do sol e depois 42 anos de escuridão.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "neptune",
+     "e": "💙",
+     "name": "Netuno",
+     "fact": "Netuno é o planeta mais distante do Sol. Primeiro ele foi calculado com matemática e só depois visto num telescópio (1846).",
+     "qs": [
+      {
+       "q": "Qual planeta fica mais longe do Sol?",
+       "a": "Netuno",
+       "w": [
+        "Urano",
+        "Saturno",
+        "Júpiter"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como Netuno foi descoberto?",
+       "a": "Primeiro foi calculado e depois encontrado com um telescópio",
+       "w": [
+        "Foi visto a olho nu",
+        "Um robô o fotografou",
+        "Astronautas o descobriram"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "Como Netuno foi encontrado pela primeira vez?",
+      "a": "Sua posição foi calculada antes com matemática",
+      "w": [
+       "A Voyager o detectou",
+       "Galileu o viu em 1610",
+       "Por um sinal de rádio"
+      ],
+      "x": "Urano não se movia como devia. Le Verrier calculou onde deveria estar um planeta oculto que o puxava, e em 1846 Galle encontrou Netuno quase exatamente ali.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "pluto",
+     "e": "⚪",
+     "name": "Plutão",
+     "fact": "Por muito tempo Plutão foi o nono planeta, mas desde 2006 ele é oficialmente um planeta anão.",
+     "qs": [
+      {
+       "q": "O que Plutão é desde 2006?",
+       "a": "Um planeta anão",
+       "w": [
+        "O nono planeta",
+        "Uma estrela",
+        "Um cometa"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quantos planetas há hoje no Sistema Solar?",
+       "a": "Oito",
+       "w": [
+        "Sete",
+        "Nove",
+        "Dez"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "Em que ano Plutão passou a ser um planeta anão?",
+      "a": "2006",
+      "w": [
+       "1996",
+       "2012",
+       "1930"
+      ],
+      "x": "Em 2006 a União Astronômica Internacional decidiu que um planeta precisa ter limpado sua órbita. Plutão divide a órbita com muitos objetos do cinturão de Kuiper.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "belt",
+     "e": "☄️",
+     "name": "Cinturão de asteroides",
+     "fact": "Entre Marte e Júpiter voam incontáveis rochas: é o cinturão de asteroides. Seu maior corpo é o planeta anão Ceres.",
+     "qs": [
+      {
+       "q": "Onde fica o cinturão principal de asteroides?",
+       "a": "Entre Marte e Júpiter",
+       "w": [
+        "Entre a Terra e a Lua",
+        "Além de Netuno",
+        "Dentro do Sol"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Qual é o maior corpo do cinturão de asteroides?",
+       "a": "Ceres",
+       "w": [
+        "A Lua",
+        "Fobos",
+        "Plutão"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "Qual nave da NASA orbitou tanto Vesta quanto Ceres?",
+      "a": "Dawn",
+      "w": [
+       "Juno",
+       "New Horizons",
+       "Rosetta"
+      ],
+      "x": "A Dawn chegou a Vesta em 2011 e a Ceres em 2015. Foi a primeira nave a orbitar dois mundos diferentes além da Terra, graças ao seu suave motor iônico.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Estrelas e galáxias",
+   "items": [
+    {
+     "id": "milkyway",
+     "e": "🌌",
+     "name": "Via Láctea",
+     "fact": "A Via Láctea é a nossa galáxia, uma enorme espiral. Ela tem centenas de bilhões de estrelas, e o Sol é uma delas.",
+     "qs": [
+      {
+       "q": "Como se chama a nossa galáxia?",
+       "a": "Via Láctea",
+       "w": [
+        "Andrômeda",
+        "Ursa Maior",
+        "Sistema Solar"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quantas estrelas há, mais ou menos, na nossa galáxia?",
+       "a": "Centenas de bilhões",
+       "w": [
+        "Umas mil",
+        "Cerca de um milhão",
+        "Exatamente oito"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "O que há no centro da nossa galáxia?",
+      "a": "O buraco negro supermassivo Sagitário A*",
+      "w": [
+       "A estrela mais brilhante, Rigel",
+       "Um espaço vazio sem estrelas",
+       "A nebulosa de Órion"
+      ],
+      "x": "Sagitário A* pesa uns 4 milhões de sóis. Em 2022 o Event Horizon Telescope mostrou a “sombra” desse buraco negro.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "polaris",
+     "e": "⭐",
+     "name": "Estrela Polar",
+     "fact": "A Estrela Polar quase não se move no céu porque fica sobre o polo norte. Os viajantes do hemisfério norte a usavam para achar o norte. Ela fica na Ursa Menor.",
+     "qs": [
+      {
+       "q": "Que direção a Estrela Polar ajuda a encontrar?",
+       "a": "O norte",
+       "w": [
+        "O sul",
+        "O oeste",
+        "O leste"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Em que constelação fica a Estrela Polar?",
+       "a": "Ursa Menor",
+       "w": [
+        "Órion",
+        "Cão Maior",
+        "Cisne"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "Por que a Estrela Polar quase não se move no céu?",
+      "a": "Fica quase exatamente acima do polo norte da Terra",
+      "w": [
+       "É a estrela mais perto da Terra",
+       "Gira junto com a Terra",
+       "É a estrela mais pesada"
+      ],
+      "x": "O eixo da Terra aponta quase diretamente para a Polar, então todo o céu gira em volta dela. Daqui a milhares de anos o eixo vai se deslocar e outra estrela será a “estrela polar”.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "sirius",
+     "e": "✨",
+     "name": "Sirius",
+     "fact": "Sirius é a estrela mais brilhante do céu noturno. Ela fica na constelação do Cão Maior.",
+     "qs": [
+      {
+       "q": "Qual é a estrela mais brilhante do céu noturno?",
+       "a": "Sirius",
+       "w": [
+        "A Estrela Polar",
+        "Vega",
+        "Betelgeuse"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que constelação fica Sirius?",
+       "a": "Cão Maior",
+       "w": [
+        "Ursa Menor",
+        "Cassiopeia",
+        "Escorpião"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "Por que Sirius é a estrela mais brilhante do céu noturno?",
+      "a": "É potente e fica a só 8,6 anos-luz",
+      "w": [
+       "É a maior estrela do universo",
+       "Reflete a luz do Sol",
+       "Na verdade é um planeta"
+      ],
+      "x": "Sirius brilha umas 25 vezes mais que o Sol e ainda é uma das estrelas mais próximas. Há estrelas milhares de vezes mais potentes, mas elas estão muito mais longe.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "andromeda",
+     "e": "🌀",
+     "name": "Galáxia de Andrômeda",
+     "fact": "Andrômeda é a grande galáxia mais próxima da nossa. Dá para vê-la até sem telescópio, embora esteja a uns 2,5 milhões de anos-luz.",
+     "qs": [
+      {
+       "q": "Qual grande galáxia é a mais próxima da nossa?",
+       "a": "Andrômeda",
+       "w": [
+        "Sirius",
+        "As Plêiades",
+        "A Lua"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Dá para ver Andrômeda sem telescópio?",
+       "a": "Sim, numa noite escura",
+       "w": [
+        "Não, nunca",
+        "Só de dia",
+        "Só da Lua"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "O que vai acontecer com a galáxia de Andrômeda e a Via Láctea?",
+      "a": "Vão colidir daqui a uns 4–5 bilhões de anos",
+      "w": [
+       "Estão se afastando para sempre",
+       "Andrômeda já nos engoliu",
+       "Giram uma em volta da outra sem se aproximar"
+      ],
+      "x": "Andrômeda se aproxima de nós a uns 110 km por segundo. Na colisão as estrelas quase nunca vão bater umas nas outras: as distâncias entre elas são grandes demais.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "blackhole",
+     "e": "⚫",
+     "name": "Buraco negro",
+     "fact": "Um buraco negro atrai com tanta força que nem a luz consegue escapar. A primeira “foto” de um buraco negro foi mostrada em 2019.",
+     "qs": [
+      {
+       "q": "O que não consegue escapar de um buraco negro?",
+       "a": "Nem a luz",
+       "w": [
+        "Só as rochas",
+        "Só a água",
+        "Só o som"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quando foi mostrada a primeira imagem de um buraco negro?",
+       "a": "Em 2019",
+       "w": [
+        "Em 1961",
+        "Em 1900",
+        "Ainda não há nenhuma"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "Como se chama o limite de um buraco negro do qual nem a luz consegue sair?",
+      "a": "Horizonte de eventos",
+      "w": [
+       "Limite de Roche",
+       "Singularidade",
+       "Cinturão de Kuiper"
+      ],
+      "x": "Além do horizonte de eventos seria preciso ir mais rápido que a luz para sair. Por isso nada do que cai consegue voltar nem mandar um sinal.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "comet",
+     "e": "💫",
+     "name": "Cometa",
+     "fact": "Um cometa é um bloco de gelo. Perto do Sol o gelo vira gás e o cometa ganha uma cauda que aponta para o lado oposto ao Sol. O cometa Halley volta mais ou menos a cada 76 anos.",
+     "qs": [
+      {
+       "q": "Em que cometa a sonda Philae pousou em 2014?",
+       "a": "Churyumov-Gerasimenko",
+       "w": [
+        "Halley",
+        "Hale-Bopp",
+        "Shoemaker-Levy"
+       ],
+       "x": "A missão Rosetta da Agência Espacial Europeia levou a Philae até um cometa descoberto em 1969 pelos astrônomos soviéticos Klim Churyumov e Svetlana Gerasimenko.",
+       "lv": 4
+      },
+      {
+       "q": "De quanto em quanto tempo o cometa Halley volta?",
+       "a": "Mais ou menos a cada 76 anos",
+       "w": [
+        "Todo ano",
+        "A cada 10 anos",
+        "A cada 1000 anos"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "Para onde aponta a cauda de um cometa?",
+      "a": "Para o lado oposto ao Sol",
+      "w": [
+       "Sempre para trás, conforme ele se move",
+       "Para o Sol",
+       "Para a Terra"
+      ],
+      "x": "O vento solar e a pressão da luz do Sol empurram a cauda, então ela aponta para longe do Sol mesmo quando o cometa está se afastando dele.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Pioneiros do espaço",
+   "items": [
+    {
+     "id": "sputnik",
+     "e": "🛰️",
+     "name": "Sputnik 1",
+     "fact": "Em 4 de outubro de 1957 a URSS lançou o primeiro satélite artificial. Ele emitia um simples sinal de “bip-bip”.",
+     "qs": [
+      {
+       "q": "Quando foi lançado o primeiro satélite artificial?",
+       "a": "Em 1957",
+       "w": [
+        "Em 1945",
+        "Em 1969",
+        "Em 1980"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que país lançou o primeiro satélite?",
+       "a": "A URSS",
+       "w": [
+        "Os Estados Unidos",
+        "A China",
+        "A França"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "Por quanto tempo o rádio do Sputnik 1 emitiu sinais?",
+      "a": "Umas 3 semanas",
+      "w": [
+       "Umas 3 horas",
+       "Uns 3 anos",
+       "Uns 3 meses"
+      ],
+      "x": "As baterias do Sputnik 1 duraram umas 3 semanas, e radioamadores do mundo todo ouviram seu “bip-bip”. O satélite continuou voando mais uns 3 meses e depois queimou na atmosfera.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "gagarin",
+     "e": "👨‍🚀",
+     "name": "Yuri Gagarin",
+     "fact": "Em 12 de abril de 1961 o soviético Yuri Gagarin se tornou a primeira pessoa no espaço, a bordo da nave Vostok. O voo durou 108 minutos.",
+     "qs": [
+      {
+       "q": "Quem foi a primeira pessoa no espaço?",
+       "a": "Yuri Gagarin",
+       "w": [
+        "Neil Armstrong",
+        "Alan Shepard",
+        "John Glenn"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chamava a nave de Gagarin?",
+       "a": "Vostok",
+       "w": [
+        "Soyuz",
+        "Apollo",
+        "Mercury"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Onde Yuri Gagarin pousou depois do voo?",
+       "a": "Perto de Saratov, junto à cidade de Engels",
+       "w": [
+        "No Cazaquistão, perto de Baikonur",
+        "Perto de Moscou",
+        "No oceano Pacífico"
+       ],
+       "x": "Gagarin se ejetou e desceu de paraquedas perto da aldeia de Smelovka, junto a Engels, na região de Saratov. Os primeiros a recebê-lo foram uma camponesa e sua neta.",
+       "lv": 4
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "Quanto durou o voo de Gagarin?",
+      "a": "108 minutos",
+      "w": [
+       "24 horas",
+       "15 minutos",
+       "3 horas"
+      ],
+      "x": "Em 12 de abril de 1961 a Vostok deu uma volta na Terra em 108 minutos. Gagarin se ejetou e pousou de paraquedas, separado da cápsula.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "tereshkova",
+     "e": "👩‍🚀",
+     "name": "Valentina Tereshkova",
+     "fact": "Em 1963 a soviética Valentina Tereshkova se tornou a primeira mulher no espaço. Seu código de chamada era “Gaivota”.",
+     "qs": [
+      {
+       "q": "Quem foi a primeira mulher no espaço?",
+       "a": "Valentina Tereshkova",
+       "w": [
+        "Sally Ride",
+        "Svetlana Savitskaya",
+        "Mae Jemison"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Qual era o código de chamada de Tereshkova?",
+       "a": "“Gaivota”",
+       "w": [
+        "“Cedro”",
+        "“Andorinha”",
+        "“Estrela”"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "Como se chamava a nave de Valentina Tereshkova?",
+      "a": "Vostok 6",
+      "w": [
+       "Voskhod 2",
+       "Soyuz 1",
+       "Vostok 1"
+      ],
+      "x": "Em junho de 1963 a Vostok 6 deu voltas na Terra por quase três dias. Ao mesmo tempo estava em órbita a Vostok 5, com Valery Bykovsky a bordo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "leonov",
+     "e": "🧑‍🚀",
+     "name": "Alexei Leonov",
+     "fact": "Em 1965 Alexei Leonov foi a primeira pessoa a sair para o espaço aberto: passou uns 12 minutos fora da nave.",
+     "qs": [
+      {
+       "q": "Quem fez a primeira caminhada espacial?",
+       "a": "Alexei Leonov",
+       "w": [
+        "Yuri Gagarin",
+        "Neil Armstrong",
+        "Ed White"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quanto durou, mais ou menos, a primeira caminhada espacial?",
+       "a": "Uns 12 minutos",
+       "w": [
+        "Uns 12 segundos",
+        "Umas 12 horas",
+        "Uns 12 dias"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "O que deu errado com Leonov durante a caminhada espacial?",
+      "a": "O traje inflou e ele não conseguia voltar para a câmara de ar",
+      "w": [
+       "O cabo dele arrebentou",
+       "O oxigênio acabou em 2 minutos",
+       "O Sol o cegou"
+      ],
+      "x": "No vácuo o traje inchou tanto que Leonov não passava pela câmara de ar. Ele mesmo soltou parte da pressão, arriscando a saúde, e conseguiu entrar de novo.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "armstrong",
+     "e": "👣",
+     "name": "Neil Armstrong",
+     "fact": "Em julho de 1969 o americano Neil Armstrong foi a primeira pessoa a pisar na Lua. A missão se chamava Apollo 11.",
+     "qs": [
+      {
+       "q": "Quem foi a primeira pessoa a andar na Lua?",
+       "a": "Neil Armstrong",
+       "w": [
+        "Yuri Gagarin",
+        "Buzz Aldrin",
+        "Alexei Leonov"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Qual foi a primeira missão que levou pessoas à Lua?",
+       "a": "Apollo 11",
+       "w": [
+        "Vostok 1",
+        "Soyuz 11",
+        "Voyager 1"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "Como se chamava o módulo lunar da Apollo 11?",
+      "a": "Eagle (Águia)",
+      "w": [
+       "Columbia",
+       "Falcon",
+       "Aquarius"
+      ],
+      "x": "O Eagle pousou na Lua em 20 de julho de 1969. “A Águia pousou” virou uma frase famosa, e o módulo de comando se chamava Columbia.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "iss",
+     "e": "🏗️",
+     "name": "ISS",
+     "fact": "A Estação Espacial Internacional voa a uns 400 km de altura e dá a volta na Terra em uns 90 minutos. A tripulação vê até 16 nasceres do sol por dia.",
+     "qs": [
+      {
+       "q": "Quanto tempo, mais ou menos, a ISS leva para dar a volta na Terra?",
+       "a": "Uns 90 minutos",
+       "w": [
+        "Um dia",
+        "Uma semana",
+        "10 minutos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "A que altura, mais ou menos, a ISS voa?",
+       "a": "A uns 400 km",
+       "w": [
+        "A uns 4 km",
+        "A uns 40 000 km",
+        "A uns 400 000 km"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "Quantas voltas na Terra a ISS dá, mais ou menos, por dia?",
+      "a": "Umas 16",
+      "w": [
+       "Umas 4",
+       "Umas 50",
+       "Uma"
+      ],
+      "x": "A ISS viaja a uns 28 000 km/h e dá uma volta em uns 90 minutos. A tripulação vê uns 16 nasceres e pores do sol por dia.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Maravilhas do céu",
+   "items": [
+    {
+     "id": "solareclipse",
+     "e": "🌑",
+     "name": "Eclipse do Sol",
+     "fact": "Num eclipse solar a Lua passa entre a Terra e o Sol e o encobre. Mesmo assim, nunca se deve olhar para o Sol sem proteção.",
+     "qs": [
+      {
+       "q": "O que encobre o Sol durante um eclipse solar?",
+       "a": "A Lua",
+       "w": [
+        "A Terra",
+        "As nuvens",
+        "Vênus"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Dá para olhar um eclipse sem óculos especiais?",
+       "a": "Não, pode machucar os olhos",
+       "w": [
+        "Sim, o Sol está encoberto",
+        "Sim, se apertar os olhos",
+        "Só nos primeiros minutos"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "Como a Lua consegue encobrir todo o Sol se é 400 vezes menor?",
+      "a": "O Sol está umas 400 vezes mais longe",
+      "w": [
+       "A Lua tem luz própria",
+       "O Sol se apaga nessa hora",
+       "A atmosfera aumenta a Lua"
+      ],
+      "x": "O Sol é umas 400 vezes maior que a Lua e está umas 400 vezes mais longe, então no céu os dois parecem quase do mesmo tamanho. É uma coincidência rara.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lunareclipse",
+     "e": "🔴",
+     "name": "Eclipse da Lua",
+     "fact": "Num eclipse lunar a sombra da Terra cai sobre a Lua, que fica avermelhada. As pessoas a chamam de “lua de sangue”.",
+     "qs": [
+      {
+       "q": "O que acontece num eclipse lunar?",
+       "a": "A sombra da Terra cai sobre a Lua",
+       "w": [
+        "A Lua encobre o Sol",
+        "A Lua se apaga para sempre",
+        "O Sol ilumina mais a Lua"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De que cor a Lua fica num eclipse lunar total?",
+       "a": "Avermelhada",
+       "w": [
+        "Verde",
+        "Branca brilhante",
+        "Roxa"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "Por que a Lua fica vermelha durante um eclipse total?",
+      "a": "A atmosfera da Terra desvia para ela a luz vermelha",
+      "w": [
+       "A luz do Sol a deixa em brasa",
+       "Chega a ela a luz refletida por Marte",
+       "As rochas lunares emitem luz vermelha"
+      ],
+      "x": "A luz do Sol atravessa a atmosfera da Terra: a luz azul se espalha e a vermelha se curva e chega à Lua. É a luz de todos os nasceres e pores do sol da Terra ao mesmo tempo.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "meteor",
+     "e": "🌠",
+     "name": "Meteoro",
+     "fact": "Uma “estrela cadente” não é uma estrela, e sim um grão de areia ou uma pedrinha do espaço que queima na atmosfera. Se uma rocha chega ao chão, é um meteorito.",
+     "qs": [
+      {
+       "q": "O que é uma “estrela cadente”?",
+       "a": "Uma pedrinha do espaço que queima no ar",
+       "w": [
+        "Uma estrela que cai na Terra",
+        "Um satélite",
+        "Um raio"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como se chama uma rocha do espaço que chega ao chão?",
+       "a": "Meteorito",
+       "w": [
+        "Cometa",
+        "Astronauta",
+        "Quasar"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "Como se chama a chuva de meteoros de meados de agosto?",
+      "a": "Perseidas",
+      "w": [
+       "Leônidas",
+       "Geminídeas",
+       "Orionídeas"
+      ],
+      "x": "As Perseidas são poeira do cometa Swift-Tuttle e levam o nome da constelação de Perseu, de onde parecem sair. No Brasil elas ficam baixas no céu; aqui a chuva mais fácil de ver é a das Geminídeas, em dezembro.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "aurora",
+     "e": "🟢",
+     "name": "Aurora boreal",
+     "fact": "A aurora boreal aparece quando partículas do vento solar se chocam com a atmosfera perto dos polos. O céu brilha em verde, rosa e roxo.",
+     "qs": [
+      {
+       "q": "Onde as auroras são vistas com mais frequência?",
+       "a": "Perto dos polos",
+       "w": [
+        "No equador",
+        "No deserto",
+        "Debaixo d’água"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que causa a aurora boreal?",
+       "a": "Partículas que chegam do Sol",
+       "w": [
+        "As luzes das cidades",
+        "Os vulcões",
+        "A Lua"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "O que cria uma aurora?",
+      "a": "Partículas do vento solar no campo magnético da Terra",
+      "w": [
+       "A luz do Sol refletida no gelo polar",
+       "Nuvens que brilham com a geada",
+       "Raios na alta atmosfera"
+      ],
+      "x": "As partículas carregadas do vento solar viajam pelo campo magnético até os polos e fazem brilhar o oxigênio e o nitrogênio a 100–300 km de altura.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "phases",
+     "e": "🌓",
+     "name": "Fases da Lua",
+     "fact": "A Lua não brilha sozinha: ela reflete a luz do Sol. De uma lua nova até a seguinte passam uns 29,5 dias.",
+     "qs": [
+      {
+       "q": "Por que a Lua brilha?",
+       "a": "Reflete a luz do Sol",
+       "w": [
+        "Tem luz própria",
+        "A Terra a ilumina",
+        "Nela ardem vulcões"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quanto dura o ciclo de fases da Lua?",
+       "a": "Uns 29,5 dias",
+       "w": [
+        "Exatamente 7 dias",
+        "Cerca de um ano",
+        "Um dia"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "Como se chama a fase em que a Lua não aparece?",
+      "a": "Lua nova",
+      "w": [
+       "Lua cheia",
+       "Quarto crescente",
+       "Quarto minguante"
+      ],
+      "lv": 1
+     }
+    },
+    {
+     "id": "year",
+     "e": "🔄",
+     "name": "Dia e ano",
+     "fact": "Um dia é uma volta da Terra em torno do próprio eixo, e um ano é uma volta em torno do Sol, uns 365 dias.",
+     "qs": [
+      {
+       "q": "O que é um ano?",
+       "a": "Uma volta da Terra em torno do Sol",
+       "w": [
+        "Uma volta da Lua em torno da Terra",
+        "Uma volta da Terra em torno do eixo",
+        "Um ciclo de fases da Lua"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Por que existem o dia e a noite?",
+       "a": "A Terra gira em torno do próprio eixo",
+       "w": [
+        "O Sol se apaga à noite",
+        "A Lua encobre o Sol",
+        "A Terra se afasta do Sol"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "Para que servem os anos bissextos?",
+      "a": "O ano dura umas 6 horas a mais que 365 dias",
+      "w": [
+       "Para os feriados caírem no fim de semana",
+       "Porque a Lua está freando",
+       "O antigo Egito decidiu sem motivo"
+      ],
+      "x": "A Terra dá a volta no Sol em uns 365 dias e 6 horas. A cada 4 anos essas horas somam um dia inteiro, o 29 de fevereiro.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Telescópios e robôs",
+   "items": [
+    {
+     "id": "hubble",
+     "e": "🔭",
+     "name": "Telescópio espacial Hubble",
+     "fact": "O Hubble trabalha em órbita da Terra desde 1990. Acima da atmosfera ele vê as estrelas com muito mais nitidez que os telescópios em terra.",
+     "qs": [
+      {
+       "q": "Onde trabalha o telescópio Hubble?",
+       "a": "Em órbita da Terra",
+       "w": [
+        "Na Lua",
+        "Em Marte",
+        "No fundo do oceano"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Por que se mandam telescópios para o espaço?",
+       "a": "A atmosfera borra a imagem",
+       "w": [
+        "No espaço faz mais calor",
+        "Ficam mais perto das estrelas",
+        "É mais barato"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "Que defeito os astronautas tiveram de consertar no Hubble em 1993?",
+      "a": "Um espelho principal mal polido",
+      "w": [
+       "Uma antena quebrada",
+       "Um vazamento de combustível",
+       "Painéis solares com defeito"
+      ],
+      "x": "O espelho foi polido com um erro de umas 2 micras e as fotos saíam borradas. Os astronautas instalaram uma óptica corretora, como se fossem óculos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "webb",
+     "e": "🟡",
+     "name": "Telescópio espacial James Webb",
+     "fact": "O telescópio James Webb foi lançado em 2021. Seu espelho dourado de 6,5 m é formado por 18 hexágonos, e ele trabalha a 1,5 milhão de km da Terra.",
+     "qs": [
+      {
+       "q": "De quantas peças é feito o espelho do Webb?",
+       "a": "18",
+       "w": [
+        "2",
+        "6",
+        "100"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Do que o espelho do Webb é revestido?",
+       "a": "De ouro",
+       "w": [
+        "De prata",
+        "De tinta preta",
+        "Ele é transparente"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "Que tipo de luz o telescópio James Webb vê principalmente?",
+      "a": "Infravermelha",
+      "w": [
+       "Raios X",
+       "Ultravioleta",
+       "Ondas de rádio"
+      ],
+      "x": "A luz das primeiras galáxias foi “esticada” até o infravermelho pela expansão do universo. Por isso o espelho do Webb fica frio e escondido do Sol atrás de um grande escudo.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lunokhod",
+     "e": "🚙",
+     "name": "Lunokhod 1",
+     "fact": "O Lunokhod 1 (URSS, 1970) foi o primeiro robô explorador do mundo a rodar por outro mundo. Ele era dirigido da Terra.",
+     "qs": [
+      {
+       "q": "Por onde rodou o Lunokhod 1?",
+       "a": "Pela Lua",
+       "w": [
+        "Por Marte",
+        "Por Vênus",
+        "Pela Antártida"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que foi o Lunokhod 1?",
+       "a": "O primeiro veículo explorador planetário",
+       "w": [
+        "O primeiro satélite",
+        "Uma estação espacial",
+        "Um foguete"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 32,
+     "qh": {
+      "q": "Como o Lunokhod 1 era dirigido?",
+      "a": "Operadores na Terra lhe mandavam comandos",
+      "w": [
+       "Por um piloto automático sem contato",
+       "Um cosmonauta o dirigia por dentro",
+       "Por um programa em cartões perfurados"
+      ],
+      "x": "Uma equipe de motoristas na Crimeia dirigia o Lunokhod 1 com imagens de televisão. O sinal levava alguns segundos para ir até a Lua e voltar, então dirigi-lo era muito difícil.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "curiosity",
+     "e": "🤖",
+     "name": "Rover Curiosity",
+     "fact": "O rover Curiosity, do tamanho de um carro, explora Marte desde 2012. Ele procura sinais de água e de condições para a vida.",
+     "qs": [
+      {
+       "q": "Que planeta o Curiosity explora?",
+       "a": "Marte",
+       "w": [
+        "Vênus",
+        "Júpiter",
+        "Mercúrio"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Qual é o tamanho, mais ou menos, do rover Curiosity?",
+       "a": "O de um carro",
+       "w": [
+        "O de uma bola de futebol",
+        "O de uma casa",
+        "O de um avião"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "Como o Curiosity pousou em Marte?",
+      "a": "Um “guindaste celeste” o desceu com cabos",
+      "w": [
+       "De paraquedas direto sobre as rodas",
+       "Dentro de bolsas de ar infladas",
+       "Um piloto o pousou"
+      ],
+      "x": "O rover pesa quase uma tonelada, demais para as bolsas de ar. Uma plataforma com foguetes ficou flutuando acima do chão, desceu o rover com cabos e foi embora voando.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "voyager",
+     "e": "📡",
+     "name": "Voyager 1",
+     "fact": "A Voyager 1 voa desde 1977 e é o objeto humano mais distante. Ela leva um Disco de Ouro com sons e música da Terra.",
+     "qs": [
+      {
+       "q": "Que nave chegou mais longe da Terra?",
+       "a": "A Voyager 1",
+       "w": [
+        "O Hubble",
+        "A ISS",
+        "O Lunokhod 1"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que a Voyager 1 leva para outras civilizações?",
+       "a": "Um disco de ouro com sons da Terra",
+       "w": [
+        "As bandeiras de todos os países",
+        "Sementes de plantas",
+        "Uma carta de Gagarin"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "O que a Voyager leva para possíveis extraterrestres?",
+      "a": "Um disco de ouro com sons e imagens da Terra",
+      "w": [
+       "As bandeiras de todos os países e uma carta da ONU",
+       "Uma cápsula com DNA humano",
+       "Um mapa da Terra com as capitais"
+      ],
+      "x": "O disco banhado a ouro guarda saudações em 55 línguas, música, sons da natureza e imagens. A capa mostra como tocá-lo e onde fica a Terra.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "canaveral",
+     "e": "🚀",
+     "name": "Cabo Canaveral",
+     "fact": "O Cabo Canaveral, na Flórida, é o local de lançamento mais famoso dos Estados Unidos. A Apollo 11 partiu para a Lua em 1969 do vizinho Centro Espacial Kennedy.",
+     "qs": [
+      {
+       "q": "Em que estado dos EUA fica o Cabo Canaveral?",
+       "a": "Flórida",
+       "w": [
+        "Texas",
+        "Califórnia",
+        "Alasca"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De onde a Apollo 11 decolou para a Lua?",
+       "a": "Centro Espacial Kennedy, Flórida",
+       "w": [
+        "Houston, Texas",
+        "Baikonur, Cazaquistão",
+        "Vandenberg, Califórnia"
+       ],
+       "x": "Os foguetes decolam na Flórida, mas as missões são dirigidas pelo Controle de Missão de Houston. Por isso os astronautas diziam “Houston” pelo rádio.",
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Por que muitos foguetes são lançados de lugares perto do equador, como a Flórida ou Alcântara, no Maranhão?",
+      "a": "Lá a rotação da Terra dá um impulso extra",
+      "w": [
+       "Lá sempre faz sol",
+       "Lá o ar é mais rarefeito",
+       "Lá não há gravidade"
+      ],
+      "x": "Perto do equador a superfície da Terra se move mais rápido, a uns 1600 km/h. Os foguetes lançados para o leste ganham essa velocidade de graça e gastam menos combustível. Por isso o Centro de Lançamento de Alcântara, quase no equador, é tão cobiçado.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "A Lua e seus mistérios",
+   "items": [
+    {
+     "id": "farside",
+     "e": "🌗",
+     "name": "Face oculta da Lua",
+     "fact": "A Lua sempre mostra à Terra a mesma face. A face oculta foi fotografada pela primeira vez pela sonda soviética Luna 3, em 1959.",
+     "qs": [
+      {
+       "q": "Em que ano a face oculta da Lua foi fotografada pela primeira vez?",
+       "a": "1959",
+       "w": [
+        "1949",
+        "1969",
+        "1979"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que nave fotografou pela primeira vez a face oculta da Lua?",
+       "a": "Luna 3",
+       "w": [
+        "Apollo 8",
+        "Lunokhod 1",
+        "Zond 5"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "Que nave fez o primeiro pouso suave na face oculta da Lua?",
+      "a": "A chinesa Chang'e 4",
+      "w": [
+       "A soviética Luna 24",
+       "A americana Surveyor 7",
+       "A indiana Chandrayaan-3"
+      ],
+      "x": "A Chang'e 4 pousou na face oculta em 3 de janeiro de 2019 e soltou o rover Yutu-2. Ela se comunicava com a Terra por um satélite retransmissor, porque a face oculta não é vista diretamente da Terra.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tides",
+     "e": "🌊",
+     "name": "Marés",
+     "fact": "As marés do oceano são causadas pela atração da Lua e, com menos força, pela do Sol. As maiores marés do mundo ficam na baía de Fundy, no Canadá: até 16 m.",
+     "qs": [
+      {
+       "q": "O que causa principalmente as marés do oceano?",
+       "a": "A atração da Lua",
+       "w": [
+        "O vento",
+        "A volta da Terra em torno do Sol",
+        "Os vulcões submarinos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quantas marés altas há por dia na maioria das costas?",
+       "a": "Duas",
+       "w": [
+        "Uma",
+        "Quatro",
+        "Uma por semana"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "Onde ficam as maiores marés da Terra?",
+      "a": "Na baía de Fundy, no Canadá",
+      "w": [
+       "No mar Branco",
+       "No litoral da Bretanha, na França",
+       "Na enseada de Cook, no Alasca"
+      ],
+      "x": "Na baía de Fundy, entre a Nova Escócia e o Novo Brunswick, a diferença entre maré alta e baixa chega a 16 m. A enseada de Cook, no Alasca, chega perto, com uns 12 m. No Brasil, as maiores marés ficam no Maranhão, com uns 7 m.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moonwalkers",
+     "e": "👣",
+     "name": "Pessoas na Lua",
+     "fact": "De 1969 a 1972, 12 astronautas de seis missões Apollo andaram na Lua. Desde então ninguém voltou.",
+     "qs": [
+      {
+       "q": "Quantas pessoas já andaram na Lua?",
+       "a": "12",
+       "w": [
+        "2",
+        "6",
+        "24"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que programa da NASA levou os americanos à Lua?",
+       "a": "Apollo",
+       "w": [
+        "Gemini",
+        "Mercury",
+        "Skylab"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "Quem foi a última pessoa a andar na Lua?",
+      "a": "Eugene Cernan",
+      "w": [
+       "Buzz Aldrin",
+       "Alan Shepard",
+       "Jim Lovell"
+      ],
+      "x": "O comandante da Apollo 17, Eugene Cernan, foi o último a deixar a Lua, em 14 de dezembro de 1972. Ele escreveu as iniciais da filha na poeira lunar. Lovell voou duas vezes até a Lua, mas nunca pousou.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moonorigin",
+     "e": "💥",
+     "name": "Como a Lua se formou",
+     "fact": "Segundo a teoria principal, a Lua se formou há 4,5 bilhões de anos quando um planeta do tamanho de Marte bateu na jovem Terra. Esse planeta se chama Theia.",
+     "qs": [
+      {
+       "q": "Segundo a teoria principal, como a Lua se formou?",
+       "a": "Com os restos do choque de um planeta com a Terra",
+       "w": [
+        "A Terra a capturou do cinturão de asteroides",
+        "Ela se soltou do Sol",
+        "Um cometa a trouxe"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Qual é o tamanho da Lua comparada à Terra?",
+       "a": "Cerca de um quarto",
+       "w": [
+        "Cerca da metade",
+        "Cerca de um décimo",
+        "Quase o mesmo"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "Como se chama o planeta que teria batido na Terra e criado a Lua?",
+      "a": "Theia",
+      "w": [
+       "Gaia",
+       "Faetonte",
+       "Nêmesis"
+      ],
+      "x": "No mito grego, Theia era uma titânide, mãe de Selene, deusa da Lua. Faetonte era um planeta imaginário que teria se partido formando o cinturão de asteroides, e Nêmesis, uma suposta estrela companheira do Sol.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moonlight",
+     "e": "🌕",
+     "name": "Luz da Lua",
+     "fact": "A Lua não brilha sozinha: reflete a luz do Sol. Na verdade sua superfície é tão escura quanto o asfalto e reflete só uns 12% da luz.",
+     "qs": [
+      {
+       "q": "Depois da Lua, qual é o objeto mais brilhante do céu noturno?",
+       "a": "Vênus",
+       "w": [
+        "Sirius",
+        "Júpiter",
+        "A Estrela Polar"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "De que cor é a superfície da Lua vista de perto?",
+       "a": "Cinza-escuro, como o asfalto",
+       "w": [
+        "Branco brilhante, como a neve",
+        "Amarelo, como a areia",
+        "Vermelho, como Marte"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "Como se chama o brilho fraco da parte escura da Lua, iluminada pela luz da Terra?",
+      "a": "Luz cinérea",
+      "w": [
+       "Luz zodiacal",
+       "Halo",
+       "Nuvens noctilucentes"
+      ],
+      "x": "Quando a Lua é um crescente fino, o resto do disco brilha fraquinho: chega a ele a luz do Sol refletida pela Terra. Leonardo da Vinci já explicou isso há séculos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "lunar_water",
+     "e": "🧊",
+     "name": "Água na Lua",
+     "fact": "Na Lua não há rios nem mares, mas em crateras sempre escuras perto dos polos há gelo de água. Os escuros “mares” lunares são lava solidificada.",
+     "qs": [
+      {
+       "q": "O que são os escuros “mares” da Lua?",
+       "a": "Planícies de lava solidificada",
+       "w": [
+        "Oceanos secos",
+        "Tempestades de poeira",
+        "Sombras de montanhas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Onde foi encontrado gelo de água na Lua?",
+       "a": "Em crateras escuras perto dos polos",
+       "w": [
+        "No topo das montanhas",
+        "No mar da Tranquilidade",
+        "Debaixo das pegadas dos astronautas"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "Onde a Apollo 11 pousou na Lua?",
+      "a": "No mar da Tranquilidade",
+      "w": [
+       "No oceano das Tempestades",
+       "No mar da Serenidade",
+       "No mar das Crises"
+      ],
+      "x": "Em 20 de julho de 1969 o Eagle pousou no mar da Tranquilidade. Armstrong disse pelo rádio: “Houston, aqui Base Tranquilidade. A Águia pousou”.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Planetas de perto",
+   "items": [
+    {
+     "id": "marinervalley",
+     "e": "🏜️",
+     "name": "Valles Marineris",
+     "fact": "O Valles Marineris, em Marte, é o maior cânion do Sistema Solar: uns 4000 km de comprimento e até 7 km de profundidade.",
+     "qs": [
+      {
+       "q": "Em que planeta fica o Valles Marineris, o maior cânion do Sistema Solar?",
+       "a": "Marte",
+       "w": [
+        "Mercúrio",
+        "Vênus",
+        "A Lua"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quantas vezes o Valles Marineris é mais longo que o Grand Canyon?",
+       "a": "Umas 10 vezes",
+       "w": [
+        "Umas 2 vezes",
+        "Os dois medem o mesmo",
+        "Umas 100 vezes"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Por que o Valles Marineris tem esse nome?",
+      "a": "Por causa da sonda Mariner 9, que o descobriu",
+      "w": [
+       "Pelos marinheiros de Colombo",
+       "Pelo deus romano do mar",
+       "Por um astrônomo chamado Mariner"
+      ],
+      "x": "Em 1971 a Mariner 9 foi a primeira nave a orbitar outro planeta e fotografou quase todo Marte. O cânion que ela encontrou recebeu seu nome.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "redplanet",
+     "e": "🟥",
+     "name": "Marte vermelho",
+     "fact": "Marte é vermelho por causa da ferrugem: sua poeira tem muito óxido de ferro. Marte tem duas pequenas luas, Fobos e Deimos.",
+     "qs": [
+      {
+       "q": "Quanto dura um dia em Marte?",
+       "a": "Umas 24 horas e 40 minutos",
+       "w": [
+        "Umas 10 horas",
+        "Uns três dias terrestres",
+        "Umas duas semanas"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como se chamam as luas de Marte?",
+       "a": "Fobos e Deimos",
+       "w": [
+        "Io e Europa",
+        "Titã e Reia",
+        "Caronte e Nix"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "O que significam os nomes gregos das luas de Marte, Fobos e Deimos?",
+      "a": "Medo e Terror",
+      "w": [
+       "Luz e Escuridão",
+       "Dia e Noite",
+       "Guerra e Paz"
+      ],
+      "x": "No mito, Fobos e Deimos eram filhos de Ares, deus da guerra, que os romanos chamavam de Marte. Seus nomes significam “medo” e “terror”. Foram descobertas pelo astrônomo americano Asaph Hall em 1877.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "venusday",
+     "e": "🔄",
+     "name": "Um dia em Vênus",
+     "fact": "Vênus gira muito devagar e ao contrário. Seu dia dura mais que seu ano, e lá o Sol nasce no oeste.",
+     "qs": [
+      {
+       "q": "De que lado o Sol nasce em Vênus?",
+       "a": "No oeste",
+       "w": [
+        "No leste",
+        "No norte",
+        "Lá ele nunca nasce"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Qual planeta chega mais perto da Terra?",
+       "a": "Vênus",
+       "w": [
+        "Marte",
+        "Mercúrio",
+        "Júpiter"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Quantos dias terrestres dura uma volta de Vênus em torno do próprio eixo?",
+      "a": "Uns 243",
+      "w": [
+       "Uns 24",
+       "Uns 58",
+       "Uns 365"
+      ],
+      "x": "Vênus gira em torno do eixo em 243 dias terrestres e dá a volta no Sol em 225. Seu dia é mais longo que seu ano. Mercúrio gira em 58 dias.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "io",
+     "e": "🌋",
+     "name": "Io",
+     "fact": "Io, uma lua de Júpiter, tem mais de 400 vulcões ativos. É o corpo com mais vulcões do Sistema Solar.",
+     "qs": [
+      {
+       "q": "Em volta de que planeta gira a lua vulcânica Io?",
+       "a": "Júpiter",
+       "w": [
+        "Saturno",
+        "Marte",
+        "Netuno"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Por que Io, a lua de Júpiter, é famosa?",
+       "a": "Pelas centenas de vulcões ativos",
+       "w": [
+        "Por um oceano debaixo do gelo",
+        "Pelos anéis",
+        "Pelos lagos de metano"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "O que aquece o interior de Io, a lua de Júpiter?",
+      "a": "As marés de Júpiter, que a apertam e esticam",
+      "w": [
+       "A radiação do Sol próximo",
+       "O urânio que se desintegra lá dentro",
+       "Os impactos frequentes de meteoritos"
+      ],
+      "x": "A órbita de Io é um pouco esticada, então a atração do enorme Júpiter fica mais forte e mais fraca sem parar. A lua é apertada como uma bola na mão e seu interior esquenta pelo atrito.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "saturnmoons",
+     "e": "🪐",
+     "name": "Luas de Saturno",
+     "fact": "Saturno tem mais de 270 luas conhecidas, mais que qualquer outro planeta do Sistema Solar. Das rachaduras do gelado Encélado sai água, e a sonda Huygens pousou em Titã em 2005.",
+     "qs": [
+      {
+       "q": "O que sai das rachaduras de Encélado, a lua de Saturno?",
+       "a": "Vapor d’água e gelo",
+       "w": [
+        "Lava",
+        "Metano líquido",
+        "Areia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Qual planeta tem mais luas conhecidas?",
+       "a": "Saturno",
+       "w": [
+        "Júpiter",
+        "A Terra",
+        "Marte"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Em que lua de Saturno a sonda Huygens pousou em 2005?",
+      "a": "Titã",
+      "w": [
+       "Encélado",
+       "Reia",
+       "Mimas"
+      ],
+      "x": "A sonda europeia Huygens se separou da nave Cassini, da NASA, e pousou em Titã em 14 de janeiro de 2005. É o pouso mais distante da história.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "europa",
+     "e": "🧊",
+     "name": "Europa",
+     "fact": "Europa é uma lua gelada de Júpiter. Os cientistas acreditam que debaixo do gelo grosso existe um oceano de água salgada onde poderia haver vida.",
+     "qs": [
+      {
+       "q": "O que os cientistas acreditam que se esconde debaixo do gelo de Europa, a lua de Júpiter?",
+       "a": "Um oceano de água líquida",
+       "w": [
+        "Um núcleo de lava derretida",
+        "Um espaço vazio",
+        "Um pântano de metano"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem descobriu as quatro grandes luas de Júpiter em 1610?",
+       "a": "Galileu Galilei",
+       "w": [
+        "Johannes Kepler",
+        "Nicolau Copérnico",
+        "Isaac Newton"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Qual lua de Júpiter é a maior do Sistema Solar, maior que Mercúrio?",
+      "a": "Ganimedes",
+      "w": [
+       "Europa",
+       "Calisto",
+       "Io"
+      ],
+      "x": "Ganimedes mede uns 5270 km de diâmetro, mais que Mercúrio. Titã, a lua de Saturno, é um pouco menor. Ganimedes é a única lua com campo magnético próprio.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "As estrelas e seu destino",
+   "items": [
+    {
+     "id": "redgiant",
+     "e": "🔴",
+     "name": "Gigante vermelha",
+     "fact": "As estrelas envelhecem. Daqui a 5 bilhões de anos o Sol vai inchar até virar uma gigante vermelha e depois encolher numa pequena anã branca.",
+     "qs": [
+      {
+       "q": "Em que os astrônomos esperam que o Sol se transforme no fim da vida?",
+       "a": "Numa anã branca",
+       "w": [
+        "Num buraco negro",
+        "Numa estrela de nêutrons",
+        "Numa supernova"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Qual é a idade, mais ou menos, do Sol?",
+       "a": "4,6 bilhões de anos",
+       "w": [
+        "46 milhões de anos",
+        "460 000 anos",
+        "46 bilhões de anos"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "Qual supergigante vermelha de Órion poderia explodir como supernova?",
+      "a": "Betelgeuse",
+      "w": [
+       "Rigel",
+       "Aldebarã",
+       "Antares"
+      ],
+      "x": "Betelgeuse é o ombro de Órion. Ela é centenas de vezes maior que o Sol e escureceu bastante em 2019–2020. Pode explodir nos próximos cem mil anos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "supernova",
+     "e": "🎆",
+     "name": "Supernova",
+     "fact": "Uma supernova é a explosão de uma estrela enorme. Por algumas semanas ela brilha mais que uma galáxia inteira. Em 1054 um clarão assim foi visto de dia, e hoje ali está a nebulosa do Caranguejo.",
+     "qs": [
+      {
+       "q": "O que é uma supernova?",
+       "a": "A explosão de uma estrela enorme",
+       "w": [
+        "O nascimento de um planeta",
+        "Um cometa novo",
+        "Um satélite que cai da órbita"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que ficou onde explodiu a supernova de 1054?",
+       "a": "A nebulosa do Caranguejo",
+       "w": [
+        "A nebulosa de Órion",
+        "A galáxia de Andrômeda",
+        "Um anel de Saturno"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "Além de uma nuvem de gás, o que sobra depois da explosão de uma estrela muito massiva?",
+      "a": "Uma estrela de nêutrons ou um buraco negro",
+      "w": [
+       "Uma anã branca ou uma gigante vermelha",
+       "Um novo sistema planetário",
+       "Uma estrela dupla ou um cometa"
+      ],
+      "x": "O núcleo das estrelas mais massivas desaba numa estrela de nêutrons do tamanho de uma cidade ou num buraco negro. As anãs brancas vêm de estrelas como o Sol, que não explodem.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "proxima",
+     "e": "⭐",
+     "name": "Proxima Centauri",
+     "fact": "Proxima Centauri é a estrela mais próxima do Sol. Ela fica a 4,2 anos-luz: sua luz leva mais de quatro anos para chegar até nós.",
+     "qs": [
+      {
+       "q": "Qual estrela está mais perto da Terra?",
+       "a": "O Sol",
+       "w": [
+        "Proxima Centauri",
+        "Sirius",
+        "A Estrela Polar"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como se chama a estrela mais próxima do Sol?",
+       "a": "Proxima Centauri",
+       "w": [
+        "Sirius",
+        "Vega",
+        "Betelgeuse"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "O que é um ano-luz?",
+      "a": "A distância que a luz percorre em um ano",
+      "w": [
+       "O tempo que a Terra leva para dar a volta no Sol",
+       "Um ano na estrela mais brilhante",
+       "A idade da luz do Sol"
+      ],
+      "x": "Um ano-luz mede distância, não tempo: uns 9,5 trilhões de km. A luz do Sol chega à Terra em 8 minutos, e a de Proxima Centauri, em 4,2 anos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "constellations",
+     "e": "✨",
+     "name": "Constelações",
+     "fact": "O céu é dividido em 88 constelações. No Brasil a mais famosa é o Cruzeiro do Sul, que está até na bandeira; no hemisfério norte, o desenho mais conhecido são as sete estrelas da Ursa Maior em forma de concha.",
+     "qs": [
+      {
+       "q": "Que grupo de sete estrelas do céu do norte parece uma concha?",
+       "a": "As estrelas da Ursa Maior",
+       "w": [
+        "Órion",
+        "Cassiopeia",
+        "Lira"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quantas constelações tem o mapa moderno do céu?",
+       "a": "88",
+       "w": [
+        "12",
+        "48",
+        "100"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Para que estrela apontam as duas estrelas da borda da concha da Ursa Maior?",
+      "a": "Para a Estrela Polar",
+      "w": [
+       "Para Sirius",
+       "Para Vega",
+       "Para Arcturus"
+      ],
+      "x": "Trace uma linha pelas duas estrelas da borda da concha (Dubhe e Merak) e prolongue-a umas cinco vezes: você chega à Polar, que marca o norte. No hemisfério sul, o Cruzeiro do Sul faz um papel parecido, apontando para o polo sul celeste.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pulsar",
+     "e": "💫",
+     "name": "Pulsar",
+     "fact": "Os pulsares são estrelas de nêutrons que giram muito rápido. Eles lançam feixes como um farol. O primeiro pulsar foi descoberto pela doutoranda Jocelyn Bell em 1967.",
+     "qs": [
+      {
+       "q": "O que é um pulsar?",
+       "a": "Uma estrela de nêutrons que gira muito rápido",
+       "w": [
+        "Um cometa que pulsa",
+        "Uma estrela que cresce e encolhe uma vez por ano",
+        "O coração de uma galáxia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que apelido de brincadeira recebeu o primeiro pulsar, quando parecia que podiam ser extraterrestres?",
+       "a": "LGM-1, “Homenzinhos verdes”",
+       "w": [
+        "ET-1, “Extraterrestre”",
+        "X-1, “Desconhecido”",
+        "WOW-1, “o sinal Wow!”"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "Quem descobriu o primeiro pulsar em 1967?",
+      "a": "A doutoranda Jocelyn Bell",
+      "w": [
+       "Stephen Hawking",
+       "Carl Sagan",
+       "Edwin Hubble"
+      ],
+      "x": "Jocelyn Bell notou estranhos pulsos regulares nos registros de um radiotelescópio. O Nobel de 1974 pela descoberta foi para seu orientador, Antony Hewish, o que muitos consideraram injusto.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "exoplanet",
+     "e": "🪐",
+     "name": "Exoplanetas",
+     "fact": "Exoplanetas são planetas que giram em volta de outras estrelas. O primeiro em volta de uma estrela como o Sol foi encontrado em 1995. Hoje se conhecem mais de cinco mil.",
+     "qs": [
+      {
+       "q": "Como se chamam os planetas que giram em volta de outras estrelas?",
+       "a": "Exoplanetas",
+       "w": [
+        "Asteroides",
+        "Anãs",
+        "Quasares"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quantos exoplanetas, mais ou menos, já tinham sido encontrados na década de 2020?",
+       "a": "Mais de cinco mil",
+       "w": [
+        "Uns dez",
+        "Uns cem",
+        "Nenhum"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Em volta de qual estrela foi encontrado, em 1995, o primeiro planeta de uma estrela como o Sol?",
+      "a": "51 Pegasi",
+      "w": [
+       "Alfa Centauri",
+       "Sirius",
+       "Vega"
+      ],
+      "x": "Michel Mayor e Didier Queloz encontraram um planeta em volta da estrela 51 Pegasi e ganharam o Nobel em 2019. Era um gigante gasoso quente que dá a volta na estrela em 4 dias.",
+      "lv": 4
+     }
+    }
+   ]
+  }
+ ]
+}

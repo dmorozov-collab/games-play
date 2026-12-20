@@ -1,0 +1,1813 @@
+{
+ "lessons": [
+  {
+   "title": "Oceanos do mundo",
+   "items": [
+    {
+     "id": "pacific",
+     "e": "🌊",
+     "name": "Oceano Pacífico",
+     "fact": "O oceano Pacífico é maior que toda a terra firme do planeta junta. Fernão de Magalhães o chamou de “Pacífico” porque teve sorte com o tempo.",
+     "qs": [
+      {
+       "q": "Por que o oceano Pacífico recebeu esse nome?",
+       "a": "Fernão de Magalhães teve sorte com o tempo",
+       "w": [
+        "Ele não tem ondas",
+        "É o mais profundo",
+        "Não tem baleias"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que é maior: o oceano Pacífico ou toda a terra firme?",
+       "a": "O oceano Pacífico",
+       "w": [
+        "Toda a terra firme",
+        "São iguais",
+        "O Atlântico mais a terra"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 0
+    },
+    {
+     "id": "atlantic",
+     "e": "⛵",
+     "name": "Oceano Atlântico",
+     "fact": "O oceano Atlântico se alarga alguns centímetros por ano: as Américas e a Europa e a África vão se afastando devagar.",
+     "qs": [
+      {
+       "q": "O que está acontecendo com o oceano Atlântico?",
+       "a": "Está se alargando",
+       "w": [
+        "Está se estreitando",
+        "Está ficando mais raso",
+        "Está congelando"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quanto o Atlântico se alarga por ano?",
+       "a": "Alguns centímetros",
+       "w": [
+        "Um metro",
+        "Um quilômetro",
+        "Nada"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 1
+    },
+    {
+     "id": "indian",
+     "e": "🐢",
+     "name": "Oceano Índico",
+     "fact": "O Índico é o oceano mais quente: a água da superfície costuma passar de 28 °C. É o único oceano com nome de país.",
+     "qs": [
+      {
+       "q": "Qual oceano tem o nome de um país?",
+       "a": "O Índico",
+       "w": [
+        "O Atlântico",
+        "O Pacífico",
+        "O Austral"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Qual oceano é o mais quente?",
+       "a": "O Índico",
+       "w": [
+        "O Pacífico",
+        "O Atlântico",
+        "O Austral"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 2
+    },
+    {
+     "id": "arctic",
+     "e": "🧊",
+     "name": "Oceano Ártico",
+     "fact": "O Ártico é o oceano menor e mais raso. Debaixo do Polo Norte não há terra, só gelo flutuando sobre a água.",
+     "qs": [
+      {
+       "q": "O que há debaixo do Polo Norte?",
+       "a": "Oceano debaixo do gelo",
+       "w": [
+        "Um continente",
+        "Uma ilha",
+        "Montanhas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Qual oceano é o menor?",
+       "a": "O Ártico",
+       "w": [
+        "O Índico",
+        "O Austral",
+        "O Atlântico"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 3
+    },
+    {
+     "id": "southern",
+     "e": "🐧",
+     "name": "Oceano Austral",
+     "fact": "O oceano Austral, em volta da Antártida, só foi reconhecido oficialmente como quinto oceano no século XXI. Lá sopram os ventos mais fortes do planeta.",
+     "qs": [
+      {
+       "q": "Onde fica o oceano Austral?",
+       "a": "Em volta da Antártida",
+       "w": [
+        "Em volta da Austrália",
+        "Diante da América do Sul",
+        "Diante da África"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quando o oceano Austral foi reconhecido oficialmente como quinto oceano?",
+       "a": "No século XXI",
+       "w": [
+        "No século XV",
+        "No século XVIII",
+        "Na Antiguidade"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 4
+    },
+    {
+     "id": "tides",
+     "e": "🌕",
+     "name": "Marés",
+     "fact": "As marés são causadas pela Lua, e o Sol as reforça. Na baía de Fundy, no Canadá, o nível da água pode mudar uns 16 metros.",
+     "qs": [
+      {
+       "q": "Onde ficam as marés mais altas?",
+       "a": "Na baía de Fundy",
+       "w": [
+        "No mar Negro",
+        "No mar Báltico",
+        "No mar Vermelho"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "O que causa as marés?",
+       "a": "A gravidade da Lua",
+       "w": [
+        "O vento",
+        "A rotação do Sol",
+        "Os vulcões submarinos"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 5
+    }
+   ]
+  },
+  {
+   "title": "Baleias e golfinhos",
+   "items": [
+    {
+     "id": "bluewhale",
+     "e": "🐋",
+     "name": "Baleia-azul",
+     "fact": "A baleia-azul é o maior animal da história da Terra: até 30 metros e 150 toneladas. Seu coração é do tamanho de um carro pequeno.",
+     "qs": [
+      {
+       "q": "Com o que se compara o coração da baleia-azul?",
+       "a": "Com um carro pequeno",
+       "w": [
+        "Com uma bola",
+        "Com uma geladeira",
+        "Com uma casa"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que a baleia-azul come?",
+       "a": "Krill",
+       "w": [
+        "Tubarões",
+        "Focas",
+        "Lulas"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 6
+    },
+    {
+     "id": "dolphin",
+     "e": "🐬",
+     "name": "Golfinho",
+     "fact": "Os golfinhos dormem com uma metade do cérebro de cada vez. Cada golfinho tem seu próprio assobio, uma espécie de nome.",
+     "qs": [
+      {
+       "q": "Como os golfinhos dormem?",
+       "a": "Com uma metade do cérebro de cada vez",
+       "w": [
+        "Nunca dormem",
+        "No fundo do mar",
+        "Deitados em águas rasas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que cada golfinho tem?",
+       "a": "Seu próprio assobio, como um nome",
+       "w": [
+        "Sua própria cor",
+        "Seu próprio número",
+        "Sua própria caverna"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 7
+    },
+    {
+     "id": "orca",
+     "e": "🐼",
+     "name": "Orca",
+     "fact": "A orca é o maior golfinho, não uma baleia. Cada grupo de orcas tem seu próprio dialeto e seus truques de caça.",
+     "qs": [
+      {
+       "q": "A orca é um…",
+       "a": "Golfinho",
+       "w": [
+        "Baleia",
+        "Tubarão",
+        "Foca"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que um grupo de orcas se diferencia de outro?",
+       "a": "No dialeto e nos truques de caça",
+       "w": [
+        "Na cor da cauda",
+        "Na hora de dormir",
+        "No número de dentes"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 8
+    },
+    {
+     "id": "whalesong",
+     "e": "🎵",
+     "name": "Canto das baleias",
+     "fact": "Os machos de baleia-jubarte cantam canções complexas que mudam a cada temporada e se espalham pelo oceano como uma moda.",
+     "qs": [
+      {
+       "q": "Quais baleias cantam canções complexas?",
+       "a": "As jubartes",
+       "w": [
+        "As azuis",
+        "Os cachalotes",
+        "Os narvais"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que acontece com as canções da baleia-jubarte?",
+       "a": "Mudam e se espalham",
+       "w": [
+        "Nunca mudam",
+        "Só são cantadas à noite",
+        "Só se ouvem de perto"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 9
+    },
+    {
+     "id": "narwhal",
+     "e": "🦄",
+     "name": "Narval",
+     "fact": "A presa do narval é um dente que atravessa o lábio e mede até 3 metros. Na Idade Média era vendida como chifre de unicórnio.",
+     "qs": [
+      {
+       "q": "O que é a presa do narval?",
+       "a": "Um dente",
+       "w": [
+        "Um chifre",
+        "Parte do crânio",
+        "Uma nadadeira"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que se dizia que era a presa do narval na Idade Média?",
+       "a": "Chifre de unicórnio",
+       "w": [
+        "Osso de dragão",
+        "Presa de mamute",
+        "Cajado de mago"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 10
+    },
+    {
+     "id": "spermwhale",
+     "e": "🦑",
+     "name": "Cachalote",
+     "fact": "O cachalote mergulha a mais de um quilômetro e meio para caçar lulas-gigantes. Ele tem o maior cérebro de todos os animais.",
+     "qs": [
+      {
+       "q": "O que o cachalote caça?",
+       "a": "Lulas-gigantes",
+       "w": [
+        "Focas",
+        "Krill",
+        "Pinguins"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que o cérebro do cachalote tem de especial?",
+       "a": "É o maior de todos os animais",
+       "w": [
+        "É o menor",
+        "Ele não tem cérebro",
+        "Tem dois"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 11
+    }
+   ]
+  },
+  {
+   "title": "Peixes e tubarões",
+   "items": [
+    {
+     "id": "shark",
+     "e": "🦈",
+     "name": "Tubarões",
+     "fact": "Os tubarões surgiram antes das árvores, há uns 450 milhões de anos. Seu esqueleto é de cartilagem e eles trocam os dentes a vida inteira.",
+     "qs": [
+      {
+       "q": "O que surgiu primeiro: os tubarões ou as árvores?",
+       "a": "Os tubarões",
+       "w": [
+        "As árvores",
+        "Ao mesmo tempo",
+        "Os dinossauros, antes dos dois"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "De que é feito o esqueleto de um tubarão?",
+       "a": "De cartilagem",
+       "w": [
+        "De osso",
+        "De chifre",
+        "Ele não tem esqueleto"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 12
+    },
+    {
+     "id": "whaleshark",
+     "e": "🐟",
+     "name": "Tubarão-baleia",
+     "fact": "O tubarão-baleia é o maior peixe, com até 18 metros. Apesar do tamanho, come plâncton e é inofensivo para as pessoas.",
+     "qs": [
+      {
+       "q": "Qual peixe é o maior?",
+       "a": "O tubarão-baleia",
+       "w": [
+        "O tubarão-branco",
+        "O peixe-lua",
+        "O esturjão-beluga"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que o tubarão-baleia come?",
+       "a": "Plâncton",
+       "w": [
+        "Focas",
+        "Golfinhos",
+        "Tartarugas"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 13
+    },
+    {
+     "id": "clownfish",
+     "e": "🐠",
+     "name": "Peixe-palhaço",
+     "fact": "Todos os peixes-palhaço nascem machos. Se a fêmea do grupo morre, o macho maior vira fêmea.",
+     "qs": [
+      {
+       "q": "Como nascem os peixes-palhaço?",
+       "a": "Machos",
+       "w": [
+        "Fêmeas",
+        "Sem sexo",
+        "Gêmeos"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Por que a anêmona não queima o peixe-palhaço?",
+       "a": "Por causa do muco protetor dele",
+       "w": [
+        "O peixe é rápido demais",
+        "O peixe é venenoso",
+        "A anêmona dorme de dia"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 14
+    },
+    {
+     "id": "seahorse",
+     "e": "🐴",
+     "name": "Cavalo-marinho",
+     "fact": "Entre os cavalos-marinhos, é o macho que carrega os filhotes numa bolsa na barriga. Podem nascer mais de mil filhotes de uma vez.",
+     "qs": [
+      {
+       "q": "Quem carrega os filhotes entre os cavalos-marinhos?",
+       "a": "O macho",
+       "w": [
+        "A fêmea",
+        "Os dois, revezando",
+        "Os ovos flutuam sozinhos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quantos filhotes de cavalo-marinho podem nascer de uma vez?",
+       "a": "Mais de mil",
+       "w": [
+        "Um",
+        "Uns dez",
+        "Um milhão"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 15
+    },
+    {
+     "id": "pufferfish",
+     "e": "🎈",
+     "name": "Baiacu",
+     "fact": "O veneno do baiacu, a tetrodotoxina, é muito mais mortal que o cianeto. No Japão, só cozinheiros com uma licença especial podem preparar o fugu.",
+     "qs": [
+      {
+       "q": "Qual é o perigo do veneno do baiacu?",
+       "a": "É mais mortal que o cianeto",
+       "w": [
+        "Como uma picada de abelha",
+        "Como uma urtiga",
+        "É inofensivo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem pode preparar fugu no Japão?",
+       "a": "Os cozinheiros com licença",
+       "w": [
+        "Qualquer cozinheiro",
+        "Só o imperador",
+        "É proibido comer"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 16
+    },
+    {
+     "id": "sunfish",
+     "e": "🌞",
+     "name": "Peixe-lua",
+     "fact": "O peixe-lua é o peixe ósseo mais pesado: o recordista pesava umas 2,7 toneladas. Uma fêmea pode pôr até 300 milhões de ovos, um recorde entre os vertebrados.",
+     "qs": [
+      {
+       "q": "Quantos ovos um peixe-lua põe?",
+       "a": "Até 300 milhões",
+       "w": [
+        "Uns 300",
+        "Uns 3000",
+        "Um"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Que recorde o peixe-lua tem?",
+       "a": "É o peixe ósseo mais pesado",
+       "w": [
+        "É o peixe mais rápido",
+        "É o peixe mais comprido",
+        "É o peixe mais velho"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 17
+    }
+   ]
+  },
+  {
+   "title": "Criaturas incríveis",
+   "items": [
+    {
+     "id": "octopus",
+     "e": "🐙",
+     "name": "Polvo",
+     "fact": "O polvo tem três corações e sangue azul, e dois terços dos seus neurônios ficam nos braços. Ele sabe abrir potes e fugir dos aquários.",
+     "qs": [
+      {
+       "q": "Onde fica a maioria dos neurônios do polvo?",
+       "a": "Nos braços",
+       "w": [
+        "Na cabeça",
+        "Nos corações",
+        "Nos olhos"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "De que cor é o sangue do polvo?",
+       "a": "Azul",
+       "w": [
+        "Vermelho",
+        "Verde",
+        "Transparente"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 18
+    },
+    {
+     "id": "jellyfish",
+     "e": "🎐",
+     "name": "Água-viva imortal",
+     "fact": "A água-viva Turritopsis dohrnii consegue “rejuvenescer” voltando a ser pólipo. Ela é chamada de água-viva imortal.",
+     "qs": [
+      {
+       "q": "Por que a Turritopsis é chamada de água-viva imortal?",
+       "a": "Consegue rejuvenescer",
+       "w": [
+        "Não tem inimigos",
+        "É venenosa",
+        "É de pedra"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Uma água-viva tem cérebro?",
+       "a": "Não",
+       "w": [
+        "Sim, um minúsculo",
+        "Sim, dois",
+        "Só a imortal"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 19
+    },
+    {
+     "id": "starfish",
+     "e": "⭐",
+     "name": "Estrela-do-mar",
+     "fact": "A estrela-do-mar põe o estômago para fora do corpo e digere a presa dentro da concha. Ela não tem sangue: a água do mar faz esse trabalho.",
+     "qs": [
+      {
+       "q": "Como a estrela-do-mar come?",
+       "a": "Põe o estômago para fora",
+       "w": [
+        "Engole a presa inteira",
+        "Suga com um canudinho",
+        "Mastiga com dentes"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que a estrela-do-mar usa no lugar do sangue?",
+       "a": "Água do mar",
+       "w": [
+        "Muco",
+        "Ar",
+        "Suco de algas"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 20
+    },
+    {
+     "id": "mantis",
+     "e": "🌈",
+     "name": "Tamarutaca",
+     "fact": "A tamarutaca, ou camarão-louva-a-deus, golpeia com a pinça tão rápido quanto uma bala e quebra conchas e, nos aquários, até o vidro. Seus olhos enxergam a luz ultravioleta.",
+     "qs": [
+      {
+       "q": "O que uma tamarutaca consegue quebrar num aquário?",
+       "a": "O vidro",
+       "w": [
+        "Uma rocha",
+        "Um tubo de plástico",
+        "Um termômetro"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que os olhos da tamarutaca conseguem ver?",
+       "a": "A luz ultravioleta",
+       "w": [
+        "Só preto e branco",
+        "O calor infravermelho",
+        "As ondas de rádio"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 21
+    },
+    {
+     "id": "seaotter",
+     "e": "🦦",
+     "name": "Lontra-marinha",
+     "fact": "As lontras-marinhas dormem de mãos dadas e usam pedras como ferramentas: quebram as conchas sobre a barriga. Elas têm o pelo mais denso do mundo.",
+     "qs": [
+      {
+       "q": "Com o que a lontra-marinha quebra as conchas?",
+       "a": "Com uma pedra",
+       "w": [
+        "Com os dentes",
+        "Com a cauda",
+        "Com outra concha"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que recorde as lontras-marinhas têm?",
+       "a": "O pelo mais denso",
+       "w": [
+        "A cauda mais longa",
+        "A voz mais alta",
+        "A maior velocidade"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 22
+    },
+    {
+     "id": "tardigrade",
+     "e": "🐻",
+     "name": "Tardígrado",
+     "fact": "Os tardígrados, com cerca de um milímetro, sobrevivem no espaço, em água fervendo e perto do zero absoluto. Vivem tanto no oceano quanto no musgo.",
+     "qs": [
+      {
+       "q": "Onde os tardígrados conseguem sobreviver?",
+       "a": "Até no espaço",
+       "w": [
+        "Só em água morna",
+        "Só em desertos",
+        "Só em laboratórios"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Qual é o tamanho de um tardígrado?",
+       "a": "Cerca de um milímetro",
+       "w": [
+        "Cerca de um centímetro",
+        "Umas 10 micras",
+        "Uns 5 cm"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 23
+    }
+   ]
+  },
+  {
+   "title": "Profundezas e recifes",
+   "items": [
+    {
+     "id": "mariana",
+     "e": "🕳️",
+     "name": "Fossa das Marianas",
+     "fact": "A fossa das Marianas tem quase 11 km de profundidade: o Everest caberia dentro e ainda sobrariam mais de 2 km de água.",
+     "qs": [
+      {
+       "q": "O Everest caberia dentro da fossa das Marianas?",
+       "a": "Sim, e sobraria espaço",
+       "w": [
+        "Não",
+        "Exatamente rente à superfície",
+        "O cume ficaria de fora"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que oceano fica a fossa das Marianas?",
+       "a": "No Pacífico",
+       "w": [
+        "No Índico",
+        "No Atlântico",
+        "No Austral"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 24
+    },
+    {
+     "id": "anglerfish",
+     "e": "🏮",
+     "name": "Peixe-diabo-negro",
+     "fact": "No peixe-diabo-negro, das profundezas, o macho minúsculo se funde com a fêmea e vive como parte dela. A “lanterna” da fêmea brilha graças a bactérias.",
+     "qs": [
+      {
+       "q": "Por que brilha a “lanterna” do peixe-diabo-negro?",
+       "a": "Graças a bactérias",
+       "w": [
+        "Por eletricidade",
+        "Reflete a Lua",
+        "Está pegando fogo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que faz o macho do peixe-diabo-negro?",
+       "a": "Funde-se com a fêmea",
+       "w": [
+        "Vigia os ovos",
+        "Constrói um ninho",
+        "Vive sozinho"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 25
+    },
+    {
+     "id": "coral",
+     "e": "🪸",
+     "name": "Corais",
+     "fact": "Os corais são colônias de animais minúsculos. A cor vem das algas que vivem dentro deles; sem elas, os corais branqueiam e morrem.",
+     "qs": [
+      {
+       "q": "O que são os corais?",
+       "a": "Colônias de animais",
+       "w": [
+        "Plantas",
+        "Minerais",
+        "Fungos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que significa o “branqueamento” dos corais?",
+       "a": "Que perdem suas algas",
+       "w": [
+        "Que as pessoas os pintam",
+        "Que estão dormindo",
+        "Que estão crescendo"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 26
+    },
+    {
+     "id": "barrier",
+     "e": "🏝️",
+     "name": "Grande Barreira de Corais",
+     "fact": "A Grande Barreira de Corais, com mais de 2300 km, é a maior estrutura construída por seres vivos. Ela é vista do espaço.",
+     "qs": [
+      {
+       "q": "Quanto mede a Grande Barreira de Corais?",
+       "a": "Mais de 2300 km",
+       "w": [
+        "Uns 23 km",
+        "Uns 230 km",
+        "Uns 23 000 km"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Diante de que país fica a Grande Barreira de Corais?",
+       "a": "Austrália",
+       "w": [
+        "Indonésia",
+        "Nova Zelândia",
+        "México"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 27
+    },
+    {
+     "id": "bioluminescence",
+     "e": "✨",
+     "name": "Bioluminescência",
+     "fact": "Cerca de três quartos dos animais das profundezas produzem a própria luz. O mar que brilha à noite se deve a lampejos de algas minúsculas chamadas dinoflagelados.",
+     "qs": [
+      {
+       "q": "Que parte dos animais das profundezas produz a própria luz?",
+       "a": "Cerca de três quartos",
+       "w": [
+        "Um quarto",
+        "Uns 1%",
+        "A metade"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que costuma fazer as ondas brilharem perto da praia?",
+       "a": "Algas minúsculas",
+       "w": [
+        "Águas-vivas",
+        "Peixes",
+        "Combustível de navios"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 28
+    },
+    {
+     "id": "seaweed",
+     "e": "🌿",
+     "name": "Fitoplâncton",
+     "fact": "As algas microscópicas do oceano produzem cerca de metade do oxigênio da Terra, mais que toda a floresta amazônica.",
+     "qs": [
+      {
+       "q": "Quanto do oxigênio da Terra as algas do oceano produzem?",
+       "a": "Cerca de metade",
+       "w": [
+        "Uns 1%",
+        "Quase todo",
+        "Um décimo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que produz mais oxigênio?",
+       "a": "O fitoplâncton do oceano",
+       "w": [
+        "A floresta amazônica",
+        "As florestas do norte",
+        "Os desertos"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 29
+    }
+   ]
+  },
+  {
+   "title": "O oceano e as pessoas",
+   "items": [
+    {
+     "id": "lighthouse",
+     "e": "🗼",
+     "name": "Farol de Alexandria",
+     "fact": "O farol de Alexandria, com uns 100 metros, foi uma das Sete Maravilhas do Mundo. Ficou de pé por mais de 1500 anos e caiu por causa de terremotos.",
+     "qs": [
+      {
+       "q": "Quanto tempo o farol de Alexandria ficou de pé?",
+       "a": "Mais de 1500 anos",
+       "w": [
+        "Uns 50 anos",
+        "Uns 300 anos",
+        "Ainda está de pé"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que destruiu o farol de Alexandria?",
+       "a": "Os terremotos",
+       "w": [
+        "Uma guerra",
+        "Uma tempestade",
+        "Um incêndio causado por um raio"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 30
+    },
+    {
+     "id": "titanic",
+     "e": "🚢",
+     "name": "Titanic",
+     "fact": "O Titanic afundou em 1912 na sua primeira viagem. Os destroços só foram encontrados em 1985, a quase 4 km de profundidade.",
+     "qs": [
+      {
+       "q": "Quando os destroços do Titanic foram encontrados?",
+       "a": "Em 1985",
+       "w": [
+        "Em 1912",
+        "Em 1950",
+        "Nunca foram encontrados"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que viagem o Titanic afundou?",
+       "a": "Na primeira",
+       "w": [
+        "Na décima",
+        "Na última prevista",
+        "Na centésima"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 31
+    },
+    {
+     "id": "diving",
+     "e": "🤿",
+     "name": "Aqualung",
+     "fact": "O equipamento de mergulho autônomo, o aqualung, foi inventado por Jacques-Yves Cousteau e Émile Gagnan em 1943. O filme de Cousteau “O Mundo do Silêncio” ganhou um Oscar e a Palma de Ouro.",
+     "qs": [
+      {
+       "q": "Quem inventou o equipamento de mergulho autônomo?",
+       "a": "Cousteau e Gagnan",
+       "w": [
+        "Os irmãos Wright",
+        "Júlio Verne",
+        "Piccard e Walsh"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chama o famoso filme de Jacques Cousteau que ganhou um Oscar?",
+       "a": "O Mundo do Silêncio",
+       "w": [
+        "Imensidão Azul",
+        "O Homem Anfíbio",
+        "Odisseia Submarina"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 32
+    },
+    {
+     "id": "plastic",
+     "e": "♻️",
+     "name": "Ilha de lixo",
+     "fact": "A grande mancha de lixo do Pacífico é várias vezes maior que a França. Uma garrafa de plástico leva uns 450 anos para se decompor.",
+     "qs": [
+      {
+       "q": "Quanto tempo uma garrafa de plástico leva para se decompor?",
+       "a": "Uns 450 anos",
+       "w": [
+        "Uns 5 anos",
+        "Uns 50 anos",
+        "Pelo menos 10 000 anos"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Onde fica a maior mancha de lixo?",
+       "a": "No oceano Pacífico",
+       "w": [
+        "No Mediterrâneo",
+        "No Atlântico, perto da África",
+        "No mar Báltico"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 33
+    },
+    {
+     "id": "trieste",
+     "e": "🛸",
+     "name": "Batiscafo Trieste",
+     "fact": "Em 1960, Jacques Piccard e o tenente da Marinha dos EUA Don Walsh desceram no batiscafo Trieste até o fundo da fossa das Marianas. A descida durou quase 5 horas.",
+     "qs": [
+      {
+       "q": "Quem chegou primeiro ao fundo da fossa das Marianas?",
+       "a": "Piccard e Walsh",
+       "w": [
+        "Cousteau e Gagnan",
+        "Gagarin e Titov",
+        "Thor Heyerdahl"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como se chamava o batiscafo de Piccard e Walsh?",
+       "a": "Trieste",
+       "w": [
+        "Nautilus",
+        "Calypso",
+        "Kon-Tiki"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 34
+    },
+    {
+     "id": "kontiki",
+     "e": "🛶",
+     "name": "Kon-Tiki",
+     "fact": "Em 1947, Thor Heyerdahl atravessou o Pacífico na jangada de madeira de balsa Kon-Tiki para provar que povos antigos poderiam ter feito isso.",
+     "qs": [
+      {
+       "q": "Como Thor Heyerdahl atravessou o Pacífico?",
+       "a": "Numa jangada de madeira de balsa",
+       "w": [
+        "Num iate",
+        "Num submarino",
+        "Numa canoa"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que Thor Heyerdahl queria provar com a Kon-Tiki?",
+       "a": "Que povos antigos podiam atravessar o oceano",
+       "w": [
+        "Que jangadas são mais rápidas que navios",
+        "Que o oceano é raso",
+        "Que a Terra é redonda"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 35
+    }
+   ]
+  },
+  {
+   "title": "Vida no litoral",
+   "items": [
+    {
+     "id": "crab",
+     "e": "🦀",
+     "name": "Caranguejo",
+     "fact": "O caranguejo anda de lado porque é assim que as patas dobram melhor. O maior é o caranguejo-aranha-japonês: com as patas abertas mede até 3,7 metros.",
+     "qs": [
+      {
+       "q": "Como um caranguejo costuma andar?",
+       "a": "De lado",
+       "w": [
+        "Só para trás",
+        "Aos pulos",
+        "Só para a frente"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Qual caranguejo é o maior do mundo?",
+       "a": "O caranguejo-aranha-japonês",
+       "w": [
+        "O caranguejo-real",
+        "O caranguejo-dos-coqueiros",
+        "O siri-azul"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "Qual caranguejo sabe subir em palmeiras e abrir cocos com as pinças?",
+      "a": "O caranguejo-dos-coqueiros",
+      "w": [
+       "O ermitão",
+       "O chama-maré",
+       "O caranguejo-uçá"
+      ],
+      "x": "O caranguejo-dos-coqueiros é o maior artrópode terrestre, com até uns 4 kg. Suas pinças apertam quase tanto quanto as mandíbulas de um leão. Ele vive em ilhas do Índico e do Pacífico.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pearl",
+     "e": "🦪",
+     "name": "Pérolas",
+     "fact": "A pérola cresce dentro da concha de um molusco: ele cobre com camadas de madrepérola uma partícula que entrou ali. Hoje quase todas as pérolas são cultivadas em fazendas.",
+     "qs": [
+      {
+       "q": "Onde se forma uma pérola?",
+       "a": "Dentro da concha de um molusco",
+       "w": [
+        "Na areia do fundo",
+        "Num recife de coral",
+        "Dentro de um peixe"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De que é feita uma pérola?",
+       "a": "De camadas de madrepérola",
+       "w": [
+        "De resina endurecida",
+        "De areia de quartzo",
+        "De escamas de peixe"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "Quem cultivou pela primeira vez pérolas redondas em fazendas?",
+      "a": "O japonês Kokichi Mikimoto",
+      "w": [
+       "O francês Jacques Cousteau",
+       "O italiano Marco Polo",
+       "O inglês James Cook"
+      ],
+      "x": "Em 1893 Mikimoto obteve a primeira pérola cultivada e, em 1905, uma redonda. Suas fazendas baratearam as pérolas no mundo todo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "nerpa",
+     "e": "🦭",
+     "name": "Foca-do-baikal",
+     "fact": "A foca-do-baikal é a única foca que vive só em água doce. Os cientistas ainda discutem como ela chegou do oceano ao lago Baikal, na Sibéria.",
+     "qs": [
+      {
+       "q": "Em que lago vive a foca de água doce do Baikal?",
+       "a": "O lago Baikal",
+       "w": [
+        "O lago Superior",
+        "O lago Vitória",
+        "O mar Cáspio"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que a foca-do-baikal tem de incrível?",
+       "a": "É uma foca que vive em água doce",
+       "w": [
+        "Sabe voar",
+        "Vive nas árvores",
+        "Brilha no escuro"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "Segundo a teoria principal, como as focas chegaram ao lago Baikal?",
+      "a": "Subiram rios desde o oceano Ártico numa glaciação",
+      "w": [
+       "Foram levadas por pessoas no século XVIII",
+       "Atravessaram por terra desde o mar de Okhotsk",
+       "Viviam no Baikal antes das glaciações como espécie à parte"
+      ],
+      "x": "A parente mais próxima da foca-do-baikal é a foca-anelada do Ártico. Acredita-se que seus ancestrais subiram os rios Ienissei e Angará há centenas de milhares de anos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "albatross",
+     "e": "🕊️",
+     "name": "Albatroz",
+     "fact": "O albatroz-errante tem as asas mais longas de todas as aves: até 3,5 metros. Ele consegue planar sobre o oceano por meses quase sem bater as asas.",
+     "qs": [
+      {
+       "q": "Qual ave tem a maior envergadura?",
+       "a": "O albatroz-errante",
+       "w": [
+        "A águia-real",
+        "O condor-dos-andes",
+        "O pelicano"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como o albatroz voa milhares de quilômetros quase sem bater as asas?",
+       "a": "Plana com o vento sobre as ondas",
+       "w": [
+        "Dorme nas nuvens",
+        "Deixa-se levar pelas correntes",
+        "Viaja nos navios"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "Que idade tem Wisdom, a fêmea de albatroz considerada a ave selvagem mais velha?",
+      "a": "Mais de 70 anos",
+      "w": [
+       "Uns 20 anos",
+       "Uns 40 anos",
+       "Uns 150 anos"
+      ],
+      "x": "Wisdom foi anilhada no atol de Midway em 1956, já adulta. Nos anos 2020 ela continuava pondo ovos com mais de 70 anos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "kelp",
+     "e": "🌿",
+     "name": "Kelp",
+     "fact": "O kelp é uma alga parda. No oceano ele forma florestas submarinas tão altas quanto um prédio. É rico em iodo.",
+     "qs": [
+      {
+       "q": "O que é o kelp?",
+       "a": "Uma alga parda",
+       "w": [
+        "Um repolho das ilhas",
+        "Um molusco marinho",
+        "Um coral"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Em que substância útil o kelp é especialmente rico?",
+       "a": "Iodo",
+       "w": [
+        "Ferro",
+        "Açúcar",
+        "Cafeína"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "Como se chamam as florestas submarinas de algas pardas gigantes na costa da Califórnia?",
+      "a": "Florestas de kelp",
+      "w": [
+       "Manguezais",
+       "Campos de sargaço",
+       "Jardins de coral"
+      ],
+      "x": "O kelp-gigante pode crescer meio metro por dia e chegar a 40 metros. Nele se escondem peixes, ouriços e lontras-marinhas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "urchin",
+     "e": "🟣",
+     "name": "Ouriço-do-mar",
+     "fact": "O ouriço-do-mar é parente da estrela-do-mar. Ele não tem cérebro, mas tem cinco dentes com os quais raspa as algas das pedras.",
+     "qs": [
+      {
+       "q": "O ouriço-do-mar é parente de qual animal?",
+       "a": "Da estrela-do-mar",
+       "w": [
+        "Do ouriço terrestre",
+        "Do caranguejo",
+        "Da água-viva"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que a maioria dos ouriços-do-mar come?",
+       "a": "Algas",
+       "w": [
+        "Peixes",
+        "Águas-vivas",
+        "Tubarões pequenos"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "Como se chama o órgão mastigador de cinco dentes do ouriço-do-mar?",
+      "a": "Lanterna de Aristóteles",
+      "w": [
+       "Bola de Pitágoras",
+       "Colmeia de Netuno",
+       "Coroa de Poseidon"
+      ],
+      "x": "Aristóteles descreveu a boca do ouriço e a comparou a uma lanterna. Os cinco dentes crescem sem parar e se afiam sozinhos, então um ouriço consegue até roer pedra.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Correntes e ondas",
+   "items": [
+    {
+     "id": "gulfstream",
+     "e": "🌡️",
+     "name": "Corrente do Golfo",
+     "fact": "A Corrente do Golfo é uma corrente quente que sai do golfo do México, sobe pela costa leste dos EUA e atravessa o Atlântico. Graças a ela a Europa é mais quente e os portos do norte da Noruega não congelam.",
+     "qs": [
+      {
+       "q": "Qual corrente aquece a Europa?",
+       "a": "A Corrente do Golfo",
+       "w": [
+        "A de Kuroshio",
+        "A do Labrador",
+        "A Circumpolar Antártica"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Por qual costa dos EUA a Corrente do Golfo sobe para o norte?",
+       "a": "Pela costa leste",
+       "w": [
+        "Pela costa oeste",
+        "Pela costa do Texas",
+        "Pela costa do Alasca"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Quem fez o primeiro mapa da Corrente do Golfo para acelerar o correio para a América?",
+      "a": "Benjamin Franklin",
+      "w": [
+       "Cristóvão Colombo",
+       "James Cook",
+       "Fernão de Magalhães"
+      ],
+      "x": "Como vice-diretor dos correios, Franklin notou que os navios-correio britânicos eram mais lentos que os mercantes americanos. Capitães baleeiros lhe falaram da corrente, e em 1770 ele publicou um mapa da Corrente do Golfo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tsunami",
+     "e": "🌊",
+     "name": "Tsunami",
+     "fact": "Os tsunamis são ondas gigantes causadas por terremotos submarinos. Em mar aberto quase não são notados, mas perto da costa podem chegar a dezenas de metros.",
+     "qs": [
+      {
+       "q": "O que costuma causar um tsunami?",
+       "a": "Um terremoto submarino",
+       "w": [
+        "Um vento forte",
+        "A atração da Lua",
+        "A passagem de um grande navio"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De que língua vem a palavra “tsunami”?",
+       "a": "Do japonês",
+       "w": [
+        "Do chinês",
+        "Do havaiano",
+        "Do indonésio"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Por que o mar pode recuar de repente da costa antes de um tsunami?",
+      "a": "Primeiro chega o vale da onda",
+      "w": [
+       "A água escapa por uma fenda no fundo",
+       "Um vulcão submarino a engole",
+       "É o começo da maré baixa"
+      ],
+      "x": "Se o vale da onda chega antes à costa, a água recua e deixa o fundo descoberto. A crista chega minutos depois. Se o mar recuar, é preciso correr na hora para um lugar alto.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sargasso",
+     "e": "🪸",
+     "name": "Mar dos Sargaços",
+     "fact": "O mar dos Sargaços, no Atlântico, é o único mar sem costa. Seus limites são correntes oceânicas, e a superfície é coberta de algas sargaço flutuantes.",
+     "qs": [
+      {
+       "q": "O que o mar dos Sargaços tem de estranho?",
+       "a": "Não tem costa",
+       "w": [
+        "É de água doce",
+        "Está sempre congelado",
+        "Fica dentro de um deserto"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que flutua na superfície do mar dos Sargaços?",
+       "a": "Algas pardas de sargaço",
+       "w": [
+        "Icebergs",
+        "Pedra-pomes vulcânica",
+        "Manchas de petróleo"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Que peixes nadam dos rios da Europa e da América do Norte até o mar dos Sargaços para desovar?",
+      "a": "As enguias",
+      "w": [
+       "Os salmões",
+       "Os esturjões",
+       "Os bagres"
+      ],
+      "x": "A enguia-europeia nada até uns 6000 km até o mar dos Sargaços, desova e morre. As larvas transparentes voltam com as correntes numa viagem de anos. A enguia-americana também desova lá.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "deadsea",
+     "e": "🧂",
+     "name": "Mar Morto",
+     "fact": "O mar Morto é um lago salgado a uns 430 metros abaixo do nível do mar, o ponto mais baixo da terra firme. Sua água é quase dez vezes mais salgada que o oceano, então não dá para afundar.",
+     "qs": [
+      {
+       "q": "Por que é impossível afundar no mar Morto?",
+       "a": "A água, muito salgada, empurra para cima",
+       "w": [
+        "É muito raso",
+        "A água é grossa como gelatina",
+        "Há salva-vidas por toda parte"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Por que o mar Morto se chama “morto”?",
+       "a": "Na sua água salgada não vivem peixes nem plantas",
+       "w": [
+        "Ali morreu um exército egípcio",
+        "Quase secou e não tem ondas",
+        "A água é escura por causa do petróleo"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Entre que países fica o mar Morto?",
+      "a": "Israel e Jordânia",
+      "w": [
+       "Egito e Síria",
+       "Turquia e Líbano",
+       "Arábia Saudita e Iraque"
+      ],
+      "x": "O mar Morto fica na fronteira de Israel, da Jordânia e dos territórios palestinos. Seu nível baixa mais de um metro por ano porque a água do rio Jordão é usada para irrigar.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "bermuda",
+     "e": "🔺",
+     "name": "Triângulo das Bermudas",
+     "fact": "O Triângulo das Bermudas, entre a Flórida, as Bermudas e Porto Rico, é famoso por navios desaparecidos. Os cientistas dizem que ali não somem mais navios que em outras áreas de muito tráfego.",
+     "qs": [
+      {
+       "q": "Que três lugares costumam ser os vértices do Triângulo das Bermudas?",
+       "a": "Flórida, Bermudas e Porto Rico",
+       "w": [
+        "Cuba, Jamaica e Haiti",
+        "Islândia, Groenlândia e Noruega",
+        "Canárias, Açores e Madeira"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que os cientistas dizem do mistério do Triângulo das Bermudas?",
+       "a": "Ali não somem mais navios que em outras áreas de muito tráfego",
+       "w": [
+        "Ali age uma anomalia magnética desconhecida",
+        "Ali surgem ondas gigantes toda semana",
+        "Um gás do fundo afunda navios todo ano"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Como se chamava o grupo de cinco bombardeiros da Marinha dos EUA perdidos sobre o Triângulo das Bermudas em 1945?",
+      "a": "Voo 19",
+      "w": [
+       "Esquadrão Alfa",
+       "Esquadrão Fênix",
+       "Voo 666"
+      ],
+      "x": "Em dezembro de 1945, cinco aviões torpedeiros Avenger se perderam e caíram no oceano quando o combustível acabou. Um avião enviado para procurá-los também se perdeu. Essa história deu origem à lenda do triângulo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "bigwave",
+     "e": "🏄",
+     "name": "As maiores ondas",
+     "fact": "As maiores ondas para surfar quebram junto à vila de Nazaré, em Portugal: um cânion submarino as eleva a 25–30 metros.",
+     "qs": [
+      {
+       "q": "Em que país se surfam ondas gigantes junto à vila de Nazaré?",
+       "a": "Portugal",
+       "w": [
+        "Austrália",
+        "Havaí (EUA)",
+        "Chile"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "O que normalmente forma as ondas do mar?",
+       "a": "O vento",
+       "w": [
+        "Os peixes",
+        "As correntes dos rios",
+        "A rotação da Terra"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Que altura alcançou a maior onda conhecida, na baía Lituya (Alasca), em 1958?",
+      "a": "Uns 520 m",
+      "w": [
+       "Uns 50 m",
+       "Uns 100 m",
+       "Uns 2 km"
+      ],
+      "x": "Um terremoto fez despencar um enorme deslizamento na baía estreita. A água subiu 524 metros pela encosta e arrancou a floresta. Dois pescadores num barco sobreviveram surfando a onda por cima de uma língua de areia.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Caçadores do mar",
+   "items": [
+    {
+     "id": "squid",
+     "e": "🦑",
+     "name": "Lula-gigante",
+     "fact": "A lula-gigante chega a uns 13 metros. Ela tem os maiores olhos do reino animal, do tamanho de uma bola de futebol. Só foi fotografada viva em 2004.",
+     "qs": [
+      {
+       "q": "Qual animal tem os maiores olhos?",
+       "a": "A lula-gigante",
+       "w": [
+        "A baleia-azul",
+        "O avestruz",
+        "A coruja"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quanto uma lula-gigante pode medir?",
+       "a": "Uns 13 m",
+       "w": [
+        "Uns 2 m",
+        "Uns 50 m",
+        "Uns 100 m"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "Em que ano uma lula-gigante viva foi fotografada pela primeira vez na natureza?",
+      "a": "2004",
+      "w": [
+       "1904",
+       "1954",
+       "1984"
+      ],
+      "x": "Em 2004 os cientistas japoneses Tsunemi Kubodera e Kyoichi Mori fotografaram uma lula-gigante a uns 900 metros de profundidade perto das ilhas Ogasawara. O primeiro vídeo no seu hábitat só foi gravado em 2012.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moray",
+     "e": "🐍",
+     "name": "Moreia",
+     "fact": "A moreia é um peixe predador em forma de cobra. Ela se esconde nas fendas do recife. Tem um segundo par de mandíbulas na garganta que puxa a presa para dentro.",
+     "qs": [
+      {
+       "q": "Com que animal uma moreia se parece?",
+       "a": "Com uma cobra",
+       "w": [
+        "Com uma raia",
+        "Com um caranguejo",
+        "Com uma tartaruga"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Onde uma moreia costuma se esconder?",
+       "a": "Em fendas de recifes e pedras",
+       "w": [
+        "Na areia da praia",
+        "Na superfície da água",
+        "Dentro das esponjas"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "O que as mandíbulas da moreia têm de incrível?",
+      "a": "Ela tem um segundo par na garganta",
+      "w": [
+       "Não têm dentes",
+       "Brilham no escuro",
+       "Soltam um veneno forte"
+      ],
+      "x": "As mandíbulas da garganta disparam para a frente, agarram a presa e a puxam para o esôfago. Assim a moreia consegue engolir um peixe numa toca estreita, onde não poderia sugá-lo com água.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "electricray",
+     "e": "⚡",
+     "name": "Raia-elétrica",
+     "fact": "A raia-elétrica atordoa as presas com descargas de até 200 volts. Os antigos gregos e romanos a usavam para curar dor de cabeça.",
+     "qs": [
+      {
+       "q": "Como a raia-elétrica atordoa as presas?",
+       "a": "Com uma descarga elétrica",
+       "w": [
+        "Com veneno",
+        "Com um som forte",
+        "Com um jato de tinta"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Para que os antigos romanos usavam a raia-elétrica?",
+       "a": "Para curar dor de cabeça",
+       "w": [
+        "Para iluminar as casas",
+        "Para pescar com vara",
+        "Para assustar os inimigos"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "Qual peixe de água doce dá a descarga mais forte, de até 860 volts?",
+      "a": "O poraquê (enguia-elétrica)",
+      "w": [
+       "A raia-elétrica",
+       "O bagre",
+       "A piranha"
+      ],
+      "x": "O poraquê da Amazônia não é de verdade uma enguia, e sim parente dos bagres. A descarga de 860 volts foi registrada numa espécie descrita em 2019.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "swordfish",
+     "e": "🗡️",
+     "name": "Peixe-espada",
+     "fact": "O peixe-espada é um dos peixes mais rápidos. Ele não espeta com a longa “espada”, e sim golpeia as presas dentro de um cardume. Ele aquece os olhos e o cérebro para enxergar melhor na água fria.",
+     "qs": [
+      {
+       "q": "Como o peixe-espada caça com sua “espada”?",
+       "a": "Golpeia os peixes de um cardume",
+       "w": [
+        "Espeta a presa como com uma lança",
+        "Escava a areia",
+        "Serra os corais"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Qual peixe é considerado o mais rápido do oceano?",
+       "a": "O agulhão-vela",
+       "w": [
+        "O peixe-espada",
+        "O tubarão-mako",
+        "O atum"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Para que o peixe-espada aquece os olhos e o cérebro?",
+      "a": "Para enxergar melhor no frio das profundezas",
+      "w": [
+       "Para assustar os tubarões",
+       "Para brilhar",
+       "Para não congelar na superfície"
+      ],
+      "x": "Um órgão especial de músculo modificado aquece os olhos 10–15 °C acima da água. Um olho quente reage mais rápido a uma presa em movimento.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "whiteshark",
+     "e": "🦈",
+     "name": "Tubarão-branco",
+     "fact": "O tubarão-branco é o maior peixe predador, com até 6 metros. Ele sente o cheiro de uma gota de sangue em muitíssima água e percebe o campo elétrico da presa.",
+     "qs": [
+      {
+       "q": "Que órgão permite ao tubarão perceber o campo elétrico da presa?",
+       "a": "As ampolas de Lorenzini do focinho",
+       "w": [
+        "A linha lateral da cauda",
+        "As nadadeiras",
+        "As brânquias"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Quantas fileiras de dentes um tubarão pode ter?",
+       "a": "Várias: cada dente perdido é trocado por um novo",
+       "w": [
+        "Uma só para a vida toda",
+        "Exatamente duas, em cima e embaixo",
+        "Nenhuma, tem placas de osso"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "O que acontece com um tubarão-branco se ele for virado de barriga para cima?",
+      "a": "Entra num transe chamado imobilidade tônica",
+      "w": [
+       "Afunda na hora",
+       "Começa a brilhar",
+       "Nada"
+      ],
+      "x": "Um tubarão de barriga para cima fica imóvel por alguns minutos. Os cientistas aproveitam isso, e pelo jeito as orcas também: elas viram os tubarões-brancos e comem o fígado deles.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "lionfish",
+     "e": "🐟",
+     "name": "Peixe-leão",
+     "fact": "O peixe-leão é um peixe venenoso com longas nadadeiras como plumas. Depois de escapar de aquários para o Caribe e a Flórida, virou ali um invasor perigoso, e hoje já chegou também ao litoral do Brasil.",
+     "qs": [
+      {
+       "q": "O que torna o peixe-leão perigoso?",
+       "a": "Os espinhos venenosos das nadadeiras",
+       "w": [
+        "As descargas elétricas",
+        "Os dentes afiados",
+        "Cospe água fervendo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como o peixe-leão chegou ao Caribe, onde antes não vivia?",
+       "a": "Foi solto de aquários",
+       "w": [
+        "Foi levado para combater os tubarões",
+        "Um furacão o trouxe da África",
+        "Chegou nadando por um canal"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Como a Flórida propõe combater a invasão do peixe-leão?",
+      "a": "Pescá-lo e comê-lo",
+      "w": [
+       "Envenená-lo",
+       "Soltar tubarões",
+       "Pôr redes submarinas ao longo da costa"
+      ],
+      "x": "A carne do peixe-leão é saborosa e segura; o veneno fica só nos espinhos. A Flórida organiza torneios de pesca do peixe-leão, e os restaurantes o colocam no cardápio.",
+      "lv": 3
+     }
+    }
+   ]
+  }
+ ]
+}

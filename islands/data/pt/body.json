@@ -1,0 +1,1812 @@
+{
+ "lessons": [
+  {
+   "title": "Ossos e músculos",
+   "items": [
+    {
+     "id": "skeleton",
+     "e": "🦴",
+     "name": "Esqueleto",
+     "fact": "Um adulto tem 206 ossos, mas um recém-nascido tem uns 300: alguns se soldam com o tempo. Mais da metade dos seus ossos fica nas mãos e nos pés.",
+     "qs": [
+      {
+       "q": "Quantos ossos tem uma pessoa adulta?",
+       "a": "206",
+       "w": [
+        "186",
+        "230",
+        "312"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Onde fica mais da metade dos seus ossos?",
+       "a": "Nas mãos e nos pés",
+       "w": [
+        "Na coluna",
+        "No crânio",
+        "Na caixa torácica"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 0
+    },
+    {
+     "id": "femur",
+     "e": "🦵",
+     "name": "Fêmur",
+     "fact": "O fêmur, o osso da coxa, é o mais longo e resistente. Ele aguenta a pressão quase como o concreto.",
+     "qs": [
+      {
+       "q": "Qual osso é o mais longo?",
+       "a": "O fêmur",
+       "w": [
+        "A tíbia",
+        "O úmero",
+        "A coluna"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Com o que se compara a resistência do fêmur?",
+       "a": "Com o concreto",
+       "w": [
+        "Com a madeira",
+        "Com o alumínio",
+        "Com a borracha"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 1
+    },
+    {
+     "id": "stapes",
+     "e": "👂",
+     "name": "Estribo",
+     "fact": "O menor osso é o estribo, no ouvido médio, com uns 3 mm. Junto com o martelo e a bigorna, ele transmite o som.",
+     "qs": [
+      {
+       "q": "Onde fica o menor osso do corpo?",
+       "a": "No ouvido médio",
+       "w": [
+        "No dedinho do pé",
+        "No nariz",
+        "Na garganta"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que ossos transmitem o som junto com o estribo?",
+       "a": "O martelo e a bigorna",
+       "w": [
+        "O hioide e a clavícula",
+        "A escápula e o cóccix",
+        "Uma costela e o esterno"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 2
+    },
+    {
+     "id": "muscles",
+     "e": "💪",
+     "name": "Músculos",
+     "fact": "O corpo tem uns 640 músculos. O mais forte para o seu tamanho é o da mandíbula, e o maior, o glúteo máximo.",
+     "qs": [
+      {
+       "q": "Qual músculo é o mais forte para o seu tamanho?",
+       "a": "O da mandíbula",
+       "w": [
+        "O bíceps",
+        "A panturrilha",
+        "O coração"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Qual músculo é o maior?",
+       "a": "O glúteo máximo",
+       "w": [
+        "O grande dorsal",
+        "O quadríceps",
+        "O diafragma"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 3
+    },
+    {
+     "id": "tendon",
+     "e": "🦶",
+     "name": "Tendão de Aquiles",
+     "fact": "O tendão de Aquiles é o mais forte do corpo: aguenta cargas de várias vezes o peso de uma pessoa. Ele tem o nome de Aquiles, um herói dos mitos gregos.",
+     "qs": [
+      {
+       "q": "Por que o tendão de Aquiles tem esse nome?",
+       "a": "Por causa de um herói dos mitos gregos",
+       "w": [
+        "Por causa de um médico chamado Aquiles",
+        "Pela palavra grega para “calcanhar”",
+        "Por causa de um corredor famoso"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Onde fica o tendão de Aquiles?",
+       "a": "Acima do calcanhar",
+       "w": [
+        "No pulso",
+        "Atrás do joelho",
+        "No ombro"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 4
+    },
+    {
+     "id": "joints",
+     "e": "🦿",
+     "name": "Articulações",
+     "fact": "A articulação mais móvel é o ombro: o braço pode dar quase uma volta completa. Mas é também a que se desloca com mais facilidade.",
+     "qs": [
+      {
+       "q": "Qual articulação é a mais móvel?",
+       "a": "O ombro",
+       "w": [
+        "O joelho",
+        "O quadril",
+        "O cotovelo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que desvantagem tem a articulação mais móvel?",
+       "a": "Desloca-se com mais facilidade",
+       "w": [
+        "Envelhece antes",
+        "Não dobra no inverno",
+        "Atrapalha a respiração"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 5
+    }
+   ]
+  },
+  {
+   "title": "Coração e sangue",
+   "items": [
+    {
+     "id": "heart",
+     "e": "🫀",
+     "name": "Coração",
+     "fact": "O coração bate umas 100 000 vezes por dia e bombeia uns 7000 litros de sangue, o que cabe num caminhão-pipa.",
+     "qs": [
+      {
+       "q": "Quantas vezes por dia o coração bate?",
+       "a": "Umas 100 000",
+       "w": [
+        "Umas 10 000",
+        "Um milhão",
+        "Umas 1000"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quanto sangue o coração bombeia num dia?",
+       "a": "Uns 7000 litros",
+       "w": [
+        "Uns 70 litros",
+        "Uns 700 litros",
+        "Uns 70 000 litros"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 6
+    },
+    {
+     "id": "blood",
+     "e": "🩸",
+     "name": "Sangue",
+     "fact": "Um adulto tem uns 5 litros de sangue. Os glóbulos vermelhos vivem uns 120 dias e depois são desmontados no baço e no fígado.",
+     "qs": [
+      {
+       "q": "Quanto sangue tem um adulto?",
+       "a": "Uns 5 litros",
+       "w": [
+        "Um litro",
+        "Uns 12 litros",
+        "Uns 20 litros"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quanto tempo vive um glóbulo vermelho?",
+       "a": "Uns 120 dias",
+       "w": [
+        "Um dia",
+        "Uns 10 anos",
+        "A vida toda"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 7
+    },
+    {
+     "id": "vessels",
+     "e": "🛣️",
+     "name": "Vasos sanguíneos",
+     "fact": "Se puséssemos em fila todos os vasos sanguíneos de um adulto, eles dariam umas duas voltas e meia na Terra: uns 100 000 km.",
+     "qs": [
+      {
+       "q": "Quanto medem ao todo os vasos sanguíneos de um adulto?",
+       "a": "Uns 100 000 km",
+       "w": [
+        "Uns 100 km",
+        "Uns 1000 km",
+        "Um milhão de km"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como se chamam os vasos sanguíneos mais finos?",
+       "a": "Capilares",
+       "w": [
+        "Artérias",
+        "Veias",
+        "Aortas"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 8
+    },
+    {
+     "id": "bloodtypes",
+     "e": "🧪",
+     "name": "Tipos sanguíneos",
+     "fact": "Os tipos sanguíneos foram descobertos por Karl Landsteiner em 1901, e por isso ele ganhou o Prêmio Nobel. As pessoas do tipo O são chamadas de doadoras universais.",
+     "qs": [
+      {
+       "q": "Quem descobriu os tipos sanguíneos?",
+       "a": "Karl Landsteiner",
+       "w": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Ivan Pavlov"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Que sangue pode ser dado a quase qualquer pessoa?",
+       "a": "O do tipo O",
+       "w": [
+        "O do tipo AB",
+        "O do tipo A",
+        "O do tipo B"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 9
+    },
+    {
+     "id": "lungs",
+     "e": "🫁",
+     "name": "Pulmões",
+     "fact": "Se estendêssemos todos os minúsculos sacos de ar dos pulmões, eles cobririam uns 70 m², como um apartamento pequeno. O pulmão direito é maior que o esquerdo, porque o coração ocupa espaço à esquerda.",
+     "qs": [
+      {
+       "q": "Qual pulmão é maior?",
+       "a": "O direito",
+       "w": [
+        "O esquerdo",
+        "São iguais",
+        "Depende da pessoa"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Por que o pulmão esquerdo é menor?",
+       "a": "Tem o coração ao lado",
+       "w": [
+        "Ali fica o fígado",
+        "Ali fica o estômago",
+        "Respiramos menos com ele"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 10
+    },
+    {
+     "id": "aorta",
+     "e": "🚰",
+     "name": "Aorta",
+     "fact": "A aorta é a maior artéria, quase tão grossa quanto uma mangueira de jardim. O sangue corre por ela a cerca de um metro por segundo.",
+     "qs": [
+      {
+       "q": "Qual artéria é a maior?",
+       "a": "A aorta",
+       "w": [
+        "A carótida",
+        "A femoral",
+        "A veia pulmonar"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Com o que se compara a grossura da aorta?",
+       "a": "Com uma mangueira de jardim",
+       "w": [
+        "Com um fio de cabelo",
+        "Com um lápis",
+        "Com um tronco"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 11
+    }
+   ]
+  },
+  {
+   "title": "Os sentidos",
+   "items": [
+    {
+     "id": "eyes",
+     "e": "👁️",
+     "name": "Olhos",
+     "fact": "O olho distingue cerca de um milhão de tons de cor. A retina tem um ponto cego, mas o cérebro “preenche” a imagem sem percebermos.",
+     "qs": [
+      {
+       "q": "Quantos tons de cor, mais ou menos, o olho humano distingue?",
+       "a": "Cerca de um milhão",
+       "w": [
+        "Uns mil",
+        "Uns 100",
+        "Uns bilhão"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que o cérebro faz com o ponto cego?",
+       "a": "Preenche a imagem",
+       "w": [
+        "Deixa preto",
+        "Pinta de branco",
+        "Nada, nós o vemos"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 12
+    },
+    {
+     "id": "ears",
+     "e": "👂",
+     "name": "Ouvidos",
+     "fact": "As pessoas ouvem sons de uns 20 a 20 000 hertz. Com a idade o limite de cima baixa, então os adolescentes ouvem um “apito” agudo que os adultos não ouvem.",
+     "qs": [
+      {
+       "q": "Qual é a faixa da audição humana?",
+       "a": "20–20 000 Hz",
+       "w": [
+        "2–2000 Hz",
+        "200–200 000 Hz",
+        "1–100 Hz"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que acontece com a audição com a idade?",
+       "a": "Deixamos de ouvir os sons agudos",
+       "w": [
+        "Começamos a ouvir ultrassons",
+        "Nada muda",
+        "Deixamos de ouvir os graves"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 13
+    },
+    {
+     "id": "nose",
+     "e": "👃",
+     "name": "Nariz",
+     "fact": "O nariz distingue entre 10 000 e um trilhão de cheiros, conforme a estimativa. Até 80% do que chamamos de sabor é, na verdade, olfato.",
+     "qs": [
+      {
+       "q": "Que parte do “sabor” é na verdade olfato?",
+       "a": "Até 80%",
+       "w": [
+        "Uns 5%",
+        "Exatamente a metade",
+        "Uns 20%"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Por que a comida fica sem graça quando você está resfriado?",
+       "a": "O olfato não funciona",
+       "w": [
+        "A língua incha",
+        "A saliva engrossa",
+        "Os dentes ficam sensíveis"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 14
+    },
+    {
+     "id": "tongue",
+     "e": "👅",
+     "name": "Língua",
+     "fact": "O mapa da língua com áreas para o doce e o amargo é um mito: todos os sabores são sentidos na língua inteira. O quinto sabor, o umami, é o do caldo de carne e do queijo parmesão.",
+     "qs": [
+      {
+       "q": "É verdade que cada sabor fica numa área diferente da língua?",
+       "a": "Não, é um mito",
+       "w": [
+        "Sim, o doce na ponta",
+        "Sim, o amargo nos lados",
+        "Só nas crianças"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chama o quinto sabor?",
+       "a": "Umami",
+       "w": [
+        "Picante",
+        "Adstringente",
+        "Condimentado"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 15
+    },
+    {
+     "id": "skin",
+     "e": "✋",
+     "name": "Pele",
+     "fact": "A pele é o maior órgão: a de um adulto pesa 3–4 kg. Uma pessoa perde umas 30 000–40 000 células mortas de pele por minuto.",
+     "qs": [
+      {
+       "q": "Qual órgão é o maior?",
+       "a": "A pele",
+       "w": [
+        "O fígado",
+        "O cérebro",
+        "Os pulmões"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quanto pesa a pele de um adulto?",
+       "a": "3–4 kg",
+       "w": [
+        "Menos de meio quilo",
+        "Um quilo",
+        "10–12 kg"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 16
+    },
+    {
+     "id": "fingerprints",
+     "e": "🔍",
+     "name": "Impressões digitais",
+     "fact": "O desenho das impressões digitais se forma antes do nascimento. Os gêmeos idênticos têm quase o mesmo DNA, mas suas digitais são diferentes. Os coalas têm digitais muito parecidas com as nossas.",
+     "qs": [
+      {
+       "q": "Os gêmeos têm as mesmas impressões digitais?",
+       "a": "Não, são diferentes",
+       "w": [
+        "Sim, sempre",
+        "Sim, se forem idênticos",
+        "Só nos polegares"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que animal tem impressões digitais como as humanas?",
+       "a": "O coala",
+       "w": [
+        "O cachorro",
+        "O gato",
+        "O golfinho"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 17
+    }
+   ]
+  },
+  {
+   "title": "Cérebro e nervos",
+   "items": [
+    {
+     "id": "brain",
+     "e": "🧠",
+     "name": "Cérebro",
+     "fact": "O cérebro pesa uns 1,4 kg, 2% do peso do corpo, mas gasta cerca de 20% de toda a energia. A ideia de que só usamos 10% do cérebro é um mito.",
+     "qs": [
+      {
+       "q": "Que parte da energia do corpo o cérebro gasta?",
+       "a": "Cerca de 20%",
+       "w": [
+        "Uns 2%",
+        "A metade",
+        "Uns 10%"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Usamos só 10% do cérebro?",
+       "a": "Não, é um mito",
+       "w": [
+        "Sim",
+        "Só ao dormir",
+        "Só as crianças"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 18
+    },
+    {
+     "id": "neurons",
+     "e": "⚡",
+     "name": "Neurônios",
+     "fact": "O cérebro tem uns 86 bilhões de neurônios. Os sinais dos nervos mais rápidos viajam a mais de 100 m/s, mais rápido que um carro de corrida.",
+     "qs": [
+      {
+       "q": "Quantos neurônios há no cérebro?",
+       "a": "Uns 86 bilhões",
+       "w": [
+        "Uns 86 milhões",
+        "Uns 8000",
+        "Um quatrilhão"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "A que velocidade viaja um sinal nervoso?",
+       "a": "A mais de 100 m/s",
+       "w": [
+        "A um centímetro por segundo",
+        "À velocidade do som no ar",
+        "À velocidade da luz"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 19
+    },
+    {
+     "id": "hemispheres",
+     "e": "🌗",
+     "name": "Hemisférios",
+     "fact": "A metade esquerda do cérebro controla o lado direito do corpo, e a direita, o esquerdo. Dividir as pessoas em “de cérebro esquerdo” e “de cérebro direito” é um mito.",
+     "qs": [
+      {
+       "q": "O que a metade esquerda do cérebro controla?",
+       "a": "O lado direito do corpo",
+       "w": [
+        "O lado esquerdo",
+        "Só a fala",
+        "Só a visão"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "É verdade que existem pessoas “de cérebro direito”?",
+       "a": "Não, é um mito",
+       "w": [
+        "Sim, os criativos",
+        "Sim, os canhotos",
+        "Sim, uma em cada duas"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 20
+    },
+    {
+     "id": "sleep",
+     "e": "😴",
+     "name": "Sono",
+     "fact": "Durante o sono o cérebro passa as lembranças da memória de curto prazo para a de longo prazo. Depois de um dia sem dormir, uma pessoa pensa quase tão mal quanto depois de duas taças de vinho.",
+     "qs": [
+      {
+       "q": "O que o cérebro faz com as lembranças enquanto dormimos?",
+       "a": "Fixa-as",
+       "w": [
+        "Apaga tudo",
+        "Desliga",
+        "Cresce"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Com o que se compara passar um dia inteiro sem dormir?",
+       "a": "Com estar um pouco bêbado",
+       "w": [
+        "Com descansar",
+        "Com treinar",
+        "Com nada"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 21
+    },
+    {
+     "id": "memory",
+     "e": "📚",
+     "name": "Curva do esquecimento",
+     "fact": "Hermann Ebbinghaus mostrou que sem revisar esquecemos mais da metade do que é novo em um dia. Revisar em intervalos freia muito o esquecimento.",
+     "qs": [
+      {
+       "q": "Quem descobriu a curva do esquecimento?",
+       "a": "Ebbinghaus",
+       "w": [
+        "Freud",
+        "Pavlov",
+        "Jung"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "O que combate melhor o esquecimento?",
+       "a": "Revisar em intervalos",
+       "w": [
+        "Virar a noite estudando",
+        "Ler uma vez",
+        "O café"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 22
+    },
+    {
+     "id": "reflex",
+     "e": "🔔",
+     "name": "Reflexo condicionado",
+     "fact": "Ivan Pavlov ensinou cães a salivar ao ouvir uma sineta. Em 1904 ele foi o primeiro russo a ganhar o Prêmio Nobel, pelo trabalho sobre a digestão.",
+     "qs": [
+      {
+       "q": "O que fazia os cães de Pavlov salivarem?",
+       "a": "O som de uma sineta",
+       "w": [
+        "A luz de uma lâmpada",
+        "O cheiro do café",
+        "A palavra “passeio”"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Por que Ivan Pavlov ganhou o Prêmio Nobel de 1904?",
+       "a": "Pelos estudos da digestão",
+       "w": [
+        "Por descobrir os tipos sanguíneos",
+        "Por inventar o estetoscópio",
+        "Por descobrir a penicilina"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 23
+    }
+   ]
+  },
+  {
+   "title": "Comida e metabolismo",
+   "items": [
+    {
+     "id": "teeth",
+     "e": "🦷",
+     "name": "Dentes",
+     "fact": "O esmalte dos dentes é a substância mais dura do corpo, mas não se regenera. Os tubarões trocam os dentes a vida toda, e as pessoas, só uma vez.",
+     "qs": [
+      {
+       "q": "Qual é a substância mais dura do corpo?",
+       "a": "O esmalte dos dentes",
+       "w": [
+        "O fêmur",
+        "A unha",
+        "A cartilagem"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quantas vezes na vida uma pessoa troca os dentes?",
+       "a": "Uma",
+       "w": [
+        "Nunca",
+        "Três",
+        "A cada 10 anos"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 24
+    },
+    {
+     "id": "stomach",
+     "e": "🍲",
+     "name": "Estômago",
+     "fact": "O ácido do estômago é tão forte que consegue dissolver metal, por isso a parede do estômago se renova a cada poucos dias. Começamos a nos sentir satisfeitos uns 20 minutos depois de comer.",
+     "qs": [
+      {
+       "q": "Quanto tempo leva para começar a se sentir satisfeito?",
+       "a": "Uns 20 minutos",
+       "w": [
+        "Na hora",
+        "2 horas",
+        "Um dia inteiro"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Por que a parede do estômago se renova com tanta frequência?",
+       "a": "O ácido a vai desgastando",
+       "w": [
+        "Ela está crescendo",
+        "Para enxergar melhor",
+        "Os micróbios a comem"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 25
+    },
+    {
+     "id": "intestine",
+     "e": "🌀",
+     "name": "Intestinos",
+     "fact": "Os intestinos medem uns 7 metros. Neles vivem uns 40 trilhões de bactérias, mais ou menos tantas quanto as células do nosso corpo.",
+     "qs": [
+      {
+       "q": "Quanto medem os intestinos?",
+       "a": "Uns 7 metros",
+       "w": [
+        "Uns 70 cm",
+        "Uns 70 metros",
+        "Um metro"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quantas bactérias vivem nos intestinos?",
+       "a": "Uns 40 trilhões",
+       "w": [
+        "Umas 40",
+        "Umas 4000",
+        "Nenhuma"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 26
+    },
+    {
+     "id": "vitamins",
+     "e": "🍊",
+     "name": "Vitaminas",
+     "fact": "O escorbuto, a doença dos marinheiros, vem da falta de vitamina C. Os britânicos davam limas aos marinheiros, e por isso eles ganharam o apelido de “limeys”.",
+     "qs": [
+      {
+       "q": "A falta de qual vitamina causa o escorbuto?",
+       "a": "Vitamina C",
+       "w": [
+        "Vitamina D",
+        "Vitamina A",
+        "Vitamina B12"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que os britânicos davam aos marinheiros contra o escorbuto?",
+       "a": "Limas",
+       "w": [
+        "Rum",
+        "Mel",
+        "Alho"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 27
+    },
+    {
+     "id": "water",
+     "e": "💧",
+     "name": "Água",
+     "fact": "O corpo de um adulto é cerca de 60% água. Perder só 2% dessa água já piora a atenção e a memória.",
+     "qs": [
+      {
+       "q": "Que parte do corpo é água?",
+       "a": "Cerca de 60%",
+       "w": [
+        "Uns 10%",
+        "Uns 90%",
+        "Uns 30%"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quanta perda de água já piora a atenção?",
+       "a": "Cerca de 2%",
+       "w": [
+        "Uns 20%",
+        "A metade",
+        "Não piora"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 28
+    },
+    {
+     "id": "liver",
+     "e": "🫘",
+     "name": "Fígado",
+     "fact": "O fígado consegue crescer de novo mesmo que só reste um quarto dele. Ele faz mais de 500 trabalhos diferentes.",
+     "qs": [
+      {
+       "q": "Quanto fígado basta para ele crescer de novo?",
+       "a": "Um quarto",
+       "w": [
+        "Todo",
+        "A metade",
+        "Ele não cresce de novo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quantos trabalhos o fígado faz?",
+       "a": "Mais de 500",
+       "w": [
+        "Um",
+        "Uns 10",
+        "Exatamente 50"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 29
+    }
+   ]
+  },
+  {
+   "title": "Medicina e descobertas",
+   "items": [
+    {
+     "id": "penicillin",
+     "e": "🧫",
+     "name": "Penicilina",
+     "fact": "Em 1928 Alexander Fleming viu que um mofo tinha matado as bactérias de uma placa de Petri esquecida. Assim foi descoberto o primeiro antibiótico.",
+     "qs": [
+      {
+       "q": "Como a penicilina foi descoberta?",
+       "a": "Por um mofo numa placa esquecida",
+       "w": [
+        "Numa explosão",
+        "Num sonho",
+        "Na casca de uma árvore"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem descobriu a penicilina?",
+       "a": "Alexander Fleming",
+       "w": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Edward Jenner"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 30
+    },
+    {
+     "id": "vaccine",
+     "e": "💉",
+     "name": "A primeira vacina",
+     "fact": "Em 1796 Edward Jenner protegeu um menino da varíola usando a varíola das vacas. Daí vem a palavra “vacina”: da palavra latina para “vaca”.",
+     "qs": [
+      {
+       "q": "De onde vem a palavra “vacina”?",
+       "a": "Da palavra latina para “vaca”",
+       "w": [
+        "Da palavra “picada”",
+        "Da palavra “proteção”",
+        "Do nome de um médico"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Contra que doença a primeira vacina protegia?",
+       "a": "A varíola",
+       "w": [
+        "A gripe",
+        "O sarampo",
+        "A peste"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 31
+    },
+    {
+     "id": "xray",
+     "e": "🩻",
+     "name": "Raios X",
+     "fact": "Wilhelm Röntgen descobriu os raios X por acaso em 1895. A primeira radiografia mostrava a mão da esposa dele com a aliança.",
+     "qs": [
+      {
+       "q": "O que aparecia na primeira radiografia?",
+       "a": "A mão da esposa com uma aliança",
+       "w": [
+        "O crânio de um cachorro",
+        "O pé do cientista",
+        "Uma moeda"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como Röntgen chamou seus raios?",
+       "a": "Raios X",
+       "w": [
+        "Raios Röntgen",
+        "Raios alfa",
+        "Raios quentes"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 32
+    },
+    {
+     "id": "dna",
+     "e": "🧬",
+     "name": "DNA",
+     "fact": "Se esticássemos o DNA de todas as células de uma pessoa, ele chegaria ao Sol e voltaria centenas de vezes. Compartilhamos cerca de 98% dos genes com os chimpanzés.",
+     "qs": [
+      {
+       "q": "Quantos genes os humanos e os chimpanzés compartilham?",
+       "a": "Cerca de 98%",
+       "w": [
+        "A metade",
+        "Uns 10%",
+        "Exatamente 100%"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que forma tem uma molécula de DNA?",
+       "a": "Dupla hélice",
+       "w": [
+        "Quadrado",
+        "Anel",
+        "Estrela"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 33
+    },
+    {
+     "id": "vitalbrazil",
+     "e": "🐍",
+     "name": "Vital Brazil",
+     "fact": "O médico mineiro Vital Brazil criou no Instituto Butantan, em São Paulo, soros contra o veneno de cobras. Ele descobriu que cada tipo de veneno precisa de um soro próprio.",
+     "qs": [
+      {
+       "q": "O que Vital Brazil descobriu sobre os soros contra veneno de cobra?",
+       "a": "Cada tipo de veneno precisa de um soro específico",
+       "w": [
+        "Um só soro serve para todas as cobras",
+        "O soro é feito de plantas",
+        "O veneno se cura sozinho"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que instituto de São Paulo, famoso pelas cobras e pelos soros, foi dirigido por Vital Brazil?",
+       "a": "Instituto Butantan",
+       "w": [
+        "Instituto Oswaldo Cruz",
+        "Museu do Ipiranga",
+        "Instituto Adolfo Lutz"
+       ],
+       "lv": 3,
+       "x": "O soro é feito com o sangue de cavalos que recebem doses pequenas de veneno e produzem defesas. O soro contra a cascavel não salva quem foi picado por uma jararaca, e foi Vital Brazil quem mostrou isso, no começo do século XX."
+      }
+     ]
+    },
+    {
+     "id": "stethoscope",
+     "e": "🩺",
+     "name": "Estetoscópio",
+     "fact": "O estetoscópio foi inventado por René Laennec em 1816: ele ficava sem graça de encostar a orelha no peito de uma paciente, então enrolou uma folha de papel em forma de tubo.",
+     "qs": [
+      {
+       "q": "De que era feito o primeiro estetoscópio?",
+       "a": "De papel enrolado",
+       "w": [
+        "De chifre",
+        "De metal",
+        "De vidro"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quem inventou o estetoscópio?",
+       "a": "René Laennec",
+       "w": [
+        "Hipócrates",
+        "Avicena",
+        "André Vesálio"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 35
+    }
+   ]
+  },
+  {
+   "title": "Imunidade",
+   "items": [
+    {
+     "id": "immunity",
+     "e": "🛡️",
+     "name": "Sistema imunológico",
+     "fact": "O sistema imunológico protege o corpo dos micróbios. Os glóbulos brancos encontram os invasores e os destroem, e depois os “lembram” para agir mais rápido da próxima vez.",
+     "qs": [
+      {
+       "q": "Que células do sangue combatem os micróbios?",
+       "a": "Os glóbulos brancos",
+       "w": [
+        "Os glóbulos vermelhos",
+        "As plaquetas",
+        "Os neurônios"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Por que a catapora costuma dar só uma vez?",
+       "a": "O sistema imunológico lembra o vírus",
+       "w": [
+        "O vírus morre para sempre",
+        "A pele fica mais grossa",
+        "Todos são vacinados ao nascer"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "Como se chamam as proteínas que o sistema imunológico fabrica contra um micróbio específico?",
+      "a": "Anticorpos",
+      "w": [
+       "Hormônios",
+       "Enzimas",
+       "Vitaminas"
+      ],
+      "x": "Os anticorpos são proteínas em forma de Y. Cada um se encaixa no seu micróbio como uma chave numa fechadura e o marca para ser destruído. Uma vacina ensina o corpo a fabricar anticorpos antes.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "fever",
+     "e": "🌡️",
+     "name": "Temperatura do corpo",
+     "fact": "A temperatura normal do corpo é de uns 37 °C. Quando você está doente, o corpo a aumenta de propósito: muitos micróbios não gostam do calor, e o sistema imunológico trabalha mais rápido.",
+     "qs": [
+      {
+       "q": "Que temperatura do corpo é considerada normal numa pessoa?",
+       "a": "Uns 37 °C",
+       "w": [
+        "Uns 34 °C",
+        "Uns 38,5 °C",
+        "Uns 40 °C"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Por que o corpo aumenta a temperatura quando você está doente?",
+       "a": "O calor freia os micróbios e acelera a imunidade",
+       "w": [
+        "Para dormir mais cedo",
+        "É sempre um erro do corpo",
+        "Para emagrecer"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "Que parte do cérebro funciona como o “termostato” do corpo?",
+      "a": "O hipotálamo",
+      "w": [
+       "O cerebelo",
+       "O córtex frontal",
+       "O bulbo"
+      ],
+      "x": "O hipotálamo mede a temperatura do sangue e dá ordens: tremer para esquentar ou suar para esfriar. Durante uma doença, certas substâncias do sistema imunológico sobem a regulagem dele.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "antibiotics",
+     "e": "💊",
+     "name": "Antibióticos e vírus",
+     "fact": "Os antibióticos matam bactérias, mas não servem contra vírus. Por isso resfriados e gripe não são tratados com antibióticos.",
+     "qs": [
+      {
+       "q": "Os antibióticos servem contra a gripe?",
+       "a": "Não: a gripe é um vírus, e os antibióticos agem contra bactérias",
+       "w": [
+        "Sim, sempre",
+        "Só nas crianças",
+        "Só se tomar dois comprimidos juntos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que é menor: um vírus ou uma bactéria?",
+       "a": "Um vírus",
+       "w": [
+        "Uma bactéria",
+        "Têm o mesmo tamanho",
+        "Depende do tempo"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "Por que é perigoso parar um tratamento de antibióticos no meio?",
+      "a": "As bactérias que sobrevivem podem ficar resistentes",
+      "w": [
+       "O antibiótico vai começar a prejudicar o fígado",
+       "A doença vai virar um vírus",
+       "A imunidade vai enfraquecer para sempre"
+      ],
+      "x": "As bactérias mais fortes sobrevivem a um tratamento curto e se multiplicam. Assim surgem as superbactérias, que os antibióticos comuns não conseguem deter. A Organização Mundial da Saúde considera isso uma das maiores ameaças à saúde.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "allergy",
+     "e": "🤧",
+     "name": "Alergias",
+     "fact": "Uma alergia é um erro do sistema imunológico: ele ataca o pólen, o pelo dos bichos de estimação ou alimentos inofensivos como se fossem inimigos. Isso causa espirros, coceira e coriza.",
+     "qs": [
+      {
+       "q": "O que é uma alergia?",
+       "a": "O sistema imunológico ataca algo inofensivo",
+       "w": [
+        "Uma doença viral contagiosa",
+        "Falta de vitaminas na primavera",
+        "Uma intoxicação alimentar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chama popularmente a alergia de estação ao pólen?",
+       "a": "Febre do feno",
+       "w": [
+        "Gastrite",
+        "Amigdalite",
+        "Bronquite"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "Que substância as células soltam numa alergia e causa inchaço e coceira?",
+      "a": "A histamina",
+      "w": [
+       "A adrenalina",
+       "A insulina",
+       "A serotonina"
+      ],
+      "x": "Células do sistema imunológico chamadas mastócitos soltam histamina. Ela alarga os vasos sanguíneos e causa inchaço, espirros e coceira. Por isso muitos remédios para alergia se chamam anti-histamínicos.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "oswaldocruz",
+     "e": "💉",
+     "name": "Oswaldo Cruz",
+     "fact": "O médico sanitarista Oswaldo Cruz combateu a febre amarela, a peste e a varíola no Rio de Janeiro no começo do século XX. A vacinação obrigatória contra a varíola, em 1904, provocou uma revolta na cidade.",
+     "qs": [
+      {
+       "q": "Que revolta estourou no Rio de Janeiro em 1904 contra a vacinação obrigatória?",
+       "a": "A Revolta da Vacina",
+       "w": [
+        "A Revolta da Chibata",
+        "A Inconfidência Mineira",
+        "A Cabanagem"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que doença foi totalmente erradicada graças à vacinação, segundo a OMS?",
+       "a": "A varíola",
+       "w": [
+        "O sarampo",
+        "A gripe",
+        "A catapora"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Em que ano a OMS declarou a varíola erradicada?",
+      "a": "1980",
+      "w": [
+       "1945",
+       "1961",
+       "2000"
+      ],
+      "lv": 4,
+      "x": "O último caso natural de varíola no mundo foi na Somália, em 1977; no Brasil, em 1971. É a única doença humana vencida por completo com vacinas. A Fiocruz, a grande instituição de pesquisa em saúde do Brasil, leva o nome de Oswaldo Cruz."
+     }
+    },
+    {
+     "id": "handwash",
+     "e": "🧼",
+     "name": "Lavar as mãos",
+     "fact": "Lavar as mãos com sabão é uma das melhores defesas contra infecções. É preciso lavá-las por pelo menos 20 segundos, o tempo de cantar duas vezes “Parabéns pra você”.",
+     "qs": [
+      {
+       "q": "Por quantos segundos é preciso lavar as mãos com sabão?",
+       "a": "Pelo menos 20",
+       "w": [
+        "2–3",
+        "5",
+        "120"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como o sabão ajuda contra muitos vírus?",
+       "a": "Rompe a camada externa de gordura deles",
+       "w": [
+        "Assusta-os com o cheiro",
+        "Congela-os",
+        "Tinge-os"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "Que médico do século XIX mostrou que lavar as mãos salvava as mães que tinham acabado de dar à luz, mas foi ridicularizado pelos colegas?",
+      "a": "Ignaz Semmelweis",
+      "w": [
+       "Louis Pasteur",
+       "Edward Jenner",
+       "Robert Koch"
+      ],
+      "x": "Em 1847 Semmelweis fez os médicos de um hospital de Viena lavarem as mãos com água clorada, e as mortes das mães despencaram. Os colegas não acreditaram nele, e o reconhecimento só veio depois da sua morte.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Crescimento e genes",
+   "items": [
+    {
+     "id": "cell",
+     "e": "🔬",
+     "name": "Células",
+     "fact": "O corpo humano é formado por dezenas de trilhões de células. Todo dia bilhões de células velhas morrem e são trocadas por novas.",
+     "qs": [
+      {
+       "q": "De que são feitos todos os seres vivos?",
+       "a": "De células",
+       "w": [
+        "De átomos de ferro",
+        "De água e ar",
+        "De cristais"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quantas células, mais ou menos, tem o corpo de um adulto?",
+       "a": "Uns 30 trilhões",
+       "w": [
+        "Umas mil",
+        "Um milhão",
+        "Um bilhão"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Quais células do corpo humano são as maiores?",
+      "a": "Os óvulos",
+      "w": [
+       "Os neurônios",
+       "Os glóbulos vermelhos",
+       "As células da pele"
+      ],
+      "x": "Um óvulo mede uns 0,1 milímetro, então dá para vê-lo sem microscópio. Mas as células mais longas são as nervosas: uma pode ir da coluna até os dedos do pé.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "genes",
+     "e": "🧬",
+     "name": "Genes e cromossomos",
+     "fact": "Os genes são as instruções do corpo, escritas no DNA. Eles ficam empacotados em 46 cromossomos: metade vem da mãe e a outra metade do pai.",
+     "qs": [
+      {
+       "q": "Quantos cromossomos há numa célula humana normal?",
+       "a": "46",
+       "w": [
+        "23",
+        "48",
+        "64"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "De quem uma criança recebe os genes?",
+       "a": "Metade da mãe, metade do pai",
+       "w": [
+        "Só da mãe",
+        "Só do pai",
+        "Direto dos avós"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Quais cromossomos decidem se um bebê é menino ou menina?",
+      "a": "X e Y",
+      "w": [
+       "A e B",
+       "O primeiro e o segundo",
+       "Alfa e beta"
+      ],
+      "x": "As meninas têm dois cromossomos X, e os meninos, um X e um Y. A mãe sempre passa um X, e o pai, um X ou um Y, então o sexo do bebê depende da célula do pai.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "twins",
+     "e": "👯",
+     "name": "Gêmeos",
+     "fact": "Os gêmeos idênticos vêm de uma só célula fecundada que se dividiu em duas. Seus genes são quase iguais, mas suas impressões digitais são diferentes.",
+     "qs": [
+      {
+       "q": "Os gêmeos idênticos têm as mesmas impressões digitais?",
+       "a": "Não, são diferentes",
+       "w": [
+        "Sim, exatamente iguais",
+        "Só nos polegares",
+        "Não dá para tirar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se formam os gêmeos idênticos?",
+       "a": "Uma célula do embrião se divide em duas",
+       "w": [
+        "A partir de duas células diferentes",
+        "Um nasce mais tarde",
+        "Só nos trigêmeos"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Como são chamados os gêmeos que nascem unidos?",
+      "a": "Siameses",
+      "w": [
+       "Tailandeses",
+       "Chineses",
+       "Egípcios"
+      ],
+      "x": "O nome vem dos irmãos Chang e Eng Bunker, nascidos no Sião (hoje Tailândia) em 1811. Eles se mudaram para a Carolina do Norte, viveram 62 anos e tiveram 21 filhos.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "growth",
+     "e": "📏",
+     "name": "Altura",
+     "fact": "Crescemos graças a zonas de crescimento nas pontas dos ossos. Por volta dos 20–25 anos elas se fecham e paramos de crescer. De manhã somos mais altos que à noite.",
+     "qs": [
+      {
+       "q": "Quando uma pessoa é mais alta, de manhã ou à noite?",
+       "a": "De manhã",
+       "w": [
+        "À noite",
+        "Igual",
+        "Ela é mais baixa de madrugada"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Por que à noite medimos 1–2 cm a menos?",
+       "a": "Os discos da coluna se achatam durante o dia",
+       "w": [
+        "Os ossos secam com o ar",
+        "Os músculos emagrecem",
+        "A pele dos calcanhares se gasta"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Que hormônio controla o crescimento do corpo na infância?",
+      "a": "O hormônio do crescimento",
+      "w": [
+       "A insulina",
+       "A adrenalina",
+       "A melatonina"
+      ],
+      "x": "O hormônio do crescimento é fabricado pela hipófise, principalmente à noite, no sono profundo. Por isso se diz que as crianças crescem enquanto dormem.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "hair",
+     "e": "💇",
+     "name": "Cabelo e unhas",
+     "fact": "O cabelo cresce cerca de 1 cm por mês, e as unhas, uns 3 mm. As unhas das mãos crescem mais rápido que as dos pés.",
+     "qs": [
+      {
+       "q": "Onde as unhas crescem mais rápido?",
+       "a": "Nas mãos",
+       "w": [
+        "Nos pés",
+        "Igual",
+        "Nos pés no inverno"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quanto o cabelo cresce, mais ou menos, num mês?",
+       "a": "Cerca de 1 cm",
+       "w": [
+        "1 mm",
+        "5 cm",
+        "10 cm"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "De que proteína são feitos o cabelo e as unhas?",
+      "a": "Queratina",
+      "w": [
+       "Colágeno",
+       "Hemoglobina",
+       "Caseína"
+      ],
+      "x": "A queratina é uma proteína resistente; dela também são feitos os chifres, os cascos, as penas e as escamas. O cabelo e as unhas são células mortas, por isso cortá-los não dói.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lefthand",
+     "e": "✋",
+     "name": "Canhotos",
+     "fact": "Cerca de 10% das pessoas são canhotas. Ser canhoto é em parte hereditário. Antigamente os canhotos eram obrigados a usar a mão direita, mas isso não se faz mais.",
+     "qs": [
+      {
+       "q": "Que parte das pessoas é canhota?",
+       "a": "Cerca de 10%",
+       "w": [
+        "Uns 1%",
+        "Uns 30%",
+        "A metade"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que metade do cérebro controla a mão direita?",
+       "a": "A esquerda",
+       "w": [
+        "A direita",
+        "As duas igualmente",
+        "O cerebelo"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Que dia é o Dia Internacional dos Canhotos?",
+      "a": "13 de agosto",
+      "w": [
+       "1º de abril",
+       "29 de fevereiro",
+       "31 de dezembro"
+      ],
+      "x": "O Dia Internacional dos Canhotos é comemorado em 13 de agosto desde 1976. É um dia para falar de tesouras, cadernos e ferramentas feitas para canhotos.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Curiosidades do corpo",
+   "items": [
+    {
+     "id": "goosebumps",
+     "e": "🥶",
+     "name": "Pele arrepiada",
+     "fact": "O arrepio é uma lembrança dos nossos ancestrais peludos. Músculos minúsculos levantam os pelos para afofar a pelagem, que aquecia ou fazia o animal parecer maior.",
+     "qs": [
+      {
+       "q": "O que causa o arrepio na pele?",
+       "a": "Músculos minúsculos levantam os pelos",
+       "w": [
+        "Nervos que correm sob a pele",
+        "O sangue sai da pele",
+        "A pele encolhe por estar seca"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Para que o arrepio servia aos nossos ancestrais peludos?",
+       "a": "A pelagem afofada aquecia e os fazia parecer maiores",
+       "w": [
+        "Para se coçar melhor",
+        "Para ouvir o perigo",
+        "Para sacudir a água"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "Como se chama cientificamente o arrepio?",
+      "a": "Piloereção",
+      "w": [
+       "Hipotermia",
+       "Taquicardia",
+       "Hiperemia"
+      ],
+      "x": "Pilus é “pelo” em latim. Cada pelo é levantado pelo próprio músculo. O arrepio aparece com o frio, o medo e até com sua música favorita.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hiccup",
+     "e": "😮",
+     "name": "Soluço",
+     "fact": "O soluço é uma contração brusca do diafragma, o músculo que fica debaixo dos pulmões. As cordas vocais se fecham de repente e sai o “hic”.",
+     "qs": [
+      {
+       "q": "Que músculo se contrai quando você tem soluço?",
+       "a": "O diafragma",
+       "w": [
+        "O coração",
+        "A língua",
+        "Os abdominais"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De onde vem o som “hic” do soluço?",
+       "a": "As cordas vocais se fecham de repente",
+       "w": [
+        "Sai ar do estômago",
+        "A mandíbula estala",
+        "A coluna estala"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "Quanto durou o soluço de Charles Osborne, de Iowa, o recorde do Guinness?",
+      "a": "68 anos",
+      "w": [
+       "3 meses",
+       "2 anos",
+       "10 anos"
+      ],
+      "x": "Charles Osborne começou a soluçar em 1922 e só parou em 1990, um ano antes de morrer. Segundo um cálculo, ele soluçou uns 430 milhões de vezes, mas levou uma vida normal.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "yawn",
+     "e": "🥱",
+     "name": "Bocejo",
+     "fact": "O bocejo é contagioso: se vemos alguém bocejar, bocejamos também. Os cientistas acham que bocejar esfria o cérebro.",
+     "qs": [
+      {
+       "q": "Por que bocejamos ao ver outra pessoa bocejar?",
+       "a": "O bocejo é contagioso e está ligado à empatia",
+       "w": [
+        "Protege o cérebro dos vírus",
+        "É pura coincidência",
+        "Falta oxigênio no quarto"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Qual os cientistas acham que é a principal função do bocejo?",
+       "a": "Esfriar o cérebro",
+       "w": [
+        "Dar oxigênio aos pulmões",
+        "Esticar as orelhas",
+        "Acordar o estômago"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "Os cachorros “pegam” o bocejo das pessoas?",
+      "a": "Sim, principalmente o do dono",
+      "w": [
+       "Não, só o de outros cachorros",
+       "Não, cachorros não bocejam",
+       "Só os filhotes"
+      ],
+      "x": "Os experimentos mostraram que os cachorros bocejam depois de ver uma pessoa bocejar, principalmente o dono. Acredita-se que seja um sinal do apego deles às pessoas.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "sneeze",
+     "e": "🌬️",
+     "name": "Espirro",
+     "fact": "Um espirro lança o ar a até uns 150 km/h, e as gotinhas voam vários metros. Quase nunca espirramos dormindo.",
+     "qs": [
+      {
+       "q": "Dá para espirrar de olhos abertos?",
+       "a": "Dá, mas os olhos quase sempre se fecham sozinhos",
+       "w": [
+        "Não, os olhos saltariam",
+        "Só dormindo",
+        "Só se espirrar em silêncio"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Por que é quase impossível espirrar dormindo?",
+       "a": "Os nervos do espirro desligam durante o sono",
+       "w": [
+        "À noite não há poeira",
+        "O nariz não respira ao dormir",
+        "Acordamos antes"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Por que algumas pessoas espirram ao sair para a luz do sol?",
+      "a": "É um reflexo hereditário de espirro com a luz",
+      "w": [
+       "Alergia ao ultravioleta",
+       "O sol seca o nariz",
+       "É assim que o corpo se aquece"
+      ],
+      "x": "Uma em cada quatro ou cinco pessoas tem o reflexo de espirrar com a luz. O sinal da luz forte no nervo óptico passa para um nervo vizinho que provoca o espirro. Esse reflexo é hereditário.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "appendix",
+     "e": "🧩",
+     "name": "Apêndice",
+     "fact": "O apêndice é uma bolsinha que sai do intestino. Antes se achava que era inútil, mas hoje sabemos que ele guarda bactérias boas para o intestino.",
+     "qs": [
+      {
+       "q": "Para que se acredita hoje que serve o apêndice?",
+       "a": "Guarda bactérias boas para o intestino",
+       "w": [
+        "Digere as plantas duras",
+        "Fabrica glóbulos vermelhos",
+        "Guarda gordura para épocas de fome"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como se chama a inflamação do apêndice?",
+       "a": "Apendicite",
+       "w": [
+        "Gastrite",
+        "Colite",
+        "Bronquite"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "De que lado da barriga fica o apêndice na maioria das pessoas?",
+      "a": "Embaixo, à direita",
+      "w": [
+       "Embaixo, à esquerda",
+       "Em cima, no centro",
+       "Em cima, à esquerda"
+      ],
+      "x": "O apêndice sai do intestino grosso na parte de baixo e à direita da barriga. Por isso a dor da apendicite costuma ficar ali.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "blush",
+     "e": "😊",
+     "name": "Ficar vermelho",
+     "fact": "Quando ficamos vermelhos de vergonha, a adrenalina alarga os vasos sanguíneos do rosto. Os cientistas acham que é um sinal para os outros: “estou sem graça”.",
+     "qs": [
+      {
+       "q": "Por que o rosto fica vermelho quando você sente vergonha?",
+       "a": "Os vasos do rosto se alargam e se enchem de sangue",
+       "w": [
+        "A pele esquenta com os pensamentos",
+        "Aparece uma alergia",
+        "Os músculos do rosto ficam tensos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que hormônio do estresse nos faz ficar vermelhos?",
+       "a": "A adrenalina",
+       "w": [
+        "A insulina",
+        "A melatonina",
+        "O hormônio do crescimento"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Que cientista chamou o rubor de “a mais peculiar e a mais humana de todas as expressões”?",
+      "a": "Charles Darwin",
+      "w": [
+       "Sigmund Freud",
+       "Ivan Pavlov",
+       "Aristóteles"
+      ],
+      "x": "Darwin dedicou um capítulo inteiro ao rubor no livro de 1872 “A Expressão das Emoções no Homem e nos Animais”. Ele viu que pessoas de todos os povos ficam vermelhas, até as cegas de nascença.",
+      "lv": 4
+     }
+    }
+   ]
+  }
+ ]
+}
