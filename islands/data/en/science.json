@@ -1,0 +1,2206 @@
+{
+ "lessons": [
+  {
+   "title": "The Human Body",
+   "items": [
+    {
+     "id": "heart",
+     "e": "❤️",
+     "name": "Heart",
+     "fact": "The heart is a pump made of muscle, about the size of your fist. It beats about 100,000 times a day.",
+     "qs": [
+      {
+       "q": "About how many times does the heart beat in a day?",
+       "a": "100,000",
+       "w": [
+        "10,000",
+        "1,000,000",
+        "1,000"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How big is the heart?",
+       "a": "About the size of a fist",
+       "w": [
+        "The size of a watermelon",
+        "The size of a pea",
+        "The size of a soccer ball"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "About how many times does a heart beat in a lifetime?",
+      "a": "About 2.5–3 billion",
+      "w": [
+       "About 3 million",
+       "About 300 million",
+       "About 30 billion"
+      ],
+      "x": "At 70 beats a minute you get about 100,000 a day and 37 million a year. Over 75–80 years that's 2.5–3 billion.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "brain",
+     "e": "🧠",
+     "name": "Brain",
+     "fact": "The brain controls the whole body. It weighs about 3 pounds (1.4 kg) but uses a fifth of all the body's energy.",
+     "qs": [
+      {
+       "q": "What controls the whole body?",
+       "a": "The brain",
+       "w": [
+        "The heart",
+        "The stomach",
+        "The liver"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "About how much does an adult brain weigh?",
+       "a": "About 3 pounds (1.4 kg)",
+       "w": [
+        "About 3 ounces",
+        "About 11 pounds",
+        "About 22 pounds"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "The brain is about 2% of body weight. How much of the body's energy does it use?",
+      "a": "About 20%",
+      "w": [
+       "About 2%",
+       "About 50%",
+       "About 5%"
+      ],
+      "x": "Neurons constantly keep an electric charge on their membranes, which takes a lot of energy. Even during sleep the brain uses almost as much.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "skeleton",
+     "e": "🦴",
+     "name": "Skeleton",
+     "fact": "An adult has 206 bones, and a baby has about 300: some of them fuse together over time.",
+     "qs": [
+      {
+       "q": "How many bones does an adult have?",
+       "a": "206",
+       "w": [
+        "100",
+        "500",
+        "1,000"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who has more bones?",
+       "a": "A baby",
+       "w": [
+        "An adult",
+        "They have the same",
+        "Older people"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "Which bone is the smallest in the body?",
+      "a": "The stirrup in the middle ear",
+      "w": [
+       "The pinky finger bone",
+       "The tailbone",
+       "The hyoid bone"
+      ],
+      "x": "The stirrup (stapes), about 3 mm long, passes vibrations from the eardrum to the inner ear. It's shaped like a stirrup, hence the name.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lungs",
+     "e": "🫁",
+     "name": "Lungs",
+     "fact": "Your lungs take oxygen from the air. The right lung is bigger than the left: on the left there has to be room for the heart.",
+     "qs": [
+      {
+       "q": "Which gas do the lungs take from the air?",
+       "a": "Oxygen",
+       "w": [
+        "Carbon dioxide",
+        "Helium",
+        "Nitrogen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which lung is bigger?",
+       "a": "The right one",
+       "w": [
+        "The left one",
+        "They're the same",
+        "It depends on age"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "Why is the right lung bigger than the left?",
+      "a": "The heart takes up room on the left",
+      "w": [
+       "The liver pulls it down on the right",
+       "We breathe more on the right side",
+       "It isn't, they're equal"
+      ],
+      "x": "The heart sits toward the left and takes up space. The right lung has three lobes and the left has two.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "teeth",
+     "e": "🦷",
+     "name": "Teeth",
+     "fact": "Children have 20 baby teeth, and adults have 32 permanent ones. Tooth enamel is the hardest substance in the body.",
+     "qs": [
+      {
+       "q": "How many baby teeth does a child have?",
+       "a": "20",
+       "w": [
+        "32",
+        "10",
+        "28"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the hardest substance in the human body?",
+       "a": "Tooth enamel",
+       "w": [
+        "Skull bone",
+        "Fingernail",
+        "Hair"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "How many permanent teeth does an adult have, counting wisdom teeth?",
+      "a": "32",
+      "w": [
+       "28",
+       "30",
+       "36"
+      ],
+      "lv": 2
+     }
+    },
+    {
+     "id": "eye",
+     "e": "👁️",
+     "name": "Eye",
+     "fact": "We blink about 15–20 times a minute. Blinking keeps the eye moist and clean.",
+     "qs": [
+      {
+       "q": "Why do we blink?",
+       "a": "To keep the eye moist",
+       "w": [
+        "To hear better",
+        "To warm up",
+        "For no reason"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "About how many times a minute do we blink?",
+       "a": "15–20",
+       "w": [
+        "1–2",
+        "100",
+        "500"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "Why do we have a \"blind spot\"?",
+      "a": "That's where the optic nerve leaves the retina",
+      "w": [
+       "There's no lens there",
+       "It's a mark from a childhood injury",
+       "The eyelid covers it"
+      ],
+      "x": "Where the nerve leaves the eye there are no light-sensing cells. The brain fills the gap with the picture around it, so we don't notice.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Senses and Health",
+   "items": [
+    {
+     "id": "ear",
+     "e": "👂",
+     "name": "Ear",
+     "fact": "The smallest bone in the body, the stirrup, hides in your ear. It's the size of a grain of rice.",
+     "qs": [
+      {
+       "q": "Where is the smallest bone in the human body?",
+       "a": "In the ear",
+       "w": [
+        "In a finger",
+        "In the nose",
+        "In the foot"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the smallest bone called?",
+       "a": "The stirrup",
+       "w": [
+        "The collarbone",
+        "A vertebra",
+        "A phalanx"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "Which part of the body is responsible for balance?",
+      "a": "The vestibular system in the inner ear",
+      "w": [
+       "The eardrum in the middle ear",
+       "The cerebellum, without the ear",
+       "The neck muscles"
+      ],
+      "x": "Fluid moves in the semicircular canals of the inner ear. From that movement the brain knows how your head is turned.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "nose",
+     "e": "👃",
+     "name": "Nose and Smell",
+     "fact": "The nose can tell apart thousands of smells. Smell helps you taste: with a stuffy nose, food seems bland.",
+     "qs": [
+      {
+       "q": "Why does food seem tasteless when you have a cold?",
+       "a": "Your nose can't smell",
+       "w": [
+        "Your tongue falls asleep",
+        "The food goes bad",
+        "You lose your appetite"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which sense is responsible for smells?",
+       "a": "Smell",
+       "w": [
+        "Touch",
+        "Sight",
+        "Hearing"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "According to a 2014 estimate, how many smells can a person tell apart?",
+      "a": "About a trillion",
+      "w": [
+       "About 1,000",
+       "About 10,000",
+       "About a million"
+      ],
+      "x": "Scientists mixed odors and checked whether people could tell the mixtures apart. Scaling up gave about a trillion, though the method was later criticized.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "skin",
+     "e": "🖐️",
+     "name": "Skin",
+     "fact": "Skin is the largest organ of the human body. It protects the body from germs, heat and cold.",
+     "qs": [
+      {
+       "q": "Which organ is the largest in the human body?",
+       "a": "Skin",
+       "w": [
+        "The liver",
+        "The brain",
+        "The lungs"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does skin protect you from?",
+       "a": "Germs, heat and cold",
+       "w": [
+        "Only the sun",
+        "Nothing",
+        "Only water"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "Which pigment gives skin a tan?",
+      "a": "Melanin",
+      "w": [
+       "Chlorophyll",
+       "Hemoglobin",
+       "Carotene"
+      ],
+      "lv": 2
+     }
+    },
+    {
+     "id": "blood",
+     "e": "🩸",
+     "name": "Blood",
+     "fact": "Blood carries oxygen around the body. An adult has about 5 quarts (5 liters) of it. There are four main blood groups.",
+     "qs": [
+      {
+       "q": "What does blood carry around the body?",
+       "a": "Oxygen",
+       "w": [
+        "Air",
+        "Light",
+        "Sound"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many main blood groups do people have?",
+       "a": "Four",
+       "w": [
+        "Two",
+        "Ten",
+        "One"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "How long does a red blood cell live?",
+      "a": "About 120 days",
+      "w": [
+       "About a day",
+       "About 10 years",
+       "About a week"
+      ],
+      "x": "A red blood cell has no nucleus and can't repair itself. After four months the spleen and liver take it apart.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "vitamins",
+     "e": "🍊",
+     "name": "Vitamins",
+     "fact": "Vitamin C is found in rose hips, black currants, kiwis and citrus fruit. Without it sailors got scurvy.",
+     "qs": [
+      {
+       "q": "What is rich in vitamin C?",
+       "a": "Oranges and kiwis",
+       "w": [
+        "White bread and pasta",
+        "Butter",
+        "Bacon"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which disease did sailors get without vitamin C?",
+       "a": "Scurvy",
+       "w": [
+        "Strep throat",
+        "Chickenpox",
+        "The flu"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "A lack of which vitamin gave sailors scurvy?",
+      "a": "Vitamin C",
+      "w": [
+       "Vitamin A",
+       "Vitamin D",
+       "Vitamin B12"
+      ],
+      "x": "On long voyages there were no fresh fruits or vegetables. The British navy began giving sailors lemon and lime juice, which is where the nickname \"limey\" comes from.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "sleep",
+     "e": "😴",
+     "name": "Sleep",
+     "fact": "Kids need 9–12 hours of sleep. During sleep the brain stores what it learned during the day.",
+     "qs": [
+      {
+       "q": "How many hours of sleep does a schoolkid need?",
+       "a": "9–12",
+       "w": [
+        "3–4",
+        "5–6",
+        "15–18"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does the brain do during sleep?",
+       "a": "Stores what it learned",
+       "w": [
+        "Shuts off completely",
+        "Doubles in size",
+        "Nothing"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "In which stage of sleep do we have the most vivid dreams?",
+      "a": "REM sleep",
+      "w": [
+       "Deep slow-wave sleep",
+       "While falling asleep",
+       "Only right before waking"
+      ],
+      "x": "In REM (rapid eye movement) sleep the eyes move under the lids and the brain works almost like it does by day. Meanwhile the body's muscles are relaxed, so we don't \"act out\" our dreams.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Great Scientists",
+   "items": [
+    {
+     "id": "newton",
+     "e": "🍎",
+     "name": "Isaac Newton",
+     "fact": "According to legend, Newton saw an apple fall and thought about the force that pulls everything toward Earth: gravity.",
+     "qs": [
+      {
+       "q": "According to legend, what fell in front of Newton?",
+       "a": "An apple",
+       "w": [
+        "A pear",
+        "A star",
+        "A brick"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which law did Newton discover?",
+       "a": "The law of universal gravitation",
+       "w": [
+        "Conservation of energy",
+        "Archimedes' principle",
+        "Ohm's law"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "What job did Newton hold in the last decades of his life?",
+      "a": "Head of the Royal Mint",
+      "w": [
+       "Prime Minister",
+       "Archbishop of Canterbury",
+       "Admiral of the Royal Navy"
+      ],
+      "x": "From 1696 Newton worked at the Royal Mint and personally hunted down counterfeiters. Several were sent to the gallows.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "archimedes",
+     "e": "🛁",
+     "name": "Archimedes",
+     "fact": "The ancient Greek scientist Archimedes realized in his bath how water pushes objects up and shouted, \"Eureka!\"",
+     "qs": [
+      {
+       "q": "What did Archimedes shout?",
+       "a": "\"Eureka!\"",
+       "w": [
+        "\"Let's go!\"",
+        "\"Land ho!\"",
+        "\"Hooray!\""
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where did Archimedes make his discovery?",
+       "a": "In the bath",
+       "w": [
+        "In a forest",
+        "On a ship",
+        "In a library"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "According to tradition, how did Archimedes die?",
+      "a": "A Roman soldier killed him when Syracuse fell",
+      "w": [
+       "He drowned in his bath during an experiment",
+       "He fell from the city wall",
+       "He was executed for heresy"
+      ],
+      "x": "When Syracuse was captured in 212 BC, a soldier found Archimedes drawing in the sand. According to legend, he said, \"Don't disturb my circles!\"",
+      "lv": 3
+     }
+    },
+    {
+     "id": "curie",
+     "e": "☢️",
+     "name": "Marie Curie",
+     "fact": "Marie Skłodowska-Curie was the first woman to win a Nobel Prize and the only person to win Nobel Prizes in both physics and chemistry.",
+     "qs": [
+      {
+       "q": "How many Nobel Prizes did Marie Curie win?",
+       "a": "Two",
+       "w": [
+        "One",
+        "Three",
+        "None"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which country did Marie Curie name the element polonium after?",
+       "a": "Poland",
+       "w": [
+        "France",
+        "Portugal",
+        "Italy"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "What makes Marie Curie unique among Nobel winners?",
+      "a": "She won prizes in two different sciences",
+      "w": [
+       "She won three Peace Prizes",
+       "She turned down the prize",
+       "She won it after her death"
+      ],
+      "x": "Curie won the physics prize in 1903 and the chemistry prize in 1911. Others have won two prizes, but only she won them in two different natural sciences.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "pavlov",
+     "e": "🐕",
+     "name": "Ivan Pavlov",
+     "fact": "Ivan Pavlov studied reflexes in dogs and in 1904 became the first Russian to win a Nobel Prize.",
+     "qs": [
+      {
+       "q": "Which animals did Pavlov study reflexes in?",
+       "a": "Dogs",
+       "w": [
+        "Cats",
+        "Mice",
+        "Monkeys"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Pavlov was the first Russian to win what?",
+       "a": "A Nobel Prize",
+       "w": [
+        "A trip to space",
+        "An Olympic gold",
+        "An Oscar"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "What did Pavlov win the Nobel Prize for in 1904?",
+      "a": "His work on how digestion works",
+      "w": [
+       "Conditioned reflexes",
+       "Discovering vitamins",
+       "A vaccine"
+      ],
+      "x": "Pavlov studied how the stomach and digestive glands work. He studied his famous conditioned reflexes later, and he didn't win the prize for them.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pasteur",
+     "e": "💉",
+     "name": "Louis Pasteur",
+     "fact": "The Frenchman Louis Pasteur proved that germs cause disease and created a rabies vaccine. Heating milk to keep it fresh is called pasteurization.",
+     "qs": [
+      {
+       "q": "What did Louis Pasteur create?",
+       "a": "A rabies vaccine",
+       "w": [
+        "The telephone",
+        "The microscope",
+        "The battery"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is heating milk so it won't spoil called?",
+       "a": "Pasteurization",
+       "w": [
+        "Fermentation",
+        "Distillation",
+        "Gravitation"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "Which process is named after Pasteur?",
+      "a": "Pasteurization",
+      "w": [
+       "Fermentation",
+       "Sterilization",
+       "Vaccination"
+      ],
+      "x": "Pasteur showed that wine goes sour because of microbes and suggested heating it to about 140 °F (60 °C). Later the same trick was used for milk.",
+      "lv": 1
+     }
+    },
+    {
+     "id": "tesla",
+     "e": "⚡",
+     "name": "Nikola Tesla",
+     "fact": "The inventor Nikola Tesla helped the world switch to alternating current. The unit of magnetic flux density is named the tesla.",
+     "qs": [
+      {
+       "q": "What kind of electric current is Tesla's name linked to?",
+       "a": "Alternating current",
+       "w": [
+        "Direct current",
+        "Ocean current",
+        "Air current"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is named after Tesla?",
+       "a": "A unit of measurement",
+       "w": [
+        "An island",
+        "A planet",
+        "A river"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "Which kind of current did Tesla promote in the \"War of the Currents\" against Edison?",
+      "a": "Alternating",
+      "w": [
+       "Direct",
+       "Static",
+       "Pulsed"
+      ],
+      "x": "Alternating current is easy to step up with a transformer and send far. Edison backed direct current and lost: the world's power grids run on AC.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Physics All Around",
+   "items": [
+    {
+     "id": "water",
+     "e": "💧",
+     "name": "Water",
+     "fact": "Water is H₂O. It freezes at 32 °F (0 °C) and boils at 212 °F (100 °C). Ice is lighter than water, so it floats.",
+     "qs": [
+      {
+       "q": "At what temperature does water boil at sea level?",
+       "a": "212 °F (100 °C)",
+       "w": [
+        "32 °F (0 °C)",
+        "100 °F (38 °C)",
+        "400 °F (204 °C)"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why does ice float?",
+       "a": "It's lighter than water",
+       "w": [
+        "It's warm",
+        "It's hollow inside",
+        "The wind holds it up"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "At what temperature is water densest?",
+      "a": "About 39 °F (4 °C)",
+      "w": [
+       "32 °F (0 °C)",
+       "25 °F (−4 °C)",
+       "212 °F (100 °C)"
+      ],
+      "x": "Below 39 °F (4 °C) water expands again. So in winter the bottom of a lake stays at about 39 °F, and fish don't freeze.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "states",
+     "e": "🧊",
+     "name": "Three States of Matter",
+     "fact": "Matter can be solid, liquid or gas. Ice, water and steam are the same substance.",
+     "qs": [
+      {
+       "q": "What does water become when it boils?",
+       "a": "Steam",
+       "w": [
+        "Ice",
+        "Sand",
+        "Salt"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many basic states of matter do students learn?",
+       "a": "Three",
+       "w": [
+        "One",
+        "Five",
+        "Ten"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "What is it called when a substance goes straight from solid to gas?",
+      "a": "Sublimation",
+      "w": [
+       "Condensation",
+       "Melting",
+       "Crystallization"
+      ],
+      "x": "That's how dry ice \"smokes\" and how snow disappears in frosty weather. The reverse, from gas straight to solid, is called deposition: that's how frost grows.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "magnet",
+     "e": "🧲",
+     "name": "Magnet",
+     "fact": "A magnet has two poles, north and south. Like poles push apart, and opposite poles pull together. Earth is a magnet too.",
+     "qs": [
+      {
+       "q": "What do like poles of magnets do?",
+       "a": "Push apart",
+       "w": [
+        "Pull together",
+        "Glow",
+        "Heat up"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why does a compass work?",
+       "a": "Earth is a big magnet",
+       "w": [
+        "The Sun pulls it",
+        "It has a battery",
+        "The wind turns it"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "Why does a compass needle point north?",
+      "a": "It lines up with Earth's magnetic field",
+      "w": [
+       "The North Star pulls it",
+       "Iron deposits in the north pull it",
+       "Because Earth spins"
+      ],
+      "x": "Earth itself works like a giant magnet. The magnetic pole isn't in the same place as the geographic pole, and it slowly moves.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "light",
+     "e": "💡",
+     "name": "Light",
+     "fact": "Light travels at about 186,000 miles (300,000 km) per second. It takes about 8 minutes to get from the Sun to Earth.",
+     "qs": [
+      {
+       "q": "How long does light take to travel from the Sun to Earth?",
+       "a": "About 8 minutes",
+       "w": [
+        "A second",
+        "A whole day",
+        "A year"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is the fastest thing in the universe?",
+       "a": "Light",
+       "w": [
+        "Sound",
+        "A rocket",
+        "Wind"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "About how long does light take to travel from the Moon to Earth?",
+      "a": "A little over 1 second",
+      "w": [
+       "About 8 minutes",
+       "About 1 hour",
+       "No time at all"
+      ],
+      "x": "The Moon is about 239,000 miles (384,000 km) away, and light goes 186,000 miles (300,000 km) a second. That makes about 1.3 seconds.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "sound",
+     "e": "🔊",
+     "name": "Sound",
+     "fact": "Sound is vibrations in the air. There's no air in space, so it's silent there.",
+     "qs": [
+      {
+       "q": "Why is there no sound in space?",
+       "a": "There's no air there",
+       "w": [
+        "It's too cold",
+        "It's dark",
+        "There are no people"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is sound?",
+       "a": "Vibrations in the air",
+       "w": [
+        "Light",
+        "Heat",
+        "Magnetism"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "In which material does sound travel fastest?",
+      "a": "Steel",
+      "w": [
+       "Air",
+       "Vacuum",
+       "Water is fastest"
+      ],
+      "x": "In steel sound travels about 3 miles (5 km) a second, in water about 1 mile (1.5 km), and in air about 1,100 feet (340 m). The denser and stiffer the material, the faster.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rainbow",
+     "e": "🌈",
+     "name": "Rainbow",
+     "fact": "A rainbow appears when sunlight passes through raindrops. It has seven colors, remembered as ROY G. BIV: red, orange, yellow, green, blue, indigo, violet.",
+     "qs": [
+      {
+       "q": "How many colors are in a rainbow?",
+       "a": "Seven",
+       "w": [
+        "Five",
+        "Three",
+        "Ten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What do you need for a rainbow to appear?",
+       "a": "Sunshine and water drops",
+       "w": [
+        "The Moon and snow",
+        "Wind and dust",
+        "A storm at night"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "Why can you see a rainbow only with the Sun behind you?",
+      "a": "Drops reflect light back at an angle of about 42°",
+      "w": [
+       "The Sun gets in your eyes",
+       "A rainbow is the shadow of clouds",
+       "That's how polarized lenses work"
+      ],
+      "x": "Light enters a drop, bounces off its back wall and comes back out. That's why you see a rainbow only when the Sun is behind you.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Useful Inventions",
+   "items": [
+    {
+     "id": "microscope",
+     "e": "🔬",
+     "name": "Microscope",
+     "fact": "Antonie van Leeuwenhoek ground his own lenses and was the first to see microbes in a drop of water through a microscope.",
+     "qs": [
+      {
+       "q": "What did Leeuwenhoek see in a drop of water?",
+       "a": "Microbes",
+       "w": [
+        "Little fish",
+        "Stars",
+        "Dust"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is a microscope for?",
+       "a": "Looking at very tiny things",
+       "w": [
+        "Looking at stars",
+        "Measuring heat",
+        "Listening to the heart"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "Who first saw bacteria through a microscope?",
+      "a": "Antonie van Leeuwenhoek",
+      "w": [
+       "Robert Hooke",
+       "Louis Pasteur",
+       "Galileo Galilei"
+      ],
+      "x": "The Dutch cloth merchant Leeuwenhoek ground his own lenses, and in the 1670s he spotted \"little animals\" in a drop of water and in plaque from teeth.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "compass",
+     "e": "🧭",
+     "name": "Compass",
+     "fact": "The first compasses were invented in ancient China. A compass needle always points north.",
+     "qs": [
+      {
+       "q": "Which way does a compass needle point?",
+       "a": "North",
+       "w": [
+        "South",
+        "At the Sun",
+        "Anywhere"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where was the compass invented?",
+       "a": "Ancient China",
+       "w": [
+        "Ancient Egypt",
+        "England",
+        "Russia"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "Where was the magnetic compass invented?",
+      "a": "China",
+      "w": [
+       "Greece",
+       "Egypt",
+       "Portugal"
+      ],
+      "x": "The first Chinese compasses were a magnetic spoon on a smooth bronze plate. People began using them to navigate at sea around the 11th century.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "celsius",
+     "e": "🌡️",
+     "name": "Thermometer",
+     "fact": "Swedish scientist Anders Celsius created the temperature scale where 0 is freezing and 100 is boiling. The US mostly uses Fahrenheit, where water freezes at 32 and boils at 212.",
+     "qs": [
+      {
+       "q": "Which temperature scale do most countries in the world use?",
+       "a": "Celsius",
+       "w": [
+        "Fahrenheit",
+        "Kelvin",
+        "Newton"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does 0 mean on the Celsius scale?",
+       "a": "Water freezes",
+       "w": [
+        "Water boils",
+        "The hottest weather",
+        "Nothing"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "How did Celsius himself set 0 and 100 on his scale?",
+      "a": "Backward: 0 was boiling, 100 was freezing",
+      "w": [
+       "Same as today",
+       "0 was body temperature",
+       "100 was body temperature"
+      ],
+      "x": "In 1742 Celsius had water boiling at 0 and freezing at 100. After his death the scale was flipped.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "photo",
+     "e": "📷",
+     "name": "Photography",
+     "fact": "The first photograph was made in France around 1826. It took hours to take.",
+     "qs": [
+      {
+       "q": "How long did it take to take the first photograph?",
+       "a": "Several hours",
+       "w": [
+        "A second",
+        "A minute",
+        "A year"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which country was the first photograph made?",
+       "a": "France",
+       "w": [
+        "Japan",
+        "The USA",
+        "Australia"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "How long was the exposure of Niépce's first photograph?",
+      "a": "Many hours",
+      "w": [
+       "One second",
+       "Half a minute",
+       "About a month"
+      ],
+      "x": "Around 1826 Niépce photographed the view from a window onto a plate coated with asphalt. The exposure lasted from eight hours to several days, so the Sun lights both sides of the courtyard.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "velcro",
+     "e": "🌰",
+     "name": "Velcro",
+     "fact": "Swiss engineer George de Mestral noticed how burdock burrs stuck to his dog's fur and invented Velcro.",
+     "qs": [
+      {
+       "q": "Which plant gave the idea for Velcro?",
+       "a": "Burdock",
+       "w": [
+        "Dandelion",
+        "Nettle",
+        "Daisy"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where is Velcro used?",
+       "a": "On shoes and clothes",
+       "w": [
+        "In engines",
+        "In compasses",
+        "In light bulbs"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "What inspired the inventor of Velcro?",
+      "a": "Burrs stuck in his dog's fur",
+      "w": [
+       "A gecko's feet on glass",
+       "Octopus suckers",
+       "A spider's web"
+      ],
+      "x": "After a hunting trip, George de Mestral looked at burdock burrs under a microscope and saw tiny hooks. He patented his fastener in 1955.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "battery",
+     "e": "🔋",
+     "name": "Battery",
+     "fact": "The Italian Alessandro Volta built the first battery in 1800. The volt is named after him.",
+     "qs": [
+      {
+       "q": "Who built the first battery?",
+       "a": "Volta",
+       "w": [
+        "Edison",
+        "Newton",
+        "Tesla"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is named after Volta?",
+       "a": "The volt",
+       "w": [
+        "The watt",
+        "The meter",
+        "The kilogram"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "What did Volta build his first battery from?",
+      "a": "Zinc and copper disks with cardboard soaked in salt water",
+      "w": [
+       "Lemons and copper coins",
+       "Coal and iron plates",
+       "Lead and sulfuric acid"
+      ],
+      "x": "In 1800 Volta stacked alternating disks with cardboard soaked in salt water. The unit of voltage, the volt, is named after him.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Machines and Transportation",
+   "items": [
+    {
+     "id": "steam",
+     "e": "🚂",
+     "name": "Steam Locomotive",
+     "fact": "The first steam locomotives ran in Britain. In 1804 Richard Trevithick's engine pulled the first train on rails.",
+     "qs": [
+      {
+       "q": "Who built the first steam locomotive to run on rails, in 1804?",
+       "a": "Richard Trevithick",
+       "w": [
+        "Thomas Edison",
+        "Henry Ford",
+        "James Watt"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What powered a steam locomotive?",
+       "a": "Steam",
+       "w": [
+        "Electricity",
+        "Gasoline",
+        "Wind"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "What was the name of Stephenson's famous locomotive that won the 1829 trials?",
+      "a": "The Rocket",
+      "w": [
+       "The Comet",
+       "The Victory",
+       "The Arrow"
+      ],
+      "x": "At the Rainhill Trials the Rocket reached about 28 mph (45 km/h) and was the only engine to finish all the runs. Its design was copied for many years.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "car",
+     "e": "🚗",
+     "name": "Automobile",
+     "fact": "The first car with a gasoline engine was built by the German Karl Benz in 1886. It had three wheels.",
+     "qs": [
+      {
+       "q": "How many wheels did Benz's first car have?",
+       "a": "Three",
+       "w": [
+        "Four",
+        "Two",
+        "Six"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which country was Karl Benz from?",
+       "a": "Germany",
+       "w": [
+        "The USA",
+        "France",
+        "Japan"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "Who made the first long-distance car trip, proving cars were useful?",
+      "a": "Bertha Benz, the inventor's wife",
+      "w": [
+       "Queen Victoria",
+       "Henry Ford",
+       "Marie Curie"
+      ],
+      "x": "In 1888 Bertha Benz drove about 60 miles (100 km) with her sons without telling her husband. She bought fuel at a pharmacy.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "mouse",
+     "e": "🖱️",
+     "name": "Computer Mouse",
+     "fact": "The mouse was invented by Douglas Engelbart in the 1960s. The first mouse had a wooden case.",
+     "qs": [
+      {
+       "q": "What was the first mouse's case made of?",
+       "a": "Wood",
+       "w": [
+        "Glass",
+        "Iron",
+        "Rubber"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why was it called a mouse?",
+       "a": "The cord looked like a tail",
+       "w": [
+        "It squeaked when clicked",
+        "It was gray",
+        "It was the size of a mouse"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 32,
+     "qh": {
+      "q": "Who invented the computer mouse?",
+      "a": "Douglas Engelbart",
+      "w": [
+       "Steve Jobs",
+       "Bill Gates",
+       "Alan Turing"
+      ],
+      "lv": 2
+     }
+    },
+    {
+     "id": "internet",
+     "e": "🌐",
+     "name": "World Wide Web",
+     "fact": "Tim Berners-Lee invented the World Wide Web (WWW) in 1989 so scientists could share documents.",
+     "qs": [
+      {
+       "q": "What does WWW stand for?",
+       "a": "World Wide Web",
+       "w": [
+        "Water World Wave",
+        "War of the Worlds Web",
+        "Watts Weight Width"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who was the WWW first made for?",
+       "a": "Scientists",
+       "w": [
+        "Gamers",
+        "The army",
+        "Schoolkids"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "Who invented the World Wide Web?",
+      "a": "Tim Berners-Lee at CERN",
+      "w": [
+       "Bill Gates at Microsoft",
+       "Steve Jobs at Apple",
+       "ARPA in 1969"
+      ],
+      "x": "In 1989 Tim Berners-Lee proposed to CERN that documents be linked together. His boss wrote on the proposal: \"Vague but exciting.\"",
+      "lv": 3
+     }
+    },
+    {
+     "id": "robot",
+     "e": "🤖",
+     "name": "Robot",
+     "fact": "The word \"robot\" first appeared in a 1920 play by the Czech writer Karel Čapek. It means \"forced labor.\"",
+     "qs": [
+      {
+       "q": "Which language does the word \"robot\" come from?",
+       "a": "Czech",
+       "w": [
+        "English",
+        "Japanese",
+        "Latin"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What does the word \"robot\" originally mean?",
+       "a": "Forced labor",
+       "w": [
+        "Iron man",
+        "Smart machine",
+        "Computer"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "Where did the word \"robot\" come from?",
+      "a": "Karel Čapek's play, from the Czech for \"forced labor\"",
+      "w": [
+       "An engineer named Robertson",
+       "The English word \"rotor\"",
+       "Japanese"
+      ],
+      "x": "In Karel Čapek's 1920 play, robots are artificial workers. The word itself was invented by his brother Josef.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "helicopter",
+     "e": "🚁",
+     "name": "Helicopter",
+     "fact": "Igor Sikorsky built the first mass-produced helicopter. A helicopter can take off without a runway and hover in the air.",
+     "qs": [
+      {
+       "q": "What can a helicopter do that an airplane can't?",
+       "a": "Hover in one place",
+       "w": [
+        "Fly faster than sound",
+        "Swim underwater",
+        "Fly into space"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who built the first mass-produced helicopter?",
+       "a": "Sikorsky",
+       "w": [
+        "Boeing",
+        "The Wright brothers",
+        "Lockheed"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "Who built the first mass-produced helicopter in the USA?",
+      "a": "Igor Sikorsky",
+      "w": [
+       "The Wright brothers",
+       "Mikhail Mil",
+       "Howard Hughes"
+      ],
+      "x": "Igor Sikorsky emigrated from Russia in 1919. His R-4 of 1942 became the first mass-produced helicopter.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Chemistry All Around",
+   "items": [
+    {
+     "id": "gold",
+     "e": "🥇",
+     "name": "Gold",
+     "fact": "Gold doesn't rust and hardly reacts with anything, so ancient jewelry still shines. Its chemical symbol, Au, comes from the Latin aurum.",
+     "qs": [
+      {
+       "q": "Why hasn't ancient gold jewelry tarnished in thousands of years?",
+       "a": "Gold barely reacts with air and water",
+       "w": [
+        "Priests polished it every year",
+        "It was coated with lacquer",
+        "There's no air underground"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is gold's chemical symbol?",
+       "a": "Au",
+       "w": [
+        "Go",
+        "Ag",
+        "Gd"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "About how much does a 4-inch (10 cm) cube of pure gold weigh?",
+      "a": "About 42 pounds (19 kg)",
+      "w": [
+       "About 4 pounds",
+       "About 18 pounds",
+       "About 110 pounds"
+      ],
+      "x": "Gold's density is about 19.3 grams per cubic centimeter, almost 20 times that of water. You could lift a liter-sized cube of gold, but only with effort.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "salt",
+     "e": "🧂",
+     "name": "Table Salt",
+     "fact": "Table salt is sodium chloride. It's taken from seawater and from underground layers. Salt was once so valuable that it was used to pay wages.",
+     "qs": [
+      {
+       "q": "What is the chemical name of table salt?",
+       "a": "Sodium chloride",
+       "w": [
+        "Calcium carbonate",
+        "Silicon oxide",
+        "Copper sulfate"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which English word, by one theory, comes from salt paid to Roman soldiers?",
+       "a": "Salary",
+       "w": [
+        "Dollar",
+        "Wage",
+        "Legion"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "Why do people put salt on roads in winter?",
+      "a": "Salty water freezes at a lower temperature",
+      "w": [
+       "Salt heats the asphalt",
+       "Salt soaks up snow like a sponge",
+       "Salt makes ice rough"
+      ],
+      "x": "Salt dissolves in the thin film of water on ice, and the solution freezes not at 32 °F but at around 0–15 °F. That's why ice melts even in frost.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rust",
+     "e": "🔩",
+     "name": "Rust",
+     "fact": "Rust is iron oxide. It forms when iron meets oxygen and water. Stainless steel doesn't rust thanks to chromium.",
+     "qs": [
+      {
+       "q": "What does iron need to rust?",
+       "a": "Oxygen and water",
+       "w": [
+        "Only sunlight",
+        "Only cold",
+        "Electricity"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which metal is added to steel to keep it from rusting?",
+       "a": "Chromium",
+       "w": [
+        "Lead",
+        "Tin",
+        "Mercury"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "Why hasn't the Iron Pillar of Delhi, about 1,600 years old, rusted away?",
+      "a": "A thin protective film formed thanks to phosphorus in the iron",
+      "w": [
+       "It's painted and oiled every year",
+       "It's made of pure nickel",
+       "It almost never rains in Delhi"
+      ],
+      "x": "Ancient smiths made iron with some phosphorus in it. A dense film grew on the pillar's surface and protects the metal from further rust.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "diamond",
+     "e": "💎",
+     "name": "Diamond and Graphite",
+     "fact": "Diamond and the graphite in a pencil are made of the same substance, carbon. The only difference is how the atoms are arranged.",
+     "qs": [
+      {
+       "q": "What is diamond made of?",
+       "a": "Carbon",
+       "w": [
+        "Quartz",
+        "Glass",
+        "Silicon"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which of these is made of the same substance as diamond?",
+       "a": "Pencil lead",
+       "w": [
+        "Glass",
+        "Salt",
+        "Sand"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "What do you call a diamond cut with 57 or 58 facets to sparkle most?",
+      "a": "A brilliant",
+      "w": [
+       "A sapphire",
+       "A ruby",
+       "An emerald"
+      ],
+      "x": "A brilliant is a diamond with a special round cut that bounces light around inside so the stone sparkles. Sapphire, ruby and emerald are completely different minerals.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "oxygen",
+     "e": "🫧",
+     "name": "Oxygen",
+     "fact": "We breathe oxygen. Air is about 21% oxygen, but there's more nitrogen. Oxygen is made by plants and by algae in the ocean.",
+     "qs": [
+      {
+       "q": "Which gas is most common in the air?",
+       "a": "Nitrogen",
+       "w": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Hydrogen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What produces more than half of Earth's oxygen?",
+       "a": "Algae and bacteria in the ocean",
+       "w": [
+        "Rainforests",
+        "Northern forests",
+        "Volcanoes"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "What percentage of air is oxygen?",
+      "a": "About 21%",
+      "w": [
+       "About 50%",
+       "About 78%",
+       "About 5%"
+      ],
+      "x": "Air is about 78% nitrogen, 21% oxygen and 1% argon. Carbon dioxide is only about 0.04%.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "helium",
+     "e": "🎈",
+     "name": "Helium",
+     "fact": "Helium is lighter than air, so balloons filled with it float away. It was first found on the Sun, by its light, and only later on Earth.",
+     "qs": [
+      {
+       "q": "Which gas fills balloons that float?",
+       "a": "Helium",
+       "w": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why does your voice get squeaky when you breathe in helium?",
+       "a": "Sound travels faster in helium",
+       "w": [
+        "Helium squeezes the vocal cords",
+        "Helium is cold",
+        "Helium tickles your throat"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "Where was helium first discovered?",
+      "a": "On the Sun, from its light",
+      "w": [
+       "In Mount Vesuvius",
+       "In seawater",
+       "In a balloon"
+      ],
+      "x": "In 1868 astronomers saw an unknown yellow line in the Sun's light during an eclipse. The new element was named after Helios, the Greek sun god. Helium was found on Earth only in 1895.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Scientists Who Changed the World",
+   "items": [
+    {
+     "id": "darwin",
+     "e": "🐢",
+     "name": "Charles Darwin",
+     "fact": "Charles Darwin sailed for five years on HMS Beagle and developed the theory of evolution. His book On the Origin of Species came out in 1859.",
+     "qs": [
+      {
+       "q": "Which theory did Charles Darwin develop?",
+       "a": "The theory of evolution",
+       "w": [
+        "The theory of relativity",
+        "The theory of gravity",
+        "The Big Bang theory"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which ship did Darwin travel on?",
+       "a": "HMS Beagle",
+       "w": [
+        "Endeavour",
+        "Victoria",
+        "Mayflower"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "The beaks of which birds on the Galápagos Islands helped Darwin understand evolution?",
+      "a": "Finches",
+      "w": [
+       "Parrots",
+       "Penguins",
+       "Albatrosses"
+      ],
+      "x": "Different Galápagos islands have finches with different beaks: thick ones for nuts, thin ones for insects. Later they were named Darwin's finches.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "copernicus",
+     "e": "☀️",
+     "name": "Nicolaus Copernicus",
+     "fact": "The Polish astronomer Nicolaus Copernicus argued that Earth goes around the Sun, not the other way around. His book came out in 1543, the year he died.",
+     "qs": [
+      {
+       "q": "What did Copernicus say?",
+       "a": "Earth goes around the Sun",
+       "w": [
+        "The Sun goes around Earth",
+        "Earth is flat",
+        "The stars are nailed to the sky"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which country was Nicolaus Copernicus from?",
+       "a": "Poland",
+       "w": [
+        "Italy",
+        "Germany",
+        "Holland"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "What is Copernicus's model of the world, with the Sun at the center, called?",
+      "a": "Heliocentric",
+      "w": [
+       "Geocentric",
+       "Ptolemaic",
+       "Galactic"
+      ],
+      "x": "\"Helios\" is Greek for Sun. Before Copernicus, Ptolemy's geocentric system, with Earth at the center, ruled.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lovelace",
+     "e": "💻",
+     "name": "Ada Lovelace",
+     "fact": "Ada Lovelace, an English mathematician and the daughter of the poet Lord Byron, wrote what is often called the first computer program, in 1843, for Charles Babbage's machine.",
+     "qs": [
+      {
+       "q": "What is Ada Lovelace often called?",
+       "a": "The first computer programmer",
+       "w": [
+        "The first female pilot",
+        "The first woman doctor",
+        "The first female astronaut"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Who was Ada Lovelace's famous father?",
+       "a": "The poet Lord Byron",
+       "w": [
+        "Charles Dickens",
+        "Isaac Newton",
+        "King George IV"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "For whose machine did Ada Lovelace write her famous program?",
+      "a": "Charles Babbage's Analytical Engine",
+      "w": [
+       "Alan Turing's computer",
+       "Thomas Edison's phonograph",
+       "Herman Hollerith's tabulator"
+      ],
+      "lv": 4,
+      "x": "Babbage's Analytical Engine was never finished, but Lovelace saw that such a machine could work with any symbols, even music. A programming language, Ada, is named after her."
+     }
+    },
+    {
+     "id": "goddard",
+     "e": "🚀",
+     "name": "Robert Goddard",
+     "fact": "American physicist Robert Goddard launched the world's first liquid-fueled rocket in 1926, from a farm in Massachusetts. It flew for just 2.5 seconds.",
+     "qs": [
+      {
+       "q": "What did Robert Goddard launch in 1926?",
+       "a": "The first liquid-fueled rocket",
+       "w": [
+        "The first satellite",
+        "The first airplane",
+        "The first weather balloon"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Where did Goddard's first rocket take off from?",
+       "a": "A farm in Massachusetts",
+       "w": [
+        "Cape Canaveral",
+        "The Nevada desert",
+        "A ship at sea"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "How long did Goddard's first rocket fly?",
+      "a": "About 2.5 seconds",
+      "w": [
+       "About 2.5 minutes",
+       "About 2.5 hours",
+       "It never got off the ground"
+      ],
+      "lv": 4,
+      "x": "The rocket rose about 41 feet (12.5 m) and landed in a cabbage field. People laughed at Goddard, but today NASA's Goddard Space Flight Center bears his name."
+     }
+    },
+    {
+     "id": "faraday",
+     "e": "🧲",
+     "name": "Michael Faraday",
+     "fact": "Michael Faraday was a blacksmith's son who started out as a bookbinder and became a great physicist. He discovered that a magnet can create an electric current.",
+     "qs": [
+      {
+       "q": "What did Michael Faraday discover?",
+       "a": "Electromagnetic induction",
+       "w": [
+        "The law of gravity",
+        "X-rays",
+        "Radioactivity of uranium"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What was Michael Faraday's first job?",
+       "a": "Bookbinder",
+       "w": [
+        "Pharmacist",
+        "Sailor",
+        "Watchmaker"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "What is the metal mesh cage that blocks electric fields, named after Faraday, called?",
+      "a": "A Faraday cage",
+      "w": [
+       "An Ohm net",
+       "A Volta grid",
+       "A Tesla dome"
+      ],
+      "x": "Inside a closed metal shell there's no outside electric field. That's why lightning can strike a plane without hurting the passengers. A microwave oven's screen works the same way.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "linnaeus",
+     "e": "🌸",
+     "name": "Carl Linnaeus",
+     "fact": "Swedish scientist Carl Linnaeus started giving every plant and animal a scientific name of two Latin words, like Homo sapiens, \"wise human.\"",
+     "qs": [
+      {
+       "q": "What did Carl Linnaeus come up with?",
+       "a": "Two-word Latin names for species",
+       "w": [
+        "The first light microscope",
+        "A way to press plants",
+        "Dividing plants into trees and grasses"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is the scientific name of the human species?",
+       "a": "Homo sapiens",
+       "w": [
+        "Homo erectus",
+        "Homo habilis",
+        "Pan sapiens"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "What kind of \"clock\" did Carl Linnaeus design?",
+      "a": "A flower clock: a flowerbed",
+      "w": [
+       "A sundial using a tree's shadow",
+       "An hourglass of seeds",
+       "A water clock of dripping sap"
+      ],
+      "x": "Linnaeus noticed that different flowers open and close at certain hours. He suggested planting them in a circle so you could tell the time by which flowers were open.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Earth and Weather",
+   "items": [
+    {
+     "id": "thunder",
+     "e": "⛈️",
+     "name": "Thunder and Lightning",
+     "fact": "Lightning is a giant electric spark. Its light reaches us instantly, while sound travels about a mile every five seconds. That's how you can tell how far away a storm is.",
+     "qs": [
+      {
+       "q": "Why do you hear thunder after you see lightning?",
+       "a": "Light is faster than sound",
+       "w": [
+        "Thunder starts later than lightning",
+        "Sound bounces off clouds",
+        "Eyes are faster than ears"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How far away is a storm if thunder comes 10 seconds after the flash?",
+       "a": "About 2 miles",
+       "w": [
+        "About 10 miles",
+        "About 300 feet",
+        "About 30 miles"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "How many times hotter than the surface of the Sun is lightning?",
+      "a": "About 5 times",
+      "w": [
+       "About half as hot",
+       "They're the same",
+       "About 100 times"
+      ],
+      "x": "The air in a lightning bolt heats up to about 54,000 °F (30,000 °C), while the Sun's surface is about 10,000 °F (5,500 °C). The sudden expansion of that superhot air makes the thunderclap.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "earthquake",
+     "e": "🫨",
+     "name": "Earthquake",
+     "fact": "Earthquakes happen when plates of Earth's crust shift. An instrument called a seismograph records them.",
+     "qs": [
+      {
+       "q": "Why do earthquakes happen?",
+       "a": "Plates of Earth's crust shift",
+       "w": [
+        "Wind shakes the mountains",
+        "The Moon pulls them",
+        "Gas explodes underground"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is the instrument that records earthquakes called?",
+       "a": "A seismograph",
+       "w": [
+        "A barometer",
+        "A hygrometer",
+        "An anemometer"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "Where was the strongest earthquake ever recorded by instruments?",
+      "a": "Chile in 1960",
+      "w": [
+       "Japan in 2011",
+       "San Francisco in 1906",
+       "Alaska in 1964"
+      ],
+      "x": "The Great Chilean Earthquake of May 22, 1960, had a magnitude of 9.5. It caused a tsunami that reached Japan and Hawaii. The 1964 Alaska quake is the second strongest.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tornado",
+     "e": "🌪️",
+     "name": "Tornado",
+     "fact": "A tornado is a whirlwind that reaches down from a thundercloud to the ground. Most tornadoes happen in the central US, in \"Tornado Alley.\"",
+     "qs": [
+      {
+       "q": "Which country has the most tornadoes?",
+       "a": "The USA",
+       "w": [
+        "Russia",
+        "Japan",
+        "Egypt"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where does a tornado's funnel come down from?",
+       "a": "A thundercloud",
+       "w": [
+        "The sea",
+        "A mountain cave",
+        "The desert"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "What is a tornado over water called?",
+      "a": "A waterspout",
+      "w": [
+       "A dust devil",
+       "A haboob",
+       "A sirocco"
+      ],
+      "lv": 2,
+      "x": "A waterspout is a spinning column of air over a lake or sea. A dust devil is a small whirlwind on hot ground, a haboob is a desert dust storm, and the sirocco is a hot wind from the Sahara."
+     }
+    },
+    {
+     "id": "glacier",
+     "e": "🏔️",
+     "name": "Glaciers",
+     "fact": "The ice sheets of Antarctica and Greenland hold about 70% of Earth's fresh water. If they melted, the ocean would rise by more than 200 feet.",
+     "qs": [
+      {
+       "q": "Where is most of Earth's fresh water?",
+       "a": "In glacier ice",
+       "w": [
+        "In rivers",
+        "In the Great Lakes",
+        "In underground lakes"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where is Earth's largest ice sheet?",
+       "a": "Antarctica",
+       "w": [
+        "Greenland",
+        "Asia",
+        "North America"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "What is a piece of glacier that has broken off and floats in the sea called?",
+      "a": "An iceberg",
+      "w": [
+       "A pressure ridge",
+       "A moraine",
+       "Firn"
+      ],
+      "x": "Icebergs break off glaciers, and about 90% of their volume is hidden underwater. A moraine is a ridge of rocks carried by a glacier, and firn is grainy packed snow.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "geyser",
+     "e": "♨️",
+     "name": "Geyser",
+     "fact": "A geyser is a hot spring that now and then shoots out a fountain of water and steam. Yellowstone National Park has about half of all the world's geysers.",
+     "qs": [
+      {
+       "q": "Which US national park has the most geysers in the world?",
+       "a": "Yellowstone",
+       "w": [
+        "Yosemite",
+        "Grand Canyon",
+        "Everglades"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does a geyser shoot out?",
+       "a": "Hot water and steam",
+       "w": [
+        "Red-hot lava",
+        "Volcanic ash",
+        "Hot mud"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "All geysers are named after a geyser in which country?",
+      "a": "Iceland",
+      "w": [
+       "The USA",
+       "New Zealand",
+       "Japan"
+      ],
+      "x": "The Icelandic geyser Geysir has been known since the 1200s; its name means \"gusher.\" The word \"geyser\" in many languages comes from it.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "ozone",
+     "e": "🛡️",
+     "name": "Ozone Layer",
+     "fact": "The ozone layer, 12–20 miles (20–30 km) up, protects Earth from the Sun's dangerous ultraviolet rays. In the 1980s an ozone hole was found over Antarctica.",
+     "qs": [
+      {
+       "q": "What does the ozone layer protect us from?",
+       "a": "The Sun's ultraviolet rays",
+       "w": [
+        "Meteorites",
+        "The cold of space",
+        "Radio waves"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Over which continent was the ozone hole found?",
+       "a": "Antarctica",
+       "w": [
+        "Africa",
+        "Australia",
+        "Europe"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Which substances damaged the ozone layer most and were banned in 1987?",
+      "a": "CFCs from fridges and spray cans",
+      "w": [
+       "Car exhaust",
+       "Smoke from forest fires",
+       "Water vapor from planes"
+      ],
+      "x": "The 1987 Montreal Protocol banned CFCs, which were used in refrigerators and aerosol sprays. The ozone hole began slowly closing and is expected to heal by the 2060s.",
+      "lv": 4
+     }
+    }
+   ]
+  }
+ ]
+}

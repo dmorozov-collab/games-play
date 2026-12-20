@@ -1,0 +1,1948 @@
+{
+ "lessons": [
+  {
+   "title": "The Birth of Movies",
+   "items": [
+    {
+     "id": "lumiere",
+     "e": "🎞️",
+     "name": "The Lumière Brothers",
+     "fact": "On December 28, 1895, the Lumière brothers held the first paid movie screening in Paris. This day is considered the birthday of cinema.",
+     "qs": [
+      {
+       "q": "Where was the Lumière brothers' first paid movie screening held?",
+       "a": "Paris",
+       "w": [
+        "London",
+        "Berlin",
+        "New York"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In what year was the Lumière brothers' first paid screening?",
+       "a": "1895",
+       "w": [
+        "1885",
+        "1905",
+        "1912"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "Where exactly was the Lumière brothers' first paid screening?",
+      "a": "In the Grand Café in Paris",
+      "w": [
+       "In the Paris Opera",
+       "In the Louvre",
+       "In the Variety Theater"
+      ],
+      "x": "The Lumières showed 10 short films in the basement \"Indian Salon\" of the Grand Café. About 30 people came, but within weeks there were lines outside.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "train",
+     "e": "🚂",
+     "name": "Arrival of a Train",
+     "fact": "A short Lumière film shows a train pulling into a station. According to legend, viewers ran out of the room in fear.",
+     "qs": [
+      {
+       "q": "Which Lumière film, according to legend, scared the audience?",
+       "a": "Arrival of a Train",
+       "w": [
+        "The Sprinkler Sprinkled",
+        "Workers Leaving the Factory",
+        "Baby's Lunch"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Is it true that viewers ran out of the room in panic at the Lumières' train film?",
+       "a": "Most likely a legend",
+       "w": [
+        "Yes, it's in police reports",
+        "Yes, the show had to stop",
+        "The film was never shown in public"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "At which station did the Lumières film Arrival of a Train?",
+      "a": "La Ciotat",
+      "w": [
+       "Lyon",
+       "Marseille",
+       "Le Havre"
+      ],
+      "x": "The train was filmed at La Ciotat station in southern France, where the Lumières had a house. People of the time don't confirm the story about the fleeing crowd; it's considered a lovely legend.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "melies",
+     "e": "🌙",
+     "name": "Georges Méliès",
+     "fact": "Magician Georges Méliès was the first to make fairy tales and science fiction on film. His A Trip to the Moon came out in 1902.",
+     "qs": [
+      {
+       "q": "What was Georges Méliès before he made movies?",
+       "a": "A magician",
+       "w": [
+        "A painter",
+        "An engineer",
+        "A photographer"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Where do the heroes of Méliès's 1902 film travel?",
+       "a": "To the Moon",
+       "w": [
+        "To Mars",
+        "To the center of the Earth",
+        "To the bottom of the ocean"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "Where does the rocket land in the most famous shot of Méliès's A Trip to the Moon?",
+      "a": "In the Moon's eye",
+      "w": [
+       "In a volcano crater",
+       "In Saturn's rings",
+       "In the Sun"
+      ],
+      "x": "Méliès drew the Moon with a human face, and the capsule of astronomers sticks right into its eye. This shot became a symbol of early cinema.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sound",
+     "e": "🎙️",
+     "name": "Talking Pictures",
+     "fact": "The Jazz Singer, from 1927, is considered the first feature-length film with synchronized dialogue. Before that, movies were silent.",
+     "qs": [
+      {
+       "q": "Which 1927 film is considered the first feature-length talkie?",
+       "a": "The Jazz Singer",
+       "w": [
+        "City Lights",
+        "Gone with the Wind",
+        "Metropolis"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What were movies called before sound arrived?",
+       "a": "Silent films",
+       "w": [
+        "Hand films",
+        "Quiet films",
+        "Light writing"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "How was music played at silent movie screenings?",
+      "a": "A pianist or an orchestra played in the theater",
+      "w": [
+       "It was recorded on the film",
+       "There was no music at all",
+       "The audience sang"
+      ],
+      "x": "Silent movies were almost never silent: a pianist played in the theater, and big movie palaces had a whole orchestra. Chaplin's City Lights came out in 1931, still without dialogue.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "color",
+     "e": "🌈",
+     "name": "Color Film",
+     "fact": "The very first color films were painted by hand, frame by frame. Real color arrived in the 1930s with Technicolor.",
+     "qs": [
+      {
+       "q": "How were the first color films made?",
+       "a": "The film was painted by hand",
+       "w": [
+        "Shot through colored glasses",
+        "The sets were painted brighter",
+        "Printed on colored paper"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What was the famous American color film technology of the 1930s called?",
+       "a": "Technicolor",
+       "w": [
+        "CinemaScope",
+        "Dolby",
+        "IMAX"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "Which 1939 film is famous for switching from sepia to color?",
+      "a": "The Wizard of Oz",
+      "w": [
+       "Gone with the Wind",
+       "Snow White and the Seven Dwarfs",
+       "Casablanca"
+      ],
+      "x": "The start of The Wizard of Oz is filmed in brownish sepia, and the magical land of Oz bursts into Technicolor. That way the audience \"steps\" into the fairy tale with Dorothy.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "oscar",
+     "e": "🏆",
+     "name": "The Oscars",
+     "fact": "The Oscar is the award of the Academy of Motion Picture Arts and Sciences. The first ceremony was held in 1929.",
+     "qs": [
+      {
+       "q": "What is the Oscar officially called?",
+       "a": "The Academy Award",
+       "w": [
+        "The Golden Globe",
+        "The Directors Guild Award",
+        "The National Board of Review Award"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In what year were the first Oscars given out?",
+       "a": "1929",
+       "w": [
+        "1919",
+        "1939",
+        "1950"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "What is the Oscar statuette holding?",
+      "a": "A sword",
+      "w": [
+       "A movie camera",
+       "A torch",
+       "A laurel wreath"
+      ],
+      "x": "The statuette shows a knight holding a sword, standing on a reel of film. The reel's five spokes stand for the Academy's five original branches: actors, directors, producers, writers and technicians.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Film Classics",
+   "items": [
+    {
+     "id": "potemkin",
+     "e": "⚓",
+     "name": "Battleship Potemkin",
+     "fact": "Sergei Eisenstein's 1925 Soviet film is about a sailors' mutiny. Its scene with a baby carriage on the Odessa Steps is still copied today, for example in The Untouchables.",
+     "qs": [
+      {
+       "q": "Who directed Battleship Potemkin?",
+       "a": "Sergei Eisenstein",
+       "w": [
+        "Andrei Tarkovsky",
+        "Dziga Vertov",
+        "Vsevolod Pudovkin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where does Battleship Potemkin's famous baby carriage scene take place?",
+       "a": "On the Odessa Steps",
+       "w": [
+        "On Palace Square",
+        "On a pier in Sevastopol",
+        "On a bridge in St. Petersburg"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "What was Eisenstein most famous for?",
+      "a": "Editing, or montage",
+      "w": [
+       "Long takes with no cuts",
+       "Handheld camera",
+       "Color special effects"
+      ],
+      "x": "Eisenstein cut shots together so that their combination created an emotion that wasn't in any single shot. His theory of montage is taught in every film school.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "casablanca",
+     "e": "🛩️",
+     "name": "Casablanca",
+     "fact": "Casablanca (1942) stars Humphrey Bogart as Rick, a nightclub owner in wartime Morocco, and Ingrid Bergman as his lost love Ilsa. It won the Oscar for Best Picture.",
+     "qs": [
+      {
+       "q": "In which country is the city where Casablanca takes place?",
+       "a": "Morocco",
+       "w": [
+        "Egypt",
+        "France",
+        "Spain"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who played Rick in Casablanca?",
+       "a": "Humphrey Bogart",
+       "w": [
+        "Cary Grant",
+        "Clark Gable",
+        "James Stewart"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What song does Ilsa ask the pianist Sam to play in Casablanca?",
+      "a": "\"As Time Goes By\"",
+      "w": [
+       "\"Moon River\"",
+       "\"Over the Rainbow\"",
+       "\"Singin' in the Rain\""
+      ],
+      "lv": 3,
+      "x": "Ilsa says, \"Play it, Sam. Play 'As Time Goes By.'\" The famous line \"Play it again, Sam\" is never actually said in the film."
+     }
+    },
+    {
+     "id": "gonewind",
+     "e": "🔥",
+     "name": "Gone with the Wind",
+     "fact": "Gone with the Wind (1939) tells the story of Scarlett O'Hara during the Civil War. It won 8 competitive Oscars; Hattie McDaniel became the first Black actor to win an Oscar.",
+     "qs": [
+      {
+       "q": "During which war is Gone with the Wind set?",
+       "a": "The American Civil War",
+       "w": [
+        "World War I",
+        "The Revolutionary War",
+        "World War II"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the name of the heroine of Gone with the Wind?",
+       "a": "Scarlett O'Hara",
+       "w": [
+        "Dorothy Gale",
+        "Ilsa Lund",
+        "Holly Golightly"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Who became the first Black actor to win an Oscar, for Gone with the Wind?",
+      "a": "Hattie McDaniel",
+      "w": [
+       "Sidney Poitier",
+       "Louis Armstrong",
+       "Dorothy Dandridge"
+      ],
+      "lv": 3,
+      "x": "Hattie McDaniel won Best Supporting Actress in 1940 for playing Mammy. Because of segregation, she had to sit at a separate table at the ceremony."
+     }
+    },
+    {
+     "id": "singin",
+     "e": "☔",
+     "name": "Singin' in the Rain",
+     "fact": "Singin' in the Rain (1952) is a musical about Hollywood switching from silent films to talkies. Gene Kelly dances in a downpour in its most famous scene.",
+     "qs": [
+      {
+       "q": "What is Gene Kelly holding while he dances in the rain?",
+       "a": "An umbrella",
+       "w": [
+        "A cane",
+        "A hat",
+        "A newspaper"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What change in Hollywood is Singin' in the Rain about?",
+       "a": "The switch from silent films to talkies",
+       "w": [
+        "The arrival of color TV",
+        "The move from New York to Los Angeles",
+        "The first 3D movies"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "According to a famous legend, what was mixed into the rain to make it show up on camera?",
+      "a": "Milk",
+      "w": [
+       "Ink",
+       "Glitter",
+       "Nothing, it was real rain"
+      ],
+      "lv": 4,
+      "x": "The story about milk is a popular legend; the filmmakers more likely relied on backlighting to make the water show. Gene Kelly reportedly had a high fever while filming the scene."
+     }
+    },
+    {
+     "id": "wonderful",
+     "e": "🔔",
+     "name": "It's a Wonderful Life",
+     "fact": "It's a Wonderful Life (1946) by Frank Capra is a Christmas classic. An angel shows George Bailey, played by James Stewart, what his town would be like if he had never been born.",
+     "qs": [
+      {
+       "q": "What does the angel show George Bailey in It's a Wonderful Life?",
+       "a": "What the town would be like if he had never been born",
+       "w": [
+        "His future in 50 years",
+        "The North Pole",
+        "Heaven"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "On which holiday is It's a Wonderful Life set?",
+       "a": "Christmas Eve",
+       "w": [
+        "Thanksgiving",
+        "The Fourth of July",
+        "New Year's Day"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "What happens, according to the film, every time a bell rings?",
+      "a": "An angel gets his wings",
+      "w": [
+       "A wish comes true",
+       "It starts snowing",
+       "A child is born"
+      ],
+      "lv": 3,
+      "x": "The angel Clarence is still \"second class\" and earns his wings by saving George. The film flopped at first, but TV reruns made it a holiday tradition."
+     }
+    },
+    {
+     "id": "solaris",
+     "e": "🪐",
+     "name": "Solaris",
+     "fact": "Solaris is a 1972 Soviet film by Andrei Tarkovsky, based on a novel by Stanisław Lem. It won the Grand Prix at the Cannes Film Festival.",
+     "qs": [
+      {
+       "q": "Whose novel is the film Solaris based on?",
+       "a": "Stanisław Lem",
+       "w": [
+        "Isaac Asimov",
+        "The Strugatsky brothers",
+        "Ray Bradbury"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who directed the 1972 film Solaris?",
+       "a": "Andrei Tarkovsky",
+       "w": [
+        "Andrei Konchalovsky",
+        "Sergei Eisenstein",
+        "Georgiy Daneliya"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "What is Solaris?",
+      "a": "A planet with a thinking ocean",
+      "w": [
+       "A space station",
+       "A giant star",
+       "An alien ship"
+      ],
+      "x": "Solaris is a planet covered by an ocean that turns out to be a thinking being. It brings the memories of the people on the station to life, and that's the film's central mystery.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "World Classics",
+   "items": [
+    {
+     "id": "kane",
+     "e": "🛷",
+     "name": "Citizen Kane",
+     "fact": "Orson Welles's 1941 film is about a newspaper tycoon. It's often called the greatest film ever made.",
+     "qs": [
+      {
+       "q": "What does \"Rosebud\" mean in Citizen Kane?",
+       "a": "The name on a childhood sled",
+       "w": [
+        "His first wife's name",
+        "A yacht's name",
+        "A horse's name"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Who directed Citizen Kane and played the lead role?",
+       "a": "Orson Welles",
+       "w": [
+        "Charlie Chaplin",
+        "Alfred Hitchcock",
+        "Frank Capra"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "How old was Orson Welles when he made Citizen Kane?",
+      "a": "About 25",
+      "w": [
+       "About 40",
+       "About 18",
+       "About 60"
+      ],
+      "x": "Welles was 25, and it was his first feature film. He also co-wrote the script with Herman Mankiewicz and played Kane from youth to old age.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "chaplin",
+     "e": "🎩",
+     "name": "Charlie Chaplin",
+     "fact": "Charlie Chaplin was the great comic of silent film. His Little Tramp with a cane is known all over the world.",
+     "qs": [
+      {
+       "q": "What is the name of Chaplin's famous character?",
+       "a": "The Tramp",
+       "w": [
+        "The Kid",
+        "The Dictator",
+        "The Clown"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which item is NOT part of the Tramp's look?",
+       "a": "A top hat",
+       "w": [
+        "A bowler hat",
+        "A cane",
+        "Huge shoes"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "In which film did Chaplin first speak real dialogue on screen?",
+      "a": "The Great Dictator",
+      "w": [
+       "Modern Times",
+       "City Lights",
+       "The Gold Rush"
+      ],
+      "x": "In Modern Times (1936) Chaplin only sang a song in gibberish. Real dialogue was first heard in The Great Dictator (1940), where he mocked Hitler.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hitchcock",
+     "e": "🔪",
+     "name": "Alfred Hitchcock",
+     "fact": "Alfred Hitchcock was the master of suspense. His 1960 film Psycho changed horror movies.",
+     "qs": [
+      {
+       "q": "Which genre made Alfred Hitchcock famous?",
+       "a": "Thrillers",
+       "w": [
+        "Musicals",
+        "Westerns",
+        "Comedies"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What did Hitchcock do in almost every one of his films?",
+       "a": "Made a quick cameo",
+       "w": [
+        "Voiced the villain",
+        "Played the lead",
+        "Wrote the music"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "What was used as blood in the shower scene of Psycho?",
+      "a": "Chocolate syrup",
+      "w": [
+       "Tomato juice",
+       "Red ink",
+       "Cherry jam"
+      ],
+      "x": "The film is black and white, and thick chocolate syrup looked more convincing on film than fake blood. The scene lasts less than a minute but took a week to shoot.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "samurai",
+     "e": "🗡️",
+     "name": "Seven Samurai",
+     "fact": "Akira Kurosawa's 1954 film tells how poor samurai defend a village from bandits.",
+     "qs": [
+      {
+       "q": "Who directed Seven Samurai?",
+       "a": "Akira Kurosawa",
+       "w": [
+        "Takeshi Kitano",
+        "Hayao Miyazaki",
+        "Yasujirō Ozu"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which Western is a remake of Seven Samurai?",
+       "a": "The Magnificent Seven",
+       "w": [
+        "The Good, the Bad and the Ugly",
+        "Stagecoach",
+        "High Noon"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "Whom do the samurai protect in Seven Samurai?",
+      "a": "A farming village from bandits",
+      "w": [
+       "The emperor",
+       "A shogun's castle",
+       "A trade caravan"
+      ],
+      "x": "Farmers hire poor samurai for food to fight off bandits. The plot of \"putting a team together for one job\" was later repeated in hundreds of films.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "godfather",
+     "e": "🍊",
+     "name": "The Godfather",
+     "fact": "Francis Ford Coppola's 1972 film, based on Mario Puzo's novel, is about the Corleone mafia family.",
+     "qs": [
+      {
+       "q": "Whose novel is The Godfather based on?",
+       "a": "Mario Puzo",
+       "w": [
+        "Stephen King",
+        "John Grisham",
+        "Truman Capote"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Who directed The Godfather?",
+       "a": "Francis Ford Coppola",
+       "w": [
+        "Martin Scorsese",
+        "Steven Spielberg",
+        "Brian De Palma"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "How many films of The Godfather trilogy won the Oscar for Best Picture?",
+      "a": "Two",
+      "w": [
+       "One",
+       "Three",
+       "None"
+      ],
+      "x": "The first (1972) and second (1974) films won Best Picture. The third was nominated but didn't win.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "titanic",
+     "e": "🚢",
+     "name": "Titanic",
+     "fact": "James Cameron's 1997 film was the highest-grossing film in the world for a long time.",
+     "qs": [
+      {
+       "q": "How many Oscars did Titanic win?",
+       "a": "11",
+       "w": [
+        "7",
+        "9",
+        "14"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Who directed the 1997 film Titanic?",
+       "a": "James Cameron",
+       "w": [
+        "Steven Spielberg",
+        "Ridley Scott",
+        "Robert Zemeckis"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "Which films share the record for most Oscars with Titanic?",
+      "a": "Ben-Hur and The Lord of the Rings: The Return of the King",
+      "w": [
+       "Gone with the Wind and Casablanca",
+       "Avatar and Star Wars",
+       "The Godfather and Forrest Gump"
+      ],
+      "x": "All three films won 11 Oscars. And 14 is Titanic's number of nominations, also a record, which is why that answer is so easy to mix up.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "How Movies Are Made",
+   "items": [
+    {
+     "id": "clapper",
+     "e": "🎬",
+     "name": "Clapperboard",
+     "fact": "Before every take, an assistant snaps a clapperboard. The scene and take numbers are written on it.",
+     "qs": [
+      {
+       "q": "Why is a clapperboard snapped on a film set?",
+       "a": "To match the sound with the picture",
+       "w": [
+        "To wake up the actors",
+        "To scare away birds",
+        "To turn on the lights"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is written on a clapperboard?",
+       "a": "The scene and take numbers",
+       "w": [
+        "The lead actor's name",
+        "The actor's lines",
+        "The film's budget"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "Who handles the clapperboard on set?",
+      "a": "The camera assistant",
+      "w": [
+       "The director",
+       "The producer",
+       "The makeup artist"
+      ],
+      "x": "The second assistant camera operates the clapperboard. The sharp clap makes a mark on the soundtrack, and the film shows when the sticks meet. The editor uses them to sync sound and picture.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "fps",
+     "e": "🎞️",
+     "name": "24 Frames per Second",
+     "fact": "A movie is a series of still frames shown quickly. The standard for sound films is 24 frames per second.",
+     "qs": [
+      {
+       "q": "How many frames per second is the movie standard?",
+       "a": "24",
+       "w": [
+        "12",
+        "30",
+        "60"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why do we see motion in a movie instead of separate pictures?",
+       "a": "The brain blends quickly changing frames",
+       "w": [
+        "The frames are glued into one picture",
+        "The film moves continuously",
+        "The projector draws with a beam"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "Why did 24 frames per second become the standard?",
+      "a": "It was the minimum for the sound on film to play clearly",
+      "w": [
+       "Thomas Edison decided so",
+       "It matches the hours in a day",
+       "It was the cheapest to print"
+      ],
+      "x": "With sound, film had to run at a constant speed. 24 frames per second turned out to be the minimum at which the soundtrack was clear without using too much film.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chroma",
+     "e": "🟩",
+     "name": "Green Screen",
+     "fact": "Actors are filmed in front of a single-color background, and then a computer replaces it with any other. This trick is called chroma key.",
+     "qs": [
+      {
+       "q": "Why are actors filmed in front of a green background?",
+       "a": "To replace the background later",
+       "w": [
+        "So their eyes get less tired",
+        "Green paint is cheaper",
+        "So the camera doesn't glare"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is filming on green with the background replaced called?",
+       "a": "Chroma key",
+       "w": [
+        "Rotoscoping",
+        "Steadicam",
+        "Motion capture"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "Why is the background usually green, not red?",
+      "a": "There's very little green in skin and hair",
+      "w": [
+       "Red paint costs more",
+       "The law requires it",
+       "Red bothers the actors"
+      ],
+      "x": "A computer cuts out everything of one color. There's almost no green in skin and hair, and digital cameras are especially sensitive to it. Blue screens are used too, for example for night scenes.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "gaffer",
+     "e": "💡",
+     "name": "Film Crew",
+     "fact": "Hundreds of people work on a film: the cinematographer, the art director, makeup artists, lighting crew and stunt performers.",
+     "qs": [
+      {
+       "q": "Who performs dangerous stunts instead of an actor?",
+       "a": "A stunt double",
+       "w": [
+        "An extra",
+        "A prompter",
+        "A gaffer"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a body double?",
+       "a": "A person who replaces an actor in some shots",
+       "w": [
+        "A second director",
+        "A person who translates the film",
+        "An editor of retakes"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "What is a gaffer?",
+      "a": "The chief lighting technician",
+      "w": [
+       "The head stunt performer",
+       "The sound engineer",
+       "The assistant director"
+      ],
+      "x": "The gaffer is in charge of lighting on set. The word comes from old English slang for an elder or \"old man.\" The gaffer's name always appears in the end credits.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "foley",
+     "e": "👣",
+     "name": "Foley Artists",
+     "fact": "Most sounds in a film are recorded after shooting: footsteps, rustling, doors slamming. This is done by Foley artists.",
+     "qs": [
+      {
+       "q": "How do Foley artists make the sound of hooves?",
+       "a": "With coconut shell halves",
+       "w": [
+        "With empty bottles",
+        "With heels on a table",
+        "With hammers on an anvil"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "When are most of a film's sound effects recorded?",
+       "a": "After shooting, in a studio",
+       "w": [
+        "Only on set",
+        "Before shooting",
+        "The camera makes them itself"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "How do Foley artists make the crunch of snow?",
+      "a": "They squeeze a bag of cornstarch",
+      "w": [
+       "They tear paper",
+       "They rub salt",
+       "They break cookies"
+      ],
+      "x": "Cornstarch in a bag crunches when squeezed almost like fresh snow. Foley artists collect such sound \"recipes\" for years. The job is named after Jack Foley, a Hollywood sound pioneer.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "dubbing",
+     "e": "🎧",
+     "name": "Dubbing",
+     "fact": "In dubbing, actors' voices are replaced with voices in another language. The words are chosen to match the movement of the lips.",
+     "qs": [
+      {
+       "q": "What is dubbing?",
+       "a": "Replacing actors' voices with another language",
+       "w": [
+        "Reshooting a scene",
+        "Subtitles",
+        "Recording the music"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How is a voice-over translation different from dubbing?",
+       "a": "You can still hear the original voices underneath",
+       "w": [
+        "It's only for cartoons",
+        "Only songs are translated",
+        "There's no difference"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "What is \"lip sync\" in dubbing?",
+      "a": "Fitting the words to the lip movements",
+      "w": [
+       "Speeding up speech",
+       "Recording in a choir",
+       "Reading subtitles aloud"
+      ],
+      "x": "The translator picks words so that lip sounds match the actor's mouth movements. That's why dubbed lines often differ a lot from a word-for-word translation.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Genres and Animation",
+   "items": [
+    {
+     "id": "snowwhite",
+     "e": "🍎",
+     "name": "Disney's First Feature",
+     "fact": "Snow White and the Seven Dwarfs (1937) was the first feature-length animated film from Disney.",
+     "qs": [
+      {
+       "q": "What was special about Snow White and the Seven Dwarfs (1937)?",
+       "a": "It was Disney's first feature-length animated film",
+       "w": [
+        "The first cartoon with sound",
+        "The first computer-animated film",
+        "The last hand-drawn cartoon"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How many dwarfs are in Disney's Snow White?",
+       "a": "Seven",
+       "w": [
+        "Five",
+        "Six",
+        "Nine"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "What did Hollywood call Snow White and the Seven Dwarfs while Disney was making it?",
+      "a": "\"Disney's Folly\"",
+      "w": [
+       "\"Disney's Dream\"",
+       "\"Project X\"",
+       "\"The Golden Apple\""
+      ],
+      "x": "Skeptics didn't believe audiences would sit through an hour and a half of cartoon, so they called the project \"Disney's Folly.\" The film became a hit and paid for itself many times over.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hedgehog",
+     "e": "🦔",
+     "name": "Hedgehog in the Fog",
+     "fact": "Hedgehog in the Fog is a 1975 Soviet animated short by Yuri Norstein. It's often called one of the best animated films ever made.",
+     "qs": [
+      {
+       "q": "Who made the animated film Hedgehog in the Fog?",
+       "a": "Yuri Norstein",
+       "w": [
+        "Fyodor Khitruk",
+        "Garri Bardin",
+        "Hayao Miyazaki"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does the hedgehog get lost in, in Yuri Norstein's famous cartoon?",
+       "a": "The fog",
+       "w": [
+        "A snowstorm",
+        "A cave",
+        "A city"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "How was Hedgehog in the Fog made?",
+      "a": "With cutouts on layers of glass",
+      "w": [
+       "With clay figures",
+       "On a computer",
+       "By drawing in sand"
+      ],
+      "x": "Norstein moved flat cutouts on several glass layers and made the fog with tracing paper. That's why the picture feels deep and shimmering.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "toystory",
+     "e": "🧸",
+     "name": "First Computer-Animated Film",
+     "fact": "Pixar's Toy Story (1995) was the first feature-length film made entirely on computers.",
+     "qs": [
+      {
+       "q": "Which animated film was the first made entirely on computers?",
+       "a": "Toy Story",
+       "w": [
+        "Shrek",
+        "Madagascar",
+        "Monsters, Inc."
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which studio made Toy Story?",
+       "a": "Pixar",
+       "w": [
+        "DreamWorks",
+        "Blue Sky",
+        "Illumination"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "In what year did Toy Story come out?",
+      "a": "1995",
+      "w": [
+       "1989",
+       "1999",
+       "2001"
+      ],
+      "x": "Toy Story came out in 1995. Computers were so slow then that one frame could take hours to render.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "western",
+     "e": "🤠",
+     "name": "Westerns",
+     "fact": "A Western is a movie about the Wild West: cowboys, sheriffs and shootouts. In the 1960s Italy began making its own \"spaghetti Westerns.\"",
+     "qs": [
+      {
+       "q": "What is a Western about?",
+       "a": "The Wild West",
+       "w": [
+        "Knights",
+        "Space",
+        "Sailors"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why were Italian Westerns nicknamed \"spaghetti Westerns\"?",
+       "a": "They were made by Italians",
+       "w": [
+        "The heroes always ate spaghetti",
+        "The film was thin",
+        "They were shot in a pasta factory"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "Who is the most famous director of spaghetti Westerns?",
+      "a": "Sergio Leone",
+      "w": [
+       "Federico Fellini",
+       "John Ford",
+       "Bernardo Bertolucci"
+      ],
+      "x": "Sergio Leone made the \"Dollars Trilogy\" with Clint Eastwood as a silent loner. John Ford was also a great Western director, but of classic American ones.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "noir",
+     "e": "🕵️",
+     "name": "Film Noir",
+     "fact": "Film noir means dark American crime films of the 1940s and 50s, with sharp shadows, rain and dangerous beauties.",
+     "qs": [
+      {
+       "q": "What is film noir?",
+       "a": "A dark crime film with sharp shadows",
+       "w": [
+        "A comedy about Paris",
+        "A silent film",
+        "A vampire horror film"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does \"noir\" mean in French?",
+       "a": "Black",
+       "w": [
+        "Night",
+        "Secret",
+        "Scary"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "Who came up with the name \"film noir\"?",
+      "a": "French film critics",
+      "w": [
+       "Hollywood producers",
+       "The directors themselves",
+       "The Los Angeles police"
+      ],
+      "x": "In 1946 French critic Nino Frank noticed how dark American crime films had become and called them \"black cinema.\" Hollywood didn't use the term back then.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "odyssey",
+     "e": "🛰️",
+     "name": "2001: A Space Odyssey",
+     "fact": "Stanley Kubrick's 2001: A Space Odyssey came out in 1968, before humans landed on the Moon.",
+     "qs": [
+      {
+       "q": "What is the ship's computer called in 2001: A Space Odyssey?",
+       "a": "HAL 9000",
+       "w": [
+        "Skynet",
+        "JARVIS",
+        "The Matrix"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Who directed 2001: A Space Odyssey?",
+       "a": "Stanley Kubrick",
+       "w": [
+        "Steven Spielberg",
+        "George Lucas",
+        "Ridley Scott"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "What music plays in the famous opening of 2001: A Space Odyssey?",
+      "a": "Also sprach Zarathustra by Richard Strauss",
+      "w": [
+       "Ride of the Valkyries by Wagner",
+       "Boléro by Ravel",
+       "Moonlight Sonata by Beethoven"
+      ],
+      "x": "Kubrick used classical music instead of a new score. Richard Strauss's fanfare and Johann Strauss's Blue Danube waltz became inseparable from the film.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Great American Comedies",
+   "items": [
+    {
+     "id": "somelikeit",
+     "e": "💃",
+     "name": "Some Like It Hot",
+     "fact": "In Billy Wilder's Some Like It Hot (1959), two musicians played by Tony Curtis and Jack Lemmon dress as women to hide from gangsters and join a band with Marilyn Monroe.",
+     "qs": [
+      {
+       "q": "Who directed Some Like It Hot?",
+       "a": "Billy Wilder",
+       "w": [
+        "Alfred Hitchcock",
+        "Frank Capra",
+        "Woody Allen"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why do the two musicians dress as women in Some Like It Hot?",
+       "a": "To hide from gangsters",
+       "w": [
+        "To win a bet",
+        "For a costume party",
+        "To get into a movie"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What is the famous last line of Some Like It Hot?",
+      "a": "\"Well, nobody's perfect.\"",
+      "w": [
+       "\"Here's looking at you, kid.\"",
+       "\"Frankly, my dear, I don't give a damn.\"",
+       "\"After all, tomorrow is another day.\""
+      ],
+      "lv": 4,
+      "x": "Jack Lemmon's character finally admits he's a man, and the millionaire Osgood calmly answers, \"Well, nobody's perfect.\" The American Film Institute named it the greatest American comedy."
+     }
+    },
+    {
+     "id": "homealone",
+     "e": "🏠",
+     "name": "Home Alone",
+     "fact": "In Home Alone (1990), eight-year-old Kevin McCallister is accidentally left behind when his family flies to Paris for Christmas. He defends the house from two burglars.",
+     "qs": [
+      {
+       "q": "Where does Kevin's family fly for Christmas in Home Alone?",
+       "a": "Paris",
+       "w": [
+        "London",
+        "Florida",
+        "New York"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the name of the boy left home alone?",
+       "a": "Kevin McCallister",
+       "w": [
+        "Buddy Hobbs",
+        "Marty McFly",
+        "Ferris Bueller"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Who played the burglars Harry and Marv in Home Alone?",
+      "a": "Joe Pesci and Daniel Stern",
+      "w": [
+       "Danny DeVito and Arnold Schwarzenegger",
+       "Dan Aykroyd and Bill Murray",
+       "Steve Martin and John Candy"
+      ],
+      "lv": 3,
+      "x": "The burglars called themselves the \"Wet Bandits\" because Marv flooded every house they robbed. Macaulay Culkin, who played Kevin, became one of the most famous child actors ever."
+     }
+    },
+    {
+     "id": "groundhog",
+     "e": "🦫",
+     "name": "Groundhog Day",
+     "fact": "In Groundhog Day (1993), weatherman Phil Connors, played by Bill Murray, lives the same February 2 over and over in Punxsutawney, Pennsylvania.",
+     "qs": [
+      {
+       "q": "What day does Phil Connors keep reliving in Groundhog Day?",
+       "a": "February 2",
+       "w": [
+        "December 25",
+        "January 1",
+        "October 31"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which state is Punxsutawney, where Groundhog Day takes place?",
+       "a": "Pennsylvania",
+       "w": [
+        "Ohio",
+        "Vermont",
+        "Wisconsin"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which song wakes Phil Connors up on the radio every morning in Groundhog Day?",
+      "a": "\"I Got You Babe\" by Sonny & Cher",
+      "w": [
+       "\"Good Morning\" from Singin' in the Rain",
+       "\"Here Comes the Sun\" by the Beatles",
+       "\"Wake Me Up Before You Go-Go\" by Wham!"
+      ],
+      "lv": 4,
+      "x": "The clock radio flips to 6:00 and Sonny & Cher start singing every morning. The film was mostly shot in Woodstock, Illinois, not in Punxsutawney itself."
+     }
+    },
+    {
+     "id": "ghostbusters",
+     "e": "👻",
+     "name": "Ghostbusters",
+     "fact": "In Ghostbusters (1984), three scientists played by Bill Murray, Dan Aykroyd and Harold Ramis start a ghost-catching business in New York City.",
+     "qs": [
+      {
+       "q": "In which city is Ghostbusters set?",
+       "a": "New York",
+       "w": [
+        "Chicago",
+        "Boston",
+        "Los Angeles"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What giant monster attacks the city at the end of Ghostbusters?",
+       "a": "The Stay Puft Marshmallow Man",
+       "w": [
+        "A giant gorilla",
+        "A dragon",
+        "A huge snowman"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Who sang the Ghostbusters theme song?",
+      "a": "Ray Parker Jr.",
+      "w": [
+       "Michael Jackson",
+       "Huey Lewis",
+       "Prince"
+      ],
+      "lv": 3,
+      "x": "The song's line \"Who you gonna call?\" became a catchphrase. The Ghostbusters' firehouse is a real fire station in the Tribeca neighborhood of Manhattan."
+     }
+    },
+    {
+     "id": "princessbride",
+     "e": "🗡️",
+     "name": "The Princess Bride",
+     "fact": "The Princess Bride (1987), directed by Rob Reiner, is a fairy-tale adventure about the farm boy Westley and Princess Buttercup. A grandfather reads the story to his sick grandson.",
+     "qs": [
+      {
+       "q": "What does Westley say to Buttercup that really means \"I love you\"?",
+       "a": "\"As you wish\"",
+       "w": [
+        "\"Good night\"",
+        "\"Inconceivable!\"",
+        "\"See you tomorrow\""
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Who directed The Princess Bride?",
+       "a": "Rob Reiner",
+       "w": [
+        "Steven Spielberg",
+        "Mel Brooks",
+        "John Hughes"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "How does Inigo Montoya introduce himself in The Princess Bride?",
+      "a": "\"Hello. My name is Inigo Montoya. You killed my father. Prepare to die.\"",
+      "w": [
+       "\"I am your father.\"",
+       "\"Bond. James Bond.\"",
+       "\"You talkin' to me?\""
+      ],
+      "lv": 3,
+      "x": "Inigo spends 20 years learning swordplay to avenge his father, killed by a six-fingered man. The film was based on a novel by William Goldman, who also wrote the screenplay."
+     }
+    },
+    {
+     "id": "elf",
+     "e": "🎄",
+     "name": "Elf",
+     "fact": "In Elf (2003), Buddy, played by Will Ferrell, is a human raised by elves at the North Pole. He travels to New York City to find his real father.",
+     "qs": [
+      {
+       "q": "Where was Buddy raised in Elf?",
+       "a": "At the North Pole",
+       "w": [
+        "In New York",
+        "In Canada",
+        "In a circus"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why does Buddy go to New York City in Elf?",
+       "a": "To find his real father",
+       "w": [
+        "To become a chef",
+        "To join a band",
+        "To see the Statue of Liberty"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Who directed Elf?",
+      "a": "Jon Favreau",
+      "w": [
+       "Chris Columbus",
+       "Will Ferrell",
+       "Ron Howard"
+      ],
+      "lv": 4,
+      "x": "Jon Favreau later directed Iron Man and The Lion King (2019). In Elf he also played a small role, the doctor who examines Buddy's dad."
+     }
+    }
+   ]
+  },
+  {
+   "title": "American Animation",
+   "items": [
+    {
+     "id": "steamboat",
+     "e": "🐭",
+     "name": "Steamboat Willie",
+     "fact": "Steamboat Willie (1928) made Mickey Mouse a star. It was one of the first cartoons with synchronized sound. Since 2024 it has been in the public domain.",
+     "qs": [
+      {
+       "q": "Which famous character became a star in Steamboat Willie?",
+       "a": "Mickey Mouse",
+       "w": [
+        "Bugs Bunny",
+        "Donald Duck",
+        "Popeye"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What was new about Steamboat Willie in 1928?",
+       "a": "Synchronized sound",
+       "w": [
+        "Color",
+        "Computer animation",
+        "3D"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In what year did Steamboat Willie enter the public domain in the US?",
+      "a": "2024",
+      "w": [
+       "1998",
+       "2010",
+       "2030"
+      ],
+      "lv": 4,
+      "x": "US copyright on works from 1928 ran out on January 1, 2024. Only the early Mickey of Steamboat Willie became free to use; later versions are still protected, and Mickey is still a Disney trademark."
+     }
+    },
+    {
+     "id": "bugs",
+     "e": "🐰",
+     "name": "Bugs Bunny",
+     "fact": "Bugs Bunny is the star of Warner Bros.' Looney Tunes. His catchphrase is \"Eh, what's up, Doc?\" and he was voiced for decades by Mel Blanc.",
+     "qs": [
+      {
+       "q": "What is Bugs Bunny's catchphrase?",
+       "a": "\"Eh, what's up, Doc?\"",
+       "w": [
+        "\"That's all, folks!\"",
+        "\"Yabba dabba doo!\"",
+        "\"D'oh!\""
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which studio created Bugs Bunny?",
+       "a": "Warner Bros.",
+       "w": [
+        "Disney",
+        "Pixar",
+        "DreamWorks"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Who was called \"the man of a thousand voices\" for voicing Bugs Bunny and many Looney Tunes characters?",
+      "a": "Mel Blanc",
+      "w": [
+       "Walt Disney",
+       "Jim Henson",
+       "Dan Castellaneta"
+      ],
+      "lv": 3,
+      "x": "Mel Blanc also voiced Daffy Duck, Porky Pig and Tweety. His gravestone reads \"That's all folks,\" Porky Pig's sign-off."
+     }
+    },
+    {
+     "id": "tomjerry",
+     "e": "🐱",
+     "name": "Tom and Jerry",
+     "fact": "Tom and Jerry, a cat and a mouse who never stop fighting, were created in 1940 by William Hanna and Joseph Barbera at MGM. Their cartoons won seven Oscars.",
+     "qs": [
+      {
+       "q": "Who is who in Tom and Jerry?",
+       "a": "Tom is a cat, Jerry is a mouse",
+       "w": [
+        "Tom is a mouse, Jerry is a cat",
+        "Both are cats",
+        "Tom is a dog, Jerry is a cat"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many Oscars did the classic Tom and Jerry cartoons win?",
+       "a": "Seven",
+       "w": [
+        "None",
+        "One",
+        "Twelve"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which duo created Tom and Jerry and later The Flintstones?",
+      "a": "William Hanna and Joseph Barbera",
+      "w": [
+       "Walt Disney and Ub Iwerks",
+       "Chuck Jones and Tex Avery",
+       "Matt Groening and Sam Simon"
+      ],
+      "lv": 3,
+      "x": "Hanna and Barbera made Tom and Jerry at MGM for 17 years. Then they started their own studio and created The Flintstones, Scooby-Doo and Yogi Bear."
+     }
+    },
+    {
+     "id": "simpsons",
+     "e": "🍩",
+     "name": "The Simpsons",
+     "fact": "The Simpsons, created by Matt Groening, has been on TV since 1989. It is the longest-running American scripted prime-time series. The family lives in Springfield.",
+     "qs": [
+      {
+       "q": "In which town do the Simpsons live?",
+       "a": "Springfield",
+       "w": [
+        "Shelbyville",
+        "Bedrock",
+        "South Park"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who created The Simpsons?",
+       "a": "Matt Groening",
+       "w": [
+        "Seth MacFarlane",
+        "Walt Disney",
+        "Trey Parker"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Where did Matt Groening get many of the Simpson family names?",
+      "a": "From his own family members",
+      "w": [
+       "From US presidents",
+       "From Shakespeare's plays",
+       "From a phone book"
+      ],
+      "lv": 3,
+      "x": "Groening's parents were named Homer and Margaret, and his sisters Lisa and Maggie. Bart is an anagram of \"brat.\""
+     }
+    },
+    {
+     "id": "shrek",
+     "e": "🧅",
+     "name": "Shrek",
+     "fact": "Shrek (2001), from DreamWorks, is about a grumpy green ogre who rescues Princess Fiona. It won the first-ever Oscar for Best Animated Feature.",
+     "qs": [
+      {
+       "q": "What kind of creature is Shrek?",
+       "a": "An ogre",
+       "w": [
+        "A troll",
+        "A dragon",
+        "A giant frog"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which award did Shrek win first of any film?",
+       "a": "The Oscar for Best Animated Feature",
+       "w": [
+        "The Golden Globe for Best Comedy",
+        "The Palme d'Or",
+        "The Grammy"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What does Shrek say ogres are like, because they have layers?",
+      "a": "Onions",
+      "w": [
+       "Cakes",
+       "Parfaits",
+       "Cabbages"
+      ],
+      "lv": 2,
+      "x": "Shrek explains, \"Ogres are like onions,\" and Donkey suggests parfaits instead, because everybody likes parfaits. Eddie Murphy voiced Donkey and Mike Myers voiced Shrek."
+     }
+    },
+    {
+     "id": "frozen",
+     "e": "❄️",
+     "name": "Frozen",
+     "fact": "Disney's Frozen (2013) is about two sisters, Elsa and Anna. Elsa has icy powers. Its song \"Let It Go\" won an Oscar.",
+     "qs": [
+      {
+       "q": "What are the names of the sisters in Frozen?",
+       "a": "Elsa and Anna",
+       "w": [
+        "Belle and Ariel",
+        "Moana and Mulan",
+        "Rapunzel and Merida"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which song from Frozen won an Oscar?",
+       "a": "\"Let It Go\"",
+       "w": [
+        "\"Do You Want to Build a Snowman?\"",
+        "\"Into the Unknown\"",
+        "\"Love Is an Open Door\""
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which fairy tale by Hans Christian Andersen loosely inspired Frozen?",
+      "a": "The Snow Queen",
+      "w": [
+       "The Little Mermaid",
+       "The Ugly Duckling",
+       "Thumbelina"
+      ],
+      "lv": 3,
+      "x": "Disney tried to adapt The Snow Queen for decades. In the final film, the \"Snow Queen\" Elsa became a hero instead of a villain."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Hollywood",
+   "items": [
+    {
+     "id": "starwars",
+     "e": "🌌",
+     "name": "Star Wars",
+     "fact": "George Lucas's first Star Wars came out in 1977. It changed movies with its special effects and started one of the biggest film sagas ever.",
+     "qs": [
+      {
+       "q": "Who directed the first Star Wars?",
+       "a": "George Lucas",
+       "w": [
+        "Steven Spielberg",
+        "James Cameron",
+        "Ridley Scott"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In what year did the first Star Wars come out?",
+       "a": "1977",
+       "w": [
+        "1967",
+        "1987",
+        "1999"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Which episode number did the first 1977 Star Wars film officially become?",
+      "a": "Episode IV",
+      "w": [
+       "Episode I",
+       "Episode III",
+       "Episode VI"
+      ],
+      "x": "Lucas later renamed it \"Episode IV: A New Hope.\" The prequels, Episodes I–III, came out only in 1999–2005.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "backfuture",
+     "e": "⏱️",
+     "name": "Back to the Future",
+     "fact": "In Robert Zemeckis's Back to the Future (1985), teenager Marty McFly travels back to 1955 in a time machine made from a DeLorean car.",
+     "qs": [
+      {
+       "q": "What is the time machine made from in Back to the Future?",
+       "a": "A DeLorean sports car",
+       "w": [
+        "A phone booth",
+        "A fridge",
+        "A train"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "To which year does Marty McFly travel in the first Back to the Future?",
+       "a": "1955",
+       "w": [
+        "1885",
+        "1925",
+        "2015"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "How fast must the DeLorean go to travel through time in Back to the Future?",
+      "a": "88 miles per hour",
+      "w": [
+       "100 miles per hour",
+       "60 miles per hour",
+       "141 miles per hour"
+      ],
+      "x": "88 mph is about 141 km/h. The 1.21 gigawatts of power came from plutonium for the \"flux capacitor,\" and in 1955 from a lightning strike on the clock tower.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "lotr",
+     "e": "💍",
+     "name": "The Lord of the Rings",
+     "fact": "Peter Jackson filmed The Lord of the Rings trilogy, based on Tolkien, in New Zealand. The last film, The Return of the King (2003), won all 11 Oscars it was nominated for.",
+     "qs": [
+      {
+       "q": "In which country was The Lord of the Rings trilogy filmed?",
+       "a": "New Zealand",
+       "w": [
+        "Ireland",
+        "Norway",
+        "Canada"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who directed The Lord of the Rings trilogy?",
+       "a": "Peter Jackson",
+       "w": [
+        "Steven Spielberg",
+        "Ridley Scott",
+        "Christopher Nolan"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "How many Oscars did The Lord of the Rings: The Return of the King win?",
+      "a": "11",
+      "w": [
+       "5",
+       "7",
+       "14"
+      ],
+      "x": "The Return of the King won all 11 Oscars it was nominated for, tying the record of Ben-Hur and Titanic.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "jaws",
+     "e": "🦈",
+     "name": "Jaws",
+     "fact": "Steven Spielberg's Jaws (1975) is considered the first summer blockbuster. The mechanical shark kept breaking down during filming, so it was shown very little, which made the film even scarier.",
+     "qs": [
+      {
+       "q": "Who directed Jaws?",
+       "a": "Steven Spielberg",
+       "w": [
+        "George Lucas",
+        "Alfred Hitchcock",
+        "James Cameron"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why is the shark shown so little in Jaws?",
+       "a": "The mechanical shark kept breaking down",
+       "w": [
+        "They forgot to film it before the premiere",
+        "Censors banned scary scenes",
+        "The actors refused to work with it"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Who wrote the famous two-note music for Jaws?",
+      "a": "John Williams",
+      "w": [
+       "Hans Zimmer",
+       "Ennio Morricone",
+       "Howard Shore"
+      ],
+      "x": "John Williams won an Oscar for Jaws. He also wrote the music for Star Wars, Indiana Jones and the first Harry Potter films.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lionking",
+     "e": "🦁",
+     "name": "The Lion King",
+     "fact": "Disney's The Lion King (1994) is the story of the lion cub Simba, whose uncle Scar steals the throne. Elton John wrote the songs.",
+     "qs": [
+      {
+       "q": "What is the lion cub's name in The Lion King?",
+       "a": "Simba",
+       "w": [
+        "Nala",
+        "Mufasa",
+        "Scar"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who wrote the songs for The Lion King?",
+       "a": "Elton John",
+       "w": [
+        "Michael Jackson",
+        "Freddie Mercury",
+        "Paul McCartney"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Which Shakespeare play is The Lion King's plot often compared to?",
+      "a": "Hamlet",
+      "w": [
+       "Romeo and Juliet",
+       "Macbeth",
+       "King Lear"
+      ],
+      "x": "As in Hamlet, an uncle kills the king and takes the throne, and the father's spirit appears to the son. The filmmakers admitted they were inspired by this story.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "avatar",
+     "e": "🌿",
+     "name": "Avatar",
+     "fact": "James Cameron's Avatar (2009) is about the planet Pandora and the blue-skinned Na'vi people. It became the highest-grossing film in history, earning more than $2.9 billion.",
+     "qs": [
+      {
+       "q": "Who directed Avatar?",
+       "a": "James Cameron",
+       "w": [
+        "Steven Spielberg",
+        "Peter Jackson",
+        "George Lucas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the planet in Avatar called?",
+       "a": "Pandora",
+       "w": [
+        "Tatooine",
+        "Arrakis",
+        "Solaris"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Which James Cameron film was the highest-grossing film in history before Avatar?",
+      "a": "Titanic",
+      "w": [
+       "Terminator 2",
+       "Aliens",
+       "The Abyss"
+      ],
+      "x": "Titanic (1997) held the box-office record for 12 years until Cameron's own Avatar passed it. In 2019 Avengers: Endgame briefly passed Avatar, but a re-release put Avatar back on top.",
+      "lv": 3
+     }
+    }
+   ]
+  }
+ ]
+}

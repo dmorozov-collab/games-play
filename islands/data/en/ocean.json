@@ -1,0 +1,1813 @@
+{
+ "lessons": [
+  {
+   "title": "Oceans of the World",
+   "items": [
+    {
+     "id": "pacific",
+     "e": "🌊",
+     "name": "Pacific Ocean",
+     "fact": "The Pacific Ocean is bigger than all the land on Earth put together. Magellan called it \"Pacific,\" meaning peaceful, because he was lucky with the weather.",
+     "qs": [
+      {
+       "q": "Why was the Pacific Ocean given its name, meaning \"peaceful\"?",
+       "a": "Magellan was lucky with the weather",
+       "w": [
+        "It has no waves",
+        "It's the deepest",
+        "It has no whales"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which is bigger: the Pacific Ocean or all the land on Earth?",
+       "a": "The Pacific Ocean",
+       "w": [
+        "All the land",
+        "They're equal",
+        "The Atlantic plus the land"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 0
+    },
+    {
+     "id": "atlantic",
+     "e": "⛵",
+     "name": "Atlantic Ocean",
+     "fact": "The Atlantic Ocean gets wider by about an inch (a few centimeters) every year: the Americas and Europe are slowly drifting apart.",
+     "qs": [
+      {
+       "q": "What is happening to the Atlantic Ocean?",
+       "a": "It's getting wider",
+       "w": [
+        "It's getting narrower",
+        "It's getting shallower",
+        "It's freezing over"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "By how much does the Atlantic get wider each year?",
+       "a": "About an inch (a few centimeters)",
+       "w": [
+        "About a yard",
+        "About a mile",
+        "It doesn't"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 1
+    },
+    {
+     "id": "indian",
+     "e": "🐢",
+     "name": "Indian Ocean",
+     "fact": "The Indian Ocean is the warmest ocean: its surface water is often above 82 °F (28 °C). It's the only ocean named after a country.",
+     "qs": [
+      {
+       "q": "Which ocean is named after a country?",
+       "a": "The Indian Ocean",
+       "w": [
+        "The Atlantic",
+        "The Pacific",
+        "The Southern Ocean"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which ocean is the warmest?",
+       "a": "The Indian Ocean",
+       "w": [
+        "The Pacific",
+        "The Atlantic",
+        "The Southern Ocean"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 2
+    },
+    {
+     "id": "arctic",
+     "e": "🧊",
+     "name": "Arctic Ocean",
+     "fact": "The Arctic is the smallest and shallowest ocean. There's no land under the North Pole, only ice floating on water.",
+     "qs": [
+      {
+       "q": "What is under the North Pole?",
+       "a": "Ocean under the ice",
+       "w": [
+        "A continent",
+        "An island",
+        "Mountains"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which ocean is the smallest?",
+       "a": "The Arctic",
+       "w": [
+        "The Indian",
+        "The Southern",
+        "The Atlantic"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 3
+    },
+    {
+     "id": "southern",
+     "e": "🐧",
+     "name": "Southern Ocean",
+     "fact": "The Southern Ocean around Antarctica was officially recognized as the fifth ocean only in the 21st century. The strongest winds on the planet blow there.",
+     "qs": [
+      {
+       "q": "Where is the Southern Ocean?",
+       "a": "Around Antarctica",
+       "w": [
+        "Around Australia",
+        "Off South America",
+        "Off Africa"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "When was the Southern Ocean officially recognized as the fifth ocean?",
+       "a": "In the 21st century",
+       "w": [
+        "In the 15th century",
+        "In the 18th century",
+        "In ancient times"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 4
+    },
+    {
+     "id": "tides",
+     "e": "🌕",
+     "name": "Tides",
+     "fact": "Tides are caused by the Moon, and the Sun makes them stronger. In Canada's Bay of Fundy, the water level can change by about 53 feet (16 m).",
+     "qs": [
+      {
+       "q": "Where are the highest tides?",
+       "a": "The Bay of Fundy",
+       "w": [
+        "The Black Sea",
+        "The Baltic Sea",
+        "The Red Sea"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "What causes tides?",
+       "a": "The Moon's gravity",
+       "w": [
+        "The wind",
+        "The Sun spinning",
+        "Underwater volcanoes"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 5
+    }
+   ]
+  },
+  {
+   "title": "Whales and Dolphins",
+   "items": [
+    {
+     "id": "bluewhale",
+     "e": "🐋",
+     "name": "Blue Whale",
+     "fact": "The blue whale is the biggest animal in Earth's history: up to 100 feet (30 m) long and 150 tons. Its heart is the size of a small car.",
+     "qs": [
+      {
+       "q": "What is a blue whale's heart compared to?",
+       "a": "A small car",
+       "w": [
+        "A ball",
+        "A fridge",
+        "A house"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does a blue whale eat?",
+       "a": "Krill",
+       "w": [
+        "Sharks",
+        "Seals",
+        "Squid"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 6
+    },
+    {
+     "id": "dolphin",
+     "e": "🐬",
+     "name": "Dolphin",
+     "fact": "Dolphins sleep with one half of the brain at a time. Every dolphin has its own whistle, something like a name.",
+     "qs": [
+      {
+       "q": "How do dolphins sleep?",
+       "a": "One half of the brain at a time",
+       "w": [
+        "They never sleep",
+        "On the seafloor",
+        "Lying in shallow water"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does every dolphin have?",
+       "a": "Its own whistle, like a name",
+       "w": [
+        "Its own color",
+        "Its own number",
+        "Its own cave"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 7
+    },
+    {
+     "id": "orca",
+     "e": "🐼",
+     "name": "Orca",
+     "fact": "The orca, or killer whale, is the largest dolphin, not a whale. Different orca pods have their own dialects and hunting tricks.",
+     "qs": [
+      {
+       "q": "The orca is a…",
+       "a": "Dolphin",
+       "w": [
+        "Whale",
+        "Shark",
+        "Seal"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How do orca pods differ from each other?",
+       "a": "In dialects and hunting tricks",
+       "w": [
+        "In tail color",
+        "In sleeping time",
+        "In number of teeth"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 8
+    },
+    {
+     "id": "whalesong",
+     "e": "🎵",
+     "name": "Whale Songs",
+     "fact": "Male humpback whales sing complex songs that change every season and spread across the ocean like a fashion.",
+     "qs": [
+      {
+       "q": "Which whales sing complex songs?",
+       "a": "Humpback whales",
+       "w": [
+        "Blue whales",
+        "Sperm whales",
+        "Narwhals"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What happens to humpback whale songs?",
+       "a": "They change and spread",
+       "w": [
+        "They never change",
+        "They're sung only at night",
+        "They can be heard only nearby"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 9
+    },
+    {
+     "id": "narwhal",
+     "e": "🦄",
+     "name": "Narwhal",
+     "fact": "A narwhal's tusk is a tooth that grows through its lip and reaches up to 10 feet (3 m). In the Middle Ages it was sold as a unicorn horn.",
+     "qs": [
+      {
+       "q": "What is a narwhal's tusk?",
+       "a": "A tooth",
+       "w": [
+        "A horn",
+        "Part of the skull",
+        "A fin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What was a narwhal tusk passed off as in the Middle Ages?",
+       "a": "A unicorn horn",
+       "w": [
+        "A dragon bone",
+        "A mammoth tusk",
+        "A wizard's staff"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 10
+    },
+    {
+     "id": "spermwhale",
+     "e": "🦑",
+     "name": "Sperm Whale",
+     "fact": "The sperm whale dives more than a mile deep to hunt giant squid. It has the biggest brain of any animal.",
+     "qs": [
+      {
+       "q": "What does the sperm whale hunt?",
+       "a": "Giant squid",
+       "w": [
+        "Seals",
+        "Krill",
+        "Penguins"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is special about the sperm whale's brain?",
+       "a": "It's the biggest of any animal",
+       "w": [
+        "It's the smallest",
+        "It doesn't have one",
+        "It has two"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 11
+    }
+   ]
+  },
+  {
+   "title": "Fish and Sharks",
+   "items": [
+    {
+     "id": "shark",
+     "e": "🦈",
+     "name": "Sharks",
+     "fact": "Sharks appeared before trees, about 450 million years ago. Their skeleton is made of cartilage, and they replace their teeth all their lives.",
+     "qs": [
+      {
+       "q": "Which appeared first: sharks or trees?",
+       "a": "Sharks",
+       "w": [
+        "Trees",
+        "At the same time",
+        "Dinosaurs came before both"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is a shark's skeleton made of?",
+       "a": "Cartilage",
+       "w": [
+        "Bone",
+        "Horn",
+        "It has no skeleton"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 12
+    },
+    {
+     "id": "whaleshark",
+     "e": "🐟",
+     "name": "Whale Shark",
+     "fact": "The whale shark is the biggest fish, up to 60 feet (18 m). Despite its size, it eats plankton and is harmless to people.",
+     "qs": [
+      {
+       "q": "Which fish is the biggest?",
+       "a": "The whale shark",
+       "w": [
+        "The great white shark",
+        "The ocean sunfish",
+        "The beluga sturgeon"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does the whale shark eat?",
+       "a": "Plankton",
+       "w": [
+        "Seals",
+        "Dolphins",
+        "Turtles"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 13
+    },
+    {
+     "id": "clownfish",
+     "e": "🐠",
+     "name": "Clownfish",
+     "fact": "All clownfish are born male. If the female in a group dies, the biggest male turns into a female.",
+     "qs": [
+      {
+       "q": "What are clownfish born as?",
+       "a": "Males",
+       "w": [
+        "Females",
+        "Neither",
+        "Twins"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why doesn't a sea anemone sting a clownfish?",
+       "a": "Protective slime",
+       "w": [
+        "The fish is too fast",
+        "The fish is venomous",
+        "The anemone sleeps by day"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 14
+    },
+    {
+     "id": "seahorse",
+     "e": "🐴",
+     "name": "Seahorse",
+     "fact": "In seahorses, the male carries the babies in a pouch on his belly. More than a thousand babies can be born at once.",
+     "qs": [
+      {
+       "q": "Which seahorse parent carries the babies?",
+       "a": "The male",
+       "w": [
+        "The female",
+        "Both, taking turns",
+        "The eggs float on their own"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many seahorse babies can be born at once?",
+       "a": "More than a thousand",
+       "w": [
+        "One",
+        "About ten",
+        "About a million"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 15
+    },
+    {
+     "id": "pufferfish",
+     "e": "🎈",
+     "name": "Pufferfish",
+     "fact": "Pufferfish poison, tetrodotoxin, is far deadlier than cyanide. In Japan, only chefs with a special license may prepare fugu.",
+     "qs": [
+      {
+       "q": "How dangerous is pufferfish poison?",
+       "a": "Deadlier than cyanide",
+       "w": [
+        "Like a bee sting",
+        "Like nettles",
+        "Harmless"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who may prepare fugu in Japan?",
+       "a": "Licensed chefs",
+       "w": [
+        "Any cook",
+        "Only the emperor",
+        "Eating it is banned"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 16
+    },
+    {
+     "id": "sunfish",
+     "e": "🌞",
+     "name": "Ocean Sunfish",
+     "fact": "The ocean sunfish is the heaviest bony fish: the record one weighed about 2.7 tons. A female can lay up to 300 million eggs, a record among vertebrates.",
+     "qs": [
+      {
+       "q": "How many eggs does an ocean sunfish lay?",
+       "a": "Up to 300 million",
+       "w": [
+        "About 300",
+        "About 3,000",
+        "One"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "What record does the ocean sunfish hold?",
+       "a": "Heaviest bony fish",
+       "w": [
+        "Fastest fish",
+        "Longest fish",
+        "Oldest fish"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 17
+    }
+   ]
+  },
+  {
+   "title": "Amazing Creatures",
+   "items": [
+    {
+     "id": "octopus",
+     "e": "🐙",
+     "name": "Octopus",
+     "fact": "An octopus has three hearts and blue blood, and two thirds of its neurons are in its arms. It can open jars and escape from aquariums.",
+     "qs": [
+      {
+       "q": "Where are most of an octopus's neurons?",
+       "a": "In its arms",
+       "w": [
+        "In its head",
+        "In its hearts",
+        "In its eyes"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What color is an octopus's blood?",
+       "a": "Blue",
+       "w": [
+        "Red",
+        "Green",
+        "Colorless"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 18
+    },
+    {
+     "id": "jellyfish",
+     "e": "🎐",
+     "name": "Immortal Jellyfish",
+     "fact": "The jellyfish Turritopsis dohrnii can \"rejuvenate\" by turning back into a polyp. It's called the immortal jellyfish.",
+     "qs": [
+      {
+       "q": "Why is Turritopsis called the immortal jellyfish?",
+       "a": "It can rejuvenate itself",
+       "w": [
+        "It has no enemies",
+        "It's venomous",
+        "It's made of stone"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Does a jellyfish have a brain?",
+       "a": "No",
+       "w": [
+        "Yes, a tiny one",
+        "Yes, two",
+        "Only the immortal one"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 19
+    },
+    {
+     "id": "starfish",
+     "e": "⭐",
+     "name": "Starfish",
+     "fact": "A starfish pushes its stomach out of its body and digests prey right inside the shell. It has no blood: seawater does the job instead.",
+     "qs": [
+      {
+       "q": "How does a starfish eat?",
+       "a": "It pushes its stomach outside",
+       "w": [
+        "Swallows prey whole",
+        "Sips through a straw",
+        "Chews with teeth"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What does a starfish use instead of blood?",
+       "a": "Seawater",
+       "w": [
+        "Slime",
+        "Air",
+        "Seaweed juice"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 20
+    },
+    {
+     "id": "mantis",
+     "e": "🌈",
+     "name": "Mantis Shrimp",
+     "fact": "The mantis shrimp strikes with its claw as fast as a bullet and cracks shells, and in aquariums even glass. Its eyes can see ultraviolet light.",
+     "qs": [
+      {
+       "q": "What can a mantis shrimp break in an aquarium?",
+       "a": "The glass",
+       "w": [
+        "A rock",
+        "A plastic tube",
+        "A thermometer"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What can a mantis shrimp's eyes see?",
+       "a": "Ultraviolet light",
+       "w": [
+        "Only black and white",
+        "Infrared heat",
+        "Radio waves"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 21
+    },
+    {
+     "id": "seaotter",
+     "e": "🦦",
+     "name": "Sea Otter",
+     "fact": "Sea otters sleep holding paws and use rocks as tools, cracking shells on their bellies. They have the thickest fur in the world.",
+     "qs": [
+      {
+       "q": "What does a sea otter use to crack shells?",
+       "a": "A rock",
+       "w": [
+        "Its teeth",
+        "Its tail",
+        "Another shell"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What record do sea otters hold?",
+       "a": "The thickest fur",
+       "w": [
+        "The longest tail",
+        "The loudest voice",
+        "The fastest speed"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 22
+    },
+    {
+     "id": "tardigrade",
+     "e": "🐻",
+     "name": "Tardigrade",
+     "fact": "Tardigrades, about a millimeter long, survive in space, in boiling water and near absolute zero. They're found both in the ocean and in moss.",
+     "qs": [
+      {
+       "q": "Where can tardigrades survive?",
+       "a": "Even in outer space",
+       "w": [
+        "Only in warm water",
+        "Only in deserts",
+        "Only in labs"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How big is a tardigrade?",
+       "a": "About a millimeter",
+       "w": [
+        "About a centimeter",
+        "About 10 micrometers",
+        "About 2 inches"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 23
+    }
+   ]
+  },
+  {
+   "title": "Depths and Reefs",
+   "items": [
+    {
+     "id": "mariana",
+     "e": "🕳️",
+     "name": "Mariana Trench",
+     "fact": "The Mariana Trench is almost 7 miles (11 km) deep: Mount Everest would fit inside it with more than a mile of water to spare.",
+     "qs": [
+      {
+       "q": "Would Mount Everest fit inside the Mariana Trench?",
+       "a": "Yes, with room to spare",
+       "w": [
+        "No",
+        "Exactly level with the surface",
+        "Its peak would stick out"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which ocean is the Mariana Trench in?",
+       "a": "The Pacific",
+       "w": [
+        "The Indian",
+        "The Atlantic",
+        "The Southern"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 24
+    },
+    {
+     "id": "anglerfish",
+     "e": "🏮",
+     "name": "Anglerfish",
+     "fact": "In deep-sea anglerfish, the tiny male fuses to the female and lives as part of her. The female's \"lantern\" glows thanks to bacteria.",
+     "qs": [
+      {
+       "q": "Why does an anglerfish's \"lantern\" glow?",
+       "a": "Thanks to bacteria",
+       "w": [
+        "Electricity",
+        "It reflects the Moon",
+        "It's on fire"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does a male anglerfish do?",
+       "a": "Fuses to the female",
+       "w": [
+        "Guards the eggs",
+        "Builds a nest",
+        "Lives on its own"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 25
+    },
+    {
+     "id": "coral",
+     "e": "🪸",
+     "name": "Corals",
+     "fact": "Corals are colonies of tiny animals. They get their color from algae living inside them; without the algae, corals turn white and die.",
+     "qs": [
+      {
+       "q": "What are corals?",
+       "a": "Colonies of animals",
+       "w": [
+        "Plants",
+        "Minerals",
+        "Fungi"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does coral \"bleaching\" mean?",
+       "a": "They lose their algae",
+       "w": [
+        "People paint them",
+        "They're sleeping",
+        "They're growing"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 26
+    },
+    {
+     "id": "barrier",
+     "e": "🏝️",
+     "name": "Great Barrier Reef",
+     "fact": "The Great Barrier Reef, more than 1,400 miles (2,300 km) long, is the largest structure built by living things. It can be seen from space.",
+     "qs": [
+      {
+       "q": "How long is the Great Barrier Reef?",
+       "a": "More than 1,400 miles",
+       "w": [
+        "About 14 miles",
+        "About 140 miles",
+        "About 14,000 miles"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which country is the Great Barrier Reef off?",
+       "a": "Australia",
+       "w": [
+        "Indonesia",
+        "New Zealand",
+        "Mexico"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 27
+    },
+    {
+     "id": "bioluminescence",
+     "e": "✨",
+     "name": "Bioluminescence",
+     "fact": "About three quarters of deep-sea animals make their own light. A glowing sea at night comes from flashes of tiny algae called dinoflagellates.",
+     "qs": [
+      {
+       "q": "What share of deep-sea animals make their own light?",
+       "a": "About three quarters",
+       "w": [
+        "About a quarter",
+        "About 1%",
+        "About half"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What usually makes the waves glow near the shore?",
+       "a": "Tiny algae",
+       "w": [
+        "Jellyfish",
+        "Fish",
+        "Fuel from ships"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 28
+    },
+    {
+     "id": "seaweed",
+     "e": "🌿",
+     "name": "Phytoplankton",
+     "fact": "Microscopic ocean algae produce about half of Earth's oxygen, more than all the Amazon rainforest.",
+     "qs": [
+      {
+       "q": "How much of Earth's oxygen do ocean algae produce?",
+       "a": "About half",
+       "w": [
+        "About 1%",
+        "Almost all",
+        "About a tenth"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which produces more oxygen?",
+       "a": "Ocean phytoplankton",
+       "w": [
+        "The Amazon rainforest",
+        "The northern forests",
+        "Deserts"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 29
+    }
+   ]
+  },
+  {
+   "title": "The Ocean and People",
+   "items": [
+    {
+     "id": "lighthouse",
+     "e": "🗼",
+     "name": "Lighthouse of Alexandria",
+     "fact": "The Lighthouse of Alexandria, about 330 feet (100 m) tall, was one of the Seven Wonders of the World. It stood for more than 1,500 years and fell in earthquakes.",
+     "qs": [
+      {
+       "q": "How long did the Lighthouse of Alexandria stand?",
+       "a": "More than 1,500 years",
+       "w": [
+        "About 50 years",
+        "About 300 years",
+        "It still stands"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What destroyed the Lighthouse of Alexandria?",
+       "a": "Earthquakes",
+       "w": [
+        "War",
+        "A storm",
+        "A fire from lightning"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 30
+    },
+    {
+     "id": "titanic",
+     "e": "🚢",
+     "name": "Titanic",
+     "fact": "The Titanic sank in 1912 on its very first voyage. Its wreck was found only in 1985, about 2.4 miles (almost 4 km) deep.",
+     "qs": [
+      {
+       "q": "When was the wreck of the Titanic found?",
+       "a": "In 1985",
+       "w": [
+        "In 1912",
+        "In 1950",
+        "It hasn't been found"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "On which voyage did the Titanic sink?",
+       "a": "Its first",
+       "w": [
+        "Its tenth",
+        "Its last planned one",
+        "Its hundredth"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 31
+    },
+    {
+     "id": "diving",
+     "e": "🤿",
+     "name": "Aqualung",
+     "fact": "The aqualung was invented by Jacques-Yves Cousteau and Émile Gagnan in 1943. Cousteau's film The Silent World won an Oscar and the Palme d'Or.",
+     "qs": [
+      {
+       "q": "Who invented the aqualung?",
+       "a": "Cousteau and Gagnan",
+       "w": [
+        "The Wright brothers",
+        "Jules Verne",
+        "Piccard and Walsh"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is Jacques Cousteau's famous Oscar-winning film called?",
+       "a": "The Silent World",
+       "w": [
+        "The Big Blue",
+        "The Amphibian Man",
+        "Undersea Odyssey"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 32
+    },
+    {
+     "id": "plastic",
+     "e": "♻️",
+     "name": "Garbage Patch",
+     "fact": "The Great Pacific Garbage Patch is several times bigger than France. A plastic bottle takes about 450 years to break down.",
+     "qs": [
+      {
+       "q": "How long does a plastic bottle take to break down?",
+       "a": "About 450 years",
+       "w": [
+        "About 5 years",
+        "About 50 years",
+        "At least 10,000 years"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Where is the largest garbage patch?",
+       "a": "In the Pacific Ocean",
+       "w": [
+        "In the Mediterranean",
+        "In the Atlantic off Africa",
+        "In the Baltic Sea"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 33
+    },
+    {
+     "id": "trieste",
+     "e": "🛸",
+     "name": "Bathyscaphe Trieste",
+     "fact": "In 1960, Jacques Piccard and US Navy Lieutenant Don Walsh took the bathyscaphe Trieste to the bottom of the Mariana Trench. The dive down took almost 5 hours.",
+     "qs": [
+      {
+       "q": "Who were the first to reach the bottom of the Mariana Trench?",
+       "a": "Piccard and Walsh",
+       "w": [
+        "Cousteau and Gagnan",
+        "Gagarin and Titov",
+        "Thor Heyerdahl"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What was the name of Piccard and Walsh's bathyscaphe?",
+       "a": "Trieste",
+       "w": [
+        "Nautilus",
+        "Calypso",
+        "Kon-Tiki"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 34
+    },
+    {
+     "id": "kontiki",
+     "e": "🛶",
+     "name": "Kon-Tiki",
+     "fact": "In 1947 Thor Heyerdahl crossed the Pacific on the balsa-wood raft Kon-Tiki to prove that ancient people could have done it.",
+     "qs": [
+      {
+       "q": "How did Thor Heyerdahl cross the Pacific?",
+       "a": "On a balsa-wood raft",
+       "w": [
+        "On a yacht",
+        "In a submarine",
+        "In a canoe"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What did Thor Heyerdahl want to prove with Kon-Tiki?",
+       "a": "That ancient people could cross the ocean",
+       "w": [
+        "That rafts are faster than ships",
+        "That the ocean is shallow",
+        "That Earth is round"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 35
+    }
+   ]
+  },
+  {
+   "title": "Life on the Shore",
+   "items": [
+    {
+     "id": "crab",
+     "e": "🦀",
+     "name": "Crab",
+     "fact": "A crab walks sideways because that's how its legs bend best. The biggest is the Japanese spider crab: its legs span up to 12 feet (3.7 m).",
+     "qs": [
+      {
+       "q": "How does a crab usually walk?",
+       "a": "Sideways",
+       "w": [
+        "Only backward",
+        "By hopping",
+        "Only forward"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which crab is the biggest in the world?",
+       "a": "The Japanese spider crab",
+       "w": [
+        "The king crab",
+        "The coconut crab",
+        "The blue crab"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "Which crab can climb palm trees and crack coconuts with its claws?",
+      "a": "The coconut crab",
+      "w": [
+       "The hermit crab",
+       "The fiddler crab",
+       "The marbled crab"
+      ],
+      "x": "The coconut crab, or robber crab, is the largest land arthropod, up to about 9 pounds (4 kg). Its claws squeeze about as hard as a lion's jaws. It lives on islands in the Indian and Pacific Oceans.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pearl",
+     "e": "🦪",
+     "name": "Pearls",
+     "fact": "A pearl grows inside a mollusk's shell: the mollusk coats a speck that got inside with layers of nacre. Almost all pearls today are grown on farms.",
+     "qs": [
+      {
+       "q": "Where does a pearl form?",
+       "a": "Inside a mollusk's shell",
+       "w": [
+        "In the sand on the seafloor",
+        "In a coral reef",
+        "Inside a fish"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is a pearl made of?",
+       "a": "Layers of nacre",
+       "w": [
+        "Hardened resin",
+        "Quartz sand",
+        "Fish scales"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "Who first grew round pearls on farms?",
+      "a": "Kokichi Mikimoto of Japan",
+      "w": [
+       "Jacques Cousteau of France",
+       "Marco Polo of Italy",
+       "James Cook of England"
+      ],
+      "x": "In 1893 Mikimoto produced the first cultured pearl, and by 1905 a round one. His farms brought down pearl prices all over the world.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "nerpa",
+     "e": "🦭",
+     "name": "Baikal Seal",
+     "fact": "The Baikal seal is the only seal that lives only in fresh water. Scientists still argue about how it got to Lake Baikal in Siberia from the ocean.",
+     "qs": [
+      {
+       "q": "In which lake does the freshwater Baikal seal live?",
+       "a": "Lake Baikal",
+       "w": [
+        "Lake Superior",
+        "Lake Victoria",
+        "The Caspian Sea"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is amazing about the Baikal seal?",
+       "a": "It's a seal that lives in fresh water",
+       "w": [
+        "It can fly",
+        "It lives in trees",
+        "It glows in the dark"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "According to the main theory, how did seals get to Lake Baikal?",
+      "a": "They swam up rivers from the Arctic Ocean during an ice age",
+      "w": [
+       "People brought them in the 1700s",
+       "They crossed land from the Sea of Okhotsk",
+       "They lived in Baikal before the ice ages as a separate species"
+      ],
+      "x": "The Baikal seal's closest relative is the ringed seal of the Arctic. Its ancestors are thought to have swum up the Yenisei and Angara rivers hundreds of thousands of years ago.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "albatross",
+     "e": "🕊️",
+     "name": "Albatross",
+     "fact": "The wandering albatross has the biggest wingspan of any bird, up to 11.5 feet (3.5 m). It can glide over the ocean for months, hardly flapping its wings.",
+     "qs": [
+      {
+       "q": "Which bird has the biggest wingspan?",
+       "a": "The wandering albatross",
+       "w": [
+        "The golden eagle",
+        "The Andean condor",
+        "The great white pelican"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How does an albatross fly thousands of miles almost without flapping?",
+       "a": "It glides on the wind over the waves",
+       "w": [
+        "It sleeps on clouds",
+        "It drifts on currents",
+        "It rides on passing ships"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "How old is Wisdom, the female albatross known as the oldest wild bird?",
+      "a": "More than 70 years",
+      "w": [
+       "About 20 years",
+       "About 40 years",
+       "About 150 years"
+      ],
+      "x": "Wisdom was banded on Midway Atoll in 1956, already an adult. In the 2020s she was still laying eggs at more than 70 years old.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "kelp",
+     "e": "🌿",
+     "name": "Kelp",
+     "fact": "Kelp is a brown seaweed. In the ocean it forms whole underwater forests as tall as an apartment building. It's rich in iodine.",
+     "qs": [
+      {
+       "q": "What is kelp?",
+       "a": "A brown seaweed",
+       "w": [
+        "A sea cabbage plant from islands",
+        "A sea mollusk",
+        "A coral"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which useful substance is kelp especially rich in?",
+       "a": "Iodine",
+       "w": [
+        "Iron",
+        "Sugar",
+        "Caffeine"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "What are the underwater forests of giant brown seaweed off California called?",
+      "a": "Kelp forests",
+      "w": [
+       "Mangrove forests",
+       "Sargasso meadows",
+       "Coral gardens"
+      ],
+      "x": "Giant kelp can grow up to 2 feet (half a meter) a day and stretch 130 feet (40 m) long. Fish, sea urchins and sea otters hide in it.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "urchin",
+     "e": "🟣",
+     "name": "Sea Urchin",
+     "fact": "The sea urchin is a relative of the starfish. It has no brain, but it has five teeth that scrape algae off rocks.",
+     "qs": [
+      {
+       "q": "Which animal is the sea urchin related to?",
+       "a": "The starfish",
+       "w": [
+        "The hedgehog",
+        "The crab",
+        "The jellyfish"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What do most sea urchins eat?",
+       "a": "Algae",
+       "w": [
+        "Fish",
+        "Jellyfish",
+        "Small sharks"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "What is the sea urchin's five-toothed chewing organ called?",
+      "a": "Aristotle's lantern",
+      "w": [
+       "Pythagoras's ball",
+       "Neptune's hive",
+       "Poseidon's crown"
+      ],
+      "x": "Aristotle described the sea urchin's mouth and compared it to a lantern. Its five teeth keep growing and sharpen themselves, so an urchin can even chew rock.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Currents and Waves",
+   "items": [
+    {
+     "id": "gulfstream",
+     "e": "🌡️",
+     "name": "Gulf Stream",
+     "fact": "The Gulf Stream is a warm current from the Gulf of Mexico that flows up the US East Coast and across the Atlantic. Thanks to it, Europe is warmer and Norway's northern ports don't freeze.",
+     "qs": [
+      {
+       "q": "Which current warms Europe?",
+       "a": "The Gulf Stream",
+       "w": [
+        "The Kuroshio",
+        "The Labrador Current",
+        "The West Wind Drift"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Along which US coast does the Gulf Stream flow north?",
+       "a": "The East Coast",
+       "w": [
+        "The West Coast",
+        "The Gulf Coast of Texas",
+        "The coast of Alaska"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Who made the first map of the Gulf Stream to speed up mail to America?",
+      "a": "Benjamin Franklin",
+      "w": [
+       "Christopher Columbus",
+       "James Cook",
+       "Ferdinand Magellan"
+      ],
+      "x": "As deputy postmaster, Franklin noticed that British mail ships were slower than American merchant ships. Whaling captains told him about the current, and in 1770 he published a map of the Gulf Stream.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tsunami",
+     "e": "🌊",
+     "name": "Tsunami",
+     "fact": "Tsunamis are giant waves caused by undersea earthquakes. In the open ocean they're barely noticeable, but near the shore they can grow dozens of feet high.",
+     "qs": [
+      {
+       "q": "What most often causes a tsunami?",
+       "a": "An undersea earthquake",
+       "w": [
+        "A strong wind",
+        "The Moon's pull",
+        "A big ship passing"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which language does the word \"tsunami\" come from?",
+       "a": "Japanese",
+       "w": [
+        "Chinese",
+        "Hawaiian",
+        "Indonesian"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Why can the sea suddenly pull back from the shore before a tsunami?",
+      "a": "The trough of the wave arrives first",
+      "w": [
+       "Water drains into a crack in the seafloor",
+       "An undersea volcano swallows it",
+       "It's the start of low tide"
+      ],
+      "x": "If the trough of the wave reaches shore first, the water rushes out and exposes the seafloor. The crest arrives minutes later. A retreating sea is a signal to run to high ground at once.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sargasso",
+     "e": "🪸",
+     "name": "Sargasso Sea",
+     "fact": "The Sargasso Sea in the Atlantic is the only sea with no coastline. Its borders are ocean currents, and its surface is covered with floating sargassum seaweed.",
+     "qs": [
+      {
+       "q": "What is unusual about the Sargasso Sea?",
+       "a": "It has no coastline",
+       "w": [
+        "It's fresh water",
+        "It's always frozen",
+        "It's inside a desert"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What floats on the surface of the Sargasso Sea?",
+       "a": "Brown sargassum seaweed",
+       "w": [
+        "Icebergs",
+        "Volcanic pumice",
+        "Oil slicks"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Which fish swim from rivers in Europe and North America to the Sargasso Sea to spawn?",
+      "a": "Eels",
+      "w": [
+       "Salmon",
+       "Sturgeon",
+       "Catfish"
+      ],
+      "x": "European eels swim up to about 3,700 miles (6,000 km) to the Sargasso Sea, spawn and die. The see-through larvae drift back on the currents, a trip that takes years. American eels spawn there too.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "deadsea",
+     "e": "🧂",
+     "name": "Dead Sea",
+     "fact": "The Dead Sea is a salt lake about 1,400 feet (430 m) below sea level, the lowest place on land. Its water is almost ten times saltier than the ocean, so you can't sink in it.",
+     "qs": [
+      {
+       "q": "Why is it impossible to sink in the Dead Sea?",
+       "a": "The very salty water pushes you up",
+       "w": [
+        "It's very shallow",
+        "The water is thick like jelly",
+        "There are lifeguards everywhere"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why was the Dead Sea called \"dead\"?",
+       "a": "Fish and plants can't live in its salty water",
+       "w": [
+        "An Egyptian army died there",
+        "It has almost dried up and has no waves",
+        "Its water is dark from oil"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Between which countries does the Dead Sea lie?",
+      "a": "Israel and Jordan",
+      "w": [
+       "Egypt and Syria",
+       "Turkey and Lebanon",
+       "Saudi Arabia and Iraq"
+      ],
+      "x": "The Dead Sea lies on the border of Israel, Jordan and the Palestinian territories. Its level drops by more than 3 feet (1 m) a year because the Jordan River's water is taken for farming.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "bermuda",
+     "e": "🔺",
+     "name": "Bermuda Triangle",
+     "fact": "The Bermuda Triangle between Florida, Bermuda and Puerto Rico is famous for ships that disappeared. Scientists say no more vanish there than in other busy areas.",
+     "qs": [
+      {
+       "q": "Which three places are usually the corners of the Bermuda Triangle?",
+       "a": "Florida, Bermuda and Puerto Rico",
+       "w": [
+        "Cuba, Jamaica and Haiti",
+        "Iceland, Greenland and Norway",
+        "The Canaries, the Azores and Madeira"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What do scientists say about the mystery of the Bermuda Triangle?",
+       "a": "No more ships vanish there than in other busy areas",
+       "w": [
+        "An unknown magnetic anomaly works there",
+        "Rogue waves hide there every week",
+        "Gas from the seafloor sinks ships every year"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "What was the name of the group of five US Navy bombers lost over the Bermuda Triangle in 1945?",
+      "a": "Flight 19",
+      "w": [
+       "Alpha Squadron",
+       "Phoenix Squadron",
+       "Flight 666"
+      ],
+      "x": "In December 1945 five Avenger torpedo bombers lost their way and went down in the ocean when their fuel ran out. A plane sent to search for them was lost too. This story gave birth to the triangle legend.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "bigwave",
+     "e": "🏄",
+     "name": "The Biggest Waves",
+     "fact": "The biggest surfing waves break near the town of Nazaré in Portugal: an undersea canyon lifts them to 80–100 feet (25–30 m).",
+     "qs": [
+      {
+       "q": "In which country do surfers ride giant waves near the town of Nazaré?",
+       "a": "Portugal",
+       "w": [
+        "Australia",
+        "Hawaii, USA",
+        "Chile"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "What usually makes ordinary sea waves?",
+       "a": "Wind",
+       "w": [
+        "Fish",
+        "River currents",
+        "Earth's rotation"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "How high was the tallest known wave, which struck Lituya Bay in Alaska in 1958?",
+      "a": "About 1,700 feet (520 m)",
+      "w": [
+       "About 160 feet (50 m)",
+       "About 330 feet (100 m)",
+       "About 1.2 miles (2 km)"
+      ],
+      "x": "An earthquake dropped a huge landslide into the narrow bay. Water surged 1,720 feet (524 m) up the slope and stripped away the forest. Two fishermen in a boat survived by riding the wave over a sand spit.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Hunters of the Sea",
+   "items": [
+    {
+     "id": "squid",
+     "e": "🦑",
+     "name": "Giant Squid",
+     "fact": "The giant squid reaches about 43 feet (13 m). It has the biggest eyes in the animal kingdom, the size of a soccer ball. It was first photographed alive only in 2004.",
+     "qs": [
+      {
+       "q": "Which animal has the biggest eyes?",
+       "a": "The giant squid",
+       "w": [
+        "The blue whale",
+        "The ostrich",
+        "The owl"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How long can a giant squid grow?",
+       "a": "About 43 feet (13 m)",
+       "w": [
+        "About 6 feet (2 m)",
+        "About 160 feet (50 m)",
+        "About 330 feet (100 m)"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "In what year was a live giant squid first photographed in the wild?",
+      "a": "2004",
+      "w": [
+       "1904",
+       "1954",
+       "1984"
+      ],
+      "x": "In 2004 Japanese scientists Tsunemi Kubodera and Kyoichi Mori photographed a giant squid about 3,000 feet (900 m) deep near the Ogasawara Islands. The first video of one in its habitat was shot only in 2012.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moray",
+     "e": "🐍",
+     "name": "Moray Eel",
+     "fact": "The moray eel is a snake-like predatory fish. It hides in cracks in the reef. It has a second set of jaws in its throat that pull prey inside.",
+     "qs": [
+      {
+       "q": "What animal does a moray eel look like?",
+       "a": "A snake",
+       "w": [
+        "A ray",
+        "A crab",
+        "A turtle"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where does a moray eel usually hide?",
+       "a": "In cracks in reefs and rocks",
+       "w": [
+        "In the sand on the beach",
+        "On the water's surface",
+        "Inside sponges"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "What is amazing about a moray eel's jaws?",
+      "a": "It has a second pair of jaws in its throat",
+      "w": [
+       "It has no teeth at all",
+       "Its jaws glow in the dark",
+       "Its jaws release a strong venom"
+      ],
+      "x": "A moray's throat jaws shoot forward, grab the prey and drag it into the gullet. That way a moray can swallow a fish in a tight burrow where it can't suck it in with water.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "electricray",
+     "e": "⚡",
+     "name": "Electric Ray",
+     "fact": "The electric ray stuns prey with a jolt of up to 200 volts. The ancient Greeks and Romans used it to treat headaches.",
+     "qs": [
+      {
+       "q": "How does an electric ray stun its prey?",
+       "a": "With an electric shock",
+       "w": [
+        "With venom",
+        "With a loud sound",
+        "With a squirt of ink"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How did the ancient Romans use the electric ray?",
+       "a": "To treat headaches",
+       "w": [
+        "To light their homes",
+        "To catch fish on a line",
+        "To scare enemies"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "Which freshwater fish gives the strongest shock, up to 860 volts?",
+      "a": "The electric eel",
+      "w": [
+       "The electric ray",
+       "The catfish",
+       "The piranha"
+      ],
+      "x": "The electric eel from South America isn't really an eel but a relative of catfish. An 860-volt shock was recorded in a species described in 2019.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "swordfish",
+     "e": "🗡️",
+     "name": "Swordfish",
+     "fact": "The swordfish is one of the fastest fish. It doesn't stab with its long \"sword\" but slashes prey in a school. It warms its eyes and brain to see better in cold water.",
+     "qs": [
+      {
+       "q": "How does a swordfish hunt with its \"sword\"?",
+       "a": "It slashes fish in a school",
+       "w": [
+        "It spears prey like a lance",
+        "It digs in the sand",
+        "It saws coral"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which fish is considered the fastest in the ocean?",
+       "a": "The sailfish",
+       "w": [
+        "The swordfish",
+        "The mako shark",
+        "The tuna"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Why does a swordfish warm its eyes and brain?",
+      "a": "To see better in the cold deep",
+      "w": [
+       "To scare off sharks",
+       "To glow",
+       "To avoid freezing at the surface"
+      ],
+      "x": "A special organ made of modified muscle heats the eyes 18–27 °F (10–15 °C) above the water temperature. A warm eye reacts faster to moving prey.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "whiteshark",
+     "e": "🦈",
+     "name": "Great White Shark",
+     "fact": "The great white shark is the largest predatory fish, up to 20 feet (6 m). It can smell a drop of blood in a huge amount of water and sense the electric field of its prey.",
+     "qs": [
+      {
+       "q": "Which organ lets a shark sense its prey's electric field?",
+       "a": "The ampullae of Lorenzini on its snout",
+       "w": [
+        "The lateral line on its tail",
+        "Its fins",
+        "Its gills"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "How many rows of teeth can a shark have?",
+       "a": "Several: a lost tooth is replaced by a new one",
+       "w": [
+        "Just one for life",
+        "Exactly two, top and bottom",
+        "None, it has bony plates"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "What happens to a great white shark if it's turned upside down?",
+      "a": "It goes into a trance called tonic immobility",
+      "w": [
+       "It sinks at once",
+       "It starts to glow",
+       "Nothing happens"
+      ],
+      "x": "An upside-down shark freezes for a few minutes. Scientists use this, and so, it turns out, do orcas: they flip great whites over and eat their livers.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "lionfish",
+     "e": "🐟",
+     "name": "Lionfish",
+     "fact": "The lionfish is a venomous fish with long feathery fins. After escaping from aquariums into the Caribbean and off Florida, it became a dangerous invader there.",
+     "qs": [
+      {
+       "q": "What makes the lionfish dangerous?",
+       "a": "Venomous fin spines",
+       "w": [
+        "Electric shocks",
+        "Sharp teeth",
+        "It spits boiling water"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How did lionfish get to the Caribbean, where they didn't live before?",
+       "a": "They were released from aquariums",
+       "w": [
+        "They were brought to fight sharks",
+        "A hurricane carried them from Africa",
+        "They swam through a canal"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "How does Florida suggest fighting the lionfish invasion?",
+      "a": "Catch them and eat them",
+      "w": [
+       "Poison them",
+       "Release sharks",
+       "Put up underwater nets along the coast"
+      ],
+      "x": "Lionfish meat is tasty and safe; the venom is only in the spines. Florida holds lionfish-catching tournaments, and restaurants put them on the menu.",
+      "lv": 3
+     }
+    }
+   ]
+  }
+ ]
+}

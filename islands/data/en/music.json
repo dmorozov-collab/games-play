@@ -1,0 +1,1963 @@
+{
+ "lessons": [
+  {
+   "title": "Great Composers",
+   "items": [
+    {
+     "id": "bach",
+     "e": "🎹",
+     "name": "Johann Sebastian Bach",
+     "fact": "Bach was an 18th-century German composer and organist. His music is considered the peak of the Baroque era.",
+     "qs": [
+      {
+       "q": "Which instrument was Bach a virtuoso on?",
+       "a": "The organ",
+       "w": [
+        "The violin",
+        "The flute",
+        "The harp"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which country was Bach from?",
+       "a": "Germany",
+       "w": [
+        "Austria",
+        "Italy",
+        "France"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "How many children did Bach have?",
+      "a": "About 20",
+      "w": [
+       "Two",
+       "About 7",
+       "None"
+      ],
+      "x": "Bach had 20 children from two marriages; about half survived. Several sons also became well-known composers, and in his lifetime his sons were more famous than he was.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "mozart",
+     "e": "🎻",
+     "name": "Wolfgang Amadeus Mozart",
+     "fact": "Mozart was an Austrian child prodigy. He lived only 35 years and wrote more than 600 works.",
+     "qs": [
+      {
+       "q": "At what age did Mozart start composing music?",
+       "a": "5",
+       "w": [
+        "12",
+        "18",
+        "25"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which city was Mozart born?",
+       "a": "Salzburg",
+       "w": [
+        "Vienna",
+        "Prague",
+        "Munich"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "Which work did Mozart not live to finish?",
+      "a": "His Requiem",
+      "w": [
+       "The Magic Flute",
+       "The Marriage of Figaro",
+       "Eine kleine Nachtmusik"
+      ],
+      "x": "An anonymous count ordered the Requiem from Mozart, and the composer died before finishing it. His student Franz Süssmayr completed it.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "beethoven",
+     "e": "🎼",
+     "name": "Ludwig van Beethoven",
+     "fact": "Beethoven was a German composer who wrote 9 symphonies. As an adult he went almost completely deaf but kept composing.",
+     "qs": [
+      {
+       "q": "What condition troubled Beethoven as an adult?",
+       "a": "Deafness",
+       "w": [
+        "Blindness",
+        "A limp",
+        "A stutter"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many symphonies did Beethoven write?",
+       "a": "9",
+       "w": [
+        "5",
+        "12",
+        "41"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "Which Beethoven melody became the anthem of the European Union?",
+      "a": "\"Ode to Joy\"",
+      "w": [
+       "\"Für Elise\"",
+       "\"Moonlight Sonata\"",
+       "\"Pathétique Sonata\""
+      ],
+      "x": "\"Ode to Joy\" is the finale of the Ninth Symphony, set to a poem by Schiller. Beethoven wrote it when he could hardly hear anything. It was Mozart who wrote 41 symphonies.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "tchaikovsky",
+     "e": "🩰",
+     "name": "Pyotr Tchaikovsky",
+     "fact": "Tchaikovsky was a 19th-century Russian composer. His ballets Swan Lake and The Nutcracker are performed all over the world.",
+     "qs": [
+      {
+       "q": "Which ballet did Tchaikovsky NOT write?",
+       "a": "Giselle",
+       "w": [
+        "Swan Lake",
+        "The Nutcracker",
+        "The Sleeping Beauty"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is Tchaikovsky's cycle of 12 piano pieces, one for each month, called?",
+       "a": "The Seasons",
+       "w": [
+        "Pictures at an Exhibition",
+        "The Carnival of the Animals",
+        "Children's Corner"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "Which rare instrument plays in the \"Dance of the Sugar Plum Fairy\"?",
+      "a": "The celesta",
+      "w": [
+       "The harp",
+       "The xylophone",
+       "The harpsichord"
+      ],
+      "x": "Tchaikovsky heard the celesta in Paris and had it brought to St. Petersburg in secret so other composers couldn't use it first. Its chime sounds like falling drops.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "vivaldi",
+     "e": "🍂",
+     "name": "Antonio Vivaldi",
+     "fact": "Vivaldi was an Italian Baroque composer from Venice. His most famous work is The Four Seasons.",
+     "qs": [
+      {
+       "q": "How many concertos are in Vivaldi's The Four Seasons?",
+       "a": "4",
+       "w": [
+        "12",
+        "2",
+        "6"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which instrument is the soloist in The Four Seasons?",
+       "a": "The violin",
+       "w": [
+        "The flute",
+        "The cello",
+        "The harpsichord"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "What was Vivaldi's nickname?",
+      "a": "The Red Priest",
+      "w": [
+       "The Lion of Venice",
+       "The Little Maestro",
+       "Signor Violin"
+      ],
+      "x": "Vivaldi had red hair and was ordained a priest. For many years he taught music to girls at a Venice orphanage, and its orchestra was famous all over Europe.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "copland",
+     "e": "🤠",
+     "name": "Aaron Copland",
+     "fact": "Aaron Copland created a truly American sound in classical music. His works include Appalachian Spring, Rodeo and Fanfare for the Common Man.",
+     "qs": [
+      {
+       "q": "Which ballet by Aaron Copland won a Pulitzer Prize in 1945?",
+       "a": "Appalachian Spring",
+       "w": [
+        "The Nutcracker",
+        "Swan Lake",
+        "Billy the Kid"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What kind of sound is Aaron Copland famous for in classical music?",
+       "a": "A truly American sound",
+       "w": [
+        "A Russian folk sound",
+        "An Italian opera sound",
+        "A German Baroque sound"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Copland's \"Hoe-Down\" from Rodeo became famous in TV ads for which food?",
+      "a": "Beef",
+      "w": [
+       "Milk",
+       "Peanut butter",
+       "Orange juice"
+      ],
+      "lv": 4,
+      "x": "The ads ran with the slogan \"Beef. It's What's for Dinner.\" Copland's Appalachian Spring also borrowed the Shaker song \"Simple Gifts.\""
+     }
+    }
+   ]
+  },
+  {
+   "title": "Instruments",
+   "items": [
+    {
+     "id": "piano",
+     "e": "🎹",
+     "name": "Piano",
+     "fact": "The piano is a keyboard instrument in which hammers strike strings. A grand piano has 88 keys.",
+     "qs": [
+      {
+       "q": "How many keys does a modern grand piano have?",
+       "a": "88",
+       "w": [
+        "64",
+        "76",
+        "100"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does \"pianoforte\" mean in Italian?",
+       "a": "Soft-loud",
+       "w": [
+        "Big harp",
+        "Keyboard organ",
+        "Wooden box"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "Who invented the piano?",
+      "a": "Bartolomeo Cristofori",
+      "w": [
+       "Antonio Stradivari",
+       "Adolphe Sax",
+       "Johannes Gutenberg"
+      ],
+      "x": "Around 1700 the Florentine craftsman Cristofori invented a hammer mechanism. Unlike a harpsichord, the loudness depended on how hard you struck the key, hence the name \"soft-loud.\"",
+      "lv": 4
+     }
+    },
+    {
+     "id": "violin",
+     "e": "🎻",
+     "name": "Violin",
+     "fact": "The violin is the highest-sounding instrument of the string section. It has 4 strings, and sound is made with a bow.",
+     "qs": [
+      {
+       "q": "How many strings does a violin have?",
+       "a": "4",
+       "w": [
+        "5",
+        "6",
+        "3"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a violin bow traditionally strung with?",
+       "a": "Horsehair",
+       "w": [
+        "Nylon",
+        "Silk",
+        "Human hair"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "What are Stradivarius violins famous for?",
+      "a": "A sound whose secret people still search for",
+      "w": [
+       "They're the loudest in the world",
+       "They're made with no glue at all",
+       "They have five strings"
+      ],
+      "x": "Antonio Stradivari made about a thousand instruments, and about 650 survive. Scientists still argue about the secret: the wood, the varnish or the craftsmanship.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "sax",
+     "e": "🎷",
+     "name": "Saxophone",
+     "fact": "The saxophone was invented by Belgian instrument maker Adolphe Sax in the 1840s. It's made of metal but counts as a woodwind.",
+     "qs": [
+      {
+       "q": "Who is the saxophone named after?",
+       "a": "Its inventor Adolphe Sax",
+       "w": [
+        "The land of Saxony",
+        "A Saxon king",
+        "The Greek word for \"sound\""
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which group does the saxophone belong to, even though it's made of metal?",
+       "a": "Woodwinds",
+       "w": [
+        "Brass",
+        "Percussion",
+        "Strings"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "Why is the saxophone considered a woodwind?",
+      "a": "A reed makes the sound, as on a clarinet",
+      "w": [
+       "Its body is covered in wood",
+       "A carpenter invented it",
+       "Because of a mistake in the first guidebook"
+      ],
+      "x": "The saxophone's sound comes from a vibrating cane reed on the mouthpiece, as on a clarinet. The group is defined by how the sound is made, not by the material.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "organ",
+     "e": "⛪",
+     "name": "Organ",
+     "fact": "The organ is a huge wind instrument with thousands of pipes. Organs usually stand in cathedrals and concert halls.",
+     "qs": [
+      {
+       "q": "How does an organ make sound?",
+       "a": "Air flows through pipes",
+       "w": [
+        "Hammers strike strings",
+        "A bow rubs strings",
+        "Speakers play"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where are organs most often found in Europe?",
+       "a": "In cathedrals",
+       "w": [
+        "In subways",
+        "In schools",
+        "On ships"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "What else do organists play with besides their hands?",
+      "a": "Their feet, on a pedal keyboard",
+      "w": [
+       "Their elbows",
+       "Their breath",
+       "Their knees on levers"
+      ],
+      "x": "An organ has a keyboard for the feet, which plays the lowest notes. That's why organists wear special thin shoes.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "guitar",
+     "e": "🎸",
+     "name": "Electric Guitar",
+     "fact": "The solid-body electric guitar became popular in the US in the 1950s. Leo Fender's Telecaster and the Gibson Les Paul, named after guitarist Les Paul, made rock and roll possible.",
+     "qs": [
+      {
+       "q": "Which guitarist and inventor gave his name to a famous Gibson guitar?",
+       "a": "Les Paul",
+       "w": [
+        "Chuck Berry",
+        "Elvis Presley",
+        "Jimi Hendrix"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What turns the vibration of an electric guitar's strings into an electric signal?",
+       "a": "Pickups",
+       "w": [
+        "Frets",
+        "Tuning pegs",
+        "The bridge"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "Which company made the Telecaster and the Stratocaster?",
+      "a": "Fender",
+      "w": [
+       "Gibson",
+       "Yamaha",
+       "Martin"
+      ],
+      "lv": 3,
+      "x": "Leo Fender couldn't play guitar himself, but his Telecaster (1951) was the first mass-produced solid-body electric guitar. The Stratocaster followed in 1954."
+     }
+    },
+    {
+     "id": "theremin",
+     "e": "🖐️",
+     "name": "Theremin",
+     "fact": "The theremin is an electronic instrument you play without touching it. It was invented by Leon Theremin in Russia in 1920.",
+     "qs": [
+      {
+       "q": "How is a theremin played?",
+       "a": "Without touching it",
+       "w": [
+        "By blowing into a tube",
+        "By hitting it with sticks",
+        "With a bow"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who invented the theremin?",
+       "a": "Leon Theremin",
+       "w": [
+        "Alexander Popov",
+        "Vladimir Zworykin",
+        "Robert Moog"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "Where was the theremin heard especially often?",
+      "a": "In science fiction movies",
+      "w": [
+       "In military bands",
+       "At football games",
+       "In church choirs"
+      ],
+      "x": "Its spooky, wavering \"space\" sound was perfect for 1950s alien movies. The player changes the pitch by moving a hand closer to an antenna.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Rock and Pop",
+   "items": [
+    {
+     "id": "beatles",
+     "e": "🎸",
+     "name": "The Beatles",
+     "fact": "The Beatles were a British band from Liverpool, the most influential in pop music history. They performed from 1960 to 1970.",
+     "qs": [
+      {
+       "q": "Which city were the Beatles from?",
+       "a": "Liverpool",
+       "w": [
+        "London",
+        "Manchester",
+        "Birmingham"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How many members were in the classic lineup of the Beatles?",
+       "a": "4",
+       "w": [
+        "3",
+        "5",
+        "6"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "Where did the Beatles record almost all their songs?",
+      "a": "At Abbey Road Studios",
+      "w": [
+       "At Sun Studio",
+       "At Motown",
+       "At Olympic Studios"
+      ],
+      "x": "The band recorded almost everything at the EMI studio on Abbey Road in London. After their 1969 album of the same name, the studio was renamed.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "elvis",
+     "e": "🕺",
+     "name": "Elvis Presley",
+     "fact": "Elvis Presley was an American singer called the King of Rock and Roll. His first hits came out in the mid-1950s.",
+     "qs": [
+      {
+       "q": "Who is called the King of Rock and Roll?",
+       "a": "Elvis Presley",
+       "w": [
+        "Chuck Berry",
+        "Little Richard",
+        "Johnny Cash"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What was Elvis's mansion in Memphis called?",
+       "a": "Graceland",
+       "w": [
+        "Neverland",
+        "La Paz",
+        "Glenwood"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "At which studio did Elvis record his first songs?",
+      "a": "Sun Records in Memphis",
+      "w": [
+       "Motown in Detroit",
+       "Abbey Road in London",
+       "Capitol in Los Angeles"
+      ],
+      "x": "In 1953 a young truck driver came to Sun Records in Memphis to record a song for his mother. A year later his first hits were recorded there. Neverland, by the way, was Michael Jackson's ranch.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "queen",
+     "e": "⚡",
+     "name": "Queen",
+     "fact": "Queen was a British rock band. Their 1975 song \"Bohemian Rhapsody\" lasts almost 6 minutes and mixes rock with opera.",
+     "qs": [
+      {
+       "q": "What is Queen's 1975 song that's like a mini-opera?",
+       "a": "\"Bohemian Rhapsody\"",
+       "w": [
+        "\"We Will Rock You\"",
+        "\"Hotel California\"",
+        "\"Stairway to Heaven\""
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which style is mixed with rock in \"Bohemian Rhapsody\"?",
+       "a": "Opera",
+       "w": [
+        "Jazz",
+        "Rap",
+        "Country"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "What did Queen guitarist Brian May study at university?",
+      "a": "Astrophysics",
+      "w": [
+       "Medicine",
+       "Law",
+       "Architecture"
+      ],
+      "x": "Brian May dropped his astrophysics PhD for the band and finished it only in 2007, more than 30 years later.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "abba",
+     "e": "🎤",
+     "name": "ABBA",
+     "fact": "ABBA was a Swedish pop group of the 1970s. Worldwide fame came after they won Eurovision in 1974.",
+     "qs": [
+      {
+       "q": "Which country was ABBA from?",
+       "a": "Sweden",
+       "w": [
+        "Norway",
+        "Denmark",
+        "Finland"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "With which song did ABBA win Eurovision?",
+       "a": "\"Waterloo\"",
+       "w": [
+        "\"Dancing Queen\"",
+        "\"Mamma Mia\"",
+        "\"Money, Money, Money\""
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "Where does the name ABBA come from?",
+      "a": "The first letters of the members' names",
+      "w": [
+       "A Swedish cake",
+       "The record label's initials",
+       "The Aramaic word for \"father\""
+      ],
+      "x": "Agnetha, Björn, Benny and Anni-Frid gave the first letters. A Swedish fish-canning company already had that name, and the band jokingly asked its permission.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "dylan",
+     "e": "🎙️",
+     "name": "Bob Dylan",
+     "fact": "Bob Dylan, born Robert Zimmerman in Minnesota, wrote songs like \"Blowin' in the Wind\" and \"Like a Rolling Stone.\" In 2016 he became the first songwriter to win the Nobel Prize in Literature.",
+     "qs": [
+      {
+       "q": "Which prize did Bob Dylan win in 2016?",
+       "a": "The Nobel Prize in Literature",
+       "w": [
+        "The Nobel Peace Prize",
+        "An Oscar for Best Picture",
+        "The Pulitzer Prize for Music"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which Bob Dylan song asks \"How many roads must a man walk down\"?",
+       "a": "\"Blowin' in the Wind\"",
+       "w": [
+        "\"Like a Rolling Stone\"",
+        "\"Imagine\"",
+        "\"Yesterday\""
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "What caused a famous uproar at the 1965 Newport Folk Festival?",
+      "a": "Bob Dylan played an electric guitar",
+      "w": [
+       "Bob Dylan refused to sing",
+       "Bob Dylan sang in French",
+       "Bob Dylan smashed his guitar"
+      ],
+      "lv": 4,
+      "x": "Folk fans saw the acoustic guitar as a sign of purity, so Dylan's loud electric set was met with boos. Now it's seen as a turning point in rock history."
+     }
+    },
+    {
+     "id": "vinyl",
+     "e": "💿",
+     "name": "Records",
+     "fact": "Long-playing records spin at 33⅓ revolutions per minute. Today vinyl is back in fashion.",
+     "qs": [
+      {
+       "q": "How fast does a long-playing record spin?",
+       "a": "33⅓ revolutions per minute",
+       "w": [
+        "45 rpm",
+        "78 rpm",
+        "100 rpm"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is a \"single\"?",
+       "a": "A song released on its own",
+       "w": [
+        "An album by one artist",
+        "A song without words",
+        "A concert without an audience"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "What were old 78 rpm records made of?",
+      "a": "Shellac",
+      "w": [
+       "Vinyl",
+       "Wax",
+       "Aluminum"
+      ],
+      "x": "Early records were pressed from shellac, a resin made by tiny lac insects. They were heavy and broke easily; vinyl came later.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Music Basics",
+   "items": [
+    {
+     "id": "notes",
+     "e": "🎶",
+     "name": "Notes",
+     "fact": "An octave has 7 basic notes: do, re, mi, fa, sol, la, ti. In English they're usually written as letters: C, D, E, F, G, A, B.",
+     "qs": [
+      {
+       "q": "How many basic notes are in an octave?",
+       "a": "7",
+       "w": [
+        "5",
+        "8",
+        "12"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which letter stands for the note \"do\" in English notation?",
+       "a": "C",
+       "w": [
+        "A",
+        "D",
+        "G"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "Where did the note names re, mi and fa come from?",
+      "a": "The first syllables of lines of a Latin hymn",
+      "w": [
+       "The names of planets",
+       "The Greek alphabet",
+       "The names of Bach's students"
+      ],
+      "x": "In the 11th century the monk Guido of Arezzo took the first syllables of the lines of a hymn to John the Baptist: ut, re, mi, fa, sol, la. Later ut was replaced with \"do.\"",
+      "lv": 3
+     }
+    },
+    {
+     "id": "octave",
+     "e": "🎹",
+     "name": "Octave",
+     "fact": "An octave is the distance between two notes with the same name. It has 12 half steps: 7 white keys and 5 black keys.",
+     "qs": [
+      {
+       "q": "How does the frequency of a sound change one octave up?",
+       "a": "It doubles",
+       "w": [
+        "It grows 10 times",
+        "It grows 1.5 times",
+        "It grows 12 times"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How many half steps are in an octave?",
+       "a": "12",
+       "w": [
+        "7",
+        "8",
+        "10"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "What is the standard frequency of the A above middle C?",
+      "a": "440 hertz",
+      "w": [
+       "100 hertz",
+       "1,000 hertz",
+       "256 hertz"
+      ],
+      "x": "Since the mid-20th century orchestras have tuned to A at 440 Hz. Before that, tuning varied from city to city, and the same note could sound noticeably higher or lower.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "orchestra",
+     "e": "🎺",
+     "name": "Symphony Orchestra",
+     "fact": "A large symphony orchestra has about 80–100 musicians: strings, winds and percussion.",
+     "qs": [
+      {
+       "q": "Which instrument gives the orchestra the note A for tuning?",
+       "a": "The oboe",
+       "w": [
+        "The violin",
+        "The trumpet",
+        "The piano"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "How many musicians are in a large symphony orchestra?",
+       "a": "About 80–100",
+       "w": [
+        "About 20",
+        "About 300",
+        "Exactly 40"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "Why does an orchestra tune to the oboe?",
+      "a": "Its pitch is hard to change, and its sound carries",
+      "w": [
+       "It's the loudest",
+       "Beethoven wished it so",
+       "The oboist is the leader"
+      ],
+      "x": "An oboe can hardly be retuned on the fly, and its piercing sound is heard by the whole orchestra. So everyone else tunes to it.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tempo",
+     "e": "⏱️",
+     "name": "Tempo",
+     "fact": "Tempo is marked with Italian words: adagio means slowly, allegro means fast. A metronome keeps the beat.",
+     "qs": [
+      {
+       "q": "What does \"adagio\" mean?",
+       "a": "Slowly",
+       "w": [
+        "Fast",
+        "Loudly",
+        "Cheerfully"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the device that ticks out the tempo called?",
+       "a": "A metronome",
+       "w": [
+        "A tuning fork",
+        "A tuner",
+        "A chronometer"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "What else made Johann Maelzel, who patented the metronome, famous?",
+      "a": "He toured with a \"chess-playing machine\"",
+      "w": [
+       "He built the first gramophone",
+       "He wrote an opera",
+       "He invented the saxophone"
+      ],
+      "x": "Maelzel patented the metronome in 1815. He also toured with \"the Turk,\" a \"machine\" that beat people at chess. A real chess player hid inside it.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "fork",
+     "e": "🔔",
+     "name": "Tuning Fork",
+     "fact": "A tuning fork is a small metal fork that sounds one exact note, usually A. Instruments are tuned to it.",
+     "qs": [
+      {
+       "q": "What is a tuning fork for?",
+       "a": "Giving a reference note for tuning",
+       "w": [
+        "Beating time for an orchestra",
+        "Making a violin louder",
+        "Muting extra overtones"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which note does a tuning fork usually give?",
+       "a": "A",
+       "w": [
+        "C",
+        "E",
+        "B"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "What was John Shore, the inventor of the tuning fork?",
+      "a": "A trumpeter",
+      "w": [
+       "A watchmaker",
+       "A blacksmith",
+       "A priest"
+      ],
+      "x": "John Shore played trumpet for Handel and Purcell. He invented the tuning fork in 1711 and joked that he carried a \"pitch-fork\" with him.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "anthem",
+     "e": "🇺🇸",
+     "name": "The Star-Spangled Banner",
+     "fact": "Francis Scott Key wrote the words of \"The Star-Spangled Banner\" in 1814 after watching the British bombard Fort McHenry in Baltimore. It became the US national anthem in 1931.",
+     "qs": [
+      {
+       "q": "Who wrote the words of \"The Star-Spangled Banner\"?",
+       "a": "Francis Scott Key",
+       "w": [
+        "Thomas Jefferson",
+        "Benjamin Franklin",
+        "John Philip Sousa"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which fort's flag inspired \"The Star-Spangled Banner\"?",
+       "a": "Fort McHenry",
+       "w": [
+        "Fort Knox",
+        "Fort Sumter",
+        "Fort Ticonderoga"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "In what year did \"The Star-Spangled Banner\" officially become the US national anthem?",
+      "a": "1931",
+      "w": [
+       "1776",
+       "1814",
+       "1865"
+      ],
+      "lv": 4,
+      "x": "The tune came from a British song, \"To Anacreon in Heaven.\" The huge flag Key saw over the fort is now displayed at the Smithsonian in Washington."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Songs and Records",
+   "items": [
+    {
+     "id": "birthday",
+     "e": "🎂",
+     "name": "\"Happy Birthday to You\"",
+     "fact": "It's one of the best-known songs in the world. Its melody was written in the late 19th century by the Hill sisters, two Kentucky teachers.",
+     "qs": [
+      {
+       "q": "What was \"Happy Birthday to You\" first called?",
+       "a": "\"Good Morning to All\"",
+       "w": [
+        "\"Merry Christmas\"",
+        "\"Hello Everyone\"",
+        "\"Good Night, Children\""
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Who wrote the melody of \"Happy Birthday\"?",
+       "a": "The Hill sisters, two teachers",
+       "w": [
+        "The Beatles",
+        "Mozart",
+        "Irving Berlin"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "What happened to the rights to \"Happy Birthday to You\" in 2015–2016?",
+      "a": "A court ruled the company didn't own them",
+      "w": [
+       "Disney bought them",
+       "The song was banned on TV",
+       "The rights were extended 100 years"
+      ],
+      "x": "Warner collected fees for decades whenever the song was used in films. In 2015 a court ruled the company had no valid rights to the lyrics, and in 2016 the song entered the public domain.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "yankee",
+     "e": "🎩",
+     "name": "Yankee Doodle",
+     "fact": "British soldiers first sang \"Yankee Doodle\" to make fun of American colonists, but the Americans adopted it as their own song during the Revolution.",
+     "qs": [
+      {
+       "q": "Who first sang \"Yankee Doodle\" to make fun of the American colonists?",
+       "a": "British soldiers",
+       "w": [
+        "French sailors",
+        "Spanish priests",
+        "Dutch traders"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In \"Yankee Doodle,\" what did Yankee Doodle stick in his cap and call macaroni?",
+       "a": "A feather",
+       "w": [
+        "A noodle",
+        "A flower",
+        "A coin"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "In the song, what did \"macaroni\" mean in the 1700s?",
+      "a": "A fancy, fashionable young man",
+      "w": [
+       "A type of pasta",
+       "A tall hat",
+       "A brave soldier"
+      ],
+      "lv": 4,
+      "x": "In the 1700s a \"macaroni\" was a young dandy who followed Italian fashion. So the British joke was that a country bumpkin thought one feather made him stylish. Today it's Connecticut's state song."
+     }
+    },
+    {
+     "id": "eurovision",
+     "e": "🎙️",
+     "name": "Eurovision",
+     "fact": "Eurovision is a song contest held since 1956. The winning country hosts the contest the next year.",
+     "qs": [
+      {
+       "q": "In what year was the first Eurovision held?",
+       "a": "1956",
+       "w": [
+        "1946",
+        "1966",
+        "1972"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which country won the very first Eurovision?",
+       "a": "Switzerland",
+       "w": [
+        "France",
+        "Italy",
+        "The United Kingdom"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "Which Canadian singer won Eurovision in 1988, singing for Switzerland?",
+      "a": "Céline Dion",
+      "w": [
+       "Shania Twain",
+       "Alanis Morissette",
+       "Avril Lavigne"
+      ],
+      "lv": 4,
+      "x": "Céline Dion won with the French song \"Ne partez pas sans moi.\" Ten years later her song from Titanic, \"My Heart Will Go On,\" made her a superstar."
+     }
+    },
+    {
+     "id": "moonlight",
+     "e": "🌙",
+     "name": "\"Moonlight Sonata\"",
+     "fact": "The \"Moonlight Sonata\" is Beethoven's Sonata No. 14. The name \"Moonlight\" wasn't the composer's.",
+     "qs": [
+      {
+       "q": "What did Beethoven himself call the \"Moonlight Sonata\"?",
+       "a": "A sonata in the manner of a fantasy",
+       "w": [
+        "\"Moonlight Sonata\"",
+        "\"Sonata for the Moon\"",
+        "\"Night Sonata\""
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Who came up with the name \"Moonlight Sonata\"?",
+       "a": "Critic Ludwig Rellstab",
+       "w": [
+        "Beethoven himself",
+        "Mozart",
+        "Beethoven's publisher"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "What did Rellstab compare the first movement of the sonata to?",
+      "a": "Moonlight on Lake Lucerne",
+      "w": [
+       "The night sky over Vienna",
+       "A lunar eclipse",
+       "A lullaby"
+      ],
+      "x": "After Beethoven's death, poet and critic Rellstab compared the first movement to moonlight on Lake Lucerne, and the name stuck.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "silence",
+     "e": "🤫",
+     "name": "4′33″",
+     "fact": "4′33″ is a 1952 piece by American composer John Cage in which the musicians don't play a single note.",
+     "qs": [
+      {
+       "q": "What is heard in John Cage's 4′33″?",
+       "a": "Nothing: the musicians stay silent",
+       "w": [
+        "One long chord",
+        "A siren",
+        "The composer's voice"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How long does John Cage's 4′33″ last?",
+       "a": "4 minutes 33 seconds",
+       "w": [
+        "43 minutes",
+        "4 hours",
+        "33 seconds"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "What did Cage intend to become the music in 4′33″?",
+      "a": "The sounds of the hall and the street",
+      "w": [
+       "Silence in headphones",
+       "The pianist's thoughts",
+       "Recorded wind"
+      ],
+      "x": "Cage wanted listeners to hear coughing, rustling and rain outside. He believed there is no such thing as total silence.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "longest",
+     "e": "⛪",
+     "name": "The Longest Concert",
+     "fact": "In the German town of Halberstadt, an organ is playing John Cage's piece As Slow as Possible. The performance will last 639 years.",
+     "qs": [
+      {
+       "q": "How long will the performance of John Cage's piece in Halberstadt last?",
+       "a": "639 years",
+       "w": [
+        "24 hours",
+        "10 years",
+        "99 years"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Where is the 639-year performance of John Cage's piece taking place?",
+       "a": "In an old church in Germany",
+       "w": [
+        "In Carnegie Hall",
+        "At the Bolshoi Theatre",
+        "In Notre-Dame Cathedral"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "When will the performance of Cage's piece in Halberstadt end?",
+      "a": "In 2640",
+      "w": [
+       "In 2100",
+       "In 3000",
+       "In 2222"
+      ],
+      "x": "The performance began in 2001 on a specially built organ, and the chords change once every few years. If all goes to plan, the finale will sound in 2640.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Russian Composers",
+   "items": [
+    {
+     "id": "mussorgsky",
+     "e": "🖼️",
+     "name": "Modest Mussorgsky",
+     "fact": "Modest Mussorgsky wrote the opera Boris Godunov and the piano cycle Pictures at an Exhibition, inspired by drawings by his friend, the artist Viktor Hartmann.",
+     "qs": [
+      {
+       "q": "Who wrote the opera Boris Godunov?",
+       "a": "Modest Mussorgsky",
+       "w": [
+        "Pyotr Tchaikovsky",
+        "Mikhail Glinka",
+        "Alexander Borodin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What inspired Mussorgsky's Pictures at an Exhibition?",
+       "a": "A memorial exhibition of his artist friend's drawings",
+       "w": [
+        "A trip to the Louvre",
+        "Paintings in a Moscow gallery",
+        "Illustrations of Pushkin's fairy tales"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "Who made the famous 1922 orchestral version of Mussorgsky's Pictures at an Exhibition?",
+      "a": "Maurice Ravel",
+      "w": [
+       "Nikolai Rimsky-Korsakov",
+       "Igor Stravinsky",
+       "Claude Debussy"
+      ],
+      "x": "Mussorgsky wrote Pictures for piano. The French composer Maurice Ravel arranged it for orchestra, and that version is the one most often played in concert halls.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rimsky",
+     "e": "🐝",
+     "name": "Nikolai Rimsky-Korsakov",
+     "fact": "Nikolai Rimsky-Korsakov wrote fairy-tale operas, including The Tale of Tsar Saltan, which gave us the famous \"Flight of the Bumblebee.\" As a young man he was a naval officer.",
+     "qs": [
+      {
+       "q": "Which Rimsky-Korsakov opera does the famous \"Flight of the Bumblebee\" come from?",
+       "a": "The Tale of Tsar Saltan",
+       "w": [
+        "Sadko",
+        "The Snow Maiden",
+        "The Golden Cockerel"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What was Rimsky-Korsakov before he became a professional musician?",
+       "a": "A naval officer",
+       "w": [
+        "A doctor",
+        "A priest",
+        "A math teacher"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "What was the group of five Russian composers that included Rimsky-Korsakov and Mussorgsky called?",
+      "a": "The Mighty Handful",
+      "w": [
+       "The Wanderers",
+       "The World of Art",
+       "Les Six"
+      ],
+      "x": "Critic Vladimir Stasov called the circle of five composers \"the Mighty Handful.\" They wanted to write music on Russian stories and folk tunes. Les Six was a group of 20th-century French composers.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rachmaninoff",
+     "e": "🎹",
+     "name": "Sergei Rachmaninoff",
+     "fact": "Sergei Rachmaninoff was a composer and one of the greatest pianists ever. After 1917 he lived mostly in the US. His Piano Concerto No. 2 is one of the most loved works in the world.",
+     "qs": [
+      {
+       "q": "Besides composing, what was Sergei Rachmaninoff famous as?",
+       "a": "A great pianist",
+       "w": [
+        "An opera singer",
+        "A violin maker",
+        "A military band conductor"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "To whom did Rachmaninoff dedicate his Piano Concerto No. 2?",
+       "a": "His doctor and hypnotist Nikolai Dahl",
+       "w": [
+        "His wife",
+        "Tchaikovsky",
+        "Tsar Nicholas II"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 32,
+     "qh": {
+      "q": "What were Rachmaninoff's hands famous for?",
+      "a": "Their huge span",
+      "w": [
+       "Six fingers on the right hand",
+       "They never got tired",
+       "He played only with his left"
+      ],
+      "x": "Rachmaninoff could reach a twelfth with one hand, almost an octave and a half. That's why some of his chords are hard for pianists with ordinary hands.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "shostakovich",
+     "e": "🎻",
+     "name": "Dmitri Shostakovich",
+     "fact": "Dmitri Shostakovich wrote 15 symphonies. His Seventh, the \"Leningrad,\" was first played in the besieged city in 1942. He also wrote film music.",
+     "qs": [
+      {
+       "q": "How many symphonies did Dmitri Shostakovich write?",
+       "a": "15",
+       "w": [
+        "5",
+        "9",
+        "30"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is Shostakovich's Seventh Symphony called?",
+       "a": "The \"Leningrad\"",
+       "w": [
+        "The \"Eroica\"",
+        "The \"Pathétique\"",
+        "The \"Unfinished\""
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "Which Shostakovich waltz became world-famous after Kubrick's film Eyes Wide Shut?",
+      "a": "Waltz No. 2",
+      "w": [
+       "Waves of the Amur",
+       "The Blue Danube",
+       "Waltz of the Flowers"
+      ],
+      "x": "Waltz No. 2 from the Suite for Variety Orchestra plays in Kubrick's 1999 film. Since then it's often mistaken for a waltz by Johann Strauss.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "prokofiev",
+     "e": "🐺",
+     "name": "Sergei Prokofiev",
+     "fact": "Sergei Prokofiev wrote Peter and the Wolf, a musical fairy tale where each character is played by its own instrument, and the ballet Romeo and Juliet.",
+     "qs": [
+      {
+       "q": "Which instrument plays the Bird in Prokofiev's Peter and the Wolf?",
+       "a": "The flute",
+       "w": [
+        "The drum",
+        "The tuba",
+        "The bassoon"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which ballet did Sergei Prokofiev write?",
+       "a": "Romeo and Juliet",
+       "w": [
+        "Swan Lake",
+        "Giselle",
+        "Spartacus"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "Which instruments play the Wolf in Prokofiev's Peter and the Wolf?",
+      "a": "Three French horns",
+      "w": [
+       "Double basses",
+       "Timpani",
+       "Trumpet and trombone"
+      ],
+      "x": "Each character has its own voice: Peter is the strings, the Bird the flute, the Duck the oboe, the Cat the clarinet, Grandfather the bassoon, the Wolf three French horns, and the hunters' shots the timpani.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "stravinsky",
+     "e": "🔥",
+     "name": "Igor Stravinsky",
+     "fact": "Igor Stravinsky wrote the ballets The Firebird, Petrushka and The Rite of Spring. The 1913 Paris premiere of The Rite of Spring ended in a scandal and a brawl in the audience. He later became a US citizen.",
+     "qs": [
+      {
+       "q": "Which Stravinsky ballet about a magical bird made him famous?",
+       "a": "The Firebird",
+       "w": [
+        "Swan Lake",
+        "The Sleeping Beauty",
+        "Raymonda"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How did the 1913 premiere of Stravinsky's The Rite of Spring end?",
+       "a": "In a scandal and a brawl in the hall",
+       "w": [
+        "With an ovation and flowers",
+        "With a fire in the theater",
+        "The show was canceled"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "For which company did Stravinsky write his first ballets?",
+      "a": "Sergei Diaghilev's Ballets Russes",
+      "w": [
+       "The Mariinsky Theatre",
+       "The Bolshoi Theatre",
+       "The Monte Carlo Opera"
+      ],
+      "x": "Impresario Sergei Diaghilev brought Russian ballet to Paris. He commissioned The Firebird (1910) from the young Stravinsky, and after its success, Petrushka and The Rite of Spring.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "World Classics",
+   "items": [
+    {
+     "id": "chopin",
+     "e": "🌙",
+     "name": "Frédéric Chopin",
+     "fact": "Frédéric Chopin was a Polish composer and pianist who wrote almost only for the piano: nocturnes, waltzes, mazurkas and polonaises. He died in Paris at 39.",
+     "qs": [
+      {
+       "q": "Which instrument did Chopin write almost all his works for?",
+       "a": "The piano",
+       "w": [
+        "The violin",
+        "The organ",
+        "The guitar"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which country was Frédéric Chopin from?",
+       "a": "Poland",
+       "w": [
+        "Austria",
+        "France",
+        "Czechia"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "Where is Chopin's heart kept, as he wished?",
+      "a": "In the Holy Cross Church in Warsaw",
+      "w": [
+       "In Père Lachaise Cemetery in Paris",
+       "In his house in Żelazowa Wola",
+       "In the Vienna Opera"
+      ],
+      "x": "Chopin's body is buried in Paris, in Père Lachaise Cemetery. His sister secretly took his heart to Poland, and it's now sealed in a pillar of the Holy Cross Church in Warsaw.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "verdi",
+     "e": "🎭",
+     "name": "Giuseppe Verdi",
+     "fact": "The Italian Giuseppe Verdi wrote the operas Aida, La Traviata and Rigoletto. Aida was commissioned for the opening of the Suez Canal and premiered in Cairo in 1871.",
+     "qs": [
+      {
+       "q": "Which country was the opera composer Giuseppe Verdi from?",
+       "a": "Italy",
+       "w": [
+        "Spain",
+        "Austria",
+        "France"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where does Verdi's opera Aida take place?",
+       "a": "Ancient Egypt",
+       "w": [
+        "Ancient Greece",
+        "India",
+        "Rome"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "Which event was Verdi's Aida commissioned for?",
+      "a": "The opening of the Suez Canal",
+      "w": [
+       "Queen Victoria's coronation",
+       "The opening of the Eiffel Tower",
+       "The unification of Italy"
+      ],
+      "x": "Egypt's ruler Ismail Pasha wanted to celebrate the Suez Canal and a new opera house in Cairo. Aida premiered in Cairo in 1871, two years after the canal opened.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "wagner",
+     "e": "🐉",
+     "name": "Richard Wagner",
+     "fact": "German composer Richard Wagner wrote The Ring of the Nibelung, a cycle of four operas that lasts about 15 hours. He built his own theater in Bayreuth for his operas.",
+     "qs": [
+      {
+       "q": "How many operas are in Wagner's The Ring of the Nibelung?",
+       "a": "Four",
+       "w": [
+        "Two",
+        "Seven",
+        "Twelve"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which Wagner music is played at many weddings?",
+       "a": "The Bridal Chorus from Lohengrin, \"Here Comes the Bride\"",
+       "w": [
+        "The march from Aida",
+        "A waltz from The Sleeping Beauty",
+        "\"Ode to Joy\""
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "Which Wagner piece plays during the helicopter attack in Apocalypse Now?",
+      "a": "\"Ride of the Valkyries\"",
+      "w": [
+       "\"Siegfried's Funeral March\"",
+       "The overture to Tannhäuser",
+       "Tristan and Isolde"
+      ],
+      "x": "\"Ride of the Valkyries\" opens the third act of the opera Die Walküre. In Coppola's film it blasts from loudspeakers on the helicopters. The wedding march for walking out is usually Mendelssohn's.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "strauss",
+     "e": "💃",
+     "name": "Johann Strauss",
+     "fact": "Johann Strauss II is called the Waltz King. His waltz \"On the Beautiful Blue Danube\" is played every year at the New Year's Concert in Vienna.",
+     "qs": [
+      {
+       "q": "What is Johann Strauss II called?",
+       "a": "The Waltz King",
+       "w": [
+        "The Father of the Symphony",
+        "The Prince of Opera",
+        "The March Maestro"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which Strauss waltz is played at the Vienna Philharmonic's New Year's Concert?",
+       "a": "\"On the Beautiful Blue Danube\"",
+       "w": [
+        "\"Waltz of the Flowers\"",
+        "\"Waves of the Amur\"",
+        "\"Masquerade\""
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "Which piece by Johann Strauss I does the audience traditionally clap along to at the end of the Vienna New Year's Concert?",
+      "a": "The \"Radetzky March\"",
+      "w": [
+       "\"The Blue Danube\"",
+       "\"Persian March\"",
+       "\"Pizzicato Polka\""
+      ],
+      "x": "Johann Strauss I's \"Radetzky March\" closes the concert, and the audience claps in time as the conductor leads them. The concert takes place in the Golden Hall of the Musikverein; the tradition dates from 1939.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "paganini",
+     "e": "🎻",
+     "name": "Niccolò Paganini",
+     "fact": "Violinist Niccolò Paganini played so brilliantly that people said he had sold his soul to the devil. He could finish a piece on a single string.",
+     "qs": [
+      {
+       "q": "Which instrument did Niccolò Paganini play?",
+       "a": "The violin",
+       "w": [
+        "The cello",
+        "The piano",
+        "The harp"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What did superstitious people say about Paganini's skill?",
+       "a": "That he sold his soul to the devil",
+       "w": [
+        "That angels taught him",
+        "That he had three hands",
+        "That he played in his sleep"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "What is Paganini's violin, which he left to his hometown of Genoa, called?",
+      "a": "\"The Cannon\"",
+      "w": [
+       "\"The Messiah\"",
+       "\"Lady Blunt\"",
+       "\"The King\""
+      ],
+      "x": "The violin by Guarneri del Gesù was nicknamed \"The Cannon\" for its powerful sound. It's kept in Genoa, and once a year the winner of the Paganini Competition may play it.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "handel",
+     "e": "👑",
+     "name": "George Frideric Handel",
+     "fact": "The German composer Handel became famous in England. His oratorio Messiah, with the \"Hallelujah\" chorus, has been performed for almost 300 years, and he wrote Water Music for a royal river trip.",
+     "qs": [
+      {
+       "q": "Where did George Frideric Handel spend most of his life?",
+       "a": "England",
+       "w": [
+        "Germany",
+        "Italy",
+        "Austria"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What did Handel write Water Music for?",
+       "a": "A royal boat trip on the Thames",
+       "w": [
+        "The opening of a port in Liverpool",
+        "A naval victory",
+        "The launch of a flagship"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "According to legend, which tradition is linked to the \"Hallelujah\" chorus from Handel's Messiah?",
+      "a": "Listeners stand up during it",
+      "w": [
+       "Only men sing it",
+       "It's performed in the dark",
+       "It's sung backward"
+      ],
+      "x": "According to legend, King George II stood up during the \"Hallelujah\" chorus at the 1743 London premiere, and the whole hall followed. Since then audiences often stand for it.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Jazz and the 20th Century",
+   "items": [
+    {
+     "id": "armstrong_music",
+     "e": "🎺",
+     "name": "Louis Armstrong",
+     "fact": "Louis Armstrong, a trumpeter and singer, is one of the giants of jazz. He had a gravelly voice and was one of the first to sing scat, with syllables instead of words.",
+     "qs": [
+      {
+       "q": "Which instrument did Louis Armstrong play?",
+       "a": "The trumpet",
+       "w": [
+        "The saxophone",
+        "The piano",
+        "The double bass"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is jazz singing with syllables instead of words called?",
+       "a": "Scat",
+       "w": [
+        "Rap",
+        "Yodeling",
+        "Recitative"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "In which city, \"the cradle of jazz,\" was Louis Armstrong born?",
+      "a": "New Orleans",
+      "w": [
+       "Chicago",
+       "New York",
+       "Memphis"
+      ],
+      "x": "In the early 1900s, New Orleans mixed African rhythms, blues, marches and Creole music. The city's airport is now named after Louis Armstrong.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "gershwin",
+     "e": "🌆",
+     "name": "George Gershwin",
+     "fact": "George Gershwin blended jazz and classical music in Rhapsody in Blue and wrote the opera Porgy and Bess. His song \"Summertime\" is one of the most recorded songs in the world.",
+     "qs": [
+      {
+       "q": "What did Gershwin blend in Rhapsody in Blue?",
+       "a": "Jazz and classical music",
+       "w": [
+        "Opera and ballet",
+        "Rock and folk",
+        "Church music and marches"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which Gershwin opera does the famous song \"Summertime\" come from?",
+       "a": "Porgy and Bess",
+       "w": [
+        "West Side Story",
+        "Cats",
+        "The Phantom of the Opera"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "What sound opens Gershwin's Rhapsody in Blue?",
+      "a": "A long clarinet glissando",
+      "w": [
+       "A gong",
+       "A drum solo",
+       "An organ chord"
+      ],
+      "x": "The clarinet starts with a trill and slides up in a glissando. The orchestra's clarinetist suggested it at a rehearsal, and Gershwin liked it so much that it became the piece's signature.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "jackson",
+     "e": "🕺",
+     "name": "Michael Jackson",
+     "fact": "Michael Jackson is called the King of Pop. His album Thriller (1982) is the best-selling album in history, and his moonwalk is known around the world.",
+     "qs": [
+      {
+       "q": "What is Michael Jackson called?",
+       "a": "The King of Pop",
+       "w": [
+        "The King of Rock and Roll",
+        "The King of the Blues",
+        "The King of Disco"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is Michael Jackson's famous dance step that looks like gliding backward called?",
+       "a": "The moonwalk",
+       "w": [
+        "The robot",
+        "The twist",
+        "Breakdance"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Which Michael Jackson album is the best-selling in history?",
+      "a": "Thriller",
+      "w": [
+       "Bad",
+       "Dangerous",
+       "Off the Wall"
+      ],
+      "x": "Thriller (1982) sold about 70 million copies by various estimates. The 14-minute video for the title song is considered one of the best ever made.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "sinatra",
+     "e": "🎩",
+     "name": "Frank Sinatra",
+     "fact": "Frank Sinatra, \"Ol' Blue Eyes,\" was one of the greatest singers of the 20th century. He sang \"My Way\" and \"New York, New York\" and also won an Oscar as an actor.",
+     "qs": [
+      {
+       "q": "What was Frank Sinatra's nickname?",
+       "a": "Ol' Blue Eyes",
+       "w": [
+        "The King",
+        "The Boss",
+        "Satchmo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which song did Frank Sinatra make famous?",
+       "a": "\"My Way\"",
+       "w": [
+        "\"Hound Dog\"",
+        "\"Thriller\"",
+        "\"Yesterday\""
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "For which film did Frank Sinatra win the Oscar for Best Supporting Actor?",
+      "a": "From Here to Eternity",
+      "w": [
+       "The Godfather",
+       "Casablanca",
+       "On the Waterfront"
+      ],
+      "lv": 4,
+      "x": "Sinatra won the Oscar in 1954 for playing the soldier Maggio. Satchmo was Louis Armstrong's nickname, and The Boss is Bruce Springsteen's."
+     }
+    },
+    {
+     "id": "marley",
+     "e": "🇯🇲",
+     "name": "Bob Marley",
+     "fact": "Bob Marley from Jamaica made reggae music famous around the world. People still listen to his songs about love, freedom and peace.",
+     "qs": [
+      {
+       "q": "Which style of music did Bob Marley make famous?",
+       "a": "Reggae",
+       "w": [
+        "Blues",
+        "Country",
+        "Flamenco"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which island was Bob Marley from?",
+       "a": "Jamaica",
+       "w": [
+        "Cuba",
+        "Haiti",
+        "Barbados"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "What was the name of Bob Marley's band?",
+      "a": "The Wailers",
+      "w": [
+       "The Rolling Stones",
+       "The Doors",
+       "The Who"
+      ],
+      "x": "Marley founded the Wailers in 1963 in Kingston with Peter Tosh and Bunny Wailer. Later the band performed as Bob Marley & The Wailers.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "piaf",
+     "e": "🌹",
+     "name": "Édith Piaf",
+     "fact": "Édith Piaf was a French singer with a dramatic voice who grew up in poverty. Her nickname was \"the Little Sparrow.\" Her song \"Non, je ne regrette rien\" became a symbol of France.",
+     "qs": [
+      {
+       "q": "Which country was the singer Édith Piaf from?",
+       "a": "France",
+       "w": [
+        "Italy",
+        "Belgium",
+        "Spain"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What was Édith Piaf nicknamed because she was so small?",
+       "a": "The Little Sparrow",
+       "w": [
+        "The Swallow",
+        "The Little Bird",
+        "The Mouse"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Where did Édith Piaf start singing before a cabaret owner noticed her?",
+      "a": "On the streets of Paris",
+      "w": [
+       "In a church choir",
+       "At the Paris Opera",
+       "On the radio"
+      ],
+      "x": "Young Édith sang on the streets and squares of Paris. In 1935 cabaret owner Louis Leplée heard her and gave her the stage name \"La Môme Piaf,\" Paris slang for \"the little sparrow.\"",
+      "lv": 3
+     }
+    }
+   ]
+  }
+ ]
+}

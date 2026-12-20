@@ -1,0 +1,2203 @@
+{
+ "lessons": [
+  {
+   "title": "Great Paintings",
+   "items": [
+    {
+     "id": "mona",
+     "e": "🖼️",
+     "name": "Mona Lisa",
+     "fact": "Leonardo da Vinci worked on the Mona Lisa for several years. The painting hangs in the Louvre in Paris and is famous for its mysterious smile.",
+     "qs": [
+      {
+       "q": "Who painted the Mona Lisa?",
+       "a": "Leonardo da Vinci",
+       "w": [
+        "Raphael",
+        "Michelangelo",
+        "Rembrandt"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How long was the Mona Lisa missing from the Louvre after it was stolen in 1911?",
+       "a": "About two years",
+       "w": [
+        "About a month",
+        "About ten years",
+        "About six months"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "Which museum is the Mona Lisa in?",
+      "a": "The Louvre",
+      "w": [
+       "The Uffizi",
+       "The Prado",
+       "The Hermitage"
+      ],
+      "x": "The French king Francis I bought the painting. Today it hangs in the Louvre behind bulletproof glass.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "starry",
+     "e": "🌌",
+     "name": "The Starry Night",
+     "fact": "Vincent van Gogh painted The Starry Night in 1889. The sky in the painting swirls in bright whirls. It hangs at the Museum of Modern Art in New York.",
+     "qs": [
+      {
+       "q": "Who painted The Starry Night?",
+       "a": "Van Gogh",
+       "w": [
+        "Claude Monet",
+        "Pablo Picasso",
+        "Salvador Dalí"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does Van Gogh's The Starry Night show?",
+       "a": "A night sky full of swirls",
+       "w": [
+        "A storm at sea",
+        "A portrait of a girl",
+        "Flowers in a vase"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "Where did Van Gogh paint The Starry Night?",
+      "a": "In an asylum in Saint-Rémy",
+      "w": [
+       "In Paris, in Montmartre",
+       "In Amsterdam",
+       "In Arles, in the Yellow House"
+      ],
+      "x": "In 1889 Van Gogh checked himself into an asylum in Saint-Rémy. He painted the village from imagination: it couldn't be seen from his window.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "gothic",
+     "e": "🏡",
+     "name": "American Gothic",
+     "fact": "Grant Wood painted American Gothic in 1930: a stern farmer with a pitchfork and a woman stand in front of a house with a pointed Gothic window. It hangs at the Art Institute of Chicago.",
+     "qs": [
+      {
+       "q": "What is the farmer holding in Grant Wood's American Gothic?",
+       "a": "A pitchfork",
+       "w": [
+        "A shovel",
+        "A rifle",
+        "A rake"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who painted American Gothic?",
+       "a": "Grant Wood",
+       "w": [
+        "Norman Rockwell",
+        "Edward Hopper",
+        "Winslow Homer"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "Who posed for the two people in American Gothic?",
+      "a": "Grant Wood's dentist and his sister",
+      "w": [
+       "His parents",
+       "A married couple of farmers",
+       "Two actors from Chicago"
+      ],
+      "lv": 4,
+      "x": "The models were Wood's dentist, Byron McKeeby, and Wood's sister Nan. The woman is often taken for the farmer's wife, but Wood said she was his daughter. The house is in Eldon, Iowa."
+     }
+    },
+    {
+     "id": "delaware",
+     "e": "🚣",
+     "name": "Washington Crossing the Delaware",
+     "fact": "Emanuel Leutze painted Washington Crossing the Delaware in 1851. It shows George Washington standing in a boat among ice floes on the night before the Battle of Trenton in 1776.",
+     "qs": [
+      {
+       "q": "Who stands in the boat in the painting Washington Crossing the Delaware?",
+       "a": "George Washington",
+       "w": [
+        "Abraham Lincoln",
+        "Benjamin Franklin",
+        "Christopher Columbus"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is floating in the river in Washington Crossing the Delaware?",
+       "a": "Chunks of ice",
+       "w": [
+        "Leaves",
+        "Lily pads",
+        "Barrels"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "In which museum does Leutze's huge Washington Crossing the Delaware hang?",
+      "a": "The Metropolitan Museum of Art in New York",
+      "w": [
+       "The Louvre in Paris",
+       "The White House",
+       "The Art Institute of Chicago"
+      ],
+      "lv": 4,
+      "x": "Leutze, a German-American, painted it in Düsseldorf. The canvas is about 21 feet (6.5 m) wide. Historians point out mistakes: the flag shown was made only later, and standing in such a boat would be risky."
+     }
+    },
+    {
+     "id": "wave",
+     "e": "🌊",
+     "name": "The Ninth Wave",
+     "fact": "Russian painter Ivan Aivazovsky painted the sea. The Ninth Wave shows sailors clinging to a broken mast after a storm. He painted about 6,000 pictures in all.",
+     "qs": [
+      {
+       "q": "What did Ivan Aivazovsky love to paint?",
+       "a": "The sea",
+       "w": [
+        "Forests",
+        "Mountains",
+        "Cities"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the \"ninth wave\" in Aivazovsky's painting?",
+       "a": "The strongest wave of a storm",
+       "w": [
+        "The name of a ship",
+        "The ninth day at sea",
+        "An underwater reef"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "What does Aivazovsky's The Ninth Wave show?",
+      "a": "People on a broken mast after a storm",
+      "w": [
+       "A naval battle",
+       "The sinking of the Titanic",
+       "A calm sea at dawn"
+      ],
+      "x": "Sailors believed the ninth wave is the strongest. Aivazovsky painted it at sunrise, with the people on the mast hoping in the sun's rays.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "whistler",
+     "e": "🪑",
+     "name": "Whistler's Mother",
+     "fact": "James McNeill Whistler painted his mother sitting in profile in a chair in 1871. The painting's real title is Arrangement in Grey and Black No. 1. It hangs in the Musée d'Orsay in Paris.",
+     "qs": [
+      {
+       "q": "Who is sitting in the chair in Whistler's most famous painting?",
+       "a": "The artist's mother",
+       "w": [
+        "The artist's wife",
+        "Queen Victoria",
+        "A maid"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What colors are in the real title of Whistler's Mother?",
+       "a": "Grey and black",
+       "w": [
+        "Red and gold",
+        "Blue and white",
+        "Green and brown"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "In which museum does Whistler's Mother hang?",
+      "a": "The Musée d'Orsay in Paris",
+      "w": [
+       "The Met in New York",
+       "The National Gallery in Washington",
+       "The Tate in London"
+      ],
+      "lv": 4,
+      "x": "Whistler was American but lived in London and Paris. France bought the painting in 1891, which is why this American icon lives in Paris."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Artists",
+   "items": [
+    {
+     "id": "leonardo",
+     "e": "✍️",
+     "name": "Leonardo da Vinci",
+     "fact": "Leonardo was a painter, a scientist and an inventor. He drew designs for flying machines and wrote in mirror writing.",
+     "qs": [
+      {
+       "q": "How did Leonardo da Vinci write his notes?",
+       "a": "In mirror writing",
+       "w": [
+        "In hieroglyphs",
+        "Only in numbers",
+        "In Morse code"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which mural did Leonardo paint in Milan?",
+       "a": "The Last Supper",
+       "w": [
+        "The Creation of Adam",
+        "The Night Watch",
+        "The Birth of Venus"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "Where is Leonardo's The Last Supper?",
+      "a": "In Milan",
+      "w": [
+       "In Rome",
+       "In Florence",
+       "In Venice"
+      ],
+      "x": "Leonardo painted it on the wall of the dining hall of the Santa Maria delle Grazie monastery in Milan. He used tempera on dry plaster, and the paint started flaking off in his lifetime.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "michelangelo",
+     "e": "🗿",
+     "name": "Michelangelo",
+     "fact": "Michelangelo painted the ceiling of the Sistine Chapel and carved the statue of David from marble.",
+     "qs": [
+      {
+       "q": "What did Michelangelo paint?",
+       "a": "The ceiling of the Sistine Chapel",
+       "w": [
+        "The walls of the Kremlin",
+        "The top of the Eiffel Tower",
+        "The Colosseum"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is Michelangelo's statue of David made of?",
+       "a": "Marble",
+       "w": [
+        "Bronze",
+        "Wood",
+        "Granite"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "What is Michelangelo's David made from?",
+      "a": "A single block of marble",
+      "w": [
+       "Bronze",
+       "Plaster",
+       "Several blocks of limestone"
+      ],
+      "x": "Two sculptors before him had ruined the block of Carrara marble and abandoned it for 25 years. At 26, Michelangelo carved a 17-foot (5 m) figure from it.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rembrandt",
+     "e": "🌗",
+     "name": "Rembrandt",
+     "fact": "The Dutch painter Rembrandt was a master of light and shadow. His biggest painting is The Night Watch.",
+     "qs": [
+      {
+       "q": "Which country was Rembrandt from?",
+       "a": "The Netherlands",
+       "w": [
+        "Italy",
+        "Spain",
+        "France"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which painting is by Rembrandt?",
+       "a": "The Night Watch",
+       "w": [
+        "The Starry Night",
+        "Sunflowers",
+        "The Mona Lisa"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "What time of day does Rembrandt's The Night Watch really show?",
+      "a": "Daytime: the painting darkened under varnish",
+      "w": [
+       "Deep night by torchlight",
+       "Dawn, as the guard returns",
+       "Dusk before the night patrol"
+      ],
+      "x": "Rembrandt gave the painting a different title; the nickname \"The Night Watch\" came when dark varnish made the scene look like night. After cleaning, it's clear the action takes place by day.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "monet",
+     "e": "🪷",
+     "name": "Claude Monet",
+     "fact": "The French painter Monet painted light and impressions. A whole movement, Impressionism, was named after his painting Impression, Sunrise.",
+     "qs": [
+      {
+       "q": "Which art movement was named after a painting by Monet?",
+       "a": "Impressionism",
+       "w": [
+        "Cubism",
+        "Surrealism",
+        "Classicism"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What did Monet paint many times in his garden?",
+       "a": "Water lilies",
+       "w": [
+        "Sunflowers in a vase",
+        "Almond blossoms",
+        "A starry sky over cypresses"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "In which town are Monet's house and garden with the water lily pond?",
+      "a": "Giverny",
+      "w": [
+       "Arles",
+       "Nice",
+       "Barbizon"
+      ],
+      "x": "Monet bought the house in Giverny in 1890 and dug a pond with a Japanese bridge. For the last 30 years of his life he painted its water lilies about 250 times.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "picasso",
+     "e": "🕊️",
+     "name": "Pablo Picasso",
+     "fact": "The Spanish artist Picasso invented Cubism, painting objects out of angles and geometric shapes. He drew the Dove of Peace.",
+     "qs": [
+      {
+       "q": "What art style did Picasso invent?",
+       "a": "Cubism",
+       "w": [
+        "Impressionism",
+        "Watercolor",
+        "Icon painting"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which bird did Picasso draw as a symbol of peace?",
+       "a": "A dove",
+       "w": [
+        "An eagle",
+        "A swallow",
+        "A stork"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "Which Picasso painting is about the bombing of a Spanish town?",
+      "a": "Guernica",
+      "w": [
+       "Les Demoiselles d'Avignon",
+       "Girl on a Ball",
+       "The Old Guitarist"
+      ],
+      "x": "In 1937 German and Italian planes bombed the Basque town of Guernica. Picasso painted the huge black-and-white canvas in a month for an exhibition in Paris.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "malevich",
+     "e": "⬛",
+     "name": "Black Square",
+     "fact": "Kazimir Malevich painted Black Square in 1915. This simple painting became one of the most debated in the world.",
+     "qs": [
+      {
+       "q": "Who painted Black Square?",
+       "a": "Malevich",
+       "w": [
+        "Kandinsky",
+        "Chagall",
+        "Repin"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What color is Malevich's famous square?",
+       "a": "Black",
+       "w": [
+        "Red",
+        "Blue",
+        "White"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "What did researchers find under Black Square using X-rays?",
+      "a": "Earlier colorful compositions",
+      "w": [
+       "A portrait of the artist's wife",
+       "Nothing, the canvas was blank",
+       "A 16th-century icon"
+      ],
+      "x": "Malevich painted the square over earlier works. In 2015 two colorful compositions were found under it, along with a joking inscription referring to an older prank picture by Alphonse Allais.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Music",
+   "items": [
+    {
+     "id": "mozart",
+     "e": "🎼",
+     "name": "Wolfgang Mozart",
+     "fact": "The Austrian composer Mozart wrote music from age five and performed for kings as a child. He wrote the opera The Magic Flute.",
+     "qs": [
+      {
+       "q": "At what age did Mozart start composing music?",
+       "a": "Five",
+       "w": [
+        "Fifteen",
+        "Twenty",
+        "Thirty"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which opera did Mozart write?",
+       "a": "The Magic Flute",
+       "w": [
+        "Eugene Onegin",
+        "Carmen",
+        "Aida"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "Which work did Mozart not live to finish?",
+      "a": "His Requiem",
+      "w": [
+       "The Marriage of Figaro",
+       "Eine kleine Nachtmusik",
+       "Don Giovanni"
+      ],
+      "x": "An anonymous count ordered the Requiem, and Mozart died in 1791 before finishing it. His student Franz Süssmayr completed it.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "beethoven",
+     "e": "🎹",
+     "name": "Ludwig van Beethoven",
+     "fact": "Beethoven went deaf but kept composing. The \"Ode to Joy\" from his Ninth Symphony became the anthem of the European Union.",
+     "qs": [
+      {
+       "q": "What happened to Beethoven's hearing?",
+       "a": "He went deaf",
+       "w": [
+        "It got better",
+        "Nothing",
+        "He heard only high sounds"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which Beethoven melody became the anthem of the European Union?",
+       "a": "\"Ode to Joy\"",
+       "w": [
+        "\"Moonlight Sonata\"",
+        "\"Für Elise\"",
+        "\"The Four Seasons\""
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "What kind of piece is Beethoven's \"Für Elise\"?",
+      "a": "A bagatelle in A minor",
+      "w": [
+       "Sonata No. 14",
+       "The Rage Over a Lost Penny",
+       "A waltz in C major"
+      ],
+      "x": "\"Für Elise\" is a short piece, a bagatelle in A minor. The manuscript was found after Beethoven's death, and people still argue about who Elise was.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tchaikovsky",
+     "e": "🩰",
+     "name": "Pyotr Tchaikovsky",
+     "fact": "The Russian composer Tchaikovsky wrote the ballets The Nutcracker and Swan Lake. The Nutcracker is a Christmas tradition in America.",
+     "qs": [
+      {
+       "q": "Which ballet did Tchaikovsky write?",
+       "a": "The Nutcracker",
+       "w": [
+        "Giselle",
+        "Spartacus",
+        "Cinderella"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who wrote Swan Lake?",
+       "a": "Tchaikovsky",
+       "w": [
+        "Glinka",
+        "Rimsky-Korsakov",
+        "Prokofiev"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "Which overture did Tchaikovsky write about Russia's victory over Napoleon?",
+      "a": "The 1812 Overture",
+      "w": [
+       "Romeo and Juliet",
+       "The Tempest",
+       "Francesca da Rimini"
+      ],
+      "x": "In the 1812 Overture, the \"Marseillaise\" battles the Russian anthem, and the finale has bells and cannons. In the US it's a Fourth of July fireworks favorite, though Tchaikovsky himself found it noisy.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "sousa",
+     "e": "🎺",
+     "name": "John Philip Sousa",
+     "fact": "John Philip Sousa, \"the March King,\" led the US Marine Band and wrote \"The Stars and Stripes Forever,\" the national march of the United States.",
+     "qs": [
+      {
+       "q": "Which famous march did John Philip Sousa write?",
+       "a": "\"The Stars and Stripes Forever\"",
+       "w": [
+        "\"Yankee Doodle\"",
+        "\"America the Beautiful\"",
+        "\"Hail to the Chief\""
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What was John Philip Sousa nicknamed?",
+       "a": "The March King",
+       "w": [
+        "The King of Swing",
+        "The Piano Man",
+        "The Father of the Blues"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "Which brass instrument was designed for Sousa's band and named after him?",
+      "a": "The sousaphone",
+      "w": [
+       "The saxophone",
+       "The flugelhorn",
+       "The euphonium"
+      ],
+      "lv": 3,
+      "x": "The sousaphone is a tuba that wraps around the player's body, so it can be carried while marching. It was first built in the 1890s at Sousa's request."
+     }
+    },
+    {
+     "id": "orchestra",
+     "e": "🎺",
+     "name": "Orchestra",
+     "fact": "A symphony orchestra has strings, woodwinds, brass and percussion. A conductor leads it with a baton.",
+     "qs": [
+      {
+       "q": "Who leads an orchestra?",
+       "a": "The conductor",
+       "w": [
+        "The composer",
+        "The soloist",
+        "The prompter"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does a conductor use to lead the orchestra?",
+       "a": "A baton",
+       "w": [
+        "A whistle",
+        "A flag",
+        "A bell"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "Which instrument gives the orchestra the note A for tuning?",
+      "a": "The oboe",
+      "w": [
+       "The violin",
+       "The trumpet",
+       "The timpani"
+      ],
+      "x": "The oboe's pitch barely changes with heat, and its sound cuts through the orchestra. That's why everyone tunes to it.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "notes",
+     "e": "🎵",
+     "name": "Musical Notes",
+     "fact": "There are just seven notes: do, re, mi, fa, sol, la, ti, also called C, D, E, F, G, A, B. They're written on five lines called a staff.",
+     "qs": [
+      {
+       "q": "How many basic musical notes are there?",
+       "a": "Seven",
+       "w": [
+        "Five",
+        "Ten",
+        "Twelve"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many lines are in a musical staff?",
+       "a": "Five",
+       "w": [
+        "Three",
+        "Four",
+        "Seven"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "Where did the note names do-re-mi come from?",
+      "a": "The first syllables of lines of a Latin hymn",
+      "w": [
+       "Arabic numerals",
+       "The names of the Greek Muses",
+       "Mozart invented them"
+      ],
+      "x": "In the 11th century the monk Guido of Arezzo took the first syllables of the lines of a hymn to John the Baptist: Ut, Re, Mi, Fa, Sol, La. Later Ut became \"do,\" and \"si\" (now \"ti\") was added from the words Sancte Ioannes.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Instruments",
+   "items": [
+    {
+     "id": "violin",
+     "e": "🎻",
+     "name": "Violin",
+     "fact": "A violin has four strings, played with a bow. Violins made by Stradivari cost millions.",
+     "qs": [
+      {
+       "q": "How many strings does a violin have?",
+       "a": "Four",
+       "w": [
+        "Six",
+        "Three",
+        "Seven"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a violin played with?",
+       "a": "A bow",
+       "w": [
+        "A pick",
+        "Sticks",
+        "A hammer"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "Which violin maker from Cremona is considered the greatest of all?",
+      "a": "Antonio Stradivari",
+      "w": [
+       "Niccolò Paganini",
+       "Giuseppe Verdi",
+       "Antonio Vivaldi"
+      ],
+      "x": "Stradivari made more than a thousand instruments, and about 650 survive. People still argue about the secret of their sound: the wood, the varnish or the treatment.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "piano",
+     "e": "🎹",
+     "name": "Piano",
+     "fact": "The piano was invented in Italy around 1700. Its full name, pianoforte, means \"soft-loud.\" It usually has 88 keys.",
+     "qs": [
+      {
+       "q": "How many keys does a piano have?",
+       "a": "88",
+       "w": [
+        "52",
+        "64",
+        "100"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What does the word \"pianoforte\" mean?",
+       "a": "Soft-loud",
+       "w": [
+        "Big music",
+        "Black and white",
+        "Wooden box"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "Why was the piano given its name?",
+      "a": "It can play both soft (piano) and loud (forte)",
+      "w": [
+       "After its Italian inventor",
+       "It was for palaces and forts",
+       "From \"form\" and \"piano,\" meaning soft"
+      ],
+      "x": "A harpsichord's volume barely changes. Around 1700 Cristofori built an instrument with hammers, so the loudness depended on how hard you struck the key.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "banjo",
+     "e": "🪕",
+     "name": "Banjo",
+     "fact": "The banjo has a round drum-like body and usually five strings. It grew from instruments brought to America by enslaved Africans and became the sound of bluegrass and country music.",
+     "qs": [
+      {
+       "q": "What is the body of a banjo like?",
+       "a": "Round, like a drum",
+       "w": [
+        "Triangular",
+        "Square",
+        "Pear-shaped like a violin"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many strings does a typical bluegrass banjo have?",
+       "a": "Five",
+       "w": [
+        "Three",
+        "Twelve",
+        "Two"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "Where do the banjo's roots come from?",
+      "a": "Instruments brought to America by enslaved Africans",
+      "w": [
+       "Spanish guitars",
+       "Irish harps",
+       "Native American drums"
+      ],
+      "lv": 3,
+      "x": "West African lutes made from gourds covered with skin were rebuilt in the Americas. In the 1800s the banjo became the star of minstrel shows, and later of bluegrass."
+     }
+    },
+    {
+     "id": "harp",
+     "e": "🪉",
+     "name": "Harp",
+     "fact": "The harp is one of the oldest instruments. It's played by plucking the strings with your fingers.",
+     "qs": [
+      {
+       "q": "How is a harp played?",
+       "a": "By plucking the strings with fingers",
+       "w": [
+        "By blowing into a tube",
+        "By hitting it with sticks",
+        "With a bow"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which group of instruments does the harp belong to?",
+       "a": "Strings",
+       "w": [
+        "Wind",
+        "Percussion",
+        "Electric keyboards"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "How many pedals does a concert harp have?",
+      "a": "Seven",
+      "w": [
+       "Two",
+       "Twelve",
+       "None"
+      ],
+      "x": "Each of the seven pedals controls one note of the scale in every octave and can move it a half step up or down.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "organ",
+     "e": "⛪",
+     "name": "Organ",
+     "fact": "The organ is the biggest musical instrument. Its sound comes from pipes, and it's played with both hands and feet.",
+     "qs": [
+      {
+       "q": "Where does the sound of an organ come from?",
+       "a": "Pipes",
+       "w": [
+        "Strings",
+        "Drums",
+        "Speakers"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Besides the hands, what does an organist play with?",
+       "a": "The feet",
+       "w": [
+        "The elbows",
+        "The head",
+        "Nothing"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "Which instrument is called \"the king of instruments\"?",
+      "a": "The organ",
+      "w": [
+       "The grand piano",
+       "The violin",
+       "The harp"
+      ],
+      "x": "A large organ has thousands of pipes, from pencil-sized to three stories tall, and several keyboards, including one for the feet. It can replace a whole orchestra.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "flute",
+     "e": "🪈",
+     "name": "Flute",
+     "fact": "The flute is a wind instrument. Its sound is made when the musician blows across a hole.",
+     "qs": [
+      {
+       "q": "What kind of instrument is the flute?",
+       "a": "Wind",
+       "w": [
+        "String",
+        "Percussion",
+        "Keyboard"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How does a flute make sound?",
+       "a": "The musician blows across a hole",
+       "w": [
+        "The body is struck",
+        "A string is plucked",
+        "A pedal is pressed"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "What were the oldest flutes, about 40,000 years old, made of?",
+      "a": "Bone",
+      "w": [
+       "Bamboo",
+       "Baked clay",
+       "Bronze"
+      ],
+      "x": "Flutes were found in caves in southern Germany. They were made of bird bones and mammoth ivory; the ivory had to be split and glued back together.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Sculpture and Architecture",
+   "items": [
+    {
+     "id": "venus",
+     "e": "🏺",
+     "name": "Venus de Milo",
+     "fact": "This ancient Greek statue was found on the island of Milos. It has no arms, and it's kept in the Louvre.",
+     "qs": [
+      {
+       "q": "What is the Venus de Milo missing?",
+       "a": "Its arms",
+       "w": [
+        "Its head",
+        "Its legs",
+        "Its face"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where was the Venus de Milo found?",
+       "a": "On the island of Milos",
+       "w": [
+        "In Rome",
+        "In Egypt",
+        "In Athens"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "Which museum is the Venus de Milo in?",
+      "a": "The Louvre",
+      "w": [
+       "The British Museum",
+       "The Hermitage",
+       "The Vatican Museums"
+      ],
+      "x": "A farmer found the statue in 1820, and France bought it soon after. Its arms were never found.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "thinker",
+     "e": "🤔",
+     "name": "The Thinker",
+     "fact": "French sculptor Auguste Rodin made a bronze statue of a man lost in deep thought.",
+     "qs": [
+      {
+       "q": "Who made The Thinker?",
+       "a": "Rodin",
+       "w": [
+        "Michelangelo",
+        "Falconet",
+        "Canova"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does The Thinker's pose show?",
+       "a": "He's deep in thought",
+       "w": [
+        "He's asleep",
+        "He's crying",
+        "He's dancing"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "The Thinker was first part of which bigger Rodin work?",
+      "a": "The Gates of Hell",
+      "w": [
+       "The Burghers of Calais",
+       "The Kiss",
+       "The Monument to Balzac"
+      ],
+      "x": "Rodin was making bronze doors based on Dante's Inferno. The Thinker sat above them and stood for Dante himself; later it became a separate sculpture.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rushmore",
+     "e": "🗿",
+     "name": "Mount Rushmore",
+     "fact": "On Mount Rushmore in South Dakota, the faces of four presidents are carved into the granite: Washington, Jefferson, Theodore Roosevelt and Lincoln. Each face is about 60 feet (18 m) tall.",
+     "qs": [
+      {
+       "q": "Whose faces are carved on Mount Rushmore?",
+       "a": "Four US presidents",
+       "w": [
+        "Four Founding Fathers",
+        "Four Native American chiefs",
+        "Four astronauts"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which state is Mount Rushmore?",
+       "a": "South Dakota",
+       "w": [
+        "Colorado",
+        "Montana",
+        "Wyoming"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "Which president's face is NOT on Mount Rushmore?",
+      "a": "Franklin D. Roosevelt",
+      "w": [
+       "Theodore Roosevelt",
+       "Thomas Jefferson",
+       "Abraham Lincoln"
+      ],
+      "lv": 3,
+      "x": "Sculptor Gutzon Borglum and about 400 workers carved the faces from 1927 to 1941, mostly with dynamite. Theodore Roosevelt is there; his cousin Franklin is not."
+     }
+    },
+    {
+     "id": "lincolnmem",
+     "e": "🏛️",
+     "name": "Lincoln Memorial",
+     "fact": "The Lincoln Memorial in Washington, D.C., looks like a Greek temple. Inside sits a giant marble statue of Abraham Lincoln by Daniel Chester French, opened in 1922.",
+     "qs": [
+      {
+       "q": "Who sits inside the Lincoln Memorial?",
+       "a": "Abraham Lincoln",
+       "w": [
+        "George Washington",
+        "Thomas Jefferson",
+        "Martin Luther King Jr."
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which ancient building does the Lincoln Memorial resemble?",
+       "a": "A Greek temple",
+       "w": [
+        "An Egyptian pyramid",
+        "A Roman arena",
+        "A Chinese pagoda"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "Which famous speech was given on the steps of the Lincoln Memorial in 1963?",
+      "a": "\"I Have a Dream\"",
+      "w": [
+       "The Gettysburg Address",
+       "\"Ask not what your country can do for you\"",
+       "The Emancipation Proclamation"
+      ],
+      "lv": 2,
+      "x": "Martin Luther King Jr. spoke to about 250,000 people during the March on Washington. A spot on the steps marks where he stood."
+     }
+    },
+    {
+     "id": "basil",
+     "e": "🕌",
+     "name": "St. Basil's Cathedral",
+     "fact": "The colorful cathedral on Red Square in Moscow was built under Ivan the Terrible to celebrate the capture of Kazan. All its domes are different.",
+     "qs": [
+      {
+       "q": "Where does St. Basil's Cathedral stand?",
+       "a": "On Red Square",
+       "w": [
+        "On Palace Square",
+        "In Suzdal",
+        "In Novgorod"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Under which tsar was St. Basil's Cathedral built?",
+       "a": "Ivan the Terrible",
+       "w": [
+        "Peter the Great",
+        "Catherine the Great",
+        "Nicholas II"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "What is the official name of St. Basil's Cathedral?",
+      "a": "The Cathedral of the Intercession on the Moat",
+      "w": [
+       "The Cathedral of the Dormition",
+       "The Cathedral of Christ the Savior",
+       "The Cathedral of the Archangel"
+      ],
+      "x": "The cathedral was built to mark the capture of Kazan, which fell on the Feast of the Intercession. A moat ran along the Kremlin wall. Its popular name comes from a holy fool, Basil, buried by the church.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tajmahal",
+     "e": "🤍",
+     "name": "Taj Mahal",
+     "fact": "The snow-white mausoleum in India was built by the ruler Shah Jahan in memory of his beloved wife.",
+     "qs": [
+      {
+       "q": "Which country is the Taj Mahal in?",
+       "a": "India",
+       "w": [
+        "Egypt",
+        "Turkey",
+        "China"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the Taj Mahal built of?",
+       "a": "White marble",
+       "w": [
+        "Red brick",
+        "Wood",
+        "Glass"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "Who was the Taj Mahal built for?",
+      "a": "The wife of the emperor Shah Jahan",
+      "w": [
+       "An Indian raja's palace",
+       "A temple of the god Shiva",
+       "A fortress against the British"
+      ],
+      "x": "Shah Jahan built the mausoleum for his wife Mumtaz Mahal, who died in 1631. About 20,000 people worked on it for more than twenty years.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Museums and Theater",
+   "items": [
+    {
+     "id": "hermitage",
+     "e": "🐈",
+     "name": "Hermitage",
+     "fact": "The Hermitage in St. Petersburg, Russia, is one of the biggest museums in the world. Its main building is the Winter Palace. The museum even has its own cats.",
+     "qs": [
+      {
+       "q": "Which city is the Hermitage Museum in?",
+       "a": "St. Petersburg",
+       "w": [
+        "Moscow",
+        "Paris",
+        "Kazan"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which animals \"work\" at the Hermitage Museum?",
+       "a": "Cats",
+       "w": [
+        "Dogs",
+        "Parrots",
+        "Owls"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "Who founded the Hermitage collection?",
+      "a": "Catherine the Great",
+      "w": [
+       "Peter the Great",
+       "Nicholas I",
+       "Empress Elizabeth"
+      ],
+      "x": "In 1764 Catherine the Great bought 225 paintings from a Berlin merchant, Gotzkowsky. That year is considered the founding of the Hermitage.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "louvre",
+     "e": "🔺",
+     "name": "Louvre",
+     "fact": "The Louvre in Paris is the most visited museum in the world. A glass pyramid stands in front of it.",
+     "qs": [
+      {
+       "q": "What stands in front of the entrance to the Louvre?",
+       "a": "A glass pyramid",
+       "w": [
+        "A golden arch",
+        "A giant whale fountain",
+        "A Ferris wheel"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which city is the Louvre in?",
+       "a": "Paris",
+       "w": [
+        "London",
+        "Rome",
+        "Madrid"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "What was the Louvre before it became a museum?",
+      "a": "A fortress and a palace",
+      "w": [
+       "A Benedictine monastery",
+       "A city prison",
+       "The royal stables"
+      ],
+      "x": "Around 1200 King Philip Augustus built a fortress to protect Paris. It later became a palace, and in 1793 a museum.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "met",
+     "e": "🏛️",
+     "name": "The Met",
+     "fact": "The Metropolitan Museum of Art in New York, \"the Met,\" is the largest art museum in the US. It holds more than 1.5 million works, from Egyptian temples to Van Gogh.",
+     "qs": [
+      {
+       "q": "Which city is the Metropolitan Museum of Art in?",
+       "a": "New York",
+       "w": [
+        "Washington, D.C.",
+        "Chicago",
+        "Boston"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is the Metropolitan Museum of Art often called for short?",
+       "a": "The Met",
+       "w": [
+        "The MoMA",
+        "The Smithsonian",
+        "The Guggenheim"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 32,
+     "qh": {
+      "q": "Which whole ancient Egyptian building stands inside the Met?",
+      "a": "The Temple of Dendur",
+      "w": [
+       "The Great Sphinx",
+       "The Pyramid of Khufu",
+       "The Lighthouse of Alexandria"
+      ],
+      "lv": 4,
+      "x": "Egypt gave the Temple of Dendur to the US in 1965, after the Aswan Dam threatened to flood it. It was shipped in pieces and rebuilt in a glass hall in 1978."
+     }
+    },
+    {
+     "id": "broadway",
+     "e": "🎭",
+     "name": "Broadway",
+     "fact": "Broadway in New York is the most famous theater district in America. Its big musicals, like The Phantom of the Opera and Hamilton, play in about 40 theaters around Times Square.",
+     "qs": [
+      {
+       "q": "Which city is Broadway in?",
+       "a": "New York",
+       "w": [
+        "Los Angeles",
+        "Chicago",
+        "Las Vegas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What kind of shows is Broadway most famous for?",
+       "a": "Musicals",
+       "w": [
+        "Circus acts",
+        "Puppet shows",
+        "Ice shows"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "What is the yearly award for the best Broadway shows called?",
+      "a": "The Tony Award",
+      "w": [
+       "The Oscar",
+       "The Grammy",
+       "The Emmy"
+      ],
+      "lv": 2,
+      "x": "The Tony Awards started in 1947 and are named after actress and producer Antoinette \"Tony\" Perry. The Phantom of the Opera ran for 35 years, the longest run in Broadway history."
+     }
+    },
+    {
+     "id": "ballet",
+     "e": "🩰",
+     "name": "Ballet",
+     "fact": "Ballet has no words: the story is told through dance. Ballerinas dance on their toes in special shoes called pointe shoes.",
+     "qs": [
+      {
+       "q": "What are a ballerina's special toe shoes called?",
+       "a": "Pointe shoes",
+       "w": [
+        "Sneakers",
+        "Tap shoes",
+        "Felt boots"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How is a story told in ballet?",
+       "a": "Through dance",
+       "w": [
+        "Through songs",
+        "Through words",
+        "Through magic tricks"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "Which Tchaikovsky ballet flopped at its first production?",
+      "a": "Swan Lake",
+      "w": [
+       "The Nutcracker",
+       "The Sleeping Beauty",
+       "Giselle"
+      ],
+      "x": "The 1877 premiere at the Bolshoi Theatre went badly because of a weak production. Success came in 1895, after the composer's death, in the version by Petipa and Ivanov.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cartoon",
+     "e": "🎞️",
+     "name": "Cartoons",
+     "fact": "A cartoon is made of many drawings that change quickly. Movies show 24 frames per second.",
+     "qs": [
+      {
+       "q": "How many frames per second are shown in a movie?",
+       "a": "24",
+       "w": [
+        "5",
+        "100",
+        "1,000"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a hand-drawn cartoon made of?",
+       "a": "Many drawings",
+       "w": [
+        "One picture",
+        "Photos of stars",
+        "Songs"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "What was Walt Disney's first full-length animated movie, released in 1937?",
+      "a": "Snow White and the Seven Dwarfs",
+      "w": [
+       "Pinocchio",
+       "Bambi",
+       "Cinderella"
+      ],
+      "lv": 2,
+      "x": "People called it \"Disney's Folly\" and expected it to flop. Instead it became a huge hit, and Disney received an honorary Oscar: one full-size statuette and seven little ones."
+     }
+    }
+   ]
+  },
+  {
+   "title": "American Painters",
+   "items": [
+    {
+     "id": "homer",
+     "e": "🌊",
+     "name": "Winslow Homer",
+     "fact": "Winslow Homer painted the sea and life on the coast of Maine. In The Gulf Stream (1899), a sailor lies on a broken boat surrounded by sharks.",
+     "qs": [
+      {
+       "q": "What surrounds the sailor's boat in Winslow Homer's The Gulf Stream?",
+       "a": "Sharks",
+       "w": [
+        "Dolphins",
+        "Icebergs",
+        "Whales"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which state's rocky coast did Winslow Homer paint most often?",
+       "a": "Maine",
+       "w": [
+        "California",
+        "Florida",
+        "Texas"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What did Winslow Homer do before becoming a famous painter?",
+      "a": "He drew Civil War scenes for Harper's Weekly",
+      "w": [
+       "He was a sea captain",
+       "He was a doctor",
+       "He taught at Harvard"
+      ],
+      "lv": 4,
+      "x": "Homer worked as an illustrator and went to the front lines of the Civil War for the magazine Harper's Weekly. Later he moved to Prouts Neck, Maine, and painted the ocean."
+     }
+    },
+    {
+     "id": "sargent",
+     "e": "🖤",
+     "name": "John Singer Sargent",
+     "fact": "John Singer Sargent was the most famous portrait painter of his time. His portrait Madame X caused a scandal in Paris in 1884 because of a slipping shoulder strap.",
+     "qs": [
+      {
+       "q": "What was John Singer Sargent most famous for painting?",
+       "a": "Portraits",
+       "w": [
+        "Landscapes",
+        "Battles",
+        "Cartoons"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which portrait by Sargent caused a scandal in Paris?",
+       "a": "Madame X",
+       "w": [
+        "Mona Lisa",
+        "Whistler's Mother",
+        "Girl with a Pearl Earring"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What did Sargent change in Madame X after the scandal?",
+      "a": "He repainted the fallen shoulder strap",
+      "w": [
+       "He changed her face",
+       "He painted her dress white",
+       "He cut the painting in half"
+      ],
+      "lv": 4,
+      "x": "The model was Virginie Gautreau. Sargent moved the strap back onto her shoulder, but the scandal pushed him to leave Paris for London. The painting is now at the Met."
+     }
+    },
+    {
+     "id": "cassatt",
+     "e": "👶",
+     "name": "Mary Cassatt",
+     "fact": "Mary Cassatt from Pennsylvania was the only American who exhibited with the French Impressionists. She is famous for tender paintings of mothers and children.",
+     "qs": [
+      {
+       "q": "What is Mary Cassatt best known for painting?",
+       "a": "Mothers and children",
+       "w": [
+        "Battles at sea",
+        "Cowboys",
+        "Skyscrapers"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which group of French artists did Mary Cassatt exhibit with?",
+       "a": "The Impressionists",
+       "w": [
+        "The Cubists",
+        "The Surrealists",
+        "The Pop artists"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which French Impressionist invited Mary Cassatt to join the group?",
+      "a": "Edgar Degas",
+      "w": [
+       "Claude Monet",
+       "Paul Cézanne",
+       "Vincent van Gogh"
+      ],
+      "lv": 4,
+      "x": "Degas saw her work at the Paris Salon and invited her in 1877. They stayed friends and argued about art for decades."
+     }
+    },
+    {
+     "id": "okeeffe",
+     "e": "🌺",
+     "name": "Georgia O'Keeffe",
+     "fact": "Georgia O'Keeffe painted giant close-up flowers, bleached animal skulls and the deserts of New Mexico. She is called the \"Mother of American modernism.\"",
+     "qs": [
+      {
+       "q": "What is Georgia O'Keeffe famous for painting very large and close up?",
+       "a": "Flowers",
+       "w": [
+        "Insects",
+        "Faces",
+        "Coins"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which state's deserts did Georgia O'Keeffe paint for decades?",
+       "a": "New Mexico",
+       "w": [
+        "Nevada",
+        "Utah",
+        "Arizona"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What did Georgia O'Keeffe often collect in the desert and paint?",
+      "a": "Animal bones and skulls",
+      "w": [
+       "Cactus needles",
+       "Old wagon wheels",
+       "Arrowheads"
+      ],
+      "lv": 3,
+      "x": "O'Keeffe said bones looked to her like the heart of the desert. Her home at Ghost Ranch and the O'Keeffe Museum in Santa Fe draw visitors from around the world."
+     }
+    },
+    {
+     "id": "rockwell",
+     "e": "📰",
+     "name": "Norman Rockwell",
+     "fact": "Norman Rockwell painted scenes of everyday American life. For almost 50 years he painted covers for The Saturday Evening Post.",
+     "qs": [
+      {
+       "q": "For which magazine did Norman Rockwell paint covers for almost 50 years?",
+       "a": "The Saturday Evening Post",
+       "w": [
+        "Time",
+        "National Geographic",
+        "The New Yorker"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What did Norman Rockwell mostly paint?",
+       "a": "Everyday American life",
+       "w": [
+        "Abstract shapes",
+        "Ancient myths",
+        "Sea battles"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Which 1964 Rockwell painting shows six-year-old Ruby Bridges walking to school with US marshals?",
+      "a": "The Problem We All Live With",
+      "w": [
+       "Freedom from Fear",
+       "Triple Self-Portrait",
+       "Rosie the Riveter"
+      ],
+      "lv": 4,
+      "x": "In 1960 Ruby Bridges became the first Black student at an all-white school in New Orleans. Rockwell's painting of her walk with four marshals once hung in the White House."
+     }
+    },
+    {
+     "id": "warhol",
+     "e": "🥫",
+     "name": "Andy Warhol",
+     "fact": "Andy Warhol was the star of Pop Art. He painted Campbell's soup cans, Coca-Cola bottles and bright portraits of Marilyn Monroe.",
+     "qs": [
+      {
+       "q": "Which soup cans did Andy Warhol paint?",
+       "a": "Campbell's",
+       "w": [
+        "Heinz",
+        "Progresso",
+        "Lipton"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which art movement is Andy Warhol the star of?",
+       "a": "Pop Art",
+       "w": [
+        "Impressionism",
+        "Cubism",
+        "Surrealism"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "How many soup cans are in Warhol's 1962 series Campbell's Soup Cans?",
+      "a": "32",
+      "w": [
+       "12",
+       "50",
+       "100"
+      ],
+      "lv": 4,
+      "x": "Warhol painted all 32 flavors Campbell's sold at the time, one canvas each. He said he had eaten the same soup for lunch every day for 20 years."
+     }
+    }
+   ]
+  },
+  {
+   "title": "World Masterpieces",
+   "items": [
+    {
+     "id": "vermeer",
+     "e": "💎",
+     "name": "Girl with a Pearl Earring",
+     "fact": "Girl with a Pearl Earring was painted by the Dutch artist Johannes Vermeer around 1665. It's called \"the Mona Lisa of the North.\" It hangs in the Mauritshuis museum in The Hague.",
+     "qs": [
+      {
+       "q": "Who painted Girl with a Pearl Earring?",
+       "a": "Johannes Vermeer",
+       "w": [
+        "Rembrandt",
+        "Frans Hals",
+        "Pieter Bruegel"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is Vermeer's Girl with a Pearl Earring nicknamed?",
+       "a": "The Mona Lisa of the North",
+       "w": [
+        "The Dutch Venus",
+        "The Miller's Daughter",
+        "The Quiet Madonna"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "In which city does Vermeer's Girl with a Pearl Earring hang?",
+      "a": "The Hague",
+      "w": [
+       "Amsterdam",
+       "Delft",
+       "London"
+      ],
+      "x": "The painting is in the Mauritshuis museum in The Hague. Vermeer lived in nearby Delft and painted only about 35 pictures in his life.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hokusai",
+     "e": "🌊",
+     "name": "The Great Wave off Kanagawa",
+     "fact": "The Great Wave off Kanagawa was carved in wood by Japanese artist Katsushika Hokusai around 1831. Mount Fuji can be seen in the distance behind the wave.",
+     "qs": [
+      {
+       "q": "Which mountain can be seen behind the wave in Hokusai's The Great Wave off Kanagawa?",
+       "a": "Mount Fuji",
+       "w": [
+        "Everest",
+        "Kilimanjaro",
+        "Vesuvius"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What technique was used for Hokusai's The Great Wave off Kanagawa?",
+       "a": "A color woodblock print",
+       "w": [
+        "Oil on canvas",
+        "A fresco",
+        "A mosaic"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Which series of prints does Hokusai's The Great Wave belong to?",
+      "a": "Thirty-six Views of Mount Fuji",
+      "w": [
+       "The 53 Stations of the Tōkaidō",
+       "100 Famous Views of Edo",
+       "One Hundred Aspects of the Moon"
+      ],
+      "x": "Hokusai was over 70 when he published Thirty-six Views of Mount Fuji. It was so popular that 10 more prints were added. The 53 Stations of the Tōkaidō is a series by another master, Hiroshige.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "munch",
+     "e": "😱",
+     "name": "The Scream",
+     "fact": "The Scream by Norwegian artist Edvard Munch shows a figure clutching its head on a bridge under a red sky. Munch made several versions; one sold in 2012 for almost $120 million.",
+     "qs": [
+      {
+       "q": "Who painted The Scream?",
+       "a": "Edvard Munch",
+       "w": [
+        "Vincent van Gogh",
+        "Pablo Picasso",
+        "Salvador Dalí"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which country was Edvard Munch, the painter of The Scream, from?",
+       "a": "Norway",
+       "w": [
+        "Sweden",
+        "Denmark",
+        "The Netherlands"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "How many main versions of The Scream did Edvard Munch make?",
+      "a": "Four",
+      "w": [
+       "One",
+       "Two",
+       "Ten"
+      ],
+      "x": "Munch made The Scream in paint and pastel, and also as a lithograph. The two painted versions are in Oslo; they were stolen in 1994 and 2004, but both were recovered.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "raphael",
+     "e": "👼",
+     "name": "Sistine Madonna",
+     "fact": "Raphael painted the Sistine Madonna around 1513. At the bottom are two thoughtful little angels who became famous on their own. The painting is in Dresden.",
+     "qs": [
+      {
+       "q": "Who painted the Sistine Madonna?",
+       "a": "Raphael",
+       "w": [
+        "Leonardo da Vinci",
+        "Michelangelo",
+        "Titian"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which city does Raphael's Sistine Madonna hang?",
+       "a": "Dresden",
+       "w": [
+        "Rome",
+        "The Vatican",
+        "Paris"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Where was Raphael's Sistine Madonna taken after World War II?",
+      "a": "To Moscow; it was returned to Dresden in 1955",
+      "w": [
+       "To London",
+       "To New York",
+       "It burned in a bombing"
+      ],
+      "x": "Soviet soldiers found the Dresden Gallery's paintings in mines and took them to Moscow. In 1955 the Sistine Madonna was shown at the Pushkin Museum and returned to Germany.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "klimt",
+     "e": "✨",
+     "name": "The Kiss",
+     "fact": "The Kiss by Austrian painter Gustav Klimt was painted in 1908 with real gold leaf. It's the main painting of his \"golden period\" and hangs in Vienna.",
+     "qs": [
+      {
+       "q": "Who painted The Kiss with real gold?",
+       "a": "Gustav Klimt",
+       "w": [
+        "Egon Schiele",
+        "Alphonse Mucha",
+        "Pierre-Auguste Renoir"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What did Gustav Klimt use in The Kiss besides paint?",
+       "a": "Gold leaf",
+       "w": [
+        "Bits of glass",
+        "Seashells",
+        "Silver wire"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Which museum is Klimt's The Kiss in?",
+      "a": "The Belvedere in Vienna",
+      "w": [
+       "The Louvre",
+       "The Prado",
+       "The Uffizi"
+      ],
+      "x": "The Austrian Gallery bought the painting in 1908, before it was even finished. Since then The Kiss has never left Vienna and hangs in the Belvedere Palace.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "botticelli",
+     "e": "🐚",
+     "name": "The Birth of Venus",
+     "fact": "Sandro Botticelli painted The Birth of Venus around 1485: the goddess sails to shore on a giant shell. The painting is in Florence.",
+     "qs": [
+      {
+       "q": "What does the goddess ride to shore in Botticelli's The Birth of Venus?",
+       "a": "A shell",
+       "w": [
+        "A dolphin",
+        "A cloud",
+        "A boat"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who painted The Birth of Venus?",
+       "a": "Sandro Botticelli",
+       "w": [
+        "Titian",
+        "Raphael",
+        "Giotto"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Which gallery holds Botticelli's The Birth of Venus?",
+      "a": "The Uffizi in Florence",
+      "w": [
+       "The Louvre in Paris",
+       "The Vatican",
+       "The Prado in Madrid"
+      ],
+      "x": "The Uffizi Gallery in Florence holds Botticelli's greatest paintings, The Birth of Venus and Primavera. They were painted for the Medici family.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Wonders of Architecture",
+   "items": [
+    {
+     "id": "colosseum",
+     "e": "🏟️",
+     "name": "Colosseum",
+     "fact": "The Colosseum in Rome opened in 80 AD. It held about 50,000 spectators who watched gladiator fights. An awning was stretched over the arena against the sun.",
+     "qs": [
+      {
+       "q": "Who fought in the arena of the Colosseum?",
+       "a": "Gladiators",
+       "w": [
+        "Knights",
+        "Musketeers",
+        "Samurai"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many spectators did the Colosseum hold?",
+       "a": "About 50,000",
+       "w": [
+        "About 5,000",
+        "About 200,000",
+        "About 1,000"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "What was the huge awning stretched over the Colosseum called?",
+      "a": "The velarium",
+      "w": [
+       "The portico",
+       "The aqueduct",
+       "The atrium"
+      ],
+      "x": "The velarium was hung from 240 masts around the top of the wall. It was handled by sailors from the fleet at Misenum, who knew how to work sails and ropes.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "parthenon",
+     "e": "🏛️",
+     "name": "Parthenon",
+     "fact": "The Parthenon is the temple of the goddess Athena on the Acropolis in Athens. It was built of white marble in the 5th century BC. Its columns lean and bulge slightly to look straight.",
+     "qs": [
+      {
+       "q": "Which goddess is the Parthenon dedicated to?",
+       "a": "Athena",
+       "w": [
+        "Aphrodite",
+        "Hera",
+        "Artemis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which hill does the Parthenon stand on?",
+       "a": "The Acropolis",
+       "w": [
+        "The Palatine",
+        "Olympus",
+        "The Capitoline"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "Why are the Parthenon's columns slightly thicker in the middle and tilted inward?",
+      "a": "To look perfectly straight from a distance",
+      "w": [
+       "They were easier to set up",
+       "To survive earthquakes",
+       "It was a builders' mistake"
+      ],
+      "x": "The Greeks knew that straight columns look curved inward from afar. The bulge in the middle, called entasis, fixes this optical illusion. There are almost no truly straight lines in the Parthenon.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sagrada",
+     "e": "🏗️",
+     "name": "Sagrada Família",
+     "fact": "The Sagrada Família church in Barcelona has been under construction since 1882, to a design by architect Antoni Gaudí. It still isn't finished.",
+     "qs": [
+      {
+       "q": "In which city is the Sagrada Família being built?",
+       "a": "Barcelona",
+       "w": [
+        "Madrid",
+        "Lisbon",
+        "Rome"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which architect designed the Sagrada Família?",
+       "a": "Antoni Gaudí",
+       "w": [
+        "Le Corbusier",
+        "Frank Lloyd Wright",
+        "Zaha Hadid"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "Why was Gaudí in no hurry to finish the Sagrada Família?",
+      "a": "He said, \"My client is not in a hurry\"",
+      "w": [
+       "He waited for trees to grow for the beams",
+       "Spain lacked marble",
+       "The government banned it"
+      ],
+      "x": "Asked about deadlines, Gaudí said his client, God, was not in a hurry. In his last years he lived right on the building site; he died in 1926 after being hit by a tram.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pisa",
+     "e": "🗼",
+     "name": "Leaning Tower of Pisa",
+     "fact": "The Leaning Tower of Pisa is the bell tower of the cathedral in Pisa. It started to lean during construction in the 12th century because of soft ground.",
+     "qs": [
+      {
+       "q": "Which country is the Leaning Tower in?",
+       "a": "Italy",
+       "w": [
+        "Spain",
+        "France",
+        "Greece"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why does the Leaning Tower of Pisa lean?",
+       "a": "The soft ground sank under it during construction",
+       "w": [
+        "An earthquake damaged it",
+        "The architect planned it",
+        "A storm pushed it"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "According to legend, what experiment did Galileo do on the Leaning Tower of Pisa?",
+      "a": "He dropped balls of different weights",
+      "w": [
+       "He dropped stones into water",
+       "He timed a pendulum at the top",
+       "He flew a kite"
+      ],
+      "x": "According to Galileo's student, he dropped balls of different masses from the tower, and they hit the ground together. Historians doubt the experiment happened, but the legend became famous.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "goldengate",
+     "e": "🌉",
+     "name": "Golden Gate Bridge",
+     "fact": "The Golden Gate Bridge in San Francisco opened in 1937. When it was built, it was the longest suspension bridge in the world. Its color is called \"International Orange.\"",
+     "qs": [
+      {
+       "q": "Which city is the Golden Gate Bridge in?",
+       "a": "San Francisco",
+       "w": [
+        "New York",
+        "Seattle",
+        "Los Angeles"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What color is the Golden Gate Bridge?",
+       "a": "Orange-red",
+       "w": [
+        "Gold",
+        "Silver",
+        "White"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "What is the official name of the Golden Gate Bridge's color?",
+      "a": "International Orange",
+      "w": [
+       "California Gold",
+       "Sunset Red",
+       "Pacific Rust"
+      ],
+      "lv": 4,
+      "x": "The color was chosen because it stands out in fog and suits the hills around it. The US Navy wanted it painted with black and yellow stripes so ships could see it."
+     }
+    },
+    {
+     "id": "bigben",
+     "e": "🕰️",
+     "name": "Big Ben",
+     "fact": "Big Ben isn't a tower but the biggest bell in the clock tower of the Palace of Westminster in London. Since 2012 the tower has been called the Elizabeth Tower.",
+     "qs": [
+      {
+       "q": "What is really called Big Ben?",
+       "a": "The great bell of the clock tower",
+       "w": [
+        "The tower itself",
+        "The clock face",
+        "The Parliament building"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which city is Big Ben in?",
+       "a": "London",
+       "w": [
+        "Edinburgh",
+        "Dublin",
+        "Manchester"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "What has the clock tower with Big Ben officially been called since 2012?",
+      "a": "The Elizabeth Tower",
+      "w": [
+       "The Victoria Tower",
+       "St. Stephen's Tower",
+       "The Royal Tower"
+      ],
+      "x": "The tower was renamed for Queen Elizabeth II's Diamond Jubilee. The Victoria Tower is a different, larger tower of the same Palace of Westminster.",
+      "lv": 4
+     }
+    }
+   ]
+  }
+ ]
+}

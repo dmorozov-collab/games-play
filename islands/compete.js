@@ -35,6 +35,7 @@
   const COMMON_DECKS = ['flags', 'capitals', 'geo', 'money', 'bigger', 'math'];
   function isShared(k) { const [d, id] = I.splitKey(I.baseKey ? I.baseKey(k) : k); return COMMON_DECKS.includes(d) || !!(SHARED && SHARED[d] && SHARED[d].includes(id)); }
   function pickKeys(lvs, decks, used, shared) {
+    if (!SHARED) shared = false; // список общих карточек ещё не загрузился: как раньше
     used = used || new Set();
     decks = decks || allDecks();
     if (shared) decks = decks.filter((d) => COMMON_DECKS.includes(d) || (SHARED && SHARED[d]));

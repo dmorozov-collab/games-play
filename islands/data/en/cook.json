@@ -1,0 +1,1958 @@
+{
+ "lessons": [
+  {
+   "title": "Italy and the Mediterranean",
+   "items": [
+    {
+     "id": "pizza",
+     "e": "🍕",
+     "name": "Pizza",
+     "fact": "Modern pizza was born in Naples. The classic Margherita has tomatoes, mozzarella and basil, the colors of the Italian flag.",
+     "qs": [
+      {
+       "q": "Which city is considered the birthplace of pizza?",
+       "a": "Naples",
+       "w": [
+        "Rome",
+        "Milan",
+        "Venice"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What goes on a classic Margherita pizza?",
+       "a": "Tomatoes, mozzarella and basil",
+       "w": [
+        "Ham and mushrooms",
+        "Salami and olives",
+        "Pineapple and chicken"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "What part of Neapolitan pizza was added to UNESCO's heritage list in 2017?",
+      "a": "The art of the Neapolitan pizzaiolo",
+      "w": [
+       "The Margherita recipe",
+       "The wood-fired oven",
+       "Pizza as a dish"
+      ],
+      "x": "UNESCO listed the pizza maker's skill as intangible heritage: kneading, stretching the dough by hand and baking in a wood-fired oven. The dish itself isn't listed.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pasta",
+     "e": "🍝",
+     "name": "Pasta",
+     "fact": "Italians have hundreds of pasta shapes. They cook it al dente, \"to the tooth\": a little firm in the middle.",
+     "qs": [
+      {
+       "q": "What does \"al dente\" mean?",
+       "a": "Slightly firm, \"to the tooth\"",
+       "w": [
+        "Boiled very soft",
+        "Cooked in broth",
+        "Fried after boiling"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What flour is classic dried pasta made from?",
+       "a": "Durum wheat",
+       "w": [
+        "Rice",
+        "Corn",
+        "Buckwheat"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "What is NOT in a classic Roman carbonara?",
+      "a": "Cream",
+      "w": [
+       "Egg yolks",
+       "Pecorino cheese",
+       "Black pepper"
+      ],
+      "x": "Carbonara sauce is made from egg yolks, grated pecorino, pepper and fat from guanciale, cured pork cheek. Cream is added abroad; in Rome it's considered a mistake.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "olive",
+     "e": "🫒",
+     "name": "Olive Oil",
+     "fact": "Olive oil is the base of Mediterranean cooking. Spain produces the most.",
+     "qs": [
+      {
+       "q": "Which country produces the most olive oil?",
+       "a": "Spain",
+       "w": [
+        "Italy",
+        "Greece",
+        "Turkey"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is the top-quality olive oil, made only by mechanical pressing, called?",
+       "a": "Extra virgin",
+       "w": [
+        "Refined",
+        "Pomace",
+        "Lampante"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "In which country do people eat the most olive oil per person?",
+      "a": "Greece",
+      "w": [
+       "Spain",
+       "Italy",
+       "The USA"
+      ],
+      "x": "Greeks eat the most in the world: more than 2.5 gallons (10 liters) of olive oil per person a year. It goes into almost every dish.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "paella",
+     "e": "🥘",
+     "name": "Paella",
+     "fact": "Paella comes from Valencia. It's cooked in a wide, flat pan that is also called a paella.",
+     "qs": [
+      {
+       "q": "Which region of Spain does paella come from?",
+       "a": "Valencia",
+       "w": [
+        "Catalonia",
+        "Andalusia",
+        "Madrid"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which spice gives paella its golden color?",
+       "a": "Saffron",
+       "w": [
+        "Curry",
+        "Cinnamon",
+        "Ginger"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "What goes into a traditional Valencian paella?",
+      "a": "Chicken, rabbit and beans",
+      "w": [
+       "Shrimp, mussels and squid",
+       "Chorizo and sweet peppers",
+       "Cod and onions"
+      ],
+      "x": "Paella was farmers' food: rice with whatever was at hand. Seafood paella is a separate dish, and Valencians consider chorizo in paella a mistake.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "tiramisu",
+     "e": "🍰",
+     "name": "Tiramisu",
+     "fact": "Tiramisu is a dessert of ladyfingers, coffee, mascarpone cream and cocoa. Its name means \"lift me up.\"",
+     "qs": [
+      {
+       "q": "What does \"tiramisu\" mean?",
+       "a": "\"Lift me up\"",
+       "w": [
+        "\"Sweet dream\"",
+        "\"Coffee cloud\"",
+        "\"Mom's cake\""
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which cheese goes into tiramisu?",
+       "a": "Mascarpone",
+       "w": [
+        "Mozzarella",
+        "Ricotta",
+        "Parmesan"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "In which region of Italy was tiramisu most likely invented?",
+      "a": "Veneto",
+      "w": [
+       "Sicily",
+       "Tuscany",
+       "Lazio"
+      ],
+      "x": "Its birthplace is most often said to be a restaurant in Treviso, in Veneto, in the 1960s–70s. The neighboring region of Friuli also claims it.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "parmesan",
+     "e": "🧀",
+     "name": "Parmesan",
+     "fact": "Real Parmigiano-Reggiano ages for at least 12 months, and one wheel weighs about 88 pounds (40 kg).",
+     "qs": [
+      {
+       "q": "What milk is Parmesan made from?",
+       "a": "Cow's milk",
+       "w": [
+        "Goat's milk",
+        "Sheep's milk",
+        "Buffalo milk"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "About how much does a wheel of Parmesan weigh?",
+       "a": "About 88 pounds",
+       "w": [
+        "About 9 pounds",
+        "About 2 pounds",
+        "About 440 pounds"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "What does the Italian bank Credem accept as loan collateral?",
+      "a": "Wheels of Parmesan",
+      "w": [
+       "Bottles of olive oil",
+       "Prosciutto hams",
+       "Barrels of balsamic vinegar"
+      ],
+      "x": "Cheesemakers take out a loan while the cheese finishes aging in the bank's vault. Hundreds of thousands of wheels are stored there.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "France and Europe",
+   "items": [
+    {
+     "id": "croissant",
+     "e": "🥐",
+     "name": "Croissant",
+     "fact": "The croissant became a symbol of France, but its ancestor is an Austrian roll called the kipferl. The French made it flaky and buttery.",
+     "qs": [
+      {
+       "q": "Which country gave the croissant its ancestor, the kipferl?",
+       "a": "Austria",
+       "w": [
+        "Germany",
+        "Poland",
+        "Turkey"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What does the word \"croissant\" mean?",
+       "a": "\"Crescent\"",
+       "w": [
+        "\"Snail\"",
+        "\"Crown\"",
+        "\"Morning\""
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "How do many Paris bakeries mark an all-butter croissant?",
+      "a": "It's straight, while the ordinary one is curved",
+      "w": [
+       "It's darker",
+       "It's heavier",
+       "It has more layers"
+      ],
+      "x": "By old habit, the all-butter croissant is made straight, and the cheaper \"ordinary\" one is crescent-shaped. It's not a law, but many bakers do it.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baguette",
+     "e": "🥖",
+     "name": "Baguette",
+     "fact": "In 2022 UNESCO added the craft and culture of the French baguette to its heritage list.",
+     "qs": [
+      {
+       "q": "Which organization recognized the baguette as heritage in 2022?",
+       "a": "UNESCO",
+       "w": [
+        "FIFA",
+        "The European Union",
+        "The FAO"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "About how many baguettes are eaten in France each year?",
+       "a": "About 6 billion",
+       "w": [
+        "About 6 million",
+        "About 60 million",
+        "About 600 billion"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "What may go into \"traditional French bread\" under a 1993 decree?",
+      "a": "Flour, water, salt and yeast",
+      "w": [
+       "A little sugar and butter",
+       "Milk and eggs",
+       "Any food additives"
+      ],
+      "x": "The bread decree allows only flour, water, salt and yeast or sourdough in such bread, with no additives and no freezing.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "fondue",
+     "e": "🫕",
+     "name": "Fondue",
+     "fact": "Fondue is a Swiss dish: pieces of bread are dipped into melted cheese with wine in a shared pot.",
+     "qs": [
+      {
+       "q": "Which country is fondue from?",
+       "a": "Switzerland",
+       "w": [
+        "France",
+        "Austria",
+        "The Netherlands"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What do you dip into cheese fondue?",
+       "a": "Pieces of bread",
+       "w": [
+        "Cookies",
+        "Caramel apples",
+        "Pancakes"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "What is the cheese crust at the bottom of a fondue pot called?",
+      "a": "La religieuse",
+      "w": [
+       "Raclette",
+       "Gruyère",
+       "Rösti"
+      ],
+      "x": "The Swiss call the crust at the bottom \"la religieuse,\" the nun, and consider it a treat. Raclette and rösti are other Swiss dishes, and Gruyère is a cheese.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "fishchips",
+     "e": "🐟",
+     "name": "Fish and Chips",
+     "fact": "Battered fish with fries is England's top street food. It's eaten with salt and vinegar.",
+     "qs": [
+      {
+       "q": "Which fish is most often used for fish and chips?",
+       "a": "Cod",
+       "w": [
+        "Salmon",
+        "Mackerel",
+        "Trout"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is traditionally sprinkled on fish and chips in England?",
+       "a": "Malt vinegar",
+       "w": [
+        "Soy sauce",
+        "Lemon syrup",
+        "Olive oil"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "What did Britain do with fish and chips during World War II?",
+      "a": "Kept them off rationing to keep spirits up",
+      "w": [
+       "Banned them to save oil",
+       "Sold them only to soldiers",
+       "Replaced them with beans"
+      ],
+      "x": "Fish and chips were never rationed: the government thought they mattered for people's morale.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chocolate",
+     "e": "🍫",
+     "name": "Milk Chocolate",
+     "fact": "Milk chocolate was invented by Swiss chocolatier Daniel Peter in 1875. His neighbor Henri Nestlé's condensed milk helped.",
+     "qs": [
+      {
+       "q": "In which country was milk chocolate invented?",
+       "a": "Switzerland",
+       "w": [
+        "Belgium",
+        "France",
+        "England"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What helped make milk chocolate possible?",
+       "a": "Condensed milk",
+       "w": [
+        "Goat cheese",
+        "Honey",
+        "Egg powder"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "What did Rodolphe Lindt invent in 1879?",
+      "a": "Conching chocolate",
+      "w": [
+       "The chocolate bar",
+       "White chocolate",
+       "Milk chocolate"
+      ],
+      "x": "According to legend, Lindt forgot to turn off his machine, and it stirred the chocolate for days. It became smooth and melt-in-your-mouth; before that, chocolate was gritty, like sand.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "bliny",
+     "e": "🥞",
+     "name": "Blini",
+     "fact": "Blini are thin Russian pancakes, an ancient Slavic dish. During Maslenitsa, a week-long festival, people make them all week to say goodbye to winter.",
+     "qs": [
+      {
+       "q": "During which Russian festival are blini made all week long?",
+       "a": "Maslenitsa",
+       "w": [
+        "Ivan Kupala",
+        "Easter",
+        "Christmas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "According to folk belief, what does a round, hot blin look like?",
+       "a": "The Sun",
+       "w": [
+        "The Moon",
+        "A wheel",
+        "A coin"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "What flour were old Russian blini often made from?",
+      "a": "Buckwheat",
+      "w": [
+       "Corn",
+       "Rice",
+       "Chickpea"
+      ],
+      "x": "Old-style blini were often made from buckwheat flour with yeast, thick and fluffy. Thin wheat crêpes spread later.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Asia",
+   "items": [
+    {
+     "id": "sushi",
+     "e": "🍣",
+     "name": "Sushi",
+     "fact": "Sushi grew out of an old way to preserve fish in fermented rice. Nigiri, rice topped with fish, became quick street food in Edo, now Tokyo, in the 19th century.",
+     "qs": [
+      {
+       "q": "What is the key ingredient of sushi?",
+       "a": "Rice with rice vinegar",
+       "w": [
+        "Raw fish",
+        "Nori seaweed",
+        "Soy sauce"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is sushi with fish on a block of rice called?",
+       "a": "Nigiri",
+       "w": [
+        "Maki",
+        "Sashimi",
+        "Tempura"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "Why should you dip nigiri into soy sauce fish side down?",
+      "a": "The rice would soak up too much and fall apart",
+      "w": [
+       "Ancient custom demands it",
+       "The rice is already salty",
+       "Otherwise the wasabi taste is lost"
+      ],
+      "x": "The rice in nigiri is loosely packed and already seasoned with vinegar. Dipped in sauce, it soaks up too much and falls apart, and the taste of the fish is lost.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "ramen",
+     "e": "🍜",
+     "name": "Ramen",
+     "fact": "Ramen came to Japan from China. Now each region has its own broth: pork, soy or miso.",
+     "qs": [
+      {
+       "q": "Where did ramen come to Japan from?",
+       "a": "China",
+       "w": [
+        "Korea",
+        "Thailand",
+        "Vietnam"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who invented instant noodles?",
+       "a": "Momofuku Ando",
+       "w": [
+        "Akio Morita",
+        "Soichiro Honda",
+        "Kiichiro Toyoda"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "Why don't instant noodles need to be boiled?",
+      "a": "They're precooked, deep-fried and dried",
+      "w": [
+       "They're made of rice paper",
+       "They're frozen",
+       "Baking powder is added"
+      ],
+      "x": "In 1958 Ando came up with frying noodles: the water leaves and creates tiny pores. Boiling water quickly fills them, and the noodles are ready in three minutes.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "kimchi",
+     "e": "🥬",
+     "name": "Kimchi",
+     "fact": "Kimchi is fermented napa cabbage with chili, garlic and ginger. In Korea people eat it almost every day.",
+     "qs": [
+      {
+       "q": "Which country does kimchi come from?",
+       "a": "Korea",
+       "w": [
+        "China",
+        "Japan",
+        "Vietnam"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How is kimchi made?",
+       "a": "Vegetables are fermented with chili and garlic",
+       "w": [
+        "Vegetables are boiled in broth",
+        "Vegetables are fried in oil",
+        "Vegetables are dried in the sun"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "What is the autumn tradition of making kimchi together as a family called?",
+      "a": "Kimjang",
+      "w": [
+       "Chuseok",
+       "Seollal",
+       "Hanbok"
+      ],
+      "x": "During kimjang, relatives and neighbors make kimchi for the whole winter together. UNESCO added it to its heritage list in 2013. Chuseok and Seollal are holidays, and hanbok is clothing.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pelmeni",
+     "e": "🥟",
+     "name": "Dumplings",
+     "fact": "Many peoples have dumplings: jiaozi in China, khinkali in Georgia, ravioli in Italy, pierogi in Poland and pelmeni in Russia, which came from the Urals and Siberia.",
+     "qs": [
+      {
+       "q": "What is the Georgian dish that looks like a big dumpling full of broth called?",
+       "a": "Khinkali",
+       "w": [
+        "Khachapuri",
+        "Chakhokhbili",
+        "Satsivi"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where did Russian pelmeni spread from?",
+       "a": "The Urals and Siberia",
+       "w": [
+        "The Caucasus",
+        "Crimea",
+        "The Baltic coast"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "What does the word \"pelmeni\" mean in the Komi and Udmurt languages?",
+      "a": "\"Bread ear\"",
+      "w": [
+       "\"Meat lump\"",
+       "\"Winter food\"",
+       "\"Little bag\""
+      ],
+      "x": "The word comes from the Permic languages: \"pel\" means ear and \"nyan\" means bread. A pelmen really does look like an ear.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "curry",
+     "e": "🍛",
+     "name": "Curry",
+     "fact": "The word \"curry\" was coined by Europeans: in India every dish with a sauce has its own name and its own mix of spices.",
+     "qs": [
+      {
+       "q": "Which spice gives curry its yellow color?",
+       "a": "Turmeric",
+       "w": [
+        "Paprika",
+        "Cardamom",
+        "Cinnamon"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is a mix of ground spices called in India?",
+       "a": "Masala",
+       "w": [
+        "Chutney",
+        "Tandoor",
+        "Paneer"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "Where does the word \"curry\" probably come from?",
+      "a": "The Tamil word \"kari,\" a sauce",
+      "w": [
+       "A British chef's name",
+       "The name of a city",
+       "The Hindi word for \"hot\""
+      ],
+      "x": "The Portuguese and British heard the Tamil word \"kari,\" a sauce served with rice, and started using it for all Indian dishes with sauce.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tea",
+     "e": "🍵",
+     "name": "Tea",
+     "fact": "People in China have been drinking tea for thousands of years. Black, green and white tea all come from the leaves of the same plant.",
+     "qs": [
+      {
+       "q": "Where did tea come from?",
+       "a": "China",
+       "w": [
+        "India",
+        "Japan",
+        "Sri Lanka"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How is black tea different from green tea?",
+       "a": "Its leaves are allowed to oxidize",
+       "w": [
+        "It's a different plant",
+        "It's picked in winter",
+        "It's grown in shade"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "In which country do people drink the most tea per person?",
+      "a": "Turkey",
+      "w": [
+       "China",
+       "The United Kingdom",
+       "India"
+      ],
+      "x": "Turks drink about 7 pounds (3 kg) of tea per person a year, the most in the world. They drink it all day from small tulip-shaped glasses.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Gifts of the Americas and Africa",
+   "items": [
+    {
+     "id": "potato",
+     "e": "🥔",
+     "name": "Potato",
+     "fact": "The potato was domesticated in the Andes about 8,000 years ago. It reached Europe in the 16th century.",
+     "qs": [
+      {
+       "q": "Where is the potato's homeland?",
+       "a": "The Andes",
+       "w": [
+        "India",
+        "Mexico",
+        "Africa"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "About how many potato varieties grow in Peru?",
+       "a": "About 3,000",
+       "w": [
+        "About 30",
+        "About 300",
+        "About 300,000"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "How did Andean peoples store potatoes for years?",
+      "a": "They freeze-dried them with frost and sun",
+      "w": [
+       "They salted them in barrels",
+       "They buried them in salt",
+       "They smoked them over a fire"
+      ],
+      "x": "At night the potatoes freeze, and by day they're trampled and dried in the sun. The result is light, dry chuño, which keeps for years.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "tomato",
+     "e": "🍅",
+     "name": "Tomato",
+     "fact": "The tomato comes from the Americas. In Europe it was long thought to be poisonous and grown just for looks.",
+     "qs": [
+      {
+       "q": "Where does the tomato come from?",
+       "a": "The Americas",
+       "w": [
+        "Italy",
+        "India",
+        "Egypt"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why were Europeans first afraid of tomatoes?",
+       "a": "Many of their nightshade relatives are poisonous",
+       "w": [
+        "Their juice stained clothes",
+        "They were seen as food for the poor and for cattle",
+        "The church banned them"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "What did the US Supreme Court decide about the tomato in 1893?",
+      "a": "To treat it as a vegetable",
+      "w": [
+       "To treat it as a berry",
+       "To treat it as a fruit",
+       "To ban its import"
+      ],
+      "x": "Botanically, a tomato is a berry. But the court decided to treat it as a vegetable, because imported vegetables were taxed and fruits weren't.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cocoa",
+     "e": "🫘",
+     "name": "Cocoa",
+     "fact": "The Maya and Aztecs prized cocoa: they made a bitter spiced drink from it and used the beans as money.",
+     "qs": [
+      {
+       "q": "What did the Aztecs make from cocoa?",
+       "a": "A bitter drink",
+       "w": [
+        "Sweet bars",
+        "Flour for flatbreads",
+        "Lamp oil"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What else did cocoa beans serve as for the Aztecs?",
+       "a": "Money",
+       "w": [
+        "Jewelry",
+        "Dice",
+        "Bird food"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "Which country grows the most cocoa today?",
+      "a": "Côte d'Ivoire",
+      "w": [
+       "Mexico",
+       "Brazil",
+       "Switzerland"
+      ],
+      "x": "Almost 40% of the world's cocoa grows in Côte d'Ivoire, and a lot in Ghana. Cocoa's homeland is the Americas, but the main plantations are now in West Africa.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "corn",
+     "e": "🌽",
+     "name": "Corn",
+     "fact": "Corn was bred in Mexico from a wild grass called teosinte about 9,000 years ago.",
+     "qs": [
+      {
+       "q": "Which plant was corn bred from?",
+       "a": "A wild grass called teosinte",
+       "w": [
+        "Wild rice",
+        "Wheat",
+        "Bamboo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is a Mexican corn flatbread called?",
+       "a": "A tortilla",
+       "w": [
+        "Lavash",
+        "Pita",
+        "Naan"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "Why is corn for tortillas cooked in limewater?",
+      "a": "It frees vitamin B3 so the body can absorb it",
+      "w": [
+       "To make it sweeter",
+       "To change its color",
+       "To make it keep longer"
+      ],
+      "x": "Treating corn with lime frees niacin, vitamin B3. When corn came to Europe without this step, poor people who ate mostly corn got the disease pellagra.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "vanilla",
+     "e": "🍦",
+     "name": "Vanilla",
+     "fact": "Vanilla comes from the pods of a Mexican orchid. It's the second most expensive spice after saffron.",
+     "qs": [
+      {
+       "q": "Vanilla is the fruit of which plant?",
+       "a": "An orchid",
+       "w": [
+        "A palm",
+        "A bean bush",
+        "A pepper vine"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which spice is more expensive than vanilla?",
+       "a": "Saffron",
+       "w": [
+        "Cinnamon",
+        "Cloves",
+        "Black pepper"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "Who figured out how to pollinate vanilla flowers by hand?",
+      "a": "Edmond Albius, an enslaved 12-year-old",
+      "w": [
+       "Botanist Carl Linnaeus",
+       "Monks in Madagascar",
+       "A Spanish king"
+      ],
+      "x": "In 1841, on the island of Réunion, 12-year-old Edmond Albius showed how to pollinate the flower with a stick. After that, vanilla could be grown far from Mexico, where local bees pollinate it.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "coffee",
+     "e": "☕",
+     "name": "Coffee",
+     "fact": "Coffee comes from Ethiopia. According to legend, a goatherd named Kaldi noticed his goats dancing after eating red berries.",
+     "qs": [
+      {
+       "q": "Which country is the homeland of coffee?",
+       "a": "Ethiopia",
+       "w": [
+        "Brazil",
+        "Colombia",
+        "Indonesia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which country grows the most coffee?",
+       "a": "Brazil",
+       "w": [
+        "Colombia",
+        "Ethiopia",
+        "Vietnam"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "What is kopi luwak coffee?",
+      "a": "Beans from the droppings of an animal called a civet",
+      "w": [
+       "Coffee from the island of Luwak",
+       "Coffee roasted on a volcano",
+       "The variety with the smallest beans"
+      ],
+      "x": "Civets eat coffee cherries, and the beans pass through undigested. They're collected, washed and roasted. It's one of the most expensive coffees in the world.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Spices, Salt and Honey",
+   "items": [
+    {
+     "id": "pepper",
+     "e": "🫙",
+     "name": "Black Pepper",
+     "fact": "Black pepper grows on a vine in India. In the Middle Ages it was so valuable that people paid taxes and ransoms with it.",
+     "qs": [
+      {
+       "q": "Where is black pepper's homeland?",
+       "a": "India",
+       "w": [
+        "Mexico",
+        "China",
+        "Egypt"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is white pepper?",
+       "a": "The same berries without the dark skin",
+       "w": [
+        "A different plant",
+        "Pepper bleached with vinegar",
+        "Pepper mixed with salt"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "How much pepper did the Gothic king Alaric demand as ransom for Rome in 408?",
+      "a": "3,000 pounds",
+      "w": [
+       "30 pounds",
+       "300 pounds",
+       "30,000 pounds"
+      ],
+      "x": "Alaric took gold, silver, silk and 3,000 pounds of pepper from Rome. Pepper was then valued almost like a precious stone.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "saffron",
+     "e": "🌸",
+     "name": "Saffron",
+     "fact": "Saffron is the stigmas of a crocus flower. A kilogram (2.2 pounds) takes more than 150,000 flowers picked by hand.",
+     "qs": [
+      {
+       "q": "Which part of the plant does saffron come from?",
+       "a": "The stigmas of a crocus flower",
+       "w": [
+        "The root",
+        "The seeds",
+        "The petals"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why is saffron so expensive?",
+       "a": "It's picked by hand from huge numbers of flowers",
+       "w": [
+        "It grows in one valley",
+        "It's made from shells",
+        "The plant is almost extinct"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "Which country produces about 90% of the world's saffron?",
+      "a": "Iran",
+      "w": [
+       "Spain",
+       "India",
+       "Morocco"
+      ],
+      "x": "Iran grows about 90% of the world's saffron. Spain is famous for its saffron but harvests far less.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cinnamon",
+     "e": "🪵",
+     "name": "Cinnamon",
+     "fact": "Cinnamon is dried tree bark. Ceylon cinnamon from Sri Lanka is considered the finest.",
+     "qs": [
+      {
+       "q": "What is cinnamon?",
+       "a": "Dried tree bark",
+       "w": [
+        "Ground seeds",
+        "A plant root",
+        "A dried flower"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where does Ceylon cinnamon grow?",
+       "a": "Sri Lanka",
+       "w": [
+        "Mexico",
+        "Morocco",
+        "Madagascar"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "How is cheaper cassia cinnamon different from Ceylon cinnamon?",
+      "a": "Its bark is thicker and has more coumarin",
+      "w": [
+       "It's made from leaves",
+       "It's synthetic",
+       "It isn't dried"
+      ],
+      "x": "Cassia grows in China and Indonesia; its sticks are thick and hard. It has a lot of coumarin, which in large doses is bad for the liver. Most cinnamon sold in the US is cassia.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "chili",
+     "e": "🌶️",
+     "name": "Chili Pepper",
+     "fact": "Chili peppers come from the Americas. Their heat is measured on the Scoville scale.",
+     "qs": [
+      {
+       "q": "What is the scale for measuring chili heat called?",
+       "a": "The Scoville scale",
+       "w": [
+        "The Beaufort scale",
+        "The Mohs scale",
+        "The Richter scale"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which substance makes chili peppers hot?",
+       "a": "Capsaicin",
+       "w": [
+        "Caffeine",
+        "Menthol",
+        "Tannin"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "Why can birds eat hot peppers without trouble?",
+      "a": "Their receptors don't sense capsaicin",
+      "w": [
+       "They have no tongue",
+       "They swallow without chewing",
+       "They eat only sweet kinds"
+      ],
+      "x": "Birds' receptors don't react to capsaicin. That's good for the pepper: birds spread the seeds whole, while animals that would crush them stay away.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "salt",
+     "e": "🧂",
+     "name": "Salt",
+     "fact": "For centuries salt was highly valued. The Latin word sal, \"salt,\" gave us the words \"salad\" and \"salary.\"",
+     "qs": [
+      {
+       "q": "Which word does the English \"salary\" come from?",
+       "a": "The Latin word for \"salt\"",
+       "w": [
+        "\"Soldier\"",
+        "\"Sun\"",
+        "\"Silver\""
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How is sea salt made?",
+       "a": "By evaporating seawater",
+       "w": [
+        "By mining",
+        "By boiling seaweed",
+        "By grinding shells"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "Which famous 1930 protest march in India, led by Gandhi, was against a tax on salt?",
+      "a": "The Salt March",
+      "w": [
+       "The Long March",
+       "The March on Rome",
+       "The Freedom Ride"
+      ],
+      "lv": 3,
+      "x": "Gandhi and his followers walked about 240 miles (390 km) to the sea to make their own salt, breaking British law. The march became a turning point in India's fight for independence."
+     }
+    },
+    {
+     "id": "honey",
+     "e": "🍯",
+     "name": "Honey",
+     "fact": "Honey hardly ever spoils: honey thousands of years old has been found in Egyptian tombs.",
+     "qs": [
+      {
+       "q": "Why does honey keep so long?",
+       "a": "It has little water and lots of sugar",
+       "w": [
+        "It contains alcohol",
+        "Bees add salt",
+        "It's too thick for air"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What do bees collect from flowers to make honey?",
+       "a": "Nectar",
+       "w": [
+        "Pollen",
+        "Wax",
+        "Stem sap"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "Why shouldn't babies under one year old have honey?",
+      "a": "It can contain botulism spores",
+      "w": [
+       "It's too sweet",
+       "It causes coughing",
+       "It can't be digested"
+      ],
+      "x": "Botulism spores are harmless to adults but can grow in a baby's gut. That's why doctors advise waiting until age one.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "American Food",
+   "items": [
+    {
+     "id": "hamburger",
+     "e": "🍔",
+     "name": "Hamburger",
+     "fact": "The hamburger is named after the German city of Hamburg. White Castle, founded in Wichita, Kansas, in 1921, is considered the first fast-food hamburger chain.",
+     "qs": [
+      {
+       "q": "Which German city gave the hamburger its name?",
+       "a": "Hamburg",
+       "w": [
+        "Berlin",
+        "Frankfurt",
+        "Munich"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is a burger patty usually made of?",
+       "a": "Ground beef",
+       "w": [
+        "Ground ham",
+        "Chopped chicken",
+        "Fish"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Which chain, founded in Wichita, Kansas, in 1921, is considered the first fast-food hamburger chain?",
+      "a": "White Castle",
+      "w": [
+       "McDonald's",
+       "Burger King",
+       "Wendy's"
+      ],
+      "lv": 4,
+      "x": "White Castle sold small square burgers for 5 cents and worked hard to convince people that ground beef was clean and safe. McDonald's was founded much later, in 1940."
+     }
+    },
+    {
+     "id": "hotdog",
+     "e": "🌭",
+     "name": "Hot Dog",
+     "fact": "The hot dog came to America with German immigrants. Every Fourth of July, Nathan's Famous holds a hot dog eating contest at Coney Island in New York.",
+     "qs": [
+      {
+       "q": "What is another name for a hot dog, after a German city?",
+       "a": "A frankfurter",
+       "w": [
+        "A hamburger",
+        "A berliner",
+        "A dresdener"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "On which holiday is Nathan's Famous hot dog eating contest held?",
+       "a": "The Fourth of July",
+       "w": [
+        "Thanksgiving",
+        "Memorial Day",
+        "Halloween"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Where is Nathan's Famous hot dog eating contest held?",
+      "a": "Coney Island, New York",
+      "w": [
+       "Chicago's Navy Pier",
+       "Times Square",
+       "Venice Beach, California"
+      ],
+      "lv": 3,
+      "x": "Nathan Handwerker opened his stand at Coney Island in 1916. The contest is broadcast on national TV, and champions eat more than 60 hot dogs in 10 minutes."
+     }
+    },
+    {
+     "id": "cookie",
+     "e": "🍪",
+     "name": "Chocolate Chip Cookie",
+     "fact": "The chocolate chip cookie was invented around 1938 by Ruth Wakefield at the Toll House Inn in Whitman, Massachusetts. It's now the official state cookie of Massachusetts.",
+     "qs": [
+      {
+       "q": "Who invented the chocolate chip cookie?",
+       "a": "Ruth Wakefield",
+       "w": [
+        "Betty Crocker",
+        "Julia Child",
+        "Martha Stewart"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What was the name of the inn where the chocolate chip cookie was invented?",
+       "a": "The Toll House Inn",
+       "w": [
+        "The Plaza Hotel",
+        "The Cookie Jar Inn",
+        "The Waldorf"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What did Ruth Wakefield get from Nestlé for printing her recipe on its chocolate bars?",
+      "a": "A lifetime supply of chocolate",
+      "w": [
+       "A million dollars",
+       "A gold medal",
+       "Her own factory"
+      ],
+      "lv": 4,
+      "x": "Wakefield's recipe made Nestlé's semi-sweet chocolate bars sell fast. Nestlé printed it on the package and, according to the story, gave her free chocolate for life."
+     }
+    },
+    {
+     "id": "macncheese",
+     "e": "🧀",
+     "name": "Mac and Cheese",
+     "fact": "Macaroni and cheese has been popular in America since Thomas Jefferson served \"macaroni pie\" at a White House dinner in 1802. Kraft's boxed version appeared in 1937.",
+     "qs": [
+      {
+       "q": "Which president served macaroni and cheese at a White House dinner in 1802?",
+       "a": "Thomas Jefferson",
+       "w": [
+        "George Washington",
+        "Abraham Lincoln",
+        "John Adams"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What kind of pasta is in classic mac and cheese?",
+       "a": "Elbow macaroni",
+       "w": [
+        "Spaghetti",
+        "Lasagna sheets",
+        "Ravioli"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Why did Kraft's boxed mac and cheese, launched in 1937, sell so well at first?",
+      "a": "It was cheap and filling during the Great Depression",
+      "w": [
+       "It was given to soldiers",
+       "It was a luxury food",
+       "It was sold only in New York"
+      ],
+      "lv": 3,
+      "x": "A box cost 19 cents and fed a family of four. During World War II rationing, it became even more popular, because it needed little meat or milk."
+     }
+    },
+    {
+     "id": "bbq",
+     "e": "🔥",
+     "name": "American Barbecue",
+     "fact": "American barbecue means meat cooked \"low and slow\" with smoke. Each region has its style: Texas is famous for beef brisket, the Carolinas for pork with vinegar sauce, and Kansas City for sweet tomato sauce.",
+     "qs": [
+      {
+       "q": "How is American barbecue usually cooked?",
+       "a": "Low and slow, with smoke",
+       "w": [
+        "Fast, in boiling oil",
+        "Raw, with lemon",
+        "Steamed in leaves"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which meat is Texas barbecue most famous for?",
+       "a": "Beef brisket",
+       "w": [
+        "Pork ribs",
+        "Chicken wings",
+        "Lamb"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which city's barbecue is known for a thick, sweet, tomato-based sauce?",
+      "a": "Kansas City",
+      "w": [
+       "Memphis",
+       "Austin",
+       "Charleston"
+      ],
+      "lv": 4,
+      "x": "Memphis is known for dry-rubbed ribs, and the Carolinas for pulled pork with vinegar or mustard sauce. Brisket can smoke for 12 hours or more."
+     }
+    },
+    {
+     "id": "wings",
+     "e": "🍗",
+     "name": "Buffalo Wings",
+     "fact": "Buffalo wings were first served in 1964 at the Anchor Bar in Buffalo, New York. They're fried chicken wings tossed in hot sauce and served with celery and blue cheese dressing.",
+     "qs": [
+      {
+       "q": "In which state is the city where Buffalo wings were invented?",
+       "a": "New York",
+       "w": [
+        "Texas",
+        "Wyoming",
+        "Ohio"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What are Buffalo wings traditionally served with?",
+       "a": "Celery and blue cheese dressing",
+       "w": [
+        "Rice and beans",
+        "Fries and ketchup",
+        "Pickles and mustard"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What was the name of the bar where Buffalo wings were first served?",
+      "a": "The Anchor Bar",
+      "w": [
+       "The Cheers Bar",
+       "The Buffalo Saloon",
+       "The Wing Stop"
+      ],
+      "lv": 4,
+      "x": "According to the Anchor Bar, Teressa Bellissimo cooked the wings as a late-night snack. Buffalo now holds a National Buffalo Wing Festival every year."
+     }
+    }
+   ]
+  },
+  {
+   "title": "The Caucasus and the Middle East",
+   "items": [
+    {
+     "id": "khachapuri",
+     "e": "🧀",
+     "name": "Khachapuri",
+     "fact": "Khachapuri is a Georgian cheese bread. The most famous is Adjarian: shaped like a boat, with an egg and butter in the middle.",
+     "qs": [
+      {
+       "q": "Which country does khachapuri come from?",
+       "a": "Georgia",
+       "w": [
+        "Armenia",
+        "Azerbaijan",
+        "Turkey"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What goes in the middle of Adjarian khachapuri?",
+       "a": "An egg and butter",
+       "w": [
+        "Honey and walnuts",
+        "Tomato and herbs",
+        "Ground meat"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "According to one version, why is Adjarian khachapuri shaped like a boat?",
+      "a": "Adjara is by the sea, and the egg is the sun over the sea",
+      "w": [
+       "Fishermen baked it on boats",
+       "It's easier to put in the oven",
+       "The first baker from Batumi made it so"
+      ],
+      "x": "Adjara lies on the Black Sea coast. Legend says the shape is a boat and the yolk is the sun. You eat it by tearing off the \"sides\" and dipping them into the filling.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "plov",
+     "e": "🍚",
+     "name": "Plov",
+     "fact": "Plov is a dish of rice with meat, carrots and onions, cooked in a big pot called a kazan. Uzbek plov is on UNESCO's intangible heritage list.",
+     "qs": [
+      {
+       "q": "What pot is real plov cooked in?",
+       "a": "A kazan",
+       "w": [
+        "A pressure cooker",
+        "A frying pan",
+        "A clay pot in an oven"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which vegetable, cut into sticks, always goes into Uzbek plov?",
+       "a": "Yellow carrots",
+       "w": [
+        "Beets",
+        "Potatoes",
+        "Eggplant"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "What is the base of Uzbek plov, the fried meat, onions and carrots that rice is laid on, called?",
+      "a": "Zirvak",
+      "w": [
+       "Kazan",
+       "Kurdyuk",
+       "Tandoor"
+      ],
+      "x": "Zirvak is the heart of plov. Meat, onions and carrots are stewed with spices, and then rice is laid on top without stirring. Kurdyuk is the fat often used, and a tandoor is a clay oven for flatbreads.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hummus",
+     "e": "🫘",
+     "name": "Hummus",
+     "fact": "Hummus is a paste of chickpeas with tahini, lemon and garlic. It's eaten all over the Middle East, scooped up with flatbread.",
+     "qs": [
+      {
+       "q": "What is hummus made from?",
+       "a": "Chickpeas",
+       "w": [
+        "Peas",
+        "Beans",
+        "Eggplant"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the sesame paste added to hummus called?",
+       "a": "Tahini",
+       "w": [
+        "Pesto",
+        "Guacamole",
+        "Tkemali"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "What does the word \"hummus\" mean in Arabic?",
+      "a": "Chickpea",
+      "w": [
+       "Paste",
+       "Bread",
+       "Oil"
+      ],
+      "x": "In Arabic \"hummus\" simply means chickpea, and the full name \"hummus bi tahina\" means chickpeas with tahini. Israel and Lebanon even competed to make the biggest plate of hummus.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baklava",
+     "e": "🍯",
+     "name": "Baklava",
+     "fact": "Baklava is a sweet made of paper-thin layers of dough with nuts, soaked in honey or syrup. It's loved in Turkey, Iran, the Caucasus and the Balkans.",
+     "qs": [
+      {
+       "q": "What is baklava soaked in?",
+       "a": "Honey or sugar syrup",
+       "w": [
+        "Milk",
+        "Coffee",
+        "Cherry jam"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What goes between the layers of baklava?",
+       "a": "Chopped nuts",
+       "w": [
+        "Raisins",
+        "Cottage cheese",
+        "Poppy seeds"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "How many paper-thin layers of dough can traditional Turkish baklava have?",
+      "a": "About 40",
+      "w": [
+       "3",
+       "7",
+       "1,000"
+      ],
+      "x": "Masters roll phyllo dough so thin you could read a newspaper through it. Festive baklava has up to 40 layers. The city of Gaziantep is especially famous for it.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "shashlik",
+     "e": "🍢",
+     "name": "Shashlik",
+     "fact": "Shashlik is pieces of meat grilled on skewers over coals. The word entered Russian in the 18th century from the Crimean Tatars: \"shish\" means skewer, as in shish kebab.",
+     "qs": [
+      {
+       "q": "What is shashlik grilled over?",
+       "a": "Hot coals",
+       "w": [
+        "An open campfire flame",
+        "In an oven",
+        "Over steam"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does the word \"shish,\" as in shish kebab, mean?",
+       "a": "Skewer",
+       "w": [
+        "Meat",
+        "Fire",
+        "Party"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "What is the Caucasian dish of ground meat molded onto a flat skewer called?",
+      "a": "Lyulya kebab",
+      "w": [
+       "Dolma",
+       "Khinkali",
+       "Chebureki"
+      ],
+      "x": "Lyulya kebab is ground lamb with onion and fat pressed onto a wide skewer. Dolma is filling wrapped in grape leaves, and khinkali are dough pouches with meat and broth.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "churchkhela",
+     "e": "🍇",
+     "name": "Churchkhela",
+     "fact": "Churchkhela is a Georgian sweet: nuts strung on a thread and dipped many times in thickened grape juice. Warriors took it on campaigns.",
+     "qs": [
+      {
+       "q": "What is churchkhela made from?",
+       "a": "Nuts and grape juice",
+       "w": [
+        "Honey and poppy seeds",
+        "Chocolate and raisins",
+        "Sugar and flour"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which country does churchkhela come from?",
+       "a": "Georgia",
+       "w": [
+        "Greece",
+        "Uzbekistan",
+        "Turkey"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "Why was churchkhela called the food of Georgian warriors?",
+      "a": "It keeps for months and is very filling",
+      "w": [
+       "They ate it for courage before battle",
+       "They threw it at enemies",
+       "It was made from war trophies"
+      ],
+      "x": "Dried churchkhela keeps for months, weighs little and gives lots of energy: nuts give fat and protein, grape juice gives sugar. It was taken on long campaigns.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Kitchen Science",
+   "items": [
+    {
+     "id": "yeast",
+     "e": "🍞",
+     "name": "Yeast",
+     "fact": "Yeast is a living microscopic fungus. It eats sugar and gives off carbon dioxide, whose bubbles make dough rise.",
+     "qs": [
+      {
+       "q": "What is yeast?",
+       "a": "A fungus",
+       "w": [
+        "A bacterium",
+        "An alga",
+        "A virus"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What makes yeast dough rise?",
+       "a": "Carbon dioxide",
+       "w": [
+        "The oven's heat",
+        "Air from the flour",
+        "Salt and sugar"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Who proved in 1857 that fermentation is caused by living yeast?",
+      "a": "Louis Pasteur",
+      "w": [
+       "Robert Koch",
+       "Antonie van Leeuwenhoek",
+       "Alexander Fleming"
+      ],
+      "x": "Before Pasteur, many thought fermentation was a simple chemical reaction. Pasteur showed it's done by living cells, and his work saved French winemakers from souring wine.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "popcorn",
+     "e": "🍿",
+     "name": "Popcorn",
+     "fact": "Popcorn comes from a special kind of corn. Inside each kernel is a drop of water: when heated, it turns to steam and turns the kernel inside out with a pop.",
+     "qs": [
+      {
+       "q": "Why does a corn kernel pop into popcorn?",
+       "a": "The water inside turns to steam",
+       "w": [
+        "Air builds up inside",
+        "The kernel melts in oil",
+        "The sugar boils"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where were popcorn kernels thousands of years old found in caves?",
+       "a": "In the Americas",
+       "w": [
+        "In China",
+        "In Egypt",
+        "In India"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Why did movie theaters start selling popcorn?",
+      "a": "It was cheap during the Great Depression",
+      "w": [
+       "Silent movie actors invented it",
+       "It's quiet to eat",
+       "Hollywood studios demanded it"
+      ],
+      "x": "In the 1930s popcorn cost just pennies in the US, and vendors with carts stood outside theaters. Soon theaters installed their own machines, and popcorn earned them more than tickets.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "mayo",
+     "e": "🥚",
+     "name": "Mayonnaise",
+     "fact": "Mayonnaise is a sauce of egg yolk and vegetable oil whipped into an emulsion. According to legend, the Duke of Richelieu's cook invented it in the town of Mahón on Menorca.",
+     "qs": [
+      {
+       "q": "What is mayonnaise made from?",
+       "a": "Egg yolk and oil",
+       "w": [
+        "Cream and flour",
+        "Milk and sugar",
+        "Cheese and water"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is a mixture where drops of oil are evenly spread in water, as in mayonnaise, called?",
+       "a": "An emulsion",
+       "w": [
+        "A suspension",
+        "A solution",
+        "A foam"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Which island is the name of mayonnaise linked to?",
+      "a": "Menorca",
+      "w": [
+       "Malta",
+       "Corsica",
+       "Sicily"
+      ],
+      "x": "According to legend, in 1756 the French captured the town of Mahón on Menorca, then British, and the Duke of Richelieu's cook named the new sauce \"mahonnaise.\" There are other theories about the name too.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sugar",
+     "e": "🍬",
+     "name": "Sugar",
+     "fact": "For a long time sugar was made only from sugarcane and was expensive. In the 19th century people learned to make it from sugar beets, and sugar became affordable for everyone.",
+     "qs": [
+      {
+       "q": "Which plants is sugar made from?",
+       "a": "Sugarcane and sugar beets",
+       "w": [
+        "Wheat and rye",
+        "Potatoes and carrots",
+        "Grapes and apples"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What was sugar in medieval Europe?",
+       "a": "An expensive spice and medicine",
+       "w": [
+        "Food for the poor",
+        "A building material",
+        "Salt for fish"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Who first found sugar in beets in 1747?",
+      "a": "Andreas Marggraf",
+      "w": [
+       "Louis Pasteur",
+       "Mikhail Lomonosov",
+       "Antoine Lavoisier"
+      ],
+      "x": "Marggraf found the same crystals in beets as in cane. His student Franz Achard built the first beet sugar factory in 1801, and Napoleon, cut off from the colonies, gave the new industry generous support.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "cheesemaking",
+     "e": "🧀",
+     "name": "How Cheese Is Made",
+     "fact": "To make cheese, milk is curdled with an enzyme called rennet, the whey is drained off, and then the cheese is pressed and aged from a week to several years.",
+     "qs": [
+      {
+       "q": "What is drained off the curds when making cheese?",
+       "a": "Whey",
+       "w": [
+        "Cream",
+        "Butter",
+        "Sugar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where do the holes in Swiss cheese come from?",
+       "a": "Bacteria give off gas bubbles",
+       "w": [
+        "A machine drills them",
+        "Mice",
+        "The cheese is dried on a rack"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Where is the famous French Roquefort cheese aged?",
+      "a": "In the limestone caves of Combalou",
+      "w": [
+       "In the cellars of the Louvre",
+       "High in the Alps",
+       "In sea grottoes in Brittany"
+      ],
+      "x": "Roquefort ripens in the caves of Mount Combalou in the village of Roquefort-sur-Soulzon. It's always cool and damp there, and the blue mold used to be grown on rye bread.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "jam",
+     "e": "🍓",
+     "name": "Jam and Jelly",
+     "fact": "Jam is fruit or berries cooked with sugar. Before sugar became cheap, people made preserves with honey or simply cooked fruit down slowly.",
+     "qs": [
+      {
+       "q": "Why can jam keep for years?",
+       "a": "So much sugar that germs can't multiply",
+       "w": [
+        "Vinegar is added",
+        "It's kept cold",
+        "Berries never spoil on their own"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the classic American sandwich with peanut butter and jam or jelly called?",
+       "a": "A PB&J",
+       "w": [
+        "A BLT",
+        "A Reuben",
+        "A Sloppy Joe"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Which natural substance in fruit helps jam and jelly set?",
+      "a": "Pectin",
+      "w": [
+       "Gelatin",
+       "Starch",
+       "Collagen"
+      ],
+      "lv": 3,
+      "x": "Pectin is found especially in apples, quinces and citrus peels. Gelatin, which comes from animals, is used in gummy candy and Jell-O, not in classic jam."
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1814 @@
+{
+ "lessons": [
+  {
+   "title": "Bones and Muscles",
+   "items": [
+    {
+     "id": "skeleton",
+     "e": "🦴",
+     "name": "Skeleton",
+     "fact": "An adult has 206 bones, but a newborn has about 300: some fuse together over time. More than half of all your bones are in your hands and feet.",
+     "qs": [
+      {
+       "q": "How many bones does an adult human have?",
+       "a": "206",
+       "w": [
+        "186",
+        "230",
+        "312"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where are more than half of all your bones?",
+       "a": "In the hands and feet",
+       "w": [
+        "In the spine",
+        "In the skull",
+        "In the rib cage"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 0
+    },
+    {
+     "id": "femur",
+     "e": "🦵",
+     "name": "Femur",
+     "fact": "The femur, or thighbone, is the longest and strongest bone. It's about as strong as concrete when squeezed.",
+     "qs": [
+      {
+       "q": "Which bone is the longest?",
+       "a": "The femur",
+       "w": [
+        "The tibia",
+        "The humerus",
+        "The spine"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is the strength of the femur compared to?",
+       "a": "Concrete",
+       "w": [
+        "Wood",
+        "Aluminum",
+        "Rubber"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 1
+    },
+    {
+     "id": "stapes",
+     "e": "👂",
+     "name": "Stapes",
+     "fact": "The smallest bone is the stapes, or stirrup, in the middle ear, about 3 mm (0.1 inch). Together with the hammer and anvil, it passes on sound.",
+     "qs": [
+      {
+       "q": "Where is the smallest bone in the body?",
+       "a": "In the middle ear",
+       "w": [
+        "In the little toe",
+        "In the nose",
+        "In the throat"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which bones pass on sound together with the stapes?",
+       "a": "The hammer and the anvil",
+       "w": [
+        "The hyoid and the collarbone",
+        "The shoulder blade and the tailbone",
+        "A rib and the breastbone"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 2
+    },
+    {
+     "id": "muscles",
+     "e": "💪",
+     "name": "Muscles",
+     "fact": "The body has about 640 muscles. The strongest for its size is the jaw muscle, and the biggest is the gluteus maximus in your buttock.",
+     "qs": [
+      {
+       "q": "Which muscle is the strongest for its size?",
+       "a": "The jaw muscle",
+       "w": [
+        "The biceps",
+        "The calf muscle",
+        "The heart"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which muscle is the biggest?",
+       "a": "The gluteus maximus",
+       "w": [
+        "The latissimus dorsi",
+        "The quadriceps",
+        "The diaphragm"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 3
+    },
+    {
+     "id": "tendon",
+     "e": "🦶",
+     "name": "Achilles Tendon",
+     "fact": "The Achilles tendon is the strongest in the body: it can handle loads several times a person's weight. It's named after Achilles, a hero of Greek myth.",
+     "qs": [
+      {
+       "q": "Why is the Achilles tendon called that?",
+       "a": "After a hero of Greek myth",
+       "w": [
+        "After a doctor named Achilles",
+        "From the Greek word for \"heel\"",
+        "After a famous runner"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where is the Achilles tendon?",
+       "a": "Above the heel",
+       "w": [
+        "In the wrist",
+        "Behind the knee",
+        "In the shoulder"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 4
+    },
+    {
+     "id": "joints",
+     "e": "🦿",
+     "name": "Joints",
+     "fact": "The most mobile joint is the shoulder: your arm can swing almost a full circle. But it's also the easiest to dislocate.",
+     "qs": [
+      {
+       "q": "Which joint is the most mobile?",
+       "a": "The shoulder",
+       "w": [
+        "The knee",
+        "The hip",
+        "The elbow"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the downside of the most mobile joint?",
+       "a": "It's easier to dislocate",
+       "w": [
+        "It ages faster",
+        "It doesn't bend in winter",
+        "It makes breathing harder"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 5
+    }
+   ]
+  },
+  {
+   "title": "Heart and Blood",
+   "items": [
+    {
+     "id": "heart",
+     "e": "🫀",
+     "name": "Heart",
+     "fact": "The heart beats about 100,000 times a day and pumps about 2,000 gallons (7,000 liters) of blood, as much as a tanker truck carries.",
+     "qs": [
+      {
+       "q": "How many times a day does the heart beat?",
+       "a": "About 100,000",
+       "w": [
+        "About 10,000",
+        "About a million",
+        "About 1,000"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How much blood does the heart pump in a day?",
+       "a": "About 2,000 gallons",
+       "w": [
+        "About 20 gallons",
+        "About 200 gallons",
+        "About 20,000 gallons"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 6
+    },
+    {
+     "id": "blood",
+     "e": "🩸",
+     "name": "Blood",
+     "fact": "An adult has about 5 quarts (5 liters) of blood. Red blood cells live about 120 days and are then broken down in the spleen and liver.",
+     "qs": [
+      {
+       "q": "How much blood does an adult have?",
+       "a": "About 5 quarts",
+       "w": [
+        "About 1 quart",
+        "About 12 quarts",
+        "About 20 quarts"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How long does a red blood cell live?",
+       "a": "About 120 days",
+       "w": [
+        "About a day",
+        "About 10 years",
+        "All your life"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 7
+    },
+    {
+     "id": "vessels",
+     "e": "🛣️",
+     "name": "Blood Vessels",
+     "fact": "If you laid all of an adult's blood vessels end to end, they would circle the Earth about two and a half times: about 60,000 miles (100,000 km).",
+     "qs": [
+      {
+       "q": "What is the total length of an adult's blood vessels?",
+       "a": "About 60,000 miles",
+       "w": [
+        "About 60 miles",
+        "About 600 miles",
+        "About 600,000 miles"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What are the thinnest blood vessels called?",
+       "a": "Capillaries",
+       "w": [
+        "Arteries",
+        "Veins",
+        "Aortas"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 8
+    },
+    {
+     "id": "bloodtypes",
+     "e": "🧪",
+     "name": "Blood Types",
+     "fact": "Blood types were discovered by Karl Landsteiner in 1901, and he won a Nobel Prize for it. People with type O blood are called universal donors.",
+     "qs": [
+      {
+       "q": "Who discovered blood types?",
+       "a": "Karl Landsteiner",
+       "w": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Ivan Pavlov"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Whose blood can be given to almost anyone?",
+       "a": "Type O",
+       "w": [
+        "Type AB",
+        "Type A",
+        "Type B"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 9
+    },
+    {
+     "id": "lungs",
+     "e": "🫁",
+     "name": "Lungs",
+     "fact": "If you spread out all the tiny air sacs in your lungs, they would cover about 750 square feet (70 m²), like a small apartment. The right lung is bigger than the left, because the heart takes up room on the left.",
+     "qs": [
+      {
+       "q": "Which lung is bigger?",
+       "a": "The right one",
+       "w": [
+        "The left one",
+        "They're the same",
+        "It varies from person to person"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why is the left lung smaller?",
+       "a": "The heart is next to it",
+       "w": [
+        "The liver is there",
+        "The stomach is there",
+        "We breathe less with it"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 10
+    },
+    {
+     "id": "aorta",
+     "e": "🚰",
+     "name": "Aorta",
+     "fact": "The aorta is the biggest artery, about as thick as a garden hose. Blood rushes through it at about 3 feet (1 m) per second.",
+     "qs": [
+      {
+       "q": "Which artery is the biggest?",
+       "a": "The aorta",
+       "w": [
+        "The carotid artery",
+        "The femoral artery",
+        "The pulmonary vein"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is the thickness of the aorta compared to?",
+       "a": "A garden hose",
+       "w": [
+        "A hair",
+        "A pencil",
+        "A log"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 11
+    }
+   ]
+  },
+  {
+   "title": "The Senses",
+   "items": [
+    {
+     "id": "eyes",
+     "e": "👁️",
+     "name": "Eyes",
+     "fact": "The eye can tell apart about a million shades of color. The retina has a blind spot, but the brain quietly \"fills in\" the picture.",
+     "qs": [
+      {
+       "q": "About how many shades of color can the human eye tell apart?",
+       "a": "About a million",
+       "w": [
+        "About a thousand",
+        "About 100",
+        "About a billion"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What does the brain do with the blind spot?",
+       "a": "Fills in the picture",
+       "w": [
+        "Leaves it black",
+        "Fills it with white",
+        "Nothing, we see it"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 12
+    },
+    {
+     "id": "ears",
+     "e": "👂",
+     "name": "Ears",
+     "fact": "People hear sounds from about 20 to 20,000 hertz. With age the upper limit drops, so teens can hear a high \"beep\" that adults can't.",
+     "qs": [
+      {
+       "q": "What is the range of human hearing?",
+       "a": "20–20,000 Hz",
+       "w": [
+        "2–2,000 Hz",
+        "200–200,000 Hz",
+        "1–100 Hz"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What happens to hearing with age?",
+       "a": "We stop hearing high sounds",
+       "w": [
+        "We start hearing ultrasound",
+        "Nothing changes",
+        "We stop hearing low sounds"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 13
+    },
+    {
+     "id": "nose",
+     "e": "👃",
+     "name": "Nose",
+     "fact": "The nose can tell apart somewhere between 10,000 and a trillion smells, depending on the estimate. Up to 80% of what we call taste is really smell.",
+     "qs": [
+      {
+       "q": "How much of \"taste\" is really smell?",
+       "a": "Up to 80%",
+       "w": [
+        "About 5%",
+        "Exactly half",
+        "About 20%"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why does food taste bland when you have a cold?",
+       "a": "Your sense of smell isn't working",
+       "w": [
+        "Your tongue swells",
+        "Your saliva thickens",
+        "Your teeth get sensitive"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 14
+    },
+    {
+     "id": "tongue",
+     "e": "👅",
+     "name": "Tongue",
+     "fact": "The tongue map with zones for sweet and bitter is a myth: all tastes are sensed all over the tongue. The fifth taste, umami, is the taste of broth and Parmesan cheese.",
+     "qs": [
+      {
+       "q": "Is it true that different tastes live in different zones of the tongue?",
+       "a": "No, it's a myth",
+       "w": [
+        "Yes, sweet is at the tip",
+        "Yes, bitter is on the sides",
+        "Only in children"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the fifth taste called?",
+       "a": "Umami",
+       "w": [
+        "Piquant",
+        "Tart",
+        "Spicy"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 15
+    },
+    {
+     "id": "skin",
+     "e": "✋",
+     "name": "Skin",
+     "fact": "Skin is the largest organ: an adult's weighs 7–9 pounds (3–4 kg). A person sheds about 30,000–40,000 dead skin cells every minute.",
+     "qs": [
+      {
+       "q": "Which organ is the largest?",
+       "a": "The skin",
+       "w": [
+        "The liver",
+        "The brain",
+        "The lungs"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How much does an adult's skin weigh?",
+       "a": "7–9 pounds",
+       "w": [
+        "Less than a pound",
+        "About 2 pounds",
+        "22–26 pounds"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 16
+    },
+    {
+     "id": "fingerprints",
+     "e": "🔍",
+     "name": "Fingerprints",
+     "fact": "Fingerprint patterns form before birth. Identical twins have almost the same DNA, but their fingerprints are still different. Koalas have fingerprints much like ours.",
+     "qs": [
+      {
+       "q": "Do twins have the same fingerprints?",
+       "a": "No, they're different",
+       "w": [
+        "Yes, always",
+        "Yes, if they're identical",
+        "Only on the thumbs"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which animal has fingerprints like a human's?",
+       "a": "The koala",
+       "w": [
+        "The dog",
+        "The cat",
+        "The dolphin"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 17
+    }
+   ]
+  },
+  {
+   "title": "Brain and Nerves",
+   "items": [
+    {
+     "id": "brain",
+     "e": "🧠",
+     "name": "Brain",
+     "fact": "The brain weighs about 3 pounds (1.4 kg), 2% of body weight, but uses about 20% of all the body's energy. The idea that we use only 10% of our brain is a myth.",
+     "qs": [
+      {
+       "q": "How much of the body's energy does the brain use?",
+       "a": "About 20%",
+       "w": [
+        "About 2%",
+        "About 50%",
+        "About 10%"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Do we use only 10% of our brain?",
+       "a": "No, it's a myth",
+       "w": [
+        "Yes",
+        "Only while sleeping",
+        "Only children do"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 18
+    },
+    {
+     "id": "neurons",
+     "e": "⚡",
+     "name": "Neurons",
+     "fact": "The brain has about 86 billion neurons. Signals along the fastest nerves travel at more than 220 mph (100 m/s), faster than a race car.",
+     "qs": [
+      {
+       "q": "How many neurons are in the brain?",
+       "a": "About 86 billion",
+       "w": [
+        "About 86 million",
+        "About 8,000",
+        "A trillion trillion"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How fast does a nerve signal travel?",
+       "a": "More than 220 mph",
+       "w": [
+        "Half an inch per second",
+        "At the speed of sound in air",
+        "At the speed of light"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 19
+    },
+    {
+     "id": "hemispheres",
+     "e": "🌗",
+     "name": "Hemispheres",
+     "fact": "The left half of the brain controls the right side of the body, and the right half controls the left. Dividing people into \"left-brained\" and \"right-brained\" is a myth.",
+     "qs": [
+      {
+       "q": "What does the left half of the brain control?",
+       "a": "The right side of the body",
+       "w": [
+        "The left side",
+        "Only speech",
+        "Only vision"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Is it true that some people are \"right-brained\"?",
+       "a": "No, it's a myth",
+       "w": [
+        "Yes, creative people",
+        "Yes, lefties",
+        "Yes, every other person"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 20
+    },
+    {
+     "id": "sleep",
+     "e": "😴",
+     "name": "Sleep",
+     "fact": "During sleep the brain moves memories from short-term to long-term memory. After a day without sleep, a person thinks about as clearly as after a couple of glasses of wine.",
+     "qs": [
+      {
+       "q": "What does the brain do with memories during sleep?",
+       "a": "Strengthens them",
+       "w": [
+        "Erases everything",
+        "Shuts down",
+        "Grows"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a full day without sleep compared to?",
+       "a": "Being a little drunk",
+       "w": [
+        "Resting",
+        "A workout",
+        "Nothing"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 21
+    },
+    {
+     "id": "memory",
+     "e": "📚",
+     "name": "Forgetting Curve",
+     "fact": "Hermann Ebbinghaus showed that without review we forget more than half of new information within a day. Spaced repetition slows forgetting dramatically.",
+     "qs": [
+      {
+       "q": "Who discovered the forgetting curve?",
+       "a": "Ebbinghaus",
+       "w": [
+        "Freud",
+        "Pavlov",
+        "Jung"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "What fights forgetting best?",
+       "a": "Spaced repetition",
+       "w": [
+        "Cramming all night",
+        "Reading once",
+        "Coffee"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 22
+    },
+    {
+     "id": "reflex",
+     "e": "🔔",
+     "name": "Conditioned Reflex",
+     "fact": "Ivan Pavlov taught dogs to drool at the sound of a bell. In 1904 he became the first Russian Nobel Prize winner, for his work on digestion.",
+     "qs": [
+      {
+       "q": "What made Pavlov's dogs drool?",
+       "a": "The sound of a bell",
+       "w": [
+        "A lamp's light",
+        "The smell of coffee",
+        "The word \"walk\""
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What did Ivan Pavlov win the 1904 Nobel Prize for?",
+       "a": "Research on digestion",
+       "w": [
+        "Discovering blood types",
+        "Inventing the stethoscope",
+        "Discovering penicillin"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 23
+    }
+   ]
+  },
+  {
+   "title": "Food and Metabolism",
+   "items": [
+    {
+     "id": "teeth",
+     "e": "🦷",
+     "name": "Teeth",
+     "fact": "Tooth enamel is the hardest substance in the body, but it doesn't grow back. Sharks replace their teeth all their lives, but people only once.",
+     "qs": [
+      {
+       "q": "What is the hardest substance in the body?",
+       "a": "Tooth enamel",
+       "w": [
+        "The femur",
+        "Fingernail",
+        "Cartilage"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How many times in life are a person's teeth replaced?",
+       "a": "Once",
+       "w": [
+        "Never",
+        "Three times",
+        "Every 10 years"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 24
+    },
+    {
+     "id": "stomach",
+     "e": "🍲",
+     "name": "Stomach",
+     "fact": "Stomach acid is so strong it can dissolve metal, so the stomach lining renews itself every few days. You start to feel full about 20 minutes after eating.",
+     "qs": [
+      {
+       "q": "How long does it take to start feeling full?",
+       "a": "About 20 minutes",
+       "w": [
+        "Right away",
+        "2 hours",
+        "A whole day"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why does the stomach lining renew so often?",
+       "a": "The acid eats it away",
+       "w": [
+        "It's growing",
+        "To see better",
+        "Germs eat it"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 25
+    },
+    {
+     "id": "intestine",
+     "e": "🌀",
+     "name": "Intestines",
+     "fact": "The intestines are about 23 feet (7 m) long. About 40 trillion bacteria live in them, about as many as there are cells in our body.",
+     "qs": [
+      {
+       "q": "How long are the intestines?",
+       "a": "About 23 feet",
+       "w": [
+        "About 2 feet",
+        "About 230 feet",
+        "About 3 feet"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How many bacteria live in the intestines?",
+       "a": "About 40 trillion",
+       "w": [
+        "About 40",
+        "About 4,000",
+        "None"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 26
+    },
+    {
+     "id": "vitamins",
+     "e": "🍊",
+     "name": "Vitamins",
+     "fact": "Scurvy, the sailors' disease, is caused by a lack of vitamin C. The British gave sailors limes, and that's how they got the nickname \"limeys.\"",
+     "qs": [
+      {
+       "q": "A lack of which vitamin causes scurvy?",
+       "a": "Vitamin C",
+       "w": [
+        "Vitamin D",
+        "Vitamin A",
+        "Vitamin B12"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What did the British give sailors against scurvy?",
+       "a": "Limes",
+       "w": [
+        "Rum",
+        "Honey",
+        "Garlic"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 27
+    },
+    {
+     "id": "water",
+     "e": "💧",
+     "name": "Water",
+     "fact": "An adult's body is about 60% water. Losing just 2% of that water already hurts attention and memory.",
+     "qs": [
+      {
+       "q": "How much of the body is water?",
+       "a": "About 60%",
+       "w": [
+        "About 10%",
+        "About 90%",
+        "About 30%"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How much water loss already hurts attention?",
+       "a": "About 2%",
+       "w": [
+        "About 20%",
+        "About 50%",
+        "It doesn't"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 28
+    },
+    {
+     "id": "liver",
+     "e": "🫘",
+     "name": "Liver",
+     "fact": "The liver can grow back even if only a quarter of it is left. It does more than 500 different jobs.",
+     "qs": [
+      {
+       "q": "How much of the liver is enough for it to grow back?",
+       "a": "About a quarter",
+       "w": [
+        "All of it",
+        "Half",
+        "It doesn't grow back"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How many jobs does the liver do?",
+       "a": "More than 500",
+       "w": [
+        "One",
+        "About 10",
+        "Exactly 50"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 29
+    }
+   ]
+  },
+  {
+   "title": "Medicine and Discoveries",
+   "items": [
+    {
+     "id": "penicillin",
+     "e": "🧫",
+     "name": "Penicillin",
+     "fact": "In 1928 Alexander Fleming noticed that mold had killed the bacteria in a forgotten Petri dish. That's how the first antibiotic was discovered.",
+     "qs": [
+      {
+       "q": "How was penicillin discovered?",
+       "a": "Mold in a forgotten dish",
+       "w": [
+        "In an explosion",
+        "In a dream",
+        "On tree bark in a forest"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who discovered penicillin?",
+       "a": "Alexander Fleming",
+       "w": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Edward Jenner"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 30
+    },
+    {
+     "id": "vaccine",
+     "e": "💉",
+     "name": "First Vaccine",
+     "fact": "In 1796 Edward Jenner protected a boy from smallpox using cowpox. That's where the word \"vaccine\" comes from: the Latin word for \"cow.\"",
+     "qs": [
+      {
+       "q": "Where does the word \"vaccine\" come from?",
+       "a": "The Latin word for \"cow\"",
+       "w": [
+        "The word for \"shot\"",
+        "The word for \"protection\"",
+        "A doctor's name"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which disease did the first vaccine protect against?",
+       "a": "Smallpox",
+       "w": [
+        "Flu",
+        "Measles",
+        "Plague"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 31
+    },
+    {
+     "id": "xray",
+     "e": "🩻",
+     "name": "X-rays",
+     "fact": "Wilhelm Röntgen discovered X-rays by accident in 1895. The first X-ray image showed his wife's hand with her wedding ring.",
+     "qs": [
+      {
+       "q": "What was on the first X-ray image?",
+       "a": "His wife's hand with a ring",
+       "w": [
+        "A dog's skull",
+        "The scientist's foot",
+        "A coin"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What did Röntgen call his rays?",
+       "a": "X-rays",
+       "w": [
+        "Röntgen rays",
+        "Alpha rays",
+        "Warm rays"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 32
+    },
+    {
+     "id": "dna",
+     "e": "🧬",
+     "name": "DNA",
+     "fact": "If you stretched out the DNA from all of one person's cells, it would reach to the Sun and back hundreds of times. We share about 98% of our genes with chimpanzees.",
+     "qs": [
+      {
+       "q": "How many genes do humans and chimpanzees share?",
+       "a": "About 98%",
+       "w": [
+        "About 50%",
+        "About 10%",
+        "Exactly 100%"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What shape is a DNA molecule?",
+       "a": "A double helix",
+       "w": [
+        "A square",
+        "A ring",
+        "A star"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 33
+    },
+    {
+     "id": "ether",
+     "e": "😷",
+     "name": "Ether Anesthesia",
+     "fact": "On October 16, 1846, dentist William Morton put a patient to sleep with ether at Massachusetts General Hospital in Boston, and a surgeon removed a tumor without pain. The room is now called the Ether Dome.",
+     "qs": [
+      {
+       "q": "What did William Morton use to put a patient to sleep in 1846?",
+       "a": "Ether",
+       "w": [
+        "Electricity",
+        "Ice",
+        "Sound"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which US city was ether anesthesia first shown in public?",
+       "a": "Boston",
+       "w": [
+        "New York",
+        "Philadelphia",
+        "Chicago"
+       ],
+       "lv": 3,
+       "x": "The operation took place at Massachusetts General Hospital. The surgeon, John Collins Warren, told the audience: \"Gentlemen, this is no humbug.\""
+      }
+     ],
+     "pi": 34
+    },
+    {
+     "id": "stethoscope",
+     "e": "🩺",
+     "name": "Stethoscope",
+     "fact": "The stethoscope was invented by René Laennec in 1816: he felt awkward putting his ear to a woman patient's chest, so he rolled a sheet of paper into a tube.",
+     "qs": [
+      {
+       "q": "What was the first stethoscope made of?",
+       "a": "Rolled-up paper",
+       "w": [
+        "Horn",
+        "Metal",
+        "Glass"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Who invented the stethoscope?",
+       "a": "René Laennec",
+       "w": [
+        "Hippocrates",
+        "Avicenna",
+        "William Morton"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 35
+    }
+   ]
+  },
+  {
+   "title": "Immunity",
+   "items": [
+    {
+     "id": "immunity",
+     "e": "🛡️",
+     "name": "Immune System",
+     "fact": "The immune system protects the body from germs. White blood cells find intruders and destroy them, then \"remember\" them to deal with them faster next time.",
+     "qs": [
+      {
+       "q": "Which blood cells fight germs?",
+       "a": "White blood cells",
+       "w": [
+        "Red blood cells",
+        "Platelets",
+        "Neurons"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why do people usually get chickenpox only once?",
+       "a": "The immune system remembers the virus",
+       "w": [
+        "The virus dies forever",
+        "The skin gets thicker after it",
+        "Everyone is vaccinated at birth"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "What are the proteins the immune system makes against a particular germ called?",
+      "a": "Antibodies",
+      "w": [
+       "Hormones",
+       "Enzymes",
+       "Vitamins"
+      ],
+      "x": "Antibodies are Y-shaped proteins. Each one fits its own germ like a key in a lock and marks it for destruction. A vaccine teaches the body to make antibodies in advance.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "fever",
+     "e": "🌡️",
+     "name": "Body Temperature",
+     "fact": "Normal body temperature is about 98.6 °F (37 °C). When you're sick, the body raises it on purpose: many germs do worse in the heat, and the immune system works faster.",
+     "qs": [
+      {
+       "q": "What body temperature is considered normal for a person?",
+       "a": "About 98.6 °F (37 °C)",
+       "w": [
+        "About 93 °F (34 °C)",
+        "About 101 °F (38.5 °C)",
+        "About 104 °F (40 °C)"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why does the body raise its temperature when you're sick?",
+       "a": "Heat hinders germs and speeds up immunity",
+       "w": [
+        "To fall asleep faster",
+        "It's always the body's mistake",
+        "To lose weight"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "Which part of the brain works as the body's \"thermostat\"?",
+      "a": "The hypothalamus",
+      "w": [
+       "The cerebellum",
+       "The frontal cortex",
+       "The medulla"
+      ],
+      "x": "The hypothalamus checks the blood's temperature and gives orders: shiver to warm up or sweat to cool down. During illness, immune substances turn its setting up.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "antibiotics",
+     "e": "💊",
+     "name": "Antibiotics and Viruses",
+     "fact": "Antibiotics kill bacteria but are useless against viruses. That's why colds and flu aren't treated with antibiotics.",
+     "qs": [
+      {
+       "q": "Do antibiotics help with the flu?",
+       "a": "No: flu is a virus, and antibiotics work on bacteria",
+       "w": [
+        "Yes, always",
+        "Only for children",
+        "Only if you take two pills at once"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which is smaller: a virus or a bacterium?",
+       "a": "A virus",
+       "w": [
+        "A bacterium",
+        "They're the same size",
+        "It depends on the weather"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "Why is it dangerous to stop a course of antibiotics halfway?",
+      "a": "Surviving bacteria can become resistant to the drug",
+      "w": [
+       "The antibiotic will start harming the liver",
+       "The illness will turn into a virus",
+       "Immunity will weaken forever"
+      ],
+      "x": "The toughest bacteria survive a short course and multiply. That's how superbugs appear, which ordinary antibiotics can't stop. The World Health Organization calls this one of the biggest threats to health.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "allergy",
+     "e": "🤧",
+     "name": "Allergies",
+     "fact": "An allergy is a mistake by the immune system: it attacks harmless pollen, pet hair or food as if they were enemies. That's what causes sneezing, itching and a runny nose.",
+     "qs": [
+      {
+       "q": "What is an allergy?",
+       "a": "The immune system attacking something harmless",
+       "w": [
+        "A contagious viral disease",
+        "A lack of vitamins in spring",
+        "Food poisoning"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a seasonal allergy to plant pollen commonly called?",
+       "a": "Hay fever",
+       "w": [
+        "Gastritis",
+        "Strep throat",
+        "Bronchitis"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "Which substance do cells release during an allergy, causing swelling and itching?",
+      "a": "Histamine",
+      "w": [
+       "Adrenaline",
+       "Insulin",
+       "Serotonin"
+      ],
+      "x": "Immune cells called mast cells release histamine. It widens blood vessels and causes swelling, sneezing and itching. That's why many allergy medicines are called antihistamines.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "washvax",
+     "e": "💉",
+     "name": "Washington and Smallpox",
+     "fact": "In 1777, during the Revolutionary War, George Washington ordered that the soldiers of the Continental Army be inoculated against smallpox. It was one of the first mass immunization campaigns in history.",
+     "qs": [
+      {
+       "q": "Which American general ordered his whole army to be inoculated against smallpox in 1777?",
+       "a": "George Washington",
+       "w": [
+        "Ulysses S. Grant",
+        "Andrew Jackson",
+        "Robert E. Lee"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which disease has been completely wiped out by vaccination, according to the WHO?",
+       "a": "Smallpox",
+       "w": [
+        "Measles",
+        "Flu",
+        "Chickenpox"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "In what year did the WHO declare smallpox completely wiped out?",
+      "a": "1980",
+      "w": [
+       "1945",
+       "1961",
+       "2000"
+      ],
+      "lv": 4,
+      "x": "The last natural case of smallpox was in Somalia in 1977. In 1980 the WHO declared smallpox eradicated. It is the only human disease ever completely defeated by vaccination."
+     }
+    },
+    {
+     "id": "handwash",
+     "e": "🧼",
+     "name": "Hand Washing",
+     "fact": "Washing hands with soap is one of the best protections against infection. You should wash your hands for at least 20 seconds, about as long as singing \"Happy Birthday\" twice.",
+     "qs": [
+      {
+       "q": "For how many seconds should you wash your hands with soap?",
+       "a": "At least 20",
+       "w": [
+        "2–3",
+        "5",
+        "120"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How does soap help against many viruses?",
+       "a": "It breaks their fatty outer layer",
+       "w": [
+        "It scares them off with its smell",
+        "It freezes them",
+        "It dyes them"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "Which 19th-century doctor proved that hand washing saved new mothers, but was mocked by his colleagues?",
+      "a": "Ignaz Semmelweis",
+      "w": [
+       "Louis Pasteur",
+       "William Morton",
+       "Robert Koch"
+      ],
+      "x": "In 1847 Semmelweis had doctors at a Vienna hospital wash their hands in chlorine water, and deaths among new mothers fell sharply. His colleagues didn't believe him, and recognition came only after his death.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Growth and Genes",
+   "items": [
+    {
+     "id": "cell",
+     "e": "🔬",
+     "name": "Cells",
+     "fact": "The human body is made of tens of trillions of cells. Every day billions of old cells die and are replaced by new ones.",
+     "qs": [
+      {
+       "q": "What are all living things made of?",
+       "a": "Cells",
+       "w": [
+        "Iron atoms",
+        "Water and air",
+        "Crystals"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "About how many cells are in an adult human body?",
+       "a": "About 30 trillion",
+       "w": [
+        "About a thousand",
+        "About a million",
+        "About a billion"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Which cells in the human body are the biggest?",
+      "a": "Egg cells",
+      "w": [
+       "Brain cells",
+       "Red blood cells",
+       "Skin cells"
+      ],
+      "x": "An egg cell is about 0.1 millimeter across, big enough to see without a microscope. The longest cells, though, are nerve cells: one can stretch from the spine to the toes.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "genes",
+     "e": "🧬",
+     "name": "Genes and Chromosomes",
+     "fact": "Genes are the body's instructions, written in DNA. They're packed into 46 chromosomes: we get half from mom and half from dad.",
+     "qs": [
+      {
+       "q": "How many chromosomes are in an ordinary human cell?",
+       "a": "46",
+       "w": [
+        "23",
+        "48",
+        "64"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Who does a child get genes from?",
+       "a": "Half from mom, half from dad",
+       "w": [
+        "Only from mom",
+        "Only from dad",
+        "Directly from grandparents"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Which chromosomes decide whether a baby is a boy or a girl?",
+      "a": "X and Y",
+      "w": [
+       "A and B",
+       "The first and second",
+       "Alpha and beta"
+      ],
+      "x": "Girls have two X chromosomes, boys have an X and a Y. Mom always passes on an X, and dad passes on an X or a Y, so a baby's sex depends on the father's cell.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "twins",
+     "e": "👯",
+     "name": "Twins",
+     "fact": "Identical twins come from one fertilized cell that split in two. Their genes are almost the same, but their fingerprints are different.",
+     "qs": [
+      {
+       "q": "Do identical twins have the same fingerprints?",
+       "a": "No, they're different",
+       "w": [
+        "Yes, exactly the same",
+        "Only on the thumbs",
+        "They can't be taken"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How do identical twins form?",
+       "a": "One embryo cell splits in two",
+       "w": [
+        "From two different cells",
+        "One twin is born later",
+        "Only in triplets"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "What are twins born joined together called?",
+      "a": "Siamese",
+      "w": [
+       "Thai",
+       "Chinese",
+       "Egyptian"
+      ],
+      "x": "The name comes from the brothers Chang and Eng Bunker, born in Siam (now Thailand) in 1811. They settled in North Carolina, lived 62 years and fathered 21 children.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "growth",
+     "e": "📏",
+     "name": "Height",
+     "fact": "People grow thanks to growth zones at the ends of the bones. By age 20–25 they close, and growth stops. We're taller in the morning than in the evening.",
+     "qs": [
+      {
+       "q": "When is a person taller, in the morning or in the evening?",
+       "a": "In the morning",
+       "w": [
+        "In the evening",
+        "The same",
+        "Shortest at night"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why are we about half an inch (1–2 cm) shorter in the evening?",
+       "a": "The discs in the spine get squeezed during the day",
+       "w": [
+        "Bones dry out in the air",
+        "Muscles get thinner",
+        "Skin on the heels wears off"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Which hormone controls body growth in childhood?",
+      "a": "Growth hormone",
+      "w": [
+       "Insulin",
+       "Adrenaline",
+       "Melatonin"
+      ],
+      "x": "Growth hormone is made by the pituitary gland, mostly at night during deep sleep. That's why people say kids grow in their sleep.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "hair",
+     "e": "💇",
+     "name": "Hair and Nails",
+     "fact": "Hair on your head grows about half an inch (1 cm) a month, and nails about an eighth of an inch (3 mm). Fingernails grow faster than toenails.",
+     "qs": [
+      {
+       "q": "Where do nails grow faster?",
+       "a": "On the hands",
+       "w": [
+        "On the feet",
+        "The same",
+        "On the feet in winter"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "About how much does hair on the head grow in a month?",
+       "a": "About half an inch (1 cm)",
+       "w": [
+        "About 1 mm",
+        "About 2 inches (5 cm)",
+        "About 4 inches (10 cm)"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "What protein are hair and nails made of?",
+      "a": "Keratin",
+      "w": [
+       "Collagen",
+       "Hemoglobin",
+       "Casein"
+      ],
+      "x": "Keratin is a tough protein; horns, hooves, feathers and scales are made of it too. Hair and nails are dead cells, so cutting them doesn't hurt.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lefthand",
+     "e": "✋",
+     "name": "Left-Handers",
+     "fact": "About 10% of people are left-handed. Left-handedness is partly inherited. Lefties used to be forced to switch hands, but that's not done anymore.",
+     "qs": [
+      {
+       "q": "About what share of people are left-handed?",
+       "a": "About 10%",
+       "w": [
+        "About 1%",
+        "About 30%",
+        "About half"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which half of the brain controls the right hand?",
+       "a": "The left",
+       "w": [
+        "The right",
+        "Both equally",
+        "The cerebellum"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Which day is International Left-Handers Day?",
+      "a": "August 13",
+      "w": [
+       "April 1",
+       "February 29",
+       "December 31"
+      ],
+      "x": "International Left-Handers Day has been celebrated on August 13 since 1976. It's a day to talk about scissors, notebooks and tools made for lefties.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Body Oddities",
+   "items": [
+    {
+     "id": "goosebumps",
+     "e": "🥶",
+     "name": "Goosebumps",
+     "fact": "Goosebumps are left over from our furry ancestors. Tiny muscles raise the hairs to make fur fluffier, which kept an animal warm or made it look bigger.",
+     "qs": [
+      {
+       "q": "What causes goosebumps?",
+       "a": "Tiny muscles raise the hairs",
+       "w": [
+        "Nerves running under the skin",
+        "Blood leaving the skin",
+        "Skin shrinking from dryness"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why were goosebumps useful to our furry ancestors?",
+       "a": "Fluffed-up fur kept them warm and made them look bigger",
+       "w": [
+        "They made scratching easier",
+        "They helped them hear danger",
+        "They shook water off their fur"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "What is the scientific name for goosebumps?",
+      "a": "Piloerection",
+      "w": [
+       "Hypothermia",
+       "Tachycardia",
+       "Hyperemia"
+      ],
+      "x": "Pilus is Latin for \"hair.\" Each hair is raised by its own muscle. Goosebumps come from cold, fear and even your favorite music.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hiccup",
+     "e": "😮",
+     "name": "Hiccups",
+     "fact": "A hiccup is a sudden squeeze of the diaphragm, the muscle under the lungs. The vocal cords snap shut right away, making the \"hic\" sound.",
+     "qs": [
+      {
+       "q": "Which muscle tightens when you hiccup?",
+       "a": "The diaphragm",
+       "w": [
+        "The heart",
+        "The tongue",
+        "The stomach muscles"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where does the \"hic\" sound of a hiccup come from?",
+       "a": "The vocal cords snapping shut",
+       "w": [
+        "Air leaving the stomach",
+        "The jaw clicking",
+        "The spine cracking"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "How long did the hiccups of Charles Osborne of Iowa, the Guinness record holder, last?",
+      "a": "68 years",
+      "w": [
+       "3 months",
+       "2 years",
+       "10 years"
+      ],
+      "x": "Charles Osborne started hiccuping in 1922 and stopped only in 1990, a year before he died. By one count he hiccuped about 430 million times, but he lived a normal life.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "yawn",
+     "e": "🥱",
+     "name": "Yawning",
+     "fact": "Yawning is contagious: when we see someone yawn, we yawn too. Scientists think yawning cools the brain.",
+     "qs": [
+      {
+       "q": "Why do we yawn when we see someone else yawn?",
+       "a": "Yawning is contagious, linked to empathy",
+       "w": [
+        "It protects the brain from viruses",
+        "It's just chance",
+        "There's not enough oxygen in the room"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What do scientists think is the main job of a yawn?",
+       "a": "Cooling the brain",
+       "w": [
+        "Feeding the lungs oxygen",
+        "Stretching the ears",
+        "Waking up the stomach"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "Do dogs catch yawns from people?",
+      "a": "Yes, especially from their owners",
+      "w": [
+       "No, only from other dogs",
+       "No, dogs don't yawn",
+       "Only puppies do"
+      ],
+      "x": "Experiments showed that dogs yawn after seeing a person yawn, most often their owner. It's thought to be a sign of their attachment to people.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "sneeze",
+     "e": "🌬️",
+     "name": "Sneezing",
+     "fact": "A sneeze blasts air out at up to about 100 mph (150 km/h), and droplets fly several feet. We almost never sneeze in our sleep.",
+     "qs": [
+      {
+       "q": "Can you sneeze with your eyes open?",
+       "a": "You can, but the eyes almost always close on their own",
+       "w": [
+        "No, your eyes could pop out",
+        "Only while asleep",
+        "Only if you sneeze silently"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why is it almost impossible to sneeze while asleep?",
+       "a": "The nerves needed for sneezing switch off in sleep",
+       "w": [
+        "There's no dust at night",
+        "The nose doesn't breathe in sleep",
+        "We wake up first"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Why do some people sneeze when they step into bright sunlight?",
+      "a": "It's an inherited light sneeze reflex",
+      "w": [
+       "An allergy to ultraviolet",
+       "The sun dries the nose",
+       "It's how the body warms up"
+      ],
+      "x": "About one in four or five people has the light sneeze reflex. The signal from bright light in the optic nerve spills over into a nearby nerve that triggers sneezing. The reflex is inherited.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "appendix",
+     "e": "🧩",
+     "name": "Appendix",
+     "fact": "The appendix is a small pouch off the intestine. It used to be considered useless, but now we know it stores good bacteria for the gut.",
+     "qs": [
+      {
+       "q": "What good is the appendix now thought to do?",
+       "a": "It stores good bacteria for the gut",
+       "w": [
+        "It digests tough plant food",
+        "It makes red blood cells",
+        "It stores fat for hungry times"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is inflammation of the appendix called?",
+       "a": "Appendicitis",
+       "w": [
+        "Gastritis",
+        "Colitis",
+        "Bronchitis"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "On which side of the belly is the appendix in most people?",
+      "a": "Lower right",
+      "w": [
+       "Lower left",
+       "Upper middle",
+       "Upper left"
+      ],
+      "x": "The appendix branches off the large intestine in the lower right part of the belly. That's why appendicitis pain often moves there.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "blush",
+     "e": "😊",
+     "name": "Blushing",
+     "fact": "When we blush from embarrassment, adrenaline widens the blood vessels in the face. Scientists think it's a signal to others: \"I feel awkward.\"",
+     "qs": [
+      {
+       "q": "Why does your face turn red when you're embarrassed?",
+       "a": "Blood vessels in the face widen and fill with blood",
+       "w": [
+        "Your skin heats up from your thoughts",
+        "Your face breaks out in a rash",
+        "Your face muscles tense up"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which stress hormone makes us blush?",
+       "a": "Adrenaline",
+       "w": [
+        "Insulin",
+        "Melatonin",
+        "Growth hormone"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Which scientist called blushing \"the most peculiar and the most human of all expressions\"?",
+      "a": "Charles Darwin",
+      "w": [
+       "Sigmund Freud",
+       "Ivan Pavlov",
+       "Aristotle"
+      ],
+      "x": "Darwin devoted a whole chapter to blushing in his 1872 book The Expression of the Emotions in Man and Animals. He noticed that people of every nation blush, even those blind from birth.",
+      "lv": 4
+     }
+    }
+   ]
+  }
+ ]
+}
