@@ -277,7 +277,7 @@ derivative work: ArthurFerna (talk), CC BY-SA 4.0
 - 123 myth:cuelebre: Cuelebre.jpg, Amasuela - Luis Lafuente Agudín, CC BY 4.0
 - 124 myth:eldorado: Muisca raft Legend of El Dorado Offerings of gold.jpg, Andrew Bertram, CC BY-SA 1.0
 - 125 newyear:reyes: Cabalgata de Reyes Magos 2022-JErez-P1600197.jpg, El Pantera, CC BY-SA 4.0
-- 126 newyear:roscon: Galette Frangipane 2021.jpg, Benh LIEU SONG (Flickr), CC BY-SA 4.0
+- 126 newyear:roscon: Típico Roscón de Reyes (Castellón, España).jpg, Juan Emilio Prades Bel, CC BY-SA 4.0
 - 127 newyear:belen: Belén navideño, tradiciones cristianas (Tivissa).jpg, Juan Emilio Prades Bel, CC BY-SA 4.0
 - 128 newyear:loteria: Lotería de Navidad, de Franzen.jpg, Christian Franzen, Public domain
 - 129 newyear:posadas: Piñata Artesanal Navideña, Acolman.jpg, Subsecretaría de Turismo. Estado de México, CC BY-SA 4.0
@@ -295,6 +295,7 @@ derivative work: ArthurFerna (talk), CC BY-SA 4.0
 # Real pictures of local cards (set pt), sheet img/cards_pt.webp, Wikimedia Commons
 
 - 0 art:independencia: Pedro Américo - Independência ou Morte - Google Art Project.jpg, Pedro Américo, Public domain
+- 1 art:missa: Meirelles-primeiramissa2.jpg, Victor Meirelles, Public domain
 - 2 art:caipira: Almeida Júnior - Caipira Picando Fumo (Estudo, 1893).jpg, José Ferraz de Almeida Júnior, Public domain
 - 3 art:carlosgomes: Carlos Gomes portrait.tif, Unknown authorUnknown author, Public domain
 - 4 art:cavaquinho: Cavaquinho close up.jpg, The original uploader was GuusPr at Dutch Wikipedia.
@@ -317,6 +318,7 @@ derivative work: ArthurFerna (talk), CC BY-SA 4.0
 - 23 cinema:mazzaropi: Mazzaropi-Amácio.jpg, LuisK79, CC BY-SA 4.0
 - 24 cinema:glauber: Glauber Rocha, sem data.tif, UnknownUnknown, Public domain
 - 25 cinema:cidadedeus: Cidade de Deus.JPG, Junius, Public domain
+- 26 cinema:rio: Spix's Macaw (Cyanopsitta spixii) at Jurong Bird Park in Singapore.jpg, Evan Centanni, CC BY-SA 4.0
 - 27 cinema:aindaestou: Fernanda Torres-68482.jpg, Harald Krichel, CC BY-SA 4.0
 - 28 cinema:coco: Día de Muertos marigolds in the lobby, Conjunto Aristos, October 2026.jpg, Keizers, CC BY-SA 4.0
 - 29 cinema:steamboat: Earlypete.jpg, Walt Disney / Ub Iwerks, Public domain
@@ -345,6 +347,7 @@ derivative work: ArthurFerna (talk), CC BY-SA 4.0
 - 56 hist:aurea: Lei Áurea arquivo nacional.jpg, Arquivo Nacional do Brasil, CC0
 - 57 hist:republica: Proclamação da República by Benedito Calixto 1893.jpg, Benedito Calixto, Public domain
 - 58 hist:cleopatra: Bust of Cleopatra VII - Altes Museum - Berlin - Germany 2017.jpg, José Luiz, Public domain
+- 59 hist:vargas: Getulio Vargas (1930).jpg, Governo do Brasil, Public domain
 - 60 hist:dday: Into the Jaws of Death 23-0455M edit.jpg, Chief Photographer's Mate (CPHoM) Robert F. Sargent, Public domain
 - 61 hist:pracinhas: Força Expedicionária Brasileira - Força Expedicionária Brasileira na Itália. (27).jpg, UnknownUnknown, Public domain
 - 62 hist:brasilia: Brazilian National Congress.jpg, Eurico Zimbres, CC BY-SA 2.5
@@ -435,6 +438,7 @@ derivative work: MachoCarioca, CC BY-SA 3.0
 - 6 art:brandenburg: Brandenburger Tor nachts.jpg, Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0
 - 7 art:museumsinsel: Berlin Museumsinsel Fernsehturm.jpg, Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0
 - 8 art:semperoper: Semperoper at night.jpg, Sebastian Terfloth User:Sese_Ingolstadt, CC BY-SA 3.0
+- 9 art:duerer: Dürer Alte Pinakothek.jpg, Albrecht Dürer, Public domain
 - 11 art:modersohn: Paula Modersohn-Becker - Self-portrait with hat and veil - Google Art Project.jpg, Paula Modersohn-Becker, Public domain
 - 12 art:riemenschneider: Tilmann Riemenschneider der Heilig-Blut-Altar in Rothenburg ob der Tauber 01.jpg, Holger Uwe Schmitt, CC BY-SA 4.0
 - 13 art:sanssouci: 20220810 Schloss Sanssouci 10.jpg, Flocci Nivis, CC BY 4.0
@@ -452,6 +456,7 @@ derivative work: MachoCarioca, CC BY-SA 3.0
 - 38 cook:schnitzel: Wiener-Schnitzel02.jpg, Kobako, CC BY-SA 2.5
 - 39 cook:sauerkraut: 02021 0635 (2) Sauerkraut with salmon.jpg, Silar, CC BY-SA 4.0
 - 40 dino:naturkunde: Museum für Naturkunde (36556352434).jpg, Shadowgate from Novara, ITALY, CC BY 2.0
+- 41 hist:karl: Albrecht Dürer - Emperor Charlemagne.jpg, Albrecht Dürer, Public domain
 - 42 hist:canossa: Schwoiser Heinrich vor Canossa.jpg, Eduard Schwoiser (1826 — 1902), Public domain
 - 43 hist:peste: The Triumph of Death by Pieter Bruegel the Elder.jpg, Pieter Bruegel the Elder, Public domain
 - 44 hist:marcopolo: Frontispice édition de Nuremberg 1477 (cropped).png, Unknown authorUnknown author, Public domain
@@ -470,6 +475,7 @@ derivative work: MachoCarioca, CC BY-SA 3.0
 - 57 hist:weimar: Weimar Theater.jpg, Andreas Trepte, CC BY-SA 2.5
 - 58 hist:cleopatra: Bust of Cleopatra VII - Altes Museum - Berlin - Germany 2017.jpg, José Luiz, Public domain
 - 60 hist:dday: Into the Jaws of Death 23-0455M edit.jpg, Chief Photographer's Mate (CPHoM) Robert F. Sargent, Public domain
+- 62 hist:luftbruecke: C-47s at Tempelhof Airport Berlin 1948.jpg, U.S. Air Force, Public domain
 - 63 hist:einheit: Juggling on the Berlin Wall 1a.jpg, Juggling_on_the_Berlin_Wall_1.jpg: Yann Forget
 derivative work: Durova (talk), CC BY-SA 3.0
 - 64 inv:lilienthal: Alex Krajewsky Otto Lilienthal Gleitflug 1893.jpg, Alex Krajewski, Public domain
@@ -509,6 +515,7 @@ derivative work: Georgfotoart, CC BY-SA 3.0
 - 105 lit:mobydick: Moby-Dick FE title page.jpg, The original uploader was Chick Bowen at English Wikipedia., Public domain
 - 106 lit:littleprince: Escatalens - Ecole Publique 'Antoine de Saint-Exupéry'.jpg, Didier Descouens, CC BY-SA 4.0
 - 107 lit:fahrenheit: Ray Bradbury (1975).jpg, Alan Light, CC BY 2.0
+- 108 lit:oldman: Ernest Hemingway 1950.jpg, Not specified, owned by John F. Kennedy library, Public domain
 - 111 lit:miserables: Cosette-sweeping-les-miserables-emile-bayard-1862.jpg, Émile Bayard, Public domain
 - 112 lit:warpeace: L.N.Tolstoy Prokudin-Gorsky.jpg, Sergei Prokudin-Gorskii, Public domain
 - 113 lit:crime: Dostoevsky 1879.jpg, Constantin Shapiro, Public domain
@@ -530,4 +537,7 @@ derivative work: Georgfotoart, CC BY-SA 3.0
 - 132 newyear:noitefeliz: Franz Xaver Gruber (1787-1863).jpg, Sebastian Stief, Public domain
 - 135 newyear:polarexpress: Hermannstadt (Sibiu)-Steam locomotive museum-snow blower(Schneeschleuder)-03ASD.jpg, Asurnipal, CC BY-SA 4.0
 - 137 science:koch: Robert Koch.jpg, Wilhelm Fechner, Public domain
+- 138 science:gauss: Carl Friedrich Gauss 1840 by Jensen.jpg, Christian Albrecht Jensen, Public domain
 - 139 space:kourou: Ariane 5ECA on its launch platform on its way to lauch pad ELA-3.jpg, elisabetta_monaco from Munich, Germany, CC BY 2.0
+- 142 sport:turnen: Friedrich Ludwig Jahn Monument.jpg, German American Historian, CC BY-SA 4.0
+
