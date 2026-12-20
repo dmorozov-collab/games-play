@@ -913,9 +913,10 @@
       ['bet', '🎲', _t('Ставка уверенности'), _t('рекорд ') + (S().betBest || 0)],
       ['board', '🧩', _t('Табло тем'), _t('рекорд ') + (S().boardBest || 0)],
       ['race', '👻', _t('Гонка с призраком'), _t('рекорд ') + (S().ghost ? S().ghost.score : 0)],
+      ...(window.Conquest ? [window.Conquest.row()] : []),
     ];
     const scr = sky($(_t('<div class="screen with-nav"><div class="title">Соревнования</div><div class="lessons cmp-hub">') + I.leagueMini() + rows.map(([k, e, t, s, dot]) => '<button class="lesson-row" data-m="' + k + '"><span class="num">' + e + '</span><span class="flags"><span class="ltitle">' + esc(t) + (dot ? ' <i class="cmp-dot"></i>' : '') + '</span><small>' + esc(s) + '</small></span></button>').join('') + '</div></div>'));
-    const go = { week: () => I.renderTourn(), qotd: renderQotdIntro, link: renderLinkIntro, nearby: renderNearbyIntro, party: renderPartySetup, cup: renderCupIntro, boss: renderBossIntro, bet: renderBetIntro, board: renderBoardIntro, race: renderRaceIntro };
+    const go = { week: () => I.renderTourn(), qotd: renderQotdIntro, link: renderLinkIntro, nearby: renderNearbyIntro, party: renderPartySetup, cup: renderCupIntro, boss: renderBossIntro, bet: renderBetIntro, board: renderBoardIntro, race: renderRaceIntro, conq: () => window.Conquest.intro() };
     scr.querySelectorAll('[data-m]').forEach((b) => (b.onclick = () => go[b.dataset.m]()));
     const lm = scr.querySelector('.league-mini'); if (lm) lm.onclick = I.renderLeague;
     show(scr);
@@ -952,5 +953,5 @@
       if (!ok) toast(_t('Ссылка на вызов повреждена'));
     }
   }
-  window.Compete = { hub, boot, openLink, _test: { pickKeys, taskFor, withSeed, b64e, b64d, parseLink, qotdSet, rScore, QOTD_DIFFS, DUEL_DIFFS, BET_DIFFS } };
+  window.Compete = { hub, boot, openLink, kit: { ask, pickKeys, taskFor, feedback, topbar, titleBar, reward, stopAll, later, confirmQuit, modal }, _test: { pickKeys, taskFor, withSeed, b64e, b64d, parseLink, qotdSet, rScore, QOTD_DIFFS, DUEL_DIFFS, BET_DIFFS } };
 })();
