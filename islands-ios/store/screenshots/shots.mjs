@@ -10,7 +10,7 @@ import fs from 'fs';
 
 const BASE = process.env.BASE || 'http://localhost:8765/islands/index.html';
 const CHROME = process.env.CHROME || undefined;
-const SIZES = { '6.9': { w: 440, h: 956 }, '6.5': { w: 428, h: 926 } }; // CSS px at @3x
+const SIZES = process.env.SIZES ? JSON.parse(process.env.SIZES) : { '6.9': { w: 440, h: 956 }, '6.5': { w: 428, h: 926 } }; // CSS px at @3x; Android stores: SIZES='{"android":{"w":360,"h":640}}' -> 1080x1920
 const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null;
 
 const CAP = {
@@ -102,6 +102,7 @@ for (const lang of ['ru', 'en']) {
       // fresh context per screen: the game is driven from the map each time
       const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true, locale: lang === 'en' ? 'en-US' : 'ru-RU' });
       const p = await ctx.newPage();
+      if (process.env.PLATFORM) await p.addInitScript((pl) => { window.ISLANDS_PLATFORM = pl; }, process.env.PLATFORM);
       p.on('pageerror', (e) => console.log(lang, name, 'ERR', e.message));
       await p.goto(BASE + '#test' + (lang === 'en' ? '&lang=en' : '') + '&lvl24'); await sleep(2000);
       await seed(p);
@@ -110,7 +111,7 @@ for (const lang of ['ru', 'en']) {
       await p.evaluate(() => document.querySelectorAll('.toast,.tip').forEach((e) => e.remove()));
       const raw = await p.screenshot();
       await ctx.close();
-      const fctx = await b.newContext({ viewport: { width: s.w, height: s.h }, deviceScaleFactor: 3 });
+      const fctx = await b.newContext({ viewport: { width: s.w, height: s.h }, deviceScaleFactor: s.dsf || 3 });
       const fp = await fctx.newPage();
       await fp.setContent(frame(raw, ...CAP[lang][name], s)); await sleep(400);
       const out = `${dir}/${String(n).padStart(2, '0')}-${name}.png`;

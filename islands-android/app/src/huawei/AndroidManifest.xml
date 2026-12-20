@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Transparent helper: starts HMS resolutions (payment screen, HUAWEI ID sign-in) and receives onActivityResult. -->
+        <activity
+            android:name="com.gamelib.huaweiiap.HuaweiIapResolutionActivity"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale|layoutDirection|density" />
+        <meta-data android:name="com.huawei.hms.client.appid" android:value="appid=${huaweiAppId}" />
+    </application>
+</manifest>

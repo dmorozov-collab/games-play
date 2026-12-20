@@ -906,7 +906,8 @@
       ['qotd', '🌍', _t('Вопросы дня для всех'), q ? _t('сегодня ') + q.score + _t(' очков · поделись результатом') : _t('одинаковые 10 вопросов у всех игроков'), !q],
       ...(I.tournRow ? [((t) => ['week', '🏟️', t.name, t.sub, t.dot])(I.tournRow())] : []),
       ['link', '🔗', _t('Дуэль с другом по ссылке'), _t('QR-код или ссылка, каждый на своём телефоне')],
-      ['nearby', '📡', _t('Игра рядом'), nbBridge() ? _t('до 6 телефонов по Wi‑Fi и Bluetooth') : _t('в приложении на iPhone, без интернета')],
+      // Android shell has no nearby transport yet: hide the row there instead of pointing to the iPhone app
+      ...(window.ISLANDS_PLATFORM === 'android' && !nbBridge() ? [] : [['nearby', '📡', _t('Игра рядом'), nbBridge() ? _t('до 6 телефонов по Wi‑Fi и Bluetooth') : _t('в приложении на iPhone, без интернета')]]),
       ['party', '👨‍👩‍👧', _t('Игра компанией'), _t('2–6 игроков на одном телефоне')],
       ['cup', '🏆', _t('Турнир на выбывание'), _t('сетка из 8 · кубков: ') + (S().cups || 0)],
       ['boss', BOSSES[B.deck][0], _t('Босс недели: ') + BOSSES[B.deck][1], B.won ? _t('побеждён ✓') : _t('здоровье ') + bh + _t(' из ') + BOSS_HP, !B.won && B.tries === 0],

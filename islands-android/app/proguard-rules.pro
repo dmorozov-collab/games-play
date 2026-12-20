@@ -1,0 +1,12 @@
+-keepclassmembers class com.myriddle.knowledgeislands.Bridge { @android.webkit.JavascriptInterface <methods>; }
+-keepattributes JavascriptInterface
+-keep class com.unity3d.player.UnityPlayer { *; }
+-keep class com.gamelib.** { *; }
+-keep class ru.rustore.** { *; }
+-keep class com.xiaomi.billingclient.** { *; }
+-keep class com.huawei.** { *; }
+-dontwarn com.huawei.**
+-dontwarn com.xiaomi.**
+-dontwarn ru.rustore.**
+-dontwarn com.yandex.**
+-dontwarn com.applovin.**
