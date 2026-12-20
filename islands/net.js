@@ -10,7 +10,7 @@
 (function () {
   'use strict';
   // URL веб-приложения Apps Script (…/exec). Пусто — всё копится и уйдёт, когда URL появится.
-  const ENDPOINT = '';
+  const ENDPOINT = 'https://script.google.com/macros/s/AKfycby9p31gvhG1IvpudU1khDcmTlZzDIlPscI5kA_hmEBFIfmHX60V12Wr0h9qDa9VDbM2hA/exec';
   const KEY = 'islands.net';
   const MAX_REPORTS = 200, MAX_STAT_KEYS = 3000;
 
