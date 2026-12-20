@@ -38,6 +38,8 @@ targets:
       path: Sources/Info.plist
       properties:
         CFBundleDisplayName: "Острова знаний"
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [ru, en]
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         UILaunchScreen:

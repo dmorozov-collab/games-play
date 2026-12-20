@@ -7,10 +7,10 @@
   'use strict';
   const DAY_LIMIT = 30; // не больше жалоб в день с устройства
   const REASONS = [
-    ['answer', 'Ошибка в ответе'],
-    ['wording', 'Неточная формулировка'],
-    ['offensive', 'Обидное или некорректное содержание'],
-    ['other', 'Другое'],
+    ['answer', _t('Ошибка в ответе')],
+    ['wording', _t('Неточная формулировка')],
+    ['offensive', _t('Обидное или некорректное содержание')],
+    ['other', _t('Другое')],
   ];
   const app = document.getElementById('app');
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -51,7 +51,7 @@
     const d = String(item || '').split(':')[0];
     const isl = I && I.ISL && I.ISL[d];
     if (isl) return isl.name;
-    const names = { riddle: 'Загадки Фили', truth: 'Правда или выдумка', quotes: 'Кто сказал?', gallery: 'Галерея', timeline: 'Угадай год', chrono: 'Машина времени', newyear: 'Новогодний остров' };
+    const names = { riddle: _t('Загадки Фили'), truth: _t('Правда или выдумка'), quotes: _t('Кто сказал?'), gallery: _t('Галерея'), timeline: _t('Угадай год'), chrono: _t('Машина времени'), newyear: _t('Новогодний остров') };
     return names[d] || d;
   }
   function enqueue(r) {
@@ -78,12 +78,12 @@
     const text = cardText(card);
     const m = document.createElement('div');
     m.className = 'modal-bg';
-    m.innerHTML = '<div class="modal rep-modal"><div class="title" style="margin:0;font-size:20px">Сообщить об ошибке</div>' +
+    m.innerHTML = _t('<div class="modal rep-modal"><div class="title" style="margin:0;font-size:20px">Сообщить об ошибке</div>') +
       '<p class="rep-q">' + esc(text) + '</p>' +
       '<div class="rep-reasons">' + REASONS.map(([k, t]) => '<label><input type="radio" name="rep" value="' + k + '">' + esc(t) + '</label>').join('') + '</div>' +
-      '<textarea maxlength="500" placeholder="Комментарий (необязательно). Например, какой ответ верный"></textarea>' +
-      '<p class="rep-note">Отправим только этот вопрос и ваш комментарий, без личных данных.</p>' +
-      '<div class="rep-row"><button class="btn c3 rep-cancel">Отмена</button><button class="btn primary rep-send" disabled>Отправить</button></div></div>';
+      _t('<textarea maxlength="500" placeholder="Комментарий (необязательно). Например, какой ответ верный"></textarea>') +
+      _t('<p class="rep-note">Отправим только этот вопрос и ваш комментарий, без личных данных.</p>') +
+      _t('<div class="rep-row"><button class="btn c3 rep-cancel">Отмена</button><button class="btn primary rep-send" disabled>Отправить</button></div></div>');
     const send = m.querySelector('.rep-send');
     m.querySelectorAll('.rep-reasons input').forEach((inp) => inp.addEventListener('change', () => {
       m.querySelectorAll('.rep-reasons label').forEach((l) => l.classList.toggle('on', l.contains(inp) && inp.checked));
@@ -98,7 +98,7 @@
       const r = {
         rid: Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
         ts: new Date().toISOString(),
-        qid: cut(ctx.item || '', 120),
+        qid: cut((window.EN ? 'en/' : '') + (ctx.item || ''), 120), // английский набор: en/deck:id
         island: cut(islandName(ctx.item), 60),
         kind: cut(ctx.kind || '', 20),
         q: text,
@@ -112,7 +112,7 @@
       };
       close();
       const ok = enqueue(r);
-      toast(ok ? (navigator.onLine === false || !(window.IslandsNet && window.IslandsNet.configured) ? 'Спасибо! Отправим, когда появится сеть' : 'Спасибо! Мы проверим этот вопрос') : 'Сегодня уже много жалоб. Попробуйте завтра');
+      toast(ok ? (navigator.onLine === false || !(window.IslandsNet && window.IslandsNet.configured) ? _t('Спасибо! Отправим, когда появится сеть') : _t('Спасибо! Мы проверим этот вопрос')) : _t('Сегодня уже много жалоб. Попробуйте завтра'));
     });
     app.appendChild(m);
   }
@@ -123,7 +123,7 @@
     card.classList.add('rep-host');
     const b = document.createElement('button');
     b.className = 'rep-i';
-    b.setAttribute('aria-label', 'Сообщить об ошибке');
+    b.setAttribute('aria-label', _t('Сообщить об ошибке'));
     b.textContent = 'i';
     b.addEventListener('click', (e) => { e.stopPropagation(); open(card, ctx); });
     card.appendChild(b);

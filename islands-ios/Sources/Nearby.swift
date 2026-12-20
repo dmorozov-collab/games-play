@@ -177,11 +177,11 @@ final class QRScanner: UIViewController, AVCaptureMetadataOutputObjectsDelegate 
             view.layer.addSublayer(layer)
         }
         let label = UILabel()
-        label.text = "Наведи камеру на QR-код игры"
+        label.text = Bundle.main.preferredLocalizations.first == "en" ? "Point the camera at the game QR code" : "Наведи камеру на QR-код игры"
         label.textColor = .white; label.font = .boldSystemFont(ofSize: 18); label.textAlignment = .center
         label.translatesAutoresizingMaskIntoConstraints = false
         let close = UIButton(type: .system)
-        close.setTitle("Отмена", for: .normal); close.titleLabel?.font = .boldSystemFont(ofSize: 18); close.tintColor = .white
+        close.setTitle(Bundle.main.preferredLocalizations.first == "en" ? "Cancel" : "Отмена", for: .normal); close.titleLabel?.font = .boldSystemFont(ofSize: 18); close.tintColor = .white
         close.addTarget(self, action: #selector(cancel), for: .touchUpInside)
         close.translatesAutoresizingMaskIntoConstraints = false
         view.addSubview(label); view.addSubview(close)

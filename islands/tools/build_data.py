@@ -156,6 +156,9 @@ except Exception:
 for x in items:
     for k in ('lv', 'clv'):
         if k in old.get(x['id'], {}): x[k] = old[x['id']][k]
+    # English currency names (the English set, data/en) are kept the same way
+    oc = (old.get(x['id']) or {}).get('currency') or {}
+    if x.get('currency') and oc.get('en') and oc.get('code') == x['currency']['code']: x['currency']['en'] = oc['en']
 json.dump({'countries': items}, open(os.path.join(out, 'data', 'countries.json'), 'w'), ensure_ascii=False, indent=0)
 # Geography island: continent, neighbours, access to the sea. Same order as flags.
 import random

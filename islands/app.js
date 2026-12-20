@@ -51,37 +51,37 @@
   // ---------- islands ----------
   // page 1 = lower map art, page 2 = upper map art. x/y in percent of the 9:16 page.
   const ISLANDS = [
-    { id: 'cinema',   name: 'Кино',       page: 8, x: 33, y: 29, unlock: 3, kind: 'facts' },
-    { id: 'music',    name: 'Музыка',     page: 8, x: 67, y: 48, unlock: 3, kind: 'facts' },
-    { id: 'cook',     name: 'Кухня мира', page: 8, x: 30, y: 68, unlock: 4, kind: 'facts' },
-    { id: 'myth',     name: 'Мифология',  page: 8, x: 66, y: 86, unlock: 5, kind: 'facts' },
-    { id: 'gallery',  name: 'Галерея',    page: 7, x: 27, y: 22, unlock: 4, mode: 'gallery' },
-    { id: 'ocean',    name: 'Океан',      page: 7, x: 70, y: 40, unlock: 3, kind: 'facts' },
-    { id: 'body',     name: 'Тело человека', page: 7, x: 33, y: 54, unlock: 5, kind: 'facts' },
-    { id: 'truth',    name: 'Правда или выдумка', page: 7, x: 68, y: 64, unlock: 3, mode: 'truth' },
-    { id: 'inv',      name: 'Изобретения', page: 7, x: 60, y: 84, old: [7, 40, 84], unlock: 6, kind: 'facts' },
-    { id: 'dino',     name: 'Динозавры',  page: 6, x: 32, y: 24, old: [6, 32, 24], unlock: 3, kind: 'facts' },
-    { id: 'sport',    name: 'Спорт',      page: 6, x: 68, y: 52, old: [6, 69, 40], unlock: 4, kind: 'facts' },
-    { id: 'quote',    name: 'Кто сказал?', page: 5, x: 28, y: 76, unlock: 2, mode: 'quote' },
-    { id: 'riddle',   name: 'Загадки Фили', page: 5, x: 68, y: 76, unlock: 2, mode: 'riddle', old: [6, 30, 57] },
-    { id: 'chrono',   name: 'Машина времени', page: 6, x: 32, y: 80, old: [6, 70, 75], unlock: 5, mode: 'chrono' },
-    { id: 'art',      name: 'Искусство',  page: 5, x: 69, y: 22, old: [5, 35, 28], unlock: 5, kind: 'facts' },
-    { id: 'science',  name: 'Человек и наука', page: 5, x: 32, y: 50, old: [5, 66, 63], unlock: 6, kind: 'facts' },
-    { id: 'duel',     name: 'Дуэль',      page: 4, x: 37, y: 26, old: [4, 63, 26], unlock: 3, mode: 'duel' },
-    { id: 'blitz',    name: 'Блиц',       page: 4, x: 74, y: 45, old: [4, 26, 45], unlock: 2, mode: 'blitz' },
-    { id: 'surv',     name: 'Выживание',  page: 4, x: 36, y: 74, old: [4, 64, 74], unlock: 4, mode: 'surv' },
-    { id: 'hist',     name: 'История',    page: 3, x: 67, y: 22, old: [3, 33, 22], unlock: 6, kind: 'facts' },
-    { id: 'lit',      name: 'Литература', page: 3, x: 30, y: 40, old: [3, 70, 40], unlock: 5, kind: 'facts' },
-    { id: 'math',     name: 'Математика', page: 3, x: 68, y: 66, old: [3, 32, 66], unlock: 4, kind: 'math' },
-    { id: 'ladder',   name: 'Лестница',   page: 2, x: 35, y: 33, unlock: 3, mode: 'ladder' },
-    { id: 'bigger',   name: 'Что больше?', page: 2, x: 68, y: 50, unlock: 4, kind: 'country' },
-    { id: 'money',    name: 'Валюты',     page: 2, x: 31, y: 66, unlock: 5, kind: 'country' },
-    { id: 'geo',      name: 'География',  page: 2, x: 66, y: 84, unlock: 3, kind: 'country' },
-    { id: 'space',    name: 'Космос',     page: 1, x: 33, y: 18, unlock: 4, kind: 'facts' },
-    { id: 'capitals', name: 'Столицы',    page: 1, x: 68, y: 34, unlock: 2, kind: 'country' },
-    { id: 'flags',    name: 'Флаги',      page: 1, x: 34, y: 50, unlock: 1, kind: 'country' },
-    { id: 'animals',  name: 'Животные',   page: 1, x: 68, y: 67, unlock: 2, kind: 'facts' },
-    { id: 'review',   name: 'Повторение', page: 1, x: 42, y: 80, unlock: 1, mode: 'review' },
+    { id: 'cinema',   name: _t('Кино'),       page: 8, x: 33, y: 29, unlock: 3, kind: 'facts' },
+    { id: 'music',    name: _t('Музыка'),     page: 8, x: 67, y: 48, unlock: 3, kind: 'facts' },
+    { id: 'cook',     name: _t('Кухня мира'), page: 8, x: 30, y: 68, unlock: 4, kind: 'facts' },
+    { id: 'myth',     name: _t('Мифология'),  page: 8, x: 66, y: 86, unlock: 5, kind: 'facts' },
+    { id: 'gallery',  name: _t('Галерея'),    page: 7, x: 27, y: 22, unlock: 4, mode: 'gallery' },
+    { id: 'ocean',    name: _t('Океан'),      page: 7, x: 70, y: 40, unlock: 3, kind: 'facts' },
+    { id: 'body',     name: _t('Тело человека'), page: 7, x: 33, y: 54, unlock: 5, kind: 'facts' },
+    { id: 'truth',    name: _t('Правда или выдумка'), page: 7, x: 68, y: 64, unlock: 3, mode: 'truth' },
+    { id: 'inv',      name: _t('Изобретения'), page: 7, x: 60, y: 84, old: [7, 40, 84], unlock: 6, kind: 'facts' },
+    { id: 'dino',     name: _t('Динозавры'),  page: 6, x: 32, y: 24, old: [6, 32, 24], unlock: 3, kind: 'facts' },
+    { id: 'sport',    name: _t('Спорт'),      page: 6, x: 68, y: 52, old: [6, 69, 40], unlock: 4, kind: 'facts' },
+    { id: 'quote',    name: _t('Кто сказал?'), page: 5, x: 28, y: 76, unlock: 2, mode: 'quote' },
+    { id: 'riddle',   name: _t('Загадки Фили'), page: 5, x: 68, y: 76, unlock: 2, mode: 'riddle', old: [6, 30, 57] },
+    { id: 'chrono',   name: _t('Машина времени'), page: 6, x: 32, y: 80, old: [6, 70, 75], unlock: 5, mode: 'chrono' },
+    { id: 'art',      name: _t('Искусство'),  page: 5, x: 69, y: 22, old: [5, 35, 28], unlock: 5, kind: 'facts' },
+    { id: 'science',  name: _t('Человек и наука'), page: 5, x: 32, y: 50, old: [5, 66, 63], unlock: 6, kind: 'facts' },
+    { id: 'duel',     name: _t('Дуэль'),      page: 4, x: 37, y: 26, old: [4, 63, 26], unlock: 3, mode: 'duel' },
+    { id: 'blitz',    name: _t('Блиц'),       page: 4, x: 74, y: 45, old: [4, 26, 45], unlock: 2, mode: 'blitz' },
+    { id: 'surv',     name: _t('Выживание'),  page: 4, x: 36, y: 74, old: [4, 64, 74], unlock: 4, mode: 'surv' },
+    { id: 'hist',     name: _t('История'),    page: 3, x: 67, y: 22, old: [3, 33, 22], unlock: 6, kind: 'facts' },
+    { id: 'lit',      name: _t('Литература'), page: 3, x: 30, y: 40, old: [3, 70, 40], unlock: 5, kind: 'facts' },
+    { id: 'math',     name: _t('Математика'), page: 3, x: 68, y: 66, old: [3, 32, 66], unlock: 4, kind: 'math' },
+    { id: 'ladder',   name: _t('Лестница'),   page: 2, x: 35, y: 33, unlock: 3, mode: 'ladder' },
+    { id: 'bigger',   name: _t('Что больше?'), page: 2, x: 68, y: 50, unlock: 4, kind: 'country' },
+    { id: 'money',    name: _t('Валюты'),     page: 2, x: 31, y: 66, unlock: 5, kind: 'country' },
+    { id: 'geo',      name: _t('География'),  page: 2, x: 66, y: 84, unlock: 3, kind: 'country' },
+    { id: 'space',    name: _t('Космос'),     page: 1, x: 33, y: 18, unlock: 4, kind: 'facts' },
+    { id: 'capitals', name: _t('Столицы'),    page: 1, x: 68, y: 34, unlock: 2, kind: 'country' },
+    { id: 'flags',    name: _t('Флаги'),      page: 1, x: 34, y: 50, unlock: 1, kind: 'country' },
+    { id: 'animals',  name: _t('Животные'),   page: 1, x: 68, y: 67, unlock: 2, kind: 'facts' },
+    { id: 'review',   name: _t('Повторение'), page: 1, x: 42, y: 80, unlock: 1, mode: 'review' },
   ];
   const ISL = {}; ISLANDS.forEach((i) => (ISL[i.id] = i));
   // islands drawn whole (one picture each in the atlas map_isl, 3200x3999): [x, y, w, h] in the atlas,
@@ -97,7 +97,8 @@
   const XP_CORRECT = 10, XP_COMBO = 5, XP_LESSON = 20, XP_DAILY = 50;
   const SRS_DAYS = [1, 3, 7, 14, 30];
   const DAY = 86400000;
-  const KEY = 'islands.v1';
+  // each content set keeps its own progress; the first start of the English set takes level, goal and purchase from the Russian one
+  const KEY = EN ? 'islands.v1.en' : 'islands.v1';
   const TEST = /test/.test(location.hash);
   const LADDER_XP = [10, 20, 30, 50, 100, 150, 200, 250, 300, 500, 600, 700, 800, 900, 1000];
   const LADDER_SAFE = [4, 9]; // indexes of safe steps (5th and 10th)
@@ -109,7 +110,11 @@
 
   // ---------- storage ----------
   function load() {
-    try { return Object.assign(fresh(), JSON.parse(localStorage.getItem(KEY) || '{}')); }
+    try {
+      let raw = localStorage.getItem(KEY);
+      if (!raw && EN) { const ru = JSON.parse(localStorage.getItem('islands.v1') || 'null'); if (ru) raw = JSON.stringify({ xp: ru.xp || 0, goal: ru.goal || 50, noAds: !!ru.noAds, lessonsDone: ru.lessonsDone || 0, days: ru.days || {} }); }
+      return Object.assign(fresh(), JSON.parse(raw || '{}'));
+    }
     catch (e) { return fresh(); }
   }
   function fresh() {
@@ -139,17 +144,21 @@
   const todayXp = () => state.days[today()] || 0;
 
   // ---------- helpers ----------
-  const $ = (h) => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content.firstChild; };
+  const $ = (h) => { const t = document.createElement('template'); t.innerHTML = (EN ? h.replace(/«/g, '“').replace(/»/g, '”') : h).trim(); return t.content.firstChild; };
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const pick = (a, n) => shuffle(a).slice(0, n);
   const one = (a) => a[Math.floor(Math.random() * a.length)];
   const flag = (id) => 'flags/' + id + '.svg';
   const C = (id) => COUNTRIES[id];
-  const nm = (id) => COUNTRIES[id].name.ru;
-  const cap = (id) => COUNTRIES[id].capital.ru;
-  const curw = (id) => (COUNTRIES[id].currency || {}).ru;
-  const fmt = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+  const nm = (id) => COUNTRIES[id].name[LANG] || COUNTRIES[id].name.ru;
+  const cap = (id) => COUNTRIES[id].capital[LANG];
+  const curw = (id) => (COUNTRIES[id].currency || {})[LANG];
+  // «доллар США» / «US dollar»: one family of currencies is never right and wrong in one question
+  const curBase = (w) => { const p = String(w).split(' '); return EN ? p[p.length - 1] : p[0]; };
+  const fmt = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, EN ? ',' : ' ');
+  // area: km² in the Russian set, square miles in the American one
+  const areaStr = (km) => fmt(EN ? Math.round(km * 0.386102) : km) + (EN ? ' sq mi' : ' км²');
   function starsHtml(n) { let s = ''; for (let i = 0; i < 3; i++) s += i < n ? '★' : '<span class="off">★</span>'; return s; }
   function toast(msg, ms) { const t = $('<div class="toast">' + esc(msg) + '</div>'); app.appendChild(t); setTimeout(() => t.remove(), ms || 1400); }
   function sky(el) { el.style.backgroundImage = 'url(' + ART.sky + ')'; return el; }
@@ -177,7 +186,7 @@
   // flags that look the same in the game (checked by tools/check_flags.mjs): never in one question or one «Соедини пары»
   const FLAG_SAME = [['id', 'mc'], ['td', 'ro']];
   const sameFlag = (a, b) => FLAG_SAME.some((g) => g.includes(a) && g.includes(b));
-  const FLAG_NOTE = { id: 'Почти как флаг Монако, но длиннее: 2:3, а у Монако 4:5.', mc: 'Почти как флаг Индонезии, но короче: 4:5, а у Индонезии 2:3.', td: 'Почти как флаг Румынии: синий у Чада темнее, а жёлтый ближе к оранжевому.', ro: 'Почти как флаг Чада: синий у Румынии светлее, а жёлтый чище.' };
+  const FLAG_NOTE = { id: _t('Почти как флаг Монако, но длиннее: 2:3, а у Монако 4:5.'), mc: _t('Почти как флаг Индонезии, но короче: 4:5, а у Индонезии 2:3.'), td: _t('Почти как флаг Румынии: синий у Чада темнее, а жёлтый ближе к оранжевому.'), ro: _t('Почти как флаг Чада: синий у Румынии светлее, а жёлтый чище.') };
   function flagDistractors(id, n) {
     const g = FLAG_TWINS.find((t) => t.includes(id));
     const tw = g ? pick(g.filter((x) => x !== id && COUNTRIES[x] && !sameFlag(id, x)), Math.min(C(id).tier >= 2 ? 2 : 1, n)) : [];
@@ -186,15 +195,15 @@
     return out.slice(0, n);
   }
   // capitals people often mistake for the real one: the biggest or the former capital
-  const CAP_TRAP = { au: 'Сидней', ca: 'Торонто', tr: 'Стамбул', br: 'Рио-де-Жанейро', ng: 'Лагос', pk: 'Карачи', ch: 'Цюрих', nz: 'Окленд', us: 'Нью-Йорк', in: 'Мумбаи', ma: 'Касабланка', vn: 'Хошимин', kz: 'Алматы', mm: 'Янгон', tz: 'Дар-эс-Салам', ci: 'Абиджан', ec: 'Гуаякиль', ae: 'Дубай', cn: 'Шанхай', bj: 'Котону', bz: 'Белиз', jp: 'Киото', bi: 'Бужумбура', mw: 'Блантайр', cm: 'Дуала', sa: 'Джидда' };
-  const capWrong = (id) => { const w = distractors(id, 3, (x) => !!x.capital.ru).map(cap); const t = CAP_TRAP[id]; if (t && !w.includes(t)) w[0] = t; return w; };
+  const CAP_TRAP = { au: _t('Сидней'), ca: _t('Торонто'), tr: _t('Стамбул'), br: _t('Рио-де-Жанейро'), ng: _t('Лагос'), pk: _t('Карачи'), ch: _t('Цюрих'), nz: _t('Окленд'), us: _t('Нью-Йорк'), in: _t('Мумбаи'), ma: _t('Касабланка'), vn: _t('Хошимин'), kz: _t('Алматы'), mm: _t('Янгон'), tz: _t('Дар-эс-Салам'), ci: _t('Абиджан'), ec: _t('Гуаякиль'), ae: _t('Дубай'), cn: _t('Шанхай'), bj: _t('Котону'), bz: _t('Белиз'), jp: _t('Киото'), bi: _t('Бужумбура'), mw: _t('Блантайр'), cm: _t('Дуала'), sa: _t('Джидда') };
+  const capWrong = (id) => { const w = distractors(id, 3, (x) => !!x.capital[LANG]).map(cap); const t = CAP_TRAP[id]; if (t && !w.includes(t)) w[0] = t; return w; };
   // n distinct values from a pool, none equal to `not`
   function distinctVals(pool, not, n) {
     const seen = new Set([not]), out = [];
     for (const v of shuffle(pool)) { if (v && !seen.has(v)) { seen.add(v); out.push(v); if (out.length >= n) break; } }
     return out;
   }
-  const CONTINENTS = ['Европа', 'Азия', 'Африка', 'Северная Америка', 'Южная Америка', 'Океания'];
+  const CONTINENTS = [_t('Европа'), _t('Азия'), _t('Африка'), _t('Северная Америка'), _t('Южная Америка'), _t('Океания')];
   const areaRank = () => { if (!areaRank.r) { areaRank.r = {}; LIST.slice().sort((a, b) => b.area - a.area).forEach((x, i) => (areaRank.r[x.id] = i + 1)); } return areaRank.r; };
 
   // ---------- task builders (each returns a generic task) ----------
@@ -212,63 +221,63 @@
 
   const T = {
     flags: {
-      learn: (id) => ({ img: flagImg(id, 'big-flag'), title: nm(id), lines: ['Это флаг страны <b>' + esc(nm(id)) + '</b>.', 'Часть света: ' + esc(C(id).continent) + '.' + (cap(id) ? ' Столица: ' + esc(cap(id)) + '.' : '')].concat(FLAG_NOTE[id] ? [esc(FLAG_NOTE[id])] : []) }),
+      learn: (id) => ({ img: flagImg(id, 'big-flag'), title: nm(id), lines: [_t('Это флаг страны <b>') + esc(nm(id)) + '</b>.', _t('Часть света: ') + esc(C(id).continent) + '.' + (cap(id) ? _t(' Столица: ') + esc(cap(id)) + '.' : '')].concat(FLAG_NOTE[id] ? [esc(FLAG_NOTE[id])] : []) }),
       icon: (id) => '<img alt="" src="' + flag(id) + '">',
-      q1: (id) => choice('flags:' + id, '<div class="q-text">Чей это флаг?</div>' + flagImg(id), nm(id), flagDistractors(id, 3).map(nm)),
-      q2: (id) => { const opts = shuffle([id].concat(flagDistractors(id, 3))); return { kind: 'grid', item: 'flags:' + id, q: '<div class="q-text">Найди флаг:<br>' + esc(nm(id)) + '</div>', opts, ok: opts.indexOf(id), right: nm(id) }; },
-      tf: (id) => { const truth = Math.random() < 0.5; const other = truth ? id : flagDistractors(id, 1)[0]; return { kind: 'tf', item: 'flags:' + id, q: flagImg(id) + '<div class="q-text">Это флаг страны <b>' + esc(nm(other)) + '</b></div>', truth, right: 'это флаг страны ' + nm(id) }; },
-      pairs: (ids) => { const u = ids.filter((id, i) => !ids.slice(0, i).some((x) => sameFlag(x, id))); return u.length >= 3 ? { kind: 'pairs', title: 'Соедини пары', sub: 'флаг — страна', pairs: u.map((id) => ({ l: '<img alt="" src="' + flag(id) + '">', r: esc(nm(id)) })) } : null; },
+      q1: (id) => choice('flags:' + id, _t('<div class="q-text">Чей это флаг?</div>') + flagImg(id), nm(id), flagDistractors(id, 3).map(nm)),
+      q2: (id) => { const opts = shuffle([id].concat(flagDistractors(id, 3))); return { kind: 'grid', item: 'flags:' + id, q: _t('<div class="q-text">Найди флаг:<br>') + esc(nm(id)) + '</div>', opts, ok: opts.indexOf(id), right: nm(id) }; },
+      tf: (id) => { const truth = Math.random() < 0.5; const other = truth ? id : flagDistractors(id, 1)[0]; return { kind: 'tf', item: 'flags:' + id, q: flagImg(id) + _t('<div class="q-text">Это флаг страны <b>') + esc(nm(other)) + '</b></div>', truth, right: _t('это флаг страны ') + nm(id) }; },
+      pairs: (ids) => { const u = ids.filter((id, i) => !ids.slice(0, i).some((x) => sameFlag(x, id))); return u.length >= 3 ? { kind: 'pairs', title: _t('Соедини пары'), sub: _t('флаг — страна'), pairs: u.map((id) => ({ l: '<img alt="" src="' + flag(id) + '">', r: esc(nm(id)) })) } : null; },
     },
     capitals: {
-      learn: (id) => ({ img: flagImg(id, 'big-flag'), title: cap(id), lines: ['Столица страны <b>' + esc(nm(id)) + '</b> — <b>' + esc(cap(id)) + '</b>.', 'Часть света: ' + esc(C(id).continent) + '.'] }),
+      learn: (id) => ({ img: flagImg(id, 'big-flag'), title: cap(id), lines: [_t('Столица страны <b>') + esc(nm(id)) + '</b> — <b>' + esc(cap(id)) + '</b>.', _t('Часть света: ') + esc(C(id).continent) + '.'] }),
       icon: (id) => '<img alt="" src="' + flag(id) + '">',
-      q1: (id) => choice('capitals:' + id, flagImg(id, 'q-flag small') + '<div class="q-text">Столица страны<br>' + esc(nm(id)) + '?</div>', cap(id), capWrong(id)),
-      q2: (id) => choice('capitals:' + id, '<div class="q-text">' + esc(cap(id)) + ' — столица какой страны?</div>', nm(id), distractors(id, 3, (x) => !!x.capital.ru).map(nm)),
-      tf: (id) => { const truth = Math.random() < 0.5; const trap = !truth && CAP_TRAP[id] && Math.random() < 0.6; const other = truth ? id : distractors(id, 1, (x) => !!x.capital.ru)[0]; return { kind: 'tf', item: 'capitals:' + id, q: flagImg(id) + '<div class="q-text">Столица страны ' + esc(nm(id)) + ' — <b>' + esc(trap ? CAP_TRAP[id] : cap(other)) + '</b></div>', truth, right: 'столица — ' + cap(id) }; },
-      pairs: (ids) => ({ kind: 'pairs', title: 'Соедини пары', sub: 'страна — столица', pairs: ids.map((id) => ({ l: esc(nm(id)), r: esc(cap(id)) })) }),
+      q1: (id) => choice('capitals:' + id, flagImg(id, 'q-flag small') + _t('<div class="q-text">Столица страны<br>') + esc(nm(id)) + '?</div>', cap(id), capWrong(id)),
+      q2: (id) => choice('capitals:' + id, '<div class="q-text">' + esc(cap(id)) + _t(' — столица какой страны?</div>'), nm(id), distractors(id, 3, (x) => !!x.capital[LANG]).map(nm)),
+      tf: (id) => { const truth = Math.random() < 0.5; const trap = !truth && CAP_TRAP[id] && Math.random() < 0.6; const other = truth ? id : distractors(id, 1, (x) => !!x.capital[LANG])[0]; return { kind: 'tf', item: 'capitals:' + id, q: flagImg(id) + _t('<div class="q-text">Столица страны ') + esc(nm(id)) + ' — <b>' + esc(trap ? CAP_TRAP[id] : cap(other)) + '</b></div>', truth, right: _t('столица — ') + cap(id) }; },
+      pairs: (ids) => ({ kind: 'pairs', title: _t('Соедини пары'), sub: _t('страна — столица'), pairs: ids.map((id) => ({ l: esc(nm(id)), r: esc(cap(id)) })) }),
     },
     geo: {
       learn: (id) => {
         const c = C(id);
         const nb = c.borders.slice(0, 4).map(nm);
         return { img: flagImg(id, 'big-flag'), title: nm(id), lines: [
-          'Часть света: <b>' + esc(c.continent) + '</b> (' + esc(c.sub) + ').',
-          c.borders.length ? 'Соседи: ' + esc(nb.join(', ')) + (c.borders.length > 4 ? ' и другие' : '') + '.' : 'Сухопутных соседей нет.',
-          c.landlocked ? 'Выхода к морю <b>нет</b>.' : 'Выход к морю <b>есть</b>.'] };
+          _t('Часть света: <b>') + esc(c.continent) + '</b> (' + esc(c.sub) + ').',
+          c.borders.length ? _t('Соседи: ') + esc(nb.join(', ')) + (c.borders.length > 4 ? _t(' и другие') : '') + '.' : _t('Сухопутных соседей нет.'),
+          c.landlocked ? _t('Выхода к морю <b>нет</b>.') : _t('Выход к морю <b>есть</b>.')] };
       },
       icon: (id) => '<img alt="" src="' + flag(id) + '">',
-      q1: (id) => choice('geo:' + id, flagImg(id, 'q-flag small') + '<div class="q-text">В какой части света страна ' + esc(nm(id)) + '?</div>', C(id).continent, distinctVals(CONTINENTS, C(id).continent, 3)),
+      q1: (id) => choice('geo:' + id, flagImg(id, 'q-flag small') + _t('<div class="q-text">В какой части света страна ') + esc(nm(id)) + '?</div>', C(id).continent, distinctVals(CONTINENTS, C(id).continent, 3)),
       q2: (id) => {
         const c = C(id);
         if (!c.borders.length) return T.geo.q1(id);
         const nb = one(c.borders);
         const wrong = distractors(id, 12, (x) => !c.borders.includes(x.id)).slice(0, 3);
-        return choice('geo:' + id, flagImg(id, 'q-flag small') + '<div class="q-text">С какой страной граничит ' + esc(nm(id)) + '?</div>', nm(nb), wrong.map(nm));
+        return choice('geo:' + id, flagImg(id, 'q-flag small') + _t('<div class="q-text">С какой страной граничит ') + esc(nm(id)) + '?</div>', nm(nb), wrong.map(nm));
       },
-      tf: (id) => ({ kind: 'tf', item: 'geo:' + id, q: flagImg(id) + '<div class="q-text">У страны ' + esc(nm(id)) + ' есть выход к морю</div>', truth: !C(id).landlocked, right: C(id).landlocked ? 'выхода к морю нет' : 'выход к морю есть' }),
+      tf: (id) => ({ kind: 'tf', item: 'geo:' + id, q: flagImg(id) + _t('<div class="q-text">У страны ') + esc(nm(id)) + _t(' есть выход к морю</div>'), truth: !C(id).landlocked, right: C(id).landlocked ? _t('выхода к морю нет') : _t('выход к морю есть') }),
       pairs: null,
     },
     money: {
-      learn: (id) => ({ img: flagImg(id, 'big-flag'), title: curw(id), lines: ['Валюта страны <b>' + esc(nm(id)) + '</b> — <b>' + esc(curw(id)) + '</b>.', 'Часть света: ' + esc(C(id).continent) + '.'] }),
+      learn: (id) => ({ img: flagImg(id, 'big-flag'), title: curw(id), lines: [_t('Валюта страны <b>') + esc(nm(id)) + '</b> — <b>' + esc(curw(id)) + '</b>.', _t('Часть света: ') + esc(C(id).continent) + '.'] }),
       icon: (id) => '<img alt="" src="' + flag(id) + '">',
-      q1: (id) => choice('money:' + id, flagImg(id, 'q-flag small') + '<div class="q-text">Какая валюта в стране ' + esc(nm(id)) + '?</div>', curw(id), distinctVals(LIST.map((x) => curw(x.id)).filter((w) => w && w.split(' ')[0] !== curw(id).split(' ')[0]), curw(id), 3)),
+      q1: (id) => choice('money:' + id, flagImg(id, 'q-flag small') + _t('<div class="q-text">Какая валюта в стране ') + esc(nm(id)) + '?</div>', curw(id), distinctVals(LIST.map((x) => curw(x.id)).filter((w) => w && curBase(w) !== curBase(curw(id))), curw(id), 3)),
       q2: (id) => {
-        const w = curw(id), base = w.split(' ')[0];
-        const wrong = distractors(id, 30, (x) => x.currency && x.currency.ru.split(' ')[0] !== base).slice(0, 3);
-        return choice('money:' + id, '<div class="q-text">В какой стране платят<br>«' + esc(w) + '»?</div>', nm(id), wrong.map(nm));
+        const w = curw(id), base = curBase(w);
+        const wrong = distractors(id, 30, (x) => x.currency && curw(x.id) && curBase(curw(x.id)) !== base).slice(0, 3);
+        return choice('money:' + id, _t('<div class="q-text">В какой стране платят<br>«') + esc(w) + '»?</div>', nm(id), wrong.map(nm));
       },
       tf: (id) => {
         const truth = Math.random() < 0.5;
-        const w = truth ? curw(id) : distinctVals(LIST.map((x) => curw(x.id)).filter((v) => v && v.split(' ')[0] !== curw(id).split(' ')[0]), curw(id), 1)[0];
-        return { kind: 'tf', item: 'money:' + id, q: flagImg(id) + '<div class="q-text">В стране ' + esc(nm(id)) + ' платят <b>«' + esc(w) + '»</b></div>', truth, right: 'валюта — ' + curw(id) };
+        const w = truth ? curw(id) : distinctVals(LIST.map((x) => curw(x.id)).filter((v) => v && curBase(v) !== curBase(curw(id))), curw(id), 1)[0];
+        return { kind: 'tf', item: 'money:' + id, q: flagImg(id) + _t('<div class="q-text">В стране ') + esc(nm(id)) + _t(' платят <b>«') + esc(w) + '»</b></div>', truth, right: _t('валюта — ') + curw(id) };
       },
       pairs: (ids) => {
         const seen = new Set(); const u = ids.filter((id) => { const b = curw(id); if (seen.has(b)) return false; seen.add(b); return true; });
-        return u.length >= 3 ? { kind: 'pairs', title: 'Соедини пары', sub: 'страна — валюта', pairs: u.slice(0, 4).map((id) => ({ l: esc(nm(id)), r: esc(curw(id)) })) } : null;
+        return u.length >= 3 ? { kind: 'pairs', title: _t('Соедини пары'), sub: _t('страна — валюта'), pairs: u.slice(0, 4).map((id) => ({ l: esc(nm(id)), r: esc(curw(id)) })) } : null;
       },
     },
     bigger: {
-      learn: (id) => ({ img: flagImg(id, 'big-flag'), title: nm(id), lines: ['Площадь: <b>' + fmt(C(id).area) + ' км²</b>.', 'Место в мире по площади: <b>' + areaRank()[id] + '</b> из ' + LIST.length + '.'] }),
+      learn: (id) => ({ img: flagImg(id, 'big-flag'), title: nm(id), lines: [_t('Площадь: <b>') + areaStr(C(id).area) + '</b>.', _t('Место в мире по площади: <b>') + areaRank()[id] + _t('</b> из ') + LIST.length + '.'] }),
       icon: (id) => '<img alt="" src="' + flag(id) + '">',
       q1: (id) => {
         const a = C(id).area;
@@ -276,18 +285,18 @@
         const o = one(pool.length ? pool : LIST.filter((x) => x.id !== id));
         const big = a > o.area ? id : o.id;
         const pair = shuffle([id, o.id]);
-        return { kind: 'grid', item: 'bigger:' + id, q: '<div class="q-text">Какая страна больше по площади?</div><div class="sub">' + esc(nm(pair[0])) + ' или ' + esc(nm(pair[1])) + '</div>', opts: pair, ok: pair.indexOf(big), right: nm(big) + ' (' + fmt(C(big).area) + ' км²)', labels: true };
+        return { kind: 'grid', item: 'bigger:' + id, q: _t('<div class="q-text">Какая страна больше по площади?</div><div class="sub">') + esc(nm(pair[0])) + _t(' или ') + esc(nm(pair[1])) + '</div>', opts: pair, ok: pair.indexOf(big), right: nm(big) + ' (' + areaStr(C(big).area) + ')', labels: true };
       },
       q2: (id) => {
         const opts = shuffle([id].concat(pick(LIST.filter((x) => x.id !== id && x.region === C(id).region && x.area < C(id).area / 1.3), 3).map((x) => x.id)));
         if (opts.length < 4) return T.bigger.q1(id);
         const big = opts.reduce((m, x) => (C(x).area > C(m).area ? x : m), opts[0]);
-        return { kind: 'grid', item: 'bigger:' + big, q: '<div class="q-text">Какая из этих стран самая большая?</div>', opts, ok: opts.indexOf(big), right: nm(big), labels: true };
+        return { kind: 'grid', item: 'bigger:' + big, q: _t('<div class="q-text">Какая из этих стран самая большая?</div>'), opts, ok: opts.indexOf(big), right: nm(big), labels: true };
       },
       tf: (id) => {
         const o = one(LIST.filter((x) => x.id !== id && (x.area > C(id).area * 1.5 || x.area < C(id).area / 1.5)));
         const truth = C(id).area > o.area;
-        return { kind: 'tf', item: 'bigger:' + id, q: flagImg(id) + '<div class="q-text">' + esc(nm(id)) + ' больше, чем ' + esc(nm(o.id)) + '</div>', truth, right: nm(id) + ': ' + fmt(C(id).area) + ' км², ' + nm(o.id) + ': ' + fmt(o.area) + ' км²' };
+        return { kind: 'tf', item: 'bigger:' + id, q: flagImg(id) + '<div class="q-text">' + esc(nm(id)) + _t(' больше, чем ') + esc(nm(o.id)) + '</div>', truth, right: nm(id) + ': ' + areaStr(C(id).area) + ', ' + nm(o.id) + ': ' + areaStr(o.area) };
       },
       pairs: null,
     },
@@ -354,7 +363,11 @@
       // per task so every answer on the right looks plausible for every card on the left
       pairs: (ids) => {
         // only questions that read as a plain fact without the question text: who, where, when, what is it called
-        const kindOf = (q) => /\bне\b|НЕ|кроме|лишн|неправ|тот же|вместе|соперни|помог|друг|больше всего|меньше всего|назв|прозв|имя|основа|половин|часть/.test(q.q) ? null
+        const kindOf = (q) => EN ? (/\bnot\b|NOT|except|odd one|wrong|same|together|rival|help|friend|most|least|call|nickname|name|found|half|part/i.test(q.q) ? null
+          : /^(In )?what year\b/i.test(q.q) && /^\d{3,4}/.test(q.a) ? 'year'
+          : /^(Where|In which country|In what country|From which country|In which city|In what city)\b.*\b(appear|invent|creat|born|located|stand|live|found|kept|built|begin|began|start)/i.test(q.q) ? 'where'
+          : /^Who (wrote|directed|painted|invented|created|composed|discovered|built|came up|founded|was the first)/.test(q.q) ? 'who' : null)
+          : /\bне\b|НЕ|кроме|лишн|неправ|тот же|вместе|соперни|помог|друг|больше всего|меньше всего|назв|прозв|имя|основа|половин|часть/.test(q.q) ? null
           : /^В каком году/.test(q.q) && /^\d{3,4}/.test(q.a) ? 'year'
           : /^(Где|В какой стране|Из какой страны|В каком городе) .*(появил|изобр[её]л|придума|родил|находится|стоит|живут|живёт|обита|хранится|построил|начал)/.test(q.q) ? 'where'
           : /^Кто (написал|снял|нарисовал|изобр[её]л|создал|сочинил|открыл|построил|придумал|основал|автор|первым|первой)/.test(q.q) ? 'who' : null;
@@ -369,7 +382,7 @@
         if (!kinds.length) return null;
         const [k, v] = kinds[0], seen = new Set(), got = [];
         shuffle(v).forEach((x) => { if (got.length < 4 && !seen.has(x.q.a)) { seen.add(x.q.a); got.push(x); } });
-        return { kind: 'pairs', title: 'Соедини пары', sub: { year: 'что — в каком году', where: 'что — где', who: 'что — кто' }[k], lv: Math.max(...got.map((x) => x.q.lv || 2)), pairs: got.map((x) => ({ l: esc(F(x.id).name), r: esc(x.q.a) })) };
+        return { kind: 'pairs', title: _t('Соедини пары'), sub: { year: _t('что — в каком году'), where: _t('что — где'), who: _t('что — кто') }[k], lv: Math.max(...got.map((x) => x.q.lv || 2)), pairs: got.map((x) => ({ l: esc(F(x.id).name), r: esc(x.q.a) })) };
       },
     };
   }
@@ -381,19 +394,19 @@
   // each topic: gen() -> { q, a, w:[3 wrong] } with numeric answers turned to strings
   function near(a, spread, n) { const s = new Set(); let g = 0; while (s.size < n && g++ < 200) { const v = a + R(-spread, spread); if (v !== a && v >= 0) s.add(v); } return [...s].map(String); }
   const MATH = [
-    { id: 'add20', e: '➕', name: 'Сложение до 20', learn: ['Складывай через десяток: 8 + 5 = 8 + 2 + 3 = 13.', 'От перестановки слагаемых сумма не меняется: 3 + 9 = 9 + 3.'], gen: () => { const a = R(2, 12), b = R(2, 20 - a); return { q: a + ' + ' + b, a: a + b }; } },
-    { id: 'sub20', e: '➖', name: 'Вычитание до 20', learn: ['Вычитай через десяток: 14 − 6 = 14 − 4 − 2 = 8.', 'Проверка: 8 + 6 = 14, значит, ответ верный.'], gen: () => { const a = R(8, 20), b = R(2, a - 1); return { q: a + ' − ' + b, a: a - b }; } },
-    { id: 'add100', e: '💯', name: 'Сложение и вычитание до 100', learn: ['Считай отдельно десятки и единицы: 47 + 25 = 60 + 12 = 72.', 'Вычитание: 83 − 27 = 83 − 30 + 3 = 56.'], gen: () => { if (Math.random() < 0.5) { const a = R(11, 70), b = R(11, 99 - a); return { q: a + ' + ' + b, a: a + b }; } const a = R(30, 99), b = R(11, a - 5); return { q: a + ' − ' + b, a: a - b }; } },
-    { id: 'mul25', e: '✖️', name: 'Таблица умножения на 2–5', learn: ['Умножение — это сложение одинаковых чисел: 4 × 3 = 4 + 4 + 4 = 12.', 'Умножение на 5 — половина умножения на 10: 5 × 7 = 70 : 2 = 35.'], gen: () => { const a = R(2, 5), b = R(2, 10); return { q: a + ' × ' + b, a: a * b, spread: a }; } },
-    { id: 'mul69', e: '🔢', name: 'Таблица умножения на 6–9', learn: ['Умножение на 9: 9 × 7 = 70 − 7 = 63.', 'Знай пары: 6 × 7 = 42, 7 × 8 = 56, 8 × 8 = 64.'], gen: () => { const a = R(6, 9), b = R(2, 10); return { q: a + ' × ' + b, a: a * b, spread: a }; } },
-    { id: 'div', e: '➗', name: 'Деление', learn: ['Деление — обратное умножению: 56 : 8 = 7, потому что 7 × 8 = 56.', 'На ноль делить нельзя!'], gen: () => { const b = R(2, 9), c = R(2, 10); return { q: b * c + ' : ' + b, a: c, spread: 3 }; } },
-    { id: 'order', e: '🧮', name: 'Порядок действий', learn: ['Сначала умножение и деление, потом сложение и вычитание.', 'Скобки решаются первыми: (2 + 3) × 4 = 20, а 2 + 3 × 4 = 14.'], gen: () => { const a = R(2, 9), b = R(2, 9), c = R(2, 9); if (Math.random() < 0.5) return { q: a + ' + ' + b + ' × ' + c, a: a + b * c, w: [String((a + b) * c)] }; return { q: '(' + a + ' + ' + b + ') × ' + c, a: (a + b) * c, w: [String(a + b * c)] }; } },
-    { id: 'seq', e: '🔁', name: 'Продолжи ряд', learn: ['Найди правило: на сколько или во сколько раз меняется каждое число.', '2, 4, 8, 16… каждое вдвое больше, дальше 32.'], gen: () => { const t = R(0, 2); if (t === 0) { const s = R(1, 20), d = R(2, 9); return { q: [0, 1, 2, 3].map((i) => s + d * i).join(', ') + ', …', a: s + d * 4, spread: d }; } if (t === 1) { const s = R(1, 4), k = R(2, 3); return { q: [0, 1, 2, 3].map((i) => s * Math.pow(k, i)).join(', ') + ', …', a: s * Math.pow(k, 4), spread: s * k * 2 }; } const s = R(60, 99), d = R(3, 9); return { q: [0, 1, 2, 3].map((i) => s - d * i).join(', ') + ', …', a: s - d * 4, spread: d }; } },
-    { id: 'roman', e: '🏛️', name: 'Римские цифры', learn: ['I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000.', 'Меньшая цифра перед большей вычитается: IV = 4, IX = 9, XL = 40.'], gen: () => { const n = R(4, 120); if (Math.random() < 0.5) return { q: 'Сколько это: ' + ROMAN(n) + '?', a: n, spread: 6, raw: true }; const w = near(n, 4, 3).map((x) => ROMAN(+x)); return { q: 'Запиши римскими: ' + n, a: ROMAN(n), w, raw: true }; } },
-    { id: 'pct', e: '％', name: 'Проценты', learn: ['Процент — сотая часть: 1% от 300 = 3.', '50% — половина, 25% — четверть, 10% — десятая часть.'], gen: () => { const p = [10, 20, 25, 50, 75][R(0, 4)], base = [40, 60, 80, 100, 120, 200, 400][R(0, 6)]; return { q: p + '% от ' + base, a: base * p / 100, spread: 10 }; } },
-    { id: 'sq', e: '²', name: 'Квадраты и степени', learn: ['Квадрат числа — число, умноженное на себя: 7² = 49.', 'Степень: 2³ = 2 × 2 × 2 = 8.'], gen: () => { if (Math.random() < 0.6) { const a = R(2, 15); return { q: a + '²', a: a * a, spread: a }; } const a = R(2, 3), n = R(2, 5); return { q: a + (n === 2 ? '²' : n === 3 ? '³' : n === 4 ? '⁴' : '⁵'), a: Math.pow(a, n), spread: 5 }; } },
-    { id: 'prime', e: '🔍', name: 'Простые числа', learn: ['Простое число делится только на 1 и на себя: 2, 3, 5, 7, 11, 13…', '1 — не простое число. 2 — единственное чётное простое.'], gen: () => { const pr = []; for (let i = 2; i < 60; i++) if (isPrime(i)) pr.push(i); const np = []; for (let i = 4; i < 60; i++) if (!isPrime(i)) np.push(i); const a = one(pr); return { q: 'Какое из чисел простое?', a: String(a), w: pick(np.filter((x) => x % 2 === 1 || Math.random() < 0.3), 3).map(String), raw: true }; } },
-    { id: 'geom', e: '📐', name: 'Геометрия', learn: ['Сумма углов треугольника — 180°.', 'Периметр прямоугольника: (a + b) × 2. Площадь: a × b.'], gen: () => { const t = R(0, 2); if (t === 0) { const a = R(30, 90), b = R(20, 150 - a); return { q: 'Два угла треугольника: ' + a + '° и ' + b + '°. Чему равен третий?', a: 180 - a - b, spread: 15, unit: '°', raw: true }; } const a = R(2, 12), b = R(2, 12); if (t === 1) return { q: 'Периметр прямоугольника ' + a + ' × ' + b, a: 2 * (a + b), w: [String(a * b), String(a + b)], raw: true }; return { q: 'Площадь прямоугольника ' + a + ' × ' + b, a: a * b, w: [String(2 * (a + b)), String(a + b)], raw: true }; } },
+    { id: 'add20', e: '➕', name: _t('Сложение до 20'), learn: [_t('Складывай через десяток: 8 + 5 = 8 + 2 + 3 = 13.'), _t('От перестановки слагаемых сумма не меняется: 3 + 9 = 9 + 3.')], gen: () => { const a = R(2, 12), b = R(2, 20 - a); return { q: a + ' + ' + b, a: a + b }; } },
+    { id: 'sub20', e: '➖', name: _t('Вычитание до 20'), learn: [_t('Вычитай через десяток: 14 − 6 = 14 − 4 − 2 = 8.'), _t('Проверка: 8 + 6 = 14, значит, ответ верный.')], gen: () => { const a = R(8, 20), b = R(2, a - 1); return { q: a + ' − ' + b, a: a - b }; } },
+    { id: 'add100', e: '💯', name: _t('Сложение и вычитание до 100'), learn: [_t('Считай отдельно десятки и единицы: 47 + 25 = 60 + 12 = 72.'), _t('Вычитание: 83 − 27 = 83 − 30 + 3 = 56.')], gen: () => { if (Math.random() < 0.5) { const a = R(11, 70), b = R(11, 99 - a); return { q: a + ' + ' + b, a: a + b }; } const a = R(30, 99), b = R(11, a - 5); return { q: a + ' − ' + b, a: a - b }; } },
+    { id: 'mul25', e: '✖️', name: _t('Таблица умножения на 2–5'), learn: [_t('Умножение — это сложение одинаковых чисел: 4 × 3 = 4 + 4 + 4 = 12.'), _t('Умножение на 5 — половина умножения на 10: 5 × 7 = 70 : 2 = 35.')], gen: () => { const a = R(2, 5), b = R(2, 10); return { q: a + ' × ' + b, a: a * b, spread: a }; } },
+    { id: 'mul69', e: '🔢', name: _t('Таблица умножения на 6–9'), learn: [_t('Умножение на 9: 9 × 7 = 70 − 7 = 63.'), _t('Знай пары: 6 × 7 = 42, 7 × 8 = 56, 8 × 8 = 64.')], gen: () => { const a = R(6, 9), b = R(2, 10); return { q: a + ' × ' + b, a: a * b, spread: a }; } },
+    { id: 'div', e: '➗', name: _t('Деление'), learn: [_t('Деление — обратное умножению: 56 : 8 = 7, потому что 7 × 8 = 56.'), _t('На ноль делить нельзя!')], gen: () => { const b = R(2, 9), c = R(2, 10); return { q: b * c + (EN ? ' ÷ ' : ' : ') + b, a: c, spread: 3 }; } },
+    { id: 'order', e: '🧮', name: _t('Порядок действий'), learn: [_t('Сначала умножение и деление, потом сложение и вычитание.'), _t('Скобки решаются первыми: (2 + 3) × 4 = 20, а 2 + 3 × 4 = 14.')], gen: () => { const a = R(2, 9), b = R(2, 9), c = R(2, 9); if (Math.random() < 0.5) return { q: a + ' + ' + b + ' × ' + c, a: a + b * c, w: [String((a + b) * c)] }; return { q: '(' + a + ' + ' + b + ') × ' + c, a: (a + b) * c, w: [String(a + b * c)] }; } },
+    { id: 'seq', e: '🔁', name: _t('Продолжи ряд'), learn: [_t('Найди правило: на сколько или во сколько раз меняется каждое число.'), _t('2, 4, 8, 16… каждое вдвое больше, дальше 32.')], gen: () => { const t = R(0, 2); if (t === 0) { const s = R(1, 20), d = R(2, 9); return { q: [0, 1, 2, 3].map((i) => s + d * i).join(', ') + ', …', a: s + d * 4, spread: d }; } if (t === 1) { const s = R(1, 4), k = R(2, 3); return { q: [0, 1, 2, 3].map((i) => s * Math.pow(k, i)).join(', ') + ', …', a: s * Math.pow(k, 4), spread: s * k * 2 }; } const s = R(60, 99), d = R(3, 9); return { q: [0, 1, 2, 3].map((i) => s - d * i).join(', ') + ', …', a: s - d * 4, spread: d }; } },
+    { id: 'roman', e: '🏛️', name: _t('Римские цифры'), learn: ['I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000.', _t('Меньшая цифра перед большей вычитается: IV = 4, IX = 9, XL = 40.')], gen: () => { const n = R(4, 120); if (Math.random() < 0.5) return { q: _t('Сколько это: ') + ROMAN(n) + '?', a: n, spread: 6, raw: true }; const w = near(n, 4, 3).map((x) => ROMAN(+x)); return { q: _t('Запиши римскими: ') + n, a: ROMAN(n), w, raw: true }; } },
+    { id: 'pct', e: '％', name: _t('Проценты'), learn: [_t('Процент — сотая часть: 1% от 300 = 3.'), _t('50% — половина, 25% — четверть, 10% — десятая часть.')], gen: () => { const p = [10, 20, 25, 50, 75][R(0, 4)], base = [40, 60, 80, 100, 120, 200, 400][R(0, 6)]; return { q: p + _t('% от ') + base, a: base * p / 100, spread: 10 }; } },
+    { id: 'sq', e: '²', name: _t('Квадраты и степени'), learn: [_t('Квадрат числа — число, умноженное на себя: 7² = 49.'), _t('Степень: 2³ = 2 × 2 × 2 = 8.')], gen: () => { if (Math.random() < 0.6) { const a = R(2, 15); return { q: a + '²', a: a * a, spread: a }; } const a = R(2, 3), n = R(2, 5); return { q: a + (n === 2 ? '²' : n === 3 ? '³' : n === 4 ? '⁴' : '⁵'), a: Math.pow(a, n), spread: 5 }; } },
+    { id: 'prime', e: '🔍', name: _t('Простые числа'), learn: [_t('Простое число делится только на 1 и на себя: 2, 3, 5, 7, 11, 13…'), _t('1 — не простое число. 2 — единственное чётное простое.')], gen: () => { const pr = []; for (let i = 2; i < 60; i++) if (isPrime(i)) pr.push(i); const np = []; for (let i = 4; i < 60; i++) if (!isPrime(i)) np.push(i); const a = one(pr); return { q: _t('Какое из чисел простое?'), a: String(a), w: pick(np.filter((x) => x % 2 === 1 || Math.random() < 0.3), 3).map(String), raw: true }; } },
+    { id: 'geom', e: '📐', name: _t('Геометрия'), learn: [_t('Сумма углов треугольника — 180°.'), _t('Периметр прямоугольника: (a + b) × 2. Площадь: a × b.')], gen: () => { const t = R(0, 2); if (t === 0) { const a = R(30, 90), b = R(20, 150 - a); return { q: _t('Два угла треугольника: ') + a + _t('° и ') + b + _t('°. Чему равен третий?'), a: 180 - a - b, spread: 15, unit: '°', raw: true }; } const a = R(2, 12), b = R(2, 12); if (t === 1) return { q: _t('Периметр прямоугольника ') + a + ' × ' + b, a: 2 * (a + b), w: [String(a * b), String(a + b)], raw: true }; return { q: _t('Площадь прямоугольника ') + a + ' × ' + b, a: a * b, w: [String(2 * (a + b)), String(a + b)], raw: true }; } },
   ];
   // math deck: topics are cards, every question is generated (never runs out)
   const MT = {}; MATH.forEach((m) => (MT[m.id] = m));
@@ -411,7 +424,7 @@
   }
   const mathQhtml = (id, q) => '<div class="big-emoji sm">' + MT[id].e + '</div><div class="sub">' + esc(MT[id].name) + '</div><div class="q-text math' + (q.q.length > 26 ? ' long' : '') + '">' + esc(q.q) + '</div>';
   T.math = {
-    learn: (id) => { const ex = mathQ(id); return { img: '<div class="big-emoji">' + MT[id].e + '</div>', title: MT[id].name, lines: MT[id].learn.map(esc).concat(['Пример: ' + esc(ex.q.replace(' = ?', '')) + (ex.q.endsWith('?') && !ex.q.endsWith(' = ?') ? ' Ответ: ' : ' = ') + '<b>' + esc(ex.a) + '</b>']) }; },
+    learn: (id) => { const ex = mathQ(id); return { img: '<div class="big-emoji">' + MT[id].e + '</div>', title: MT[id].name, lines: MT[id].learn.map(esc).concat([_t('Пример: ') + esc(ex.q.replace(' = ?', '')) + (ex.q.endsWith('?') && !ex.q.endsWith(' = ?') ? _t(' Ответ: ') : ' = ') + '<b>' + esc(ex.a) + '</b>']) }; },
     icon: (id) => '<span class="emo">' + MT[id].e + '</span>',
     q1: (id) => { const q = mathQ(id); return choice('math:' + id, mathQhtml(id, q), q.a, q.w); },
     q2: (id) => { const q = mathQ(id); return choice('math:' + id, mathQhtml(id, q), q.a, q.w); },
@@ -427,7 +440,7 @@
         if (!q.expr || used.has(q.a) || used.has(q.expr)) continue;
         used.add(q.a); used.add(q.expr); pairs.push({ l: esc(q.expr), r: '<b>' + esc(q.a) + '</b>' });
       }
-      return pairs.length >= 3 ? { kind: 'pairs', title: 'Соедини пары', sub: 'пример — ответ', pairs } : null;
+      return pairs.length >= 3 ? { kind: 'pairs', title: _t('Соедини пары'), sub: _t('пример — ответ'), pairs } : null;
     },
     build: (ids) => {
       const out = [];
@@ -439,11 +452,11 @@
     },
   };
   const MATH_LESSONS = [
-    ['Сложение до 20', ['add20']], ['Вычитание до 20', ['sub20', 'add20']], ['До ста', ['add100']],
-    ['Умножение на 2–5', ['mul25']], ['Умножение на 6–9', ['mul69']], ['Деление', ['div', 'mul25']],
-    ['Вся таблица', ['mul25', 'mul69', 'div']], ['Порядок действий', ['order']], ['Ряды чисел', ['seq']],
-    ['Римские цифры', ['roman']], ['Проценты', ['pct']], ['Степени', ['sq']],
-    ['Простые числа', ['prime']], ['Геометрия', ['geom']], ['Экзамен', ['order', 'pct', 'sq', 'geom']],
+    [_t('Сложение до 20'), ['add20']], [_t('Вычитание до 20'), ['sub20', 'add20']], [_t('До ста'), ['add100']],
+    [_t('Умножение на 2–5'), ['mul25']], [_t('Умножение на 6–9'), ['mul69']], [_t('Деление'), ['div', 'mul25']],
+    [_t('Вся таблица'), ['mul25', 'mul69', 'div']], [_t('Порядок действий'), ['order']], [_t('Ряды чисел'), ['seq']],
+    [_t('Римские цифры'), ['roman']], [_t('Проценты'), ['pct']], [_t('Степени'), ['sq']],
+    [_t('Простые числа'), ['prime']], [_t('Геометрия'), ['geom']], [_t('Экзамен'), ['order', 'pct', 'sq', 'geom']],
   ];
 
   function buildTasks(deck, ids, hardLesson) {
@@ -504,7 +517,7 @@
   // ---------- question levels (1 лёгкий, 2 средний, 3 сложный, 4 ультра; criteria in LEVELS.md) ----------
   // Fact decks: lv on every question in data/<deck>.json. Country decks: lv/clv of the country in countries.json.
   // Math: level of the topic. A key may carry a level: «space:sun@3» means «the question of level 3 about the Sun».
-  const LV_NAMES = ['', 'Лёгкий', 'Средний', 'Сложный', 'Ультра'];
+  const LV_NAMES = ['', _t('Лёгкий'), _t('Средний'), _t('Сложный'), _t('Ультра')];
   const MATH_LV = { add20: 1, sub20: 1, add100: 1, mul25: 1, mul69: 2, div: 2, order: 2, seq: 2, pct: 2, roman: 3, sq: 3, prime: 3, geom: 3 };
   const EURO = (id) => (COUNTRIES[id].currency || {}).code === 'EUR';
   const up = (n) => Math.min(4, n + 1);
@@ -570,7 +583,7 @@
   function statHit(t, ok) {
     if (!t || !t.qk || t.statDone || t.retry) return;
     t.statDone = true;
-    try { if (window.IslandsNet && window.IslandsNet.stat) window.IslandsNet.stat({ k: t.qk, ok: ok ? 1 : 0, lv: t.lv || 0 }); } catch (e) { /* stats never break the game */ }
+    try { if (window.IslandsNet && window.IslandsNet.stat) window.IslandsNet.stat({ k: (EN ? 'en/' : '') + t.qk, ok: ok ? 1 : 0, lv: t.lv || 0 }); } catch (e) { /* stats never break the game */ }
   }
 
   // ---------- map ----------
@@ -651,9 +664,9 @@
       else if (isl.mode === 'truth') { const b = state.truthBest; label = '🎭 ' + label + (b ? ' <small>' + b + '</small>' : ''); }
       else if (isl.mode === 'riddle' || isl.mode === 'chrono' || isl.mode === 'quote') { const b = state[isl.mode + 'Best']; label = ({ riddle: '🦉 ', chrono: '⏳ ', quote: '💬 ' })[isl.mode] + label + (b ? ' <small>' + b + '</small>' : ''); }
       else if (MODES[isl.mode]) { const b = MODES[isl.mode].best(); label = MODES[isl.mode].e + ' ' + label + (b ? ' <small>' + (isl.mode === 'duel' ? (state.duelRank || 0) + '/' + RIVALS.length : b) + '</small>' : ''); }
-      else if (!open) label = '🔒 ' + label + ' <small>ур. ' + isl.unlock + '</small>';
+      else if (!open) label = '🔒 ' + label + _t(' <small>ур. ') + isl.unlock + '</small>';
       else label = ((state.crowns || {})[isl.id] ? '👑 ' : '') + label + ' <small>' + islandStars(isl.id) + '★</small>';
-      if (!open && isl.mode) label = '🔒 ' + esc(isl.name) + ' <small>ур. ' + isl.unlock + '</small>';
+      if (!open && isl.mode) label = '🔒 ' + esc(isl.name) + _t(' <small>ур. ') + isl.unlock + '</small>';
       const SP = SPR && ISL_SPRITE[isl.id], page = !SP && isl.old ? isl.old[0] : isl.page;
       let hx = !SP && isl.old ? isl.old[1] : isl.x, hy = !SP && isl.old ? isl.old[2] : isl.y;
       const sp = SPR && ISL_SPRITE[isl.id], pl = ISL_PLACE[isl.id];
@@ -675,7 +688,7 @@
       }
       const b = $('<button class="hotspot ' + (open ? 'open' : 'locked') + '" data-isl="' + isl.id + '" style="left:' + hx + '%;top:' + hy + '%"><span class="hit"></span><span class="label">' + label + '</span></button>');
       b.onclick = () => {
-        if (!open) return toast('Откроется на уровне ' + isl.unlock);
+        if (!open) return toast(_t('Откроется на уровне ') + isl.unlock);
         if (isl.mode === 'review') return startReview();
         if (isl.mode === 'ladder') return renderLadderIntro();
         if (MODES[isl.mode]) return renderArenaIntro(isl.mode);
@@ -696,7 +709,7 @@
     const ev = eventNow();
     if (ev) {
       const done = islandDone(ev.id), got = (state.ach || {})[ev.ach];
-      const eb = $('<button class="ev-banner"><span class="ev-e">' + ev.e + '</span><span><b>' + esc(ev.name) + '</b><small>' + (got ? 'Образ получен ✓ · ' : '') + 'ещё ' + eventDaysLeft(ev) + ' ' + plural(eventDaysLeft(ev), 'день', 'дня', 'дней') + '</small></span><i>›</i></button>');
+      const eb = $('<button class="ev-banner"><span class="ev-e">' + ev.e + '</span><span><b>' + esc(ev.name) + '</b><small>' + (got ? _t('Образ получен ✓ · ') : '') + _t('ещё ') + eventDaysLeft(ev) + ' ' + plural(eventDaysLeft(ev), _t('день'), _t('дня'), _t('дней')) + '</small></span><i>›</i></button>');
       eb.onclick = () => renderIsland(EVENT_ISL(ev));
       if (!done && !got) eb.classList.add('pulse');
       const hd = app.querySelector('.hud'); hd.classList.add('with-ev'); hd.appendChild(eb);
@@ -722,12 +735,12 @@
     const g = Math.min(1, todayXp() / state.goal);
     const ring = '<svg viewBox="0 0 36 36" class="ring"><circle cx="18" cy="18" r="15" class="bg"/><circle cx="18" cy="18" r="15" class="fg" stroke-dasharray="' + Math.round(94 * g) + ' 94"/></svg>';
     const el = $('<div class="hud"><div class="pill" style="flex:1"><span class="lvl">' + lv.l + '</span><div class="xpbar"><i style="width:' + Math.round(100 * lv.cur / lv.need) + '%"></i></div><span class="xpnum">' + lv.cur + '/' + lv.need + '</span></div><button class="pill goal">' + ring + '<span>🔥 ' + streak() + '</span></button></div>');
-    el.querySelector('.goal').onclick = () => toast('Цель дня: ' + todayXp() + ' из ' + state.goal + ' опыта. Серия: ' + streak() + ' дн.', 2200);
+    el.querySelector('.goal').onclick = () => toast(_t('Цель дня: ') + todayXp() + _t(' из ') + state.goal + _t(' опыта. Серия: ') + streak() + _t(' дн.'), 2200);
     return el;
   }
 
   function navbar(active) {
-    const items = [['map', '🗺️', 'Карта'], ['daily', '🎯', 'Задание'], ['words', '📚', 'Знания'], ['league', '🏆', window.Compete ? 'Турниры' : 'Лига'], ['profile', '🦉', 'Профиль']];
+    const items = [['map', '🗺️', _t('Карта')], ['daily', '🎯', _t('Задание')], ['words', '📚', _t('Знания')], ['league', '🏆', window.Compete ? _t('Турниры') : _t('Лига')], ['profile', '🦉', _t('Профиль')]];
     const dailyDone = state.daily[today()];
     const el = $('<nav class="nav">' + items.map(([k, i, t]) => '<button data-k="' + k + '" class="' + (k === active ? 'on' : '') + '"><span class="ni">' + i + (k === 'daily' && (!dailyDone || questsLeft()) ? '<i class="dot"></i>' : '') + '</span>' + t + '</button>').join('') + '</nav>');
     el.querySelectorAll('button').forEach((b) => (b.onclick = () => ({ map: renderMap, daily: renderDailyIntro, words: renderWords, league: () => (window.Compete ? window.Compete.hub() : renderLeague()), profile: renderProfile })[b.dataset.k]()));
@@ -736,16 +749,16 @@
 
   function nextTip() {
     const lv = level(state.xp).l;
-    if (!state.lessonsDone) return 'Привет! Я Филя. Начнём с острова «Флаги»: нажми на него!';
-    const ev = eventNow(); if (ev && !state.stars[ev.id + ':0']) return 'Открылся ' + ev.name + '! Он будет до ' + ev.until + '. Пройди его и получи образ «' + ev.rewardName + '».';
-    if (dueReview().length >= 3) return 'На острове «Повторение» ждут ' + dueReview().length + ' карточек. Повторять полезно!';
-    if (!state.daily[today()] && state.lessonsDone >= 2) return 'Загляни в «Задание дня»: 10 вопросов и бонус опыта!';
-    if (lv < 2) return 'Ещё немного, и откроются «Столицы» и «Животные».';
-    if (lv === 4 && !state.stars['math:0']) return 'Наверху открылся остров «Математика». Задачи там не кончаются!';
-    if (lv >= 2 && !state.blitzBest) return 'На самом верху карты открылась Арена! Попробуй «Блиц»: сколько ответов успеешь за 60 секунд?';
-    if (lv >= 3 && !state.duelWins) return 'На Арене тебя ждёт Дуэль. Сможешь обыграть Ёжика Тима?';
-    if (!Object.keys(state.crowns || {}).length) { const d = ISLANDS.find((i) => LESSONS[i.id] && !i.mode && islandDone(i.id)); if (d) return 'Ты прошёл все уроки острова «' + d.name + '»! Теперь там открылось Испытание. Получи золотую корону!'; }
-    if (lv >= 3 && !state.ladderBest) return 'Наверху карты открылась башня «Лестница». Сможешь подняться на 15 ступеней?';
+    if (!state.lessonsDone) return _t('Привет! Я Филя. Начнём с острова «Флаги»: нажми на него!');
+    const ev = eventNow(); if (ev && !state.stars[ev.id + ':0']) return _t('Открылся ') + ev.name + _t('! Он будет до ') + ev.until + _t('. Пройди его и получи образ «') + ev.rewardName + '».';
+    if (dueReview().length >= 3) return _t('На острове «Повторение» ждут ') + dueReview().length + _t(' карточек. Повторять полезно!');
+    if (!state.daily[today()] && state.lessonsDone >= 2) return _t('Загляни в «Задание дня»: 10 вопросов и бонус опыта!');
+    if (lv < 2) return _t('Ещё немного, и откроются «Столицы» и «Животные».');
+    if (lv === 4 && !state.stars['math:0']) return _t('Наверху открылся остров «Математика». Задачи там не кончаются!');
+    if (lv >= 2 && !state.blitzBest) return _t('На самом верху карты открылась Арена! Попробуй «Блиц»: сколько ответов успеешь за 60 секунд?');
+    if (lv >= 3 && !state.duelWins) return _t('На Арене тебя ждёт Дуэль. Сможешь обыграть Ёжика Тима?');
+    if (!Object.keys(state.crowns || {}).length) { const d = ISLANDS.find((i) => LESSONS[i.id] && !i.mode && islandDone(i.id)); if (d) return _t('Ты прошёл все уроки острова «') + d.name + _t('»! Теперь там открылось Испытание. Получи золотую корону!'); }
+    if (lv >= 3 && !state.ladderBest) return _t('Наверху карты открылась башня «Лестница». Сможешь подняться на 15 ступеней?');
     return null;
   }
 
@@ -760,7 +773,7 @@
     const list = scr.querySelector('.lessons');
     if (isl.event) {
       const ev = isl.event, got = (state.ach || {})[ev.ach], doneN = lessons.filter((_, i) => (state.stars[isl.id + ':' + i] || 0) > 0).length;
-      list.appendChild($('<div class="card ev-head">' + (ART[ev.art] ? '<img alt="" src="' + ART[ev.art] + '">' : '<div class="big-emoji">' + ev.e + '</div>') + '<div class="sub">' + (eventNow() ? 'Событие до ' + esc(ev.until) + '. ' : 'Событие закончилось, но уроки остались. ') + (got ? 'Образ «' + esc(ev.rewardName) + '» уже в твоей коллекции ✓' : 'Пройди все ' + lessons.length + (lessons.length < 5 ? ' урока' : ' уроков') + ' и получи образ «' + esc(ev.rewardName) + '» в коллекцию. Пройдено: ' + doneN + ' из ' + lessons.length + '.') + '</div>' + (ARCH_ART[ev.reward] ? '<img class="ev-reward' + (got ? ' on' : '') + '" alt="" src="' + ARCH_ART[ev.reward] + '">' : '') + '</div>'));
+      list.appendChild($('<div class="card ev-head">' + (ART[ev.art] ? '<img alt="" src="' + ART[ev.art] + '">' : '<div class="big-emoji">' + ev.e + '</div>') + '<div class="sub">' + (eventNow() ? _t('Событие до ') + esc(ev.until) + '. ' : _t('Событие закончилось, но уроки остались. ')) + (got ? _t('Образ «') + esc(ev.rewardName) + _t('» уже в твоей коллекции ✓') : _t('Пройди все ') + lessons.length + (lessons.length < 5 ? _t(' урока') : _t(' уроков')) + _t(' и получи образ «') + esc(ev.rewardName) + _t('» в коллекцию. Пройдено: ') + doneN + _t(' из ') + lessons.length + '.') + '</div>' + (ARCH_ART[ev.reward] ? '<img class="ev-reward' + (got ? ' on' : '') + '" alt="" src="' + ARCH_ART[ev.reward] + '">' : '') + '</div>'));
     }
     let firstOpen = null;
     lessons.forEach((les, i) => {
@@ -773,8 +786,8 @@
       list.appendChild(row);
     });
     const ready = islandDone(isl.id), crowned = crowns()[isl.id];
-    const tr = $('<button class="lesson-row trial ' + (ready ? '' : 'locked') + (crowned ? ' crowned' : '') + '"><span class="num">' + (ready ? '👑' : '🔒') + '</span><span class="flags"><span class="ltitle">Испытание острова</span><small>' + (crowned ? 'Корона получена ✓' : ready ? '12 вопросов на время, 3 жизни' : 'Пройди все уроки, чтобы открыть') + '</small></span></button>');
-    tr.onclick = () => (ready ? renderTrialIntro(isl) : toast('Сначала пройди все уроки острова'));
+    const tr = $('<button class="lesson-row trial ' + (ready ? '' : 'locked') + (crowned ? ' crowned' : '') + '"><span class="num">' + (ready ? '👑' : '🔒') + _t('</span><span class="flags"><span class="ltitle">Испытание острова</span><small>') + (crowned ? _t('Корона получена ✓') : ready ? _t('12 вопросов на время, 3 жизни') : _t('Пройди все уроки, чтобы открыть')) + '</small></span></button>');
+    tr.onclick = () => (ready ? renderTrialIntro(isl) : toast(_t('Сначала пройди все уроки острова')));
     list.appendChild(tr);
     show(scr);
     if (firstOpen) firstOpen.scrollIntoView({ block: 'center' });
@@ -820,20 +833,20 @@
     return Object.assign({}, t, { opts: texts.map((x) => ({ text: x })), ok: texts.indexOf(t.right) });
   }
   function renderMasterIntro(run) {
-    const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:22px">⭐ Мастер-урок</div><div class="sub">Урок стал сложнее: больше вопросов' + (FACT_DECKS.includes(run.deck) ? '' : ', 6 вариантов ответа') + ' и без подсказок. Ответь верно на 90%, и получишь третью звезду.</div><button class="btn primary">Начать</button><button class="btn">Назад</button></div></div>');
+    const m = $(_t('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:22px">⭐ Мастер-урок</div><div class="sub">Урок стал сложнее: больше вопросов') + (FACT_DECKS.includes(run.deck) ? '' : _t(', 6 вариантов ответа')) + _t(' и без подсказок. Ответь верно на 90%, и получишь третью звезду.</div><button class="btn primary">Начать</button><button class="btn">Назад</button></div></div>'));
     const [ok, no] = m.querySelectorAll('.btn');
     ok.onclick = () => { m.remove(); renderTask(run); };
     no.onclick = () => m.remove();
     app.appendChild(m);
   }
-  const RANKS = [[1, 'Юнга'], [3, 'Ученик'], [5, 'Следопыт'], [8, 'Знаток'], [12, 'Эрудит'], [16, 'Мудрец'], [20, 'Профессор'], [25, 'Академик'], [30, 'Великий мудрец']];
+  const RANKS = [[1, _t('Юнга')], [3, _t('Ученик')], [5, _t('Следопыт')], [8, _t('Знаток')], [12, _t('Эрудит')], [16, _t('Мудрец')], [20, _t('Профессор')], [25, _t('Академик')], [30, _t('Великий мудрец')]];
   function rank(l) { let r = RANKS[0], n = null; RANKS.forEach((x, i) => { if (l >= x[0]) { r = x; n = RANKS[i + 1] || null; } }); return { name: r[1], next: n }; }
   const crowns = () => state.crowns || (state.crowns = {});
   // island trial: 12 questions from medium to ultra, never easy ones
   const TRIAL_LVS = [2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 4];
   function renderTrialIntro(isl) {
     const got = crowns()[isl.id];
-    const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:22px">👑 Испытание острова</div><div class="sub">12 вопросов по всему острову «' + esc(isl.name) + '», от средних до самых сложных. На каждый 15 секунд, подсказок нет. Можно ошибиться только 2 раза: третья ошибка заканчивает испытание.<br><br>Награда: ' + (got ? '50 опыта (корона уже твоя)' : 'золотая корона на карте и 150 опыта') + '.</div><button class="btn primary">Начать</button><button class="btn">Назад</button></div></div>');
+    const m = $(_t('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:22px">👑 Испытание острова</div><div class="sub">12 вопросов по всему острову «') + esc(isl.name) + _t('», от средних до самых сложных. На каждый 15 секунд, подсказок нет. Можно ошибиться только 2 раза: третья ошибка заканчивает испытание.<br><br>Награда: ') + (got ? _t('50 опыта (корона уже твоя)') : _t('золотая корона на карте и 150 опыта')) + _t('.</div><button class="btn primary">Начать</button><button class="btn">Назад</button></div></div>'));
     const [ok, no] = m.querySelectorAll('.btn');
     ok.onclick = () => { m.remove(); startTrial(isl); };
     no.onclick = () => m.remove();
@@ -857,7 +870,7 @@
       if (run.quit || run.pos !== pos || run.lock === pos) return;
       scr.querySelectorAll('.task button').forEach((b) => (b.disabled = true));
       if (t.kind === 'choice' && t.ok >= 0) { const bs = scr.querySelectorAll('.answers .btn'); if (bs[t.ok]) bs[t.ok].classList.add('good'); }
-      answered(run, t, false, scr, 'Время вышло!');
+      answered(run, t, false, scr, _t('Время вышло!'));
     }, TRIAL_SEC * 1000);
   }
   const TRIAL_SEC = 15;
@@ -869,8 +882,8 @@
     const lv = scr.querySelector('.lives'); if (lv) lv.textContent = '❤️'.repeat(Math.max(0, run.lives)) + '🤍'.repeat(3 - Math.max(0, run.lives));
     const fb = scr.querySelector('.feedback');
     const next = () => { if (run.quit) return; if (run.lives <= 0) return trialEnd(run, false); run.pos++; renderTask(run); };
-    if (correct) { fb.className = 'feedback show ok'; fb.textContent = one(['Верно!', 'Отлично!', 'Так держать!']); setTimeout(next, 700); }
-    else whySheet(fb, 'no', (why ? why + ' ' : '') + 'Правильно: <b>' + esc(t.right || '') + '</b>', t, run.lives > 0 ? 'Дальше' : 'Итоги', next);
+    if (correct) { fb.className = 'feedback show ok'; fb.textContent = one([_t('Верно!'), _t('Отлично!'), _t('Так держать!')]); setTimeout(next, 700); }
+    else whySheet(fb, 'no', (why ? why + ' ' : '') + _t('Правильно: <b>') + esc(t.right || '') + '</b>', t, run.lives > 0 ? _t('Дальше') : _t('Итоги'), next);
   }
   function trialEnd(run, win) {
     clearTimeout(run.tm); run.quit = true;
@@ -879,13 +892,13 @@
     const xp = win ? (first ? 150 : 50) : run.firstTry * 3;
     const lv = addXp(xp);
     const newAch = checkAchievements();
-    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + (win ? (first ? 'Корона твоя! 👑' : 'Испытание пройдено!') : 'Испытание не пройдено') + '</div>' + (win ? '<div class="crown-big">👑</div>' : '') + '<div class="card statrow"><div><b>' + run.firstTry + '/' + run.tasks.length + '</b>верно</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + (win ? (first ? 'Остров «' + esc(run.isl.name) + '» покорён. Корона теперь горит на карте.' : 'Ты снова доказал, что знаешь этот остров.') : 'Повтори уроки острова и попробуй ещё раз. У тебя получится!') + '</div><button class="btn c2" data-again>Ещё раз</button><button class="btn primary">К острову</button></div></div>'));
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + (win ? (first ? _t('Корона твоя! 👑') : _t('Испытание пройдено!')) : _t('Испытание не пройдено')) + '</div>' + (win ? '<div class="crown-big">👑</div>' : '') + '<div class="card statrow"><div><b>' + run.firstTry + '/' + run.tasks.length + _t('</b>верно</div><div><b>+') + xp + _t('</b>опыта</div></div><div class="sub">') + (win ? (first ? _t('Остров «') + esc(run.isl.name) + _t('» покорён. Корона теперь горит на карте.') : _t('Ты снова доказал, что знаешь этот остров.')) : _t('Повтори уроки острова и попробуй ещё раз. У тебя получится!')) + _t('</div><button class="btn c2" data-again>Ещё раз</button><button class="btn primary">К острову</button></div></div>')));
     scr.querySelector('[data-again]').onclick = () => startTrial(run.isl);
     scr.querySelector('.btn.primary').onclick = () => maybeInterstitial(() => renderIsland(run.isl));
     show(scr);
     let delay = 400;
     if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
-    newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
+    newAch.forEach((a) => { setTimeout(() => toast(_t('🏆 Достижение: ') + a.name, 2000), delay); delay += 2200; });
   }
 
   function learnCard(deck, id) {
@@ -897,7 +910,7 @@
     const id = run.ids[i];
     qref({ item: run.deck + ':' + id, kind: 'learn' });
     const dots = run.ids.map((_, k) => '<i class="' + (k === i ? 'on' : '') + '"></i>').join('');
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button><div class="sub" style="flex:1">Узнай · ' + (i + 1) + ' из ' + run.ids.length + '</div></div><div class="learn">' + learnCard(run.deck, id) + '<div class="dots">' + dots + '</div></div><button class="btn primary">' + (i + 1 < run.ids.length ? 'Дальше' : 'Проверим себя!') + '</button></div>'));
+    const scr = sky($(_t('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button><div class="sub" style="flex:1">Узнай · ') + (i + 1) + _t(' из ') + run.ids.length + '</div></div><div class="learn">' + learnCard(run.deck, id) + '<div class="dots">' + dots + '</div></div><button class="btn primary">' + (i + 1 < run.ids.length ? _t('Дальше') : _t('Проверим себя!')) + '</button></div>'));
     scr.querySelector('.iconbtn').onclick = run.back;
     scr.querySelector('.btn').onclick = () => (i + 1 < run.ids.length ? renderLearn(run, i + 1) : renderTask(run));
     show(scr);
@@ -942,17 +955,17 @@
       if (t.item) { run.mistakes.add(t.item); srsHit(t.item, false); }
     }
     const fb = scr.querySelector('.feedback');
-    const head = correct ? (run.combo >= 3 ? 'Верно! Серия ' + run.combo + ' 🔥' : one(['Верно!', 'Отлично!', 'Так держать!', 'Супер!'])) : '';
+    const head = correct ? (run.combo >= 3 ? _t('Верно! Серия ') + run.combo + ' 🔥' : one([_t('Верно!'), _t('Отлично!'), _t('Так держать!'), _t('Супер!')])) : '';
     const next = () => { run.pos++; renderTask(run); };
     if (correct && t.deep && !t.retry) {
-      whySheet(fb, 'ok', head, t, 'Дальше', next);
+      whySheet(fb, 'ok', head, t, _t('Дальше'), next);
     } else if (correct) {
       fb.className = 'feedback show ok';
       fb.textContent = head;
       setTimeout(next, 750);
     } else {
       if (!run.daily) run.tasks.push(Object.assign({}, t, { retry: true, missed: false, opts: t.opts, ok: t.ok }));
-      whySheet(fb, 'no', 'Правильно: <b>' + esc(t.right) + '</b>', t, 'Понятно', next, run.daily ? '' : 'Вернёмся к этому в конце урока.');
+      whySheet(fb, 'no', _t('Правильно: <b>') + esc(t.right) + '</b>', t, _t('Понятно'), next, run.daily ? '' : _t('Вернёмся к этому в конце урока.'));
     }
   }
 
@@ -975,8 +988,8 @@
     const scr = taskScreen(run, box);
     if (run.ladder) return ladderLifelines(run, t, btns, scr);
     if (run.arena || run.hard || run.trial || run.tourn) return;
-    const h = $('<button class="hintbtn" aria-label="Подсказка">💡<small>AD</small></button>');
-    h.onclick = () => rewarded('Подсказка: убираем два неверных ответа', () => { removeTwo(t, btns); h.remove(); });
+    const h = $(_t('<button class="hintbtn" aria-label="Подсказка">💡<small>AD</small></button>'));
+    h.onclick = () => rewarded(_t('Подсказка: убираем два неверных ответа'), () => { removeTwo(t, btns); h.remove(); });
     scr.querySelector('.topbar').appendChild(h);
   }
   function removeTwo(t, btns) { let n = 0; shuffle(btns.map((_, j) => j)).forEach((j) => { if (j !== t.ok && n < 2 && !btns[j].disabled) { btns[j].classList.add('dim'); btns[j].disabled = true; n++; } }); }
@@ -1001,7 +1014,7 @@
   }
 
   function tTrueFalse(run, t) {
-    const box = $('<div style="display:contents"><div class="card q-card"><div class="sub">Верно или нет?</div>' + t.q + '</div><div class="tf"><button class="btn c1">Неверно</button><button class="btn c2">Верно</button></div></div>');
+    const box = $(_t('<div style="display:contents"><div class="card q-card"><div class="sub">Верно или нет?</div>') + t.q + _t('</div><div class="tf"><button class="btn c1">Неверно</button><button class="btn c2">Верно</button></div></div>'));
     const [no, yes] = box.querySelectorAll('.tf .btn');
     if (TEST) (t.truth ? yes : no).setAttribute('data-ok', '');
     let locked = false;
@@ -1029,7 +1042,7 @@
         sel.classList.add('done'); c.classList.add('done'); sel = null; left--;
         if (!left) {
           if (!errors) answered(run, t, true, scr);
-          else { run.total++; run.combo = 0; const fb = scr.querySelector('.feedback'); fb.className = 'feedback show ok'; fb.textContent = 'Все пары найдены!'; setTimeout(() => { run.pos++; renderTask(run); }, 800); }
+          else { run.total++; run.combo = 0; const fb = scr.querySelector('.feedback'); fb.className = 'feedback show ok'; fb.textContent = _t('Все пары найдены!'); setTimeout(() => { run.pos++; renderTask(run); }, 800); }
         }
       } else {
         errors++; [sel, c].forEach((x) => { x.classList.remove('sel'); x.classList.add('bad'); setTimeout(() => x.classList.remove('bad'), 350); });
@@ -1058,23 +1071,23 @@
     if (run.daily) questEvent('daily', 1);
     const lv = addXp(run.xp);
     const newAch = checkAchievements();
-    const title = run.review ? 'Повторение пройдено!' : run.daily ? 'Задание дня выполнено!' : run.hard ? 'Мастер-урок пройден!' : 'Урок пройден!';
-    const msg = !run.review && !run.daily && !run.hard && stars === 2 && acc >= 0.9 ? 'Отлично! Третья звезда ждёт в мастер-уроке: пройди этот урок ещё раз.' : run.mistakes.size ? 'Ошибки (' + run.mistakes.size + ') я отправил на остров «Повторение».' : 'Ни одной ошибки, ты молодец!';
-    const goalLine = todayXp() >= state.goal && todayXp() - run.xp < state.goal ? '<div class="goalhit">🎉 Цель дня выполнена! Серия: ' + streak() + ' дн.</div>' : '';
-    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + title + '</div>' + (run.review || run.daily ? '' : '<div class="big-stars">' + starsHtml(stars) + '</div>') + '<div class="card statrow"><div><b>' + Math.round(acc * 100) + '%</b>точность</div><div><b>+' + run.xp + '</b>опыта</div></div>' + goalLine + '<div class="sub">' + esc(msg) + '</div><button class="btn c2" data-x2>x2 опыта за рекламу <small>(AD)</small></button><button class="btn primary">Дальше</button></div></div>'));
+    const title = run.review ? _t('Повторение пройдено!') : run.daily ? _t('Задание дня выполнено!') : run.hard ? _t('Мастер-урок пройден!') : _t('Урок пройден!');
+    const msg = !run.review && !run.daily && !run.hard && stars === 2 && acc >= 0.9 ? _t('Отлично! Третья звезда ждёт в мастер-уроке: пройди этот урок ещё раз.') : run.mistakes.size ? _t('Ошибки (') + run.mistakes.size + _t(') я отправил на остров «Повторение».') : _t('Ни одной ошибки, ты молодец!');
+    const goalLine = todayXp() >= state.goal && todayXp() - run.xp < state.goal ? _t('<div class="goalhit">🎉 Цель дня выполнена! Серия: ') + streak() + _t(' дн.</div>') : '';
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + title + '</div>' + (run.review || run.daily ? '' : '<div class="big-stars">' + starsHtml(stars) + '</div>') + '<div class="card statrow"><div><b>' + Math.round(acc * 100) + _t('%</b>точность</div><div><b>+') + run.xp + _t('</b>опыта</div></div>') + goalLine + '<div class="sub">' + esc(msg) + _t('</div><button class="btn c2" data-x2>x2 опыта за рекламу <small>(AD)</small></button><button class="btn primary">Дальше</button></div></div>')));
     const x2 = scr.querySelector('[data-x2]');
-    x2.onclick = () => rewarded('Удваиваем опыт', () => { const l2 = addXp(run.xp); x2.remove(); toast('+' + run.xp + ' опыта'); if (l2.after > l2.before) levelUp(l2.after); });
+    x2.onclick = () => rewarded(_t('Удваиваем опыт'), () => { const l2 = addXp(run.xp); x2.remove(); toast('+' + run.xp + _t(' опыта')); if (l2.after > l2.before) levelUp(l2.after); });
     scr.querySelector('.btn.primary').onclick = () => maybeInterstitial(() => (run.isl && !run.review ? renderIsland(run.isl) : renderMap()));
     show(scr);
     let delay = 400;
     if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
-    newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
+    newAch.forEach((a) => { setTimeout(() => toast(_t('🏆 Достижение: ') + a.name, 2000), delay); delay += 2200; });
   }
 
   function levelUp(l) {
     const unlocked = ISLANDS.filter((i) => i.unlock === l).map((i) => '«' + i.name + '»');
     const r = RANKS.find((x) => x[0] === l);
-    toast('Новый уровень: ' + l + '!' + (r ? ' Звание: «' + r[1] + '».' : '') + (unlocked.length ? ' Открыто: ' + unlocked.join(', ') : ''), 2600);
+    toast(_t('Новый уровень: ') + l + '!' + (r ? _t(' Звание: «') + r[1] + '».' : '') + (unlocked.length ? _t(' Открыто: ') + unlocked.join(', ') : ''), 2600);
   }
 
   // ---------- spaced repetition ----------
@@ -1090,7 +1103,7 @@
   function dueReview() { const now = Date.now(); return Object.keys(state.srs).filter((k) => state.srs[k].due <= now && validKey(k)); }
   function startReview() {
     const due = dueReview().sort((a, b) => state.srs[a].due - state.srs[b].due);
-    if (!due.length) return toast('Повторять пока нечего. Пройденные карточки вернутся сюда завтра.', 2400);
+    if (!due.length) return toast(_t('Повторять пока нечего. Пройденные карточки вернутся сюда завтра.'), 2400);
     const keys = due.slice(0, 10);
     const run = newRun({ isl: ISL.review, idx: 0, ids: [], tasks: shuffle(keys.map(anyTask)), review: true, back: renderMap });
     renderTask(run);
@@ -1113,21 +1126,21 @@
   }
   // ---------- daily quests ----------
   const QUESTS = [
-    { id: 'lessons', t: (n) => 'Пройди ' + n + ' ' + (n < 5 ? 'урока' : 'уроков'), n: [2, 3], lv: 1, e: '📘' },
-    { id: 'xp', t: (n) => 'Набери ' + n + ' опыта', n: [80, 120, 160], lv: 1, e: '⭐' },
-    { id: 'perfect', t: () => 'Пройди урок без ошибок', n: [1], lv: 1, e: '💯' },
-    { id: 'review', t: (n) => 'Повтори ' + n + ' карточек', n: [5, 10], lv: 2, e: '🔁', need: () => dueReview().length >= 5 },
-    { id: 'daily', t: () => 'Выполни задание дня', n: [1], lv: 1, e: '🎯' },
-    { id: 'blitz', t: (n) => 'Дай ' + n + ' ответов в Блице', n: [8, 12, 15], lv: 2, e: '⏱️' },
-    { id: 'duel', t: () => 'Выиграй дуэль', n: [1], lv: 3, e: '⚔️' },
-    { id: 'surv', t: (n) => 'Ответь верно ' + n + ' раз в Выживании', n: [5, 8], lv: 4, e: '❤️' },
-    { id: 'riddle', t: (n) => 'Набери ' + n + ' очков в Загадках Фили', n: [120, 160], lv: 2, e: '🦉' },
-    { id: 'chrono', t: (n) => 'Набери ' + n + ' очков в Машине времени', n: [100, 150], lv: 5, e: '⏳' },
-    { id: 'ladder', t: (n) => 'Поднимись на ' + n + ' ступеней Лестницы', n: [5, 7], lv: 3, e: '🪜' },
-    { id: 'truth', t: (n) => 'Набери ' + n + ' очков в «Правде или выдумке»', n: [80, 120, 180], lv: 3, e: '🎭' },
-    { id: 'gallery', t: (n) => 'Набери ' + n + ' очков в Галерее', n: [60, 80], lv: 4, e: '🖼️' },
-    { id: 'quote', t: (n) => 'Набери ' + n + ' очков в «Кто сказал?»', n: [70, 100], lv: 2, e: '💬' },
-    { id: 'year', t: (n) => 'Набери ' + n + ' очков в «Угадай год»', n: [400, 500], lv: 5, e: '🎯' },
+    { id: 'lessons', t: (n) => _t('Пройди ') + n + ' ' + (n < 5 ? _t('урока') : _t('уроков')), n: [2, 3], lv: 1, e: '📘' },
+    { id: 'xp', t: (n) => _t('Набери ') + n + _t(' опыта'), n: [80, 120, 160], lv: 1, e: '⭐' },
+    { id: 'perfect', t: () => _t('Пройди урок без ошибок'), n: [1], lv: 1, e: '💯' },
+    { id: 'review', t: (n) => _t('Повтори ') + n + _t(' карточек'), n: [5, 10], lv: 2, e: '🔁', need: () => dueReview().length >= 5 },
+    { id: 'daily', t: () => _t('Выполни задание дня'), n: [1], lv: 1, e: '🎯' },
+    { id: 'blitz', t: (n) => _t('Дай ') + n + _t(' ответов в Блице'), n: [8, 12, 15], lv: 2, e: '⏱️' },
+    { id: 'duel', t: () => _t('Выиграй дуэль'), n: [1], lv: 3, e: '⚔️' },
+    { id: 'surv', t: (n) => _t('Ответь верно ') + n + _t(' раз в Выживании'), n: [5, 8], lv: 4, e: '❤️' },
+    { id: 'riddle', t: (n) => _t('Набери ') + n + _t(' очков в Загадках Фили'), n: [120, 160], lv: 2, e: '🦉' },
+    { id: 'chrono', t: (n) => _t('Набери ') + n + _t(' очков в Машине времени'), n: [100, 150], lv: 5, e: '⏳' },
+    { id: 'ladder', t: (n) => _t('Поднимись на ') + n + _t(' ступеней Лестницы'), n: [5, 7], lv: 3, e: '🪜' },
+    { id: 'truth', t: (n) => _t('Набери ') + n + _t(' очков в «Правде или выдумке»'), n: [80, 120, 180], lv: 3, e: '🎭' },
+    { id: 'gallery', t: (n) => _t('Набери ') + n + _t(' очков в Галерее'), n: [60, 80], lv: 4, e: '🖼️' },
+    { id: 'quote', t: (n) => _t('Набери ') + n + _t(' очков в «Кто сказал?»'), n: [70, 100], lv: 2, e: '💬' },
+    { id: 'year', t: (n) => _t('Набери ') + n + _t(' очков в «Угадай год»'), n: [400, 500], lv: 5, e: '🎯' },
   ];
   const QUEST_XP = 30, CHEST_XP = 100;
   function quests() {
@@ -1154,7 +1167,7 @@
       save();
       const before = level(state.xp).l;
       state.xp += QUEST_XP * gained; state.days[today()] = (state.days[today()] || 0) + QUEST_XP * gained; save();
-      setTimeout(() => toast('✅ Квест выполнен! +' + QUEST_XP * gained + ' опыта', 2000), 1200);
+      setTimeout(() => toast(_t('✅ Квест выполнен! +') + QUEST_XP * gained + _t(' опыта'), 2000), 1200);
       if (level(state.xp).l > before) setTimeout(() => levelUp(level(state.xp).l), 3400);
     }
   }
@@ -1166,15 +1179,15 @@
       return '<button class="quest ' + (q.done ? 'done' : '') + '" data-quest="' + q.id + '"><span class="qe">' + def.e + '</span><span class="qb"><b>' + esc(def.t(q.goal)) + '</b><span class="qbar"><i style="width:' + Math.round(100 * q.prog / q.goal) + '%"></i></span></span><small>' + (q.done ? '✓' : q.prog + '/' + q.goal) + '</small>' + (q.done ? '' : '<i class="qgo">›</i>') + '</button>';
     }).join('');
     const all = Q.list.every((q) => q.done);
-    const chest = Q.chest ? '<div class="chest open">🎁 Сундук открыт. Новые квесты завтра!</div>' : '<button class="chest ' + (all ? 'ready' : '') + '" data-chest>' + (all ? '🎁 Открыть сундук: +' + CHEST_XP + ' опыта' : '🔒 Сундук откроется, когда выполнишь все три') + '</button>';
-    return '<div class="card quests"><div class="sub" style="text-align:left">Квесты дня · +' + QUEST_XP + ' опыта за каждый</div>' + rows + chest + '</div>';
+    const chest = Q.chest ? _t('<div class="chest open">🎁 Сундук открыт. Новые квесты завтра!</div>') : '<button class="chest ' + (all ? 'ready' : '') + '" data-chest>' + (all ? _t('🎁 Открыть сундук: +') + CHEST_XP + _t(' опыта') : _t('🔒 Сундук откроется, когда выполнишь все три')) + '</button>';
+    return _t('<div class="card quests"><div class="sub" style="text-align:left">Квесты дня · +') + QUEST_XP + _t(' опыта за каждый</div>') + rows + chest + '</div>';
   }
   // a tap on a quest opens the island or mode where it is done
   function questGo(id) {
     const isl = { blitz: 'blitz', duel: 'duel', surv: 'surv', riddle: 'riddle', chrono: 'chrono', ladder: 'ladder', truth: 'truth', gallery: 'gallery', quote: 'quote', year: 'chrono' }[id];
-    if (isl && ISL[isl] && level(state.xp).l < ISL[isl].unlock) return toast('Откроется на уровне ' + ISL[isl].unlock);
+    if (isl && ISL[isl] && level(state.xp).l < ISL[isl].unlock) return toast(_t('Откроется на уровне ') + ISL[isl].unlock);
     if (id === 'review') return startReview();
-    if (id === 'daily') { if (state.daily[today()] !== undefined) return toast('Задание дня уже выполнено'); return startDaily(); }
+    if (id === 'daily') { if (state.daily[today()] !== undefined) return toast(_t('Задание дня уже выполнено')); return startDaily(); }
     if (id === 'ladder') return renderLadderIntro();
     if (MODES[id]) return renderArenaIntro(id);
     if (id === 'riddle' || id === 'chrono' || id === 'quote') return renderModeIntro(id);
@@ -1203,12 +1216,12 @@
     if (!b) return;
     b.onclick = () => {
       const Q = quests();
-      if (!Q.list.every((q) => q.done)) return toast('Сначала выполни все три квеста', 1800);
+      if (!Q.list.every((q) => q.done)) return toast(_t('Сначала выполни все три квеста'), 1800);
       Q.chest = true; save();
       const lv = addXp(CHEST_XP);
-      const m = $('<div class="modal-bg"><div class="modal"><div class="big-emoji">🎁</div><div class="title" style="font-size:22px">+' + CHEST_XP + ' опыта!</div><div class="sub">Все квесты дня выполнены. Так держать!</div><button class="btn c2">Удвоить за рекламу (AD)</button><button class="btn primary">Забрать</button></div></div>');
+      const m = $('<div class="modal-bg"><div class="modal"><div class="big-emoji">🎁</div><div class="title" style="font-size:22px">+' + CHEST_XP + _t(' опыта!</div><div class="sub">Все квесты дня выполнены. Так держать!</div><button class="btn c2">Удвоить за рекламу (AD)</button><button class="btn primary">Забрать</button></div></div>'));
       const [x2, ok] = m.querySelectorAll('.btn');
-      x2.onclick = () => { m.remove(); rewarded('Удваиваем сундук', () => { const l2 = addXp(CHEST_XP); toast('+' + CHEST_XP + ' опыта', 1600); if (l2.after > l2.before) levelUp(l2.after); rerender(); }); };
+      x2.onclick = () => { m.remove(); rewarded(_t('Удваиваем сундук'), () => { const l2 = addXp(CHEST_XP); toast('+' + CHEST_XP + _t(' опыта'), 1600); if (l2.after > l2.before) levelUp(l2.after); rerender(); }); };
       ok.onclick = () => { m.remove(); rerender(); };
       app.appendChild(m);
       if (lv.after > lv.before) setTimeout(() => levelUp(lv.after), 600);
@@ -1219,7 +1232,7 @@
   function startDaily() { const run = newRun({ isl: null, tasks: byLevel(tasksAt(DAILY_LVS, openDecks())), daily: true, back: renderMap }); renderTask(run); }
   function renderDailyIntro() {
     const done = state.daily[today()];
-    const scr = sky($('<div class="screen with-nav"><div class="title">Задание дня</div><div class="daily-col"><div class="card daily-card"><div class="big-emoji sm">🎯</div><div class="facts" style="text-align:center">' + (done !== undefined ? 'Сегодня уже выполнено, точность ' + done + '%.<br>Новое задание будет завтра.' : '10 вопросов со всех открытых островов.<br>Награда: <b>+' + XP_DAILY + ' опыта</b> сверху.') + '</div>' + (done === undefined ? '<button class="btn primary" data-start>Начать</button>' : '') + '<div class="sub">Серия дней: 🔥 ' + streak() + '</div></div>' + questsCard() + '</div></div>'));
+    const scr = sky($(_t('<div class="screen with-nav"><div class="title">Задание дня</div><div class="daily-col"><div class="card daily-card"><div class="big-emoji sm">🎯</div><div class="facts" style="text-align:center">') + (done !== undefined ? _t('Сегодня уже выполнено, точность ') + done + _t('%.<br>Новое задание будет завтра.') : _t('10 вопросов со всех открытых островов.<br>Награда: <b>+') + XP_DAILY + _t(' опыта</b> сверху.')) + '</div>' + (done === undefined ? _t('<button class="btn primary" data-start>Начать</button>') : '') + _t('<div class="sub">Серия дней: 🔥 ') + streak() + '</div></div>' + questsCard() + '</div></div>'));
     const b = scr.querySelector('[data-start]');
     if (b) b.onclick = startDaily;
     bindChest(scr, renderDailyIntro);
@@ -1230,7 +1243,7 @@
   // ---------- ladder ----------
   function renderLadderIntro() {
     const steps = LADDER_XP.map((x, i) => '<div class="lstep' + (LADDER_SAFE.includes(i) ? ' safe' : '') + '"><span>' + (i + 1) + '</span><b>' + x + '</b></div>').reverse().join('');
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">Лестница</div><div class="pill">рекорд ' + state.ladderBest + '/15</div></div><div class="ladder-intro"><div class="steps">' + steps + '</div><div class="card facts" style="font-size:15px">15 вопросов, каждый сложнее предыдущего. Одна ошибка, и подъём окончен. Ступени 5 и 10 — <b>несгораемые</b>: их опыт останется. Можно забрать опыт и уйти в любой момент.<br>Подсказки: <b>½</b> убрать два, <b>👥</b> мнение зала, <b>🦉</b> совет Фили.</div><button class="btn primary">Подняться</button></div></div>'));
+    const scr = sky($(_t('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">Лестница</div><div class="pill">рекорд ') + state.ladderBest + '/15</div></div><div class="ladder-intro"><div class="steps">' + steps + _t('</div><div class="card facts" style="font-size:15px">15 вопросов, каждый сложнее предыдущего. Одна ошибка, и подъём окончен. Ступени 5 и 10 — <b>несгораемые</b>: их опыт останется. Можно забрать опыт и уйти в любой момент.<br>Подсказки: <b>½</b> убрать два, <b>👥</b> мнение зала, <b>🦉</b> совет Фили.</div><button class="btn primary">Подняться</button></div></div>')));
     scr.querySelector('.iconbtn').onclick = renderMap;
     scr.querySelector('.btn.primary').onclick = startLadder;
     show(scr);
@@ -1246,13 +1259,13 @@
         const cand = tasksAt([lv], openDecks(), used)[0];
         if (cand && cand.kind === 'choice' && cand.opts.length === 4) t = cand;
       }
-      tasks.push(t || choice('', '<div class="q-text">Сколько планет в Солнечной системе?</div>', 'Восемь', ['Семь', 'Девять', 'Десять']));
+      tasks.push(t || choice('', _t('<div class="q-text">Сколько планет в Солнечной системе?</div>'), _t('Восемь'), [_t('Семь'), _t('Девять'), _t('Десять')]));
     });
     const run = newRun({ ladder: true, tasks, life: { half: true, hall: true, owl: true }, second: true, back: renderMap });
     renderTask(run);
   }
   function ladderTop(run) {
-    return '<div class="ladder-top"><span>Ступень ' + (run.pos + 1) + ' из 15</span><b>' + LADDER_XP[run.pos] + ' опыта</b></div>';
+    return _t('<div class="ladder-top"><span>Ступень ') + (run.pos + 1) + _t(' из 15</span><b>') + LADDER_XP[run.pos] + _t(' опыта</b></div>');
   }
   function ladderLifelines(run, t, btns, scr) {
     const bar = $('<div class="lifelines"><button data-l="half">½</button><button data-l="hall">👥</button><button data-l="owl">🦉</button></div>');
@@ -1267,7 +1280,7 @@
           if (k === 'hall') hallVote(t, btns, step, scr);
           if (k === 'owl') owlAdvice(t, btns, step, scr);
         };
-        if (run.life[k]) use(); else rewarded('Ещё одна подсказка', use);
+        if (run.life[k]) use(); else rewarded(_t('Ещё одна подсказка'), use);
       };
     });
     const ans = scr.querySelector('.answers'); ans.parentNode.insertBefore(bar, ans);
@@ -1288,78 +1301,78 @@
     const j = right || !alive.length ? t.ok : one(alive);
     const fb = scr.querySelector('.feedback');
     fb.className = 'feedback show ok';
-    fb.innerHTML = '🦉 Филя: «Я думаю, это <b>' + esc(t.opts[j].text) + '</b>' + (step > 9 ? ', но я не уверен' : '') + '»';
+    fb.innerHTML = _t('🦉 Филя: «Я думаю, это <b>') + esc(t.opts[j].text) + '</b>' + (step > 9 ? _t(', но я не уверен') : '') + '»';
   }
   function ladderAnswered(run, t, correct, scr) {
     const fb = scr.querySelector('.feedback');
     if (correct) {
       if (t.item) srsHit(t.item, true);
       fb.className = 'feedback show ok';
-      fb.textContent = 'Верно! +' + LADDER_XP[run.pos] + ' опыта';
+      fb.textContent = _t('Верно! +') + LADDER_XP[run.pos] + _t(' опыта');
       state.ladderBest = Math.max(state.ladderBest, run.pos + 1); save(); questEvent('ladder', run.pos + 1, true);
       setTimeout(() => { run.pos++; if (run.pos >= 15) return ladderWin(run); ladderBetween(run); }, 900);
     } else {
       if (t.item) srsHit(t.item, false);
-      whySheet(fb, 'no', 'Правильно: <b>' + esc(t.right) + '</b>', t, 'Дальше', () => ladderFail(run));
+      whySheet(fb, 'no', _t('Правильно: <b>') + esc(t.right) + '</b>', t, _t('Дальше'), () => ladderFail(run));
     }
   }
   function safeXp(pos) { let x = 0; LADDER_SAFE.forEach((s) => { if (pos > s) x = LADDER_XP[s]; }); return x; }
   function ladderBetween(run) {
     if (!LADDER_SAFE.includes(run.pos - 1) && run.pos % 3 !== 0) return renderTask(run);
     const got = LADDER_XP[run.pos - 1];
-    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">Ступень ' + run.pos + ' пройдена!</div><div class="card statrow"><div><b>' + got + '</b>опыта сейчас</div><div><b>' + safeXp(run.pos) + '</b>несгораемо</div></div><button class="btn c2">Забрать ' + got + ' и уйти</button><button class="btn primary">Дальше вверх</button></div></div>'));
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + _t('"><div class="title">Ступень ') + run.pos + _t(' пройдена!</div><div class="card statrow"><div><b>') + got + _t('</b>опыта сейчас</div><div><b>') + safeXp(run.pos) + _t('</b>несгораемо</div></div><button class="btn c2">Забрать ') + got + _t(' и уйти</button><button class="btn primary">Дальше вверх</button></div></div>')));
     const [take, go] = scr.querySelectorAll('.btn');
-    take.onclick = () => ladderEnd(run, got, 'Ты забрал ' + got + ' опыта на ступени ' + run.pos + '.');
+    take.onclick = () => ladderEnd(run, got, _t('Ты забрал ') + got + _t(' опыта на ступени ') + run.pos + '.');
     go.onclick = () => renderTask(run);
     show(scr);
   }
   function ladderQuit(run) {
     const got = run.pos ? LADDER_XP[run.pos - 1] : 0;
-    ladderEnd(run, got, run.pos ? 'Ты забрал ' + got + ' опыта на ступени ' + run.pos + '.' : 'Подъём отменён.');
+    ladderEnd(run, got, run.pos ? _t('Ты забрал ') + got + _t(' опыта на ступени ') + run.pos + '.' : _t('Подъём отменён.'));
   }
   function ladderFail(run) {
     if (run.second) {
-      const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Второй шанс?</div><div class="sub">Посмотри рекламу и продолжи с этой же ступени с новым вопросом.</div><button class="btn primary">Второй шанс (AD)</button><button class="btn">Нет, закончить</button></div></div>');
+      const m = $(_t('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Второй шанс?</div><div class="sub">Посмотри рекламу и продолжи с этой же ступени с новым вопросом.</div><button class="btn primary">Второй шанс (AD)</button><button class="btn">Нет, закончить</button></div></div>'));
       const [ok, no] = m.querySelectorAll('.btn');
       ok.onclick = () => { m.remove(); run.second = false; rewardedFake(() => { const t = tasksAt([run.tasks[run.pos].lv || LADDER_LVS[run.pos] || 3], openDecks())[0]; run.tasks[run.pos] = t && t.kind === 'choice' && t.opts.length === 4 ? t : run.tasks[run.pos]; renderTask(run); }); };
-      no.onclick = () => { m.remove(); const x = safeXp(run.pos); ladderEnd(run, x, 'Подъём окончен на ступени ' + (run.pos + 1) + '. Несгораемый опыт: ' + x + '.'); };
+      no.onclick = () => { m.remove(); const x = safeXp(run.pos); ladderEnd(run, x, _t('Подъём окончен на ступени ') + (run.pos + 1) + _t('. Несгораемый опыт: ') + x + '.'); };
       app.appendChild(m);
       return;
     }
     const x = safeXp(run.pos);
-    ladderEnd(run, x, 'Подъём окончен на ступени ' + (run.pos + 1) + '. Несгораемый опыт: ' + x + '.');
+    ladderEnd(run, x, _t('Подъём окончен на ступени ') + (run.pos + 1) + _t('. Несгораемый опыт: ') + x + '.');
   }
-  function ladderWin(run) { ladderEnd(run, LADDER_XP[14], 'Ты поднялся на самую вершину! 🌟'); }
+  function ladderWin(run) { ladderEnd(run, LADDER_XP[14], _t('Ты поднялся на самую вершину! 🌟')); }
   function ladderEnd(run, xp, msg) {
     const lv = addXp(xp);
     const newAch = checkAchievements();
-    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">Лестница</div><div class="card statrow"><div><b>' + run.pos + '/15</b>ступеней</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + esc(msg) + '</div><button class="btn c2">Ещё раз</button><button class="btn primary">На карту</button></div></div>'));
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + _t('"><div class="title">Лестница</div><div class="card statrow"><div><b>') + run.pos + _t('/15</b>ступеней</div><div><b>+') + xp + _t('</b>опыта</div></div><div class="sub">') + esc(msg) + _t('</div><button class="btn c2">Ещё раз</button><button class="btn primary">На карту</button></div></div>')));
     const [again, home] = scr.querySelectorAll('.btn');
     again.onclick = () => maybeInterstitial(startLadder);
     home.onclick = () => maybeInterstitial(renderMap);
     show(scr);
     let delay = 400;
     if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
-    newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
+    newAch.forEach((a) => { setTimeout(() => toast(_t('🏆 Достижение: ') + a.name, 2000), delay); delay += 2200; });
   }
 
   // ---------- arena: blitz, duel, survival ----------
   const RIVALS = [
-    { e: '🦔', name: 'Ёжик Тим', p: 0.55, spd: 0.7 },
-    { e: '🐿️', name: 'Белка Зоя', p: 0.62, spd: 0.85 },
-    { e: '🦝', name: 'Енот Бо', p: 0.68, spd: 0.95 },
-    { e: '🦫', name: 'Бобр Бруно', p: 0.74, spd: 1.05 },
-    { e: '🐼', name: 'Панда Пин', p: 0.8, spd: 1.15 },
-    { e: '🦊', name: 'Лис Финик', p: 0.85, spd: 1.3 },
-    { e: '🦅', name: 'Орёл Гром', p: 0.9, spd: 1.45 },
+    { e: '🦔', name: _t('Ёжик Тим'), p: 0.55, spd: 0.7 },
+    { e: '🐿️', name: _t('Белка Зоя'), p: 0.62, spd: 0.85 },
+    { e: '🦝', name: _t('Енот Бо'), p: 0.68, spd: 0.95 },
+    { e: '🦫', name: _t('Бобр Бруно'), p: 0.74, spd: 1.05 },
+    { e: '🐼', name: _t('Панда Пин'), p: 0.8, spd: 1.15 },
+    { e: '🦊', name: _t('Лис Финик'), p: 0.85, spd: 1.3 },
+    { e: '🦅', name: _t('Орёл Гром'), p: 0.9, spd: 1.45 },
   ];
   const MODES = {
-    blitz: { name: 'Блиц', e: '⏱️', best: () => state.blitzBest || 0,
-      rules: 'У тебя <b>60 секунд</b>. Отвечай как можно быстрее: каждый верный ответ — очко. Серия из 5 верных подряд даёт <b>+3 секунды</b>. Ошибка не отнимает очки, но тратит время.' },
-    duel: { name: 'Дуэль', e: '⚔️', best: () => state.duelWins || 0,
-      rules: '<b>10 вопросов</b> против соперника. За верный ответ 10 очков и до 10 за скорость. На каждый вопрос 10 секунд. Победишь — откроется следующий, более сильный соперник.' },
-    surv: { name: 'Выживание', e: '❤️', best: () => state.survBest || 0,
-      rules: 'У тебя <b>3 жизни</b>. Вопросы не кончаются и становятся всё сложнее, а времени на ответ всё меньше. Ошибка или конец времени — минус жизнь.' },
+    blitz: { name: _t('Блиц'), e: '⏱️', best: () => state.blitzBest || 0,
+      rules: _t('У тебя <b>60 секунд</b>. Отвечай как можно быстрее: каждый верный ответ — очко. Серия из 5 верных подряд даёт <b>+3 секунды</b>. Ошибка не отнимает очки, но тратит время.') },
+    duel: { name: _t('Дуэль'), e: '⚔️', best: () => state.duelWins || 0,
+      rules: _t('<b>10 вопросов</b> против соперника. За верный ответ 10 очков и до 10 за скорость. На каждый вопрос 10 секунд. Победишь — откроется следующий, более сильный соперник.') },
+    surv: { name: _t('Выживание'), e: '❤️', best: () => state.survBest || 0,
+      rules: _t('У тебя <b>3 жизни</b>. Вопросы не кончаются и становятся всё сложнее, а времени на ответ всё меньше. Ошибка или конец времени — минус жизнь.') },
   };
   let arenaTimer = null;
   function stopArena() { if (arenaTimer) clearInterval(arenaTimer); arenaTimer = null; }
@@ -1370,7 +1383,7 @@
       const t = tasksAt([lv], openDecks(), run.used)[0];
       if (t && (t.kind === 'choice' || t.kind === 'grid')) return t;
     }
-    return choice('', '<div class="q-text">Сколько планет в Солнечной системе?</div>', 'Восемь', ['Семь', 'Девять', 'Десять']);
+    return choice('', _t('<div class="q-text">Сколько планет в Солнечной системе?</div>'), _t('Восемь'), [_t('Семь'), _t('Девять'), _t('Десять')]);
   }
   function survDiff(run) { return run.score < 6 ? 1 : run.score < 14 ? 2 : run.score < 24 ? 3 : 4; }
   function survTime(run) { return run.score < 8 ? 15 : run.score < 18 ? 12 : run.score < 30 ? 10 : 8; }
@@ -1383,10 +1396,10 @@
       const r = state.duelRank || 0;
       extra = '<div class="rivals">' + RIVALS.map((x, i) => '<div class="rival ' + (i < r ? 'won' : i === r ? 'cur' : 'lock') + '"><span>' + x.e + '</span><small>' + esc(x.name.split(' ')[1]) + '</small>' + (i < r ? '<i>✓</i>' : '') + '</div>').join('') + '</div>';
       const rv = RIVALS[Math.min(r, RIVALS.length - 1)];
-      extra += '<div class="card vs"><div><img alt="" src="' + ART.owl + '"><b>Ты</b></div><div class="vsx">VS</div><div><span class="re">' + rv.e + '</span><b>' + esc(rv.name) + '</b></div></div>';
+      extra += '<div class="card vs"><div><img alt="" src="' + ART.owl + _t('"><b>Ты</b></div><div class="vsx">VS</div><div><span class="re">') + rv.e + '</span><b>' + esc(rv.name) + '</b></div></div>';
     }
-    const bestLine = mode === 'duel' ? 'побед ' + M.best() : 'рекорд ' + M.best();
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">' + M.e + ' ' + M.name + '</div><div class="pill">' + bestLine + '</div></div><div class="arena-intro">' + extra + '<div class="card facts" style="font-size:15px">' + M.rules + '</div>' + leagueMini() + '<button class="btn primary">' + (mode === 'duel' ? 'В бой!' : 'Начать') + '</button></div></div>'));
+    const bestLine = mode === 'duel' ? _t('побед ') + M.best() : _t('рекорд ') + M.best();
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">' + M.e + ' ' + M.name + '</div><div class="pill">' + bestLine + '</div></div><div class="arena-intro">' + extra + '<div class="card facts" style="font-size:15px">' + M.rules + '</div>' + leagueMini() + '<button class="btn primary">' + (mode === 'duel' ? _t('В бой!') : _t('Начать')) + '</button></div></div>'));
     scr.querySelector('.iconbtn').onclick = renderMap;
     scr.querySelector('.btn.primary').onclick = () => startArena(mode);
     const lm = scr.querySelector('.league-mini'); if (lm) lm.onclick = renderLeague;
@@ -1422,7 +1435,7 @@
   }
   function arenaTop(run) {
     if (run.arena === 'blitz') return '<div class="arena-top"><span class="ascore">⭐ ' + run.score + '</span><div class="abar"><i class="atime"></i></div><b class="asec">60</b></div>';
-    if (run.arena === 'duel') return '<div class="arena-top duel"><span>Ты <b class="ame">' + run.score + '</b></span><div class="abar"><i class="atime"></i></div><span class="abot">' + run.rival.e + ' <b>' + run.bot + '</b><i class="bstat"></i></span></div>';
+    if (run.arena === 'duel') return _t('<div class="arena-top duel"><span>Ты <b class="ame">') + run.score + '</b></span><div class="abar"><i class="atime"></i></div><span class="abot">' + run.rival.e + ' <b>' + run.bot + '</b><i class="bstat"></i></span></div>';
     return '<div class="arena-top"><span class="alives">' + '❤️'.repeat(run.lives) + '<span class="off">' + '🤍'.repeat(Math.max(0, 3 - run.lives)) + '</span></span><div class="abar"><i class="atime"></i></div><span class="ascore">⭐ ' + run.score + '</span></div>';
   }
   function arenaTick(run) {
@@ -1447,7 +1460,7 @@
     let pts = 0;
     if (run.botOk) pts = 10 + Math.round(10 * Math.max(0, run.qEnd - run.botAt) / 10000);
     run.botPts = pts; run.bot += pts;
-    if (live) { const b = app.querySelector('.bstat'); if (b) { b.textContent = 'ответил'; b.classList.add('on'); } }
+    if (live) { const b = app.querySelector('.bstat'); if (b) { b.textContent = _t('ответил'); b.classList.add('on'); } }
   }
   function arenaTimeout(run) {
     if (run.locked) return;
@@ -1470,8 +1483,8 @@
       if (run.done) return;
       if (correct) {
         run.score++; run.combo++;
-        if (run.combo % 5 === 0) { run.end += 3000; fb.className = 'feedback show ok'; fb.textContent = 'Серия ' + run.combo + '! +3 секунды'; }
-      } else { run.combo = 0; fb.className = 'feedback show no'; fb.innerHTML = 'Правильно: <b>' + esc(t.right) + '</b>'; }
+        if (run.combo % 5 === 0) { run.end += 3000; fb.className = 'feedback show ok'; fb.textContent = _t('Серия ') + run.combo + _t('! +3 секунды'); }
+      } else { run.combo = 0; fb.className = 'feedback show no'; fb.innerHTML = _t('Правильно: <b>') + esc(t.right) + '</b>'; }
       setTimeout(() => { if (run.done) return; run.pos++; renderTask(run); }, correct ? (run.combo % 5 === 0 ? 500 : 220) : 900);
       return;
     }
@@ -1481,24 +1494,24 @@
       if (correct) pts = 10 + Math.round(10 * Math.max(0, run.qEnd - now) / 10000);
       run.score += pts; if (correct) run.firstTry++;
       fb.className = 'feedback show ' + (correct ? 'ok' : 'no');
-      fb.innerHTML = (correct ? 'Верно! +' + pts : timeout ? 'Время вышло. Правильно: <b>' + esc(t.right) + '</b>' : 'Правильно: <b>' + esc(t.right) + '</b>') + '<br><small>' + run.rival.e + ' ' + esc(run.rival.name) + ': ' + (run.botPts ? '+' + run.botPts : 'ошибся') + '</small>';
+      fb.innerHTML = (correct ? _t('Верно! +') + pts : timeout ? _t('Время вышло. Правильно: <b>') + esc(t.right) + '</b>' : _t('Правильно: <b>') + esc(t.right) + '</b>') + '<br><small>' + run.rival.e + ' ' + esc(run.rival.name) + ': ' + (run.botPts ? '+' + run.botPts : _t('ошибся')) + '</small>';
       const me = app.querySelector('.ame'); if (me) me.textContent = run.score;
       const ab = app.querySelector('.abot b'); if (ab) ab.textContent = run.bot;
       setTimeout(() => { run.pos++; if (run.pos >= run.n) { run.done = true; stopArena(); return arenaEnd(run); } renderTask(run); }, correct ? 1100 : 1700);
       return;
     }
     // survival
-    if (correct) { run.score++; fb.className = 'feedback show ok'; fb.textContent = one(['Верно!', 'Отлично!', 'Держишься!']); }
+    if (correct) { run.score++; fb.className = 'feedback show ok'; fb.textContent = one([_t('Верно!'), _t('Отлично!'), _t('Держишься!')]); }
     else {
       run.lives--;
       fb.className = 'feedback show no';
-      fb.innerHTML = (timeout ? 'Время вышло. ' : '') + 'Правильно: <b>' + esc(t.right) + '</b>. Минус жизнь.';
+      fb.innerHTML = (timeout ? _t('Время вышло. ') : '') + _t('Правильно: <b>') + esc(t.right) + _t('</b>. Минус жизнь.');
       const lv = app.querySelector('.alives'); if (lv) lv.innerHTML = '❤️'.repeat(Math.max(0, run.lives)) + '<span class="off">' + '🤍'.repeat(Math.max(0, 3 - run.lives)) + '</span>';
     }
     setTimeout(() => {
       if (run.lives > 0) { run.pos++; return renderTask(run); }
       if (run.cont) {
-        const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Ещё одна жизнь?</div><div class="sub">Счёт: ' + run.score + '. Посмотри рекламу и продолжай.</div><button class="btn primary">+1 жизнь (AD)</button><button class="btn">Закончить</button></div></div>');
+        const m = $(_t('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Ещё одна жизнь?</div><div class="sub">Счёт: ') + run.score + _t('. Посмотри рекламу и продолжай.</div><button class="btn primary">+1 жизнь (AD)</button><button class="btn">Закончить</button></div></div>'));
         const [ok, no] = m.querySelectorAll('.btn');
         ok.onclick = () => { m.remove(); run.cont = false; rewardedFake(() => { run.lives = 1; run.pos++; renderTask(run); }); };
         no.onclick = () => { m.remove(); run.done = true; stopArena(); arenaEnd(run); };
@@ -1510,7 +1523,7 @@
   }
   function arenaQuit(run) {
     if (run.arena === 'duel' && run.pos > 0 && !run.done) {
-      const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Сдаться?</div><div class="sub">Дуэль засчитается как поражение.</div><button class="btn c1">Сдаться</button><button class="btn">Продолжить</button></div></div>');
+      const m = $(_t('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Сдаться?</div><div class="sub">Дуэль засчитается как поражение.</div><button class="btn c1">Сдаться</button><button class="btn">Продолжить</button></div></div>'));
       const [ok, no] = m.querySelectorAll('.btn');
       ok.onclick = () => { m.remove(); run.done = true; stopArena(); run.bot = Math.max(run.bot, run.score + 1); arenaEnd(run); };
       no.onclick = () => m.remove();
@@ -1526,24 +1539,24 @@
     let title = M.name, xp = 0, big = '', msg = '', rec = false;
     if (run.arena === 'blitz') {
       rec = run.score > (state.blitzBest || 0); state.blitzBest = Math.max(state.blitzBest || 0, run.score);
-      xp = Math.min(150, run.score * 5); big = '<div><b>' + run.score + '</b>ответов</div><div><b>' + state.blitzBest + '</b>рекорд</div>';
-      msg = rec ? 'Новый рекорд! 🎉' : 'Рекорд: ' + state.blitzBest + '. Попробуй побить!';
+      xp = Math.min(150, run.score * 5); big = '<div><b>' + run.score + _t('</b>ответов</div><div><b>') + state.blitzBest + _t('</b>рекорд</div>');
+      msg = rec ? _t('Новый рекорд! 🎉') : _t('Рекорд: ') + state.blitzBest + _t('. Попробуй побить!');
     } else if (run.arena === 'duel') {
       const win = run.score > run.bot, tie = run.score === run.bot;
-      title = win ? 'Победа!' : tie ? 'Ничья' : 'Поражение';
+      title = win ? _t('Победа!') : tie ? _t('Ничья') : _t('Поражение');
       xp = win ? 60 : tie ? 30 : 15;
-      big = '<div><b>' + run.score + '</b>ты</div><div><b>' + run.bot + '</b>' + esc(run.rival.name) + '</div>';
+      big = '<div><b>' + run.score + _t('</b>ты</div><div><b>') + run.bot + '</b>' + esc(run.rival.name) + '</div>';
       if (win) {
         state.duelWins = (state.duelWins || 0) + 1;
         const idx = RIVALS.indexOf(run.rival);
-        if (idx === (state.duelRank || 0) && idx < RIVALS.length - 1) { state.duelRank = idx + 1; msg = 'Открыт новый соперник: ' + RIVALS[idx + 1].e + ' ' + RIVALS[idx + 1].name + '!'; }
-        else if (idx === RIVALS.length - 1) { state.duelRank = RIVALS.length; msg = 'Ты победил самого сильного соперника! 👑'; }
-        else msg = 'Отличная игра!';
-      } else msg = tie ? 'Почти! Ещё раз?' : 'Не сдавайся, ' + run.rival.name.split(' ')[0].toLowerCase() + ' не так уж силён!';
+        if (idx === (state.duelRank || 0) && idx < RIVALS.length - 1) { state.duelRank = idx + 1; msg = _t('Открыт новый соперник: ') + RIVALS[idx + 1].e + ' ' + RIVALS[idx + 1].name + '!'; }
+        else if (idx === RIVALS.length - 1) { state.duelRank = RIVALS.length; msg = _t('Ты победил самого сильного соперника! 👑'); }
+        else msg = _t('Отличная игра!');
+      } else msg = tie ? _t('Почти! Ещё раз?') : _t('Не сдавайся, ') + run.rival.name.split(' ')[0].toLowerCase() + _t(' не так уж силён!');
     } else {
       rec = run.score > (state.survBest || 0); state.survBest = Math.max(state.survBest || 0, run.score);
-      xp = Math.min(160, run.score * 4); big = '<div><b>' + run.score + '</b>верных</div><div><b>' + state.survBest + '</b>рекорд</div>';
-      msg = rec ? 'Новый рекорд! 🎉' : 'Рекорд: ' + state.survBest + '.';
+      xp = Math.min(160, run.score * 4); big = '<div><b>' + run.score + _t('</b>верных</div><div><b>') + state.survBest + _t('</b>рекорд</div>');
+      msg = rec ? _t('Новый рекорд! 🎉') : _t('Рекорд: ') + state.survBest + '.';
     }
     state.arenaGames = (state.arenaGames || 0) + 1;
     if (run.arena === 'blitz') questEvent('blitz', run.score, true);
@@ -1552,7 +1565,7 @@
     save();
     const lv = addXp(xp);
     const newAch = checkAchievements();
-    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + M.e + ' ' + esc(title) + '</div><div class="card statrow">' + big + '<div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + esc(msg) + '</div>' + leagueMini() + '<button class="btn c2">Ещё раз</button><button class="btn primary">На карту</button></div></div>'));
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + M.e + ' ' + esc(title) + '</div><div class="card statrow">' + big + '<div><b>+' + xp + _t('</b>опыта</div></div><div class="sub">') + esc(msg) + '</div>' + leagueMini() + _t('<button class="btn c2">Ещё раз</button><button class="btn primary">На карту</button></div></div>')));
     const [again, home] = scr.querySelectorAll('.btn');
     again.onclick = () => maybeInterstitial(() => startArena(run.arena));
     home.onclick = () => maybeInterstitial(renderMap);
@@ -1560,13 +1573,13 @@
     show(scr);
     let delay = 400;
     if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
-    newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
+    newAch.forEach((a) => { setTimeout(() => toast(_t('🏆 Достижение: ') + a.name, 2000), delay); delay += 2200; });
   }
 
   // ---------- weekly league (bots, offline) ----------
-  const TIERS = [['Бронзовая', '🥉'], ['Серебряная', '🥈'], ['Золотая', '🥇'], ['Сапфировая', '💎'], ['Рубиновая', '♦️'], ['Изумрудная', '💚'], ['Алмазная', '👑']];
+  const TIERS = [[_t('Бронзовая'), '🥉'], [_t('Серебряная'), '🥈'], [_t('Золотая'), '🥇'], [_t('Сапфировая'), '💎'], [_t('Рубиновая'), '♦️'], [_t('Изумрудная'), '💚'], [_t('Алмазная'), '👑']];
   const TIER_XP = [180, 320, 500, 750, 1050, 1450, 2000];
-  const BOT_NAMES = ['Ёжик Тим', 'Белка Зоя', 'Енот Бо', 'Бобр Бруно', 'Панда Пин', 'Лис Финик', 'Заяц Скок', 'Кот Мурзик', 'Пингвин Пуф', 'Сова Сима', 'Мишка Тоша', 'Выдра Ола', 'Тюлень Бип', 'Лама Лу', 'Хомяк Хома', 'Черепаха Тиша', 'Кенгуру Ру', 'Слонёнок Бим'];
+  const BOT_NAMES = [_t('Ёжик Тим'), _t('Белка Зоя'), _t('Енот Бо'), _t('Бобр Бруно'), _t('Панда Пин'), _t('Лис Финик'), _t('Заяц Скок'), _t('Кот Мурзик'), _t('Пингвин Пуф'), _t('Сова Сима'), _t('Мишка Тоша'), _t('Выдра Ола'), _t('Тюлень Бип'), _t('Лама Лу'), _t('Хомяк Хома'), _t('Черепаха Тиша'), _t('Кенгуру Ру'), _t('Слонёнок Бим')];
   function weekStartDate(off) { const d = new Date(); d.setHours(0, 0, 0, 0); const wd = (d.getDay() + 6) % 7; d.setDate(d.getDate() - wd - 7 * (off || 0)); return d; }
   const dkey = (d) => d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
   function weekXp(start) { let s = 0; for (let i = 0; i < 7; i++) { const d = new Date(start); d.setDate(d.getDate() + i); s += state.days[dkey(d)] || 0; } return s; }
@@ -1592,13 +1605,13 @@
       if (me > 0 && place <= 3 && L.tier < TIERS.length - 1) L.tier++;
       else if (place >= 8 && L.tier > 0) L.tier--;
       L.best = Math.max(L.best || 0, L.tier);
-      L.msg = L.tier > old ? 'Повышение! Теперь ты в лиге «' + TIERS[L.tier][0] + '» ' + TIERS[L.tier][1] : L.tier < old ? 'Лига понижена до «' + TIERS[L.tier][0] + '». Вернёшь своё!' : 'Новая неделя лиги началась. Прошлое место: ' + place + '.';
+      L.msg = L.tier > old ? _t('Повышение! Теперь ты в лиге «') + TIERS[L.tier][0] + '» ' + TIERS[L.tier][1] : L.tier < old ? _t('Лига понижена до «') + TIERS[L.tier][0] + _t('». Вернёшь своё!') : _t('Новая неделя лиги началась. Прошлое место: ') + place + '.';
       L.week = week;
       save();
     }
     const frac = (Date.now() - ws.getTime()) / (7 * DAY);
     const rows = leagueBots(week, L.tier).map((b) => ({ name: b.name, xp: botNow(b, frac) }));
-    rows.push({ name: 'Ты', xp: weekXp(ws), me: true });
+    rows.push({ name: _t('Ты'), xp: weekXp(ws), me: true });
     rows.sort((a, b) => b.xp - a.xp || (a.me ? -1 : 1));
     const daysLeft = Math.max(1, Math.ceil(7 - frac * 7));
     return { L, rows, place: rows.findIndex((r) => r.me) + 1, daysLeft };
@@ -1606,7 +1619,7 @@
   function leagueMini() {
     if (level(state.xp).l < 2) return '';
     const g = league();
-    return '<button class="league-mini"><span>' + TIERS[g.L.tier][1] + '</span><b>' + TIERS[g.L.tier][0] + ' лига</b><small>место ' + g.place + ' из 10 ›</small></button>';
+    return '<button class="league-mini"><span>' + TIERS[g.L.tier][1] + '</span><b>' + TIERS[g.L.tier][0] + _t(' лига</b><small>место ') + g.place + _t(' из 10 ›</small></button>');
   }
   function renderLeague() {
     stopArena();
@@ -1615,7 +1628,7 @@
     const t = TIERS[g.L.tier];
     const rows = g.rows.map((r, i) => '<div class="lrow ' + (r.me ? 'me ' : '') + (i < 3 && g.L.tier < TIERS.length - 1 ? 'up' : i >= 7 && g.L.tier > 0 ? 'down' : '') + '"><span class="lp">' + (i + 1) + '</span><span class="ln">' + (r.me ? '<img alt="" src="' + ART.owl + '">' : '') + esc(r.name) + '</span><b>' + r.xp + '</b></div>').join('');
     const tiers = TIERS.map((x, i) => '<span class="' + (i === g.L.tier ? 'on' : i < g.L.tier ? 'past' : '') + '">' + x[1] + '</span>').join('');
-    const scr = sky($('<div class="screen with-nav"><div class="title">' + t[1] + ' ' + t[0] + ' лига</div><div class="league">' + tournCard() + '<div class="tiers">' + tiers + '</div><div class="sub">Опыт за эту неделю. До конца недели: ' + g.daysLeft + ' дн.<br>Первые три поднимутся в следующую лигу' + (g.L.tier > 0 ? ', последние три опустятся' : '') + '.</div><div class="card ltable">' + rows + '</div><div class="sub">Опыт дают уроки, задание дня, Лестница и Арена.</div></div></div>'));
+    const scr = sky($('<div class="screen with-nav"><div class="title">' + t[1] + ' ' + t[0] + _t(' лига</div><div class="league">') + tournCard() + '<div class="tiers">' + tiers + _t('</div><div class="sub">Опыт за эту неделю. До конца недели: ') + g.daysLeft + _t(' дн.<br>Первые три поднимутся в следующую лигу') + (g.L.tier > 0 ? _t(', последние три опустятся') : '') + '.</div><div class="card ltable">' + rows + _t('</div><div class="sub">Опыт дают уроки, задание дня, Лестница и Арена.</div></div></div>')));
     const tc = scr.querySelector('.tourn-mini'); if (tc) tc.onclick = renderTourn;
     show(scr);
     app.appendChild(navbar('league'));
@@ -1624,7 +1637,7 @@
 
   // ---------- seasonal events (by calendar, every year) ----------
   const SEASON_EVENTS = [
-    { id: 'newyear', name: 'Новогодний остров', e: '🎄', from: [12, 15], to: [1, 14], until: '14 января', art: 'ev_newyear', reward: 'frost', rewardName: 'Дед Мороз', ach: 'nyAll' },
+    { id: 'newyear', name: _t('Новогодний остров'), e: '🎄', from: EN ? [12, 1] : [12, 15], to: EN ? [1, 6] : [1, 14], until: EN ? 'January 6' : '14 января', art: 'ev_newyear', reward: 'frost', rewardName: _t('Дед Мороз'), ach: 'nyAll' },
   ];
   const FORCE_EVENT = /event/.test(location.hash);
   function eventAt(d) {
@@ -1649,15 +1662,15 @@
   // level of the weekly tournament follows the league: bronze/silver medium, gold/sapphire hard, higher ultra.
   // floor: no question below this level gets into the tournament.
   const TOURN_LEVELS = [
-    { name: 'средний', lvs: [2, 2, 2, 2, 2, 3, 3, 3, 3, 3], floor: 2 },
-    { name: 'сложный', lvs: [3, 3, 3, 3, 3, 3, 3, 4, 4, 4], floor: 3 },
-    { name: 'ультрасложный', lvs: [4, 4, 4, 4, 4, 4, 4, 4, 4, 4], floor: 3 },
+    { name: _t('средний'), lvs: [2, 2, 2, 2, 2, 3, 3, 3, 3, 3], floor: 2 },
+    { name: _t('сложный'), lvs: [3, 3, 3, 3, 3, 3, 3, 4, 4, 4], floor: 3 },
+    { name: _t('ультрасложный'), lvs: [4, 4, 4, 4, 4, 4, 4, 4, 4, 4], floor: 3 },
   ];
   const tournLevel = (tier) => TOURN_LEVELS[(tier || 0) < 2 ? 0 : (tier || 0) < 4 ? 1 : 2];
   const TOURN_PRIZE = [300, 200, 120, 60, 60, 30, 30, 30, 30, 30];
   const SEASON_PTS = [10, 7, 5, 3, 3, 1, 1, 1, 1, 1];
-  const SEASON_TIERS = [[4, 'Участник сезона', '🎗️', 100], [12, 'Звезда сезона', '🌟', 250], [25, 'Легенда сезона', '🏅', 500]];
-  const MONTHS = ['Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь', 'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь'];
+  const SEASON_TIERS = [[4, _t('Участник сезона'), '🎗️', 100], [12, _t('Звезда сезона'), '🌟', 250], [25, _t('Легенда сезона'), '🏅', 500]];
+  const MONTHS = [_t('Январь'), _t('Февраль'), _t('Март'), _t('Апрель'), _t('Май'), _t('Июнь'), _t('Июль'), _t('Август'), _t('Сентябрь'), _t('Октябрь'), _t('Ноябрь'), _t('Декабрь')];
   const weekNo = (ws) => Math.round((ws.getTime() - new Date(2024, 0, 1).getTime()) / (7 * DAY));
   const seasonKey = (ws) => { const d = new Date(ws); d.setDate(d.getDate() + 3); return d.getFullYear() + '-' + (d.getMonth() + 1); };
   const seasonName = (k) => { const [y, m] = k.split('-').map(Number); return MONTHS[m - 1] + ' ' + y; };
@@ -1698,7 +1711,7 @@
         if (k === cur || S.paid[k]) return;
         const t = SEASON_TIERS.filter((x) => S.seasons[k] >= x[0]).pop();
         S.paid[k] = t ? t[1] : '-';
-        if (t) { addXp(t[3]); S.seasonMsg = 'Сезон «' + seasonName(k) + '» окончен: ты ' + t[1].toLowerCase() + ' ' + t[2] + ' +' + t[3] + ' опыта'; }
+        if (t) { addXp(t[3]); S.seasonMsg = _t('Сезон «') + seasonName(k) + _t('» окончен: ты ') + t[1].toLowerCase() + ' ' + t[2] + ' +' + t[3] + _t(' опыта'); }
       });
       Object.assign(S, { week, tier, best: 0, tries: {}, theme: null });
       save();
@@ -1706,7 +1719,7 @@
     S.theme = S.theme || tournTheme(ws);
     const frac = (Date.now() - ws.getTime()) / (7 * DAY);
     const rows = tournBots(week, S.tier).map((b) => ({ name: b.name, xp: botShown(b, frac) }));
-    rows.push({ name: 'Ты', xp: S.best, me: true });
+    rows.push({ name: _t('Ты'), xp: S.best, me: true });
     rows.sort((a, b) => b.xp - a.xp || (a.me ? -1 : 1));
     const triesLeft = TOURN_TRIES + (S.extra === today() ? 1 : 0) - (S.tries[today()] || 0);
     return { S, rows, place: rows.findIndex((r) => r.me) + 1, theme: S.theme, triesLeft, daysLeft: Math.max(1, Math.ceil(7 - frac * 7)), season: cur(ws) };
@@ -1714,26 +1727,26 @@
   }
   function tournRow() {
     const g = tourn();
-    return { name: 'Турнир недели: ' + themeName(g.theme), sub: g.S.best ? 'рекорд ' + g.S.best + ', место ' + g.place + ' из 10' : '10 вопросов на скорость · приз 300 опыта', dot: !g.S.best };
+    return { name: _t('Турнир недели: ') + themeName(g.theme), sub: g.S.best ? _t('рекорд ') + g.S.best + _t(', место ') + g.place + _t(' из 10') : _t('10 вопросов на скорость · приз 300 опыта'), dot: !g.S.best };
   }
   function tournCard() {
     if (level(state.xp).l < 2) return '';
     const g = tourn();
-    return '<button class="card tourn-mini"><span class="tm-e">🏟️</span><span><b>Турнир недели: ' + esc(themeName(g.theme)) + '</b><small>' + (g.S.best ? 'Твой рекорд ' + g.S.best + ', место ' + g.place + ' из 10' : '10 вопросов на скорость · приз 🏆 и 300 опыта') + '</small></span><i>›</i></button>';
+    return _t('<button class="card tourn-mini"><span class="tm-e">🏟️</span><span><b>Турнир недели: ') + esc(themeName(g.theme)) + '</b><small>' + (g.S.best ? _t('Твой рекорд ') + g.S.best + _t(', место ') + g.place + _t(' из 10') : _t('10 вопросов на скорость · приз 🏆 и 300 опыта')) + '</small></span><i>›</i></button>';
   }
   function renderTourn() {
     stopArena();
     const g = tourn(), S = g.S;
-    if (S.last && !S.last.shown) { S.last.shown = true; save(); const L = S.last; setTimeout(() => toast('Итоги прошлого турнира: ' + L.place + ' место' + (L.place <= 3 ? ' ' + ['🏆', '🥈', '🥉'][L.place - 1] : '') + '. +' + L.prize + ' опыта', 2800), 300); }
+    if (S.last && !S.last.shown) { S.last.shown = true; save(); const L = S.last; setTimeout(() => toast(_t('Итоги прошлого турнира: ') + L.place + _t(' место') + (L.place <= 3 ? ' ' + ['🏆', '🥈', '🥉'][L.place - 1] : '') + '. +' + L.prize + _t(' опыта'), 2800), 300); }
     if (S.seasonMsg) { const m = S.seasonMsg; delete S.seasonMsg; save(); setTimeout(() => toast(m, 3000), 3300); }
     const rows = g.rows.map((r, i) => '<div class="lrow ' + (r.me ? 'me ' : '') + (i < 3 ? 'up' : '') + '"><span class="lp">' + (i < 3 && r.xp ? ['🏆', '🥈', '🥉'][i] : i + 1) + '</span><span class="ln">' + (r.me ? '<img alt="" src="' + ART.owl + '">' : '') + esc(r.name) + '</span><b>' + (r.xp || '—') + '</b></div>').join('');
     const st = SEASON_TIERS.map((x) => '<span class="' + (g.season.pts >= x[0] ? 'on' : '') + '">' + x[2] + ' ' + x[0] + '</span>').join('');
     const cups = tournCups();
-    const play = g.triesLeft > 0 ? '<button class="btn primary" data-play>Играть · попыток сегодня: ' + g.triesLeft + '</button>' : (S.extra === today() ? '<div class="sub">Попытки на сегодня кончились. Возвращайся завтра!</div>' : '<button class="btn c2" data-extra>Ещё попытка за рекламу <small>(AD)</small></button>');
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">🏟️ Турнир недели</div></div><div class="league"><div class="card facts" style="font-size:15px">Тема недели: <b>' + esc(themeName(g.theme)) + '</b>. Уровень: <b>' + tournLevel(g.S.tier).name + '</b> (по твоей лиге). ' + TOURN_N + ' вопросов, на каждый ' + TOURN_SEC + ' секунд: чем быстрее верный ответ, тем больше очков. В зачёт идёт лучшая попытка. До конца недели: ' + g.daysLeft + ' ' + plural(g.daysLeft, 'день', 'дня', 'дней') + '.<br><small>Призы: 🏆 300 опыта, 🥈 200, 🥉 120, 4–5 место 60, остальным 30.</small></div>' + play + '<div class="card ltable">' + rows + '</div><div class="card season"><div class="sub" style="text-align:left">Сезон «' + esc(seasonName(g.season.k)) + '»: <b>' + g.season.pts + '</b> очков</div><div class="tiers">' + st + '</div><div class="sub" style="text-align:left;font-size:12px">Очки сезона дают места в турнирах: 1 место 10, 2 место 7, 3 место 5. В конце месяца — звание сезона и опыт.<br>Твои кубки: 🏆 ' + cups[0] + ' · 🥈 ' + cups[1] + ' · 🥉 ' + cups[2] + '</div></div></div></div>'));
+    const play = g.triesLeft > 0 ? _t('<button class="btn primary" data-play>Играть · попыток сегодня: ') + g.triesLeft + '</button>' : (S.extra === today() ? _t('<div class="sub">Попытки на сегодня кончились. Возвращайся завтра!</div>') : _t('<button class="btn c2" data-extra>Ещё попытка за рекламу <small>(AD)</small></button>'));
+    const scr = sky($(_t('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">🏟️ Турнир недели</div></div><div class="league"><div class="card facts" style="font-size:15px">Тема недели: <b>') + esc(themeName(g.theme)) + _t('</b>. Уровень: <b>') + tournLevel(g.S.tier).name + _t('</b> (по твоей лиге). ') + TOURN_N + _t(' вопросов, на каждый ') + TOURN_SEC + _t(' секунд: чем быстрее верный ответ, тем больше очков. В зачёт идёт лучшая попытка. До конца недели: ') + g.daysLeft + ' ' + plural(g.daysLeft, _t('день'), _t('дня'), _t('дней')) + _t('.<br><small>Призы: 🏆 300 опыта, 🥈 200, 🥉 120, 4–5 место 60, остальным 30.</small></div>') + play + '<div class="card ltable">' + rows + _t('</div><div class="card season"><div class="sub" style="text-align:left">Сезон «') + esc(seasonName(g.season.k)) + '»: <b>' + g.season.pts + _t('</b> очков</div><div class="tiers">') + st + _t('</div><div class="sub" style="text-align:left;font-size:12px">Очки сезона дают места в турнирах: 1 место 10, 2 место 7, 3 место 5. В конце месяца — звание сезона и опыт.<br>Твои кубки: 🏆 ') + cups[0] + ' · 🥈 ' + cups[1] + ' · 🥉 ' + cups[2] + '</div></div></div></div>'));
     scr.querySelector('.iconbtn').onclick = () => (window.Compete ? window.Compete.hub() : renderLeague());
     const pb = scr.querySelector('[data-play]'); if (pb) pb.onclick = startTourn;
-    const xb = scr.querySelector('[data-extra]'); if (xb) xb.onclick = () => rewarded('Ещё одна попытка в турнире', () => { S.extra = today(); save(); renderTourn(); });
+    const xb = scr.querySelector('[data-extra]'); if (xb) xb.onclick = () => rewarded(_t('Ещё одна попытка в турнире'), () => { S.extra = today(); save(); renderTourn(); });
     show(scr);
   }
   function startTourn() {
@@ -1743,7 +1756,7 @@
     g.S.tries[today()] = (g.S.tries[today()] || 0) + 1; save();
     renderTask(newRun({ tourn: true, deck: d, ids: [], tasks, score: 0, back: renderTourn }));
   }
-  function tournTop(run) { return '<div class="ladder-top"><span>' + (run.pos + 1) + ' из ' + run.tasks.length + '</span><b>⭐ ' + run.score + '</b></div>'; }
+  function tournTop(run) { return '<div class="ladder-top"><span>' + (run.pos + 1) + _t(' из ') + run.tasks.length + '</span><b>⭐ ' + run.score + '</b></div>'; }
   function tournTimer(run, t) {
     clearTimeout(run.tm);
     const pos = run.pos, scr = app.querySelector('.screen');
@@ -1754,7 +1767,7 @@
       if (run.quit || run.pos !== pos || run.lock === pos) return;
       scr.querySelectorAll('.task button').forEach((b) => (b.disabled = true));
       if (t.kind === 'choice' && t.ok >= 0) { const bs = scr.querySelectorAll('.answers .btn'); if (bs[t.ok]) bs[t.ok].classList.add('good'); }
-      tournAnswered(run, t, false, scr, 'Время вышло!');
+      tournAnswered(run, t, false, scr, _t('Время вышло!'));
     }, TOURN_SEC * 1000);
   }
   function tournAnswered(run, t, correct, scr, why) {
@@ -1769,9 +1782,9 @@
       const left = Math.max(0, TOURN_SEC - (Date.now() - run.qStart) / 1000), pts = 50 + Math.round(left * 5);
       run.score += pts; run.firstTry++;
       const sb = scr.querySelector('.ladder-top b'); if (sb) sb.textContent = '⭐ ' + run.score;
-      fb.className = 'feedback show ok'; fb.textContent = 'Верно! +' + pts;
+      fb.className = 'feedback show ok'; fb.textContent = _t('Верно! +') + pts;
       setTimeout(next, 700);
-    } else whySheet(fb, 'no', (why ? why + ' ' : '') + 'Правильно: <b>' + esc(t.right || '') + '</b>', t, run.pos + 1 < run.tasks.length ? 'Дальше' : 'Итоги', next);
+    } else whySheet(fb, 'no', (why ? why + ' ' : '') + _t('Правильно: <b>') + esc(t.right || '') + '</b>', t, run.pos + 1 < run.tasks.length ? _t('Дальше') : _t('Итоги'), next);
   }
   function tournEnd(run) {
     clearTimeout(run.tm); run.quit = true;
@@ -1779,49 +1792,49 @@
     g.S.best = Math.max(g.S.best, run.score); save();
     const xp = Math.round(run.score / 10), lv = addXp(xp);
     const g2 = tourn(), newAch = checkAchievements();
-    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">🏟️ Турнир: ' + esc(themeName(g2.theme)) + '</div><div class="card statrow"><div><b>' + run.firstTry + '/' + run.tasks.length + '</b>верно</div><div><b>' + run.score + '</b>очков</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + (rec ? 'Новый рекорд недели! Ты на ' + g2.place + ' месте из 10.' : 'Рекорд недели: ' + g2.S.best + '. Место: ' + g2.place + ' из 10.') + '</div><button class="btn primary">К таблице турнира</button></div></div>'));
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + _t('"><div class="title">🏟️ Турнир: ') + esc(themeName(g2.theme)) + '</div><div class="card statrow"><div><b>' + run.firstTry + '/' + run.tasks.length + _t('</b>верно</div><div><b>') + run.score + _t('</b>очков</div><div><b>+') + xp + _t('</b>опыта</div></div><div class="sub">') + (rec ? _t('Новый рекорд недели! Ты на ') + g2.place + _t(' месте из 10.') : _t('Рекорд недели: ') + g2.S.best + _t('. Место: ') + g2.place + _t(' из 10.')) + _t('</div><button class="btn primary">К таблице турнира</button></div></div>')));
     scr.querySelector('.btn.primary').onclick = () => maybeInterstitial(renderTourn);
     show(scr);
     let delay = 400;
     if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
-    newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
+    newAch.forEach((a) => { setTimeout(() => toast(_t('🏆 Достижение: ') + a.name, 2000), delay); delay += 2200; });
   }
 
   // ---------- riddles («Загадки Фили») & chronology («Машина времени») ----------
   let RIDDLES = [], EVENTS = [], TRUTH = [], QUOTES = [];
-  const yearStr = (y) => (y < 0 ? -y + ' до н. э.' : y + '');
+  const yearStr = (y) => (y < 0 ? -y + _t(' до н. э.') : y + '');
   const CHRONO_LV = [
-    { name: 'Новичок', e: '🕰️', d: 'события разных эпох', gap: 80, span: 99999 },
-    { name: 'Знаток', e: '🏺', d: 'события в пределах трёх веков', gap: 8, span: 300 },
-    { name: 'Эксперт', e: '🎓', d: 'события в пределах 60 лет', gap: 1, span: 60 },
+    { name: _t('Новичок'), e: '🕰️', d: _t('события разных эпох'), gap: 80, span: 99999 },
+    { name: _t('Знаток'), e: '🏺', d: _t('события в пределах трёх веков'), gap: 8, span: 300 },
+    { name: _t('Эксперт'), e: '🎓', d: _t('события в пределах 60 лет'), gap: 1, span: 60 },
   ];
   const CHRONO_NEED = 150;
   const chronoLv = () => state.chronoLv || (state.chronoLv = [state.chronoBest || 0, 0, 0]);
   function renderModeIntro(mode) {
     const M = mode === 'quote'
-      ? { e: '💬', name: 'Кто сказал?', best: state.quoteBest || 0, rules: 'Знаменитая фраза и четыре имени: угадай, <b>кто это сказал или написал</b>. За верный ответ — <b>10 очков</b>, с третьего верного подряд — ещё 5 за каждый. В раунде 10 фраз, после ответа — короткая история цитаты.' }
+      ? { e: '💬', name: _t('Кто сказал?'), best: state.quoteBest || 0, rules: _t('Знаменитая фраза и четыре имени: угадай, <b>кто это сказал или написал</b>. За верный ответ — <b>10 очков</b>, с третьего верного подряд — ещё 5 за каждый. В раунде 10 фраз, после ответа — короткая история цитаты.') }
       : mode === 'riddle'
-      ? { e: '🦉', name: 'Загадки Фили', best: state.riddleBest || 0, rules: 'Филя загадывает загадку и даёт <b>подсказки по одной</b>. Угадал с первой — <b>30 очков</b>, со второй — 20, с третьей — 10. В раунде 8 загадок.' }
-      : { e: '⏳', name: 'Машина времени', best: state.chronoBest || 0, rules: 'Расставь 4 события <b>по порядку</b>: нажимай от самого древнего к самому новому. За каждое событие на своём месте — 10 очков, за все четыре — ещё 10. В раунде 6 заданий. В базе ' + EVENTS.length + ' событий.' };
+      ? { e: '🦉', name: _t('Загадки Фили'), best: state.riddleBest || 0, rules: _t('Филя загадывает загадку и даёт <b>подсказки по одной</b>. Угадал с первой — <b>30 очков</b>, со второй — 20, с третьей — 10. В раунде 8 загадок.') }
+      : { e: '⏳', name: _t('Машина времени'), best: state.chronoBest || 0, rules: _t('Расставь 4 события <b>по порядку</b>: нажимай от самого древнего к самому новому. За каждое событие на своём месте — 10 очков, за все четыре — ещё 10. В раунде 6 заданий. В базе ') + EVENTS.length + _t(' событий.') };
     let rows = '';
     if (mode === 'chrono') {
       const b = chronoLv();
       rows = '<div class="lessons chrono-lv">' + CHRONO_LV.map((L, i) => {
         const open = i === 0 || b[i - 1] >= CHRONO_NEED;
-        return '<button class="lesson-row ' + (open ? '' : 'locked') + '" data-l="' + i + '"><span class="num">' + (open ? L.e : '🔒') + '</span><span class="flags"><span class="ltitle">' + L.name + '</span><small>' + (open ? L.d + (b[i] ? ' · рекорд ' + b[i] : '') : 'нужно ' + CHRONO_NEED + ' очков на уровне «' + CHRONO_LV[i - 1].name + '»') + '</small></span></button>';
-      }).join('') + '<button class="lesson-row" data-y="1"><span class="num">🎯</span><span class="flags"><span class="ltitle">Угадай год</span><small>двигай ползунок: чем ближе, тем больше очков' + (state.yearBest ? ' · рекорд ' + state.yearBest : '') + '</small></span></button></div>';
+        return '<button class="lesson-row ' + (open ? '' : 'locked') + '" data-l="' + i + '"><span class="num">' + (open ? L.e : '🔒') + '</span><span class="flags"><span class="ltitle">' + L.name + '</span><small>' + (open ? L.d + (b[i] ? _t(' · рекорд ') + b[i] : '') : _t('нужно ') + CHRONO_NEED + _t(' очков на уровне «') + CHRONO_LV[i - 1].name + '»') + '</small></span></button>';
+      }).join('') + _t('<button class="lesson-row" data-y="1"><span class="num">🎯</span><span class="flags"><span class="ltitle">Угадай год</span><small>двигай ползунок: чем ближе, тем больше очков') + (state.yearBest ? _t(' · рекорд ') + state.yearBest : '') + '</small></span></button></div>';
     }
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">' + M.e + ' ' + M.name + '</div><div class="pill">рекорд ' + M.best + '</div></div><div class="arena-intro"><div class="card facts" style="font-size:15px">' + M.rules + '</div>' + (mode === 'chrono' ? rows : leagueMini() + '<button class="btn primary">Начать</button>' + (mode === 'riddle' && QUOTES.length && !(ART.map_sky && ART.map_isl) ? '<div class="lessons"><button class="lesson-row" data-q="1"><span class="num">💬</span><span class="flags"><span class="ltitle">Кто сказал?</span><small>угадай автора знаменитой фразы' + (state.quoteBest ? ' · рекорд ' + state.quoteBest : '') + '</small></span></button></div>' : '')) + '</div></div>'));
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">' + M.e + ' ' + M.name + _t('</div><div class="pill">рекорд ') + M.best + '</div></div><div class="arena-intro"><div class="card facts" style="font-size:15px">' + M.rules + '</div>' + (mode === 'chrono' ? rows : leagueMini() + _t('<button class="btn primary">Начать</button>') + (mode === 'riddle' && QUOTES.length && !(ART.map_sky && ART.map_isl) ? _t('<div class="lessons"><button class="lesson-row" data-q="1"><span class="num">💬</span><span class="flags"><span class="ltitle">Кто сказал?</span><small>угадай автора знаменитой фразы') + (state.quoteBest ? _t(' · рекорд ') + state.quoteBest : '') + '</small></span></button></div>' : '')) + '</div></div>'));
     scr.querySelector('.iconbtn').onclick = renderMap;
     if (mode === 'riddle') scr.querySelector('.btn.primary').onclick = startRiddles;
     if (mode === 'quote') scr.querySelector('.btn.primary').onclick = startQuotes;
-    scr.querySelectorAll('[data-l]').forEach((el) => (el.onclick = () => { if (el.classList.contains('locked')) return toast('Сначала набери ' + CHRONO_NEED + ' очков на предыдущем уровне'); startChrono(+el.dataset.l); }));
+    scr.querySelectorAll('[data-l]').forEach((el) => (el.onclick = () => { if (el.classList.contains('locked')) return toast(_t('Сначала набери ') + CHRONO_NEED + _t(' очков на предыдущем уровне')); startChrono(+el.dataset.l); }));
     const yb = scr.querySelector('[data-y]'); if (yb) yb.onclick = startYear;
     const qb = scr.querySelector('[data-q]'); if (qb) qb.onclick = startQuotes;
     const lm = scr.querySelector('.league-mini'); if (lm) lm.onclick = renderLeague;
     show(scr);
   }
-  function modeTop(run, n) { return '<div class="ladder-top"><span>' + (run.pos + 1) + ' из ' + n + '</span><b>⭐ ' + run.score + '</b></div>'; }
+  function modeTop(run, n) { return '<div class="ladder-top"><span>' + (run.pos + 1) + _t(' из ') + n + '</span><b>⭐ ' + run.score + '</b></div>'; }
 
   // mini-games: a round goes from easy to hard by the lv of the item
   const easyFirst = (list) => list.slice().sort((a, b) => (a.lv || 2) - (b.lv || 2));
@@ -1833,7 +1846,7 @@
     const others = pick(RIDDLES.filter((x) => x.cat === r.cat && x.a !== r.a), 3).map((x) => x.a);
     const opts = shuffle([r.a].concat(others));
     qref({ item: 'riddle:' + r.a, kind: 'riddle', ans: r.a, opts, why: r.clues.join(' / ') });
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.list.length) + '</div><div class="task"><div class="card q-card riddle"><div class="sub">Загадка · ' + esc(r.cat.toLowerCase()) + '</div><div class="clues"></div><button class="btn c3 more">Ещё подсказка (−10)</button></div><div class="answers"></div><div class="feedback"></div></div></div>'));
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.list.length) + _t('</div><div class="task"><div class="card q-card riddle"><div class="sub">Загадка · ') + esc(r.cat.toLowerCase()) + _t('</div><div class="clues"></div><button class="btn c3 more">Ещё подсказка (−10)</button></div><div class="answers"></div><div class="feedback"></div></div></div>')));
     scr.querySelector('.iconbtn').onclick = renderMap;
     const clues = scr.querySelector('.clues'), more = scr.querySelector('.more');
     const draw = () => { const i = clues.children.length; if (i < shown) clues.appendChild($('<p class="clue"><b>' + (i + 1) + '.</b> ' + esc(r.clues[i]) + '</p>')); if (shown >= 3) more.remove(); };
@@ -1850,7 +1863,7 @@
         const pts = ok ? 40 - shown * 10 : 0;
         run.score += pts;
         fb.className = 'feedback show ' + (ok ? 'ok' : 'no');
-        fb.innerHTML = ok ? r.e + ' Верно! +' + pts : 'Это ' + r.e + ' <b>' + esc(r.a) + '</b>';
+        fb.innerHTML = ok ? r.e + _t(' Верно! +') + pts : _t('Это ') + r.e + ' <b>' + esc(r.a) + '</b>';
         setTimeout(() => { run.pos++; renderRiddle(run); }, ok ? 1000 : 1800);
       };
       ans.appendChild(b);
@@ -1876,7 +1889,7 @@
     const set = chronoSet(run), order = set.slice().sort((a, b) => a.y - b.y), cards = shuffle(set);
     const picked = [];
     qref({ item: 'chrono', kind: 'chrono', ans: order.map((e) => e.t + ' — ' + yearStr(e.y)).join('; ') });
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.n) + '</div><div class="task"><div class="card q-card"><div class="q-text" style="font-size:20px">Нажимай по порядку:<br>от самого древнего к новому</div></div><div class="chrono"></div><div class="feedback"></div></div></div>'));
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.n) + _t('</div><div class="task"><div class="card q-card"><div class="q-text" style="font-size:20px">Нажимай по порядку:<br>от самого древнего к новому</div></div><div class="chrono"></div><div class="feedback"></div></div></div>')));
     scr.querySelector('.iconbtn').onclick = renderMap;
     const box = scr.querySelector('.chrono');
     const els = cards.map((ev) => {
@@ -1904,8 +1917,8 @@
       run.score += pts;
       const fb = scr.querySelector('.feedback');
       fb.className = 'feedback show ' + (right === 4 ? 'ok' : right >= 2 ? 'ok' : 'no');
-      fb.innerHTML = (right === 4 ? 'Идеально! ' : 'На своём месте: ' + right + ' из 4. ') + '+' + pts + '<br><small>Цифра на карточке — правильное место.</small>';
-      const nx = $('<button class="btn primary">Дальше</button>');
+      fb.innerHTML = (right === 4 ? _t('Идеально! ') : _t('На своём месте: ') + right + _t(' из 4. ')) + '+' + pts + _t('<br><small>Цифра на карточке — правильное место.</small>');
+      const nx = $(_t('<button class="btn primary">Дальше</button>'));
       nx.onclick = () => { run.pos++; renderChrono(run); };
       scr.querySelector('.task').appendChild(nx);
     }
@@ -1917,7 +1930,7 @@
     let rec = run.score > (state[key] || 0), unlocked = '';
     if (mode === 'chrono') {
       const b = chronoLv(); rec = run.score > b[run.lv];
-      if (run.lv < 2 && b[run.lv] < CHRONO_NEED && run.score >= CHRONO_NEED) unlocked = 'Открыт уровень «' + CHRONO_LV[run.lv + 1].name + '»! 🎉';
+      if (run.lv < 2 && b[run.lv] < CHRONO_NEED && run.score >= CHRONO_NEED) unlocked = _t('Открыт уровень «') + CHRONO_LV[run.lv + 1].name + '»! 🎉';
       b[run.lv] = Math.max(b[run.lv], run.score);
     }
     state[key] = Math.max(state[key] || 0, run.score); save();
@@ -1925,15 +1938,15 @@
     const xp = Math.round(run.score / (mode === 'riddle' ? 2.5 : 2.4)) + (mode === 'chrono' ? run.lv * 10 : 0);
     const lv = addXp(xp);
     const newAch = checkAchievements();
-    const name = mode === 'riddle' ? '🦉 Загадки Фили' : '⏳ ' + CHRONO_LV[run.lv].name;
-    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + name + '</div><div class="card statrow"><div><b>' + run.score + '</b>очков</div><div><b>' + state[key] + '</b>рекорд</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + (unlocked || (rec ? 'Новый рекорд! 🎉' : 'Попробуй побить рекорд!')) + '</div><button class="btn c2">Ещё раз</button><button class="btn primary">На карту</button></div></div>'));
+    const name = mode === 'riddle' ? _t('🦉 Загадки Фили') : '⏳ ' + CHRONO_LV[run.lv].name;
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + name + '</div><div class="card statrow"><div><b>' + run.score + _t('</b>очков</div><div><b>') + state[key] + _t('</b>рекорд</div><div><b>+') + xp + _t('</b>опыта</div></div><div class="sub">') + (unlocked || (rec ? _t('Новый рекорд! 🎉') : _t('Попробуй побить рекорд!'))) + _t('</div><button class="btn c2">Ещё раз</button><button class="btn primary">На карту</button></div></div>')));
     const [again, home] = scr.querySelectorAll('.btn');
     again.onclick = () => maybeInterstitial(() => (mode === 'riddle' ? startRiddles() : startChrono(run.lv)));
     home.onclick = () => maybeInterstitial(renderMap);
     show(scr);
     let delay = 400;
     if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
-    newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
+    newAch.forEach((a) => { setTimeout(() => toast(_t('🏆 Достижение: ') + a.name, 2000), delay); delay += 2200; });
   }
 
 
@@ -1946,7 +1959,7 @@
     const ev = run.list[run.pos], E = YEAR_ERA(ev.y);
     let v = Math.round((E.lo + E.hi) / 2);
     qref({ item: 'timeline:' + ev.t, kind: 'year', ans: yearStr(ev.y) });
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.n) + '</div><div class="task"><div class="card q-card"><div class="sub">В каком году?</div><div class="q-text" style="font-size:20px">' + ev.e + ' ' + esc(ev.t) + '</div></div><div class="card yg"><div class="yg-val"></div><input type="range" min="' + E.lo + '" max="' + E.hi + '" step="1" value="' + v + '"' + (TEST ? ' data-y="' + ev.y + '"' : '') + '><div class="yg-ends"><span>' + yearStr(E.lo) + '</span><span>' + yearStr(E.hi) + '</span></div><div class="yg-steps"><button class="btn c3" data-d="-10">−10</button><button class="btn c3" data-d="-1">−1</button><button class="btn c3" data-d="1">+1</button><button class="btn c3" data-d="10">+10</button></div></div><button class="btn primary yg-go">Ответить</button><div class="feedback"></div></div></div>'));
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.n) + _t('</div><div class="task"><div class="card q-card"><div class="sub">В каком году?</div><div class="q-text" style="font-size:20px">') + ev.e + ' ' + esc(ev.t) + '</div></div><div class="card yg"><div class="yg-val"></div><input type="range" min="' + E.lo + '" max="' + E.hi + '" step="1" value="' + v + '"' + (TEST ? ' data-y="' + ev.y + '"' : '') + '><div class="yg-ends"><span>' + yearStr(E.lo) + '</span><span>' + yearStr(E.hi) + _t('</span></div><div class="yg-steps"><button class="btn c3" data-d="-10">−10</button><button class="btn c3" data-d="-1">−1</button><button class="btn c3" data-d="1">+1</button><button class="btn c3" data-d="10">+10</button></div></div><button class="btn primary yg-go">Ответить</button><div class="feedback"></div></div></div>')));
     scr.querySelector('.iconbtn').onclick = () => renderModeIntro('chrono');
     const rng = scr.querySelector('input'), val = scr.querySelector('.yg-val');
     const draw = () => (val.textContent = yearStr(v));
@@ -1961,14 +1974,14 @@
       run.score += pts;
       const fb = scr.querySelector('.feedback');
       fb.className = 'feedback show ' + (pts >= 50 ? 'ok' : 'no');
-      fb.innerHTML = (diff === 0 ? '🎯 Точно в год! ' : diff <= E.tol / 8 ? 'Очень близко! ' : '') + 'Правильно: <b>' + yearStr(ev.y) + '</b>' + (diff ? ', ты ошибся на ' + diff + ' ' + plural(diff, 'год', 'года', 'лет') : '') + '. +' + pts;
+      fb.innerHTML = (diff === 0 ? _t('🎯 Точно в год! ') : diff <= E.tol / 8 ? _t('Очень близко! ') : '') + _t('Правильно: <b>') + yearStr(ev.y) + '</b>' + (diff ? _t(', ты ошибся на ') + diff + ' ' + plural(diff, _t('год'), _t('года'), _t('лет')) : '') + '. +' + pts;
       rng.disabled = true; scr.querySelectorAll('.yg-steps .btn').forEach((b) => (b.disabled = true));
-      e.target.textContent = 'Дальше'; e.target.onclick = () => { run.pos++; renderYear(run); };
+      e.target.textContent = _t('Дальше'); e.target.onclick = () => { run.pos++; renderYear(run); };
       scr.querySelector('.ladder-top b').textContent = '⭐ ' + run.score;
     };
     show(scr);
   }
-  function plural(n, a, b, c) { const m = n % 100, k = n % 10; return m >= 11 && m <= 14 ? c : k === 1 ? a : k >= 2 && k <= 4 ? b : c; }
+  function plural(n, a, b, c) { if (EN) return n === 1 ? a : c; const m = n % 100, k = n % 10; return m >= 11 && m <= 14 ? c : k === 1 ? a : k >= 2 && k <= 4 ? b : c; }
   function yearEnd(run) {
     const rec = run.score > (state.yearBest || 0);
     state.yearBest = Math.max(state.yearBest || 0, run.score); state.yearExact = (state.yearExact || 0) + run.exact; save();
@@ -1976,14 +1989,14 @@
     const xp = Math.round(run.score / 6);
     const lv = addXp(xp);
     const newAch = checkAchievements();
-    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">🎯 Угадай год</div><div class="card statrow"><div><b>' + run.score + '</b>очков</div><div><b>' + run.exact + '</b>в точку</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + (rec ? 'Новый рекорд! 🎉' : 'Рекорд: ' + state.yearBest) + '</div><button class="btn c2">Ещё раз</button><button class="btn primary">Назад</button></div></div>'));
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + _t('"><div class="title">🎯 Угадай год</div><div class="card statrow"><div><b>') + run.score + _t('</b>очков</div><div><b>') + run.exact + _t('</b>в точку</div><div><b>+') + xp + _t('</b>опыта</div></div><div class="sub">') + (rec ? _t('Новый рекорд! 🎉') : _t('Рекорд: ') + state.yearBest) + _t('</div><button class="btn c2">Ещё раз</button><button class="btn primary">Назад</button></div></div>')));
     const [again, home] = scr.querySelectorAll('.btn');
     again.onclick = () => maybeInterstitial(startYear);
     home.onclick = () => maybeInterstitial(() => renderModeIntro('chrono'));
     show(scr);
     let delay = 400;
     if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
-    newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
+    newAch.forEach((a) => { setTimeout(() => toast(_t('🏆 Достижение: ') + a.name, 2000), delay); delay += 2200; });
   }
 
 
@@ -1997,7 +2010,7 @@
     if (pool.length < 3) pool = [...new Set(QUOTES.filter((x) => x.a !== q.a).map((x) => x.a))];
     const opts = shuffle([q.a].concat(pick(pool, 3)));
     qref({ item: 'quotes:' + q.a, kind: 'quote', ans: q.a, opts, why: q.s });
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.list.length) + '</div><div class="task"><div class="card q-card tf-card"><div class="sub">Кто сказал или написал?</div><div class="q-text">«' + esc(q.q.replace(/[.]$/, '')) + '»</div></div><div class="answers"></div><div class="tf-out"></div></div></div>'));
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.list.length) + _t('</div><div class="task"><div class="card q-card tf-card"><div class="sub">Кто сказал или написал?</div><div class="q-text">«') + esc(q.q.replace(/[.]$/, '')) + '»</div></div><div class="answers"></div><div class="tf-out"></div></div></div>'));
     scr.querySelector('.iconbtn').onclick = () => renderModeIntro('quote');
     let locked = false;
     const ans = scr.querySelector('.answers');
@@ -2010,7 +2023,7 @@
         if (!ok) btns[opts.indexOf(q.a)].classList.add('good');
         if (ok) { run.streak++; run.right++; run.score += 10 + (run.streak >= 3 ? 5 : 0); } else run.streak = 0;
         const out = scr.querySelector('.tf-out');
-        out.innerHTML = '<div class="card tf-why"><b>' + (ok ? '✓ ' : '✗ ') + esc(q.a) + '</b><p>' + esc(q.s) + '</p><button class="btn primary">Дальше</button></div>';
+        out.innerHTML = '<div class="card tf-why"><b>' + (ok ? '✓ ' : '✗ ') + esc(q.a) + '</b><p>' + esc(q.s) + _t('</p><button class="btn primary">Дальше</button></div>');
         ans.style.display = 'none';
         out.querySelector('.btn').onclick = () => { run.pos++; renderQuote(run); };
         scr.querySelector('.ladder-top b').textContent = '⭐ ' + run.score;
@@ -2027,20 +2040,20 @@
     const xp = Math.round(run.score / 2);
     const lv = addXp(xp);
     const newAch = checkAchievements();
-    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">💬 Кто сказал?</div><div class="card statrow"><div><b>' + run.right + '/10</b>верно</div><div><b>' + run.score + '</b>очков</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + (rec ? 'Новый рекорд! 🎉' : 'Рекорд: ' + state.quoteBest) + '</div><button class="btn c2">Ещё раз</button><button class="btn primary">Назад</button></div></div>'));
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + _t('"><div class="title">💬 Кто сказал?</div><div class="card statrow"><div><b>') + run.right + _t('/10</b>верно</div><div><b>') + run.score + _t('</b>очков</div><div><b>+') + xp + _t('</b>опыта</div></div><div class="sub">') + (rec ? _t('Новый рекорд! 🎉') : _t('Рекорд: ') + state.quoteBest) + _t('</div><button class="btn c2">Ещё раз</button><button class="btn primary">Назад</button></div></div>')));
     const [again, home] = scr.querySelectorAll('.btn');
     again.onclick = () => maybeInterstitial(startQuotes);
     home.onclick = () => maybeInterstitial(() => renderModeIntro('quote'));
     show(scr);
     let delay = 400;
     if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
-    newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
+    newAch.forEach((a) => { setTimeout(() => toast(_t('🏆 Достижение: ') + a.name, 2000), delay); delay += 2200; });
   }
 
   // ---------- «Правда или выдумка»: survival with 3 lives ----------
   function renderTruthIntro() {
     const seen = Object.keys(state.truthSeen || {}).length;
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">🎭 Правда или выдумка</div><div class="pill">рекорд ' + (state.truthBest || 0) + '</div></div><div class="arena-intro"><div class="card facts" style="font-size:15px">Филя рассказывает удивительные факты и популярные мифы. Реши, <b>правда это или выдумка</b>. У тебя <b>3 жизни</b>. Каждый верный ответ даёт 10 очков, а серия поднимает множитель: с 3 подряд ×2, с 6 подряд ×3.<br><small>Изучено: ' + seen + ' из ' + TRUTH.length + '</small></div>' + leagueMini() + '<button class="btn primary">Начать</button></div></div>'));
+    const scr = sky($(_t('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">🎭 Правда или выдумка</div><div class="pill">рекорд ') + (state.truthBest || 0) + _t('</div></div><div class="arena-intro"><div class="card facts" style="font-size:15px">Филя рассказывает удивительные факты и популярные мифы. Реши, <b>правда это или выдумка</b>. У тебя <b>3 жизни</b>. Каждый верный ответ даёт 10 очков, а серия поднимает множитель: с 3 подряд ×2, с 6 подряд ×3.<br><small>Изучено: ') + seen + _t(' из ') + TRUTH.length + '</small></div>' + leagueMini() + _t('<button class="btn primary">Начать</button></div></div>')));
     scr.querySelector('.iconbtn').onclick = renderMap;
     scr.querySelector('.btn.primary').onclick = startTruth;
     const lm = scr.querySelector('.league-mini'); if (lm) lm.onclick = renderLeague;
@@ -2055,9 +2068,9 @@
     if (run.lives <= 0 || run.pos >= run.list.length) return truthEnd(run);
     const f = run.list[run.pos];
     const mult = run.streak >= 6 ? 3 : run.streak >= 3 ? 2 : 1;
-    qref({ item: 'truth:' + f.t.slice(0, 60), kind: 'truth', ans: f.ok ? 'правда' : 'выдумка', why: f.w });
+    qref({ item: 'truth:' + f.t.slice(0, 60), kind: 'truth', ans: f.ok ? _t('правда') : _t('выдумка'), why: f.w });
     const hearts = '❤️'.repeat(run.lives) + '🤍'.repeat(3 - run.lives);
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button><div class="ladder-top"><span class="pill lives">' + hearts + '</span><span>' + (mult > 1 ? '🔥 ×' + mult : '№ ' + (run.pos + 1)) + '</span><b>⭐ ' + run.score + '</b></div></div><div class="task"><div class="card q-card tf-card"><div class="sub">' + esc(f.c) + '</div><div class="q-text">' + esc(f.t) + '</div></div><div class="tf-btns"><button class="btn c2"' + (TEST && f.ok ? ' data-ok' : '') + '>✅ Правда</button><button class="btn c0"' + (TEST && !f.ok ? ' data-ok' : '') + '>🎭 Выдумка</button></div><div class="tf-out"></div></div></div>'));
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button><div class="ladder-top"><span class="pill lives">' + hearts + '</span><span>' + (mult > 1 ? '🔥 ×' + mult : '№ ' + (run.pos + 1)) + '</span><b>⭐ ' + run.score + '</b></div></div><div class="task"><div class="card q-card tf-card"><div class="sub">' + esc(f.c) + '</div><div class="q-text">' + esc(f.t) + '</div></div><div class="tf-btns"><button class="btn c2"' + (TEST && f.ok ? ' data-ok' : '') + _t('>✅ Правда</button><button class="btn c0"') + (TEST && !f.ok ? ' data-ok' : '') + _t('>🎭 Выдумка</button></div><div class="tf-out"></div></div></div>')));
     scr.querySelector('.iconbtn').onclick = () => { run.lives = 0; truthEnd(run); };
     let locked = false;
     const btns = scr.querySelectorAll('.tf-btns .btn');
@@ -2069,7 +2082,7 @@
       if (ok) { run.right++; run.score += 10 * mult; run.streak++; } else { run.lives--; run.streak = 0; }
       state.truthSeen = state.truthSeen || {}; state.truthSeen[f.t] = 1; save();
       const out = scr.querySelector('.tf-out');
-      out.innerHTML = '<div class="card tf-why"><b>' + (ok ? '✓ Верно! ' + (f.ok ? 'Это правда.' : 'Это выдумка.') : '✗ ' + (f.ok ? 'А это правда!' : 'Это выдумка!')) + '</b><p>' + esc(f.w) + '</p><button class="btn primary">' + (run.lives > 0 ? 'Дальше' : 'Итоги') + '</button></div>';
+      out.innerHTML = '<div class="card tf-why"><b>' + (ok ? _t('✓ Верно! ') + (f.ok ? _t('Это правда.') : _t('Это выдумка.')) : '✗ ' + (f.ok ? _t('А это правда!') : _t('Это выдумка!'))) + '</b><p>' + esc(f.w) + '</p><button class="btn primary">' + (run.lives > 0 ? _t('Дальше') : _t('Итоги')) + '</button></div>';
       scr.querySelector('.tf-btns').style.display = 'none';
       out.querySelector('.btn').onclick = () => { run.pos++; renderTruth(run); };
     }));
@@ -2082,22 +2095,22 @@
     const xp = Math.min(150, Math.round(run.score / 3));
     const lv = addXp(xp);
     const newAch = checkAchievements();
-    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">🎭 Правда или выдумка</div><div class="card statrow"><div><b>' + run.right + '</b>верно</div><div><b>' + run.score + '</b>очков</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + (rec ? 'Новый рекорд! 🎉' : 'Рекорд: ' + state.truthBest) + '</div><button class="btn c2">Ещё раз</button><button class="btn primary">На карту</button></div></div>'));
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + _t('"><div class="title">🎭 Правда или выдумка</div><div class="card statrow"><div><b>') + run.right + _t('</b>верно</div><div><b>') + run.score + _t('</b>очков</div><div><b>+') + xp + _t('</b>опыта</div></div><div class="sub">') + (rec ? _t('Новый рекорд! 🎉') : _t('Рекорд: ') + state.truthBest) + _t('</div><button class="btn c2">Ещё раз</button><button class="btn primary">На карту</button></div></div>')));
     const [again, home] = scr.querySelectorAll('.btn');
     again.onclick = () => maybeInterstitial(startTruth);
     home.onclick = () => maybeInterstitial(renderMap);
     show(scr);
     let delay = 400;
     if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
-    newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
+    newAch.forEach((a) => { setTimeout(() => toast(_t('🏆 Достижение: ') + a.name, 2000), delay); delay += 2200; });
   }
 
   // ---------- «Галерея»: real public-domain paintings ----------
   let GALLERY = [];
   const GAL_LV = [
-    { name: 'Знакомые картины', e: '🖼️', tiers: [1], types: { author: 6, title: 4 } },
-    { name: 'Знаток', e: '🎨', tiers: [1, 2, 2, 2], types: { author: 5, title: 2, style: 3 } },
-    { name: 'Эксперт', e: '🏛️', tiers: [2, 3, 3, 3], types: { author: 4, title: 1, style: 3, year: 2 } },
+    { name: _t('Знакомые картины'), e: '🖼️', tiers: [1], types: { author: 6, title: 4 } },
+    { name: _t('Знаток'), e: '🎨', tiers: [1, 2, 2, 2], types: { author: 5, title: 2, style: 3 } },
+    { name: _t('Эксперт'), e: '🏛️', tiers: [2, 3, 3, 3], types: { author: 4, title: 1, style: 3, year: 2 } },
   ];
   const GAL_NEED = 70;
   const galBest = () => state.galBest || (state.galBest = [0, 0, 0]);
@@ -2110,11 +2123,11 @@
     const b = galBest();
     const lv = GAL_LV.map((L, i) => {
       const open = i === 0 || b[i - 1] >= GAL_NEED;
-      return '<button class="lesson-row ' + (open ? '' : 'locked') + '" data-l="' + i + '"><span class="num">' + (open ? L.e : '🔒') + '</span><span class="flags"><span class="ltitle">' + L.name + '</span><small>' + (open ? (b[i] ? 'рекорд ' + b[i] : 'ещё не играл') : 'нужно ' + GAL_NEED + ' очков на уровне «' + GAL_LV[i - 1].name + '»') + '</small></span></button>';
+      return '<button class="lesson-row ' + (open ? '' : 'locked') + '" data-l="' + i + '"><span class="num">' + (open ? L.e : '🔒') + '</span><span class="flags"><span class="ltitle">' + L.name + '</span><small>' + (open ? (b[i] ? _t('рекорд ') + b[i] : _t('ещё не играл')) : _t('нужно ') + GAL_NEED + _t(' очков на уровне «') + GAL_LV[i - 1].name + '»') + '</small></span></button>';
     }).join('');
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">🖼️ Галерея</div><div class="pill">' + GALLERY.length + ' картин</div></div><div class="arena-intro"><div class="card facts" style="font-size:15px">Настоящие шедевры из музеев мира. Угадай <b>автора</b>, <b>название</b>, <b>направление</b> и даже <b>год</b>. В раунде 10 картин, за верный ответ 10 очков, за серию из трёх и больше ещё 5.</div><div class="lessons gal-levels">' + lv + '</div></div></div>'));
+    const scr = sky($(_t('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">🖼️ Галерея</div><div class="pill">') + GALLERY.length + _t(' картин</div></div><div class="arena-intro"><div class="card facts" style="font-size:15px">Настоящие шедевры из музеев мира. Угадай <b>автора</b>, <b>название</b>, <b>направление</b> и даже <b>год</b>. В раунде 10 картин, за верный ответ 10 очков, за серию из трёх и больше ещё 5.</div><div class="lessons gal-levels">') + lv + '</div></div></div>'));
     scr.querySelector('.iconbtn').onclick = renderMap;
-    scr.querySelectorAll('[data-l]').forEach((el) => (el.onclick = () => { const i = +el.dataset.l; if (el.classList.contains('locked')) return toast('Сначала набери ' + GAL_NEED + ' очков на предыдущем уровне'); startGallery(i); }));
+    scr.querySelectorAll('[data-l]').forEach((el) => (el.onclick = () => { const i = +el.dataset.l; if (el.classList.contains('locked')) return toast(_t('Сначала набери ') + GAL_NEED + _t(' очков на предыдущем уровне')); startGallery(i); }));
     show(scr);
   }
   function galQuestion(i, L) {
@@ -2125,18 +2138,18 @@
     if (type === 'author') {
       let pool = GALLERY.filter((x) => x.a !== p.a && (L === GAL_LV[2] ? Math.abs(x.y - p.y) < 150 || x.s === p.s : true)).map((x) => x.a);
       if (new Set(pool).size < 3) pool = GALLERY.map((x) => x.a);
-      return { q: 'Кто написал эту картину?', right: p.a, opts: [p.a].concat(uniq(pool, p.a).slice(0, 3)) };
+      return { q: _t('Кто написал эту картину?'), right: p.a, opts: [p.a].concat(uniq(pool, p.a).slice(0, 3)) };
     }
     if (type === 'title') {
       const pool = GALLERY.filter((x) => L.tiers.includes(x.tier) && x.id !== p.id).map((x) => x.t);
-      return { q: 'Как называется эта картина?', right: p.t, opts: [p.t].concat(uniq(pool, p.t).slice(0, 3)) };
+      return { q: _t('Как называется эта картина?'), right: p.t, opts: [p.t].concat(uniq(pool, p.t).slice(0, 3)) };
     }
     if (type === 'style') {
       const pool = GALLERY.map((x) => x.s);
-      return { q: 'К какому направлению относится картина?', right: p.s, opts: [p.s].concat(uniq(pool, p.s).slice(0, 3)) };
+      return { q: _t('К какому направлению относится картина?'), right: p.s, opts: [p.s].concat(uniq(pool, p.s).slice(0, 3)) };
     }
     const offs = shuffle([-70, -45, -25, 25, 45, 70]).slice(0, 3);
-    return { q: 'В каком году написана картина?', right: String(p.y), opts: [String(p.y)].concat(offs.map((o) => String(p.y + o))) };
+    return { q: _t('В каком году написана картина?'), right: String(p.y), opts: [String(p.y)].concat(offs.map((o) => String(p.y + o))) };
   }
   function startGallery(lv) {
     const L = GAL_LV[lv];
@@ -2166,7 +2179,7 @@
         if (!ok) btns[opts.indexOf(Q.right)].classList.add('good');
         if (ok) { run.streak++; run.right++; run.score += 10 + (run.streak >= 3 ? 5 : 0); } else run.streak = 0;
         const f = scr.querySelector('.gal-fact');
-        f.innerHTML = '<div class="card"><b>' + (ok ? '✓ ' : '✗ ') + '«' + esc(p.t) + '»</b>, ' + esc(p.a) + ', ' + p.y + ' · ' + esc(p.s.toLowerCase()) + '<p>' + esc(p.f) + '</p><button class="btn primary">Дальше</button></div>';
+        f.innerHTML = '<div class="card"><b>' + (ok ? '✓ ' : '✗ ') + '«' + esc(p.t) + '»</b>, ' + esc(p.a) + ', ' + p.y + ' · ' + esc(p.s.toLowerCase()) + '<p>' + esc(p.f) + _t('</p><button class="btn primary">Дальше</button></div>');
         ans.style.display = 'none';
         f.querySelector('.btn').onclick = () => { run.pos++; renderGallery(run); };
         scr.querySelector('.ladder-top b').textContent = '⭐ ' + run.score;
@@ -2185,14 +2198,14 @@
     const lv = addXp(xp);
     const newAch = checkAchievements();
     const unlockedNext = run.lv < 2 && run.score >= GAL_NEED && b[run.lv] - run.score <= 0 && rec;
-    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">🖼️ ' + GAL_LV[run.lv].name + '</div><div class="card statrow"><div><b>' + run.right + '/10</b>верно</div><div><b>' + run.score + '</b>очков</div><div><b>+' + xp + '</b>опыта</div></div><div class="sub">' + (unlockedNext ? 'Открыт уровень «' + GAL_LV[run.lv + 1].name + '»! 🎉' : rec ? 'Новый рекорд! 🎉' : 'Рекорд: ' + b[run.lv]) + '</div><button class="btn c2">Ещё раз</button><button class="btn primary">К уровням</button></div></div>'));
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">🖼️ ' + GAL_LV[run.lv].name + '</div><div class="card statrow"><div><b>' + run.right + _t('/10</b>верно</div><div><b>') + run.score + _t('</b>очков</div><div><b>+') + xp + _t('</b>опыта</div></div><div class="sub">') + (unlockedNext ? _t('Открыт уровень «') + GAL_LV[run.lv + 1].name + '»! 🎉' : rec ? _t('Новый рекорд! 🎉') : _t('Рекорд: ') + b[run.lv]) + _t('</div><button class="btn c2">Ещё раз</button><button class="btn primary">К уровням</button></div></div>')));
     const [again, home] = scr.querySelectorAll('.btn');
     again.onclick = () => maybeInterstitial(() => startGallery(run.lv));
     home.onclick = () => maybeInterstitial(renderGalleryIntro);
     show(scr);
     let delay = 400;
     if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
-    newAch.forEach((a) => { setTimeout(() => toast('🏆 Достижение: ' + a.name, 2000), delay); delay += 2200; });
+    newAch.forEach((a) => { setTimeout(() => toast(_t('🏆 Достижение: ') + a.name, 2000), delay); delay += 2200; });
   }
 
   // ---------- my knowledge ----------
@@ -2207,10 +2220,10 @@
     const rows = keys.map((k) => { const id = k.split(':')[1]; const L = T[d].learn(id); return '<button class="wrow" data-id="' + id + '">' + T[d].icon(id) + '<span class="wt">' + esc(L.title) + '</span>' + lvl(state.srs[k].box) + '</button>'; }).join('');
     const total = Object.keys(state.srs).filter(validKey).length;
     const mastered = Object.keys(state.srs).filter((k) => validKey(k) && state.srs[k].box >= 3).length;
-    const scr = sky($('<div class="screen with-nav"><div class="title">Мои знания</div><div class="card statrow"><div><b>' + total + '</b>изучено</div><div><b>' + mastered + '</b>выучено прочно</div><div><b>' + dueReview().length + '</b>повторить</div></div><div class="tabs">' + tabs + '</div><div class="wprog sub">' + esc(ISL[d].name) + ': ' + keys.length + ' из ' + deckTotal(d) + '</div><div class="words">' + (rows || '<div class="sub" style="padding:20px">Пройди первый урок на острове «' + esc(ISL[d].name) + '», и карточки появятся здесь.</div>') + '</div>' + (dueReview().length ? '<button class="btn primary">Повторить ' + Math.min(10, dueReview().length) + ' карточек</button>' : '') + '</div>'));
+    const scr = sky($(_t('<div class="screen with-nav"><div class="title">Мои знания</div><div class="card statrow"><div><b>') + total + _t('</b>изучено</div><div><b>') + mastered + _t('</b>выучено прочно</div><div><b>') + dueReview().length + _t('</b>повторить</div></div><div class="tabs">') + tabs + '</div><div class="wprog sub">' + esc(ISL[d].name) + ': ' + keys.length + _t(' из ') + deckTotal(d) + '</div><div class="words">' + (rows || _t('<div class="sub" style="padding:20px">Пройди первый урок на острове «') + esc(ISL[d].name) + _t('», и карточки появятся здесь.</div>')) + '</div>' + (dueReview().length ? _t('<button class="btn primary">Повторить ') + Math.min(10, dueReview().length) + _t(' карточек</button>') : '') + '</div>'));
     scr.querySelectorAll('.tabs button').forEach((b) => (b.onclick = () => renderWords(b.dataset.d)));
     scr.querySelectorAll('.wrow').forEach((b) => (b.onclick = () => {
-      const m = $('<div class="modal-bg"><div class="modal">' + learnCard(d, b.dataset.id) + '<button class="btn primary">Закрыть</button></div></div>');
+      const m = $('<div class="modal-bg"><div class="modal">' + learnCard(d, b.dataset.id) + _t('<button class="btn primary">Закрыть</button></div></div>'));
       m.querySelector('.btn').onclick = () => m.remove();
       app.appendChild(m);
     }));
@@ -2222,14 +2235,14 @@
 
   // ---------- knowledge spheres & archetypes ----------
   const SPHERES = [
-    { id: 'geo', w: 1, name: 'География', decks: ['flags', 'capitals', 'geo', 'money', 'bigger', 'cook'], who: 'Магеллан', e: '🧭' },
-    { id: 'nature', w: 2.5, name: 'Природа', decks: ['animals', 'dino', 'ocean'], who: 'Дарвин', e: '🦜' },
-    { id: 'space', w: 3, name: 'Космос', decks: ['space'], who: 'Коперник', e: '🔭' },
-    { id: 'math', w: 8, name: 'Математика', decks: ['math'], who: 'Пифагор', e: '📐' },
-    { id: 'lit', w: 3, name: 'Литература', decks: ['lit', 'myth'], who: 'Пушкин', e: '🪶' },
-    { id: 'hist', w: 3, name: 'История', decks: ['hist'], who: 'Геродот', e: '🏛️' },
-    { id: 'art', w: 3, name: 'Искусство', decks: ['art', 'cinema', 'music'], who: 'Леонардо', e: '🎨' },
-    { id: 'science', w: 3, name: 'Наука', decks: ['science', 'body', 'inv'], who: 'Ломоносов', e: '⚗️' },
+    { id: 'geo', w: 1, name: _t('География'), decks: ['flags', 'capitals', 'geo', 'money', 'bigger', 'cook'], who: _t('Магеллан'), e: '🧭' },
+    { id: 'nature', w: 2.5, name: _t('Природа'), decks: ['animals', 'dino', 'ocean'], who: _t('Дарвин'), e: '🦜' },
+    { id: 'space', w: 3, name: _t('Космос'), decks: ['space'], who: _t('Коперник'), e: '🔭' },
+    { id: 'math', w: 8, name: _t('Математика'), decks: ['math'], who: _t('Пифагор'), e: '📐' },
+    { id: 'lit', w: 3, name: _t('Литература'), decks: ['lit', 'myth'], who: _t('Пушкин'), e: '🪶' },
+    { id: 'hist', w: 3, name: _t('История'), decks: ['hist'], who: _t('Геродот'), e: '🏛️' },
+    { id: 'art', w: 3, name: _t('Искусство'), decks: ['art', 'cinema', 'music'], who: _t('Леонардо'), e: '🎨' },
+    { id: 'science', w: 3, name: _t('Наука'), decks: ['science', 'body', 'inv'], who: _t('Ломоносов'), e: '⚗️' },
   ];
   const ARCH_ART = {}; // archetype id -> image url, filled from ART at boot
   function sphereScore(sp) {
@@ -2246,8 +2259,8 @@
     const tier = top.v >= 200 ? 2 : top.v >= 60 ? 1 : 0;
     let who = top.sp.who, id = top.sp.id;
     const ids = [sc[0].sp.id, sc[1].sp.id].sort().join('+');
-    if (sc[1].v >= 20 && sc[1].v >= top.v * 0.7 && ids === 'geo+nature') { who = 'Гумбольдт'; id = 'humboldt'; }
-    const name = ['Юный ', '', 'Великий '][tier] + who;
+    if (sc[1].v >= 20 && sc[1].v >= top.v * 0.7 && ids === 'geo+nature') { who = _t('Гумбольдт'); id = 'humboldt'; }
+    const name = [_t('Юный '), '', _t('Великий ')][tier] + who;
     const next = tier < 2 ? Math.ceil([60, 200][tier] - top.v) : 0;
     return { id, name, sphere: top.sp, tier, next, e: top.sp.e };
   }
@@ -2264,63 +2277,63 @@
 
   // ---------- achievements & profile ----------
   const ACH = [
-    { id: 'l1', e: '🎓', name: 'Первый урок', d: 'Пройди первый урок', ok: () => state.lessonsDone >= 1 },
-    { id: 'l10', e: '📘', name: 'Ученик', d: 'Пройди 10 уроков', ok: () => state.lessonsDone >= 10 },
-    { id: 'l50', e: '📚', name: 'Знаток', d: 'Пройди 50 уроков', ok: () => state.lessonsDone >= 50 },
-    { id: 'p1', e: '💯', name: 'Без единой ошибки', d: 'Пройди урок на 100%', ok: () => state.perfect >= 1 },
-    { id: 'p10', e: '🎯', name: 'Снайпер', d: '10 уроков без ошибок', ok: () => state.perfect >= 10 },
-    { id: 's3', e: '🔥', name: 'Три дня подряд', d: 'Выполни цель дня 3 дня подряд', ok: () => streak() >= 3 },
-    { id: 's7', e: '🌟', name: 'Неделя знаний', d: 'Выполни цель дня 7 дней подряд', ok: () => streak() >= 7 },
-    { id: 'lv5', e: '🦉', name: 'Уровень 5', d: 'Достигни 5 уровня', ok: () => level(state.xp).l >= 5 },
-    { id: 'lv10', e: '🏅', name: 'Уровень 10', d: 'Достигни 10 уровня', ok: () => level(state.xp).l >= 10 },
-    { id: 'w50', e: '🗂️', name: '50 карточек', d: 'Изучи 50 карточек', ok: () => Object.keys(state.srs).length >= 50 },
-    { id: 'w200', e: '🧠', name: '200 карточек', d: 'Изучи 200 карточек', ok: () => Object.keys(state.srs).length >= 200 },
-    { id: 'r30', e: '🔁', name: 'Повторение — мать учения', d: 'Повтори 30 карточек', ok: () => state.reviewed >= 30 },
-    { id: 'd1', e: '🎯', name: 'Задание дня', d: 'Выполни задание дня', ok: () => Object.keys(state.daily).length >= 1 },
-    { id: 'lad5', e: '🪜', name: 'Пять ступеней', d: 'Поднимись на 5 ступеней Лестницы', ok: () => state.ladderBest >= 5 },
-    { id: 'lad10', e: '🗼', name: 'Десять ступеней', d: 'Поднимись на 10 ступеней', ok: () => state.ladderBest >= 10 },
-    { id: 'lad15', e: '👑', name: 'Вершина', d: 'Пройди всю Лестницу', ok: () => state.ladderBest >= 15 },
-    { id: 'flagsAll', e: '🚩', name: 'Все флаги мира', d: 'Пройди все уроки острова «Флаги»', ok: () => islandDone('flags') },
-    { id: 'capsAll', e: '🏛️', name: 'Все столицы', d: 'Пройди все уроки острова «Столицы»', ok: () => islandDone('capitals') },
-    { id: 'spaceAll', e: '🚀', name: 'Космонавт', d: 'Пройди весь остров «Космос»', ok: () => islandDone('space') },
-    { id: 'animalsAll', e: '🦁', name: 'Натуралист', d: 'Пройди весь остров «Животные»', ok: () => islandDone('animals') },
-    { id: 'mathAll', e: '📐', name: 'Математик', d: 'Пройди весь остров «Математика»', ok: () => islandDone('math') },
-    { id: 'litAll', e: '🪶', name: 'Книгочей', d: 'Пройди весь остров «Литература»', ok: () => islandDone('lit') },
-    { id: 'blitz15', e: '⚡', name: 'Молния', d: 'Дай 15 ответов в Блице', ok: () => (state.blitzBest || 0) >= 15 },
-    { id: 'blitz30', e: '🌩️', name: 'Гром и молния', d: 'Дай 30 ответов в Блице', ok: () => (state.blitzBest || 0) >= 30 },
-    { id: 'duel1', e: '⚔️', name: 'Первая победа', d: 'Выиграй дуэль', ok: () => (state.duelWins || 0) >= 1 },
-    { id: 'duelAll', e: '🦅', name: 'Гроза Арены', d: 'Победи всех соперников в Дуэли', ok: () => (state.duelRank || 0) >= RIVALS.length },
-    { id: 'surv10', e: '❤️', name: 'Живучий', d: 'Ответь верно 10 раз в Выживании', ok: () => (state.survBest || 0) >= 10 },
-    { id: 'surv25', e: '🛡️', name: 'Несокрушимый', d: '25 верных ответов в Выживании', ok: () => (state.survBest || 0) >= 25 },
-    { id: 'league1', e: '🥈', name: 'Повышение', d: 'Поднимись в Серебряную лигу', ok: () => ((state.league || {}).best || 0) >= 1 },
-    { id: 'league3', e: '💎', name: 'Сапфир', d: 'Дойди до Сапфировой лиги', ok: () => ((state.league || {}).best || 0) >= 3 },
-    { id: 'artAll', e: '🎨', name: 'Ценитель прекрасного', d: 'Пройди весь остров «Искусство»', ok: () => islandDone('art') },
-    { id: 'sciAll', e: '⚗️', name: 'Юный учёный', d: 'Пройди весь остров «Человек и наука»', ok: () => islandDone('science') },
-    { id: 'riddle200', e: '🦉', name: 'Разгадчик', d: 'Набери 200 очков в Загадках Фили', ok: () => (state.riddleBest || 0) >= 200 },
-    { id: 'chrono250', e: '⏳', name: 'Хранитель времени', d: 'Набери 250 очков в Машине времени', ok: () => (state.chronoBest || 0) >= 250 },
-    { id: 'dinoAll', e: '🦖', name: 'Палеонтолог', d: 'Пройди весь остров «Динозавры»', ok: () => islandDone('dino') },
-    { id: 'sportAll', e: '🏅', name: 'Чемпион', d: 'Пройди весь остров «Спорт»', ok: () => islandDone('sport') },
-    { id: 'crown1', e: '👑', name: 'Покоритель острова', d: 'Пройди Испытание острова', ok: () => Object.keys(state.crowns || {}).length >= 1 },
-    { id: 'crown5', e: '🏰', name: 'Пять корон', d: 'Получи 5 корон', ok: () => Object.keys(state.crowns || {}).length >= 5 },
-    { id: 'master10', e: '⭐', name: 'Мастер', d: 'Получи три звезды в 10 уроках', ok: () => Object.values(state.stars).filter((x) => x >= 3).length >= 10 },
-    { id: 'histAll', e: '🏛️', name: 'Летописец', d: 'Пройди весь остров «История»', ok: () => islandDone('hist') },
-    { id: 'oceanAll', e: '🐋', name: 'Океанолог', d: 'Пройди весь остров «Океан»', ok: () => islandDone('ocean') },
-    { id: 'bodyAll', e: '🫀', name: 'Анатом', d: 'Пройди весь остров «Тело человека»', ok: () => islandDone('body') },
-    { id: 'invAll', e: '💡', name: 'Изобретатель', d: 'Пройди весь остров «Изобретения»', ok: () => islandDone('inv') },
-    { id: 'truth200', e: '🎭', name: 'Разоблачитель мифов', d: 'Набери 200 очков в «Правде или выдумке»', ok: () => (state.truthBest || 0) >= 200 },
-    { id: 'truthAll', e: '🧐', name: 'Ходячая энциклопедия', d: 'Узнай все факты «Правды или выдумки»', ok: () => TRUTH.length > 0 && Object.keys(state.truthSeen || {}).length >= TRUTH.length },
-    { id: 'quote120', e: '💬', name: 'Цитатник', d: 'Набери 120 очков в «Кто сказал?»', ok: () => (state.quoteBest || 0) >= 120 },
-    { id: 'year1', e: '🎯', name: 'Снайпер истории', d: 'Угадай год события точно', ok: () => (state.yearExact || 0) >= 1 },
-    { id: 'year600', e: '⏳', name: 'Живой календарь', d: 'Набери 600 очков в «Угадай год»', ok: () => (state.yearBest || 0) >= 600 },
-    { id: 'gal1', e: '🖼️', name: 'Ценитель', d: 'Открой уровень «Знаток» в Галерее', ok: () => galBest()[0] >= GAL_NEED },
-    { id: 'cinemaAll', e: '🎬', name: 'Киноман', d: 'Пройди весь остров «Кино»', ok: () => islandDone('cinema') },
-    { id: 'musicAll', e: '🎼', name: 'Меломан', d: 'Пройди весь остров «Музыка»', ok: () => islandDone('music') },
-    { id: 'cookAll', e: '🍲', name: 'Гурман', d: 'Пройди весь остров «Кухня мира»', ok: () => islandDone('cook') },
-    { id: 'mythAll', e: '🔱', name: 'Знаток мифов', d: 'Пройди весь остров «Мифология»', ok: () => islandDone('myth') },
-    { id: 'nyAll', e: '🎄', name: 'Новогоднее чудо', d: 'Пройди все уроки Новогоднего острова', ok: () => islandDone('newyear') },
-    { id: 'tourn3', e: '🥉', name: 'Призёр турнира', d: 'Займи место в тройке Турнира недели', ok: () => tournCups().some((c) => c > 0) },
-    { id: 'tourn1', e: '🏆', name: 'Чемпион недели', d: 'Выиграй Турнир недели', ok: () => tournCups()[0] > 0 },
-    { id: 'gal3', e: '🏛️', name: 'Искусствовед', d: 'Набери 100 очков на уровне «Эксперт» в Галерее', ok: () => galBest()[2] >= 100 },
+    { id: 'l1', e: '🎓', name: _t('Первый урок'), d: _t('Пройди первый урок'), ok: () => state.lessonsDone >= 1 },
+    { id: 'l10', e: '📘', name: _t('Ученик'), d: _t('Пройди 10 уроков'), ok: () => state.lessonsDone >= 10 },
+    { id: 'l50', e: '📚', name: _t('Знаток'), d: _t('Пройди 50 уроков'), ok: () => state.lessonsDone >= 50 },
+    { id: 'p1', e: '💯', name: _t('Без единой ошибки'), d: _t('Пройди урок на 100%'), ok: () => state.perfect >= 1 },
+    { id: 'p10', e: '🎯', name: _t('Снайпер'), d: _t('10 уроков без ошибок'), ok: () => state.perfect >= 10 },
+    { id: 's3', e: '🔥', name: _t('Три дня подряд'), d: _t('Выполни цель дня 3 дня подряд'), ok: () => streak() >= 3 },
+    { id: 's7', e: '🌟', name: _t('Неделя знаний'), d: _t('Выполни цель дня 7 дней подряд'), ok: () => streak() >= 7 },
+    { id: 'lv5', e: '🦉', name: _t('Уровень 5'), d: _t('Достигни 5 уровня'), ok: () => level(state.xp).l >= 5 },
+    { id: 'lv10', e: '🏅', name: _t('Уровень 10'), d: _t('Достигни 10 уровня'), ok: () => level(state.xp).l >= 10 },
+    { id: 'w50', e: '🗂️', name: _t('50 карточек'), d: _t('Изучи 50 карточек'), ok: () => Object.keys(state.srs).length >= 50 },
+    { id: 'w200', e: '🧠', name: _t('200 карточек'), d: _t('Изучи 200 карточек'), ok: () => Object.keys(state.srs).length >= 200 },
+    { id: 'r30', e: '🔁', name: _t('Повторение — мать учения'), d: _t('Повтори 30 карточек'), ok: () => state.reviewed >= 30 },
+    { id: 'd1', e: '🎯', name: _t('Задание дня'), d: _t('Выполни задание дня'), ok: () => Object.keys(state.daily).length >= 1 },
+    { id: 'lad5', e: '🪜', name: _t('Пять ступеней'), d: _t('Поднимись на 5 ступеней Лестницы'), ok: () => state.ladderBest >= 5 },
+    { id: 'lad10', e: '🗼', name: _t('Десять ступеней'), d: _t('Поднимись на 10 ступеней'), ok: () => state.ladderBest >= 10 },
+    { id: 'lad15', e: '👑', name: _t('Вершина'), d: _t('Пройди всю Лестницу'), ok: () => state.ladderBest >= 15 },
+    { id: 'flagsAll', e: '🚩', name: _t('Все флаги мира'), d: _t('Пройди все уроки острова «Флаги»'), ok: () => islandDone('flags') },
+    { id: 'capsAll', e: '🏛️', name: _t('Все столицы'), d: _t('Пройди все уроки острова «Столицы»'), ok: () => islandDone('capitals') },
+    { id: 'spaceAll', e: '🚀', name: _t('Космонавт'), d: _t('Пройди весь остров «Космос»'), ok: () => islandDone('space') },
+    { id: 'animalsAll', e: '🦁', name: _t('Натуралист'), d: _t('Пройди весь остров «Животные»'), ok: () => islandDone('animals') },
+    { id: 'mathAll', e: '📐', name: _t('Математик'), d: _t('Пройди весь остров «Математика»'), ok: () => islandDone('math') },
+    { id: 'litAll', e: '🪶', name: _t('Книгочей'), d: _t('Пройди весь остров «Литература»'), ok: () => islandDone('lit') },
+    { id: 'blitz15', e: '⚡', name: _t('Молния'), d: _t('Дай 15 ответов в Блице'), ok: () => (state.blitzBest || 0) >= 15 },
+    { id: 'blitz30', e: '🌩️', name: _t('Гром и молния'), d: _t('Дай 30 ответов в Блице'), ok: () => (state.blitzBest || 0) >= 30 },
+    { id: 'duel1', e: '⚔️', name: _t('Первая победа'), d: _t('Выиграй дуэль'), ok: () => (state.duelWins || 0) >= 1 },
+    { id: 'duelAll', e: '🦅', name: _t('Гроза Арены'), d: _t('Победи всех соперников в Дуэли'), ok: () => (state.duelRank || 0) >= RIVALS.length },
+    { id: 'surv10', e: '❤️', name: _t('Живучий'), d: _t('Ответь верно 10 раз в Выживании'), ok: () => (state.survBest || 0) >= 10 },
+    { id: 'surv25', e: '🛡️', name: _t('Несокрушимый'), d: _t('25 верных ответов в Выживании'), ok: () => (state.survBest || 0) >= 25 },
+    { id: 'league1', e: '🥈', name: _t('Повышение'), d: _t('Поднимись в Серебряную лигу'), ok: () => ((state.league || {}).best || 0) >= 1 },
+    { id: 'league3', e: '💎', name: _t('Сапфир'), d: _t('Дойди до Сапфировой лиги'), ok: () => ((state.league || {}).best || 0) >= 3 },
+    { id: 'artAll', e: '🎨', name: _t('Ценитель прекрасного'), d: _t('Пройди весь остров «Искусство»'), ok: () => islandDone('art') },
+    { id: 'sciAll', e: '⚗️', name: _t('Юный учёный'), d: _t('Пройди весь остров «Человек и наука»'), ok: () => islandDone('science') },
+    { id: 'riddle200', e: '🦉', name: _t('Разгадчик'), d: _t('Набери 200 очков в Загадках Фили'), ok: () => (state.riddleBest || 0) >= 200 },
+    { id: 'chrono250', e: '⏳', name: _t('Хранитель времени'), d: _t('Набери 250 очков в Машине времени'), ok: () => (state.chronoBest || 0) >= 250 },
+    { id: 'dinoAll', e: '🦖', name: _t('Палеонтолог'), d: _t('Пройди весь остров «Динозавры»'), ok: () => islandDone('dino') },
+    { id: 'sportAll', e: '🏅', name: _t('Чемпион'), d: _t('Пройди весь остров «Спорт»'), ok: () => islandDone('sport') },
+    { id: 'crown1', e: '👑', name: _t('Покоритель острова'), d: _t('Пройди Испытание острова'), ok: () => Object.keys(state.crowns || {}).length >= 1 },
+    { id: 'crown5', e: '🏰', name: _t('Пять корон'), d: _t('Получи 5 корон'), ok: () => Object.keys(state.crowns || {}).length >= 5 },
+    { id: 'master10', e: '⭐', name: _t('Мастер'), d: _t('Получи три звезды в 10 уроках'), ok: () => Object.values(state.stars).filter((x) => x >= 3).length >= 10 },
+    { id: 'histAll', e: '🏛️', name: _t('Летописец'), d: _t('Пройди весь остров «История»'), ok: () => islandDone('hist') },
+    { id: 'oceanAll', e: '🐋', name: _t('Океанолог'), d: _t('Пройди весь остров «Океан»'), ok: () => islandDone('ocean') },
+    { id: 'bodyAll', e: '🫀', name: _t('Анатом'), d: _t('Пройди весь остров «Тело человека»'), ok: () => islandDone('body') },
+    { id: 'invAll', e: '💡', name: _t('Изобретатель'), d: _t('Пройди весь остров «Изобретения»'), ok: () => islandDone('inv') },
+    { id: 'truth200', e: '🎭', name: _t('Разоблачитель мифов'), d: _t('Набери 200 очков в «Правде или выдумке»'), ok: () => (state.truthBest || 0) >= 200 },
+    { id: 'truthAll', e: '🧐', name: _t('Ходячая энциклопедия'), d: _t('Узнай все факты «Правды или выдумки»'), ok: () => TRUTH.length > 0 && Object.keys(state.truthSeen || {}).length >= TRUTH.length },
+    { id: 'quote120', e: '💬', name: _t('Цитатник'), d: _t('Набери 120 очков в «Кто сказал?»'), ok: () => (state.quoteBest || 0) >= 120 },
+    { id: 'year1', e: '🎯', name: _t('Снайпер истории'), d: _t('Угадай год события точно'), ok: () => (state.yearExact || 0) >= 1 },
+    { id: 'year600', e: '⏳', name: _t('Живой календарь'), d: _t('Набери 600 очков в «Угадай год»'), ok: () => (state.yearBest || 0) >= 600 },
+    { id: 'gal1', e: '🖼️', name: _t('Ценитель'), d: _t('Открой уровень «Знаток» в Галерее'), ok: () => galBest()[0] >= GAL_NEED },
+    { id: 'cinemaAll', e: '🎬', name: _t('Киноман'), d: _t('Пройди весь остров «Кино»'), ok: () => islandDone('cinema') },
+    { id: 'musicAll', e: '🎼', name: _t('Меломан'), d: _t('Пройди весь остров «Музыка»'), ok: () => islandDone('music') },
+    { id: 'cookAll', e: '🍲', name: _t('Гурман'), d: _t('Пройди весь остров «Кухня мира»'), ok: () => islandDone('cook') },
+    { id: 'mythAll', e: '🔱', name: _t('Знаток мифов'), d: _t('Пройди весь остров «Мифология»'), ok: () => islandDone('myth') },
+    { id: 'nyAll', e: '🎄', name: _t('Новогоднее чудо'), d: _t('Пройди все уроки Новогоднего острова'), ok: () => islandDone('newyear') },
+    { id: 'tourn3', e: '🥉', name: _t('Призёр турнира'), d: _t('Займи место в тройке Турнира недели'), ok: () => tournCups().some((c) => c > 0) },
+    { id: 'tourn1', e: '🏆', name: _t('Чемпион недели'), d: _t('Выиграй Турнир недели'), ok: () => tournCups()[0] > 0 },
+    { id: 'gal3', e: '🏛️', name: _t('Искусствовед'), d: _t('Набери 100 очков на уровне «Эксперт» в Галерее'), ok: () => galBest()[2] >= 100 },
   ];
   function islandDone(d) { return LESSONS[d] && LESSONS[d].every((_, i) => (state.stars[d + ':' + i] || 0) > 0); }
   function checkAchievements() {
@@ -2331,17 +2344,17 @@
     return got;
   }
   function eventRewardModal(ev) {
-    const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:22px">🎁 Новый образ!</div>' + (ARCH_ART[ev.reward] ? '<img class="ev-reward on big" alt="" src="' + ARCH_ART[ev.reward] + '">' : '<div class="big-emoji">' + ev.e + '</div>') + '<div class="sub">Ты прошёл ' + esc(ev.name) + ' и получил образ «' + esc(ev.rewardName) + '». Он уже в Коллекции образов в профиле.</div><button class="btn primary">Ура!</button></div></div>');
+    const m = $(_t('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:22px">🎁 Новый образ!</div>') + (ARCH_ART[ev.reward] ? '<img class="ev-reward on big" alt="" src="' + ARCH_ART[ev.reward] + '">' : '<div class="big-emoji">' + ev.e + '</div>') + _t('<div class="sub">Ты прошёл ') + esc(ev.name) + _t(' и получил образ «') + esc(ev.rewardName) + _t('». Он уже в Коллекции образов в профиле.</div><button class="btn primary">Ура!</button></div></div>'));
     m.querySelector('.btn').onclick = () => m.remove();
     app.appendChild(m);
   }
   function archCard() {
     const a = archetype();
-    if (!a) return '<div class="card arch"><div class="arch-img empty">🦉</div><div><div class="arch-name">Кто ты?</div><div class="sub" style="text-align:left">Пройди пару уроков, и Филя покажет, на кого из великих ты похож.</div></div></div>' + '<div class="card">' + radarSvg() + '</div>';
+    if (!a) return _t('<div class="card arch"><div class="arch-img empty">🦉</div><div><div class="arch-name">Кто ты?</div><div class="sub" style="text-align:left">Пройди пару уроков, и Филя покажет, на кого из великих ты похож.</div></div></div>') + '<div class="card">' + radarSvg() + '</div>';
     const img = ARCH_ART[a.id] ? '<img class="arch-img" alt="" src="' + ARCH_ART[a.id] + '">' : '<div class="arch-img empty">' + a.e + '</div>';
-    const nextName = (a.tier === 0 ? '' : 'Великий ') + (a.id === 'humboldt' ? 'Гумбольдт' : a.sphere.who);
-    const nxt = a.next ? 'До образа «' + esc(nextName) + '» осталось ' + a.next + ' очков знаний.' : 'Это высшая ступень!';
-    const coll = [['geo', 'Магеллан'], ['nature', 'Дарвин'], ['space', 'Коперник'], ['math', 'Пифагор'], ['lit', 'Пушкин'], ['hist', 'Геродот'], ['art', 'Леонардо'], ['science', 'Ломоносов'], ['humboldt', 'Гумбольдт']].concat(SEASON_EVENTS.filter((ev) => state.ach[ev.ach] || eventNow() === ev).map((ev) => [ev.reward, ev.rewardName])).map(([k, n]) => {
+    const nextName = (a.tier === 0 ? '' : _t('Великий ')) + (a.id === 'humboldt' ? _t('Гумбольдт') : a.sphere.who);
+    const nxt = a.next ? _t('До образа «') + esc(nextName) + _t('» осталось ') + a.next + _t(' очков знаний.') : _t('Это высшая ступень!');
+    const coll = [['geo', _t('Магеллан')], ['nature', _t('Дарвин')], ['space', _t('Коперник')], ['math', _t('Пифагор')], ['lit', _t('Пушкин')], ['hist', _t('Геродот')], ['art', _t('Леонардо')], ['science', _t('Ломоносов')], ['humboldt', _t('Гумбольдт')]].concat(SEASON_EVENTS.filter((ev) => state.ach[ev.ach] || eventNow() === ev).map((ev) => [ev.reward, ev.rewardName])).map(([k, n]) => {
       const ev = SEASON_EVENTS.find((x) => x.reward === k);
       if (ev) return '<div class="coll ' + (state.ach[ev.ach] ? 'on' : '') + '">' + (ARCH_ART[k] ? '<img alt="" src="' + ARCH_ART[k] + '">' : '<span>' + ev.e + '</span>') + '<small>' + esc(n) + '</small></div>';
       const sp = SPHERES.find((x) => x.id === k);
@@ -2349,22 +2362,22 @@
       if (got && k === 'humboldt') state.humb = state.humb || Date.now();
       return '<div class="coll ' + (got ? 'on' : '') + '"><img alt="" src="' + ARCH_ART[k] + '"><small>' + n + '</small></div>';
     }).join('');
-    return '<div class="card arch">' + img + '<div><div class="sub" style="text-align:left">Твой образ</div><div class="arch-name">' + esc(a.name) + '</div><div class="sub" style="text-align:left;font-size:13px">Сильнее всего: ' + esc(a.sphere.name.toLowerCase()) + '. ' + nxt + '</div></div></div><div class="card"><div class="sub" style="text-align:left">Коллекция образов</div><div class="colls">' + coll + '</div></div><div class="card">' + radarSvg() + '</div>';
+    return '<div class="card arch">' + img + _t('<div><div class="sub" style="text-align:left">Твой образ</div><div class="arch-name">') + esc(a.name) + _t('</div><div class="sub" style="text-align:left;font-size:13px">Сильнее всего: ') + esc(a.sphere.name.toLowerCase()) + '. ' + nxt + _t('</div></div></div><div class="card"><div class="sub" style="text-align:left">Коллекция образов</div><div class="colls">') + coll + '</div></div><div class="card">' + radarSvg() + '</div>';
   }
   function rankCard(l) {
     const r = rank(l), n = Object.keys(state.crowns || {}).length, m = Object.values(state.stars).filter((x) => x >= 3).length;
-    return '<div class="card rank"><div class="rank-badge">🎖️</div><div><div class="sub" style="text-align:left">Звание</div><div class="arch-name">' + r.name + '</div><div class="sub" style="text-align:left;font-size:13px">' + (r.next ? 'Следующее, «' + r.next[1] + '», на ' + r.next[0] + ' уровне.' : 'Это высшее звание!') + ' Корон: 👑 ' + n + '. Мастер-уроков: ' + m + '.</div></div></div>';
+    return _t('<div class="card rank"><div class="rank-badge">🎖️</div><div><div class="sub" style="text-align:left">Звание</div><div class="arch-name">') + r.name + '</div><div class="sub" style="text-align:left;font-size:13px">' + (r.next ? _t('Следующее, «') + r.next[1] + _t('», на ') + r.next[0] + _t(' уровне.') : _t('Это высшее звание!')) + _t(' Корон: 👑 ') + n + _t('. Мастер-уроков: ') + m + '.</div></div></div>';
   }
   function renderProfile() {
     const lv = level(state.xp);
     const goals = [30, 50, 100, 150];
     const ach = ACH.map((a) => '<div class="ach ' + (state.ach[a.id] ? 'on' : '') + '" title="' + esc(a.d) + '"><span>' + a.e + '</span><b>' + esc(a.name) + '</b><small>' + esc(a.d) + '</small></div>').join('');
     const week = [6, 5, 4, 3, 2, 1, 0].map((i) => { const x = state.days[dayKey(i)] || 0; return '<i style="height:' + Math.max(4, Math.min(100, Math.round(100 * x / Math.max(state.goal, 1)))) + '%" class="' + (x >= state.goal ? 'hit' : '') + '"></i>'; }).join('');
-    const scr = sky($('<div class="screen with-nav"><div class="title">Профиль</div><div class="profile"><div class="card statrow"><div><b>' + lv.l + '</b>уровень</div><div><b>' + state.xp + '</b>опыта</div><div><b>🔥 ' + streak() + '</b>серия</div><div><b>★ ' + totalStars() + '</b>звёзд</div></div>' + rankCard(lv.l) + archCard() + '<div class="card"><div class="sub" style="text-align:left">Опыт за неделю (цель ' + state.goal + ' в день)</div><div class="week">' + week + '</div><div class="sub" style="text-align:left;margin-top:10px">Цель дня</div><div class="goals">' + goals.map((g) => '<button data-g="' + g + '" class="' + (g === state.goal ? 'on' : '') + '">' + g + '</button>').join('') + '</div></div><div class="sub" style="text-align:left;margin:4px 4px 0">Достижения: ' + Object.keys(state.ach).length + ' из ' + ACH.length + '</div><div class="achs">' + ach + '</div><button class="btn c3" data-noads>' + (state.noAds ? 'Реклама отключена ✓' : 'Убрать рекламу') + '</button><button class="btn" data-reset>Сбросить прогресс</button><div class="sub credits">Флаги: flag-icons (MIT). Данные стран: world-countries (ODbL).</div></div></div>'));
+    const scr = sky($(_t('<div class="screen with-nav"><div class="title">Профиль</div><div class="profile"><div class="card statrow"><div><b>') + lv.l + _t('</b>уровень</div><div><b>') + state.xp + _t('</b>опыта</div><div><b>🔥 ') + streak() + _t('</b>серия</div><div><b>★ ') + totalStars() + _t('</b>звёзд</div></div>') + rankCard(lv.l) + archCard() + _t('<div class="card"><div class="sub" style="text-align:left">Опыт за неделю (цель ') + state.goal + _t(' в день)</div><div class="week">') + week + _t('</div><div class="sub" style="text-align:left;margin-top:10px">Цель дня</div><div class="goals">') + goals.map((g) => '<button data-g="' + g + '" class="' + (g === state.goal ? 'on' : '') + '">' + g + '</button>').join('') + _t('</div></div><div class="sub" style="text-align:left;margin:4px 4px 0">Достижения: ') + Object.keys(state.ach).length + _t(' из ') + ACH.length + '</div><div class="achs">' + ach + '</div><button class="btn c3" data-noads>' + (state.noAds ? _t('Реклама отключена ✓') : _t('Убрать рекламу')) + '</button><button class="btn" data-lang>' + (EN ? '🌐 Language: English (US) · <u>Русский</u>' : '🌐 Язык: русский · <u>English (US)</u>') + _t('</button><button class="btn" data-reset>Сбросить прогресс</button><div class="sub credits">Флаги: flag-icons (MIT). Данные стран: world-countries (ODbL).</div></div></div>')));
     scr.querySelectorAll('.goals button').forEach((b) => (b.onclick = () => { state.goal = +b.dataset.g; save(); renderProfile(); }));
     scr.querySelector('[data-noads]').onclick = () => {
       if (state.noAds) return;
-      const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Убрать рекламу</div><div class="sub">' + (NATIVE_ADS ? 'Одна покупка навсегда: без межстраничной рекламы. Видео за награду останутся по желанию.' : 'В игре здесь будет покупка через App Store. В прототипе — сразу.') + '</div><button class="btn primary">Купить</button>' + (NATIVE_ADS ? '<button class="btn">Восстановить покупки</button>' : '') + '<button class="btn">Не сейчас</button></div></div>');
+      const m = $(_t('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Убрать рекламу</div><div class="sub">') + (NATIVE_ADS ? _t('Одна покупка навсегда: без межстраничной рекламы. Видео за награду останутся по желанию.') : _t('В игре здесь будет покупка через App Store. В прототипе — сразу.')) + _t('</div><button class="btn primary">Купить</button>') + (NATIVE_ADS ? _t('<button class="btn">Восстановить покупки</button>') : '') + _t('<button class="btn">Не сейчас</button></div></div>'));
       const btns = m.querySelectorAll('.btn'), ok = btns[0], no = btns[btns.length - 1], rs = NATIVE_ADS ? btns[1] : null;
       const done = (owned, msg) => { btns.forEach((b) => (b.disabled = false)); if (msg) toast(msg, 2200); if (owned) { state.noAds = true; save(); m.remove(); renderProfile(); } };
       ok.onclick = () => { if (!NATIVE_ADS) return done(true, ''); btns.forEach((b) => (b.disabled = true)); callNative('buyNoAds', done); };
@@ -2372,7 +2385,9 @@
       no.onclick = () => m.remove();
       app.appendChild(m);
     };
-    scr.querySelector('[data-reset]').onclick = () => { const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Сбросить прогресс?</div><div class="sub">Уровень, звёзды и карточки удалятся.</div><button class="btn c1">Сбросить</button><button class="btn">Отмена</button></div></div>'); const [ok, no] = m.querySelectorAll('.btn'); ok.onclick = () => { state = fresh(); save(); m.remove(); mapScroll = null; renderMap(); }; no.onclick = () => m.remove(); app.appendChild(m); };
+    // switch the content set: Russian (Pushkin, New Year till Jan 14) or American (Mark Twain, Thanksgiving, Christmas). Progress of each set is kept apart
+    scr.querySelector('[data-lang]').onclick = () => { const to = EN ? 'ru' : 'en'; const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">' + (EN ? 'Перейти на русский?' : 'Switch to English (US)?') + '</div><div class="sub">' + (EN ? 'Игра откроется на русском, с русскими островами: Пушкин, Новый год и другие. Прогресс английской версии сохранится.' : 'The game opens in English with American islands: Mark Twain, US history, Christmas and more. Your Russian progress stays saved.') + '</div><button class="btn primary">' + (EN ? 'Перейти' : 'Switch') + '</button><button class="btn">' + (EN ? 'Cancel' : 'Отмена') + '</button></div></div>'); const [ok, no] = m.querySelectorAll('.btn'); ok.onclick = () => window.setLang(to); no.onclick = () => m.remove(); app.appendChild(m); };
+    scr.querySelector('[data-reset]').onclick = () => { const m = $(_t('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Сбросить прогресс?</div><div class="sub">Уровень, звёзды и карточки удалятся.</div><button class="btn c1">Сбросить</button><button class="btn">Отмена</button></div></div>')); const [ok, no] = m.querySelectorAll('.btn'); ok.onclick = () => { state = fresh(); save(); m.remove(); mapScroll = null; renderMap(); }; no.onclick = () => m.remove(); app.appendChild(m); };
     show(scr);
     app.appendChild(navbar('profile'));
   }
@@ -2387,7 +2402,7 @@
     onInterDone: (id) => { const cb = takeCb(id); if (cb) cb(); },
     onNoAds: (id, owned, msg) => {
       if (owned && !state.noAds) { state.noAds = true; save(); }
-      const cb = takeCb(id); if (cb) cb(owned, msg);
+      const cb = takeCb(id); if (cb) cb(owned, msg && _t(msg)); // native texts are Russian; the English set translates them
     },
   };
   if (window.ISLANDS_NOADS) setTimeout(() => { if (state && !state.noAds) { state.noAds = true; save(); } }, 0);
@@ -2395,10 +2410,10 @@
   let lastFullAd = 0;
   function showRewarded(cb) {
     if (!NATIVE_ADS) return cb();
-    callNative('rewarded', (ok) => { lastFullAd = Date.now(); if (ok) cb(); else toast('Видео пока не загрузилось. Попробуй чуть позже.', 2200); });
+    callNative('rewarded', (ok) => { lastFullAd = Date.now(); if (ok) cb(); else toast(_t('Видео пока не загрузилось. Попробуй чуть позже.'), 2200); });
   }
   function rewarded(what, cb) {
-    const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Видео за награду</div><div class="sub">' + esc(what) + '.<br>' + (NATIVE_ADS ? 'Посмотри короткое видео и получи награду.' : 'В игре здесь будет короткий ролик. В прототипе — сразу награда.') + '</div><button class="btn primary">Смотреть</button><button class="btn">Не сейчас</button></div></div>');
+    const m = $(_t('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Видео за награду</div><div class="sub">') + esc(what) + '.<br>' + (NATIVE_ADS ? _t('Посмотри короткое видео и получи награду.') : _t('В игре здесь будет короткий ролик. В прототипе — сразу награда.')) + _t('</div><button class="btn primary">Смотреть</button><button class="btn">Не сейчас</button></div></div>'));
     const [ok, no] = m.querySelectorAll('.btn');
     ok.onclick = () => { m.remove(); showRewarded(cb); };
     no.onclick = () => m.remove();
@@ -2413,24 +2428,26 @@
     if (state.noAds || state.lessonsDone <= 3 || sinceAd < 3 || now - sessionStart < 60000 || now - lastFullAd < 90000) return next();
     sinceAd = 0;
     if (NATIVE_ADS) { lastFullAd = now; return callNative('inter', () => { lastFullAd = Date.now(); next(); }); }
-    const m = $('<div class="modal-bg"><div class="modal"><div class="sub">Здесь будет межстраничная реклама (не чаще раза в 3 урока, первые 3 урока без неё).</div><button class="btn primary">Закрыть</button></div></div>');
+    const m = $(_t('<div class="modal-bg"><div class="modal"><div class="sub">Здесь будет межстраничная реклама (не чаще раза в 3 урока, первые 3 урока без неё).</div><button class="btn primary">Закрыть</button></div></div>'));
     m.querySelector('.btn').onclick = () => { m.remove(); next(); };
     app.appendChild(m);
   }
 
   // ---------- boot ----------
   async function boot() {
-    app.innerHTML = '<div class="screen" style="justify-content:center;align-items:center"><div class="title">Острова знаний</div><div class="sub">загрузка…</div></div>';
+    app.innerHTML = _t('<div class="screen" style="justify-content:center;align-items:center"><div class="title">Острова знаний</div><div class="sub">загрузка…</div></div>');
     const get = (u) => fetch(u).then((r) => r.json());
-    const [c, l, sp, an, li, hi, ar, sc, dn, spo, rd, tl, gl, oc, bo, iv, tr, qu] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get('data/space.json'), get('data/animals.json'), get('data/lit.json').catch(() => null), get('data/hist.json').catch(() => null), get('data/art.json').catch(() => null), get('data/science.json').catch(() => null), get('data/dino.json').catch(() => null), get('data/sport.json').catch(() => null), get('data/riddles.json').catch(() => ({ riddles: [] })), get('data/timeline.json').catch(() => ({ events: [] })), get('data/gallery.json').catch(() => ({ paintings: [] })), get('data/ocean.json').catch(() => null), get('data/body.json').catch(() => null), get('data/inv.json').catch(() => null), get('data/truth.json').catch(() => ({ facts: [] })), get('data/quotes.json').catch(() => ({ quotes: [] })), get('data/why.json').then((w) => (WHY = w.why || {})).catch(() => null), resolveArt()]);
+    const [c, l, sp, an, li, hi, ar, sc, dn, spo, rd, tl, gl, oc, bo, iv, tr, qu] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get(dataPath('space')).catch(() => null), get(dataPath('animals')).catch(() => null), get(dataPath('lit')).catch(() => null), get(dataPath('hist')).catch(() => null), get(dataPath('art')).catch(() => null), get(dataPath('science')).catch(() => null), get(dataPath('dino')).catch(() => null), get(dataPath('sport')).catch(() => null), get(dataPath('riddles')).catch(() => ({ riddles: [] })), get(dataPath('timeline')).catch(() => ({ events: [] })), get(dataPath('gallery')).catch(() => ({ paintings: [] })), get(dataPath('ocean')).catch(() => null), get(dataPath('body')).catch(() => null), get(dataPath('inv')).catch(() => null), get(dataPath('truth')).catch(() => ({ facts: [] })), get(dataPath('quotes')).catch(() => ({ quotes: [] })), get(dataPath('why')).then((w) => (WHY = w.why || {})).catch(() => null), resolveArt()]);
     RIDDLES = rd.riddles; TRUTH = tr.facts; QUOTES = qu.quotes; EVENTS = tl.events; GALLERY = gl.paintings.map((x, i) => Object.assign(x, { idx: i }));
     LIST = c.countries; LIST.forEach((x) => (COUNTRIES[x.id] = x));
+    // English set: same countries, same questions; disputed capitals stay out as in the Russian set
+    if (EN) LIST.forEach((x) => { x.continent = _t(x.continent); x.sub = _t(x.sub); if (!x.capital.ru) x.capital.en = null; });
     l.islands.forEach((i) => (LESSONS[i.id] = i.lessons.map((x) => ({ items: x.countries, difficulty: x.difficulty, title: x.title }))));
-    const extra = await Promise.all(FACT_FILES.slice(11).map((d) => get('data/' + d + '.json').catch(() => null)));
+    const extra = await Promise.all(FACT_FILES.slice(11).map((d) => get(dataPath(d)).catch(() => null)));
     [['space', sp], ['animals', an], ['lit', li], ['hist', hi], ['art', ar], ['science', sc], ['dino', dn], ['sport', spo], ['ocean', oc], ['body', bo], ['inv', iv]].concat(FACT_FILES.slice(11).map((d, i) => [d, extra[i]])).forEach(([d, data]) => {
       if (!data) return;
       LESSONS[d] = data.lessons.map((les, i) => ({ title: les.title, items: les.items.map((it) => it.id), difficulty: i < 2 ? 1 : i < 4 ? 2 : 3 }));
-      let n = 0; data.lessons.forEach((les) => les.items.forEach((it) => { FACTS[d + ':' + it.id] = it; FIDX[d + ':' + it.id] = n++; }));
+      let n = 0; data.lessons.forEach((les) => les.items.forEach((it) => { FACTS[d + ':' + it.id] = it; FIDX[d + ':' + it.id] = EN ? it.pi : n; n++; }));
       T[d] = factDeck(d);
     });
     LESSONS.math = MATH_LESSONS.map(([title, items], i) => ({ title, items, difficulty: i < 5 ? 1 : i < 10 ? 2 : 3 }));
