@@ -98,7 +98,7 @@
       const r = {
         rid: Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
         ts: new Date().toISOString(),
-        qid: cut((window.EN ? 'en/' : '') + (ctx.item || ''), 120), // английский набор: en/deck:id
+        qid: cut((window.XL ? window.LANG + '/' : '') + (ctx.item || ''), 120), // другие наборы: en/deck:id, es/deck:id …
         island: cut(islandName(ctx.item), 60),
         kind: cut(ctx.kind || '', 20),
         q: text,

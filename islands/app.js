@@ -98,7 +98,7 @@
   const SRS_DAYS = [1, 3, 7, 14, 30];
   const DAY = 86400000;
   // each content set keeps its own progress; the first start of the English set takes level, goal and purchase from the Russian one
-  const KEY = EN ? 'islands.v1.en' : 'islands.v1';
+  const KEY = XL ? 'islands.v1.' + LANG : 'islands.v1';
   const TEST = /test/.test(location.hash);
   const LADDER_XP = [10, 20, 30, 50, 100, 150, 200, 250, 300, 500, 600, 700, 800, 900, 1000];
   const LADDER_SAFE = [4, 9]; // indexes of safe steps (5th and 10th)
@@ -112,7 +112,7 @@
   function load() {
     try {
       let raw = localStorage.getItem(KEY);
-      if (!raw && EN) { const ru = JSON.parse(localStorage.getItem('islands.v1') || 'null'); if (ru) raw = JSON.stringify({ xp: ru.xp || 0, goal: ru.goal || 50, noAds: !!ru.noAds, lessonsDone: ru.lessonsDone || 0, days: ru.days || {} }); }
+      if (!raw && XL) { const ru = JSON.parse(localStorage.getItem('islands.v1') || 'null'); if (ru) raw = JSON.stringify({ xp: ru.xp || 0, goal: ru.goal || 50, noAds: !!ru.noAds, lessonsDone: ru.lessonsDone || 0, days: ru.days || {} }); }
       return Object.assign(fresh(), JSON.parse(raw || '{}'));
     }
     catch (e) { return fresh(); }
@@ -144,7 +144,7 @@
   const todayXp = () => state.days[today()] || 0;
 
   // ---------- helpers ----------
-  const $ = (h) => { const t = document.createElement('template'); t.innerHTML = (EN ? h.replace(/«/g, '“').replace(/»/g, '”') : h).trim(); return t.content.firstChild; };
+  const $ = (h) => { const t = document.createElement('template'); t.innerHTML = (L10N.q[0] !== '«' ? h.replace(/«/g, L10N.q[0]).replace(/»/g, L10N.q[1]) : h).trim(); return t.content.firstChild; };
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const pick = (a, n) => shuffle(a).slice(0, n);
@@ -155,10 +155,10 @@
   const cap = (id) => COUNTRIES[id].capital[LANG];
   const curw = (id) => (COUNTRIES[id].currency || {})[LANG];
   // «доллар США» / «US dollar»: one family of currencies is never right and wrong in one question
-  const curBase = (w) => { const p = String(w).split(' '); return EN ? p[p.length - 1] : p[0]; };
-  const fmt = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, EN ? ',' : ' ');
+  const curBase = (w) => { const p = String(w).split(' '); return L10N.curLast ? p[p.length - 1] : p[0]; };
+  const fmt = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, L10N.sep);
   // area: km² in the Russian set, square miles in the American one
-  const areaStr = (km) => fmt(EN ? Math.round(km * 0.386102) : km) + (EN ? ' sq mi' : ' км²');
+  const areaStr = (km) => fmt(EN ? Math.round(km * 0.386102) : km) + (EN ? ' sq mi' : _t(' км²'));
   function starsHtml(n) { let s = ''; for (let i = 0; i < 3; i++) s += i < n ? '★' : '<span class="off">★</span>'; return s; }
   function toast(msg, ms) { const t = $('<div class="toast">' + esc(msg) + '</div>'); app.appendChild(t); setTimeout(() => t.remove(), ms || 1400); }
   function sky(el) { el.style.backgroundImage = 'url(' + ART.sky + ')'; return el; }
@@ -368,14 +368,14 @@
       // per task so every answer on the right looks plausible for every card on the left
       pairs: (ids) => {
         // only questions that read as a plain fact without the question text: who, where, when, what is it called
-        const kindOf = (q) => EN ? (/\bnot\b|NOT|except|odd one|wrong|same|together|rival|help|friend|most|least|call|nickname|name|found|half|part/i.test(q.q) ? null
-          : /^(In )?what year\b/i.test(q.q) && /^\d{3,4}/.test(q.a) ? 'year'
-          : /^(Where|In which country|In what country|From which country|In which city|In what city)\b.*\b(appear|invent|creat|born|located|stand|live|found|kept|built|begin|began|start)/i.test(q.q) ? 'where'
-          : /^Who (wrote|directed|painted|invented|created|composed|discovered|built|came up|founded|was the first)/.test(q.q) ? 'who' : null)
-          : /\bне\b|НЕ|кроме|лишн|неправ|тот же|вместе|соперни|помог|друг|больше всего|меньше всего|назв|прозв|имя|основа|половин|часть/.test(q.q) ? null
-          : /^В каком году/.test(q.q) && /^\d{3,4}/.test(q.a) ? 'year'
-          : /^(Где|В какой стране|Из какой страны|В каком городе) .*(появил|изобр[её]л|придума|родил|находится|стоит|живут|живёт|обита|хранится|построил|начал)/.test(q.q) ? 'where'
-          : /^Кто (написал|снял|нарисовал|изобр[её]л|создал|сочинил|открыл|построил|придумал|основал|автор|первым|первой)/.test(q.q) ? 'who' : null;
+        const KR = {
+          ru: [/\bне\b|НЕ|кроме|лишн|неправ|тот же|вместе|соперни|помог|друг|больше всего|меньше всего|назв|прозв|имя|основа|половин|часть/, /^В каком году/, /^(Где|В какой стране|Из какой страны|В каком городе) .*(появил|изобр[её]л|придума|родил|находится|стоит|живут|живёт|обита|хранится|построил|начал)/, /^Кто (написал|снял|нарисовал|изобр[её]л|создал|сочинил|открыл|построил|придумал|основал|автор|первым|первой)/],
+          en: [/\bnot\b|NOT|except|odd one|wrong|same|together|rival|help|friend|most|least|call|nickname|name|found|half|part/i, /^(In )?what year\b/i, /^(Where|In which country|In what country|From which country|In which city|In what city)\b.*\b(appear|invent|creat|born|located|stand|live|found|kept|built|begin|began|start)/i, /^Who (wrote|directed|painted|invented|created|composed|discovered|built|came up|founded|was the first)/],
+          es: [/\bno\b|NO|excepto|sobra|incorrect|mismo|misma|junt|rival|ayud|amig|\bmás\b|menos|llam|apodo|nombre|fund|mitad|parte/i, /^¿En qué año\b/i, /^¿(Dónde|En qué país|De qué país|En qué ciudad)\b.*\b(apareci|surgi|invent|cre[óa]|naci|está|se encuentra|viv|guarda|constru|empez|comenz)/i, /^¿Quién (escribió|dirigió|pintó|inventó|creó|compuso|descubrió|construyó|ideó|fundó|fue el primer|fue la primera)/],
+          pt: [/\bnão\b|NÃO|exceto|sobra|errad|mesm|junt|rival|ajud|amig|\bmais\b|menos|cham|apelid|nome|fund|metade|parte/i, /^Em que ano\b/i, /^(Onde|Em que país|De que país|Em que cidade)\b.*\b(surgi|aparec|invent|cri|nasc|fica|está|viv|guardad|constru|começ)/i, /^Quem (escreveu|dirigiu|pintou|inventou|criou|compôs|descobriu|construiu|fundou|foi o primeiro|foi a primeira)/],
+          de: [/\bnicht\b|NICHT|außer|passt nicht|falsch|gleich|zusammen|rival|half|hilf|freund|meist|wenigst|heißt|nennt|spitzname|name|gegründet|hälfte|teil/i, /^In welchem Jahr\b/i, /^(Wo|In welchem Land|Aus welchem Land|In welcher Stadt)\b.*\b(entstand|erfunden|erfand|geboren|liegt|steht|leb|aufbewahrt|gebaut|begann|beginnt)/i, /^Wer (schrieb|drehte|malte|erfand|schuf|komponierte|entdeckte|baute|gründete|war der erste|war die erste)/],
+        }[LANG];
+        const kindOf = (q) => KR[0].test(q.q) ? null : KR[1].test(q.q) && /^\d{3,4}/.test(q.a) ? 'year' : KR[2].test(q.q) ? 'where' : KR[3].test(q.q) ? 'who' : null;
         const by = {};
         ids.forEach((id) => {
           const it = F(id), name = it.name.toLowerCase();
@@ -404,7 +404,7 @@
     { id: 'add100', e: '💯', name: _t('Сложение и вычитание до 100'), learn: [_t('Считай отдельно десятки и единицы: 47 + 25 = 60 + 12 = 72.'), _t('Вычитание: 83 − 27 = 83 − 30 + 3 = 56.')], gen: () => { if (Math.random() < 0.5) { const a = R(11, 70), b = R(11, 99 - a); return { q: a + ' + ' + b, a: a + b }; } const a = R(30, 99), b = R(11, a - 5); return { q: a + ' − ' + b, a: a - b }; } },
     { id: 'mul25', e: '✖️', name: _t('Таблица умножения на 2–5'), learn: [_t('Умножение — это сложение одинаковых чисел: 4 × 3 = 4 + 4 + 4 = 12.'), _t('Умножение на 5 — половина умножения на 10: 5 × 7 = 70 : 2 = 35.')], gen: () => { const a = R(2, 5), b = R(2, 10); return { q: a + ' × ' + b, a: a * b, spread: a }; } },
     { id: 'mul69', e: '🔢', name: _t('Таблица умножения на 6–9'), learn: [_t('Умножение на 9: 9 × 7 = 70 − 7 = 63.'), _t('Знай пары: 6 × 7 = 42, 7 × 8 = 56, 8 × 8 = 64.')], gen: () => { const a = R(6, 9), b = R(2, 10); return { q: a + ' × ' + b, a: a * b, spread: a }; } },
-    { id: 'div', e: '➗', name: _t('Деление'), learn: [_t('Деление — обратное умножению: 56 : 8 = 7, потому что 7 × 8 = 56.'), _t('На ноль делить нельзя!')], gen: () => { const b = R(2, 9), c = R(2, 10); return { q: b * c + (EN ? ' ÷ ' : ' : ') + b, a: c, spread: 3 }; } },
+    { id: 'div', e: '➗', name: _t('Деление'), learn: [_t('Деление — обратное умножению: 56 : 8 = 7, потому что 7 × 8 = 56.'), _t('На ноль делить нельзя!')], gen: () => { const b = R(2, 9), c = R(2, 10); return { q: b * c + L10N.div + b, a: c, spread: 3 }; } },
     { id: 'order', e: '🧮', name: _t('Порядок действий'), learn: [_t('Сначала умножение и деление, потом сложение и вычитание.'), _t('Скобки решаются первыми: (2 + 3) × 4 = 20, а 2 + 3 × 4 = 14.')], gen: () => { const a = R(2, 9), b = R(2, 9), c = R(2, 9); if (Math.random() < 0.5) return { q: a + ' + ' + b + ' × ' + c, a: a + b * c, w: [String((a + b) * c)] }; return { q: '(' + a + ' + ' + b + ') × ' + c, a: (a + b) * c, w: [String(a + b * c)] }; } },
     { id: 'seq', e: '🔁', name: _t('Продолжи ряд'), learn: [_t('Найди правило: на сколько или во сколько раз меняется каждое число.'), _t('2, 4, 8, 16… каждое вдвое больше, дальше 32.')], gen: () => { const t = R(0, 2); if (t === 0) { const s = R(1, 20), d = R(2, 9); return { q: [0, 1, 2, 3].map((i) => s + d * i).join(', ') + ', …', a: s + d * 4, spread: d }; } if (t === 1) { const s = R(1, 4), k = R(2, 3); return { q: [0, 1, 2, 3].map((i) => s * Math.pow(k, i)).join(', ') + ', …', a: s * Math.pow(k, 4), spread: s * k * 2 }; } const s = R(60, 99), d = R(3, 9); return { q: [0, 1, 2, 3].map((i) => s - d * i).join(', ') + ', …', a: s - d * 4, spread: d }; } },
     { id: 'roman', e: '🏛️', name: _t('Римские цифры'), learn: ['I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000.', _t('Меньшая цифра перед большей вычитается: IV = 4, IX = 9, XL = 40.')], gen: () => { const n = R(4, 120); if (Math.random() < 0.5) return { q: _t('Сколько это: ') + ROMAN(n) + '?', a: n, spread: 6, raw: true }; const w = near(n, 4, 3).map((x) => ROMAN(+x)); return { q: _t('Запиши римскими: ') + n, a: ROMAN(n), w, raw: true }; } },
@@ -588,7 +588,7 @@
   function statHit(t, ok) {
     if (!t || !t.qk || t.statDone || t.retry) return;
     t.statDone = true;
-    try { if (window.IslandsNet && window.IslandsNet.stat) window.IslandsNet.stat({ k: (EN ? 'en/' : '') + t.qk, ok: ok ? 1 : 0, lv: t.lv || 0 }); } catch (e) { /* stats never break the game */ }
+    try { if (window.IslandsNet && window.IslandsNet.stat) window.IslandsNet.stat({ k: (XL ? LANG + '/' : '') + t.qk, ok: ok ? 1 : 0, lv: t.lv || 0 }); } catch (e) { /* stats never break the game */ }
   }
 
   // ---------- map ----------
@@ -1642,7 +1642,7 @@
 
   // ---------- seasonal events (by calendar, every year) ----------
   const SEASON_EVENTS = [
-    { id: 'newyear', name: _t('Новогодний остров'), e: '🎄', from: EN ? [12, 1] : [12, 15], to: EN ? [1, 6] : [1, 14], until: EN ? 'January 6' : '14 января', art: 'ev_newyear', reward: 'frost', rewardName: _t('Дед Мороз'), ach: 'nyAll' },
+    { id: 'newyear', name: _t('Новогодний остров'), e: '🎄', from: XL ? [12, 1] : [12, 15], to: XL ? [1, 6] : [1, 14], until: L10N.until, art: 'ev_newyear', reward: 'frost', rewardName: _t('Дед Мороз'), ach: 'nyAll' },
   ];
   const FORCE_EVENT = /event/.test(location.hash);
   function eventAt(d) {
@@ -1986,7 +1986,7 @@
     };
     show(scr);
   }
-  function plural(n, a, b, c) { if (EN) return n === 1 ? a : c; const m = n % 100, k = n % 10; return m >= 11 && m <= 14 ? c : k === 1 ? a : k >= 2 && k <= 4 ? b : c; }
+  function plural(n, a, b, c) { if (XL) return n === 1 ? a : c; const m = n % 100, k = n % 10; return m >= 11 && m <= 14 ? c : k === 1 ? a : k >= 2 && k <= 4 ? b : c; }
   function yearEnd(run) {
     const rec = run.score > (state.yearBest || 0);
     state.yearBest = Math.max(state.yearBest || 0, run.score); state.yearExact = (state.yearExact || 0) + run.exact; save();
@@ -2378,7 +2378,7 @@
     const goals = [30, 50, 100, 150];
     const ach = ACH.map((a) => '<div class="ach ' + (state.ach[a.id] ? 'on' : '') + '" title="' + esc(a.d) + '"><span>' + a.e + '</span><b>' + esc(a.name) + '</b><small>' + esc(a.d) + '</small></div>').join('');
     const week = [6, 5, 4, 3, 2, 1, 0].map((i) => { const x = state.days[dayKey(i)] || 0; return '<i style="height:' + Math.max(4, Math.min(100, Math.round(100 * x / Math.max(state.goal, 1)))) + '%" class="' + (x >= state.goal ? 'hit' : '') + '"></i>'; }).join('');
-    const scr = sky($(_t('<div class="screen with-nav"><div class="title">Профиль</div><div class="profile"><div class="card statrow"><div><b>') + lv.l + _t('</b>уровень</div><div><b>') + state.xp + _t('</b>опыта</div><div><b>🔥 ') + streak() + _t('</b>серия</div><div><b>★ ') + totalStars() + _t('</b>звёзд</div></div>') + rankCard(lv.l) + archCard() + _t('<div class="card"><div class="sub" style="text-align:left">Опыт за неделю (цель ') + state.goal + _t(' в день)</div><div class="week">') + week + _t('</div><div class="sub" style="text-align:left;margin-top:10px">Цель дня</div><div class="goals">') + goals.map((g) => '<button data-g="' + g + '" class="' + (g === state.goal ? 'on' : '') + '">' + g + '</button>').join('') + _t('</div></div><div class="sub" style="text-align:left;margin:4px 4px 0">Достижения: ') + Object.keys(state.ach).length + _t(' из ') + ACH.length + '</div><div class="achs">' + ach + '</div><button class="btn c3" data-noads>' + (state.noAds ? _t('Реклама отключена ✓') : _t('Убрать рекламу')) + '</button><button class="btn" data-lang>' + (EN ? '🌐 Language: English (US) · <u>Русский</u>' : '🌐 Язык: русский · <u>English (US)</u>') + _t('</button><button class="btn" data-reset>Сбросить прогресс</button><div class="sub credits">Флаги: flag-icons (MIT). Данные стран: world-countries (ODbL).</div></div></div>')));
+    const scr = sky($(_t('<div class="screen with-nav"><div class="title">Профиль</div><div class="profile"><div class="card statrow"><div><b>') + lv.l + _t('</b>уровень</div><div><b>') + state.xp + _t('</b>опыта</div><div><b>🔥 ') + streak() + _t('</b>серия</div><div><b>★ ') + totalStars() + _t('</b>звёзд</div></div>') + rankCard(lv.l) + archCard() + _t('<div class="card"><div class="sub" style="text-align:left">Опыт за неделю (цель ') + state.goal + _t(' в день)</div><div class="week">') + week + _t('</div><div class="sub" style="text-align:left;margin-top:10px">Цель дня</div><div class="goals">') + goals.map((g) => '<button data-g="' + g + '" class="' + (g === state.goal ? 'on' : '') + '">' + g + '</button>').join('') + _t('</div></div><div class="sub" style="text-align:left;margin:4px 4px 0">Достижения: ') + Object.keys(state.ach).length + _t(' из ') + ACH.length + '</div><div class="achs">' + ach + '</div><button class="btn c3" data-noads>' + (state.noAds ? _t('Реклама отключена ✓') : _t('Убрать рекламу')) + '</button><button class="btn" data-lang>🌐 ' + _t('Язык: ') + '<u>' + LANG_NAMES[LANG] + '</u>' + _t('</button><button class="btn" data-reset>Сбросить прогресс</button><div class="sub credits">Флаги: flag-icons (MIT). Данные стран: world-countries (ODbL).</div></div></div>')));
     scr.querySelectorAll('.goals button').forEach((b) => (b.onclick = () => { state.goal = +b.dataset.g; save(); renderProfile(); }));
     scr.querySelector('[data-noads]').onclick = () => {
       if (state.noAds) return;
@@ -2391,7 +2391,12 @@
       app.appendChild(m);
     };
     // switch the content set: Russian (Pushkin, New Year till Jan 14) or American (Mark Twain, Thanksgiving, Christmas). Progress of each set is kept apart
-    scr.querySelector('[data-lang]').onclick = () => { const to = EN ? 'ru' : 'en'; const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">' + (EN ? 'Перейти на русский?' : 'Switch to English (US)?') + '</div><div class="sub">' + (EN ? 'Игра откроется на русском, с русскими островами: Пушкин, Новый год и другие. Прогресс английской версии сохранится.' : 'The game opens in English with American islands: Mark Twain, US history, Christmas and more. Your Russian progress stays saved.') + '</div><button class="btn primary">' + (EN ? 'Перейти' : 'Switch') + '</button><button class="btn">' + (EN ? 'Cancel' : 'Отмена') + '</button></div></div>'); const [ok, no] = m.querySelectorAll('.btn'); ok.onclick = () => window.setLang(to); no.onclick = () => m.remove(); app.appendChild(m); };
+    scr.querySelector('[data-lang]').onclick = () => {
+      const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">' + _t('Язык и острова') + '</div><div class="sub">' + _t('У каждого языка свои острова о своей стране. Прогресс каждого языка сохраняется отдельно.') + '</div>' + Object.keys(LANG_NAMES).filter((l) => l !== LANG).map((l) => '<button class="btn lang-opt" data-to="' + l + '"><b>' + LANG_NAMES[l] + '</b><small>' + LANG_DESC[l] + '</small></button>').join('') + '<button class="btn" data-no>' + _t('Отмена') + '</button></div></div>');
+      m.querySelectorAll('[data-to]').forEach((b) => { b.onclick = () => window.setLang(b.dataset.to); });
+      m.querySelector('[data-no]').onclick = () => m.remove();
+      app.appendChild(m);
+    };
     // privacy policy + support (App Store requires the policy to be reachable inside the app)
     const legal = document.createElement('div'); legal.className = 'sub credits';
     legal.innerHTML = '<a href="#" data-site="privacy">' + _t('Политика конфиденциальности') + '</a> · <a href="#" data-site="support">' + _t('Поддержка') + '</a>' + (window.ISLANDS_APP_VERSION ? ' · ' + esc(window.ISLANDS_APP_VERSION) : '');
@@ -2403,7 +2408,7 @@
   }
 
   function openSite(page) {
-    const url = 'https://dmorozov-collab.github.io/knowledge-islands/' + (EN ? 'en' : 'ru') + '/' + page + '/';
+    const url = 'https://dmorozov-collab.github.io/knowledge-islands/' + (LANG === 'ru' ? 'ru' : 'en') + '/' + page + '/';
     const h = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.islands;
     if (window.ISLANDS_NATIVE && h) h.postMessage({ cmd: 'open', id: '', url: url }); else window.open(url, '_blank', 'noopener');
   }
@@ -2453,17 +2458,17 @@
   async function boot() {
     app.innerHTML = _t('<div class="screen" style="justify-content:center;align-items:center"><div class="title">Острова знаний</div><div class="sub">загрузка…</div></div>');
     const get = (u) => fetch(u).then((r) => r.json());
-    const [c, l, sp, an, li, hi, ar, sc, dn, spo, rd, tl, gl, oc, bo, iv, tr, qu] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get(dataPath('space')).catch(() => null), get(dataPath('animals')).catch(() => null), get(dataPath('lit')).catch(() => null), get(dataPath('hist')).catch(() => null), get(dataPath('art')).catch(() => null), get(dataPath('science')).catch(() => null), get(dataPath('dino')).catch(() => null), get(dataPath('sport')).catch(() => null), get(dataPath('riddles')).catch(() => ({ riddles: [] })), get(dataPath('timeline')).catch(() => ({ events: [] })), get(dataPath('gallery')).catch(() => ({ paintings: [] })), get(dataPath('ocean')).catch(() => null), get(dataPath('body')).catch(() => null), get(dataPath('inv')).catch(() => null), get(dataPath('truth')).catch(() => ({ facts: [] })), get(dataPath('quotes')).catch(() => ({ quotes: [] })), get(dataPath('why')).then((w) => (WHY = w.why || {})).catch(() => null), (window.EN ? get('data/en/real.json').then((r) => (REAL_EN = r)).catch(() => null) : null), resolveArt()]);
+    const [c, l, sp, an, li, hi, ar, sc, dn, spo, rd, tl, gl, oc, bo, iv, tr, qu] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get(dataPath('space')).catch(() => null), get(dataPath('animals')).catch(() => null), get(dataPath('lit')).catch(() => null), get(dataPath('hist')).catch(() => null), get(dataPath('art')).catch(() => null), get(dataPath('science')).catch(() => null), get(dataPath('dino')).catch(() => null), get(dataPath('sport')).catch(() => null), get(dataPath('riddles')).catch(() => ({ riddles: [] })), get(dataPath('timeline')).catch(() => ({ events: [] })), get(dataPath('gallery')).catch(() => ({ paintings: [] })), get(dataPath('ocean')).catch(() => null), get(dataPath('body')).catch(() => null), get(dataPath('inv')).catch(() => null), get(dataPath('truth')).catch(() => ({ facts: [] })), get(dataPath('quotes')).catch(() => ({ quotes: [] })), get(dataPath('why')).then((w) => (WHY = w.why || {})).catch(() => null), (window.XL ? get(dataPath('real')).then((r) => (REAL_EN = r)).catch(() => null) : null), resolveArt()]);
     RIDDLES = rd.riddles; TRUTH = tr.facts; QUOTES = qu.quotes; EVENTS = tl.events; GALLERY = gl.paintings.map((x, i) => Object.assign(x, { idx: i }));
     LIST = c.countries; LIST.forEach((x) => (COUNTRIES[x.id] = x));
     // English set: same countries, same questions; disputed capitals stay out as in the Russian set
-    if (EN) LIST.forEach((x) => { x.continent = _t(x.continent); x.sub = _t(x.sub); if (!x.capital.ru) x.capital.en = null; });
+    if (XL) LIST.forEach((x) => { x.continent = _t(x.continent); x.sub = _t(x.sub); if (!x.capital.ru) x.capital[LANG] = null; });
     l.islands.forEach((i) => (LESSONS[i.id] = i.lessons.map((x) => ({ items: x.countries, difficulty: x.difficulty, title: x.title }))));
     const extra = await Promise.all(FACT_FILES.slice(11).map((d) => get(dataPath(d)).catch(() => null)));
     [['space', sp], ['animals', an], ['lit', li], ['hist', hi], ['art', ar], ['science', sc], ['dino', dn], ['sport', spo], ['ocean', oc], ['body', bo], ['inv', iv]].concat(FACT_FILES.slice(11).map((d, i) => [d, extra[i]])).forEach(([d, data]) => {
       if (!data) return;
       LESSONS[d] = data.lessons.map((les, i) => ({ title: les.title, items: les.items.map((it) => it.id), difficulty: i < 2 ? 1 : i < 4 ? 2 : 3 }));
-      let n = 0; data.lessons.forEach((les) => les.items.forEach((it) => { FACTS[d + ':' + it.id] = it; FIDX[d + ':' + it.id] = EN ? it.pi : n; n++; }));
+      let n = 0; data.lessons.forEach((les) => les.items.forEach((it) => { FACTS[d + ':' + it.id] = it; FIDX[d + ':' + it.id] = XL ? it.pi : n; n++; }));
       T[d] = factDeck(d);
     });
     LESSONS.math = MATH_LESSONS.map(([title, items], i) => ({ title, items, difficulty: i < 5 ? 1 : i < 10 ? 2 : 3 }));

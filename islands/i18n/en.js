@@ -1,4 +1,4 @@
-/* English UI strings for the American set (generated from tools/i18n; key = Russian text in the code) */
+/* English UI strings for the American set (generated; key = Russian text in the code) */
 window.I18N_EN = {
 "Политика конфиденциальности": "Privacy Policy",
 "Поддержка": "Support",
@@ -1010,5 +1010,9 @@ window.I18N_EN = {
 "Юго-Восточная Европа": "Southeast Europe",
 "Южная Азия": "South Asia",
 "Южная Африка": "Southern Africa",
-"Южная Европа": "Southern Europe"
+"Южная Европа": "Southern Europe",
+"Язык: ": "Language: ",
+"Язык и острова": "Language and islands",
+"У каждого языка свои острова о своей стране. Прогресс каждого языка сохраняется отдельно.": "Each language has its own islands about its own country. Progress is saved separately for each language.",
+"Отмена": "Cancel"
 };

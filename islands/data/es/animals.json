@@ -1,0 +1,2702 @@
+{
+ "lessons": [
+  {
+   "title": "Sabana africana",
+   "items": [
+    {
+     "id": "lion",
+     "e": "🦁",
+     "name": "León",
+     "fact": "Los leones son los únicos grandes felinos que viven en familias, llamadas manadas. El rugido de un león se oye a kilómetros.",
+     "qs": [
+      {
+       "q": "¿Cómo se llama un grupo familiar de leones?",
+       "a": "Manada",
+       "w": [
+        "Jauría",
+        "Rebaño",
+        "Bandada"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde viven la mayoría de los leones salvajes?",
+       "a": "En África",
+       "w": [
+        "En América del Sur",
+        "En Australia",
+        "En el Ártico"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "¿Quién caza más en una manada de leones?",
+      "a": "Las leonas",
+      "w": [
+       "Los machos",
+       "Los leones jóvenes",
+       "Solo el jefe"
+      ],
+      "x": "Las leonas son más ligeras y rápidas, y cazan en equipo. Los machos defienden el territorio, pero comen primero.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "elephant",
+     "e": "🐘",
+     "name": "Elefante africano",
+     "fact": "El elefante africano es el animal terrestre más grande. Con la trompa bebe, respira, coge comida y se da duchas.",
+     "qs": [
+      {
+       "q": "¿Cuál es el animal terrestre más grande?",
+       "a": "El elefante africano",
+       "w": [
+        "El hipopótamo",
+        "La jirafa",
+        "El rinoceronte"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué puede hacer un elefante con la trompa?",
+       "a": "Beber, coger comida y respirar",
+       "w": [
+        "Solo respirar y barritar",
+        "Solo beber agua",
+        "Solo coger comida"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué animal, además del ser humano, se reconoce en un espejo?",
+       "a": "El elefante",
+       "w": [
+        "El perro",
+        "El gato",
+        "El caballo"
+       ],
+       "x": "En un estudio de 2006 le pintaron una marca en la frente a una elefanta, y ella se la tocó con la trompa mirándose al espejo. Los grandes simios, los delfines y las urracas también superan esta prueba.",
+       "lv": 4
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "¿Cuánto dura más o menos el embarazo de una elefanta?",
+      "a": "Unos 22 meses",
+      "w": [
+       "Unos 9 meses",
+       "Unos 6 meses",
+       "Unos 3 años"
+      ],
+      "x": "Es el embarazo más largo de los animales terrestres, casi dos años. La cría nace con unos 100 kg y se pone de pie en menos de una hora.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "giraffe",
+     "e": "🦒",
+     "name": "Jirafa",
+     "fact": "La jirafa es el animal más alto: hasta 5–6 m. Su largo cuello tiene solo 7 huesos, como el de una persona.",
+     "qs": [
+      {
+       "q": "¿Cuál es el animal más alto de la Tierra?",
+       "a": "La jirafa",
+       "w": [
+        "El elefante",
+        "El avestruz",
+        "El camello"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuántos huesos tiene el cuello de una jirafa?",
+       "a": "7",
+       "w": [
+        "14",
+        "21",
+        "30"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué color es la lengua de una jirafa?",
+       "a": "Morado oscuro",
+       "w": [
+        "Rosa intenso",
+        "Blanca",
+        "Verde"
+       ],
+       "x": "La lengua de una jirafa mide hasta 50 cm y es oscura, casi morada. Se cree que el color oscuro la protege de las quemaduras del sol, porque la jirafa arranca hojas de acacia todo el día.",
+       "lv": 4
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "¿Cuántas vértebras tiene el cuello de una jirafa?",
+      "a": "Siete, como el de una persona",
+      "w": [
+       "Veintiuna",
+       "Catorce",
+       "Treinta"
+      ],
+      "x": "Casi todos los mamíferos tienen 7 vértebras en el cuello. Las de la jirafa simplemente son muy largas, unos 25 cm cada una.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "zebra",
+     "e": "🦓",
+     "name": "Cebra",
+     "fact": "Cada cebra tiene su propio dibujo de rayas, como una huella dactilar humana. No hay dos cebras iguales.",
+     "qs": [
+      {
+       "q": "¿Pueden dos cebras tener las mismas rayas?",
+       "a": "No, cada dibujo es único",
+       "w": [
+        "Sí, todas son iguales",
+        "Sí, los hermanos",
+        "Solo los potros"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué animal es pariente la cebra?",
+       "a": "Del caballo",
+       "w": [
+        "De la vaca",
+        "Del tigre",
+        "De la jirafa"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "Según estudios recientes, ¿para qué tienen rayas las cebras?",
+      "a": "Para alejar a las moscas que pican",
+      "w": [
+       "Para no pasar calor",
+       "Para esconderse en la hierba",
+       "Para atraer pareja"
+      ],
+      "x": "Pruebas con caballos con mantas de rayas mostraron que a los tábanos y a las moscas tsetsé les cuesta posarse sobre rayas. Las rayas parecen confundir a los insectos al aterrizar.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "hippo",
+     "e": "🦛",
+     "name": "Hipopótamo",
+     "fact": "El hipopótamo pasa el día en el agua y sale a pastar de noche. Sus parientes vivos más cercanos son las ballenas.",
+     "qs": [
+      {
+       "q": "¿Cuál es el pariente más cercano del hipopótamo?",
+       "a": "La ballena",
+       "w": [
+        "El cerdo",
+        "El elefante",
+        "El rinoceronte"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuándo suelen salir a pastar los hipopótamos?",
+       "a": "De noche",
+       "w": [
+        "A mediodía",
+        "Solo en invierno",
+        "Nunca, comen en el agua"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "¿Por qué parece que el hipopótamo «suda sangre»?",
+      "a": "Produce un líquido rojizo que lo protege del sol",
+      "w": [
+       "Sangra a menudo por las peleas",
+       "Come algas rojas que lo tiñen",
+       "Se le revientan los vasos con el sol"
+      ],
+      "x": "Los hipopótamos no sudan, pero sueltan un líquido rojizo. Funciona como protector solar y quizá también combate los gérmenes. De ahí viene la leyenda del «sudor de sangre».",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Plusmarquistas",
+   "items": [
+    {
+     "id": "cheetah",
+     "e": "🐆",
+     "name": "Guepardo",
+     "fact": "El guepardo es el animal terrestre más rápido: en un sprint corto alcanza unos 110 km/h.",
+     "qs": [
+      {
+       "q": "¿Qué animal terrestre es el más rápido?",
+       "a": "El guepardo",
+       "w": [
+        "El león",
+        "El antílope",
+        "El avestruz"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿A qué velocidad puede correr más o menos un guepardo?",
+       "a": "A unos 110 km/h",
+       "w": [
+        "A unos 30 km/h",
+        "A unos 300 km/h",
+        "A unos 1000 km/h"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "¿En qué se diferencia el guepardo de otros grandes felinos?",
+      "a": "Casi no puede esconder las garras",
+      "w": [
+       "No sabe ronronear",
+       "Solo caza de noche",
+       "Vive en manadas"
+      ],
+      "x": "Las garras siempre fuera funcionan como los clavos de las zapatillas de un atleta. Gracias a ellas el guepardo llega a 100 km/h en unos segundos.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "bluewhale",
+     "e": "🐋",
+     "name": "Ballena azul",
+     "fact": "La ballena azul es el animal más grande que ha existido: hasta 30 m de largo. Aun así, come unos animalitos parecidos a gambas llamados kril.",
+     "qs": [
+      {
+       "q": "¿Cuál es el animal más grande de la Tierra?",
+       "a": "La ballena azul",
+       "w": [
+        "El elefante africano",
+        "El tiburón ballena",
+        "El cachalote"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué come la ballena azul?",
+       "a": "Animalitos parecidos a gambas",
+       "w": [
+        "Tiburones",
+        "Algas",
+        "Pingüinos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué sonido hace la ballena azul que se oye a cientos de kilómetros?",
+       "a": "Un rugido grave, más fuerte que un avión al despegar",
+       "w": [
+        "Un silbido agudo, como un delfín",
+        "Chasquidos, como un cachalote",
+        "No hace ningún sonido"
+       ],
+       "x": "Los cantos graves de la ballena azul llegan a 188 decibelios y viajan cientos de kilómetros bajo el agua. El oído humano solo capta una parte de esos sonidos.",
+       "lv": 4
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "¿Qué come la ballena azul?",
+      "a": "Kril, unos crustáceos diminutos",
+      "w": [
+       "Tiburones",
+       "Calamares gigantes",
+       "Focas"
+      ],
+      "x": "El animal más grande de la historia come kril, parecido a pequeñas gambas. Una ballena azul come varias toneladas al día filtrando el agua por sus barbas.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "falcon",
+     "e": "🦅",
+     "name": "Halcón peregrino",
+     "fact": "El halcón peregrino es el ave más rápida y el animal más rápido de todos: en picado supera los 300 km/h.",
+     "qs": [
+      {
+       "q": "¿Qué ave es la más rápida en picado?",
+       "a": "El halcón peregrino",
+       "w": [
+        "La golondrina",
+        "El águila",
+        "El avestruz"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿A qué velocidad se lanza en picado el halcón peregrino?",
+       "a": "A más de 300 km/h",
+       "w": [
+        "A unos 50 km/h",
+        "A unos 100 km/h",
+        "A más de 1000 km/h"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "¿Cómo alcanza el halcón peregrino más de 300 km/h?",
+      "a": "Lanzándose en picado sobre su presa",
+      "w": [
+       "Volando con el viento a favor",
+       "Batiendo las alas más rápido que nadie",
+       "Subiendo con el aire caliente"
+      ],
+      "x": "En vuelo horizontal el peregrino no bate récords. Pero en picado, con las alas plegadas, va más rápido que cualquier animal de la Tierra.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "ostrich",
+     "e": "🪶",
+     "name": "Avestruz",
+     "fact": "El avestruz es el ave más grande. No puede volar, pero corre a unos 70 km/h y pone los huevos más grandes.",
+     "qs": [
+      {
+       "q": "¿Puede volar el avestruz?",
+       "a": "No, pero corre muy rápido",
+       "w": [
+        "Sí, muy alto",
+        "Sí, pero solo cuesta abajo",
+        "Solo de joven"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuál es el ave más grande?",
+       "a": "El avestruz",
+       "w": [
+        "El águila",
+        "El pelícano",
+        "El pingüino"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "¿Qué parte del cuerpo del avestruz es más grande que su cerebro?",
+      "a": "El ojo",
+      "w": [
+       "El corazón",
+       "La lengua",
+       "La oreja"
+      ],
+      "x": "El ojo del avestruz mide unos 5 cm, el mayor de todos los animales terrestres. Su cerebro es más pequeño que uno de sus ojos.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "hummingbird",
+     "e": "🐦",
+     "name": "Colibrí",
+     "fact": "Los colibríes pueden quedarse quietos en el aire e incluso volar hacia atrás. El ave más pequeña del mundo es el colibrí zunzuncito, de unos 6 cm.",
+     "qs": [
+      {
+       "q": "¿Qué ave puede volar hacia atrás?",
+       "a": "El colibrí",
+       "w": [
+        "El gorrión",
+        "La paloma",
+        "La gaviota"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuál es el ave más pequeña del mundo?",
+       "a": "El colibrí zunzuncito",
+       "w": [
+        "El gorrión",
+        "El carbonero",
+        "El reyezuelo"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "¿Cómo ahorran energía los colibríes por la noche?",
+      "a": "Entran en letargo y enfrían el cuerpo",
+      "w": [
+       "Duermen volando",
+       "Comen a oscuras",
+       "Vuelan al sur para pasar la noche"
+      ],
+      "x": "De día el corazón de un colibrí late más de 1000 veces por minuto. De noche el ave entra en letargo, se enfría casi 20 °C y apenas gasta energía.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Australia",
+   "items": [
+    {
+     "id": "kangaroo",
+     "e": "🦘",
+     "name": "Canguro",
+     "fact": "La canguro lleva a su cría en una bolsa en el vientre. Al nacer, la cría es del tamaño de una judía.",
+     "qs": [
+      {
+       "q": "¿Dónde lleva el canguro a su cría?",
+       "a": "En una bolsa en el vientre",
+       "w": [
+        "En la espalda",
+        "En la boca",
+        "En un nido"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué continente viven los canguros salvajes?",
+       "a": "Australia",
+       "w": [
+        "África",
+        "América del Sur",
+        "Asia"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "¿Cómo no puede moverse un canguro?",
+      "a": "Hacia atrás",
+      "w": [
+       "Saltando",
+       "Nadando",
+       "Caminando despacio"
+      ],
+      "x": "Una cola fuerte y unas largas patas traseras impiden que el canguro camine hacia atrás. Por eso, en parte, está en el escudo de Australia, como símbolo de avanzar siempre hacia delante.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "koala",
+     "e": "🐨",
+     "name": "Koala",
+     "fact": "El koala come casi solo hojas de eucalipto y duerme hasta 20 horas al día. No es un oso, sino un marsupial.",
+     "qs": [
+      {
+       "q": "¿Qué come el koala?",
+       "a": "Hojas de eucalipto",
+       "w": [
+        "Bambú",
+        "Pescado",
+        "Miel"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Es el koala un oso?",
+       "a": "No, es un marsupial",
+       "w": [
+        "Sí, un oso pequeño",
+        "Sí, pariente del panda",
+        "No, es un mono"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "¿Por qué el koala duerme hasta 20 horas al día?",
+      "a": "Las hojas de eucalipto dan poca energía y son tóxicas",
+      "w": [
+       "Caza de noche y duerme de día",
+       "El polen del eucalipto le da sueño",
+       "Hiberna un rato cada día"
+      ],
+      "x": "Las hojas de eucalipto tienen pocos nutrientes y son venenosas. Digerirlas cuesta mucho esfuerzo, así que el koala ahorra energía durmiendo.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "crocodile",
+     "e": "🐊",
+     "name": "Cocodrilo marino",
+     "fact": "El cocodrilo marino es el reptil más grande de la Tierra: hasta 6 m de largo. Nada tanto en ríos como en el mar.",
+     "qs": [
+      {
+       "q": "¿Cuál es el reptil más grande?",
+       "a": "El cocodrilo marino",
+       "w": [
+        "La anaconda",
+        "El dragón de Komodo",
+        "La tortuga de las Galápagos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde puede nadar el cocodrilo marino?",
+       "a": "En ríos y en el mar",
+       "w": [
+        "Solo en pantanos",
+        "Solo en agua dulce",
+        "No sabe nadar"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "¿Cómo llegan los cocodrilos marinos a islas lejanas?",
+      "a": "Se dejan llevar por las corrientes",
+      "w": [
+       "Los llevan las aves",
+       "Caminan por el fondo del mar",
+       "Solo por tierra"
+      ],
+      "x": "Con marcas de seguimiento, los científicos vieron que los cocodrilos no reman con fuerza: esperan una corriente favorable y se dejan llevar cientos de kilómetros.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cockatoo",
+     "e": "🦜",
+     "name": "Cacatúa",
+     "fact": "A la cacatúa se la reconoce fácilmente por la cresta de la cabeza. Estos loros son muy listos y pueden vivir más de 50 años.",
+     "qs": [
+      {
+       "q": "¿Cómo se reconoce fácilmente a una cacatúa?",
+       "a": "Por la cresta de la cabeza",
+       "w": [
+        "Por su largo cuello",
+        "Por su buche rojo",
+        "Por sus rayas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuánto puede vivir una cacatúa?",
+       "a": "Más de 50 años",
+       "w": [
+        "Alrededor de un año",
+        "Unos 5 años",
+        "Unos 10 días"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "¿Por qué son famosas las cacatúas entre los científicos?",
+      "a": "Fabrican y usan herramientas",
+      "w": [
+       "Ven el ultravioleta mejor que ninguna ave",
+       "Vuelven a casa desde miles de kilómetros",
+       "Ven todos los colores a oscuras"
+      ],
+      "x": "En experimentos, las cacatúas de Goffin royeron palitos de la forma adecuada para alcanzar una nuez. Antes solo se conocía esto en primates y cuervos.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "dingo",
+     "e": "🐕",
+     "name": "Dingo",
+     "fact": "El dingo es el perro salvaje de Australia. Casi no ladra: aúlla como un lobo.",
+     "qs": [
+      {
+       "q": "¿Qué es un dingo?",
+       "a": "El perro salvaje de Australia",
+       "w": [
+        "Una rata marsupial",
+        "Un tipo de canguro",
+        "Un lagarto"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué sonido hace normalmente un dingo?",
+       "a": "Aúlla y casi nunca ladra",
+       "w": [
+        "Ladra fuerte, como un chucho",
+        "Gruñe y bufa, como un gato",
+        "Casi no hace ruido"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "¿Cómo llegaron los dingos a Australia?",
+      "a": "Los llevaron personas hace miles de años",
+      "w": [
+       "Cruzaron sobre el hielo en la Edad de Hielo",
+       "Vivían allí antes que los humanos",
+       "Los llevó el capitán Cook en el siglo XVIII"
+      ],
+      "x": "Los dingos descienden de perros que navegantes de Asia llevaron hace unos miles de años. Más tarde esos perros se volvieron salvajes.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Tierras frías",
+   "items": [
+    {
+     "id": "polarbear",
+     "e": "🐻‍❄️",
+     "name": "Oso polar",
+     "fact": "Bajo su pelaje blanco, el oso polar tiene la piel negra, y sus pelos son transparentes y huecos. Esto le ayuda a no pasar frío.",
+     "qs": [
+      {
+       "q": "¿De qué color es la piel del oso polar?",
+       "a": "Negra",
+       "w": [
+        "Blanca",
+        "Rosa",
+        "Azul"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde viven los osos polares?",
+       "a": "En el Ártico",
+       "w": [
+        "En la Antártida",
+        "En África",
+        "En la selva tropical"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "¿De qué color es la piel del oso polar bajo el pelaje?",
+      "a": "Negra",
+      "w": [
+       "Blanca",
+       "Rosa",
+       "Gris"
+      ],
+      "x": "La piel negra bajo el pelaje absorbe el calor del sol. El pelo en sí no es blanco sino transparente; parece blanco porque dispersa la luz.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "penguin",
+     "e": "🐧",
+     "name": "Pingüino",
+     "fact": "Los pingüinos no pueden volar, pero son excelentes nadadores. Casi todos viven en el hemisferio sur, y el pingüino emperador es el más grande.",
+     "qs": [
+      {
+       "q": "¿Dónde viven casi todos los pingüinos?",
+       "a": "En el hemisferio sur",
+       "w": [
+        "En el Polo Norte",
+        "En Siberia",
+        "En el Sáhara"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué pingüino es el más grande?",
+       "a": "El pingüino emperador",
+       "w": [
+        "El pingüino rey",
+        "El pingüino africano",
+        "El pingüino azul"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "¿Quién mantiene caliente el huevo en los pingüinos emperador?",
+      "a": "El padre, sobre sus patas",
+      "w": [
+       "La madre, en un nido",
+       "Los dos, por turnos en una madriguera",
+       "Nadie: el huevo se entierra en la nieve"
+      ],
+      "x": "La madre se va al mar a alimentarse, y el padre sostiene el huevo sobre las patas, bajo un pliegue de la barriga, unos dos meses sin comer.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "walrus",
+     "e": "🦭",
+     "name": "Morsa",
+     "fact": "Los largos colmillos de la morsa son enormes dientes caninos. Los usa para engancharse al hielo y salir del agua.",
+     "qs": [
+      {
+       "q": "¿Qué son los colmillos de una morsa?",
+       "a": "Caninos muy largos",
+       "w": [
+        "Cuernos",
+        "Bigotes",
+        "Huesos de las aletas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Para qué usa la morsa sus colmillos?",
+       "a": "Para engancharse al hielo y salir",
+       "w": [
+        "Para cavar madrigueras en la arena",
+        "Para pinchar peces",
+        "Para romper conchas de almejas"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "¿Para qué necesita la morsa sus colmillos?",
+      "a": "Para subir al hielo y para pelear",
+      "w": [
+       "Para cazar peces bajo el agua",
+       "Para hacer agujeros en la nieve",
+       "Para romper el hielo y respirar"
+      ],
+      "x": "La morsa clava los colmillos en el hielo y tira de sí misma hacia arriba; por eso su nombre latino significa «la que camina con los dientes». Los machos también los usan para mostrar quién es más fuerte.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "reindeer",
+     "e": "🦌",
+     "name": "Reno",
+     "fact": "Tanto los machos como las hembras de reno tienen cuernas. Ningún otro tipo de ciervo hace esto.",
+     "qs": [
+      {
+       "q": "¿Qué renos tienen cuernas?",
+       "a": "Los machos y las hembras",
+       "w": [
+        "Solo los machos",
+        "Solo las crías",
+        "Ninguno"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde viven los renos?",
+       "a": "En la tundra y los bosques del norte",
+       "w": [
+        "En bosques templados de hoja caduca",
+        "En los desiertos de Arizona",
+        "En la selva tropical"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "¿En qué se diferencian los renos de otros ciervos?",
+      "a": "Las hembras también tienen cuernas",
+      "w": [
+       "No tienen cuernas",
+       "Nunca mudan el pelo",
+       "Son carnívoros"
+      ],
+      "x": "Las hembras de reno conservan las cuernas todo el invierno y las usan para apartar a otros renos de la comida. Así que el trineo de Papá Noel seguramente lo tiran hembras.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "arcticfox",
+     "e": "🦊",
+     "name": "Zorro ártico",
+     "fact": "El zorro ártico es blanco en invierno y gris pardo en verano. Así es difícil verlo sobre la nieve o entre las rocas.",
+     "qs": [
+      {
+       "q": "¿Por qué cambia de color el pelaje del zorro ártico?",
+       "a": "Para esconderse en invierno y en verano",
+       "w": [
+        "El pelo se le vuelve gris con la edad",
+        "El frío le destiñe el pelo",
+        "No cambia, solo lo parece"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué otro nombre tiene el zorro ártico?",
+       "a": "Zorro polar",
+       "w": [
+        "Lobo de las nieves",
+        "Tejón blanco",
+        "Gato de la tundra"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "¿A qué temperatura empieza a tiritar un zorro ártico?",
+      "a": "A unos −70 °C",
+      "w": [
+       "A unos −10 °C",
+       "A unos −30 °C",
+       "A unos −120 °C"
+      ],
+      "x": "El zorro ártico tiene uno de los pelajes más abrigados del mundo animal. Solo empieza a tiritar hacia los −70 °C.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Océano",
+   "items": [
+    {
+     "id": "dolphin",
+     "e": "🐬",
+     "name": "Delfín",
+     "fact": "El delfín no es un pez sino un mamífero: respira aire. Los delfines encuentran a sus presas con el sonido, mediante la ecolocalización.",
+     "qs": [
+      {
+       "q": "¿Qué es un delfín?",
+       "a": "Un mamífero",
+       "w": [
+        "Un pez",
+        "Un reptil",
+        "Un anfibio"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo encuentran los delfines a sus presas en aguas turbias?",
+       "a": "Con el sonido (ecolocalización)",
+       "w": [
+        "Por el olfato",
+        "Brillan en la oscuridad",
+        "No pueden"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "¿Cómo duermen los delfines?",
+      "a": "Descansa una mitad del cerebro cada vez",
+      "w": [
+       "En el fondo, aguantando la respiración",
+       "Solo en la playa",
+       "Nunca duermen"
+      ],
+      "x": "El delfín tiene que subir a respirar, así que una mitad de su cerebro duerme mientras la otra vigila la respiración y los peligros. Luego se turnan.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "octopus",
+     "e": "🐙",
+     "name": "Pulpo",
+     "fact": "El pulpo tiene tres corazones, sangre azul y ocho brazos. Puede cambiar de color en una fracción de segundo.",
+     "qs": [
+      {
+       "q": "¿Cuántos corazones tiene un pulpo?",
+       "a": "Tres",
+       "w": [
+        "Uno",
+        "Dos",
+        "Ocho"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué color es la sangre del pulpo?",
+       "a": "Azul",
+       "w": [
+        "Roja",
+        "Verde",
+        "Negra"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "¿Dónde están la mayoría de las neuronas de un pulpo?",
+      "a": "En los brazos",
+      "w": [
+       "En la cabeza",
+       "En los corazones",
+       "En la piel de la espalda"
+      ],
+      "x": "Unos dos tercios de las neuronas del pulpo están en sus brazos. Un brazo puede decidir por sí solo cómo atrapar una presa.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "whaleshark",
+     "e": "🦈",
+     "name": "Tiburón ballena",
+     "fact": "El tiburón ballena es el pez más grande del mundo: más de 12 m de largo. Es inofensivo para las personas y come plancton.",
+     "qs": [
+      {
+       "q": "¿Cuál es el pez más grande del mundo?",
+       "a": "El tiburón ballena",
+       "w": [
+        "La ballena azul",
+        "El tiburón blanco",
+        "El siluro"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué come el tiburón ballena?",
+       "a": "Plancton",
+       "w": [
+        "Focas y leones marinos",
+        "Crías de ballena",
+        "Tortugas marinas"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "¿De qué se alimenta el tiburón ballena?",
+      "a": "De plancton y peces pequeños",
+      "w": [
+       "De focas y leones marinos",
+       "De crías de ballena",
+       "De tortugas marinas"
+      ],
+      "x": "El pez más grande de la Tierra es inofensivo para las personas. Nada con la boca abierta y filtra el plancton.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "seaturtle",
+     "e": "🐢",
+     "name": "Tortuga marina",
+     "fact": "Las tortugas marinas viven en el océano pero ponen los huevos en la arena. A menudo vuelven a la misma playa donde nacieron.",
+     "qs": [
+      {
+       "q": "¿Dónde ponen los huevos las tortugas marinas?",
+       "a": "En la arena de la playa",
+       "w": [
+        "En el fondo del mar",
+        "En el lomo de una ballena",
+        "Entre las algas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿A qué playa vuelven a menudo las tortugas marinas?",
+       "a": "A la playa donde nacieron",
+       "w": [
+        "A la más cálida",
+        "A cualquier playa",
+        "A la más cercana a África"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "¿Qué decide si una cría de tortuga marina será macho o hembra?",
+      "a": "La temperatura de la arena del nido",
+      "w": [
+       "La profundidad del nido",
+       "La edad de la madre",
+       "La fase de la Luna"
+      ],
+      "x": "La arena cálida da sobre todo hembras, y la fresca, sobre todo machos. Por el calentamiento, en algunas playas ya nacen casi solo hembras.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "jellyfish",
+     "e": "🪼",
+     "name": "Medusa",
+     "fact": "Una medusa es casi toda agua, alrededor del 95 %. No tiene cerebro, ni corazón, ni huesos.",
+     "qs": [
+      {
+       "q": "¿De qué está hecha sobre todo una medusa?",
+       "a": "De agua",
+       "w": [
+        "De hueso",
+        "De grasa",
+        "De arena"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Tiene cerebro una medusa?",
+       "a": "No",
+       "w": [
+        "Sí, muy grande",
+        "Sí, dos",
+        "Solo las adultas"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "¿Qué medusa se considera biológicamente «inmortal»?",
+      "a": "Turritopsis dohrnii",
+      "w": [
+       "La medusa luna",
+       "La carabela portuguesa",
+       "La avispa de mar"
+      ],
+      "x": "Cuando está en apuros, una Turritopsis adulta puede volver a ser pólipo y empezar su vida de nuevo. Aun así, puede morir por un depredador o una enfermedad.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Bosques del norte",
+   "items": [
+    {
+     "id": "brownbear",
+     "e": "🐻",
+     "name": "Oso pardo",
+     "fact": "En invierno el oso pardo, al que en Norteamérica llaman grizzly, duerme en una osera. Come casi de todo: bayas, peces y miel.",
+     "qs": [
+      {
+       "q": "¿Cómo pasa el invierno el oso pardo?",
+       "a": "Durmiendo en una osera",
+       "w": [
+        "Volando al sur",
+        "Nadando en un río",
+        "En el hueco de un árbol"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué come el oso pardo?",
+       "a": "Casi de todo: bayas, peces, miel",
+       "w": [
+        "Solo carne y pescado",
+        "Solo hierba y raíces",
+        "Solo bayas y miel"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "¿Cuánto pesa más o menos un osezno al nacer?",
+      "a": "Unos 500 g",
+      "w": [
+       "Unos 5 kg",
+       "Unos 50 g",
+       "Unos 15 kg"
+      ],
+      "x": "La osa da a luz en su osera de invierno a crías diminutas y ciegas, cientos de veces más ligeras que ella. Para la primavera ya han crecido mucho con su leche nutritiva.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "wolf",
+     "e": "🐺",
+     "name": "Lobo",
+     "fact": "Los lobos viven en familias llamadas manadas y cazan juntos. El aullido les sirve para comunicarse a grandes distancias.",
+     "qs": [
+      {
+       "q": "¿Cómo se llama un grupo familiar de lobos?",
+       "a": "Manada",
+       "w": [
+        "Enjambre",
+        "Banco",
+        "Bandada"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué aúllan los lobos?",
+       "a": "Para comunicarse a grandes distancias",
+       "w": [
+        "Siempre por hambre",
+        "Para llamar a la Luna",
+        "Para no pasar frío"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "¿Por qué aúllan juntos los lobos?",
+      "a": "Para anunciarse y reunir a la manada",
+      "w": [
+       "Necesitan aullar a la Luna para orientarse",
+       "Así cazan",
+       "Para calentarse"
+      ],
+      "x": "Un aullido se oye a kilómetros. Ayuda a reunir a la manada y avisa a otros lobos de que el territorio está ocupado.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "hedgehog",
+     "e": "🦔",
+     "name": "Erizo",
+     "fact": "El erizo de Europa y Asia tiene miles de púas en la espalda. En invierno hiberna en un nido de hojas.",
+     "qs": [
+      {
+       "q": "¿Qué hace el erizo en invierno?",
+       "a": "Hiberna",
+       "w": [
+        "Busca setas",
+        "Vuela al sur",
+        "Cambia las púas por pelo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuántas púas tiene un erizo?",
+       "a": "Miles",
+       "w": [
+        "Unas diez",
+        "Unas cien",
+        "Ninguna"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "¿Cuántas púas tiene un erizo adulto?",
+      "a": "Unas 5000–7000",
+      "w": [
+       "Unas 500",
+       "Unas 50 000",
+       "Unas 100"
+      ],
+      "x": "Las púas son pelos transformados. Ante el peligro, el erizo se hace una bola y unos músculos levantan las púas en todas direcciones.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "squirrel",
+     "e": "🐿️",
+     "name": "Ardilla",
+     "fact": "La ardilla guarda nueces y piñas para el invierno, y la ardilla roja incluso seca setas colgándolas de las ramas.",
+     "qs": [
+      {
+       "q": "¿Cómo guardan las setas las ardillas rojas?",
+       "a": "Las secan en las ramas",
+       "w": [
+        "Las salan en un hueco del árbol",
+        "Las entierran en la nieve",
+        "No comen setas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué hace una ardilla con las nueces en otoño?",
+       "a": "Las esconde para el invierno",
+       "w": [
+        "Se las da a un erizo",
+        "Se las come todas de golpe",
+        "Las tira"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "¿Cómo ayudan las ardillas al bosque?",
+      "a": "Plantan árboles al olvidar sus escondites",
+      "w": [
+       "Polinizan flores",
+       "Acaban con los escarabajos de la corteza",
+       "Limpian la podredumbre de los huecos"
+      ],
+      "x": "Una ardilla esconde cientos de nueces y semillas y se olvida de algunas. De ellas crecen árboles nuevos.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "moose",
+     "e": "🫎",
+     "name": "Alce",
+     "fact": "El alce es el ciervo más grande. Cada invierno los machos pierden las cuernas, y en primavera les crecen otras nuevas.",
+     "qs": [
+      {
+       "q": "¿Cuál es el ciervo más grande?",
+       "a": "El alce",
+       "w": [
+        "El reno",
+        "El corzo",
+        "El ciervo de cola blanca"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué les pasa a las cuernas del alce en invierno?",
+       "a": "Se le caen",
+       "w": [
+        "Duplican su tamaño",
+        "Cambian de color",
+        "Nada"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "¿Qué pierde el alce cada invierno?",
+      "a": "Las cuernas",
+      "w": [
+       "Las pezuñas",
+       "Todo el pelo",
+       "Los dientes"
+      ],
+      "x": "Tras la época de celo de otoño, al alce se le caen las cuernas, y en primavera le crecen otras nuevas, cubiertas de una piel llena de vasos sanguíneos. Crecen muy deprisa.",
+      "lv": 1
+     }
+    }
+   ]
+  },
+  {
+   "title": "Asia",
+   "items": [
+    {
+     "id": "panda",
+     "e": "🐼",
+     "name": "Panda gigante",
+     "fact": "El panda gigante vive en los bosques de montaña de China y come sobre todo bambú, durante 12–15 horas al día.",
+     "qs": [
+      {
+       "q": "¿Qué come sobre todo el panda gigante?",
+       "a": "Bambú",
+       "w": [
+        "Pescado",
+        "Eucalipto",
+        "Miel"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué país viven los pandas gigantes salvajes?",
+       "a": "China",
+       "w": [
+        "Japón",
+        "India",
+        "Australia"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "¿A qué grupo de animales pertenece el panda gigante, aunque coma bambú?",
+      "a": "A los carnívoros",
+      "w": [
+       "A los roedores",
+       "A los ungulados",
+       "A los primates"
+      ],
+      "x": "El panda es un oso, del orden de los carnívoros, y tiene el intestino de un comedor de carne. Por eso digiere mal el bambú y come 10–14 horas al día.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "tiger",
+     "e": "🐅",
+     "name": "Tigre siberiano (del Amur)",
+     "fact": "El tigre es el felino más grande del mundo. El tigre siberiano, o del Amur, vive en el Extremo Oriente ruso y no le teme a la nieve.",
+     "qs": [
+      {
+       "q": "¿Cuál es el felino más grande del mundo?",
+       "a": "El tigre",
+       "w": [
+        "El león",
+        "El jaguar",
+        "El leopardo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde vive el tigre siberiano (del Amur)?",
+       "a": "En el Extremo Oriente ruso",
+       "w": [
+        "En África",
+        "En Australia",
+        "En América del Sur"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "¿En qué se parecen las rayas del tigre a las huellas dactilares?",
+      "a": "El dibujo de cada tigre es único",
+      "w": [
+       "Brillan en la oscuridad",
+       "Todos los tigres tienen las mismas",
+       "Se borran con la edad"
+      ],
+      "x": "Los dibujos de rayas nunca se repiten, así que los científicos reconocen a cada tigre en las fotos de cámaras trampa. Las rayas están incluso en la piel bajo el pelo.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "orangutan",
+     "e": "🦧",
+     "name": "Orangután",
+     "fact": "«Orangután» significa «persona del bosque» en malayo. Los orangutanes viven en las islas de Borneo y Sumatra y pasan casi toda su vida en los árboles.",
+     "qs": [
+      {
+       "q": "¿Qué significa la palabra «orangután»?",
+       "a": "Persona del bosque",
+       "w": [
+        "Mono rojo",
+        "Manos grandes",
+        "Rey de la montaña"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde viven los orangutanes?",
+       "a": "En Borneo y Sumatra",
+       "w": [
+        "En África",
+        "En Australia",
+        "En los Andes"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 32,
+     "qh": {
+      "q": "¿Qué significa «orangután» en malayo?",
+      "a": "«Persona del bosque»",
+      "w": [
+       "«Gigante rojo»",
+       "«El de los brazos largos»",
+       "«Rey de los árboles»"
+      ],
+      "x": "En malayo «orang» significa persona y «hutan», bosque. Los orangutanes pasan casi toda su vida en los árboles.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "camel",
+     "e": "🐫",
+     "name": "Camello bactriano",
+     "fact": "Las jorobas del camello guardan grasa, no agua, como reserva de energía. El camello bactriano, de dos jorobas, vive en las estepas y desiertos de Asia.",
+     "qs": [
+      {
+       "q": "¿Qué se guarda en las jorobas del camello?",
+       "a": "Grasa",
+       "w": [
+        "Agua",
+        "Aire",
+        "Leche"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuántas jorobas tiene el camello bactriano?",
+       "a": "Dos",
+       "w": [
+        "Una",
+        "Tres",
+        "Ninguna"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "¿Cuánta agua puede beber un camello en 10–15 minutos?",
+      "a": "Hasta 100 litros o más",
+      "w": [
+       "Hasta 4 litros",
+       "Hasta 20 litros",
+       "Nunca bebe"
+      ],
+      "x": "Un camello aguanta mucho tiempo sin agua y luego se rellena de una vez. No guarda el agua en las jorobas: ahí tiene grasa.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "peacock",
+     "e": "🦚",
+     "name": "Pavo real",
+     "fact": "Solo los machos del pavo real tienen la espléndida «cola», que muestran a las hembras. El pavo real es el ave nacional de la India.",
+     "qs": [
+      {
+       "q": "¿Qué pavos reales tienen la espléndida cola?",
+       "a": "Solo los machos",
+       "w": [
+        "Solo las hembras",
+        "Todos",
+        "Solo los polluelos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué país es ave nacional el pavo real?",
+       "a": "India",
+       "w": [
+        "China",
+        "Egipto",
+        "Brasil"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "¿Para qué necesita el pavo real su cola de colores?",
+      "a": "Para atraer a las hembras",
+      "w": [
+       "Para asustar a las serpientes",
+       "Para refrescarse",
+       "Para esconderse"
+      ],
+      "x": "La larga «cola» son en realidad plumas del lomo. Las hembras eligen a los machos con la exhibición más vistosa, aunque así les cuesta más huir de los depredadores.",
+      "lv": 1
+     }
+    }
+   ]
+  },
+  {
+   "title": "Pequeños pero asombrosos",
+   "items": [
+    {
+     "id": "bee",
+     "e": "🐝",
+     "name": "Abeja melífera",
+     "fact": "Las abejas hacen miel con el néctar de las flores. Se dicen unas a otras dónde están las flores con un baile especial.",
+     "qs": [
+      {
+       "q": "¿Con qué hacen la miel las abejas?",
+       "a": "Con el néctar de las flores",
+       "w": [
+        "Con hojas",
+        "Con agua y azúcar",
+        "Con savia de árbol"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo cuenta una abeja a las demás dónde hay flores?",
+       "a": "Bailando",
+       "w": [
+        "Cantando",
+        "Dibujando",
+        "No puede"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "¿Cómo se comunican las abejas dónde hay néctar?",
+      "a": "Con un baile",
+      "w": [
+       "Con el olor de las flores en las patas",
+       "Con el zumbido de las alas",
+       "Con dibujos en el panal"
+      ],
+      "x": "La abeja hace una danza del contoneo. Su ángulo respecto a la vertical indica la dirección respecto al Sol, y su duración, la distancia. Karl von Frisch ganó el Nobel por este descubrimiento.",
+      "lv": 1
+     }
+    },
+    {
+     "id": "ant",
+     "e": "🐜",
+     "name": "Hormiga",
+     "fact": "Una hormiga puede levantar una carga decenas de veces más pesada que ella. Las hormigas viven en enormes familias en hormigueros.",
+     "qs": [
+      {
+       "q": "¿Cuánto peso puede levantar una hormiga?",
+       "a": "Decenas de veces su propio peso",
+       "w": [
+        "Solo menos que su peso",
+        "Exactamente su peso",
+        "Nada"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde viven las hormigas?",
+       "a": "En un hormiguero",
+       "w": [
+        "En una colmena",
+        "En una madriguera",
+        "En un agujero de la orilla del río"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "¿Qué hormigas cultivan «jardines de hongos»?",
+      "a": "Las hormigas cortadoras de hojas",
+      "w": [
+       "Las hormigas rojas de los bosques",
+       "Las hormigas bala",
+       "Las hormigas de fuego"
+      ],
+      "x": "Las hormigas cortadoras no comen las hojas: las mastican y cultivan sobre esa pasta un hongo, que es lo que comen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "butterfly",
+     "e": "🦋",
+     "name": "Mariposa",
+     "fact": "Las mariposas notan el sabor con las patas. Antes de ser mariposa, vive como oruga y como crisálida.",
+     "qs": [
+      {
+       "q": "¿Con qué nota el sabor una mariposa?",
+       "a": "Con las patas",
+       "w": [
+        "Con las alas",
+        "Con la cola",
+        "Con los ojos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué es una mariposa antes de ser mariposa?",
+       "a": "Una oruga y una crisálida",
+       "w": [
+        "Un renacuajo",
+        "Un alevín",
+        "Nada"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "¿Qué usan las mariposas para notar los sabores?",
+      "a": "Las patas",
+      "w": [
+       "Las antenas",
+       "Las alas",
+       "Los ojos"
+      ],
+      "x": "Las mariposas tienen sensores del gusto en las patas. Cuando una hembra se posa en una hoja, la «prueba» para ver si sirve para sus orugas.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "spider",
+     "e": "🕷️",
+     "name": "Araña",
+     "fact": "La araña tiene ocho patas, así que no es un insecto (los insectos tienen seis). Las arañas son arácnidos.",
+     "qs": [
+      {
+       "q": "¿Cuántas patas tiene una araña?",
+       "a": "Ocho",
+       "w": [
+        "Seis",
+        "Cuatro",
+        "Diez"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Es la araña un insecto?",
+       "a": "No, es un arácnido",
+       "w": [
+        "Sí",
+        "Sí, un escarabajo",
+        "No, un reptil"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "¿Qué es cierto sobre la resistencia de la seda de araña?",
+      "a": "Es más fuerte que un alambre de acero del mismo peso",
+      "w": [
+       "Es más débil que un hilo normal",
+       "Solo es fuerte con humedad",
+       "Es más dura que el diamante"
+      ],
+      "x": "La seda de araña es a la vez elástica y fuerte. Según un cálculo popular, una cuerda de seda de araña del grosor de un lápiz podría detener un avión en vuelo.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "ladybug",
+     "e": "🐞",
+     "name": "Mariquita",
+     "fact": "La mariquita es amiga del jardinero: se come los pulgones que dañan las plantas.",
+     "qs": [
+      {
+       "q": "¿Qué come la mariquita?",
+       "a": "Pulgones",
+       "w": [
+        "Hojas",
+        "Abejas",
+        "Flores"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué a los jardineros les encantan las mariquitas?",
+       "a": "Acaban con las plagas",
+       "w": [
+        "Polinizan los manzanos",
+        "Asustan a los pájaros",
+        "Hacen miel"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "¿Por qué los pájaros no se comen las mariquitas?",
+      "a": "Sueltan un líquido amargo de mal sabor",
+      "w": [
+       "Pican como las avispas",
+       "Son demasiado pequeñas para verlas",
+       "De día se esconden bajo las hojas"
+      ],
+      "x": "Ante el peligro, la mariquita suelta un líquido amarillo y amargo por las articulaciones de las patas. Sus colores vivos avisan: «Sé mal».",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "América del Sur",
+   "items": [
+    {
+     "id": "sloth",
+     "e": "🦥",
+     "name": "Perezoso",
+     "fact": "El perezoso es uno de los mamíferos más lentos. Se mueve tan poco que en su pelo crecen algas.",
+     "qs": [
+      {
+       "q": "¿Qué crece en el pelo del perezoso?",
+       "a": "Algas",
+       "w": [
+        "Flores",
+        "Plumas",
+        "Hierba"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "El perezoso es famoso por ser…",
+       "a": "Muy lento",
+       "w": [
+        "Muy rápido",
+        "Muy ruidoso",
+        "Muy grande"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "¿Cada cuánto baja más o menos el perezoso de su árbol?",
+      "a": "Una vez por semana",
+      "w": [
+       "Cada hora",
+       "Cada día",
+       "Una vez al año"
+      ],
+      "x": "El perezoso baja más o menos una vez por semana para hacer sus necesidades. En el suelo está indefenso, así que es el momento más peligroso de su vida.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "macaw",
+     "e": "🦜",
+     "name": "Guacamayo",
+     "fact": "Los guacamayos son los loros más grandes, de colores como el arcoíris. Viven en las selvas de América del Sur y pueden vivir más de 50 años.",
+     "qs": [
+      {
+       "q": "¿Dónde viven los guacamayos salvajes?",
+       "a": "En América del Sur y Central",
+       "w": [
+        "En Australia y Nueva Guinea",
+        "En África Central",
+        "En la India e Indochina"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "El guacamayo es…",
+       "a": "Un loro grande",
+       "w": [
+        "Un ave rapaz",
+        "Un tipo de colibrí",
+        "Un ave marina"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "¿Por qué comen arcilla los guacamayos?",
+      "a": "Para neutralizar las toxinas de las semillas",
+      "w": [
+       "Para hacer nidos",
+       "Para pesar más",
+       "Para colorear sus plumas"
+      ],
+      "x": "Muchas semillas que comen los guacamayos son venenosas. La arcilla atrapa las toxinas. Además, las aves sacan de ella sal.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "llama",
+     "e": "🦙",
+     "name": "Llama",
+     "fact": "Las llamas viven en los Andes. Las personas las usan desde hace mucho para llevar cargas, y una llama enfadada puede escupir.",
+     "qs": [
+      {
+       "q": "¿En qué montañas viven las llamas?",
+       "a": "En los Andes",
+       "w": [
+        "En los Alpes",
+        "En el Himalaya",
+        "En las Rocosas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué hace una llama enfadada?",
+       "a": "Escupe",
+       "w": [
+        "Ruge",
+        "Se muerde la cola",
+        "Se esconde en una madriguera"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "¿Cómo se defienden las llamas de sus rivales?",
+      "a": "Escupiendo el contenido del estómago",
+      "w": [
+       "Mordiendo con dientes venenosos",
+       "Disparando púas",
+       "Haciéndose las muertas"
+      ],
+      "x": "Las llamas escupen sobre todo entre ellas para decidir quién manda. A las personas solo suelen escupirles si las molestan mucho.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "anaconda",
+     "e": "🐍",
+     "name": "Anaconda",
+     "fact": "La anaconda verde es la serpiente más pesada del mundo. Vive en los ríos y pantanos de América del Sur.",
+     "qs": [
+      {
+       "q": "¿Cuál es la serpiente más pesada?",
+       "a": "La anaconda verde",
+       "w": [
+        "La cobra",
+        "La serpiente de cascabel",
+        "La culebra de collar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde vive la anaconda?",
+       "a": "En los ríos y pantanos de América del Sur",
+       "w": [
+        "En los desiertos de África",
+        "En los bosques del norte",
+        "En la Antártida"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "¿Cómo mata la anaconda a sus presas?",
+      "a": "Las aprieta con sus anillos",
+      "w": [
+       "Con veneno",
+       "Con un golpe de cola",
+       "Las ahoga sin enrollarse"
+      ],
+      "x": "La anaconda no es venenosa. Se enrolla alrededor de la presa y aprieta más cada vez que la víctima suelta el aire, hasta que su sangre deja de circular.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "jaguar",
+     "e": "🐆",
+     "name": "Jaguar",
+     "fact": "El jaguar es el felino más grande de América. A diferencia de muchos felinos, le encanta el agua y nada muy bien.",
+     "qs": [
+      {
+       "q": "¿Cuál es el felino más grande de América?",
+       "a": "El jaguar",
+       "w": [
+        "El puma",
+        "El lince",
+        "El ocelote"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué le parece el agua al jaguar?",
+       "a": "Le encanta y nada bien",
+       "w": [
+        "Le da miedo",
+        "Nunca bebe",
+        "Solo vive en desiertos"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "¿Qué tiene de especial el mordisco del jaguar entre los felinos?",
+      "a": "Atraviesa caparazones de tortuga y cráneos",
+      "w": [
+       "Es venenoso como el de una serpiente",
+       "Es más débil que el de otros felinos",
+       "Sus colmillos vuelven a crecer"
+      ],
+      "x": "Para su tamaño, el jaguar tiene el mordisco más fuerte de todos los felinos. Mata a sus presas mordiendo el cráneo en vez del cuello y puede romper el caparazón de una tortuga.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Aves",
+   "items": [
+    {
+     "id": "owl",
+     "e": "🦉",
+     "name": "Búho",
+     "fact": "Los búhos y lechuzas cazan de noche casi en silencio: el borde de sus plumas es suave y con flecos. Sus ojos no se mueven, así que giran la cabeza hasta 270 grados.",
+     "qs": [
+      {
+       "q": "¿Por qué un búho puede acercarse a su presa casi en silencio?",
+       "a": "Sus plumas de vuelo tienen bordes suaves con flecos",
+       "w": [
+        "Bate las alas muy pocas veces",
+        "Solo vuela sin viento",
+        "No tiene cola"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuánto puede girar la cabeza un búho?",
+       "a": "Unos 270 grados",
+       "w": [
+        "90 grados",
+        "180 grados",
+        "360 grados"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "¿Qué búho es uno de los más grandes del mundo, con casi 2 m de envergadura?",
+      "a": "El búho real",
+      "w": [
+       "El búho nival",
+       "El cárabo norteamericano",
+       "La lechuza común"
+      ],
+      "x": "Las alas del búho real llegan a 1,9 m de punta a punta. Caza incluso liebres y zorros. El búho nival es algo más pequeño.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "stork",
+     "e": "🪺",
+     "name": "Cigüeña blanca",
+     "fact": "Las cigüeñas blancas anidan en tejados y postes cerca de las personas y pasan el invierno en África. Sus enormes nidos se usan durante décadas.",
+     "qs": [
+      {
+       "q": "¿Adónde vuelan en invierno las cigüeñas blancas europeas?",
+       "a": "A África",
+       "w": [
+        "A la India",
+        "A Australia",
+        "A ningún sitio, se quedan"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo «hablan» entre sí las cigüeñas blancas en el nido?",
+       "a": "Crotorando: castañetean el pico con fuerza",
+       "w": [
+        "Llaman como las grullas",
+        "Cantan trinos",
+        "Silban como los gansos"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "¿Qué fue una prueba clave en 1822 en el debate sobre adónde van las aves en invierno?",
+      "a": "Una cigüeña que volvió a Alemania con una flecha africana en el cuello",
+      "w": [
+       "Una anilla en la pata de una golondrina",
+       "Una pluma de avestruz en un nido de urraca",
+       "Un mapa de estaciones en una vieja crónica"
+      ],
+      "x": "En 1822 se cazó en Mecklemburgo una cigüeña con la flecha de una tribu africana. Demostró que las aves vuelan lejos al sur en invierno, y no se esconden en el barro o en la Luna, como se creía.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "flamingo",
+     "e": "🦩",
+     "name": "Flamenco",
+     "fact": "Los flamencos son rosas por su comida: las gambitas y algas que comen tienen pigmentos naturales. Sus polluelos son grises.",
+     "qs": [
+      {
+       "q": "¿Por qué los flamencos son rosas?",
+       "a": "Por los pigmentos de su comida",
+       "w": [
+        "Nacen con plumas rosas",
+        "Por tomar el sol",
+        "Por el agua salada"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se quedan a menudo los flamencos mientras descansan?",
+       "a": "Sobre una pata",
+       "w": [
+        "Tumbados en el agua",
+        "Boca abajo",
+        "Apiñados en círculo"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "¿Cómo consiguen su comida los flamencos?",
+      "a": "Filtran el agua con el pico, con la cabeza al revés",
+      "w": [
+       "Se lanzan desde arriba a por pececillos",
+       "Cazan insectos en el aire",
+       "Sacan gusanos del barro con las patas"
+      ],
+      "x": "Los flamencos meten la cabeza de modo que el pico queda al revés. Bombean el agua con la lengua, y unas láminas del pico atrapan gambitas y algas, como las barbas de una ballena.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "woodpecker",
+     "e": "🪵",
+     "name": "Pájaro carpintero",
+     "fact": "El pájaro carpintero golpea la madera hasta 20 veces por segundo sin sufrir conmociones. Con su larga lengua saca larvas de las galerías.",
+     "qs": [
+      {
+       "q": "¿Qué busca el pájaro carpintero cuando picotea la corteza?",
+       "a": "Larvas de insectos",
+       "w": [
+        "Savia dulce",
+        "Semillas",
+        "Un sitio para pasar el invierno"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde guarda el pájaro carpintero su larguísima lengua?",
+       "a": "Le rodea el cráneo bajo la piel",
+       "w": [
+        "Enrollada dentro del pico",
+        "Le baja hasta el estómago",
+        "En una bolsa del cuello"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "¿Cuántas veces por segundo puede golpear con el pico un pájaro carpintero?",
+      "a": "Hasta 20",
+      "w": [
+       "Hasta 2",
+       "Hasta 5",
+       "Hasta 100"
+      ],
+      "x": "El pico picapinos golpea hasta 20 veces por segundo. Los huesos esponjosos del cráneo y un cerebro bien encajado lo protegen de las conmociones.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "crow",
+     "e": "🐦‍⬛",
+     "name": "Cuervo",
+     "fact": "Los córvidos están entre las aves más listas. Reconocen caras humanas, usan palos como herramientas y ponen nueces bajo las ruedas de los coches para partirlas.",
+     "qs": [
+      {
+       "q": "¿Qué habilidad de los cuervos probaron los científicos con agua en un frasco estrecho?",
+       "a": "Echar piedras para subir el nivel del agua",
+       "w": [
+        "Beber con pajita",
+        "Volcar el frasco con el pico",
+        "Llamar a otras aves para que ayuden"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Recuerdan los cuervos las caras humanas?",
+       "a": "Sí, y recuerdan durante años a quien les hizo daño",
+       "w": [
+        "No, solo notan el color de la ropa",
+        "Solo las caras de niños",
+        "Solo mientras la persona está cerca"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "¿Qué ave de la isla de Nueva Caledonia fabrica ganchos con ramitas para sacar larvas?",
+      "a": "El cuervo de Nueva Caledonia",
+      "w": [
+       "La cacatúa",
+       "El kea",
+       "El guacamayo"
+      ],
+      "x": "Los cuervos de Nueva Caledonia arrancan ramitas y las doblan en forma de gancho, e incluso recortan herramientas dentadas de hojas de pandano. Durante mucho tiempo se creyó que eso solo lo hacían humanos y simios.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Reptiles y anfibios",
+   "items": [
+    {
+     "id": "chameleon",
+     "e": "🦎",
+     "name": "Camaleón",
+     "fact": "El camaleón cambia de color no tanto para esconderse como para mostrar su humor y regular su temperatura. Sus ojos se mueven por separado y su lengua es más larga que su cuerpo.",
+     "qs": [
+      {
+       "q": "¿Cómo se mueven los ojos del camaleón?",
+       "a": "Cada ojo por su cuenta",
+       "w": [
+        "Solo juntos, arriba y abajo",
+        "No se mueven",
+        "Solo al parpadear"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué cambia de color el camaleón con más frecuencia?",
+       "a": "Para mostrar su humor y calentarse o enfriarse",
+       "w": [
+        "Solo para esconderse de enemigos",
+        "Para asustar a las aves con manchas",
+        "Para atraer insectos"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "¿Cómo cambia el camaleón el color de su piel?",
+      "a": "Reordena diminutos cristales de las células de su piel",
+      "w": [
+       "Suelta distintos pigmentos de la sangre",
+       "Cambia las escamas viejas por nuevas",
+       "Bebe jugo de plantas de colores"
+      ],
+      "x": "La piel del camaleón tiene células con nanocristales. Al estirar o relajar la piel, cambia la distancia entre los cristales y reflejan otro color.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "komodo",
+     "e": "🐉",
+     "name": "Dragón de Komodo",
+     "fact": "El dragón de Komodo es el lagarto más grande de la Tierra: hasta 3 m de largo. Solo vive en unas pocas islas de Indonesia.",
+     "qs": [
+      {
+       "q": "¿Cuál es el lagarto más grande de la Tierra?",
+       "a": "El dragón de Komodo",
+       "w": [
+        "La iguana",
+        "El varano del Nilo",
+        "El geco tokay"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué país viven los dragones de Komodo?",
+       "a": "Indonesia",
+       "w": [
+        "Australia",
+        "India",
+        "Brasil"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "¿Qué hace especialmente peligroso el mordisco del dragón de Komodo?",
+      "a": "Su saliva tiene un veneno que impide que la sangre coagule",
+      "w": [
+       "Muerde con electricidad",
+       "Inyecta un ácido paralizante",
+       "Sus dientes se rompen y se quedan en la herida"
+      ],
+      "x": "Durante mucho tiempo se pensó que las presas morían por las bacterias de su boca. En 2009 se descubrieron glándulas de veneno: baja la presión y evita que la sangre coagule.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tortoise",
+     "e": "🐢",
+     "name": "Tortuga gigante",
+     "fact": "Las tortugas gigantes de las Galápagos pesan hasta 400 kg y viven más de 100 años. Estudiarlas ayudó a Charles Darwin.",
+     "qs": [
+      {
+       "q": "¿Cuánto puede vivir una tortuga gigante?",
+       "a": "Más de 100 años",
+       "w": [
+        "Unos 10 años",
+        "Unos 30 años",
+        "Solo 5 años"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué islas viven las tortugas gigantes que estudió Darwin?",
+       "a": "En las islas Galápagos",
+       "w": [
+        "En las islas Canarias",
+        "En las islas Hawái",
+        "En los cayos de Florida"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "¿Cómo se llamaba la famosa tortuga macho de las Galápagos, la última de su especie?",
+      "a": "El Solitario George",
+      "w": [
+       "El Viejo Tom",
+       "El Gran Carlos",
+       "El Tranquilo Pablo"
+      ],
+      "x": "El Solitario George era la última tortuga de la isla Pinta. Los científicos le buscaron pareja durante décadas, pero murió en 2012 y su especie desapareció.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "axolotl",
+     "e": "🩷",
+     "name": "Ajolote",
+     "fact": "El ajolote es una salamandra mexicana que sigue siendo una «larva» con branquias esponjosas toda su vida. Puede regenerar las patas e incluso parte del corazón.",
+     "qs": [
+      {
+       "q": "¿Qué puede regenerar un ajolote?",
+       "a": "Patas perdidas, la cola e incluso partes del corazón",
+       "w": [
+        "Solo la cola",
+        "Solo los dientes",
+        "Nada, es muy frágil"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde vive el ajolote en libertad?",
+       "a": "En lagos cerca de Ciudad de México",
+       "w": [
+        "En el Amazonas",
+        "En los Grandes Lagos",
+        "En cuevas de Eslovenia"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "¿Qué tiene de especial el crecimiento del ajolote?",
+      "a": "Se hace adulto sin dejar su forma de larva",
+      "w": [
+       "Nace ya adulto",
+       "Cambia de sexo cada primavera",
+       "Puede vivir sin oxígeno"
+      ],
+      "x": "Se llama neotenia: el ajolote se reproduce conservando sus branquias y su aspecto de larva. Con una hormona tiroidea puede convertirse en una salamandra terrestre.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "poisonfrog",
+     "e": "🐸",
+     "name": "Rana dardo venenosa",
+     "fact": "Las diminutas ranas dardo de las selvas de América del Sur, de colores vivos, son venenosas. Sus colores avisan a los depredadores: «¡No me comas!».",
+     "qs": [
+      {
+       "q": "¿Por qué las ranas dardo tienen colores tan vivos?",
+       "a": "Para avisar a los depredadores de que son venenosas",
+       "w": [
+        "Para esconderse entre flores",
+        "Para absorber el sol",
+        "Para atraer insectos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Para qué usaban los pueblos indígenas de Colombia el veneno de estas ranas?",
+       "a": "Para untar las puntas de los dardos de cerbatana",
+       "w": [
+        "Para curar resfriados",
+        "Para teñir telas",
+        "Para sazonar la comida"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 54,
+     "qh": {
+      "q": "¿De dónde sacan su veneno las ranas dardo?",
+      "a": "De las hormigas y ácaros que comen",
+      "w": [
+       "Lo fabrican desde que nacen",
+       "De flores venenosas",
+       "Del agua de las hojas"
+      ],
+      "x": "Las ranas acumulan el veneno de su comida. Las criadas en cautividad con moscas de la fruta no son venenosas. La más venenosa de todas es la rana dorada.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Viviendo con las personas",
+   "items": [
+    {
+     "id": "cat",
+     "e": "🐈",
+     "name": "Gato",
+     "fact": "Los gatos vivían con las personas hace 9500 años: en Chipre se encontró un gato enterrado junto a un humano. Un gato puede ronronear de felicidad, pero también de dolor.",
+     "qs": [
+      {
+       "q": "¿Dónde se encontró el entierro más antiguo conocido de un gato con una persona?",
+       "a": "En Chipre",
+       "w": [
+        "En Egipto",
+        "En China",
+        "En Escocia"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿En qué país antiguo los gatos eran animales sagrados?",
+       "a": "Egipto",
+       "w": [
+        "Grecia",
+        "Roma",
+        "Persia"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 55,
+     "qh": {
+      "q": "¿Por qué un gato ve en la oscuridad mejor que una persona?",
+      "a": "Una capa como un espejo tras la retina refleja la luz otra vez",
+      "w": [
+       "Sus ojos brillan solos",
+       "Sus pupilas nunca se encogen",
+       "Su cristalino es el doble de grande"
+      ],
+      "x": "La capa llamada tapetum, detrás de la retina, devuelve la luz a las células que la captan. Por eso los ojos de un gato brillan en la oscuridad cuando les dan los faros o una linterna.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "dog",
+     "e": "🐕",
+     "name": "Perro",
+     "fact": "El perro fue el primer animal domesticado: se domesticó a partir del lobo hace más de 15 000 años. Su olfato es miles de veces más fino que el humano.",
+     "qs": [
+      {
+       "q": "¿De qué animal viene el perro doméstico?",
+       "a": "Del lobo",
+       "w": [
+        "Del chacal",
+        "Del zorro",
+        "De la hiena"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llamaban las perras que en 1960 dieron vueltas a la Tierra y volvieron vivas?",
+       "a": "Belka y Strelka",
+       "w": [
+        "Laika y Bug",
+        "Abeja y Mosca",
+        "Estrella y Negrita"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 56,
+     "qh": {
+      "q": "¿Qué raza de perro se considera la más pequeña del mundo?",
+      "a": "El chihuahua",
+      "w": [
+       "El toy terrier",
+       "El yorkshire terrier",
+       "El pomerania"
+      ],
+      "x": "El chihuahua, que debe su nombre a un estado mexicano, suele pesar 1,5–3 kg. La perra más pequeña del Libro Guinness es una chihuahua llamada Miracle Milly, de unos 10 cm de alto.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "horse",
+     "e": "🐎",
+     "name": "Caballo",
+     "fact": "Un caballo puede dormir de pie: sus patas se «bloquean» en las articulaciones. La edad de un caballo se sabe por sus dientes. Los caballos se domesticaron en las estepas del Don y el Volga hace unos 4200 años.",
+     "qs": [
+      {
+       "q": "¿Cómo suele dormir un caballo?",
+       "a": "Casi siempre de pie, tumbado solo un rato",
+       "w": [
+        "Siempre tumbado de lado",
+        "Nunca duerme",
+        "Solo colgado de correas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se puede saber la edad de un caballo?",
+       "a": "Por los dientes",
+       "w": [
+        "Por los cascos",
+        "Por la crin",
+        "Por la altura"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 57,
+     "qh": {
+      "q": "Según estudios recientes, ¿dónde se domesticaron por primera vez los caballos?",
+      "a": "En las estepas del Don y el Volga",
+      "w": [
+       "En Arabia",
+       "En Mongolia",
+       "En el antiguo Egipto"
+      ],
+      "x": "Un estudio de 2021 sobre ADN de caballos antiguos mostró que los caballos domésticos actuales vienen de las estepas del bajo Volga y el Don hace unos 4200 años. Desde allí se extendieron rápidamente por Eurasia.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "cow",
+     "e": "🐄",
+     "name": "Vaca",
+     "fact": "La vaca tiene un estómago con cuatro compartimentos. Rumia unas 8 horas al día. Una buena vaca lechera da más de 20 litros de leche al día.",
+     "qs": [
+      {
+       "q": "¿Cuántos compartimentos tiene el estómago de una vaca?",
+       "a": "Cuatro",
+       "w": [
+        "Uno",
+        "Dos",
+        "Seis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué hace una vaca cuando rumia?",
+       "a": "Vuelve a masticar la hierba que ya tragó",
+       "w": [
+        "Masca resina de árbol",
+        "Se afila los dientes",
+        "Juega, como un perro con un hueso"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 58,
+     "qh": {
+      "q": "¿De qué buey salvaje extinto vienen las vacas domésticas?",
+      "a": "Del uro",
+      "w": [
+       "Del bisonte europeo",
+       "Del bisonte americano",
+       "Del búfalo de agua"
+      ],
+      "x": "El uro era un enorme buey salvaje de Europa y Asia. La última hembra murió en Polonia en 1627. El bisonte europeo es otra especie, que sobrevivió.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chicken",
+     "e": "🐓",
+     "name": "Gallina",
+     "fact": "La gallina es el ave más numerosa de la Tierra: hay más de 30 000 millones. Su antepasado es el gallo bankiva, que vive salvaje en los bosques del sudeste asiático.",
+     "qs": [
+      {
+       "q": "¿Cuál es el ave más numerosa de la Tierra?",
+       "a": "La gallina",
+       "w": [
+        "El gorrión",
+        "La paloma",
+        "La gaviota"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué ave salvaje viene la gallina?",
+       "a": "Del gallo bankiva",
+       "w": [
+        "Del faisán común",
+        "Del pavo salvaje",
+        "De la pintada"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 59,
+     "qh": {
+      "q": "Las aves, incluida la gallina, son los parientes vivos más cercanos de ¿qué depredador extinto?",
+      "a": "Del tiranosaurio",
+      "w": [
+       "Del mamut",
+       "Del tigre dientes de sable",
+       "Del pterodáctilo"
+      ],
+      "x": "La proteína de un hueso de T. rex resultó muy parecida a la de las gallinas y los avestruces. Las aves descienden de dinosaurios carnívoros, mientras que los pterodáctilos ni siquiera eran dinosaurios.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Animales nocturnos",
+   "items": [
+    {
+     "id": "bat",
+     "e": "🦇",
+     "name": "Murciélago",
+     "fact": "Los murciélagos son los únicos mamíferos que vuelan de verdad. A oscuras se orientan por ecolocalización: emiten sonidos y escuchan el eco.",
+     "qs": [
+      {
+       "q": "¿Qué mamíferos pueden volar de verdad?",
+       "a": "Los murciélagos",
+       "w": [
+        "Las ardillas voladoras",
+        "Los colugos",
+        "Los petauros del azúcar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se orientan los murciélagos en total oscuridad?",
+       "a": "Escuchan el eco de sus llamadas",
+       "w": [
+        "Por el olfato",
+        "Ven la luz infrarroja",
+        "Por el campo magnético"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 60,
+     "qh": {
+      "q": "¿De qué se alimentan los murciélagos vampiro de América?",
+      "a": "De la sangre de animales grandes",
+      "w": [
+       "Del néctar de las flores",
+       "De pececillos",
+       "De fruta madura"
+      ],
+      "x": "El vampiro común hace un pequeño corte con sus afilados dientes en la piel de una vaca o un caballo dormidos y lame la sangre. Su saliva impide que la sangre coagule.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "firefly",
+     "e": "✨",
+     "name": "Luciérnaga",
+     "fact": "Las luciérnagas son escarabajos que brillan con luz fría. La luz viene de una reacción química en su abdomen, casi sin calor.",
+     "qs": [
+      {
+       "q": "¿Qué son las luciérnagas?",
+       "a": "Escarabajos",
+       "w": [
+        "Moscas",
+        "Polillas",
+        "Mosquitos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué brillan las luciérnagas?",
+       "a": "Para encontrar pareja",
+       "w": [
+        "Para calentarse",
+        "Para asustar a los pájaros",
+        "Para alumbrar el camino"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 61,
+     "qh": {
+      "q": "¿Cómo se llama la sustancia que brilla en el abdomen de la luciérnaga?",
+      "a": "Luciferina",
+      "w": [
+       "Clorofila",
+       "Melanina",
+       "Fósforo"
+      ],
+      "x": "La luciferina reacciona con el oxígeno con ayuda de la enzima luciferasa, y la energía se convierte en luz casi sin calor. El nombre viene del latín lucifer, «el que trae la luz».",
+      "lv": 4
+     }
+    },
+    {
+     "id": "mole",
+     "e": "🕳️",
+     "name": "Topo",
+     "fact": "El topo vive bajo tierra y cava túneles con sus patas en forma de pala. Casi no ve, pero nota las más leves vibraciones del suelo y cualquier olor.",
+     "qs": [
+      {
+       "q": "¿Con qué cava el topo?",
+       "a": "Con sus patas delanteras en forma de pala",
+       "w": [
+        "Con el hocico",
+        "Con los dientes",
+        "Con las patas traseras"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué guardan los topos en su despensa para el invierno?",
+       "a": "Lombrices paralizadas de un mordisco",
+       "w": [
+        "Zanahorias y patatas de los huertos",
+        "Bellotas y nueces",
+        "Larvas de escarabajo secas"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 62,
+     "qh": {
+      "q": "¿Qué animal con tentáculos rosas en el hocico es el que come más rápido de los mamíferos?",
+      "a": "El topo de nariz estrellada",
+      "w": [
+       "El ornitorrinco",
+       "La musaraña",
+       "El desmán"
+      ],
+      "x": "El topo de nariz estrellada de Norteamérica palpa el suelo con 22 tentáculos en el hocico y encuentra y se come una presa en un cuarto de segundo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "ayeaye",
+     "e": "🐒",
+     "name": "Aye-aye",
+     "fact": "El aye-aye es un lémur nocturno de Madagascar. Golpea la corteza con su dedo medio, largo y fino, escucha si hay huecos y saca larvas.",
+     "qs": [
+      {
+       "q": "¿Dónde vive el lémur aye-aye?",
+       "a": "En Madagascar",
+       "w": [
+        "En la India",
+        "En el Amazonas",
+        "En Australia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Para qué tiene el aye-aye un dedo medio largo y fino?",
+       "a": "Para golpear la corteza y sacar larvas",
+       "w": [
+        "Para rascarse la espalda",
+        "Para pescar",
+        "Para agarrarse a las ramas al dormir"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 63,
+     "qh": {
+      "q": "¿Por qué en Madagascar a menudo mataban a los aye-ayes?",
+      "a": "Creían que traían mala suerte",
+      "w": [
+       "Por su pelo",
+       "Por su carne",
+       "Atacaban a los niños"
+      ],
+      "x": "Según muchas creencias malgaches, el aye-aye trae desgracia a quien señala con el dedo. Por eso y por la tala de bosques se ha vuelto raro.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "raccoon",
+     "e": "🦝",
+     "name": "Mapache",
+     "fact": "El mapache es originario de Norteamérica. Parece que «lava» la comida en el agua, pero en realidad con las patas mojadas la palpa mejor.",
+     "qs": [
+      {
+       "q": "¿De dónde es originario el mapache?",
+       "a": "De Norteamérica",
+       "w": [
+        "De África",
+        "De Australia",
+        "De la India"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué el mapache mete la comida en el agua?",
+       "a": "Con las patas mojadas la palpa mejor",
+       "w": [
+        "Le quita la suciedad",
+        "La hace más salada",
+        "Espanta a las avispas"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 64,
+     "qh": {
+      "q": "¿Qué animal de Asia Oriental parecido al mapache es en realidad un tipo de perro salvaje?",
+      "a": "El perro mapache",
+      "w": [
+       "El tejón",
+       "El glotón",
+       "La marta"
+      ],
+      "x": "El perro mapache es pariente de lobos y zorros, no de los mapaches. Viene de Asia Oriental y se extendió por Europa en el siglo XX. Es el único cánido que hiberna.",
+      "lv": 3
+     }
+    }
+   ]
+  }
+ ]
+}

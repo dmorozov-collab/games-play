@@ -20,8 +20,8 @@ def count(lvs):
     return [sum(1 for x in lvs if x == n) for n in LV]
 
 
-for path in sorted(glob.glob(os.path.join(data, '*.json'))) + sorted(glob.glob(os.path.join(data, 'en', '*.json'))):
-    name = ('en/' if os.sep + 'en' + os.sep in path else '') + os.path.basename(path)[:-5]
+for path in sorted(glob.glob(os.path.join(data, '*.json'))) + sorted(glob.glob(os.path.join(data, '*', '*.json'))):
+    name = os.path.relpath(path, data)[:-5].replace(os.sep, '/')
     d = json.load(open(path, encoding='utf-8'))
     lvs = []
     if 'lessons' in d:  # fact decks: qs[] and qh of every card

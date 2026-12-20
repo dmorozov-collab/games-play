@@ -1,0 +1,1959 @@
+{
+ "lessons": [
+  {
+   "title": "Grandes compositores",
+   "items": [
+    {
+     "id": "bach",
+     "e": "🎹",
+     "name": "Johann Sebastian Bach",
+     "fact": "Bach fue un compositor y organista alemán del siglo XVIII. Su música se considera la cumbre del Barroco.",
+     "qs": [
+      {
+       "q": "¿Qué instrumento tocaba Bach como un virtuoso?",
+       "a": "El órgano",
+       "w": [
+        "El violín",
+        "La flauta",
+        "El arpa"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué país era Bach?",
+       "a": "Alemania",
+       "w": [
+        "Austria",
+        "Italia",
+        "Francia"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "¿Cuántos hijos tuvo Bach?",
+      "a": "Unos 20",
+      "w": [
+       "Dos",
+       "Unos 7",
+       "Ninguno"
+      ],
+      "x": "Bach tuvo 20 hijos de dos matrimonios; sobrevivió más o menos la mitad. Varios hijos también fueron compositores conocidos, y en vida de Bach eran más famosos que él.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "mozart",
+     "e": "🎻",
+     "name": "Wolfgang Amadeus Mozart",
+     "fact": "Mozart fue un niño prodigio austriaco. Vivió solo 35 años y escribió más de 600 obras.",
+     "qs": [
+      {
+       "q": "¿A qué edad empezó Mozart a componer música?",
+       "a": "A los 5",
+       "w": [
+        "A los 12",
+        "A los 18",
+        "A los 25"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué ciudad nació Mozart?",
+       "a": "Salzburgo",
+       "w": [
+        "Viena",
+        "Praga",
+        "Múnich"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "¿Qué obra no llegó a terminar Mozart?",
+      "a": "Su Réquiem",
+      "w": [
+       "La flauta mágica",
+       "Las bodas de Fígaro",
+       "Pequeña serenata nocturna"
+      ],
+      "x": "Un conde anónimo encargó el Réquiem a Mozart, y el compositor murió antes de acabarlo. Lo terminó su alumno Franz Süssmayr.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "beethoven",
+     "e": "🎼",
+     "name": "Ludwig van Beethoven",
+     "fact": "Beethoven fue un compositor alemán que escribió 9 sinfonías. De adulto se quedó casi totalmente sordo, pero siguió componiendo.",
+     "qs": [
+      {
+       "q": "¿Qué problema sufrió Beethoven de adulto?",
+       "a": "La sordera",
+       "w": [
+        "La ceguera",
+        "La cojera",
+        "La tartamudez"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuántas sinfonías escribió Beethoven?",
+       "a": "9",
+       "w": [
+        "5",
+        "12",
+        "41"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "¿Qué melodía de Beethoven es el himno de la Unión Europea?",
+      "a": "El «Himno a la alegría»",
+      "w": [
+       "«Para Elisa»",
+       "«Claro de luna»",
+       "La «Patética»"
+      ],
+      "x": "El «Himno a la alegría» es el final de la Novena Sinfonía, sobre un poema de Schiller. Beethoven la escribió cuando apenas oía nada. Quien escribió 41 sinfonías fue Mozart.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "tchaikovsky",
+     "e": "🩰",
+     "name": "Piotr Chaikovski",
+     "fact": "Chaikovski fue un compositor ruso del siglo XIX. Sus ballets «El lago de los cisnes» y «El cascanueces» se representan en todo el mundo.",
+     "qs": [
+      {
+       "q": "¿Qué ballet NO escribió Chaikovski?",
+       "a": "Giselle",
+       "w": [
+        "El lago de los cisnes",
+        "El cascanueces",
+        "La bella durmiente"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama el ciclo de Chaikovski de 12 piezas para piano, una por cada mes?",
+       "a": "Las estaciones",
+       "w": [
+        "Cuadros de una exposición",
+        "El carnaval de los animales",
+        "El rincón de los niños"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "¿Qué instrumento poco común suena en la «Danza del hada de azúcar»?",
+      "a": "La celesta",
+      "w": [
+       "El arpa",
+       "El xilófono",
+       "El clave"
+      ],
+      "x": "Chaikovski oyó la celesta en París y la llevó en secreto a San Petersburgo para que otros compositores no la usaran antes. Su sonido recuerda a gotas que caen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "vivaldi",
+     "e": "🍂",
+     "name": "Antonio Vivaldi",
+     "fact": "Vivaldi fue un compositor barroco italiano de Venecia. Su obra más famosa es «Las cuatro estaciones».",
+     "qs": [
+      {
+       "q": "¿Cuántos conciertos forman Las cuatro estaciones de Vivaldi?",
+       "a": "4",
+       "w": [
+        "12",
+        "2",
+        "6"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué instrumento es el solista en Las cuatro estaciones?",
+       "a": "El violín",
+       "w": [
+        "La flauta",
+        "El violonchelo",
+        "El clave"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "¿Cuál era el apodo de Vivaldi?",
+      "a": "El cura pelirrojo",
+      "w": [
+       "El león de Venecia",
+       "El pequeño maestro",
+       "El señor violín"
+      ],
+      "x": "Vivaldi era pelirrojo y se ordenó sacerdote. Durante muchos años enseñó música a las niñas de un orfanato de Venecia, cuya orquesta era famosa en toda Europa.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "falla",
+     "e": "🔥",
+     "name": "Manuel de Falla",
+     "fact": "Manuel de Falla fue el gran compositor español del siglo XX. Llevó la música andaluza a las salas de concierto con obras como «El amor brujo» y «El sombrero de tres picos».",
+     "qs": [
+      {
+       "q": "¿En qué ciudad nació Manuel de Falla?",
+       "a": "Cádiz",
+       "w": [
+        "Madrid",
+        "Barcelona",
+        "Bilbao"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿A qué obra de Falla pertenece la «Danza ritual del fuego»?",
+       "a": "El amor brujo",
+       "w": [
+        "El sombrero de tres picos",
+        "La vida breve",
+        "Noches en los jardines de España"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué pintor hizo los decorados y el vestuario de El sombrero de tres picos?",
+      "a": "Pablo Picasso",
+      "w": [
+       "Salvador Dalí",
+       "Joan Miró",
+       "Joaquín Sorolla"
+      ],
+      "lv": 4,
+      "x": "El ballet se estrenó en Londres en 1919 con los Ballets Rusos de Diaguilev. Falla pasó sus últimos años en Argentina y murió allí en 1946."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Instrumentos",
+   "items": [
+    {
+     "id": "piano",
+     "e": "🎹",
+     "name": "Piano",
+     "fact": "El piano es un instrumento de teclado en el que unos macillos golpean las cuerdas. Un piano de cola tiene 88 teclas.",
+     "qs": [
+      {
+       "q": "¿Cuántas teclas tiene un piano de cola moderno?",
+       "a": "88",
+       "w": [
+        "64",
+        "76",
+        "100"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué significa «pianoforte» en italiano?",
+       "a": "Suave-fuerte",
+       "w": [
+        "Arpa grande",
+        "Órgano de teclado",
+        "Caja de madera"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "¿Quién inventó el piano?",
+      "a": "Bartolomeo Cristofori",
+      "w": [
+       "Antonio Stradivari",
+       "Adolphe Sax",
+       "Johannes Gutenberg"
+      ],
+      "x": "Hacia 1700 el artesano florentino Cristofori inventó un mecanismo de macillos. A diferencia del clave, el volumen dependía de la fuerza con que se pulsaba la tecla, de ahí el nombre «suave-fuerte».",
+      "lv": 4
+     }
+    },
+    {
+     "id": "violin",
+     "e": "🎻",
+     "name": "Violín",
+     "fact": "El violín es el instrumento más agudo de la sección de cuerda. Tiene 4 cuerdas, y el sonido se saca con un arco.",
+     "qs": [
+      {
+       "q": "¿Cuántas cuerdas tiene un violín?",
+       "a": "4",
+       "w": [
+        "5",
+        "6",
+        "3"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Con qué se tensa tradicionalmente el arco del violín?",
+       "a": "Con crin de caballo",
+       "w": [
+        "Con nailon",
+        "Con seda",
+        "Con pelo humano"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "¿Por qué son famosos los violines Stradivarius?",
+      "a": "Por un sonido cuyo secreto aún se busca",
+      "w": [
+       "Son los más fuertes del mundo",
+       "Están hechos sin cola",
+       "Tienen cinco cuerdas"
+      ],
+      "x": "Antonio Stradivari hizo cerca de mil instrumentos, y se conservan unos 650. Los científicos siguen discutiendo el secreto: la madera, el barniz o la maestría.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "sax",
+     "e": "🎷",
+     "name": "Saxofón",
+     "fact": "El saxofón lo inventó el constructor de instrumentos belga Adolphe Sax en la década de 1840. Es de metal, pero se considera de viento madera.",
+     "qs": [
+      {
+       "q": "¿De quién viene el nombre del saxofón?",
+       "a": "De su inventor, Adolphe Sax",
+       "w": [
+        "De la región de Sajonia",
+        "De un rey sajón",
+        "De la palabra griega para «sonido»"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿A qué familia pertenece el saxofón, aunque sea de metal?",
+       "a": "Viento madera",
+       "w": [
+        "Viento metal",
+        "Percusión",
+        "Cuerda"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "¿Por qué el saxofón se considera de viento madera?",
+      "a": "El sonido lo hace una lengüeta, como en el clarinete",
+      "w": [
+       "Su cuerpo está forrado de madera",
+       "Lo inventó un carpintero",
+       "Por un error del primer manual"
+      ],
+      "x": "El sonido del saxofón nace de una lengüeta de caña que vibra en la boquilla, como en el clarinete. La familia depende de cómo se produce el sonido, no del material.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "organ",
+     "e": "⛪",
+     "name": "Órgano",
+     "fact": "El órgano es un enorme instrumento de viento con miles de tubos. Los órganos suelen estar en catedrales y salas de conciertos.",
+     "qs": [
+      {
+       "q": "¿Cómo suena un órgano?",
+       "a": "El aire pasa por tubos",
+       "w": [
+        "Unos macillos golpean cuerdas",
+        "Un arco frota cuerdas",
+        "Suenan altavoces"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde se encuentran más a menudo los órganos en Europa?",
+       "a": "En las catedrales",
+       "w": [
+        "En el metro",
+        "En los colegios",
+        "En los barcos"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "¿Con qué más tocan los organistas, además de con las manos?",
+      "a": "Con los pies, en un teclado de pedales",
+      "w": [
+       "Con los codos",
+       "Con el aliento",
+       "Con las rodillas en palancas"
+      ],
+      "x": "El órgano tiene un teclado para los pies, que toca las notas más graves. Por eso los organistas llevan unos zapatos finos especiales.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "cajon",
+     "e": "🥁",
+     "name": "Cajón",
+     "fact": "El cajón es una caja de madera que se toca sentado encima, golpeando la tapa con las manos. Nació en Perú, en la música afroperuana, y hoy suena también en el flamenco.",
+     "qs": [
+      {
+       "q": "¿Cómo se toca el cajón?",
+       "a": "Sentado encima, golpeando la tapa con las manos",
+       "w": [
+        "Con un arco",
+        "Soplando por un agujero",
+        "Con baquetas en los costados"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué país nació el cajón?",
+       "a": "Perú",
+       "w": [
+        "España",
+        "Cuba",
+        "México"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué guitarrista llevó el cajón al flamenco tras un viaje a Perú en 1977?",
+      "a": "Paco de Lucía",
+      "w": [
+       "Andrés Segovia",
+       "Vicente Amigo",
+       "Tomatito"
+      ],
+      "lv": 3,
+      "x": "En Lima, el músico Caitro Soto le regaló un cajón a Paco de Lucía, y su percusionista Rubem Dantas lo llevó a los escenarios. En 2001 Perú lo declaró Patrimonio Cultural de la Nación."
+     }
+    },
+    {
+     "id": "theremin",
+     "e": "🖐️",
+     "name": "Theremín",
+     "fact": "El theremín es un instrumento electrónico que se toca sin tocarlo. Lo inventó León Theremin en Rusia en 1920.",
+     "qs": [
+      {
+       "q": "¿Cómo se toca un theremín?",
+       "a": "Sin tocarlo",
+       "w": [
+        "Soplando por un tubo",
+        "Con baquetas",
+        "Con un arco"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quién inventó el theremín?",
+       "a": "León Theremin",
+       "w": [
+        "Alexandr Popov",
+        "Vladimir Zworykin",
+        "Robert Moog"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "¿Dónde se oía especialmente el theremín?",
+      "a": "En películas de ciencia ficción",
+      "w": [
+       "En bandas militares",
+       "En partidos de fútbol",
+       "En coros de iglesia"
+      ],
+      "x": "Su sonido tembloroso y «espacial» era perfecto para las películas de extraterrestres de los años cincuenta. El intérprete cambia la nota acercando la mano a una antena.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Rock y pop",
+   "items": [
+    {
+     "id": "beatles",
+     "e": "🎸",
+     "name": "The Beatles",
+     "fact": "The Beatles fueron un grupo británico de Liverpool, el más influyente de la historia del pop. Tocaron juntos de 1960 a 1970.",
+     "qs": [
+      {
+       "q": "¿De qué ciudad eran los Beatles?",
+       "a": "Liverpool",
+       "w": [
+        "Londres",
+        "Mánchester",
+        "Birmingham"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuántos miembros tenía la formación clásica de los Beatles?",
+       "a": "4",
+       "w": [
+        "3",
+        "5",
+        "6"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "¿Dónde grabaron los Beatles casi todas sus canciones?",
+      "a": "En los estudios Abbey Road",
+      "w": [
+       "En Sun Studio",
+       "En Motown",
+       "En Olympic Studios"
+      ],
+      "x": "El grupo lo grabó casi todo en el estudio de EMI en Abbey Road, Londres. Tras su disco del mismo nombre, de 1969, el estudio cambió de nombre.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "elvis",
+     "e": "🕺",
+     "name": "Elvis Presley",
+     "fact": "Elvis Presley fue un cantante estadounidense al que llamaban el Rey del Rock and Roll. Sus primeros éxitos salieron a mediados de los años cincuenta.",
+     "qs": [
+      {
+       "q": "¿A quién llaman el Rey del Rock and Roll?",
+       "a": "A Elvis Presley",
+       "w": [
+        "A Chuck Berry",
+        "A Little Richard",
+        "A Johnny Cash"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llamaba la mansión de Elvis en Memphis?",
+       "a": "Graceland",
+       "w": [
+        "Neverland",
+        "La Paz",
+        "Glenwood"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "¿En qué estudio grabó Elvis sus primeras canciones?",
+      "a": "Sun Records, en Memphis",
+      "w": [
+       "Motown, en Detroit",
+       "Abbey Road, en Londres",
+       "Capitol, en Los Ángeles"
+      ],
+      "x": "En 1953 un joven camionero fue a Sun Records en Memphis a grabar una canción para su madre. Un año después grabó allí sus primeros éxitos. Neverland, por cierto, era el rancho de Michael Jackson.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "queen",
+     "e": "⚡",
+     "name": "Queen",
+     "fact": "Queen fue un grupo de rock británico. Su canción de 1975 «Bohemian Rhapsody» dura casi 6 minutos y mezcla el rock con la ópera.",
+     "qs": [
+      {
+       "q": "¿Qué canción de Queen de 1975 es como una pequeña ópera?",
+       "a": "Bohemian Rhapsody",
+       "w": [
+        "We Will Rock You",
+        "Hotel California",
+        "Stairway to Heaven"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué estilo se mezcla con el rock en Bohemian Rhapsody?",
+       "a": "La ópera",
+       "w": [
+        "El jazz",
+        "El rap",
+        "El country"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "¿Qué estudió en la universidad el guitarrista de Queen, Brian May?",
+      "a": "Astrofísica",
+      "w": [
+       "Medicina",
+       "Derecho",
+       "Arquitectura"
+      ],
+      "x": "Brian May dejó su doctorado en astrofísica por el grupo y no lo terminó hasta 2007, más de 30 años después.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "abba",
+     "e": "🎤",
+     "name": "ABBA",
+     "fact": "ABBA fue un grupo de pop sueco de los años setenta. La fama mundial le llegó tras ganar Eurovisión en 1974.",
+     "qs": [
+      {
+       "q": "¿De qué país era ABBA?",
+       "a": "Suecia",
+       "w": [
+        "Noruega",
+        "Dinamarca",
+        "Finlandia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Con qué canción ganó ABBA Eurovisión?",
+       "a": "Waterloo",
+       "w": [
+        "Dancing Queen",
+        "Mamma Mia",
+        "Money, Money, Money"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "¿De dónde viene el nombre ABBA?",
+      "a": "De las iniciales de sus miembros",
+      "w": [
+       "De un pastel sueco",
+       "De las siglas de su discográfica",
+       "De la palabra aramea para «padre»"
+      ],
+      "x": "Agnetha, Björn, Benny y Anni-Frid pusieron las iniciales. Una conservera de pescado sueca ya se llamaba así, y el grupo le pidió permiso en broma.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "shakira",
+     "e": "💃",
+     "name": "Shakira",
+     "fact": "La colombiana Shakira es una de las cantantes en español más famosas del mundo. Su «Waka Waka» fue la canción del Mundial de Sudáfrica 2010.",
+     "qs": [
+      {
+       "q": "¿De qué país es Shakira?",
+       "a": "Colombia",
+       "w": [
+        "México",
+        "España",
+        "Argentina"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué canción de Shakira fue el himno del Mundial de 2010?",
+       "a": "Waka Waka",
+       "w": [
+        "Hips Don't Lie",
+        "La tortura",
+        "Whenever, Wherever"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿En qué ciudad nació Shakira?",
+      "a": "Barranquilla",
+      "w": [
+       "Bogotá",
+       "Medellín",
+       "Cali"
+      ],
+      "lv": 3,
+      "x": "Shakira grabó su primer disco con 13 años. Con 18 creó la Fundación Pies Descalzos, que construye colegios para niños pobres de Colombia."
+     }
+    },
+    {
+     "id": "vinyl",
+     "e": "💿",
+     "name": "Discos",
+     "fact": "Los discos de larga duración giran a 33⅓ revoluciones por minuto. Hoy el vinilo vuelve a estar de moda.",
+     "qs": [
+      {
+       "q": "¿A qué velocidad gira un disco de larga duración?",
+       "a": "33⅓ revoluciones por minuto",
+       "w": [
+        "45 rpm",
+        "78 rpm",
+        "100 rpm"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué es un «single»?",
+       "a": "Una canción publicada sola",
+       "w": [
+        "Un disco de un solo artista",
+        "Una canción sin letra",
+        "Un concierto sin público"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "¿De qué estaban hechos los antiguos discos de 78 rpm?",
+      "a": "De goma laca",
+      "w": [
+       "De vinilo",
+       "De cera",
+       "De aluminio"
+      ],
+      "x": "Los primeros discos se prensaban con goma laca, una resina que fabrican unos diminutos insectos. Eran pesados y se rompían con facilidad; el vinilo llegó después.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Teoría musical",
+   "items": [
+    {
+     "id": "notes",
+     "e": "🎶",
+     "name": "Notas",
+     "fact": "Una octava tiene 7 notas básicas: do, re, mi, fa, sol, la, si. En inglés y alemán se escriben con letras: C, D, E, F, G, A, B.",
+     "qs": [
+      {
+       "q": "¿Cuántas notas básicas hay en una octava?",
+       "a": "7",
+       "w": [
+        "5",
+        "8",
+        "12"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué letra representa la nota «do» en la notación inglesa?",
+       "a": "C",
+       "w": [
+        "A",
+        "D",
+        "G"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "¿De dónde salen los nombres de las notas re, mi y fa?",
+      "a": "De las primeras sílabas de los versos de un himno latino",
+      "w": [
+       "De los nombres de los planetas",
+       "Del alfabeto griego",
+       "De los nombres de los alumnos de Bach"
+      ],
+      "x": "En el siglo XI el monje Guido de Arezzo tomó las primeras sílabas de los versos de un himno a san Juan Bautista: ut, re, mi, fa, sol, la. Después ut se cambió por «do».",
+      "lv": 3
+     }
+    },
+    {
+     "id": "octave",
+     "e": "🎹",
+     "name": "Octava",
+     "fact": "Una octava es la distancia entre dos notas del mismo nombre. Tiene 12 semitonos: 7 teclas blancas y 5 negras.",
+     "qs": [
+      {
+       "q": "¿Cómo cambia la frecuencia de un sonido una octava más arriba?",
+       "a": "Se duplica",
+       "w": [
+        "Se multiplica por 10",
+        "Se multiplica por 1,5",
+        "Se multiplica por 12"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuántos semitonos hay en una octava?",
+       "a": "12",
+       "w": [
+        "7",
+        "8",
+        "10"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "¿Cuál es la frecuencia estándar del la central?",
+      "a": "440 hercios",
+      "w": [
+       "100 hercios",
+       "1000 hercios",
+       "256 hercios"
+      ],
+      "x": "Desde mediados del siglo XX las orquestas afinan con el la a 440 Hz. Antes la afinación cambiaba de una ciudad a otra, y la misma nota podía sonar bastante más alta o más baja.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "orchestra",
+     "e": "🎺",
+     "name": "Orquesta sinfónica",
+     "fact": "Una gran orquesta sinfónica tiene unos 80–100 músicos: cuerda, viento y percusión.",
+     "qs": [
+      {
+       "q": "¿Qué instrumento da a la orquesta la nota la para afinar?",
+       "a": "El oboe",
+       "w": [
+        "El violín",
+        "La trompeta",
+        "El piano"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Cuántos músicos tiene una gran orquesta sinfónica?",
+       "a": "Unos 80–100",
+       "w": [
+        "Unos 20",
+        "Unos 300",
+        "Exactamente 40"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "¿Por qué la orquesta afina con el oboe?",
+      "a": "Su afinación cuesta cambiarla y su sonido se oye bien",
+      "w": [
+       "Es el más fuerte",
+       "Así lo quiso Beethoven",
+       "El oboísta es el jefe"
+      ],
+      "x": "El oboe apenas se puede reafinar sobre la marcha, y su sonido penetrante lo oye toda la orquesta. Por eso todos los demás afinan con él.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tempo",
+     "e": "⏱️",
+     "name": "Tempo",
+     "fact": "El tempo se indica con palabras italianas: adagio significa despacio y allegro, rápido. El metrónomo marca el pulso.",
+     "qs": [
+      {
+       "q": "¿Qué significa «adagio»?",
+       "a": "Despacio",
+       "w": [
+        "Rápido",
+        "Fuerte",
+        "Alegre"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama el aparato que marca el tempo con su tictac?",
+       "a": "Metrónomo",
+       "w": [
+        "Diapasón",
+        "Afinador",
+        "Cronómetro"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "¿Por qué otra cosa se hizo famoso Johann Maelzel, que patentó el metrónomo?",
+      "a": "Recorría el mundo con una «máquina que jugaba al ajedrez»",
+      "w": [
+       "Construyó el primer gramófono",
+       "Escribió una ópera",
+       "Inventó el saxofón"
+      ],
+      "x": "Maelzel patentó el metrónomo en 1815. También hacía giras con «el Turco», una «máquina» que ganaba al ajedrez a la gente. Dentro se escondía un ajedrecista de verdad.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "fork",
+     "e": "🔔",
+     "name": "Diapasón",
+     "fact": "El diapasón es una pequeña horquilla de metal que da una nota exacta, normalmente el la. Con él se afinan los instrumentos.",
+     "qs": [
+      {
+       "q": "¿Para qué sirve un diapasón?",
+       "a": "Para dar una nota de referencia al afinar",
+       "w": [
+        "Para marcar el compás a la orquesta",
+        "Para que el violín suene más",
+        "Para apagar armónicos"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué nota suele dar un diapasón?",
+       "a": "La",
+       "w": [
+        "Do",
+        "Mi",
+        "Si"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "¿Qué era John Shore, el inventor del diapasón?",
+      "a": "Trompetista",
+      "w": [
+       "Relojero",
+       "Herrero",
+       "Sacerdote"
+      ],
+      "x": "John Shore tocaba la trompeta para Händel y Purcell. Inventó el diapasón en 1711 y bromeaba con que llevaba encima una «horca de afinar».",
+      "lv": 4
+     }
+    },
+    {
+     "id": "anthem",
+     "e": "🇪🇸",
+     "name": "Marcha Real",
+     "fact": "El himno de España, la Marcha Real, es uno de los más antiguos del mundo y uno de los pocos sin letra oficial. Por eso en los partidos los jugadores lo escuchan sin cantar.",
+     "qs": [
+      {
+       "q": "¿Qué tiene de especial el himno de España?",
+       "a": "No tiene letra oficial",
+       "w": [
+        "Es el más largo del mundo",
+        "Se canta solo en latín",
+        "Lo compuso Mozart"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama el himno nacional de España?",
+       "a": "Marcha Real",
+       "w": [
+        "Himno de Riego",
+        "Asturias, patria querida",
+        "La Marsellesa"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "¿En qué siglo aparece ya escrita la melodía de la Marcha Real?",
+      "a": "En el XVIII",
+      "w": [
+       "En el XV",
+       "En el XX",
+       "En el XII"
+      ],
+      "lv": 4,
+      "x": "La melodía aparece en un libro de toques militares de 1761 con el nombre de «Marcha Granadera». En 1770 el rey Carlos III la declaró marcha de honor."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Canciones y discos",
+   "items": [
+    {
+     "id": "birthday",
+     "e": "🎂",
+     "name": "«Cumpleaños feliz»",
+     "fact": "Es una de las canciones más conocidas del mundo. Su melodía la compusieron a finales del siglo XIX las hermanas Hill, dos maestras de Kentucky (EE. UU.).",
+     "qs": [
+      {
+       "q": "¿Cómo se llamaba al principio la canción «Cumpleaños feliz»?",
+       "a": "«Buenos días a todos»",
+       "w": [
+        "«Feliz Navidad»",
+        "«Hola a todos»",
+        "«Buenas noches, niños»"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Quién compuso la melodía de «Cumpleaños feliz»?",
+       "a": "Las hermanas Hill, dos maestras",
+       "w": [
+        "Los Beatles",
+        "Mozart",
+        "Irving Berlin"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "¿Qué pasó con los derechos de «Cumpleaños feliz» en 2015–2016?",
+      "a": "Un tribunal dijo que la empresa no los tenía",
+      "w": [
+       "Los compró Disney",
+       "La canción se prohibió en la tele",
+       "Los derechos se alargaron 100 años"
+      ],
+      "x": "Warner cobró durante décadas cada vez que la canción salía en una película. En 2015 un tribunal dictó que la empresa no tenía derechos válidos sobre la letra, y en 2016 la canción pasó al dominio público.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "cielito",
+     "e": "🎶",
+     "name": "Cielito lindo",
+     "fact": "«Cielito lindo» es una de las canciones mexicanas más famosas del mundo. La compuso Quirino Mendoza y Cortés en 1882, y la cantan los mariachis en todas partes.",
+     "qs": [
+      {
+       "q": "¿Cómo sigue el estribillo de «Cielito lindo»: «Ay, ay, ay, ay, canta y no…»?",
+       "a": "…llores",
+       "w": [
+        "…bailes",
+        "…duermas",
+        "…corras"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué país es la canción «Cielito lindo»?",
+       "a": "México",
+       "w": [
+        "España",
+        "Argentina",
+        "Cuba"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Quién compuso «Cielito lindo»?",
+      "a": "Quirino Mendoza y Cortés",
+      "w": [
+       "Agustín Lara",
+       "José Alfredo Jiménez",
+       "Carlos Gardel"
+      ],
+      "lv": 4,
+      "x": "Los aficionados mexicanos la cantan en estadios de todo el mundo, como un himno no oficial. Los mariachis, con trompetas, violines y guitarras, nacieron en el estado de Jalisco."
+     }
+    },
+    {
+     "id": "eurovision",
+     "e": "🎙️",
+     "name": "Eurovisión",
+     "fact": "Eurovisión es un festival de la canción que se celebra desde 1956. El país ganador organiza el festival al año siguiente.",
+     "qs": [
+      {
+       "q": "¿En qué año se celebró el primer Eurovisión?",
+       "a": "1956",
+       "w": [
+        "1946",
+        "1966",
+        "1972"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué país ganó el primer Eurovisión?",
+       "a": "Suiza",
+       "w": [
+        "Francia",
+        "Italia",
+        "Reino Unido"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "¿Qué cantante canadiense ganó Eurovisión en 1988 cantando por Suiza?",
+      "a": "Céline Dion",
+      "w": [
+       "Shania Twain",
+       "Alanis Morissette",
+       "Avril Lavigne"
+      ],
+      "x": "Céline Dion ganó con la canción francesa «Ne partez pas sans moi». Diez años después, su canción de Titanic, «My Heart Will Go On», la convirtió en una superestrella. España ganó Eurovisión en 1968 con el «La, la, la» de Massiel.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moonlight",
+     "e": "🌙",
+     "name": "Sonata «Claro de luna»",
+     "fact": "La sonata «Claro de luna» es la Sonata n.º 14 de Beethoven. El nombre «Claro de luna» no se lo puso el compositor.",
+     "qs": [
+      {
+       "q": "¿Cómo llamó el propio Beethoven a la sonata «Claro de luna»?",
+       "a": "Sonata casi una fantasía",
+       "w": [
+        "«Claro de luna»",
+        "«Sonata para la Luna»",
+        "«Sonata nocturna»"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Quién inventó el nombre «Claro de luna»?",
+       "a": "El crítico Ludwig Rellstab",
+       "w": [
+        "El propio Beethoven",
+        "Mozart",
+        "El editor de Beethoven"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "¿Con qué comparó Rellstab el primer movimiento de la sonata?",
+      "a": "Con la luz de la luna sobre el lago de Lucerna",
+      "w": [
+       "Con el cielo nocturno de Viena",
+       "Con un eclipse de luna",
+       "Con una nana"
+      ],
+      "x": "Tras la muerte de Beethoven, el poeta y crítico Rellstab comparó el primer movimiento con la luz de la luna sobre el lago de Lucerna, y el nombre se quedó.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "silence",
+     "e": "🤫",
+     "name": "4′33″",
+     "fact": "4′33″ es una obra de 1952 del compositor estadounidense John Cage en la que los músicos no tocan ni una nota.",
+     "qs": [
+      {
+       "q": "¿Qué se oye en 4′33″ de John Cage?",
+       "a": "Nada: los músicos están en silencio",
+       "w": [
+        "Un acorde largo",
+        "Una sirena",
+        "La voz del compositor"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuánto dura 4′33″ de John Cage?",
+       "a": "4 minutos y 33 segundos",
+       "w": [
+        "43 minutos",
+        "4 horas",
+        "33 segundos"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "¿Qué quería Cage que fuera la música en 4′33″?",
+      "a": "Los sonidos de la sala y de la calle",
+      "w": [
+       "El silencio en unos auriculares",
+       "Los pensamientos del pianista",
+       "Viento grabado"
+      ],
+      "x": "Cage quería que el público oyera las toses, los crujidos y la lluvia de fuera. Creía que el silencio total no existe.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "longest",
+     "e": "⛪",
+     "name": "El concierto más largo",
+     "fact": "En la ciudad alemana de Halberstadt, un órgano está tocando la obra de John Cage «Lo más lento posible». La interpretación durará 639 años.",
+     "qs": [
+      {
+       "q": "¿Cuánto durará la interpretación de la obra de John Cage en Halberstadt?",
+       "a": "639 años",
+       "w": [
+        "24 horas",
+        "10 años",
+        "99 años"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Dónde se toca la obra de John Cage que durará 639 años?",
+       "a": "En una antigua iglesia de Alemania",
+       "w": [
+        "En el Carnegie Hall",
+        "En el Teatro Bolshói",
+        "En Notre Dame"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "¿Cuándo terminará la interpretación de la obra de Cage en Halberstadt?",
+      "a": "En 2640",
+      "w": [
+       "En 2100",
+       "En 3000",
+       "En 2222"
+      ],
+      "x": "La interpretación empezó en 2001 en un órgano construido a propósito, y los acordes cambian una vez cada pocos años. Si todo va según lo previsto, el final sonará en 2640.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Compositores rusos",
+   "items": [
+    {
+     "id": "mussorgsky",
+     "e": "🖼️",
+     "name": "Modest Músorgski",
+     "fact": "Modest Músorgski escribió la ópera «Borís Godunov» y el ciclo para piano «Cuadros de una exposición», inspirado en dibujos de su amigo, el artista Víktor Hartmann.",
+     "qs": [
+      {
+       "q": "¿Quién escribió la ópera Borís Godunov?",
+       "a": "Modest Músorgski",
+       "w": [
+        "Piotr Chaikovski",
+        "Mijaíl Glinka",
+        "Alexandr Borodín"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué inspiró los Cuadros de una exposición de Músorgski?",
+       "a": "Una exposición en memoria de su amigo artista",
+       "w": [
+        "Una visita al Louvre",
+        "Los cuadros de una galería de Moscú",
+        "Las ilustraciones de los cuentos de Pushkin"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "¿Quién hizo en 1922 la famosa versión orquestal de Cuadros de una exposición?",
+      "a": "Maurice Ravel",
+      "w": [
+       "Nikolái Rimski-Kórsakov",
+       "Ígor Stravinski",
+       "Claude Debussy"
+      ],
+      "x": "Músorgski escribió los Cuadros para piano. El compositor francés Maurice Ravel los orquestó, y esa versión es la que más se toca en las salas de conciertos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rimsky",
+     "e": "🐝",
+     "name": "Nikolái Rimski-Kórsakov",
+     "fact": "Nikolái Rimski-Kórsakov escribió óperas de cuento, entre ellas «El cuento del zar Saltán», de la que viene el famoso «El vuelo del moscardón». De joven fue oficial de la Marina.",
+     "qs": [
+      {
+       "q": "¿De qué ópera de Rimski-Kórsakov viene el famoso «El vuelo del moscardón»?",
+       "a": "El cuento del zar Saltán",
+       "w": [
+        "Sadkó",
+        "La doncella de nieve",
+        "El gallo de oro"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué fue Rimski-Kórsakov antes de dedicarse a la música?",
+       "a": "Oficial de la Marina",
+       "w": [
+        "Médico",
+        "Sacerdote",
+        "Profesor de matemáticas"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "¿Cómo se llamaba el grupo de cinco compositores rusos al que pertenecían Rimski-Kórsakov y Músorgski?",
+      "a": "El Grupo de los Cinco",
+      "w": [
+       "Los Ambulantes",
+       "El Mundo del Arte",
+       "Les Six"
+      ],
+      "x": "El crítico Vladímir Stásov llamó a este círculo de cinco compositores «el puñado poderoso». Querían hacer música con historias y canciones populares rusas. Les Six fue un grupo de compositores franceses del siglo XX.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rachmaninoff",
+     "e": "🎹",
+     "name": "Serguéi Rajmáninov",
+     "fact": "Serguéi Rajmáninov fue compositor y uno de los mayores pianistas de la historia. Después de 1917 vivió sobre todo en Estados Unidos. Su Concierto para piano n.º 2 es una de las obras más queridas del mundo.",
+     "qs": [
+      {
+       "q": "Además de compositor, ¿qué fue famoso Serguéi Rajmáninov?",
+       "a": "Un gran pianista",
+       "w": [
+        "Un cantante de ópera",
+        "Un constructor de violines",
+        "Un director de banda militar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿A quién dedicó Rajmáninov su Concierto para piano n.º 2?",
+       "a": "A su médico e hipnotizador Nikolái Dahl",
+       "w": [
+        "A su mujer",
+        "A Chaikovski",
+        "Al zar Nicolás II"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 32,
+     "qh": {
+      "q": "¿Por qué eran famosas las manos de Rajmáninov?",
+      "a": "Por su enorme extensión",
+      "w": [
+       "Por tener seis dedos en la derecha",
+       "Por no cansarse nunca",
+       "Tocaba solo con la izquierda"
+      ],
+      "x": "Rajmáninov alcanzaba una duodécima con una mano, casi una octava y media. Por eso algunos de sus acordes son difíciles para pianistas con manos normales.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "shostakovich",
+     "e": "🎻",
+     "name": "Dmitri Shostakóvich",
+     "fact": "Dmitri Shostakóvich escribió 15 sinfonías. La Séptima, «Leningrado», se tocó por primera vez en la ciudad sitiada en 1942. También compuso música de cine.",
+     "qs": [
+      {
+       "q": "¿Cuántas sinfonías escribió Dmitri Shostakóvich?",
+       "a": "15",
+       "w": [
+        "5",
+        "9",
+        "30"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama la Séptima Sinfonía de Shostakóvich?",
+       "a": "«Leningrado»",
+       "w": [
+        "«Heroica»",
+        "«Patética»",
+        "«Inacabada»"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "¿Qué vals de Shostakóvich se hizo famoso en todo el mundo con la película de Kubrick Eyes Wide Shut?",
+      "a": "El vals n.º 2",
+      "w": [
+       "Las olas del Amur",
+       "El Danubio azul",
+       "El vals de las flores"
+      ],
+      "x": "El vals n.º 2 de la Suite para orquesta de variedades suena en la película de Kubrick de 1999. Desde entonces a menudo se confunde con un vals de Johann Strauss.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "prokofiev",
+     "e": "🐺",
+     "name": "Serguéi Prokófiev",
+     "fact": "Serguéi Prokófiev escribió «Pedro y el lobo», un cuento musical en el que cada personaje lo toca un instrumento, y el ballet «Romeo y Julieta».",
+     "qs": [
+      {
+       "q": "¿Qué instrumento hace del pájaro en Pedro y el lobo de Prokófiev?",
+       "a": "La flauta",
+       "w": [
+        "El tambor",
+        "La tuba",
+        "El fagot"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué ballet escribió Serguéi Prokófiev?",
+       "a": "Romeo y Julieta",
+       "w": [
+        "El lago de los cisnes",
+        "Giselle",
+        "Espartaco"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "¿Qué instrumentos hacen del lobo en Pedro y el lobo de Prokófiev?",
+      "a": "Tres trompas",
+      "w": [
+       "Los contrabajos",
+       "Los timbales",
+       "Trompeta y trombón"
+      ],
+      "x": "Cada personaje tiene su voz: Pedro es la cuerda, el pájaro la flauta, el pato el oboe, el gato el clarinete, el abuelo el fagot, el lobo tres trompas y los disparos de los cazadores, los timbales.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "stravinsky",
+     "e": "🔥",
+     "name": "Ígor Stravinski",
+     "fact": "Ígor Stravinski escribió los ballets «El pájaro de fuego», «Petrushka» y «La consagración de la primavera». El estreno de «La consagración» en París en 1913 acabó en escándalo y peleas en el público. Más tarde se hizo ciudadano de EE. UU.",
+     "qs": [
+      {
+       "q": "¿Qué ballet de Stravinski sobre un pájaro mágico lo hizo famoso?",
+       "a": "El pájaro de fuego",
+       "w": [
+        "El lago de los cisnes",
+        "La bella durmiente",
+        "Raymonda"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo acabó el estreno de La consagración de la primavera en 1913?",
+       "a": "Con escándalo y peleas en la sala",
+       "w": [
+        "Con ovaciones y flores",
+        "Con un incendio en el teatro",
+        "Se canceló la función"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "¿Para qué compañía escribió Stravinski sus primeros ballets?",
+      "a": "Los Ballets Rusos de Serguéi Diáguilev",
+      "w": [
+       "El Teatro Mariinski",
+       "El Teatro Bolshói",
+       "La Ópera de Montecarlo"
+      ],
+      "x": "El empresario Serguéi Diáguilev llevó el ballet ruso a París. Encargó El pájaro de fuego (1910) al joven Stravinski y, tras su éxito, Petrushka y La consagración de la primavera.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Clásicos del mundo",
+   "items": [
+    {
+     "id": "chopin",
+     "e": "🌙",
+     "name": "Frédéric Chopin",
+     "fact": "Frédéric Chopin fue un compositor y pianista polaco que escribió casi solo para piano: nocturnos, valses, mazurcas y polonesas. Murió en París con 39 años.",
+     "qs": [
+      {
+       "q": "¿Para qué instrumento escribió Chopin casi todas sus obras?",
+       "a": "El piano",
+       "w": [
+        "El violín",
+        "El órgano",
+        "La guitarra"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué país era Frédéric Chopin?",
+       "a": "Polonia",
+       "w": [
+        "Austria",
+        "Francia",
+        "Chequia"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "¿Dónde se guarda el corazón de Chopin, como él quiso?",
+      "a": "En la iglesia de la Santa Cruz de Varsovia",
+      "w": [
+       "En el cementerio del Père-Lachaise de París",
+       "En su casa de Żelazowa Wola",
+       "En la Ópera de Viena"
+      ],
+      "x": "El cuerpo de Chopin está enterrado en París, en el cementerio del Père-Lachaise. Su hermana llevó en secreto su corazón a Polonia, y hoy está sellado en un pilar de la iglesia de la Santa Cruz de Varsovia. Chopin pasó un invierno en Mallorca, en la cartuja de Valldemossa.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "verdi",
+     "e": "🎭",
+     "name": "Giuseppe Verdi",
+     "fact": "El italiano Giuseppe Verdi escribió las óperas «Aida», «La traviata» y «Rigoletto». «Aida» se encargó para la inauguración del canal de Suez y se estrenó en El Cairo en 1871.",
+     "qs": [
+      {
+       "q": "¿De qué país era el compositor de óperas Giuseppe Verdi?",
+       "a": "Italia",
+       "w": [
+        "España",
+        "Austria",
+        "Francia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde transcurre la ópera Aida de Verdi?",
+       "a": "En el antiguo Egipto",
+       "w": [
+        "En la antigua Grecia",
+        "En la India",
+        "En Roma"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "¿Para qué acontecimiento se encargó Aida?",
+      "a": "La inauguración del canal de Suez",
+      "w": [
+       "La coronación de la reina Victoria",
+       "La inauguración de la torre Eiffel",
+       "La unificación de Italia"
+      ],
+      "x": "El gobernante de Egipto, Ismail Pachá, quería celebrar el canal de Suez y un nuevo teatro de ópera en El Cairo. Aida se estrenó en El Cairo en 1871, dos años después de abrirse el canal.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "wagner",
+     "e": "🐉",
+     "name": "Richard Wagner",
+     "fact": "El compositor alemán Richard Wagner escribió «El anillo del nibelungo», un ciclo de cuatro óperas que dura unas 15 horas. Construyó su propio teatro en Bayreuth para sus óperas.",
+     "qs": [
+      {
+       "q": "¿Cuántas óperas forman El anillo del nibelungo de Wagner?",
+       "a": "Cuatro",
+       "w": [
+        "Dos",
+        "Siete",
+        "Doce"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué música de Wagner suena en muchas bodas?",
+       "a": "El coro nupcial de Lohengrin",
+       "w": [
+        "La marcha de Aida",
+        "Un vals de La bella durmiente",
+        "El «Himno a la alegría»"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "¿Qué pieza de Wagner suena durante el ataque de helicópteros de Apocalypse Now?",
+      "a": "La cabalgata de las valquirias",
+      "w": [
+       "La marcha fúnebre de Sigfrido",
+       "La obertura de Tannhäuser",
+       "Tristán e Isolda"
+      ],
+      "x": "La cabalgata de las valquirias abre el tercer acto de la ópera La valquiria. En la película de Coppola atruena desde los altavoces de los helicópteros. La marcha nupcial de salida suele ser la de Mendelssohn.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "strauss",
+     "e": "💃",
+     "name": "Johann Strauss",
+     "fact": "A Johann Strauss hijo lo llaman el rey del vals. Su vals «El Danubio azul» suena cada año en el Concierto de Año Nuevo de Viena.",
+     "qs": [
+      {
+       "q": "¿Cómo llaman a Johann Strauss hijo?",
+       "a": "El rey del vals",
+       "w": [
+        "El padre de la sinfonía",
+        "El príncipe de la ópera",
+        "El maestro de las marchas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué vals de Strauss suena en el Concierto de Año Nuevo de la Filarmónica de Viena?",
+       "a": "El Danubio azul",
+       "w": [
+        "El vals de las flores",
+        "Las olas del Amur",
+        "Mascarada"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "¿Qué pieza de Johann Strauss padre acompaña el público con palmas al final del Concierto de Año Nuevo de Viena?",
+      "a": "La Marcha Radetzky",
+      "w": [
+       "El Danubio azul",
+       "La Marcha persa",
+       "La Polca pizzicato"
+      ],
+      "x": "La Marcha Radetzky de Johann Strauss padre cierra el concierto, y el público da palmas siguiendo al director. El concierto se celebra en la Sala Dorada del Musikverein; la tradición viene de 1939.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "paganini",
+     "e": "🎻",
+     "name": "Niccolò Paganini",
+     "fact": "El violinista Niccolò Paganini tocaba tan bien que se decía que había vendido su alma al diablo. Podía acabar una obra con una sola cuerda.",
+     "qs": [
+      {
+       "q": "¿Qué instrumento tocaba Niccolò Paganini?",
+       "a": "El violín",
+       "w": [
+        "El violonchelo",
+        "El piano",
+        "El arpa"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué decía la gente supersticiosa del talento de Paganini?",
+       "a": "Que había vendido su alma al diablo",
+       "w": [
+        "Que le enseñaron los ángeles",
+        "Que tenía tres manos",
+        "Que tocaba dormido"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "¿Cómo se llama el violín de Paganini, que dejó a su ciudad natal, Génova?",
+      "a": "«El Cañón»",
+      "w": [
+       "«El Mesías»",
+       "«Lady Blunt»",
+       "«El Rey»"
+      ],
+      "x": "El violín de Guarneri del Gesù recibió el apodo de «el Cañón» por su sonido potente. Se guarda en Génova, y una vez al año el ganador del Concurso Paganini puede tocarlo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "handel",
+     "e": "👑",
+     "name": "Georg Friedrich Händel",
+     "fact": "El compositor alemán Händel se hizo famoso en Inglaterra. Su oratorio «El Mesías», con el coro del «Aleluya», se interpreta desde hace casi 300 años, y escribió «Música acuática» para un paseo real por el río.",
+     "qs": [
+      {
+       "q": "¿Dónde pasó la mayor parte de su vida Georg Friedrich Händel?",
+       "a": "En Inglaterra",
+       "w": [
+        "En Alemania",
+        "En Italia",
+        "En Austria"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Para qué escribió Händel Música acuática?",
+       "a": "Para un paseo del rey en barco por el Támesis",
+       "w": [
+        "Para la inauguración de un puerto en Liverpool",
+        "Por una victoria naval",
+        "Por la botadura de un buque insignia"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "Según la leyenda, ¿qué tradición está ligada al coro del «Aleluya» de El Mesías de Händel?",
+      "a": "El público se pone de pie",
+      "w": [
+       "Solo lo cantan hombres",
+       "Se interpreta a oscuras",
+       "Se canta al revés"
+      ],
+      "x": "Según la leyenda, el rey Jorge II se puso de pie durante el «Aleluya» en el estreno londinense de 1743, y toda la sala lo imitó. Desde entonces el público a menudo se levanta.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Jazz y siglo XX",
+   "items": [
+    {
+     "id": "armstrong_music",
+     "e": "🎺",
+     "name": "Louis Armstrong",
+     "fact": "Louis Armstrong, trompetista y cantante, es uno de los gigantes del jazz. Tenía una voz ronca y fue de los primeros en cantar scat, con sílabas en vez de palabras.",
+     "qs": [
+      {
+       "q": "¿Qué instrumento tocaba Louis Armstrong?",
+       "a": "La trompeta",
+       "w": [
+        "El saxofón",
+        "El piano",
+        "El contrabajo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama cantar jazz con sílabas en vez de palabras?",
+       "a": "Scat",
+       "w": [
+        "Rap",
+        "Yodel",
+        "Recitativo"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "¿En qué ciudad, «la cuna del jazz», nació Louis Armstrong?",
+      "a": "Nueva Orleans",
+      "w": [
+       "Chicago",
+       "Nueva York",
+       "Memphis"
+      ],
+      "x": "A principios del siglo XX Nueva Orleans mezclaba ritmos africanos, blues, marchas y música criolla. Hoy el aeropuerto de la ciudad lleva el nombre de Louis Armstrong.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "gershwin",
+     "e": "🌆",
+     "name": "George Gershwin",
+     "fact": "George Gershwin mezcló el jazz y la música clásica en «Rhapsody in Blue» y escribió la ópera «Porgy and Bess». Su canción «Summertime» es una de las más grabadas del mundo.",
+     "qs": [
+      {
+       "q": "¿Qué mezcló Gershwin en Rhapsody in Blue?",
+       "a": "Jazz y música clásica",
+       "w": [
+        "Ópera y ballet",
+        "Rock y folk",
+        "Música religiosa y marchas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué ópera de Gershwin viene la famosa canción Summertime?",
+       "a": "Porgy and Bess",
+       "w": [
+        "West Side Story",
+        "Cats",
+        "El fantasma de la ópera"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "¿Con qué sonido empieza Rhapsody in Blue de Gershwin?",
+      "a": "Un largo glissando de clarinete",
+      "w": [
+       "Un gong",
+       "Un solo de batería",
+       "Un acorde de órgano"
+      ],
+      "x": "El clarinete empieza con un trino y sube deslizándose en glissando. Lo propuso en un ensayo el clarinetista de la orquesta, y a Gershwin le gustó tanto que se convirtió en la firma de la obra.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "jackson",
+     "e": "🕺",
+     "name": "Michael Jackson",
+     "fact": "A Michael Jackson lo llaman el Rey del Pop. Su disco «Thriller» (1982) es el más vendido de la historia, y su «moonwalk» se conoce en todo el mundo.",
+     "qs": [
+      {
+       "q": "¿Cómo llaman a Michael Jackson?",
+       "a": "El Rey del Pop",
+       "w": [
+        "El Rey del Rock and Roll",
+        "El Rey del Blues",
+        "El Rey de la Disco"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama el famoso paso de baile de Michael Jackson que parece deslizarse hacia atrás?",
+       "a": "Moonwalk",
+       "w": [
+        "Robot",
+        "Twist",
+        "Breakdance"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "¿Qué disco de Michael Jackson es el más vendido de la historia?",
+      "a": "Thriller",
+      "w": [
+       "Bad",
+       "Dangerous",
+       "Off the Wall"
+      ],
+      "x": "Thriller (1982) vendió unos 70 millones de copias, según distintas estimaciones. El videoclip de 14 minutos de la canción que le da título se considera uno de los mejores de la historia.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "gardel",
+     "e": "🎙️",
+     "name": "Carlos Gardel",
+     "fact": "Carlos Gardel fue la gran voz del tango. Sus canciones, como «Por una cabeza» y «Mi Buenos Aires querido», siguen sonando casi cien años después.",
+     "qs": [
+      {
+       "q": "¿Qué música cantaba Carlos Gardel?",
+       "a": "Tango",
+       "w": [
+        "Flamenco",
+        "Salsa",
+        "Rancheras"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué tango de Gardel suena en películas como Esencia de mujer y La lista de Schindler?",
+       "a": "Por una cabeza",
+       "w": [
+        "La cumparsita",
+        "Libertango",
+        "El choclo"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo murió Carlos Gardel en 1935?",
+      "a": "En un accidente de avión en Medellín",
+      "w": [
+       "En un duelo",
+       "En un naufragio",
+       "De viejo en París"
+      ],
+      "lv": 4,
+      "x": "Se discute si Gardel nació en Toulouse (Francia) o en Tacuarembó (Uruguay), pero se crio en Buenos Aires. Su muerte en Medellín conmocionó a toda Latinoamérica."
+     }
+    },
+    {
+     "id": "marley",
+     "e": "🇯🇲",
+     "name": "Bob Marley",
+     "fact": "Bob Marley, de Jamaica, hizo famoso el reggae en todo el mundo. Sus canciones sobre el amor, la libertad y la paz se siguen escuchando.",
+     "qs": [
+      {
+       "q": "¿Qué estilo de música hizo famoso Bob Marley?",
+       "a": "El reggae",
+       "w": [
+        "El blues",
+        "El country",
+        "El flamenco"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué isla era Bob Marley?",
+       "a": "Jamaica",
+       "w": [
+        "Cuba",
+        "Haití",
+        "Barbados"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "¿Cómo se llamaba el grupo de Bob Marley?",
+      "a": "The Wailers",
+      "w": [
+       "The Rolling Stones",
+       "The Doors",
+       "The Who"
+      ],
+      "x": "Marley fundó los Wailers en 1963 en Kingston con Peter Tosh y Bunny Wailer. Más tarde el grupo actuó como Bob Marley & The Wailers.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "piaf",
+     "e": "🌹",
+     "name": "Édith Piaf",
+     "fact": "Édith Piaf fue una cantante francesa de voz dramática que creció en la pobreza. La apodaban «el gorrioncillo». Su canción «Non, je ne regrette rien» se convirtió en un símbolo de Francia.",
+     "qs": [
+      {
+       "q": "¿De qué país era la cantante Édith Piaf?",
+       "a": "Francia",
+       "w": [
+        "Italia",
+        "Bélgica",
+        "España"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué apodo tenía Édith Piaf por ser tan menuda?",
+       "a": "El gorrioncillo",
+       "w": [
+        "La golondrina",
+        "El pajarito",
+        "La ratita"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "¿Dónde empezó a cantar Édith Piaf antes de que la descubriera el dueño de un cabaré?",
+      "a": "En las calles de París",
+      "w": [
+       "En un coro de iglesia",
+       "En la Ópera de París",
+       "En la radio"
+      ],
+      "x": "La joven Édith cantaba en calles y plazas de París. En 1935 el dueño de un cabaré, Louis Leplée, la oyó y le dio el nombre artístico «La Môme Piaf», «el gorrioncillo» en el argot de París.",
+      "lv": 3
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -397,3 +397,4 @@ button.quest:active{transform:scale(.98)}
 .quest .qgo{font-style:normal;font-size:22px;font-weight:800;color:var(--ink2);margin-left:-4px}
 .hotspot.hint .label{animation:hintPulse .7s ease-in-out 4}
 @keyframes hintPulse{50%{transform:scale(1.15);box-shadow:0 0 0 6px rgba(255,200,60,.55)}}
+.lang-opt{display:flex;flex-direction:column;gap:2px;text-align:left}.lang-opt small{font-weight:500;font-size:13px;opacity:.75}

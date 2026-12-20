@@ -1,0 +1,2205 @@
+{
+ "lessons": [
+  {
+   "title": "Los Juegos Olímpicos",
+   "items": [
+    {
+     "id": "olympia",
+     "e": "🏛️",
+     "name": "Juegos Olímpicos antiguos",
+     "fact": "Los primeros Juegos Olímpicos se celebraron en Grecia en el año 776 a. C., en la ciudad de Olimpia.",
+     "qs": [
+      {
+       "q": "¿En qué país se inventaron los Juegos Olímpicos?",
+       "a": "Grecia",
+       "w": [
+        "Italia",
+        "Egipto",
+        "China"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué ciudad se celebraban los Juegos Olímpicos antiguos?",
+       "a": "Olimpia",
+       "w": [
+        "Roma",
+        "Esparta",
+        "Troya"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "¿Cuál fue la única prueba de los primeros Juegos conocidos, en el 776 a. C.?",
+      "a": "Una carrera de un estadio",
+      "w": [
+       "La lucha",
+       "La carrera de carros",
+       "El lanzamiento de disco"
+      ],
+      "x": "Un estadio, unos 192 m, equivalía según la leyenda a 600 pies de Hércules. El primer campeón conocido fue un cocinero llamado Corebo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rings",
+     "e": "🌍",
+     "name": "Ciudades olímpicas",
+     "fact": "Los Juegos de verano se celebran cada cuatro años en una ciudad distinta. Londres fue la primera en organizarlos tres veces: 1908, 1948 y 2012. París la igualó en 2024.",
+     "qs": [
+      {
+       "q": "¿Qué ciudad española organizó los Juegos Olímpicos de 1992?",
+       "a": "Barcelona",
+       "w": [
+        "Madrid",
+        "Sevilla",
+        "Valencia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué ciudad fue la primera en organizar tres veces los Juegos de verano?",
+       "a": "Londres",
+       "w": [
+        "Atenas",
+        "Los Ángeles",
+        "Estocolmo"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "¿En qué Juegos de verano compitieron mujeres por primera vez?",
+      "a": "París 1900",
+      "w": [
+       "Atenas 1896",
+       "Londres 1908",
+       "Estocolmo 1912"
+      ],
+      "x": "En los primeros Juegos, Atenas 1896, no hubo mujeres. En París 1900 compitieron 22 mujeres en tenis, golf, vela y otros deportes. La tenista Charlotte Cooper fue la primera campeona olímpica.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "flame",
+     "e": "🔥",
+     "name": "Llama olímpica",
+     "fact": "La llama olímpica se enciende en Olimpia con los rayos del sol y un espejo, y luego se lleva a los Juegos en un relevo.",
+     "qs": [
+      {
+       "q": "¿Cómo se enciende la llama olímpica?",
+       "a": "Con el sol y un espejo",
+       "w": [
+        "Con una cerilla",
+        "Con un mechero",
+        "Con un rayo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo llega la llama olímpica a los Juegos?",
+       "a": "En un relevo de antorchas",
+       "w": [
+        "Por correo",
+        "En un cohete",
+        "No se lleva"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "¿Cómo se enciende exactamente la llama olímpica en Olimpia?",
+      "a": "Con la luz del sol y un espejo cóncavo",
+      "w": [
+       "Con una cerilla del museo de Olimpia",
+       "De una lámpara que arde allí desde la Antigüedad",
+       "Del fuego de los Juegos anteriores"
+      ],
+      "x": "Un espejo cóncavo concentra los rayos del sol, y la antorcha prende en el foco. Si está nublado, se usa una llama encendida así de antemano.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "motto",
+     "e": "🏃",
+     "name": "Lema olímpico",
+     "fact": "El lema olímpico es «Más rápido, más alto, más fuerte». Más tarde se añadió la palabra «Juntos».",
+     "qs": [
+      {
+       "q": "¿Cuál es el lema olímpico?",
+       "a": "Más rápido, más alto, más fuerte",
+       "w": [
+        "Ganar lo es todo",
+        "Uno para todos",
+        "Despacio y con buena letra"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué palabra se añadió al lema olímpico?",
+       "a": "Juntos",
+       "w": [
+        "Más listo",
+        "Más bonito",
+        "Más fuerte todavía"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "¿En qué año se añadió la palabra «Juntos» al lema olímpico?",
+      "a": "2021",
+      "w": [
+       "1896",
+       "1980",
+       "2000"
+      ],
+      "x": "El lema «Más rápido, más alto, más fuerte» se amplió con «Juntos» para subrayar la solidaridad durante la pandemia.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "winter",
+     "e": "⛸️",
+     "name": "Juegos de invierno",
+     "fact": "Los Juegos Olímpicos de invierno se celebran desde 1924. Los primeros fueron en Chamonix, Francia.",
+     "qs": [
+      {
+       "q": "¿Desde qué año se celebran los Juegos de invierno?",
+       "a": "1924",
+       "w": [
+        "1896",
+        "1980",
+        "2000"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Dónde se celebraron los primeros Juegos de invierno?",
+       "a": "Chamonix",
+       "w": [
+        "Sochi",
+        "Oslo",
+        "Lake Placid"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "¿Dónde y cuándo se celebraron los primeros Juegos Olímpicos de invierno?",
+      "a": "Chamonix, 1924",
+      "w": [
+       "Sochi, 2014",
+       "Lake Placid, 1932",
+       "Oslo, 1952"
+      ],
+      "x": "En 1924 Chamonix, en Francia, acogió la «Semana Internacional de Deportes de Invierno». El COI la reconoció después como los primeros Juegos de invierno.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "medal",
+     "e": "🥇",
+     "name": "Medallas",
+     "fact": "El primer puesto gana el oro, el segundo la plata y el tercero el bronce. Una medalla «de oro» es en realidad de plata por dentro, bañada en oro.",
+     "qs": [
+      {
+       "q": "¿Qué medalla se da por el tercer puesto?",
+       "a": "Bronce",
+       "w": [
+        "Plata",
+        "Oro",
+        "Madera"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué está hecha sobre todo una medalla «de oro»?",
+       "a": "De plata",
+       "w": [
+        "De oro puro",
+        "De chocolate",
+        "De hierro"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "¿De qué está hecha sobre todo una medalla olímpica «de oro»?",
+      "a": "De plata bañada en oro",
+      "w": [
+       "De oro puro",
+       "De bronce",
+       "De platino"
+      ],
+      "x": "Las normas del COI dicen que una medalla de oro debe llevar al menos 6 gramos de oro. Las últimas medallas de oro macizo se dieron en 1912.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Deportes de equipo",
+   "items": [
+    {
+     "id": "football",
+     "e": "⚽",
+     "name": "Fútbol",
+     "fact": "Un equipo de fútbol tiene 11 jugadores en el campo. Solo el portero puede tocar el balón con las manos.",
+     "qs": [
+      {
+       "q": "¿Cuántos jugadores tiene un equipo de fútbol en el campo?",
+       "a": "11",
+       "w": [
+        "5",
+        "7",
+        "15"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Quién puede tocar el balón con las manos en el fútbol?",
+       "a": "El portero",
+       "w": [
+        "El capitán",
+        "El delantero",
+        "Nadie"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "¿Cuándo y dónde se celebró el primer Mundial de fútbol?",
+      "a": "En 1930, en Uruguay",
+      "w": [
+       "En 1904, en Francia",
+       "En 1950, en Brasil",
+       "En 1924, en Inglaterra"
+      ],
+      "x": "Uruguay era bicampeón olímpico y celebraba 100 años como país. Organizó el torneo y lo ganó.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "basketball",
+     "e": "🏀",
+     "name": "Baloncesto",
+     "fact": "El baloncesto lo inventó el profesor James Naismith en 1891 en Springfield, Estados Unidos. Al principio se usaban cestas de melocotones en lugar de aros.",
+     "qs": [
+      {
+       "q": "¿Qué se usaba en lugar de aros en los primeros partidos de baloncesto?",
+       "a": "Cestas de melocotones",
+       "w": [
+        "Cubos de carbón",
+        "Redes de pesca",
+        "Barriles sin fondo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Quién inventó el baloncesto?",
+       "a": "Un profesor de gimnasia",
+       "w": [
+        "Un entrenador de béisbol",
+        "Un capitán de fútbol",
+        "Un rector de universidad"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "¿En qué año se inventó el baloncesto?",
+      "a": "1891",
+      "w": [
+       "1801",
+       "1936",
+       "1921"
+      ],
+      "x": "James Naismith necesitaba un juego de interior para el invierno en una escuela de la YMCA. Escribió 13 reglas y clavó dos cestas de melocotones en la barandilla de una galería.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "hockey",
+     "e": "🏒",
+     "name": "Hockey sobre hielo",
+     "fact": "En el hockey sobre hielo cada equipo tiene 6 jugadores en la pista: 5 de campo y un portero. Se juega con sticks y un disco.",
+     "qs": [
+      {
+       "q": "¿Con qué se juega al hockey sobre hielo?",
+       "a": "Con un disco",
+       "w": [
+        "Con una pelota",
+        "Con un volante",
+        "Con una piedra"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuántos jugadores de cada equipo hay en la pista de hockey?",
+       "a": "6",
+       "w": [
+        "11",
+        "4",
+        "9"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "¿Qué ciudad se considera la cuna del hockey sobre hielo moderno?",
+      "a": "Montreal",
+      "w": [
+       "Moscú",
+       "Estocolmo",
+       "Chicago"
+      ],
+      "x": "El 3 de marzo de 1875 se jugó en Montreal el primer partido conocido bajo techo y con reglas. En vez de una pelota se usó un disco plano de madera.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "volleyball",
+     "e": "🏐",
+     "name": "Voleibol",
+     "fact": "En el voleibol cada equipo tiene 6 jugadores. No se puede agarrar el balón, solo golpearlo por encima de la red.",
+     "qs": [
+      {
+       "q": "¿Qué no se puede hacer con el balón en el voleibol?",
+       "a": "Agarrarlo",
+       "w": [
+        "Golpearlo",
+        "Sacarlo",
+        "Pasarlo por encima de la red"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuántos jugadores de un equipo de voleibol hay en la pista?",
+       "a": "6",
+       "w": [
+        "11",
+        "3",
+        "8"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "¿Cómo se llamaba al principio el voleibol?",
+      "a": "Mintonette",
+      "w": [
+       "Passball",
+       "Skyball",
+       "Netball"
+      ],
+      "x": "William Morgan, instructor de la YMCA en Massachusetts, inventó el juego en 1895 para quienes veían el baloncesto demasiado duro. El nombre «voleibol» llegó un año después.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "handball",
+     "e": "🤾",
+     "name": "Balonmano",
+     "fact": "El balonmano se juega con las manos: equipos de 7 lanzan el balón a la portería.",
+     "qs": [
+      {
+       "q": "¿Con qué se juega al balonmano?",
+       "a": "Con las manos",
+       "w": [
+        "Con los pies",
+        "Con un palo",
+        "Con una raqueta"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuántos jugadores tiene un equipo de balonmano en la pista?",
+       "a": "7",
+       "w": [
+        "5",
+        "11",
+        "3"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "¿Cuántos jugadores tiene en pista un equipo de balonmano?",
+      "a": "Siete",
+      "w": [
+       "Cinco",
+       "Seis",
+       "Once"
+      ],
+      "x": "Seis jugadores de campo y un portero. No se puede lanzar desde dentro del área de 6 metros, que es del portero.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "clasico",
+     "e": "⚽",
+     "name": "El Clásico",
+     "fact": "El Clásico es el partido entre el Real Madrid y el FC Barcelona, uno de los más vistos del mundo. Se juega desde 1902.",
+     "qs": [
+      {
+       "q": "¿Qué equipos juegan El Clásico?",
+       "a": "Real Madrid y FC Barcelona",
+       "w": [
+        "Sevilla y Betis",
+        "Boca Juniors y River Plate",
+        "Atlético y Valencia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Desde qué año se enfrentan el Real Madrid y el Barcelona?",
+       "a": "1902",
+       "w": [
+        "1950",
+        "1982",
+        "1929"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llama el estadio del Real Madrid?",
+      "a": "Santiago Bernabéu",
+      "w": [
+       "Camp Nou",
+       "Metropolitano",
+       "Mestalla"
+      ],
+      "lv": 2,
+      "x": "El estadio lleva el nombre de Santiago Bernabéu, presidente del club de 1943 a 1978. El del Barcelona es el Camp Nou. El partido entre Boca y River se llama el Superclásico."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Uno contra uno",
+   "items": [
+    {
+     "id": "tennis",
+     "e": "🎾",
+     "name": "Tenis",
+     "fact": "El torneo de tenis más antiguo es Wimbledon, en Inglaterra. Se juega sobre hierba y los jugadores visten de blanco.",
+     "qs": [
+      {
+       "q": "¿Sobre qué superficie se juega Wimbledon?",
+       "a": "Hierba",
+       "w": [
+        "Arena",
+        "Hielo",
+        "Asfalto"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué color deben vestir los jugadores en Wimbledon?",
+       "a": "Blanco",
+       "w": [
+        "Rojo",
+        "Negro",
+        "De cualquier color"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "¿Qué torneo de Grand Slam se juega sobre hierba?",
+      "a": "Wimbledon",
+      "w": [
+       "Roland Garros",
+       "El US Open",
+       "El Open de Australia"
+      ],
+      "x": "Wimbledon es el torneo de tenis más antiguo y se juega desde 1877. Sigue exigiendo vestir completamente de blanco.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "chess",
+     "e": "♟️",
+     "name": "Ajedrez",
+     "fact": "El ajedrez es un deporte de la mente. El tablero tiene 64 casillas, y la pieza más fuerte es la dama.",
+     "qs": [
+      {
+       "q": "¿Cuántas casillas tiene un tablero de ajedrez?",
+       "a": "64",
+       "w": [
+        "100",
+        "36",
+        "48"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué pieza de ajedrez es la más fuerte?",
+       "a": "La dama",
+       "w": [
+        "El rey",
+        "El peón",
+        "El caballo"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "¿Quién fue el primer campeón mundial oficial de ajedrez?",
+      "a": "Wilhelm Steinitz",
+      "w": [
+       "Bobby Fischer",
+       "Alexander Alekhine",
+       "Paul Morphy"
+      ],
+      "x": "Steinitz venció a Zukertort en un match en 1886, jugado en parte en Nueva York. Fue el primero en explicar el juego posicional.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "swim",
+     "e": "🏊",
+     "name": "Natación",
+     "fact": "El estilo de natación más rápido es el crol. También están la braza, la mariposa y la espalda.",
+     "qs": [
+      {
+       "q": "¿Qué estilo de natación es el más rápido?",
+       "a": "Crol",
+       "w": [
+        "Braza",
+        "Espalda",
+        "A lo perrito"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué estilo lleva el nombre de un insecto?",
+       "a": "Mariposa",
+       "w": [
+        "Crol",
+        "Braza",
+        "Patada de delfín"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "¿Qué estilo es el más rápido?",
+      "a": "El crol",
+      "w": [
+       "La braza",
+       "La espalda",
+       "La mariposa"
+      ],
+      "x": "En el estilo libre se puede nadar como se quiera, y casi todos eligen el crol. Los brazos trabajan por turnos, sin pausas.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "gymnastics",
+     "e": "🎀",
+     "name": "Gimnasia rítmica",
+     "fact": "En la gimnasia rítmica las deportistas actúan con cinta, aro, pelota, mazas y cuerda.",
+     "qs": [
+      {
+       "q": "¿Qué aparato se usa en la gimnasia rítmica?",
+       "a": "La cinta",
+       "w": [
+        "Un stick de hockey",
+        "Una raqueta",
+        "Un disco"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llaman los aparatos con forma de botella de la gimnasia rítmica?",
+       "a": "Mazas",
+       "w": [
+        "Bolos",
+        "Rodillos",
+        "Flautas"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "¿Cuál de estos NO se usa en la gimnasia rítmica?",
+      "a": "Las paralelas",
+      "w": [
+       "El aro",
+       "La cinta",
+       "Las mazas"
+      ],
+      "x": "La gimnasia rítmica usa pelota, aro, cinta, mazas y cuerda. Las paralelas son un aparato de la gimnasia artística.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "skating",
+     "e": "⛸️",
+     "name": "Patinaje artístico",
+     "fact": "Los patinadores saltan y giran sobre el hielo con música. Los saltos se llaman axel, lutz y salchow.",
+     "qs": [
+      {
+       "q": "¿Cuál de estos es un salto de patinaje artístico?",
+       "a": "Axel",
+       "w": [
+        "Gol",
+        "Ace",
+        "Nocaut"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Con qué acompañan los patinadores su actuación?",
+       "a": "Con música",
+       "w": [
+        "Con un silbato",
+        "En silencio",
+        "Con tambores"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "¿Quién fue la primera mujer en hacer un salto cuádruple en competición oficial?",
+      "a": "Miki Ando",
+      "w": [
+       "Irina Rodnina",
+       "Evgenia Medvedeva",
+       "Katarina Witt"
+      ],
+      "x": "La japonesa Miki Ando hizo un cuádruple salchow en 2002, en la final del Grand Prix júnior. Tenía 14 años.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "marathon",
+     "e": "🏃‍♂️",
+     "name": "Maratón",
+     "fact": "Un maratón es una carrera de 42,195 km. Según la leyenda, un mensajero corrió desde la ciudad de Maratón hasta Atenas con la noticia de una victoria.",
+     "qs": [
+      {
+       "q": "¿Cuánto mide un maratón?",
+       "a": "42,195 km",
+       "w": [
+        "10 km",
+        "100 m",
+        "21 km"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Según la leyenda, ¿por dónde corrió el primer corredor de maratón?",
+       "a": "De Maratón a Atenas",
+       "w": [
+        "De Roma a París",
+        "De Madrid a Toledo",
+        "De Olimpia a Esparta"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "¿Por qué el maratón mide exactamente 42,195 km?",
+      "a": "Fue el recorrido de los Juegos de Londres 1908",
+      "w": [
+       "Es exactamente el camino del mensajero",
+       "Se decidió en Atenas en 1896",
+       "Son 100 estadios"
+      ],
+      "x": "En los Juegos de 1908 la salida se puso en el castillo de Windsor y la meta, ante el palco real del estadio. Esta distancia se hizo oficial en 1921.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Récords y leyendas",
+   "items": [
+    {
+     "id": "bolt",
+     "e": "⚡",
+     "name": "El corredor más rápido",
+     "fact": "El jamaicano Usain Bolt corrió los 100 metros en 9,58 segundos. Es el récord mundial desde 2009.",
+     "qs": [
+      {
+       "q": "¿En cuántos segundos corrió Usain Bolt los 100 metros?",
+       "a": "9,58",
+       "w": [
+        "15,2",
+        "5,01",
+        "12,7"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué país es Usain Bolt?",
+       "a": "Jamaica",
+       "w": [
+        "Estados Unidos",
+        "Kenia",
+        "Brasil"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "¿Cuál es el récord mundial de Usain Bolt en 100 metros?",
+      "a": "9,58 segundos",
+      "w": [
+       "9,85 segundos",
+       "9,69 segundos",
+       "10,02 segundos"
+      ],
+      "x": "El récord se logró en el Mundial de Berlín de 2009. La velocidad media de Bolt fue de unos 37,6 km/h.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "phelps",
+     "e": "🏊‍♂️",
+     "name": "Michael Phelps",
+     "fact": "El nadador estadounidense Michael Phelps ganó 23 medallas de oro olímpicas, más que nadie en la historia.",
+     "qs": [
+      {
+       "q": "¿En qué deporte competía Michael Phelps?",
+       "a": "Natación",
+       "w": [
+        "Atletismo",
+        "Tenis",
+        "Boxeo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuántas medallas de oro olímpicas tiene Michael Phelps?",
+       "a": "23",
+       "w": [
+        "3",
+        "10",
+        "50"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "¿Cuántas medallas olímpicas tiene Michael Phelps en total?",
+      "a": "28",
+      "w": [
+       "18",
+       "23",
+       "35"
+      ],
+      "x": "De las 28 medallas de Phelps, 23 son de oro. En Pekín 2008 ganó 8 oros en unos mismos Juegos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pele",
+     "e": "👑",
+     "name": "Pelé",
+     "fact": "El brasileño Pelé es el único futbolista que ha ganado tres Mundiales.",
+     "qs": [
+      {
+       "q": "¿Cuántos años tenía Pelé cuando ganó su primer Mundial en 1958?",
+       "a": "17",
+       "w": [
+        "21",
+        "19",
+        "23"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿De qué país era Pelé?",
+       "a": "Brasil",
+       "w": [
+        "Argentina",
+        "España",
+        "Italia"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "¿Cuántos Mundiales ganó Pelé?",
+      "a": "Tres",
+      "w": [
+       "Uno",
+       "Dos",
+       "Cuatro"
+      ],
+      "x": "Pelé ganó en 1958, 1962 y 1970. Es el único jugador con tres títulos mundiales. En 1975 fichó por el Cosmos de Nueva York y popularizó el fútbol en Estados Unidos.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "nadal",
+     "e": "🎾",
+     "name": "Rafael Nadal",
+     "fact": "El español Rafael Nadal ganó Roland Garros 14 veces, un récord que nadie tiene en un solo torneo de Grand Slam. Sobre tierra batida fue casi imbatible.",
+     "qs": [
+      {
+       "q": "¿Qué torneo ganó Rafael Nadal 14 veces?",
+       "a": "Roland Garros",
+       "w": [
+        "Wimbledon",
+        "El US Open",
+        "El Open de Australia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Sobre qué superficie fue Nadal casi imbatible?",
+       "a": "Tierra batida",
+       "w": [
+        "Hierba",
+        "Moqueta",
+        "Hielo"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿En qué isla nació Rafael Nadal?",
+      "a": "Mallorca",
+      "w": [
+       "Tenerife",
+       "Ibiza",
+       "Gran Canaria"
+      ],
+      "lv": 3,
+      "x": "Nadal nació en Manacor en 1986 y lo entrenó desde niño su tío Toni. Ganó 22 torneos de Grand Slam y se retiró en 2024, en la Copa Davis de Málaga."
+     }
+    },
+    {
+     "id": "isinbaeva",
+     "e": "🏅",
+     "name": "Yelena Isinbáyeva",
+     "fact": "La rusa Yelena Isinbáyeva fue la primera mujer en saltar más de 5 metros con pértiga. La llaman «la reina de la pértiga».",
+     "qs": [
+      {
+       "q": "¿En qué deporte competía Yelena Isinbáyeva?",
+       "a": "Salto con pértiga",
+       "w": [
+        "Salto de longitud",
+        "Saltos de esquí",
+        "Saltos de trampolín"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué altura fue la primera mujer en superar Yelena Isinbáyeva?",
+       "a": "Más de 5 metros",
+       "w": [
+        "Más de 2 metros",
+        "Más de 10 metros",
+        "Más de 1 metro"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "¿Cuántos récords mundiales batió Yelena Isinbáyeva?",
+      "a": "28",
+      "w": [
+       "5",
+       "12",
+       "50"
+      ],
+      "x": "Isinbáyeva batió el récord mundial de salto con pértiga 28 veces, al aire libre y en pista cubierta. Fue la primera mujer en pasar de 5 metros.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "everest",
+     "e": "🏔️",
+     "name": "Altura y fuerza",
+     "fact": "El montañismo consiste en escalar montañas. El pico más alto del mundo, el Everest, mide 8849 m.",
+     "qs": [
+      {
+       "q": "¿Cómo se llama escalar montañas?",
+       "a": "Montañismo",
+       "w": [
+        "Buceo",
+        "Surf",
+        "Espeleología"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué montaña es la más alta del mundo?",
+       "a": "El Everest",
+       "w": [
+        "El Aconcagua",
+        "El Kilimanjaro",
+        "El Mont Blanc"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "¿Por qué son tan peligrosas para los alpinistas las alturas de más de 8000 m?",
+      "a": "Es la «zona de la muerte», con un tercio del oxígeno",
+      "w": [
+       "Casi no hay gravedad",
+       "Siempre hace −100 °C",
+       "No se puede encender fuego por el viento"
+      ],
+      "x": "Allí la presión del aire es unas tres veces menor, y cada respiración lleva un tercio del oxígeno. El cuerpo no puede adaptarse y se va debilitando.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Deportes de invierno",
+   "items": [
+    {
+     "id": "ski",
+     "e": "⛷️",
+     "name": "Esquí de fondo",
+     "fact": "El esquí de fondo tiene un estilo clásico y otro de patinador, en el que el esquiador se impulsa como un patinador de velocidad.",
+     "qs": [
+      {
+       "q": "¿Cuál de estos es un estilo de esquí de fondo?",
+       "a": "Patinador",
+       "w": [
+        "Caminante",
+        "Reptante",
+        "Nadador"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué necesita un esquiador de fondo además de los esquís?",
+       "a": "Bastones",
+       "w": [
+        "Un stick de hockey",
+        "Una raqueta",
+        "Un disco"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "¿Qué estilo de esquí se inventó observando a los patinadores de velocidad?",
+      "a": "El estilo patinador",
+      "w": [
+       "El clásico",
+       "La tijera",
+       "El paso alternativo"
+      ],
+      "x": "En los años ochenta los esquiadores vieron que impulsarse de lado, como un patinador, era más rápido. Desde 1988 los estilos clásico y libre tienen carreras olímpicas separadas.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "biathlon",
+     "e": "🎯",
+     "name": "Biatlón",
+     "fact": "El biatlón combina el esquí de fondo con el tiro al blanco. Por cada fallo se recorre un circuito de castigo.",
+     "qs": [
+      {
+       "q": "¿Qué combina el biatlón?",
+       "a": "Esquí y tiro",
+       "w": [
+        "Natación y carrera",
+        "Patinaje y baile",
+        "Carrera y salto"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué pasa cuando un biatleta falla un blanco?",
+       "a": "Recorre un circuito de castigo",
+       "w": [
+        "Nada",
+        "Lo expulsan",
+        "Le sacan tarjeta amarilla"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "¿Desde qué distancia disparan los biatletas?",
+      "a": "50 metros",
+      "w": [
+       "10 metros",
+       "100 metros",
+       "25 metros"
+      ],
+      "x": "Los blancos miden 45 mm para el tiro tumbado y 115 mm para el tiro de pie. Cada fallo supone un circuito de castigo de 150 metros o un minuto más.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "curling",
+     "e": "🥌",
+     "name": "Curling",
+     "fact": "En el curling una pesada piedra de granito se desliza por el hielo, y los jugadores barren el hielo con escobas. Lo llaman «ajedrez sobre hielo».",
+     "qs": [
+      {
+       "q": "¿Cómo llaman al curling?",
+       "a": "Ajedrez sobre hielo",
+       "w": [
+        "Fútbol sobre hielo",
+        "Boxeo sobre hielo",
+        "Tenis de invierno"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Con qué barren el hielo los jugadores de curling?",
+       "a": "Con escobas",
+       "w": [
+        "Con sticks de hockey",
+        "Con esquís",
+        "Con las manos"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "¿De qué están hechas las piedras de curling?",
+      "a": "De granito escocés",
+      "w": [
+       "De mármol",
+       "De basalto islandés",
+       "De caliza canadiense"
+      ],
+      "x": "El granito de la isla escocesa de Ailsa Craig apenas absorbe agua y no se agrieta con los golpes. Una piedra pesa unos 20 kg.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "bobsled",
+     "e": "🛷",
+     "name": "Bobsleigh",
+     "fact": "En el bobsleigh los deportistas bajan por un canal de hielo en un trineo a más de 130 km/h.",
+     "qs": [
+      {
+       "q": "¿En qué bajan los deportistas en el bobsleigh?",
+       "a": "En un trineo",
+       "w": [
+        "En esquís",
+        "En patines",
+        "En bicicleta"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde se corren las carreras de bobsleigh?",
+       "a": "En un canal de hielo",
+       "w": [
+        "En un estadio",
+        "En una piscina",
+        "En una carretera"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "¿Qué país sin nieve se hizo famoso en el bobsleigh en 1988?",
+      "a": "Jamaica",
+      "w": [
+       "Egipto",
+       "Brasil",
+       "Kenia"
+      ],
+      "x": "Los jamaicanos entrenaron con un carrito y compitieron en Calgary. Su trineo volcó, pero el equipo lo llevó hasta la meta entre aplausos. La película «Elegidos para la gloria» cuenta su historia.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "snowboard",
+     "e": "🏂",
+     "name": "Snowboard",
+     "fact": "El snowboard consiste en bajar una montaña sobre una tabla ancha, con los pies sujetos de lado.",
+     "qs": [
+      {
+       "q": "¿Sobre cuántas tablas baja un snowboarder?",
+       "a": "Una",
+       "w": [
+        "Dos",
+        "Tres",
+        "Ninguna"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde se practica el snowboard?",
+       "a": "En una pista nevada",
+       "w": [
+        "En el agua",
+        "En el asfalto",
+        "En una pista de patinaje"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "¿Desde qué año es olímpico el snowboard?",
+      "a": "1998",
+      "w": [
+       "1924",
+       "1980",
+       "2014"
+      ],
+      "x": "El snowboard llegó a los Juegos de invierno en Nagano 1998, con halfpipe y eslalon gigante. El estadounidense Shaun White ganó después tres oros olímpicos en halfpipe.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "skijump",
+     "e": "🎿",
+     "name": "Saltos de esquí",
+     "fact": "Los saltadores de esquí vuelan más de 100 metros, y en los trampolines más grandes, más de 250 metros.",
+     "qs": [
+      {
+       "q": "¿Desde dónde saltan los saltadores de esquí?",
+       "a": "Desde un trampolín de esquí",
+       "w": [
+        "Desde una torre de saltos de piscina",
+        "Desde un avión",
+        "Desde un tejado"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuánto vuelan los saltadores en los trampolines más grandes?",
+       "a": "Más de 250 metros",
+       "w": [
+        "10 metros",
+        "2 kilómetros",
+        "Medio metro"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "¿Cómo se llama el estilo con los esquís abiertos en forma de V?",
+      "a": "Estilo en V",
+      "w": [
+       "Estilo Daniels",
+       "Paralelo",
+       "Telemark"
+      ],
+      "x": "El sueco Jan Boklöv empezó a saltar así en 1985. Al principio le quitaban puntos de estilo, pero los saltos eran un 10 % más largos, y hoy todos lo usan.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Forma física y lucha",
+   "items": [
+    {
+     "id": "warmup",
+     "e": "🤸",
+     "name": "Calentamiento",
+     "fact": "Antes de entrenar siempre hay que calentar: calienta los músculos y ayuda a evitar lesiones.",
+     "qs": [
+      {
+       "q": "¿Para qué hay que calentar antes de entrenar?",
+       "a": "Para evitar lesiones",
+       "w": [
+        "Para cansarse",
+        "Para tener hambre",
+        "No hace falta"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuándo se calienta?",
+       "a": "Antes de entrenar",
+       "w": [
+        "Después de dormir",
+        "Por la noche",
+        "Solo después de un partido"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "¿Para qué sirve la vuelta a la calma después de entrenar?",
+      "a": "Para bajar el pulso poco a poco y ayudar a recuperarse a los músculos",
+      "w": [
+       "Para quemar más grasa",
+       "Lo exigen los árbitros",
+       "Para calentar los músculos para mañana"
+      ],
+      "x": "Pararse de golpe tras un ejercicio intenso puede marear. Trotar suave o caminar ayuda al corazón y a los vasos sanguíneos a pasar al reposo.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "water",
+     "e": "🚰",
+     "name": "Agua para deportistas",
+     "fact": "Al entrenar el cuerpo pierde agua con el sudor. Por eso los deportistas necesitan beber agua.",
+     "qs": [
+      {
+       "q": "¿Por qué los deportistas necesitan beber agua?",
+       "a": "El cuerpo pierde agua con el sudor",
+       "w": [
+        "Para pesar más",
+        "Lo dice el árbitro",
+        "Para no dormirse"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué es mejor beber durante el entrenamiento?",
+       "a": "Agua",
+       "w": [
+        "Refresco",
+        "Café",
+        "Nada"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "¿Cuánta agua puede perder un deportista en una hora de entrenamiento duro con calor?",
+      "a": "Hasta 1–2 litros",
+      "w": [
+       "Unos 50 ml",
+       "Unos 10 litros",
+       "Unos 5 litros"
+      ],
+      "x": "El cuerpo se enfría sudando. Perder en agua un 2 % del peso ya reduce la resistencia, así que hay que beber durante el entrenamiento.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "pelota",
+     "e": "🤾",
+     "name": "Pelota vasca",
+     "fact": "En la pelota vasca se lanza la pelota contra una pared, en una cancha llamada frontón. Se juega con la mano, con pala o con una cesta de mimbre.",
+     "qs": [
+      {
+       "q": "¿Contra qué se lanza la pelota en la pelota vasca?",
+       "a": "Contra una pared",
+       "w": [
+        "A una canasta",
+        "Por encima de una red",
+        "A una portería"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama la cancha con pared de la pelota vasca?",
+       "a": "Frontón",
+       "w": [
+        "Ring",
+        "Tatami",
+        "Velódromo"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llama la modalidad de pelota con una cesta de mimbre, una de las más rápidas del mundo?",
+      "a": "Cesta punta",
+      "w": [
+       "Pala corta",
+       "Frontenis",
+       "Mano parejas"
+      ],
+      "lv": 3,
+      "x": "En la cesta punta, también llamada jai alai, la pelota puede superar los 250 km/h. Se hizo popular en el País Vasco, en Cuba, en México y en Florida."
+     }
+    },
+    {
+     "id": "judo",
+     "e": "🥋",
+     "name": "Judo",
+     "fact": "El judo viene de Japón. Su nombre significa «el camino suave»: se gana con técnica, no con fuerza bruta.",
+     "qs": [
+      {
+       "q": "¿Dónde se inventó el judo?",
+       "a": "En Japón",
+       "w": [
+        "En Alemania",
+        "En la India",
+        "En México"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué significa «judo»?",
+       "a": "El camino suave",
+       "w": [
+        "Golpe rápido",
+        "Puño de hierro",
+        "Salto alto"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "¿Cómo se traduce «judo»?",
+      "a": "«El camino suave»",
+      "w": [
+       "«El camino de la espada»",
+       "«Mano vacía»",
+       "«La fuerza del tigre»"
+      ],
+      "x": "En el judo la fuerza del rival se vuelve contra él. Lo creó Jigoro Kano en 1882.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "karate",
+     "e": "🥋",
+     "name": "Kárate",
+     "fact": "Kárate significa «mano vacía». El color del cinturón muestra el nivel del luchador, y el más alto es el negro.",
+     "qs": [
+      {
+       "q": "¿Qué muestra el color del cinturón en el kárate?",
+       "a": "El nivel",
+       "w": [
+        "La edad",
+        "El color favorito",
+        "El peso"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué cinturón de kárate es el más alto?",
+       "a": "El negro",
+       "w": [
+        "El blanco",
+        "El amarillo",
+        "El verde"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "¿Cómo se traduce «kárate»?",
+      "a": "«Mano vacía»",
+      "w": [
+       "«El camino suave»",
+       "«Golpe de rayo»",
+       "«El camino del guerrero»"
+      ],
+      "x": "Kárate significa «mano vacía», luchar sin armas. Al principio los caracteres significaban «mano china»; se cambiaron en los años treinta.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "fairplay",
+     "e": "🤝",
+     "name": "Juego limpio",
+     "fact": "Juego limpio es jugar con honradez: respetar al rival, al árbitro y las reglas, incluso cuando pierdes.",
+     "qs": [
+      {
+       "q": "¿Qué es el juego limpio?",
+       "a": "Jugar con honradez",
+       "w": [
+        "Jugar rápido",
+        "Jugar sin árbitro",
+        "Jugar por dinero"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué hay que hacer tras un partido, con espíritu de juego limpio?",
+       "a": "Dar la mano al rival",
+       "w": [
+        "Irse sin decir nada",
+        "Discutir con el árbitro",
+        "Llevarse el balón a casa"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "¿Cómo se llama el premio internacional a la deportividad?",
+      "a": "Premio al Juego Limpio",
+      "w": [
+       "Balón de Oro",
+       "Óscar del deporte",
+       "Copa Davis"
+      ],
+      "x": "Los premios al juego limpio se dan a quien renuncia a ganar por honradez, por ejemplo devolviendo el balón al rival o ayudando a alguien que se ha caído.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Estrellas del fútbol",
+   "items": [
+    {
+     "id": "worldcup",
+     "e": "🏆",
+     "name": "El Mundial",
+     "fact": "El Mundial de la FIFA se celebra cada cuatro años desde 1930. Brasil lo ha ganado más veces, cinco. En 2026 lo organizaron juntos Estados Unidos, Canadá y México.",
+     "qs": [
+      {
+       "q": "¿Qué selección ha ganado más Mundiales?",
+       "a": "Brasil",
+       "w": [
+        "Alemania",
+        "Italia",
+        "Argentina"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cada cuánto se celebra el Mundial?",
+       "a": "Cada cuatro años",
+       "w": [
+        "Cada año",
+        "Cada dos años",
+        "Cada cinco años"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "¿Qué país organizó y ganó el primer Mundial, en 1930?",
+      "a": "Uruguay",
+      "w": [
+       "Italia",
+       "Brasil",
+       "Inglaterra"
+      ],
+      "x": "El primer Mundial se jugó en Uruguay, el campeón olímpico. Los anfitriones ganaron la final a Argentina por 4–2. Solo fueron cuatro equipos de Europa: el viaje en barco era demasiado largo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "messi",
+     "e": "🐐",
+     "name": "Lionel Messi",
+     "fact": "El argentino Lionel Messi ganó el Mundial de 2022 con su selección y tiene 8 Balones de Oro, un récord. Creció como futbolista en el FC Barcelona.",
+     "qs": [
+      {
+       "q": "¿De qué país es Lionel Messi?",
+       "a": "Argentina",
+       "w": [
+        "España",
+        "Brasil",
+        "Uruguay"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué ganó Messi con Argentina en Catar en 2022?",
+       "a": "El Mundial",
+       "w": [
+        "La Eurocopa",
+        "Los Juegos Olímpicos",
+        "La Champions"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Cuántos Balones de Oro ha ganado Messi?",
+      "a": "8",
+      "w": [
+       "5",
+       "6",
+       "10"
+      ],
+      "lv": 3,
+      "x": "Messi llegó a Barcelona con 13 años, y el club pagó su tratamiento para crecer. Ganó su octavo Balón de Oro en 2023."
+     }
+    },
+    {
+     "id": "pele_maradona",
+     "e": "⚽",
+     "name": "Diego Maradona",
+     "fact": "El argentino Diego Maradona llevó a su selección a ganar el Mundial de 1986. Contra Inglaterra marcó un gol con la mano y el «Gol del Siglo».",
+     "qs": [
+      {
+       "q": "¿A qué selección llevó Maradona a ganar el Mundial de 1986?",
+       "a": "Argentina",
+       "w": [
+        "Brasil",
+        "Italia",
+        "España"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo llamó Maradona a su gol con la mano contra Inglaterra en 1986?",
+       "a": "«La mano de Dios»",
+       "w": [
+        "«La mano de oro»",
+        "«El error del árbitro»",
+        "«El milagro de México»"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "¿Qué número llevaba Diego Maradona?",
+      "a": "10",
+      "w": [
+       "7",
+       "9",
+       "11"
+      ],
+      "x": "En el fútbol el número 10 es para el gran organizador del equipo. Lo llevaron Pelé, Maradona, Messi y Zidane.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "offside",
+     "e": "🚩",
+     "name": "Fuera de juego",
+     "fact": "El fuera de juego es la regla más complicada del fútbol. No puedes recibir un pase si estás más cerca de la portería rival que el balón y que el penúltimo defensor.",
+     "qs": [
+      {
+       "q": "¿Qué levanta el árbitro asistente para señalar fuera de juego?",
+       "a": "Un banderín",
+       "w": [
+        "Una tarjeta amarilla",
+        "Un silbato",
+        "Una mano con el balón"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuántos jugadores tiene un equipo de fútbol en el campo?",
+       "a": "11",
+       "w": [
+        "9",
+        "10",
+        "12"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "¿Puede haber fuera de juego al recibir el balón directamente de un saque de banda?",
+      "a": "No, en el saque de banda no hay fuera de juego",
+      "w": [
+       "Sí, como en cualquier pase",
+       "Solo dentro del área",
+       "Solo en la segunda parte"
+      ],
+      "x": "El fuera de juego no cuenta si el balón llega directamente de un saque de banda, de puerta o de esquina. Los equipos lo aprovechan con saques de banda largos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "var",
+     "e": "📺",
+     "name": "VAR",
+     "fact": "Desde 2018 el videoarbitraje, el VAR, ayuda a los árbitros en el Mundial. Antes ya existía la tecnología de línea de gol, que avisa al árbitro si el balón ha entrado.",
+     "qs": [
+      {
+       "q": "¿Para qué sirve el VAR en el fútbol?",
+       "a": "Para que el árbitro revise en vídeo las jugadas dudosas",
+       "w": [
+        "Para contar los kilómetros que corren los jugadores",
+        "Para mostrar repeticiones al público",
+        "Para vigilar el tiempo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Desde qué Mundial se usa el VAR?",
+       "a": "Rusia 2018",
+       "w": [
+        "Alemania 2006",
+        "Sudáfrica 2010",
+        "Catar 2022"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "¿Qué gol polémico de la final del Mundial de 1966 todavía se discute?",
+      "a": "El disparo de Geoff Hurst al larguero contra Alemania Occidental",
+      "w": [
+       "El gol de Pelé a Suecia",
+       "El cabezazo de Zidane",
+       "Un gol en propia de Lev Yashin"
+      ],
+      "x": "En la final Inglaterra–Alemania Occidental de 1966, el disparo de Hurst dio en el larguero y botó hacia abajo. El juez de línea soviético Tofiq Bahramov dio el gol. Inglaterra ganó 4–2.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "penalty",
+     "e": "🥅",
+     "name": "Penalti",
+     "fact": "El penalti se tira desde 11 metros por una falta dentro del área. Las tandas de penaltis deciden los partidos de copa empatados.",
+     "qs": [
+      {
+       "q": "¿Desde qué distancia se tira un penalti?",
+       "a": "11 metros",
+       "w": [
+        "9 metros",
+        "16 metros",
+        "20 metros"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se decide una final de copa empatada si la prórroga no basta?",
+       "a": "Con una tanda de penaltis",
+       "w": [
+        "Lanzando una moneda",
+        "Repitiendo el partido la semana siguiente",
+        "Gana el equipo local"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "¿Cómo se llama el penalti suave y picado al centro que inventó el checo Antonín Panenka?",
+      "a": "Panenka",
+      "w": [
+       "Chilena",
+       "Folha seca",
+       "Rabona"
+      ],
+      "x": "En la final de la Eurocopa de 1976, Panenka picó el balón suavemente al centro mientras el portero se tiraba a un lado. Checoslovaquia fue campeona. La «folha seca» era un tiro libre con efecto del brasileño Didí.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Deportes de verano",
+   "items": [
+    {
+     "id": "boxing",
+     "e": "🥊",
+     "name": "Boxeo",
+     "fact": "Los boxeadores pelean en un ring con guantes, en asaltos de tres minutos. Muhammad Ali se describía así: «Flota como una mariposa, pica como una abeja».",
+     "qs": [
+      {
+       "q": "¿Cómo se llama el lugar donde pelean los boxeadores?",
+       "a": "Ring",
+       "w": [
+        "Tatami",
+        "Colchoneta",
+        "Pista"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué boxeador dijo «Flota como una mariposa, pica como una abeja»?",
+       "a": "Muhammad Ali",
+       "w": [
+        "Mike Tyson",
+        "Joe Frazier",
+        "Floyd Mayweather"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "¿Qué es un nocaut en el boxeo?",
+      "a": "El boxeador no puede seguir tras una cuenta de diez",
+      "w": [
+       "Un golpe bajo y la descalificación",
+       "Un empate a los puntos",
+       "Parar el combate por un corte"
+      ],
+      "x": "Si un boxeador cae y no se levanta mientras el árbitro cuenta hasta diez, es nocaut. El nocaut técnico es cuando se para el combate porque un boxeador está claramente vencido o herido.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "fencing",
+     "e": "🤺",
+     "name": "Esgrima",
+     "fact": "La esgrima usa tres armas: la espada, el florete y el sable. Los tocados se registran con electrónica. Está en todos los Juegos desde 1896.",
+     "qs": [
+      {
+       "q": "¿Cuál de estas no es un arma de esgrima?",
+       "a": "La daga",
+       "w": [
+        "La espada",
+        "El florete",
+        "El sable"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se detectan los tocados en la esgrima moderna?",
+       "a": "Con electrónica, cables y sensores",
+       "w": [
+        "A ojo del árbitro",
+        "Con marcas de tiza",
+        "Por el grito del tirador"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "¿Con qué arma cuenta un tocado en cualquier parte del cuerpo, incluso el pie?",
+      "a": "La espada",
+      "w": [
+       "El florete",
+       "El sable",
+       "Las tres"
+      ],
+      "x": "En espada todo el cuerpo es blanco. En florete solo cuentan los tocados en el tronco, y en sable solo por encima de la cintura, y además se puede cortar.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "cycling",
+     "e": "🚴",
+     "name": "Tour de Francia",
+     "fact": "El Tour de Francia es la carrera ciclista más famosa: unos 3500 km por las carreteras de Francia en tres semanas. El líder lleva el maillot amarillo.",
+     "qs": [
+      {
+       "q": "¿De qué color es el maillot del líder del Tour de Francia?",
+       "a": "Amarillo",
+       "w": [
+        "Rojo",
+        "Verde",
+        "Rosa"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuánto dura el Tour de Francia?",
+       "a": "Unas tres semanas",
+       "w": [
+        "Un día",
+        "Una semana",
+        "Dos meses"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "¿Qué significa el maillot de lunares en el Tour de Francia?",
+      "a": "Mejor escalador",
+      "w": [
+       "Mejor joven",
+       "Mejor esprínter",
+       "Corredor más desafortunado"
+      ],
+      "x": "El maillot blanco de lunares rojos es para el «rey de la montaña», el que suma más puntos en las subidas. El verde es para el mejor esprínter y el blanco, para el mejor joven. El navarro Miguel Induráin ganó cinco Tours seguidos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "weightlifting",
+     "e": "🏋️",
+     "name": "Halterofilia",
+     "fact": "Los halterófilos compiten en dos movimientos: arrancada y dos tiempos. Gana quien suma más con sus dos mejores levantamientos.",
+     "qs": [
+      {
+       "q": "¿Qué dos movimientos forman la halterofilia?",
+       "a": "Arrancada y dos tiempos",
+       "w": [
+        "Press de banca y sentadilla",
+        "Lanzar y sostener",
+        "Arriba y abajo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama el aparato del halterófilo?",
+       "a": "Barra",
+       "w": [
+        "Pesa rusa",
+        "Maza",
+        "Bala"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "¿Qué halterófilo soviético fue llamado «el hombre más fuerte del planeta» tras los Juegos de 1960?",
+      "a": "Yuri Vlásov",
+      "w": [
+       "Vasili Alexéyev",
+       "Leonid Zhabotinski",
+       "David Rigert"
+      ],
+      "x": "Yuri Vlásov ganó en los Juegos de Roma 1960 y lo llamaron el hombre más fuerte del planeta. En 1964 lo venció Leonid Zhabotinski, y Vasili Alexéyev fue campeón en 1972 y 1976.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rowing",
+     "e": "🚣",
+     "name": "Remo",
+     "fact": "En el remo los deportistas van sentados de espaldas y tiran de los remos en barcos largos y estrechos. La distancia olímpica es de 2000 metros.",
+     "qs": [
+      {
+       "q": "¿Hacia dónde miran los remeros?",
+       "a": "Hacia atrás, de espaldas a la meta",
+       "w": [
+        "Hacia la meta",
+        "Van de pie",
+        "Van tumbados en una tabla"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuál es la distancia olímpica del remo?",
+       "a": "2000 metros",
+       "w": [
+        "500 metros",
+        "1000 metros",
+        "10 kilómetros"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "¿Qué dos universidades compiten en ocho cada primavera en el Támesis?",
+      "a": "Oxford y Cambridge",
+      "w": [
+       "Harvard y Yale",
+       "la Sorbona y Bolonia",
+       "Salamanca y Alcalá"
+      ],
+      "x": "La regata Oxford–Cambridge se celebra casi todos los años desde 1829, en unos 6,8 km entre Putney y Mortlake. En España, la regata Sevilla–Betis se disputa en el Guadalquivir.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "pentathlon",
+     "e": "🎯",
+     "name": "Pentatlón moderno",
+     "fact": "El pentatlón moderno lo inventó Pierre de Coubertin, fundador de los Juegos modernos. Combina esgrima, natación, salto ecuestre, carrera y tiro: las habilidades de un soldado mensajero.",
+     "qs": [
+      {
+       "q": "¿Quién inventó el pentatlón moderno?",
+       "a": "Pierre de Coubertin",
+       "w": [
+        "Juan Antonio Samaranch",
+        "Jacques Rogge",
+        "Avery Brundage"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué prueba del pentatlón moderno se sustituye por una carrera de obstáculos?",
+       "a": "La hípica",
+       "w": [
+        "La natación",
+        "El tiro",
+        "La esgrima"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "¿En qué idea se basa el pentatlón moderno?",
+      "a": "Un oficial mensajero que cruza tierras enemigas",
+      "w": [
+       "Un cazador que persigue un ciervo",
+       "Un atleta griego antiguo",
+       "Un caballero medieval en un torneo"
+      ],
+      "x": "Según la idea de Coubertin, un oficial debía montar un caballo desconocido, luchar con espada, disparar, cruzar un río a nado y correr. Desde 2028 la hípica se cambia por una carrera de obstáculos.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Deportes curiosos",
+   "items": [
+    {
+     "id": "f1",
+     "e": "🏎️",
+     "name": "Fórmula 1",
+     "fact": "La Fórmula 1 es la categoría de carreras en circuito más rápida. Sus coches superan los 350 km/h. El récord de títulos es de 7, de Michael Schumacher y Lewis Hamilton.",
+     "qs": [
+      {
+       "q": "¿Cuántos títulos de Fórmula 1 tienen cada uno los plusmarquistas Schumacher y Hamilton?",
+       "a": "7",
+       "w": [
+        "3",
+        "5",
+        "10"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se suele llamar a un coche de Fórmula 1?",
+       "a": "Monoplaza",
+       "w": [
+        "Kart",
+        "Buggy",
+        "Descapotable"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "¿Qué bandera se muestra a los pilotos en la meta?",
+      "a": "La bandera a cuadros",
+      "w": [
+       "Roja",
+       "Amarilla",
+       "Azul"
+      ],
+      "x": "La bandera a cuadros marca el final. La roja detiene la carrera, la amarilla avisa de peligro y prohíbe adelantar, y la azul pide dejar pasar a un coche más rápido. Fernando Alonso fue campeón en 2005 y 2006.",
+      "lv": 1
+     }
+    },
+    {
+     "id": "sumo",
+     "e": "🍙",
+     "name": "Sumo",
+     "fact": "El sumo es la lucha japonesa en un círculo. Pierdes si tocas el suelo con algo que no sean las plantas de los pies o sales del círculo. El rango más alto es yokozuna.",
+     "qs": [
+      {
+       "q": "¿En qué país nació el sumo?",
+       "a": "Japón",
+       "w": [
+        "China",
+        "Corea",
+        "Mongolia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se pierde en el sumo?",
+       "a": "Tocando el suelo con algo que no sean los pies, o saliendo del círculo",
+       "w": [
+        "Recibiendo tres bofetadas",
+        "Cayendo dos veces",
+        "Sin atacar durante un minuto"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "¿Cómo se llama el rango más alto del sumo?",
+      "a": "Yokozuna",
+      "w": [
+       "Shogun",
+       "Samurái",
+       "Sensei"
+      ],
+      "x": "Yokozuna significa «gran campeón», que lleva una gruesa cuerda a la cintura. El rango es vitalicio, pero el yokozuna debe retirarse cuando deja de ganar. Muchos yokozunas recientes son de Mongolia.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "golf",
+     "e": "⛳",
+     "name": "Golf",
+     "fact": "En el golf hay que meter la bola en el hoyo con el menor número de golpes. El golf viene de Escocia. En 1971 el astronauta Alan Shepard golpeó una bola de golf en la Luna.",
+     "qs": [
+      {
+       "q": "¿Qué país se considera la cuna del golf?",
+       "a": "Escocia",
+       "w": [
+        "Irlanda",
+        "Estados Unidos",
+        "Países Bajos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde golpeó un astronauta una bola de golf en 1971?",
+       "a": "En la Luna",
+       "w": [
+        "En la EEI",
+        "En Marte",
+        "En un avión"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "¿Cómo se llama meter la bola en el hoyo de un solo golpe?",
+      "a": "Hoyo en uno",
+      "w": [
+       "Birdie",
+       "Eagle",
+       "Par"
+      ],
+      "x": "Un birdie es un golpe por debajo del par, un eagle, dos, y el par es el número de golpes previsto para un hoyo. El español Severiano Ballesteros ganó cinco grandes.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rugby",
+     "e": "🏉",
+     "name": "Rugby",
+     "fact": "El rugby se inventó en una escuela inglesa de la ciudad de Rugby en el siglo XIX. Según la leyenda, el alumno William Webb Ellis cogió el balón con las manos durante un partido de fútbol y echó a correr.",
+     "qs": [
+      {
+       "q": "¿Qué forma tiene un balón de rugby?",
+       "a": "Ovalada",
+       "w": [
+        "Redonda",
+        "Cuadrada",
+        "Plana"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De dónde viene el nombre «rugby»?",
+       "a": "De una escuela inglesa en la ciudad de Rugby",
+       "w": [
+        "Del apellido del inventor",
+        "De la palabra «romper»",
+        "Del escocés «pelota»"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "¿Hacia dónde no se puede pasar el balón a un compañero en el rugby?",
+      "a": "Hacia delante",
+      "w": [
+       "Hacia atrás",
+       "De lado",
+       "Hacia arriba"
+      ],
+      "x": "En el rugby solo se pasa hacia atrás o de lado. El balón avanza corriendo o con el pie. Es una gran diferencia con el fútbol americano, que nació del rugby.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cricket",
+     "e": "🏏",
+     "name": "Críquet",
+     "fact": "El críquet es un juego de bate y pelota popular en Inglaterra, la India y Australia. Su formato más largo, el test match, dura hasta cinco días.",
+     "qs": [
+      {
+       "q": "¿Cuánto puede durar un test match de críquet?",
+       "a": "Hasta cinco días",
+       "w": [
+        "Hora y media",
+        "Un día",
+        "Dos semanas"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿En qué país es el críquet el deporte más popular?",
+       "a": "La India",
+       "w": [
+        "China",
+        "Brasil",
+        "Estados Unidos"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "¿Cómo se llama la franja central del campo de críquet donde están los bateadores?",
+      "a": "Pitch",
+      "w": [
+       "Pista",
+       "Ring",
+       "Pit lane"
+      ],
+      "x": "El pitch es una franja de césped corto de unos 20 m con los palos a cada extremo. El lanzador tira la pelota hacia los palos y el bateador la golpea.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "esports",
+     "e": "🎮",
+     "name": "eSports",
+     "fact": "Los eSports son competiciones de videojuegos. Los torneos llenan estadios de aficionados y reparten millones en premios.",
+     "qs": [
+      {
+       "q": "¿Qué son los eSports?",
+       "a": "Torneos de videojuegos",
+       "w": [
+        "Competiciones de robots",
+        "Carreras de drones",
+        "Ajedrez por correo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué empresa hace el juego Dota 2?",
+       "a": "Valve",
+       "w": [
+        "Nintendo",
+        "Microsoft",
+        "Sony"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "¿El torneo The International, con decenas de millones en premios, es de qué juego?",
+      "a": "Dota 2",
+      "w": [
+       "Tetris",
+       "Ajedrez en línea",
+       "Minecraft"
+      ],
+      "x": "The International de Dota 2 se celebra desde 2011. En 2021 sus premios superaron los 40 millones de dólares, un récord en los eSports.",
+      "lv": 3
+     }
+    }
+   ]
+  }
+ ]
+}

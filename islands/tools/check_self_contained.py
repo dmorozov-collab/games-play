@@ -28,6 +28,23 @@ OK_EN = re.compile(r"\b(what is it|is it|it is|it's|that is|there is|there are|t
 # checked by hand: the pointing word refers to something named in the same question
 GENERAL_EN = set('''en/animals:bat:1 en/animals:mole:h en/body:hemispheres:1 en/body:stomach:0 en/body:sneeze:h en/cinema:princessbride:0 en/dino:extinct:h en/dino:megatherium:h en/inv:x1:h en/inv:icecream:h en/lit:uncletom:h en/lit:miserables:0 en/lit:miserables:h en/lit:dante:1 en/music:yankee:h en/music:mussorgsky:0 en/myth:zeus:h en/myth:hades:0 en/myth:hades:h en/myth:theseus:h en/ocean:bioluminescence:0 en/science:pasteur:1 en/science:states:0 en/science:celsius:h en/science:helium:0 en/space:uranus:0 en/space:meteor:1 en/space:redgiant:0 en/sport:bolt:0 en/sport:pele:0'''.split())
 
+# Spanish, Portuguese (Brazil) and German sets: the same rule with their own pointing words and kinds of work
+LX = {
+    'es': (r"este|esta|esto|estos|estas|ese|esa|eso|esos|esas|aquel|aquella|aquello|él|ella|ellos|ellas|aquí|allí|allá|ahí",
+           r"(la|esta|esa) (película|pintura|canción|novela|obra|estatua|batalla|ópera)|(el|este|ese) (cuadro|libro|poema|monumento|cuento|ballet)",
+           r"qué es esto|eso es|esto es"),
+    'pt': (r"este|esta|isto|estes|estas|esse|essa|isso|esses|essas|aquele|aquela|aquilo|ele|ela|eles|elas|dele|dela|nele|nela|aqui|ali|lá",
+           r"(a|esta|essa) (pintura|canção|música|peça|estátua|batalha|ópera)|(o|este|esse) (filme|quadro|livro|romance|poema|monumento|conto|balé)",
+           r"o que é isso|isso é|isto é"),
+    'de': (r"dieser|diese|dieses|diesen|diesem|er|ihm|ihn|sein|seine|seinen|seinem|seiner|hier|dort",
+           r"(der|dieser) (film|roman)|(das|dieses) (bild|gemälde|lied|buch|gedicht|denkmal|märchen|ballett)|(die|diese) (oper|statue|schlacht)",
+           r"gibt es|ist es|es ist|es gibt"),
+}
+GENERAL_X = set('''es/music:longest:0 es/music:longest:1 es/music:longest:h es/music:mussorgsky:0'''.split())
+def stems_x(name):
+    words = re.findall(r'[^\W\d_]+', name)
+    return [w.lower()[:min(6, max(4, len(w) - 2))] for w in words if len(w) >= 4] + [' ' + w.lower() + ' ' for w in words if len(w) < 4 and w[0].isupper()]
+
 bad = []
 for f in sorted(glob.glob(os.path.join(ROOT, 'data', 'en', '*.json'))):
     d = json.load(open(f, encoding='utf-8'))
@@ -45,6 +62,28 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'data', 'en', '*.json'))):
                 if any(s in low for s in stems(it['name'])) or f'{deck}:{it["id"]}:{k}' in GENERAL_EN:
                     continue
                 bad.append(f'{deck}:{it["id"]}:{k}  [{it["name"]}]  {q["q"]}')
+for lang, (pw, gw, okw) in LX.items():
+    P = re.compile(r'(?<!\w)(' + pw + r')(?!\w)', re.I)
+    G = re.compile(r'(?<!\w)(' + gw + r')(?!\w)', re.I)
+    O = re.compile(r'(?<!\w)(' + okw + r')(?!\w)', re.I)
+    for f in sorted(glob.glob(os.path.join(ROOT, 'data', lang, '*.json'))):
+        d = json.load(open(f, encoding='utf-8'))
+        if not isinstance(d, dict) or 'lessons' not in d:
+            continue
+        deck = lang + '/' + os.path.basename(f)[:-5]
+        for L in d['lessons']:
+            for it in L.get('items', []):
+                if not isinstance(it, dict) or 'qs' not in it:
+                    continue
+                qs = [(str(i), q) for i, q in enumerate(it['qs'])] + ([('h', it['qh'])] if it.get('qh') else [])
+                for k, q in qs:
+                    text = O.sub(' ', q['q'])
+                    if not P.search(text) and not (G.search(q['q']) and '«' not in q['q'] and '„' not in q['q'] and '“' not in q['q']):
+                        continue
+                    low = ' ' + re.sub(r'[^\w\s]', ' ', q['q'].lower()) + ' '
+                    if any(s in low for s in stems_x(it['name'])) or f'{deck}:{it["id"]}:{k}' in GENERAL_X:
+                        continue
+                    bad.append(f'{deck}:{it["id"]}:{k}  [{it["name"]}]  {q["q"]}')
 for f in sorted(glob.glob(os.path.join(ROOT, 'data', '*.json'))):
     d = json.load(open(f, encoding='utf-8'))
     if not isinstance(d, dict) or 'lessons' not in d:

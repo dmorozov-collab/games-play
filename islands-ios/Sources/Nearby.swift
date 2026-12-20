@@ -147,6 +147,11 @@ final class NearbyBridge: NSObject, WKScriptMessageHandler, MCSessionDelegate, M
 
 // Full-screen camera QR scanner; calls back once with the text or nil on cancel.
 final class QRScanner: UIViewController, AVCaptureMetadataOutputObjectsDelegate {
+    /// Text in the app's language (ru, en, es, pt-BR/pt-PT -> pt, de); English if there is none.
+    static func loc(_ t: [String: String]) -> String {
+        let l = String((Bundle.main.preferredLocalizations.first ?? "en").prefix(2))
+        return t[l] ?? t["en"] ?? ""
+    }
     private let capture = AVCaptureSession()
     private var done: ((String?) -> Void)?
 
@@ -177,11 +182,11 @@ final class QRScanner: UIViewController, AVCaptureMetadataOutputObjectsDelegate 
             view.layer.addSublayer(layer)
         }
         let label = UILabel()
-        label.text = Bundle.main.preferredLocalizations.first == "en" ? "Point the camera at the game QR code" : "Наведи камеру на QR-код игры"
+        label.text = Self.loc(["ru": "Наведи камеру на QR-код игры", "en": "Point the camera at the game QR code", "es": "Apunta la cámara al código QR de la partida", "pt": "Aponte a câmera para o código QR da partida", "de": "Richte die Kamera auf den QR-Code des Spiels"])
         label.textColor = .white; label.font = .boldSystemFont(ofSize: 18); label.textAlignment = .center
         label.translatesAutoresizingMaskIntoConstraints = false
         let close = UIButton(type: .system)
-        close.setTitle(Bundle.main.preferredLocalizations.first == "en" ? "Cancel" : "Отмена", for: .normal); close.titleLabel?.font = .boldSystemFont(ofSize: 18); close.tintColor = .white
+        close.setTitle(Self.loc(["ru": "Отмена", "en": "Cancel", "es": "Cancelar", "pt": "Cancelar", "de": "Abbrechen"]), for: .normal); close.titleLabel?.font = .boldSystemFont(ofSize: 18); close.tintColor = .white
         close.addTarget(self, action: #selector(cancel), for: .touchUpInside)
         close.translatesAutoresizingMaskIntoConstraints = false
         view.addSubview(label); view.addSubview(close)

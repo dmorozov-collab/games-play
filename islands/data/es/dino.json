@@ -1,0 +1,2209 @@
+{
+ "lessons": [
+  {
+   "title": "Dinosaurios famosos",
+   "items": [
+    {
+     "id": "trex",
+     "e": "🦖",
+     "name": "Tiranosaurio",
+     "fact": "El Tyrannosaurus rex fue uno de los mayores depredadores de la historia. Sus dientes eran tan largos como plátanos, y sus brazos, ridículamente cortos.",
+     "qs": [
+      {
+       "q": "¿Qué tenía de raro el tiranosaurio?",
+       "a": "Unos brazos muy cortos",
+       "w": [
+        "Un cuello largo y flexible",
+        "Un caparazón de hueso en la espalda",
+        "Un cuerno en la nariz"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "El tiranosaurio era…",
+       "a": "Un depredador",
+       "w": [
+        "Un herbívoro",
+        "Un reptil marino",
+        "Un ave"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "¿Quién vivió más cerca en el tiempo del tiranosaurio: el estegosaurio o los humanos?",
+      "a": "Los humanos",
+      "w": [
+       "El estegosaurio",
+       "Los dos por igual",
+       "Vivieron a la vez"
+      ],
+      "x": "El estegosaurio vivió hace unos 150 millones de años y el tiranosaurio hace unos 67 millones. Entre ellos hay unos 80 millones de años, pero entre el tiranosaurio y nosotros, solo unos 66.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "triceratops",
+     "e": "🦏",
+     "name": "Triceratops",
+     "fact": "El triceratops tenía tres cuernos y un ancho collar de hueso en el cuello. Comía plantas.",
+     "qs": [
+      {
+       "q": "¿Cuántos cuernos tenía el triceratops?",
+       "a": "Tres",
+       "w": [
+        "Uno",
+        "Dos",
+        "Cinco"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué comía el triceratops?",
+       "a": "Plantas",
+       "w": [
+        "Peces",
+        "Otros dinosaurios",
+        "Insectos"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "¿Cómo se llama el gran «collar» de la cabeza del triceratops?",
+      "a": "Gola ósea",
+      "w": [
+       "Cresta",
+       "Capucha",
+       "Caparazón"
+      ],
+      "x": "La gola quizá protegía el cuello y servía para exhibirse: los adultos la tenían más grande, tal vez de colores vivos.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "stego",
+     "e": "🦕",
+     "name": "Estegosaurio",
+     "fact": "El estegosaurio tenía grandes placas a lo largo del lomo y cuatro púas afiladas en la cola para defenderse.",
+     "qs": [
+      {
+       "q": "¿Qué tenía el estegosaurio en el lomo?",
+       "a": "Grandes placas",
+       "w": [
+        "Una vela",
+        "Plumas",
+        "Una joroba"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Para qué tenía púas en la cola el estegosaurio?",
+       "a": "Para defenderse",
+       "w": [
+        "Para volar",
+        "Para nadar",
+        "Para adornarse"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "¿Cómo se llaman en inglés las púas de la cola del estegosaurio?",
+      "a": "Thagomizer",
+      "w": [
+       "Spurs",
+       "Rostrum",
+       "Frill"
+      ],
+      "x": "El dibujante Gary Larson inventó la palabra «thagomizer» en broma en una tira cómica, y los paleontólogos la adoptaron.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "brachio",
+     "e": "🦒",
+     "name": "Braquiosaurio",
+     "fact": "El braquiosaurio era más alto que un edificio de cinco pisos. Sus patas delanteras eran más largas que las traseras, como en la jirafa.",
+     "qs": [
+      {
+       "q": "¿A qué animal se parece el braquiosaurio?",
+       "a": "A la jirafa",
+       "w": [
+        "Al elefante",
+        "Al cocodrilo",
+        "A la tortuga"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué patas del braquiosaurio eran más largas?",
+       "a": "Las delanteras",
+       "w": [
+        "Las traseras",
+        "Eran iguales",
+        "No tenía patas"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "¿Por qué el braquiosaurio tenía las patas delanteras más largas que las traseras?",
+      "a": "Para llevar el cuello alto, como la jirafa",
+      "w": [
+       "Para correr más rápido",
+       "Para nadar",
+       "Para excavar"
+      ],
+      "x": "Las patas delanteras largas elevaban los hombros, así que el cuello apuntaba hacia arriba. Así alcanzaba las hojas altas, como una jirafa.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "raptor",
+     "e": "🦃",
+     "name": "Velociraptor",
+     "fact": "El velociraptor real era del tamaño de un pavo y estaba cubierto de plumas. En cada pata trasera tenía una gran garra en forma de hoz.",
+     "qs": [
+      {
+       "q": "¿Qué tamaño tenía el velociraptor?",
+       "a": "Como un pavo",
+       "w": [
+        "Como un caballo",
+        "Más alto que una persona",
+        "Como un lobo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué cubría el cuerpo del velociraptor?",
+       "a": "Plumas",
+       "w": [
+        "Escamas de pez",
+        "Un caparazón",
+        "Pelo"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "¿Cómo era de verdad el velociraptor?",
+      "a": "Del tamaño de un pavo y con plumas",
+      "w": [
+       "Más alto que una persona y sin plumas",
+       "Del tamaño de un elefante",
+       "Del tamaño de una hormiga"
+      ],
+      "x": "El velociraptor real era del tamaño de un pavo y tenía plumas. Las películas lo agrandaron tomando como modelo al deinonico.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "ankylo",
+     "e": "🛡️",
+     "name": "Anquilosaurio",
+     "fact": "El anquilosaurio era un «tanque viviente»: tenía el lomo cubierto de una armadura de hueso y la cola acababa en una pesada maza.",
+     "qs": [
+      {
+       "q": "¿Qué tenía el anquilosaurio al final de la cola?",
+       "a": "Una maza de hueso",
+       "w": [
+        "Un aguijón venenoso",
+        "Una aleta",
+        "Plumas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se suele llamar al anquilosaurio?",
+       "a": "Tanque viviente",
+       "w": [
+        "Lagarto volador",
+        "Dragón marino",
+        "Corredor veloz"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "¿Para qué usaba el anquilosaurio la maza de la cola?",
+      "a": "Para defenderse de los depredadores",
+      "w": [
+       "Para excavar",
+       "Para nadar",
+       "Para atraer pareja con luz"
+      ],
+      "x": "La bola de hueso de la cola podía romper los huesos de un depredador. El anquilosaurio estaba acorazado, y la maza era su arma.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Reptiles voladores y marinos",
+   "items": [
+    {
+     "id": "ptero",
+     "e": "🦅",
+     "name": "Pterodáctilo",
+     "fact": "Los pterodáctilos volaban con alas de piel. No eran dinosaurios, sino parientes suyos: los pterosaurios.",
+     "qs": [
+      {
+       "q": "¿De qué estaban hechas las alas del pterodáctilo?",
+       "a": "De piel",
+       "w": [
+        "De plumas",
+        "De escamas",
+        "De pelusa"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿El pterodáctilo es un dinosaurio?",
+       "a": "No, es un pterosaurio",
+       "w": [
+        "Sí, el más grande",
+        "Sí, un dinosaurio marino",
+        "No, es un ave"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "¿Por qué los pterosaurios no son dinosaurios?",
+      "a": "Son una rama aparte de reptiles voladores",
+      "w": [
+       "Son las primeras aves",
+       "Son mamíferos",
+       "Vivieron antes de que hubiera vida en tierra"
+      ],
+      "x": "Los pterosaurios son parientes cercanos de los dinosaurios, pero una rama aparte. Su ala se sostenía en un cuarto dedo larguísimo.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "quetzal",
+     "e": "🛩️",
+     "name": "Quetzalcoatlus",
+     "fact": "El quetzalcoatlus fue uno de los mayores animales voladores de la historia. Sus alas abiertas medían como las de una avioneta, unos 10 metros.",
+     "qs": [
+      {
+       "q": "¿Con qué se pueden comparar las alas abiertas del quetzalcoatlus?",
+       "a": "Con una avioneta",
+       "w": [
+        "Con una paloma",
+        "Con un águila",
+        "Con un campo de fútbol"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "El quetzalcoatlus podía…",
+       "a": "Volar",
+       "w": [
+        "Nadar bajo el agua",
+        "Cavar madrigueras",
+        "Trepar a los árboles"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "¿Cuánto medía el quetzalcoatlus con las alas abiertas?",
+      "a": "Unos 10–11 m",
+      "w": [
+       "Unos 2 m",
+       "Unos 30 m",
+       "Unos 5 m"
+      ],
+      "x": "El quetzalcoatlus es uno de los mayores animales voladores de todos los tiempos. En tierra era tan alto como una jirafa. Su nombre viene de Quetzalcóatl, el dios serpiente emplumada de los aztecas.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "plesio",
+     "e": "🐉",
+     "name": "Plesiosaurio",
+     "fact": "El plesiosaurio nadaba en los mares antiguos con cuatro aletas. Tenía un cuello muy largo.",
+     "qs": [
+      {
+       "q": "¿Cómo nadaba el plesiosaurio?",
+       "a": "Con cuatro aletas",
+       "w": [
+        "Con una cola de pez",
+        "Con alas",
+        "No sabía nadar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué tenía largo el plesiosaurio?",
+       "a": "El cuello",
+       "w": [
+        "Las orejas",
+        "La cola con maza",
+        "Los cuernos"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "¿Quién encontró el primer esqueleto completo de plesiosaurio?",
+      "a": "Mary Anning",
+      "w": [
+       "Charles Darwin",
+       "Richard Owen",
+       "Georges Cuvier"
+      ],
+      "x": "Mary Anning, de Lyme Regis (Inglaterra), buscaba fósiles desde niña y halló el primer ictiosaurio y el primer plesiosaurio. Sus hallazgos cambiaron la ciencia, aunque la sociedad científica no la admitió.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "mosasaur",
+     "e": "🌊",
+     "name": "Mosasaurio",
+     "fact": "El mosasaurio era un enorme reptil marino, tan largo como un autobús o más. Cazaba peces y otros reptiles.",
+     "qs": [
+      {
+       "q": "¿Dónde vivía el mosasaurio?",
+       "a": "En el mar",
+       "w": [
+        "En el desierto",
+        "En la montaña",
+        "En una cueva"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "El mosasaurio era…",
+       "a": "Un depredador",
+       "w": [
+        "Un herbívoro",
+        "Un ave",
+        "Un insecto"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "¿Qué animales actuales son los parientes más cercanos de los mosasaurios?",
+      "a": "Los lagartos y las serpientes",
+      "w": [
+       "Los cocodrilos",
+       "Los delfines",
+       "Los tiburones"
+      ],
+      "x": "Los mosasaurios eran lagartos marinos, emparentados con los varanos y las serpientes. No eran dinosaurios.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "ichthyo",
+     "e": "🐬",
+     "name": "Ictiosaurio",
+     "fact": "El ictiosaurio se parecía a un delfín. No ponía huevos: sus crías nacían vivas en el agua.",
+     "qs": [
+      {
+       "q": "¿A qué se parecía el ictiosaurio?",
+       "a": "A un delfín",
+       "w": [
+        "A una tortuga",
+        "A una rana",
+        "A un gato"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo nacían las crías del ictiosaurio?",
+       "a": "Vivas",
+       "w": [
+        "De huevos en tierra",
+        "Partiéndose en dos",
+        "De huevas en un río"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "¿Cómo nacían las crías de los ictiosaurios?",
+      "a": "Vivas, en el mismo agua",
+      "w": [
+       "De huevos en la orilla",
+       "De huevos en el fondo del mar",
+       "Por gemación"
+      ],
+      "x": "Los ictiosaurios no podían salir a tierra a poner huevos. Se han hallado fósiles de hembras con crías dentro, e incluso en pleno parto.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "archaeo",
+     "e": "🪶",
+     "name": "Arqueoptérix",
+     "fact": "El arqueoptérix era mitad ave, mitad reptil: tenía plumas y alas, pero también dientes y una larga cola de hueso.",
+     "qs": [
+      {
+       "q": "¿Qué tenía el arqueoptérix que no tienen las aves de hoy?",
+       "a": "Dientes",
+       "w": [
+        "Plumas",
+        "Alas",
+        "Pico"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De quiénes se considera pariente el arqueoptérix?",
+       "a": "De las aves y los dinosaurios",
+       "w": [
+        "De los cocodrilos y las tortugas",
+        "De los murciélagos",
+        "De los pterosaurios y los lagartos"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "¿En qué año se halló el primer esqueleto de arqueoptérix?",
+      "a": "1861",
+      "w": [
+       "1961",
+       "1761",
+       "1901"
+      ],
+      "x": "Dos años después del libro de Darwin, en Alemania apareció un ser con plumas, dientes y cola de reptil. Se convirtió en una prueba de la evolución.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "La era de los dinosaurios",
+   "items": [
+    {
+     "id": "mesozoic",
+     "e": "⏳",
+     "name": "Era Mesozoica",
+     "fact": "Los dinosaurios vivieron en la era Mesozoica. Se divide en tres periodos: Triásico, Jurásico y Cretácico.",
+     "qs": [
+      {
+       "q": "¿Cómo se llama la era de los dinosaurios?",
+       "a": "Mesozoica",
+       "w": [
+        "Glaciación",
+        "Edad de Piedra",
+        "Era espacial"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué periodo formó parte de la época de los dinosaurios?",
+       "a": "El Jurásico",
+       "w": [
+        "El Bronce",
+        "El Helado",
+        "El Arenoso"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "¿Qué tres periodos forman el Mesozoico?",
+      "a": "Triásico, Jurásico, Cretácico",
+      "w": [
+       "Cámbrico, Ordovícico, Silúrico",
+       "Paleógeno, Neógeno, Cuaternario",
+       "Devónico, Carbonífero, Pérmico"
+      ],
+      "x": "El Triásico duró desde hace unos 252 hasta 201 millones de años, el Jurásico hasta 145 y el Cretácico hasta 66. Hubo dinosaurios en los tres.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "extinct",
+     "e": "☄️",
+     "name": "Extinción",
+     "fact": "Hace unos 66 millones de años un enorme asteroide chocó contra la Tierra. Después, la mayoría de los dinosaurios se extinguieron.",
+     "qs": [
+      {
+       "q": "¿Qué creen los científicos que acabó con los dinosaurios?",
+       "a": "El impacto de un asteroide",
+       "w": [
+        "Un frío terrible por la nieve",
+        "Cazadores humanos",
+        "El hambre por culpa de los ratones"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Hace cuánto se extinguieron los dinosaurios?",
+       "a": "Unos 66 millones de años",
+       "w": [
+        "Unos 1000 años",
+        "Unos 10 000 años",
+        "Unos 1000 millones de años"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "¿Dónde está el cráter del asteroide que mató a los dinosaurios?",
+      "a": "En la península de Yucatán",
+      "w": [
+       "En Siberia",
+       "En Arizona",
+       "En la Antártida, bajo el hielo"
+      ],
+      "x": "El cráter de Chicxulub, de unos 180 km de ancho, está oculto bajo la península de Yucatán, en México. La arcilla de esa edad en todo el mundo es rica en iridio del asteroide.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "birds",
+     "e": "🐔",
+     "name": "Las aves descienden de los dinosaurios",
+     "fact": "Los científicos creen que las aves descienden de los dinosaurios. ¡La gallina es pariente lejana del tiranosaurio!",
+     "qs": [
+      {
+       "q": "¿Quiénes descienden de los dinosaurios?",
+       "a": "Las aves",
+       "w": [
+        "Los gatos",
+        "Los peces",
+        "Las ranas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De quién es pariente lejana la gallina?",
+       "a": "Del tiranosaurio",
+       "w": [
+        "Del elefante",
+        "De la ballena",
+        "Del gecko"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "¿Cuál de estos dinosaurios está más cerca de las aves?",
+      "a": "El velociraptor",
+      "w": [
+       "El estegosaurio",
+       "El triceratops",
+       "El diplodoco"
+      ],
+      "x": "Los velociraptores tenían plumas y eran parientes de los antepasados de las aves. Se ve claramente en los huesos de sus brazos.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "fossils",
+     "e": "🦴",
+     "name": "Fósiles",
+     "fact": "Durante millones de años los huesos de los dinosaurios se convirtieron en piedra. Esos hallazgos se llaman fósiles.",
+     "qs": [
+      {
+       "q": "¿En qué se convirtieron los huesos de los dinosaurios?",
+       "a": "En piedra",
+       "w": [
+        "En arena",
+        "En hielo",
+        "En oro"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llaman los huesos convertidos en piedra?",
+       "a": "Fósiles",
+       "w": [
+        "Tesoros",
+        "Meteoritos",
+        "Cristales"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "¿Cómo se fechan los fósiles de millones de años?",
+      "a": "Por la desintegración de isótopos radiactivos de las rocas cercanas",
+      "w": [
+       "Con carbono 14 del propio hueso",
+       "Por el color y la dureza del hueso",
+       "Contando los anillos del hueso"
+      ],
+      "x": "El carbono 14 solo sirve hasta unos 50 000 años. Para rocas antiguas se usan isótopos como el potasio 40 de las cenizas volcánicas por encima y por debajo del fósil.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "eggs",
+     "e": "🥚",
+     "name": "Huevos de dinosaurio",
+     "fact": "Todos los dinosaurios ponían huevos. Algunos, como la maiasaura, cuidaban a sus crías en nidos.",
+     "qs": [
+      {
+       "q": "¿Cómo nacían las crías de dinosaurio?",
+       "a": "De huevos",
+       "w": [
+        "Nacían vivas",
+        "Crecían en los árboles",
+        "Caían del cielo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué significa el nombre «maiasaura»?",
+       "a": "Lagarto buena madre",
+       "w": [
+        "Lagarto grande",
+        "Lagarto veloz",
+        "Lagarto volador"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "¿Dónde se hallaron los primeros huevos de dinosaurio reconocidos por los científicos?",
+      "a": "En el desierto de Gobi",
+      "w": [
+       "En el Sáhara",
+       "En los Alpes",
+       "En Siberia"
+      ],
+      "x": "La expedición de Roy Chapman Andrews encontró nidadas de huevos en Mongolia en 1923. Primero se atribuyeron al protoceratops, pero luego resultaron ser de oviraptor.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "amber",
+     "e": "🟠",
+     "name": "Ámbar",
+     "fact": "El ámbar es resina fosilizada de árboles antiguos. A veces quedaban atrapados en ella insectos de la época de los dinosaurios.",
+     "qs": [
+      {
+       "q": "¿Qué es el ámbar?",
+       "a": "Resina de árbol fosilizada",
+       "w": [
+        "Miel endurecida",
+        "Un trozo de meteorito",
+        "Un diente de dinosaurio"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué se puede encontrar dentro del ámbar?",
+       "a": "Insectos antiguos",
+       "w": [
+        "Peces vivos",
+        "Monedas",
+        "Dinosaurios enteros"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "¿Qué se encontró en 2016 en un ámbar de Birmania?",
+      "a": "La cola de un dinosaurio con plumas",
+      "w": [
+       "ADN vivo de dinosaurio",
+       "Un diente de tiranosaurio",
+       "Un huevo de pterosaurio"
+      ],
+      "x": "Un trozo de ámbar del tamaño de un albaricoque guardaba la cola emplumada de un pequeño dinosaurio. Mostró directamente cómo eran sus plumas.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Gigantes y pequeños",
+   "items": [
+    {
+     "id": "argentino",
+     "e": "🏋️",
+     "name": "Argentinosaurio",
+     "fact": "El argentinosaurio fue uno de los mayores dinosaurios: unos 35 metros de largo y más pesado que diez elefantes.",
+     "qs": [
+      {
+       "q": "¿En qué país se encontró el argentinosaurio?",
+       "a": "Argentina",
+       "w": [
+        "Rusia",
+        "China",
+        "Egipto"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "El argentinosaurio era…",
+       "a": "Un enorme herbívoro",
+       "w": [
+        "Un pequeño depredador",
+        "Un reptil volador",
+        "Un reptil marino"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "¿Cuánto pesaba más o menos el argentinosaurio?",
+      "a": "70–100 toneladas",
+      "w": [
+       "10 toneladas",
+       "500 toneladas",
+       "1 tonelada"
+      ],
+      "x": "El argentinosaurio es uno de los mayores dinosaurios conocidos, de unos 35 m. Su peso se calcula a partir de pocos huesos, así que las cifras varían mucho.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "spino",
+     "e": "⛵",
+     "name": "Espinosaurio",
+     "fact": "El espinosaurio tenía una enorme «vela» en el lomo. Vivía junto a los ríos y pescaba.",
+     "qs": [
+      {
+       "q": "¿Qué tenía el espinosaurio en el lomo?",
+       "a": "Una vela",
+       "w": [
+        "Un caparazón",
+        "Alas",
+        "Una joroba"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué comía el espinosaurio?",
+       "a": "Peces",
+       "w": [
+        "Hojas",
+        "Miel",
+        "Nueces"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "¿Qué hace especial al espinosaurio entre los dinosaurios carnívoros?",
+      "a": "Cazaba peces en el agua",
+      "w": [
+       "Comía plantas",
+       "Sabía volar",
+       "Vivía en manadas de cien"
+      ],
+      "x": "El espinosaurio tenía un hocico estrecho como de cocodrilo, huesos densos y una cola como un remo. Los científicos discuten si nadaba o vadeaba aguas poco profundas.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "compso",
+     "e": "🐓",
+     "name": "Compsognathus",
+     "fact": "El compsognathus fue uno de los dinosaurios más pequeños, del tamaño de una gallina. Corría rápido y cazaba lagartijas.",
+     "qs": [
+      {
+       "q": "¿En qué país se halló el primer esqueleto de compsognathus?",
+       "a": "Alemania",
+       "w": [
+        "Estados Unidos",
+        "Mongolia",
+        "Argentina"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué cazaba el compsognathus?",
+       "a": "Lagartijas",
+       "w": [
+        "Elefantes",
+        "Ballenas",
+        "Pterodáctilos"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "¿Qué tamaño tenía el compsognathus?",
+      "a": "Como una gallina",
+      "w": [
+       "Como un caballo",
+       "Como un lobo",
+       "Como un gorrión"
+      ],
+      "x": "El compsognathus era del tamaño de una gallina y pesaba unos pocos kilos. Durante mucho tiempo se creyó que era el dinosaurio más pequeño.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "diplo",
+     "e": "🐍",
+     "name": "Diplodoco",
+     "fact": "El diplodoco era larguísimo, más de 25 metros. Su cola podía chasquear como un látigo.",
+     "qs": [
+      {
+       "q": "¿Qué podía chasquear el diplodoco como un látigo?",
+       "a": "La cola",
+       "w": [
+        "El cuello",
+        "La lengua",
+        "Las alas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "El diplodoco era…",
+       "a": "Muy largo",
+       "w": [
+        "Muy pequeño",
+        "Volador",
+        "Marino"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "Según una teoría, ¿cómo usaba el diplodoco la cola?",
+      "a": "La chasqueaba como un látigo y hacía un estampido sónico",
+      "w": [
+       "Se apoyaba en ella para ponerse de pie",
+       "Remaba con ella como con una aleta",
+       "Agarraba ramas con ella como con una trompa"
+      ],
+      "x": "Modelos por ordenador mostraron que la punta de su larga cola podía moverse más rápido que el sonido, como un látigo.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "pachy",
+     "e": "🪖",
+     "name": "Paquicefalosaurio",
+     "fact": "El paquicefalosaurio tenía en la cabeza una gruesa cúpula de hueso, como un casco.",
+     "qs": [
+      {
+       "q": "¿Qué tenía el paquicefalosaurio en la cabeza?",
+       "a": "Una cúpula de hueso",
+       "w": [
+        "Tres cuernos",
+        "Una cresta de plumas",
+        "Una cresta en forma de tubo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿A qué se parece la cúpula del paquicefalosaurio?",
+       "a": "A un casco",
+       "w": [
+        "A un sombrero de ala ancha",
+        "A una corona",
+        "A un paraguas"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "¿Por qué es famoso el paquicefalosaurio?",
+      "a": "Por una gruesa cúpula de hueso en la cabeza",
+      "w": [
+       "Por un cuello largo y una cabeza pequeña",
+       "Por unas alas de membrana",
+       "Por dos cuernos en la nariz"
+      ],
+      "x": "Los científicos discuten si chocaban las cabezas como carneros o se empujaban de costado. Sus cráneos muestran marcas de heridas.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "giganoto",
+     "e": "🦷",
+     "name": "Giganotosaurio",
+     "fact": "El giganotosaurio era un enorme depredador de Sudamérica, tan grande como el tiranosaurio o más.",
+     "qs": [
+      {
+       "q": "¿Dónde vivía el giganotosaurio?",
+       "a": "En Sudamérica",
+       "w": [
+        "En la Antártida",
+        "En Australia",
+        "En la Luna"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Con qué dinosaurio se compara el giganotosaurio en tamaño?",
+       "a": "Con el tiranosaurio",
+       "w": [
+        "Con el velociraptor",
+        "Con un alosaurio joven",
+        "Con un cocodrilo"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "¿Dónde se encontró el giganotosaurio?",
+      "a": "En Argentina",
+      "w": [
+       "En Mongolia",
+       "En Canadá",
+       "En Egipto"
+      ],
+      "x": "El giganotosaurio vivió en la Patagonia hace unos 98 millones de años y era más largo que el tiranosaurio. Lo encontró en 1993 el aficionado Rubén Carolini.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Después de los dinosaurios",
+   "items": [
+    {
+     "id": "mammoth",
+     "e": "🦣",
+     "name": "Mamut lanudo",
+     "fact": "Los mamuts vivieron en la Edad de Hielo y estaban cubiertos de un pelaje espeso. Los últimos vivieron en la isla de Wrangel hace unos 4000 años.",
+     "qs": [
+      {
+       "q": "¿Qué cubría al mamut lanudo?",
+       "a": "Un pelaje espeso",
+       "w": [
+        "Plumas",
+        "Escamas",
+        "Un caparazón"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama la cría de mamut hallada casi entera en Siberia en 2007?",
+       "a": "Liuba",
+       "w": [
+        "Dima",
+        "Yuka",
+        "Masha"
+       ],
+       "x": "La encontró un pastor de renos en la península de Yamal. Había pasado unos 42 000 años en el permafrost y es el mamut mejor conservado que se conoce. Dima es otra cría de mamut, hallada en 1977.",
+       "lv": 4
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "¿Dónde vivieron los últimos mamuts?",
+      "a": "En la isla de Wrangel",
+      "w": [
+       "En Alaska",
+       "En Siberia en el siglo XX",
+       "En Escandinavia"
+      ],
+      "x": "En la isla de Wrangel, en el océano Ártico, sobrevivió una pequeña población de mamuts hasta hace unos 4000 años, cuando en Egipto ya estaban las pirámides.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "smilodon",
+     "e": "🐯",
+     "name": "Smilodon",
+     "fact": "El tigre dientes de sable, el smilodon, tenía colmillos de casi 30 cm. Se han sacado muchos esqueletos de los pozos de alquitrán de La Brea, en Los Ángeles.",
+     "qs": [
+      {
+       "q": "¿Por qué es famoso el smilodon?",
+       "a": "Por sus enormes colmillos",
+       "w": [
+        "Por su cuello largo",
+        "Por sus alas",
+        "Por su caparazón"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "El smilodon es un…",
+       "a": "Felino dientes de sable",
+       "w": [
+        "Perro antiguo",
+        "Dinosaurio",
+        "Ave"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "A pesar del apodo «tigre dientes de sable», ¿qué NO tenía el smilodon?",
+      "a": "Un parentesco cercano con los tigres",
+      "w": [
+       "Colmillos",
+       "Cola",
+       "Garras"
+      ],
+      "x": "El smilodon pertenece a una rama extinta de felinos. Su línea se separó de la de tigres y leones hace muchísimo tiempo.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "trilobite",
+     "e": "🪲",
+     "name": "Trilobites",
+     "fact": "Los trilobites vivieron en los mares mucho antes que los dinosaurios. Sus fósiles se encuentran en todo el mundo.",
+     "qs": [
+      {
+       "q": "¿Dónde vivían los trilobites?",
+       "a": "En los mares",
+       "w": [
+        "En los desiertos",
+        "En los árboles",
+        "En las nubes"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuándo vivieron los trilobites?",
+       "a": "Mucho antes que los dinosaurios",
+       "w": [
+        "Junto a las personas",
+        "Después de los mamuts",
+        "Aún viven en los ríos"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "¿Durante cuántos millones de años existieron los trilobites?",
+      "a": "Unos 270",
+      "w": [
+       "Unos 10",
+       "Unos 1000",
+       "Unos 65"
+      ],
+      "x": "Los trilobites aparecieron hace unos 521 millones de años y desaparecieron hace unos 252 millones, en la mayor extinción de la historia.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "dimetro",
+     "e": "🦎",
+     "name": "Dimetrodon",
+     "fact": "El dimetrodon, con su vela en el lomo, no era un dinosaurio. Vivió antes que ellos y estaba más cerca de los antepasados de los mamíferos.",
+     "qs": [
+      {
+       "q": "¿El dimetrodon es un dinosaurio?",
+       "a": "No",
+       "w": [
+        "Sí",
+        "Es un ave",
+        "Es un pez"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quién vivió antes?",
+       "a": "El dimetrodon",
+       "w": [
+        "El tiranosaurio",
+        "El mamut",
+        "Los humanos"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "¿Por qué el dimetrodon no es un dinosaurio?",
+      "a": "Está más cerca de los antepasados de los mamíferos",
+      "w": [
+       "Es un anfibio antiguo",
+       "Es una de las primeras aves",
+       "Es un gran cocodrilo"
+      ],
+      "x": "El dimetrodon vivió 40 millones de años antes que los primeros dinosaurios. Era un sinápsido, de la rama que dio lugar a los mamíferos.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "megalodon",
+     "e": "🦈",
+     "name": "Megalodón",
+     "fact": "El megalodón era un tiburón gigante de hasta 15 metros. Sus dientes eran tan grandes como la mano de un adulto.",
+     "qs": [
+      {
+       "q": "¿Qué era el megalodón?",
+       "a": "Un tiburón gigante",
+       "w": [
+        "Un reptil marino",
+        "Una ballena",
+        "Un pulpo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué tamaño tenían los dientes del megalodón?",
+       "a": "Como una mano",
+       "w": [
+        "Como un grano de arroz",
+        "Como una moneda",
+        "Como un balón"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "¿Cómo sabemos sobre todo del megalodón?",
+      "a": "Por sus dientes: su esqueleto de cartílago no se conservó",
+      "w": [
+       "Por esqueletos completos",
+       "Por momias en el hielo",
+       "Por pinturas rupestres"
+      ],
+      "x": "El esqueleto de cartílago de un tiburón se pudre sin dejar rastro. Dientes de megalodón de hasta 18 cm aparecen por todo el mundo.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "rhino",
+     "e": "🦏",
+     "name": "Rinoceronte lanudo",
+     "fact": "El rinoceronte lanudo vivió junto a los mamuts. Con su largo cuerno apartaba la nieve para llegar a la hierba.",
+     "qs": [
+      {
+       "q": "¿Junto a quién vivió el rinoceronte lanudo?",
+       "a": "Los mamuts",
+       "w": [
+        "Los dinosaurios",
+        "Los trilobites",
+        "Los dimetrodontes"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Para qué usaba el cuerno el rinoceronte lanudo?",
+       "a": "Para apartar la nieve",
+       "w": [
+        "Para volar",
+        "Para nadar",
+        "Para hacer nidos"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "¿Dónde se han hallado muchos rinocerontes lanudos en el permafrost?",
+      "a": "En Yakutia, Siberia",
+      "w": [
+       "En el Sáhara",
+       "En los Alpes",
+       "En Australia"
+      ],
+      "x": "El permafrost de Yakutia conserva pelo, músculos e incluso el contenido del estómago. En 2020 se halló allí una cría casi completa.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Cazadores de huesos",
+   "items": [
+    {
+     "id": "paleo",
+     "e": "⛏️",
+     "name": "Paleontólogo",
+     "fact": "El científico que estudia los fósiles antiguos se llama paleontólogo. Excava con cuidado, con pinceles y pequeñas paletas.",
+     "qs": [
+      {
+       "q": "¿Quién estudia los huesos de dinosaurio?",
+       "a": "Un paleontólogo",
+       "w": [
+        "Un astrónomo",
+        "Un botánico",
+        "Un geógrafo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Con qué limpia un paleontólogo los hallazgos?",
+       "a": "Con un pincel",
+       "w": [
+        "Con un martillo a toda fuerza",
+        "Con una aspiradora",
+        "Con una manguera"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "¿Quién inventó la palabra «dinosaurio» en 1842?",
+      "a": "Richard Owen",
+      "w": [
+       "Charles Darwin",
+       "Mary Anning",
+       "Georges Cuvier"
+      ],
+      "x": "Con los tres tipos conocidos entonces, el anatomista británico Richard Owen creó un grupo aparte. Más tarde fundó el Museo de Historia Natural de Londres.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "dinoname",
+     "e": "📛",
+     "name": "«Lagarto terrible»",
+     "fact": "La palabra «dinosaurio» la inventó el inglés Richard Owen en 1842. Significa «lagarto terrible».",
+     "qs": [
+      {
+       "q": "¿Qué significa la palabra «dinosaurio»?",
+       "a": "Lagarto terrible",
+       "w": [
+        "Ave grande",
+        "Pez antiguo",
+        "Bestia de piedra"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quién inventó la palabra «dinosaurio»?",
+       "a": "Richard Owen",
+       "w": [
+        "Charles Darwin",
+        "Isaac Newton",
+        "Julio Verne"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "¿De qué lengua viene la palabra «dinosaurio»?",
+      "a": "Del griego antiguo",
+      "w": [
+       "Del latín",
+       "Del árabe",
+       "Del inglés"
+      ],
+      "x": "Deinós significa «terrible» y sauros, «lagarto». Muchos nombres de dinosaurios también se forman con palabras griegas y latinas.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "gobi",
+     "e": "🏜️",
+     "name": "Desierto de Gobi",
+     "fact": "En el desierto de Gobi se hallaron muchos esqueletos y los primeros nidos de huevos de dinosaurio famosos en todo el mundo.",
+     "qs": [
+      {
+       "q": "¿Qué se encontró en el desierto de Gobi?",
+       "a": "Nidos de huevos de dinosaurio",
+       "w": [
+        "Un dinosaurio vivo",
+        "Un barco pirata",
+        "El yeti"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "El Gobi es un…",
+       "a": "Desierto",
+       "w": [
+        "Océano",
+        "Ciudad",
+        "Montaña"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 32,
+     "qh": {
+      "q": "¿Quién se hizo famoso por sus expediciones al Gobi en los años veinte?",
+      "a": "Roy Chapman Andrews",
+      "w": [
+       "Howard Carter",
+       "Roald Amundsen",
+       "Iván Yefrémov"
+      ],
+      "x": "El estadounidense Roy Chapman Andrews cruzó el desierto en coche y encontró nidos de huevos y el velociraptor. Se le considera uno de los modelos de Indiana Jones.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sue",
+     "e": "🏛️",
+     "name": "Sue, la tiranosaurio",
+     "fact": "Sue es uno de los esqueletos de tiranosaurio más completos jamás hallados. Se exhibe en un museo de Chicago.",
+     "qs": [
+      {
+       "q": "¿Quién es Sue?",
+       "a": "Un esqueleto de tiranosaurio",
+       "w": [
+        "Un esqueleto de triceratops",
+        "Una paleontóloga de Chicago",
+        "Un esqueleto de diplodoco"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué ciudad se exhibe Sue?",
+       "a": "Chicago",
+       "w": [
+        "Nueva York",
+        "París",
+        "Tokio"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "¿En qué museo está Sue, la tiranosaurio?",
+      "a": "En el Museo Field de Chicago",
+      "w": [
+       "En el Museo Británico",
+       "En el Louvre",
+       "En el Smithsonian de Washington"
+      ],
+      "x": "Sue Hendrickson encontró el esqueleto en Dakota del Sur en 1990. Está completo en un 90 %, y en 1997 el museo lo compró en una subasta por 8,4 millones de dólares.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "mncn",
+     "e": "🏛️",
+     "name": "Museo Nacional de Ciencias Naturales",
+     "fact": "El Museo Nacional de Ciencias Naturales de Madrid guarda un megaterio traído de Argentina en el siglo XVIII. Fue uno de los primeros esqueletos fósiles montados del mundo.",
+     "qs": [
+      {
+       "q": "¿Qué se puede ver en un museo de ciencias naturales?",
+       "a": "Esqueletos de animales antiguos",
+       "w": [
+        "Solo cuadros",
+        "Coches",
+        "Cohetes espaciales"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué ciudad está el Museo Nacional de Ciencias Naturales de España?",
+       "a": "Madrid",
+       "w": [
+        "Barcelona",
+        "Sevilla",
+        "Valencia"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Quién montó a finales del siglo XVIII el esqueleto del megaterio del museo de Madrid?",
+      "a": "Juan Bautista Bru",
+      "w": [
+       "Santiago Ramón y Cajal",
+       "Francisco de Goya",
+       "Alexander von Humboldt"
+      ],
+      "lv": 4,
+      "x": "Los huesos llegaron desde Luján, cerca de Buenos Aires. El pintor y disecador Juan Bautista Bru los montó y los dibujó, y con sus láminas Georges Cuvier describió el animal en 1796."
+     }
+    },
+    {
+     "id": "coprolite",
+     "e": "💩",
+     "name": "Coprolitos",
+     "fact": "Los coprolitos son excrementos fosilizados de animales antiguos. Muestran a los científicos qué comían los dinosaurios.",
+     "qs": [
+      {
+       "q": "¿Qué son los coprolitos?",
+       "a": "Excrementos fosilizados",
+       "w": [
+        "Monedas antiguas",
+        "Huevos",
+        "Dientes"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué nos pueden contar los coprolitos?",
+       "a": "Qué comían los dinosaurios",
+       "w": [
+        "Cómo cantaban",
+        "De qué color eran",
+        "Cuántos años tenían"
+       ],
+       "lv": 1
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "¿Qué aprenden los científicos de los coprolitos?",
+      "a": "Qué comían los animales antiguos",
+      "w": [
+       "El color de su piel",
+       "El sonido de su voz",
+       "Su edad exacta en años"
+      ],
+      "x": "Los coprolitos son cacas fosilizadas. Pueden contener huesos, semillas e incluso parásitos, que muestran quién se comía a quién.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Depredadores del Mesozoico",
+   "items": [
+    {
+     "id": "allosaurus",
+     "e": "🦖",
+     "name": "Alosaurio",
+     "fact": "El alosaurio fue el gran depredador del Jurásico, de hasta 10 metros. Vivió 70 millones de años antes que el tiranosaurio y cazaba estegosaurios.",
+     "qs": [
+      {
+       "q": "¿En qué periodo vivió el alosaurio?",
+       "a": "El Jurásico",
+       "w": [
+        "El Cretácico",
+        "El Pérmico",
+        "El Cuaternario"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Quién vivió antes: el alosaurio o el tiranosaurio?",
+       "a": "El alosaurio, decenas de millones de años antes",
+       "w": [
+        "El tiranosaurio",
+        "Vivieron a la vez",
+        "Se cazaban entre sí"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "¿Qué hallazgo demuestra que el alosaurio luchó con el estegosaurio?",
+      "a": "Una vértebra de alosaurio con un agujero justo del tamaño de una púa de estegosaurio",
+      "w": [
+       "Una huella de pelea en la roca",
+       "Un huevo de estegosaurio en el estómago de un alosaurio",
+       "Una pintura rupestre"
+      ],
+      "x": "Un hueso de la cola de un alosaurio tiene un agujero en el que encaja perfectamente una púa de estegosaurio. El hueso de alrededor estaba infectado: el depredador fue herido, pero sobrevivió.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "carnotaurus",
+     "e": "🐂",
+     "name": "Carnotaurus",
+     "fact": "El carnotaurus era un dinosaurio carnívoro de Argentina con dos cuernos sobre los ojos. Su nombre significa «toro carnívoro». Sus brazos eran diminutos, aún más que los del tiranosaurio.",
+     "qs": [
+      {
+       "q": "¿Qué significa el nombre «carnotaurus»?",
+       "a": "«Toro carnívoro»",
+       "w": [
+        "«Lagarto con cuernos»",
+        "«Cazador veloz»",
+        "«Mandíbula terrible»"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué destacaba en la cabeza del carnotaurus?",
+       "a": "Dos cuernos sobre los ojos",
+       "w": [
+        "Una cresta como la de un gallo",
+        "Un pico como el de un loro",
+        "Una trompa"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "¿En qué país se halló un esqueleto de carnotaurus con huellas de piel?",
+      "a": "Argentina",
+      "w": [
+       "Mongolia",
+       "Canadá",
+       "Tanzania"
+      ],
+      "x": "El único esqueleto de carnotaurus se encontró en la Patagonia en 1984, junto con huellas de piel cubierta de pequeñas escamas y bultos. No tenía plumas. Lo describió el paleontólogo argentino José Bonaparte.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baryonyx",
+     "e": "🐟",
+     "name": "Baryonyx",
+     "fact": "El baryonyx tenía un hocico estrecho como de cocodrilo y pescaba: en su estómago se hallaron escamas de pez. Su nombre significa «garra pesada», por la enorme garra de su mano.",
+     "qs": [
+      {
+       "q": "¿Qué comía el baryonyx, a juzgar por su estómago?",
+       "a": "Peces",
+       "w": [
+        "Solo hojas",
+        "Insectos",
+        "Piedras"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué significa el nombre «baryonyx»?",
+       "a": "«Garra pesada»",
+       "w": [
+        "«Nadador veloz»",
+        "«Diente de pez»",
+        "«Cuello largo»"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "¿Quién encontró la primera garra de baryonyx en Inglaterra en 1983?",
+      "a": "El coleccionista aficionado William Walker",
+      "w": [
+       "Mary Anning",
+       "Richard Owen",
+       "Un alumno de excursión"
+      ],
+      "x": "El coleccionista de fósiles William Walker halló en una cantera de arcilla una garra enorme, de unos 30 cm. Los científicos desenterraron un esqueleto casi completo, y la especie se llamó Baryonyx walkeri en su honor.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "deinonychus",
+     "e": "🪶",
+     "name": "Deinonico",
+     "fact": "El deinonico era un depredador del tamaño de un lobo con una gran garra en forma de hoz en la pata. Su hallazgo en Montana en 1964 convenció a los científicos de que los dinosaurios eran rápidos y de sangre caliente.",
+     "qs": [
+      {
+       "q": "¿Qué arma tenía el deinonico en la pata trasera?",
+       "a": "Una enorme garra en forma de hoz",
+       "w": [
+        "Una púa venenosa",
+        "Una pezuña",
+        "Membranas para nadar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué idea sobre los dinosaurios apoyó el deinonico?",
+       "a": "Que muchos eran activos y de sangre caliente",
+       "w": [
+        "Que todos eran lagartos lentos",
+        "Que vivían en el agua",
+        "Que eran mamíferos"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "¿Qué dinosaurio sirvió de modelo para los «velociraptores» de Parque Jurásico?",
+      "a": "El deinonico",
+      "w": [
+       "El compsognathus",
+       "El dilofosaurio",
+       "El oviraptor"
+      ],
+      "x": "El velociraptor real era del tamaño de un pavo. Los cineastas tomaron el tamaño y el aspecto del deinonico, pero dejaron el nombre más pegadizo. El novelista Michael Crichton se basó en un libro que clasificaba al deinonico como una especie de velociraptor.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tarbosaurus",
+     "e": "🏜️",
+     "name": "Tarbosaurio",
+     "fact": "El tarbosaurio era un pariente asiático del tiranosaurio hallado en el desierto de Gobi. Sus primeros esqueletos los desenterró una expedición soviética dirigida por Iván Yefrémov.",
+     "qs": [
+      {
+       "q": "¿De quién era pariente cercano el tarbosaurio?",
+       "a": "Del tiranosaurio",
+       "w": [
+        "Del triceratops",
+        "Del diplodoco",
+        "Del pterodáctilo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde se encuentran esqueletos de tarbosaurio?",
+       "a": "En el desierto de Gobi",
+       "w": [
+        "En el Sáhara egipcio",
+        "En la Antártida",
+        "En Australia"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "¿Qué científico, conocido también como escritor de ciencia ficción, dirigió la expedición soviética que halló el tarbosaurio?",
+      "a": "Iván Yefrémov",
+      "w": [
+       "Isaac Asimov",
+       "Arthur C. Clarke",
+       "Stanisław Lem"
+      ],
+      "x": "El paleontólogo Iván Yefrémov dirigió la expedición a Mongolia de 1946–1949. La contó en un libro de viajes y también escribió la novela de ciencia ficción «La nebulosa de Andrómeda».",
+      "lv": 4
+     }
+    },
+    {
+     "id": "utahraptor",
+     "e": "🗡️",
+     "name": "Utahraptor",
+     "fact": "El utahraptor, del estado de Utah, fue el mayor de los «raptores»: hasta 7 metros de largo. Su garra en forma de hoz medía unos 24 cm.",
+     "qs": [
+      {
+       "q": "¿Qué raptor era el más grande?",
+       "a": "El utahraptor",
+       "w": [
+        "El velociraptor",
+        "El microraptor",
+        "El deinonico"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿De dónde viene el nombre «utahraptor»?",
+       "a": "Del estado de Utah, en EE. UU.",
+       "w": [
+        "Del apellido de un paleontólogo",
+        "De una palabra indígena que significa «rápido»",
+        "De un río de China"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "¿Qué hallazgo en Utah conservó de una vez a todo un grupo de utahraptores?",
+      "a": "Un bloque de arenisca de arenas movedizas",
+      "w": [
+       "Un bloque de hielo de glaciar",
+       "Ceniza volcánica",
+       "Una cueva derrumbada"
+      ],
+      "x": "En 2001 se halló en Utah un bloque de nueve toneladas con utahraptores de distintas edades y sus presas. Parece que murieron en arenas movedizas al intentar alcanzar a un animal atrapado.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Herbívoros curiosos",
+   "items": [
+    {
+     "id": "parasaurolophus",
+     "e": "🎺",
+     "name": "Parasaurolophus",
+     "fact": "El parasaurolophus tenía en la cabeza una larga cresta hueca. Podía soplar aire por ella como por una trompeta y hacer sonidos graves.",
+     "qs": [
+      {
+       "q": "¿Qué tenía el parasaurolophus en la cabeza?",
+       "a": "Una larga cresta hueca",
+       "w": [
+        "Tres cuernos",
+        "Una bola de hueso",
+        "Una trompa"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Para qué creen los científicos que el parasaurolophus tenía una cresta hueca?",
+       "a": "Para hacer sonidos fuertes, como una trompeta",
+       "w": [
+        "Para guardar agua en la sequía",
+        "Para pelear con rivales",
+        "Para respirar bajo el agua"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "¿A qué grupo de dinosaurios pertenece el parasaurolophus?",
+      "a": "Hadrosaurios, los de pico de pato",
+      "w": [
+       "Saurópodos, los de cuello largo",
+       "Anquilosaurios, los acorazados",
+       "Ceratopsios, los de cuernos"
+      ],
+      "x": "A los hadrosaurios se los llama «de pico de pato» por su pico ancho y plano. Tenían cientos de dientes en baterías para moler plantas duras.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "iguanodon",
+     "e": "👍",
+     "name": "Iguanodonte",
+     "fact": "El iguanodonte fue uno de los primeros dinosaurios descubiertos, descrito en 1825. Al principio los científicos le pusieron el espolón del pulgar en la nariz, como un cuerno.",
+     "qs": [
+      {
+       "q": "¿Dónde pusieron por error los científicos el espolón del iguanodonte en la primera reconstrucción?",
+       "a": "En la nariz, como un cuerno",
+       "w": [
+        "En la cola",
+        "En el lomo",
+        "En la frente, como una corona"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Dónde estaba en realidad el espolón del iguanodonte?",
+       "a": "En el pulgar de la pata delantera",
+       "w": [
+        "En la punta de la cola",
+        "En la barbilla",
+        "En la rodilla"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "¿Quién describió el iguanodonte en 1825?",
+      "a": "Gideon Mantell",
+      "w": [
+       "Richard Owen",
+       "Charles Darwin",
+       "Georges Cuvier"
+      ],
+      "x": "El médico inglés Gideon Mantell halló dientes parecidos a los de una iguana, pero enormes. Llamó al animal iguanodonte, «diente de iguana». Fue el segundo dinosaurio descrito, tras el megalosaurio.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "therizinosaurus",
+     "e": "✂️",
+     "name": "Therizinosaurus",
+     "fact": "El therizinosaurus tenía garras de casi un metro, las más largas de cualquier animal. Aun así, probablemente comía plantas.",
+     "qs": [
+      {
+       "q": "¿Por qué es famoso el therizinosaurus?",
+       "a": "Por sus garras de casi un metro",
+       "w": [
+        "Por la cola más larga",
+        "Por tener dos cabezas",
+        "Por su armadura de púas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué creen los científicos que comía el therizinosaurus?",
+       "a": "Plantas",
+       "w": [
+        "Peces",
+        "Mamuts",
+        "Animales muertos"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "¿Qué animal imaginaron los científicos al encontrar la garra gigante del therizinosaurus?",
+      "a": "Una tortuga gigante",
+      "w": [
+       "Un perezoso gigante",
+       "Un reptil marino",
+       "Un ave gigante"
+      ],
+      "x": "En 1948 una expedición soviético-mongola halló las garras en Mongolia, y Yevgueni Maléyev pensó que eran de una enorme tortuga que cortaba algas. El nombre significa «lagarto guadaña».",
+      "lv": 4
+     }
+    },
+    {
+     "id": "protoceratops",
+     "e": "🦁",
+     "name": "Protoceratops",
+     "fact": "El protoceratops, del tamaño de una oveja, vivía en el desierto de Gobi. Un famoso hallazgo muestra a un protoceratops y un velociraptor que murieron en plena lucha.",
+     "qs": [
+      {
+       "q": "¿Qué se encontró en el Gobi junto a un protoceratops?",
+       "a": "Un velociraptor trabado en lucha con él",
+       "w": [
+        "Su nido con polluelos de ave",
+        "Una cría de mamut",
+        "Huellas humanas"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué tamaño tenía el protoceratops?",
+       "a": "Como una oveja",
+       "w": [
+        "Como un gato",
+        "Como un elefante",
+        "Como un caballo"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "¿Con qué criatura mitológica se han relacionado los cráneos de protoceratops?",
+      "a": "Con el grifo",
+      "w": [
+       "Con el dragón",
+       "Con el unicornio",
+       "Con el cíclope"
+      ],
+      "x": "La investigadora Adrienne Mayor propuso que los antiguos buscadores de oro cerca del Gobi vieron cráneos con pico de protoceratops, y de ahí nacieron las leyendas del grifo. Muchos científicos discuten esta idea.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "edmontosaurus",
+     "e": "🍃",
+     "name": "Edmontosaurio",
+     "fact": "Del edmontosaurio, un dinosaurio de pico de pato, se ha hallado una «momia» con la piel fosilizada. Tenía unos 1000 dientes.",
+     "qs": [
+      {
+       "q": "¿Cuántos dientes tenía más o menos el edmontosaurio?",
+       "a": "Unos mil",
+       "w": [
+        "Unos veinte",
+        "Unos cien",
+        "Unos diez mil"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Por qué es famosa la «momia» de edmontosaurio?",
+       "a": "Por su piel fosilizada",
+       "w": [
+        "Por su ADN conservado",
+        "Por un huevo entero",
+        "Por sus células vivas"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Por las marcas de dientes en su cola, ¿qué depredador atacó a un edmontosaurio que sobrevivió?",
+      "a": "El tiranosaurio",
+      "w": [
+       "El alosaurio",
+       "El espinosaurio",
+       "El megalodón"
+      ],
+      "x": "En los huesos de la cola de un edmontosaurio se hallaron mordeduras curadas, con un diente de tiranosaurio clavado en la herida. Así que el tiranosaurio cazaba presas vivas, no solo carroña.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "pachyrhino",
+     "e": "🦏",
+     "name": "Pachyrhinosaurus",
+     "fact": "El pachyrhinosaurus era pariente del triceratops y tenía un grueso bulto de hueso en vez de cuerno en la nariz. Se han hallado enormes manadas en Canadá y Alaska.",
+     "qs": [
+      {
+       "q": "¿De quién era pariente el pachyrhinosaurus?",
+       "a": "Del triceratops",
+       "w": [
+        "Del tiranosaurio",
+        "Del pterodáctilo",
+        "Del plesiosaurio"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde se han hallado enormes yacimientos de pachyrhinosaurus?",
+       "a": "En Canadá y Alaska",
+       "w": [
+        "En Egipto",
+        "En Brasil",
+        "En Japón"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "¿Qué significa el nombre «pachyrhinosaurus»?",
+      "a": "«Lagarto de nariz gruesa»",
+      "w": [
+       "«Cabeza con cuernos»",
+       "«Lagarto del norte»",
+       "«Lagarto hipopótamo»"
+      ],
+      "x": "«Pachy» significa grueso y «rhino», nariz. Tenía un macizo bulto de hueso en la nariz, quizá para dar cabezazos. Las mismas raíces están en «paquidermo» y «rinoceronte».",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Antes y después de los dinosaurios",
+   "items": [
+    {
+     "id": "pangaea",
+     "e": "🌍",
+     "name": "Pangea",
+     "fact": "Cuando vivieron los primeros dinosaurios, todos los continentes estaban unidos en uno solo, Pangea. Luego se partió y los continentes se fueron separando poco a poco.",
+     "qs": [
+      {
+       "q": "¿Cómo se llamaba el antiguo supercontinente donde vivieron los primeros dinosaurios?",
+       "a": "Pangea",
+       "w": [
+        "Gondwana-Laurasia",
+        "Atlántida",
+        "Eurasia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué se encuentran los mismos fósiles en África y Sudamérica?",
+       "a": "Esos continentes estuvieron unidos",
+       "w": [
+        "Los animales cruzaron el océano a nado",
+        "Los llevó el viento",
+        "Es casualidad"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "¿Quién propuso por primera vez la deriva continental en 1912?",
+      "a": "Alfred Wegener",
+      "w": [
+       "Charles Lyell",
+       "Georges Cuvier",
+       "Alexander von Humboldt"
+      ],
+      "x": "El meteorólogo Alfred Wegener se fijó en que las costas de África y Sudamérica encajan como piezas de un puzle. Se rieron de él, pero en los años sesenta la tectónica de placas le dio la razón.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "permian",
+     "e": "☠️",
+     "name": "La Gran Mortandad",
+     "fact": "La peor extinción de la historia ocurrió hace 252 millones de años, antes de los dinosaurios. Murió cerca del 90 % de las especies marinas. Probablemente la causaron enormes erupciones en Siberia.",
+     "qs": [
+      {
+       "q": "¿Qué extinción fue la mayor de la historia de la Tierra?",
+       "a": "La del Pérmico, antes de los dinosaurios",
+       "w": [
+        "La de los dinosaurios",
+        "La de los mamuts",
+        "La de la Edad de Hielo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué parte de las especies marinas murió en la gran extinción del Pérmico?",
+       "a": "Cerca del 90 %",
+       "w": [
+        "Cerca del 10 %",
+        "Cerca del 50 %",
+        "Todas sin excepción"
+       ],
+       "lv": 3
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "Según la teoría principal, ¿qué causó la gran extinción del Pérmico?",
+      "a": "Enormes erupciones en Siberia",
+      "w": [
+       "Un asteroide que cayó en México",
+       "Una glaciación",
+       "Una supernova"
+      ],
+      "x": "Los Traps Siberianos son coladas de lava que cubren millones de kilómetros cuadrados. Los volcanes soltaron tanto dióxido de carbono que el planeta se recalentó y los océanos se acidificaron y se quedaron sin oxígeno.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "meganeura",
+     "e": "🪰",
+     "name": "Meganeura",
+     "fact": "La meganeura era una libélula del tamaño de un cuervo que vivió hace 300 millones de años. Esos gigantes podían existir porque el aire tenía más oxígeno que hoy.",
+     "qs": [
+      {
+       "q": "¿Qué tamaño tenía la antigua libélula meganeura?",
+       "a": "Como un cuervo, con unos 70 cm de alas abiertas",
+       "w": [
+        "Como una mosca",
+        "Como un águila, con 3 m de alas",
+        "Como una abeja"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué creen los científicos que permitió a los insectos antiguos ser tan enormes?",
+       "a": "Más oxígeno en el aire",
+       "w": [
+        "Que no había aves y los inviernos eran cálidos",
+        "Flores enormes",
+        "Menos gravedad"
+       ],
+       "lv": 4
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "¿En qué periodo, el de los bosques de carbón, vivió la meganeura?",
+      "a": "El Carbonífero",
+      "w": [
+       "El Cretácico",
+       "El Jurásico",
+       "El Cámbrico"
+      ],
+      "x": "Los bosques de licopodios y colas de caballo gigantes del Carbonífero se convirtieron después en yacimientos de carbón, de ahí su nombre. La meganeura volaba por esos bosques.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "dunkleosteus",
+     "e": "🐟",
+     "name": "Dunkleosteus",
+     "fact": "El dunkleosteus era un pez acorazado de hasta 6 metros, un depredador de los mares de hace 370 millones de años. En vez de dientes tenía cuchillas de hueso afiladas. Los fósiles famosos son de Ohio.",
+     "qs": [
+      {
+       "q": "¿Qué tenía el dunkleosteus en vez de dientes?",
+       "a": "Cuchillas de hueso afiladas",
+       "w": [
+        "Miles de dientecillos",
+        "Un pico blando",
+        "Nada, tragaba a sus presas enteras"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué cubría la cabeza del dunkleosteus?",
+       "a": "Una armadura de hueso",
+       "w": [
+        "Plumas",
+        "Pelo",
+        "Solo piel"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "¿Hace cuántos millones de años vivió el dunkleosteus?",
+      "a": "Unos 370",
+      "w": [
+       "Unos 70",
+       "Unos 3",
+       "Unos 1000"
+      ],
+      "x": "El dunkleosteus vivió en el Devónico, la «edad de los peces». Aún no había dinosaurios, y la tierra firme apenas empezaba a cubrirse de bosques.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "megatherium",
+     "e": "🦥",
+     "name": "Megaterio",
+     "fact": "El megaterio era un perezoso gigante, alto como un elefante, que vivió en Sudamérica hasta hace unos 10 000 años. Se ponía de pie sobre las patas traseras para alcanzar las hojas.",
+     "qs": [
+      {
+       "q": "¿Con qué animal actual estaba emparentado el megaterio?",
+       "a": "El perezoso",
+       "w": [
+        "El oso",
+        "El elefante",
+        "El canguro"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde vivía el megaterio?",
+       "a": "En Sudamérica",
+       "w": [
+        "En África",
+        "En Australia",
+        "En Siberia"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "¿Qué famoso científico encontró huesos de perezoso gigante en su viaje alrededor del mundo?",
+      "a": "Charles Darwin",
+      "w": [
+       "Isaac Newton",
+       "Dmitri Mendeléyev",
+       "Carlos Linneo"
+      ],
+      "x": "En 1832 Darwin desenterró en Argentina huesos de megaterio y otros animales extintos. Su parecido con los perezosos actuales le dio la idea de que las especies cambian con el tiempo.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cavebear",
+     "e": "🐻",
+     "name": "Oso de las cavernas",
+     "fact": "El oso de las cavernas era más grande que el oso pardo y vivió en Europa en la Edad de Hielo. Comía sobre todo plantas y se extinguió hace unos 25 000 años.",
+     "qs": [
+      {
+       "q": "¿Qué comía sobre todo el oso de las cavernas?",
+       "a": "Plantas",
+       "w": [
+        "Solo carne",
+        "Peces",
+        "Insectos"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Por qué se llama oso de las cavernas?",
+       "a": "Sus huesos aparecen en las cuevas donde pasaba el invierno",
+       "w": [
+        "Excavaba cuevas con las garras",
+        "Vivía solo bajo tierra",
+        "La gente lo pintaba en las cuevas"
+       ],
+       "lv": 2
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "¿Por qué se hallan en las cuevas los huesos de miles de osos de las cavernas?",
+      "a": "Muchos osos murieron allí hibernando durante miles de años",
+      "w": [
+       "La gente los acorralaba allí al cazar",
+       "Los atraparon derrumbes",
+       "Los osos iban allí a morir por costumbre"
+      ],
+      "x": "Las cuevas sirvieron de guarida durante miles de años seguidos. Los osos viejos, enfermos y jóvenes no sobrevivían al invierno, y sus huesos se acumularon en capas. Por eso hay tantos esqueletos, aunque a la vez solo vivían allí unos pocos osos.",
+      "lv": 4
+     }
+    }
+   ]
+  }
+ ]
+}
