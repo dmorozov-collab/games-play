@@ -150,3 +150,144 @@ derivative work: Atlantictire (talk), Public domain
 - 135 sport:baseball: Pitcher and batter in youth league.jpg, Kathy, CC BY 2.0
 - 136 sport:miracle: EmpireStateWinterGames2020OpeningCeremony.jpg, DanielPenfield, CC BY-SA 4.0
 - 137 sport:uswnt: 2019 US Women's U-23 national soccer team players.jpg, Dana Orlosky, CC BY 2.0
+
+# Real pictures of local cards (set es), sheet img/cards_es.webp, Wikimedia Commons
+
+- 0 art:meninas: Las Meninas, by Diego Velázquez, from Prado in Google Earth.jpg, Diego Velázquez, Public domain
+- 1 art:fusilamientos: El Tres de Mayo, by Francisco de Goya, from Prado thin black margin.jpg, El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg: Francisco de Goya
+derivative work: Papa Lima Whis, Public domain
+- 2 art:orgaz: El entierro del señor de Orgaz - El Greco.jpg, El Greco, Public domain
+- 3 art:rodrigo: Vista del palacio de Aranjuez desde el jardín del Parterre, España - 20120919.jpg, Timyoud (Tim Youd), CC BY-SA 3.0 es
+- 4 art:guitarra: Classical Guitar two views2.png, User:Martin Möller, CC BY-SA 2.0 de
+- 5 art:alhambra: Stucco ceiling, Patio de los Leones, Alhambra, Granada, Spain, crop.jpg, Jebulon, CC0
+- 6 art:acueducto: Acueducto de Segovia 01.jpg, David Corral Gadea, CC BY-SA 3.0 es
+- 7 art:prado: Museo del Prado 00 Fachada 1a.jpg, Oilisab, CC BY-SA 4.0
+- 8 art:colon: Palacio Municipal de La Plata 20..JPG, Danielsantiago9128, CC BY-SA 3.0
+- 9 art:sorolla: Joaquín Sorolla y Bastida - Strolling along the Seashore - Google Art Project.jpg, Joaquín Sorolla, Public domain
+- 10 art:frida: Guillermo Kahlo - Self-portrait - Google Art Project.jpg, Guillermo Kahlo (October 26, 1871 - April 14, 1941) – Photographer (German) Born in Baden, Germany. Died in Mexico City,, Public domain
+- 11 art:rivera: Patio Central en Palacio Nacional Mexico 2019.jpg, Drkgk, CC0
+- 12 art:dali: Teatre-Museu Dalí (Figueres) 10.jpg, Maksim Sokolov (maxergon.com), CC BY-SA 4.0
+- 13 art:miro: Eingang Fundació Joan Miró 2013.jpg, Felix König, CC BY 3.0
+- 14 art:botero: Medellín, Plaza Botero, 2023-07 CN-01.jpg, Steffen Schmitz (more photos), CC BY-SA 4.0
+- 15 art:vizcaya: Zubia jun.jpg, Javier Mediavilla Ezquibela
+
+
+ Esta imagen tiene una licencia libre (que puedes ver abajo), pero si la usas fuera de los, CC BY-SA 2.0
+- 16 body:servet: Hans Holbein the Younger, self-portrait.jpg, Hans Holbein the Younger, Public domain
+- 17 body:balmis: Francisco Javier Balmis.JPG, No machine-readable author provided. Kokoo assumed (based on copyright claims)., CC BY-SA 2.5
+- 18 cinema:bunuel: Madrid (49191190833).jpg, Jeremy Thompson from Los Angeles, California, CC BY 2.0
+- 20 cinema:almodovar: Pedro Almodóvar-69720 (cropped).jpg, Harald Krichel, CC BY-SA 4.0
+- 21 cinema:laberinto: Guillermo del Toro 2023 (cropped).jpg, Boungawa, CC BY-SA 4.0
+- 22 cinema:cantinflas: Mario Moreno - Cantinflas-2.jpg, Iberia Airlines, CC BY 2.0
+- 23 cinema:welcome: Guadalix de la Sierra.jpg, Garcellor, CC BY-SA 4.0
+- 24 cinema:secreto: Juan José Camapanella 2019.jpg, Secretaría de Cultura de la Nación, CC BY-SA 2.0
+- 25 cinema:roma: Graffiti en la Colonia Roma en la Ciudad de México.jpg, Gladysgara, CC BY-SA 4.0
+- 26 cinema:goya: Autorretrato Goya 1815.jpg, Francisco Goya, Public domain
+- 28 cinema:steamboat: Steamboat Willie 1928 Poster.png, Walt Disney / Ub Iwerks, Public domain
+- 29 cinema:coco: Día de Muertos marigolds in the lobby, Conjunto Aristos, October 2026.jpg, Keizers, CC BY-SA 4.0
+- 31 cinema:simpsons: MattGroening-byPhilipRomano.jpg, PhilipRomanoPhoto, CC BY 4.0
+- 34 cook:tortilla: Tortilla de patata - San Sebastián.jpg, Kent Wang, CC BY-SA 2.0
+- 35 cook:gazpacho: Gazpacho andaluz (7574559376).jpg, Lablascovegmenu from London, CC BY 2.0
+- 36 cook:churros: Chocolate con churros (27343655726).jpg, Joy, CC BY 2.0
+- 37 cook:mole: Mole Poblano.jpg, Melissa Doroquez, CC BY-SA 2.0
+- 38 cook:ceviche: Ceviche peruano es inscrita en la Lista Representativa de Patrimonio Cultural Inmaterial de la Humanidad - 53381967964.jpg, MINISTERIO DE LA PRODUCCIÓN - PRODUCE, Public domain
+- 39 cook:dulcedeleche: DulceDeLeche.jpg, audinou from Paris, France, CC BY 2.0
+- 40 dino:mncn: Madrid MNCN-Megatherium americanum2.jpg, Xauxa Håkan Svensson, CC BY-SA 3.0
+- 41 hist:alandalus: Arcos interiores Mezquita de Córdoba 04.jpg, Markanga, CC BY-SA 3.0 es
+- 42 hist:reconquista: De Heilige grot van Covadonga.jpg, Coralma*, CC BY-SA 4.0
+- 44 hist:santiago: Santiago cathedral 2021.jpg, Fernando, CC BY-SA 4.0
+- 45 hist:orellana: Amazon River - 2018.jpg, Alexander Gerst, CC BY-SA 2.0
+- 46 hist:atapuerca: Dolina-Pano-3.jpg, Mario Modesto Mata, CC BY-SA 3.0
+- 47 hist:altamira: Altamira, bison, museum.JPG, HTO, Public domain
+- 48 hist:catolicos: Emanuel Gottlieb Leutze - Columbus Before the Queen.JPG, Emanuel Leutze, Public domain
+- 49 hist:armada: Defeat of the Spanish Armada, 8 August 1588 RMG BHC0264.tiff, Philip James de Loutherbourg, Public domain
+- 50 hist:dosdemayo: El Tres de Mayo, by Francisco de Goya, from Prado thin black margin.jpg, El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg: Francisco de Goya
+derivative work: Papa Lima Whis, Public domain
+- 51 hist:pepa: Constitución de 1812.jpg, CarlosVdeHabsburgo, CC BY-SA 4.0
+- 52 hist:tenochtitlan: Model of Tenochtitlan Ceremonial Center Great Temple (9755406755).jpg, Gary Todd from Xinzheng, China, CC0
+- 53 hist:hidalgo: Miguel Hidalgo con estandarte.jpg, Antonio Fabrés, Public domain
+- 54 hist:bolivar: Portrait of Simón Bolívar by Arturo Michelena.jpg, Arturo Michelena, Public domain
+- 55 hist:sanmartin: Retrato de José de San Martín (Hernandez).jpg, Daniel Hernández Morillo, Public domain
+- 56 hist:juarez: Benito Juarez Presidente.jpg, AnonymousUnknown author, Public domain
+- 57 hist:panama: Miraflores Locks Panama 1914.JPG, Gordon Panoramic Photo Co., Public domain
+- 58 hist:cleopatra: Bust of Cleopatra VII - Altes Museum - Berlin - Germany 2017.jpg, José Luiz, Public domain
+- 59 hist:carlosv: Carlos V en Mühlberg, by Titian, from Prado in Google Earth.jpg, Titian, Public domain
+- 60 hist:guerracivil: Bundesarchiv Bild 183-H25224, Guernica, Ruinen.jpg, Unknown authorUnknown author, CC BY-SA 3.0 de
+- 61 hist:dday: Into the Jaws of Death 23-0455M edit.jpg, Chief Photographer's Mate (CPHoM) Robert F. Sargent, Public domain
+- 62 hist:constitucion78: Palacio de las Cortes, Madrid (Ank Kumar, Infosys Limited) 01.jpg, Ank Kumar, CC BY-SA 4.0
+- 63 hist:mandela: Nelson Mandela-2008 horizontal crop.jpg, https://www.flickr.com/people/34366985@N05, CC BY 2.0
+- 64 inv:peral: Mural del monumento al submarino Peral (20230520 204945).jpg, P4K1T0, CC BY-SA 4.0
+- 66 inv:fregona: Cubell Domestico.jpg, Kippelboy, CC BY-SA 3.0
+- 67 inv:talgo: Tren Talgo, Tembleque.jpg, Andrés Gómez, CC BY-SA 2.0
+- 68 inv:camarena: Ing. Guillermo González Camarena.jpg, JORGE TERRE OLIVA, CC BY-SA 4.0
+- 69 inv:biro: Bic Ballpoint Pen Macro (3676321284).jpg, RussellHarryLee from England, CC BY-SA 2.0
+- 70 inv:torres: Whirlpool Aero Car, Niagara Falls 2026.jpg, Chicken4War, CC BY-SA 4.0
+- 71 lit:platero: Placa Moguer EScultura.jpg, 20150830 jrj y platero2.jpg: ArthurFerna
+derivative work: ArthurFerna (talk), CC BY-SA 4.0
+- 72 lit:pinocho: Pinocchio.jpg, Enrico Mazzanti (1852-1910), Public domain
+- 73 lit:manolito: Madrid - Carabanchel, Vista Alegre, Calle de la Oca, Parroquia San Roque.jpg, Zarateman, CC0
+- 74 lit:selva: Chilean Flamingo at Chungara Lake 01.jpg, Satdeep Gill, CC BY-SA 4.0
+- 75 lit:cervantes: Juan de Jauregui - Retrato de Miguel de Cervantes.jpg, Unsigned; attributed to Juan de Jáuregui y Aguilar (circa 1583 - 1641), Public domain
+- 76 lit:lazarillo: Lazarillo de Tormes.png, Diego Hurtado de Mendoza (Possibly), Public domain
+- 77 lit:lope: 04 retrato lope de vega francisco pacheco.jpg, Alexaneves, CC BY-SA 4.0
+- 78 lit:calderon: Ettenhard-Retrato de Pedro Calderón de la Barca-BNE.jpg, Francisco Antonio de Ettenhard y Abarca, Public domain
+- 80 lit:cid: Burgos - Estatua del Cid 2.jpg, Zarateman, CC BY-SA 3.0
+- 81 lit:tenorio: Federico de Madrazo - Retrato de José Zorrilla y Moral.jpg, Federico de Madrazo y Kuntz, Public domain
+- 82 lit:becquer: Gustavo Adolfo Bécquer (Valeriano Domínguez Bécquer).jpg, Jl FilpoC, CC BY-SA 4.0
+- 83 lit:galdos: Joaquín Sorolla y Bastida - Benito Pérez Galdós - A47 - Hispanic Society of America.jpg, Joaquín Sorolla, Public domain
+- 84 lit:lorca: Lorca (1914).jpg, Unknown authorUnknown author, Public domain
+- 85 lit:machado: Antonio Machado escultura de Teddy Cobeña.jpg, Mariebrighton, CC BY-SA 4.0
+- 86 lit:garciamarquez: Gabriel Garcia Marquez 1984.jpg, F3rn4nd0, edited by Mangostar, CC BY-SA 3.0
+- 87 lit:borges: Jorge Luis Borges 1951, by Grete Stern.jpg, Grete Stern, Public domain
+- 88 lit:neruda: Pablo Neruda 1963.jpg, Unknown (Mondadori Publishers), Public domain
+- 89 lit:mistral: Retrato de Gabriela Mistral.jpg, Juan Francisco González, Public domain
+- 90 lit:martinfierro: Gaucho 1868.jpg, Eugenio Courret, Public domain
+- 91 lit:rulfo: Rulfo por Lyon.jpg, unknown author, Public domain
+- 92 lit:sorjuana: Cuadro de Sor Juana Inés de la Cruz Miguel Cabrera (1750).jpg, OliAzor, CC BY 4.0
+- 93 lit:dario: Ruben Dario retrato BNC 1892.jpg, P. Russ, CC0
+- 94 lit:cortazar: Cortázar (cropped).jpg, Sara Facio, Public domain
+- 95 lit:vargasllosa: Mario Vargas Llosa (crop 2).jpg, power axle, CC BY 2.0
+- 96 lit:allende: Isabel Allende Frankfurter Buchmesse 2015 (cropped).JPG, Lesekreis, CC BY-SA 4.0
+- 97 lit:paz: Octavio Paz 1984.jpg, Rafael Doniz, CC BY-SA 4.0
+- 98 lit:austen: CassandraAusten-JaneAusten(c.1810) hires.jpg, Cassandra Austen, Public domain
+- 99 lit:holmes: Portrait of Sherlock Holmes by Sidney Paget-Cropped.jpg, Sidney Paget 1860-1908, Public domain
+- 100 lit:tolkien: Tolkien in Uniform 1916.jpg, Unknown authorUnknown author, Public domain
+- 101 lit:frankenstein: Frontispiece to Frankenstein 1831.jpg, Theodor von Holst, Public domain
+- 102 lit:crusoe: 05 Illustration by Walter Paget for fine-art Cassell edition (1891) of Robinson Crusoe - by courtesy of British Library.jpg, Walter Paget, Public domain
+- 103 lit:gulliver: Défilé des troupes de Lilliput.jpg, Martien19, CC BY-SA 4.0
+- 104 lit:salgari: Emilio Salgari ritratto.jpg, Unknown authorUnknown author, Public domain
+- 105 lit:mobydick: Moby-Dick FE title page.jpg, The original uploader was Chick Bowen at English Wikipedia., Public domain
+- 106 lit:littleprince: Escatalens - Ecole Publique 'Antoine de Saint-Exupéry'.jpg, Didier Descouens, CC BY-SA 4.0
+- 107 lit:fahrenheit: Ray Bradbury (1975).jpg, Alan Light, CC BY 2.0
+- 108 lit:oldman: Ernest Hemingway 1950.jpg, Not specified, owned by John F. Kennedy library, Public domain
+- 109 lit:anafrank: AnneFrankHouseAmsterdamtheNetherlands.jpg, Massimo Catarinella, CC BY-SA 3.0
+- 110 lit:laforet: Carrer d'Aribau (tram final-Via Augusta).jpg, Jove, CC0
+- 111 lit:miserables: Cosette-sweeping-les-miserables-emile-bayard-1862.jpg, Émile Bayard, Public domain
+- 112 lit:warpeace: L.N.Tolstoy Prokudin-Gorsky.jpg, Sergei Prokudin-Gorskii, Public domain
+- 113 lit:crime: Dostoevsky 1879.jpg, Constantin Shapiro, Public domain
+- 114 lit:dante: Domenico-Di-Michelino-Dante-and-the-Three-Kingdoms.jpg, Domenico di Michelino / After Alesso Baldovinetti, CC0
+- 115 lit:odisea: Ulysses and Penelope.jpg, Francesco Primaticco, Public domain
+- 116 lit:metamorfosis: Franz Kafka, 1923.jpg, Unknown photographer, Public domain
+- 117 music:falla: Manuel de Falla 0278.jpg, Draceane, CC BY-SA 4.0
+- 118 music:cajon: Homemade cajón.jpg, Luislema, CC BY-SA 4.0
+- 119 music:shakira: Shakira in concert 2.jpg, martinvarsavsky from Madrid, Spain, CC BY 2.0
+- 120 music:cielito: Wikipedia 10 Guadalajara - Mariachi.jpg, Elidealista, CC0
+- 121 music:gardel: Carlos Gardel en París, año 1923.jpg, Unidentified photographer, Public domain
+- 122 myth:pachamama: Pachacamac Temple.jpg, No machine-readable author provided. Xauxa assumed (based on copyright claims)., CC BY 2.5
+- 123 myth:cuelebre: Cuelebre.jpg, Amasuela - Luis Lafuente Agudín, CC BY 4.0
+- 124 myth:eldorado: Muisca raft Legend of El Dorado Offerings of gold.jpg, Andrew Bertram, CC BY-SA 1.0
+- 125 newyear:reyes: Cabalgata de Reyes Magos 2022-JErez-P1600197.jpg, El Pantera, CC BY-SA 4.0
+- 126 newyear:roscon: Galette Frangipane 2021.jpg, Benh LIEU SONG (Flickr), CC BY-SA 4.0
+- 127 newyear:belen: Belén navideño, tradiciones cristianas (Tivissa).jpg, Juan Emilio Prades Bel, CC BY-SA 4.0
+- 128 newyear:loteria: Lotería de Navidad, de Franzen.jpg, Christian Franzen, Public domain
+- 129 newyear:posadas: Piñata Artesanal Navideña, Acolman.jpg, Subsecretaría de Turismo. Estado de México, CC BY-SA 4.0
+- 130 newyear:olentzero: Olentzaro Bagatzako kalean.jpg, Javier Mediavilla Ezquibela, CC BY 2.5
+- 131 newyear:timessquare: Times Square Ball from above.jpg, Anthony Quintano, CC BY 2.0
+- 132 newyear:villancico: Zambomba-PeñaAmigosCañizo-Jerez-P1010344.JPG, El Pantera, CC BY-SA 4.0
+- 135 newyear:polarexpress: Hermannstadt (Sibiu)-Steam locomotive museum-snow blower(Schneeschleuder)-03ASD.jpg, Asurnipal, CC BY-SA 4.0
+- 137 science:cajal: Santiago Ramón y Cajal (1852-1934) portrait (restored).jpg, Original photo is anonymous although published by Clark University in 1899. Restoration by Garrondo, Public domain
+- 138 science:cierva: Cierva C.30 (5381508461).jpg, Hugh Llewelyn, CC BY-SA 2.0
+- 139 sport:clasico: Estadio Santiago Bernabéu - 01.jpg, Carlos Delgado, CC BY-SA 3.0
+- 140 sport:nadal: Rafael Nadal en 2024 (cropped).jpg, Barcex, CC BY-SA 4.0
+- 141 sport:pelota: Ibarra (Aramayona), frontón de pelota vasca 02.JPG, Zarateman, CC0
+- 142 sport:messi: FWC 2018 - Group D - ARG v ISL - Messi penalty kick.jpg, Voltmetro, CC BY-SA 4.0

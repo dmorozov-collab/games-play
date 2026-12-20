@@ -33,14 +33,14 @@ BAD = re.compile(r'(non-?commercial|\bnc\b|\bnd\b|fair use|logo|trademark)', re.
 def api(**p):
     p.update(format='json', formatversion=2)
     req = urllib.request.Request(API + '?' + urllib.parse.urlencode(p), headers={'User-Agent': UA})
-    for i in range(3):
+    for i in range(6):
         try:
             d = json.load(urllib.request.urlopen(req, timeout=40))
             if 'error' in d:  # e.g. cirrussearch-too-busy-error: wait and retry
                 raise RuntimeError(d['error'].get('code', 'api error'))
             return d
         except Exception as e:  # rate limit, busy search or network hiccup
-            time.sleep(5 * (i + 1)); err = e
+            time.sleep((30 if '429' in str(e) else 5) * (i + 1)); err = e
     raise err
 
 
