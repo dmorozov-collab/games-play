@@ -423,3 +423,111 @@ derivative work: MachoCarioca, CC BY-SA 3.0
 - 140 sport:maracana: Estádio do Maracanã 10.10.jpg, Marcelo.lopez017, CC BY-SA 4.0
 - 142 sport:capoeira: Jogar capoëra ou danse de la guerre.jpg, Johann Moritz Rugendas, Public domain
 - 143 sport:marta: Marta Vieira da Silva 2013.jpg, Anders Henrikson, CC BY 2.0
+
+# Real pictures of local cards (set de), sheet img/cards_de.webp, Wikimedia Commons
+
+- 0 art:wanderer: Caspar David Friedrich - Wanderer above the sea of fog.jpg, Caspar David Friedrich, Public domain
+- 1 art:poet: Carl Spitzweg - Der arme Poet (Neue Pinakothek).jpg, Carl Spitzweg, Public domain
+- 2 art:gesandten: Hans Holbein the Younger - The Ambassadors - Google Art Project.jpg, Hans Holbein the Younger, Public domain
+- 3 art:hildegard: Hildegard von Bingen (cropped).jpg, Unknown authorUnknown author, Public domain
+- 4 art:akkordeon: Blind accordion player.jpg, Tomascastelazo, CC BY-SA 3.0
+- 5 art:hermann: Hermannsdenkmal 160707-003.jpg, Hubert Berberich (HubiB), CC BY 3.0
+- 6 art:brandenburg: Brandenburger Tor nachts.jpg, Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0
+- 7 art:museumsinsel: Berlin Museumsinsel Fernsehturm.jpg, Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0
+- 8 art:semperoper: Semperoper at night.jpg, Sebastian Terfloth User:Sese_Ingolstadt, CC BY-SA 3.0
+- 11 art:modersohn: Paula Modersohn-Becker - Self-portrait with hat and veil - Google Art Project.jpg, Paula Modersohn-Becker, Public domain
+- 12 art:riemenschneider: Tilmann Riemenschneider der Heilig-Blut-Altar in Rothenburg ob der Tauber 01.jpg, Holger Uwe Schmitt, CC BY-SA 4.0
+- 13 art:sanssouci: 20220810 Schloss Sanssouci 10.jpg, Flocci Nivis, CC BY 4.0
+- 14 art:bauhaus: 6265 Dessau.JPG, Spyrosdrakopoulos, CC BY-SA 4.0
+- 15 art:neuschwanstein: Schloss Neuschwanstein (45 mm).jpg, AuHaidhausen, CC BY 4.0
+- 16 body:behring: Emil Behring 1896 Neapel.jpg, L. Lamarra, Neapel, Public domain
+- 17 body:ehrlich: Paul Ehrlich 3.jpg, Eduard Blum, CC BY 4.0
+- 27 cinema:berlinale: BerlinalePalast.jpg, Martin Kraft, CC BY-SA 2.5
+- 28 cinema:coco: Día de Muertos marigolds in the lobby, Conjunto Aristos, October 2026.jpg, Keizers, CC BY-SA 4.0
+- 29 cinema:steamboat: Earlypete.jpg, Walt Disney / Ub Iwerks, Public domain
+- 31 cinema:simpsons: MattGroening-byPhilipRomano.jpg, PhilipRomanoPhoto, CC BY 4.0
+- 35 cook:currywurst: Curryking-4612.jpg, Superbass, CC BY-SA 4.0
+- 36 cook:blackforest: 020210306 133743 Schwarzwälder Kirschtorte.jpg, Silar, CC BY-SA 4.0
+- 37 cook:spaetzle: Spätzle mit etwas Butter.jpg, No machine-readable author provided. BetacommandBot assumed (based on copyright claims)., CC BY-SA 3.0
+- 38 cook:schnitzel: Wiener-Schnitzel02.jpg, Kobako, CC BY-SA 2.5
+- 39 cook:sauerkraut: 02021 0635 (2) Sauerkraut with salmon.jpg, Silar, CC BY-SA 4.0
+- 40 dino:naturkunde: Museum für Naturkunde (36556352434).jpg, Shadowgate from Novara, ITALY, CC BY 2.0
+- 42 hist:canossa: Schwoiser Heinrich vor Canossa.jpg, Eduard Schwoiser (1826 — 1902), Public domain
+- 43 hist:peste: The Triumph of Death by Pieter Bruegel the Elder.jpg, Pieter Bruegel the Elder, Public domain
+- 44 hist:marcopolo: Frontispice édition de Nuremberg 1477 (cropped).png, Unknown authorUnknown author, Public domain
+- 45 hist:humboldt: Stieler, Joseph Karl - Alexander von Humboldt - 1843.jpg, Joseph Karl Stieler, Public domain
+- 46 hist:luther: Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg, Lucas Cranach the Elder, Public domain
+- 47 hist:hanse: Holstentor in Lübeck 2015.jpg, Christian Wolf (www.c-w-design.de), CC BY-SA 3.0 de
+- 48 hist:dreissig: Lucas Vorsterman the Elder - Jacobus Callot - B1977.14.10512 - Yale Center for British Art.jpg, After Anthony van Dyck / Lucas Vorsterman the Elder, CC0
+- 49 hist:koelnerdom: Kölner Dom nachts 2013.jpg, Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0 de
+- 50 hist:friedrich: Friedrich der Große (1781 or 1786) - Google Art Project.jpg, Anton Graff, Public domain
+- 51 hist:fugger: Albrecht Dürer, Bildnis Jakob Fugger der Reiche, c1520. BSTGS 717.jpg, Albrecht Dürer, CC BY-SA 4.0
+- 52 hist:eisenbahn: Adler May 2008 Fuerth 3.jpg, Magnus Gertkemper, CC BY-SA 3.0
+- 53 hist:revolution1848: 1848 Delius Abgeordnete Paulskirche anagoria.JPG, Gerhard Delius, Public domain
+- 54 hist:bismarck: Herbert von Bismarck (C.W.Allers, 1892).jpg, Christian Wilhelm Allers, Public domain
+- 55 hist:auswanderung: 2021-08-16 Die Auswanderer 01.JPG, Bärbel Miemietz, CC BY-SA 4.0
+- 56 hist:kindergarten: Friedrich Fröbel.jpg, Verlag A.Pichlers Witwe und Sohn, Public domain
+- 57 hist:weimar: Weimar Theater.jpg, Andreas Trepte, CC BY-SA 2.5
+- 58 hist:cleopatra: Bust of Cleopatra VII - Altes Museum - Berlin - Germany 2017.jpg, José Luiz, Public domain
+- 60 hist:dday: Into the Jaws of Death 23-0455M edit.jpg, Chief Photographer's Mate (CPHoM) Robert F. Sargent, Public domain
+- 63 hist:einheit: Juggling on the Berlin Wall 1a.jpg, Juggling_on_the_Berlin_Wall_1.jpg: Yann Forget
+derivative work: Durova (talk), CC BY-SA 3.0
+- 64 inv:lilienthal: Alex Krajewsky Otto Lilienthal Gleitflug 1893.jpg, Alex Krajewski, Public domain
+- 65 inv:diesel: Rudolf Diesel2.jpg, Unknown authorUnknown author, Public domain
+- 66 inv:mp3: NETrax mp3 player with docking station.png, Tnoack1, CC BY-SA 4.0
+- 67 inv:zuse: Z3 Deutsches Museum b.jpg, File:Z3 Deutsches Museum.JPG: Venusianer at German Wikipedia
+derivative work: Georgfotoart, CC BY-SA 3.0
+- 69 inv:aspirin: Aspirin-Fläschchen.jpg, Bayer AG, CC BY-SA 3.0
+- 70 inv:filter: Kaffeefilter.jpg, Elke Wetzig (Elya), CC BY-SA 3.0
+- 71 lit:pinocho: Pinocchio.jpg, Enrico Mazzanti (1852-1910), Public domain
+- 72 lit:grimm: Alte Nationalgalerie-Jerichau-Baumann-Gebrüder Grimm DSC8174.jpg, Elisabeth Baumann, Public domain
+- 74 lit:maxmoritz: Max und Moritz (Busch) 084.png, Wilhelm Busch, Public domain
+- 80 lit:pippi: ALV, Villa Villekulla och Hoppetossa.jpg, Albin Olsson, CC BY-SA 4.0
+- 81 lit:goethe: Joseph Karl Stieler portrait de Johann Wolfgang von Goethe.jpg, Joseph Karl Stieler, Public domain
+- 82 lit:faust: Faust MET Delacroix Faust 17-12.jpg, Eugène Delacroix / Johann Wolfgang von Goethe / Charles Étienne Pierre Motte, CC0
+- 83 lit:werther: -1- Die Leiden des jungen Werthers. Erstdruck.jpg, © Foto H.-P.Haack (H.-P.Haack), CC BY 3.0
+- 84 lit:schiller: Anton Graff 1765.jpg, Anton Graff, Public domain
+- 85 lit:tell: 2019 Tell Monument Statue (Telldenkmal) Altdorf Uri Switzerland Ank Kumar Infosys Limited 07.jpg, Ank Kumar, CC BY-SA 4.0
+- 86 lit:heine: Heinrich Heine-Oppenheim.jpg, Moritz Daniel Oppenheim, Public domain
+- 87 lit:hoffmann: Fritz Cremer, photographed by Johannes Riemann, January 1955.jpg, Johannes Riemann, CC BY-SA 4.0
+- 88 lit:fontane: Theodor Fontane Breitbach.jpg, Carl Breitbach, Public domain
+- 89 lit:droste: Droste-Hülshoff 2.jpg, Johann Sprick, Public domain
+- 90 lit:karlmay: Karl May edit.jpg, Erwin Raupp, Public domain
+- 91 lit:muenchhausen: Münchhausen-AWille.jpg, August von Wille, Public domain
+- 92 lit:buechner: Georg Büchner - Franzos-Werkausgabe !04.jpg, Georg Büchner, Public domain
+- 93 lit:metamorfosis: Franz Kafka, 1923.jpg, Unknown photographer, Public domain
+- 94 lit:thomasmann: Thomas Mann 1937.jpg, Carl Van Vechten, Public domain
+- 95 lit:hesse: Hermann Hesse Der Steppenwolf 1927.jpg, © Foto H.-P.Haack (H.-P.Haack).  Das Foto darf für wissenschaftliche oder populärwissenschaftliche Publikationen gebühre, Public domain
+- 96 lit:brecht: Bundesarchiv Bild 183-W0409-300, Bertolt Brecht.jpg, Kolbe, Jörg, CC BY-SA 3.0 de
+- 98 lit:anafrank: AnneFrankHouseAmsterdamtheNetherlands.jpg, Massimo Catarinella, CC BY-SA 3.0
+- 99 lit:austen: CassandraAusten-JaneAusten(c.1810) hires.jpg, Cassandra Austen, Public domain
+- 100 lit:holmes: Portrait of Sherlock Holmes by Sidney Paget-Cropped.jpg, Sidney Paget 1860-1908, Public domain
+- 101 lit:tolkien: Tolkien in Uniform 1916.jpg, Unknown authorUnknown author, Public domain
+- 102 lit:frankenstein: Frontispiece to Frankenstein 1831.jpg, Theodor von Holst, Public domain
+- 103 lit:crusoe: 05 Illustration by Walter Paget for fine-art Cassell edition (1891) of Robinson Crusoe - by courtesy of British Library.jpg, Walter Paget, Public domain
+- 104 lit:gulliver: Défilé des troupes de Lilliput.jpg, Martien19, CC BY-SA 4.0
+- 105 lit:mobydick: Moby-Dick FE title page.jpg, The original uploader was Chick Bowen at English Wikipedia., Public domain
+- 106 lit:littleprince: Escatalens - Ecole Publique 'Antoine de Saint-Exupéry'.jpg, Didier Descouens, CC BY-SA 4.0
+- 107 lit:fahrenheit: Ray Bradbury (1975).jpg, Alan Light, CC BY 2.0
+- 111 lit:miserables: Cosette-sweeping-les-miserables-emile-bayard-1862.jpg, Émile Bayard, Public domain
+- 112 lit:warpeace: L.N.Tolstoy Prokudin-Gorsky.jpg, Sergei Prokudin-Gorskii, Public domain
+- 113 lit:crime: Dostoevsky 1879.jpg, Constantin Shapiro, Public domain
+- 114 lit:dante: Domenico-Di-Michelino-Dante-and-the-Three-Kingdoms.jpg, Domenico di Michelino / After Alesso Baldovinetti, CC0
+- 115 lit:odisea: Ulysses and Penelope.jpg, Francesco Primaticco, Public domain
+- 116 lit:lessing: Gotthold Ephraim Lessing Kunstsammlung Uni Leipzig.jpg, Anton Graff, Public domain
+- 117 music:brahms: Johannes Brahms portrait.jpg, C. Brasch, Berlin, Public domain
+- 118 music:alphorn: Alphorn player in Wallis.jpg, Hans Hillewaert, CC BY-SA 3.0
+- 119 music:luftballons: Red balloons in the Philippines 10.jpg, Zarate123, CC BY-SA 4.0
+- 121 music:clara: Franz Hanfstaengl - Clara Schumann (1857, Zeno).jpg, Franz Hanfstaengl, Public domain
+- 122 myth:siegfried: Siegfried and the Twilight of the Gods p 062.jpg, Arthur Rackham, Public domain
+- 123 myth:ruebezahl: Moritz von Schwind 008.jpg, Moritz von Schwind, Public domain
+- 124 myth:loreley: 1981er St.Goarshäuser Loreley Felsen Loreley-Kellerei.jpg, Jacquesverlaeken, CC BY-SA 4.0
+- 126 newyear:markt: Christkindlesmarkt nuernberg.jpg, Roland Berger, CC BY-SA 3.0
+- 128 newyear:christkind: 2019 Sternstunden-Gala - Nuernberger Christkind - by 2eight - ZSC6024.jpg, Stefan Brending (2eight), CC BY-SA 3.0 de
+- 129 newyear:stollen: Stollen-Dresdner Christstollen.jpg, Gürgi, Public domain
+- 130 newyear:presepio: Lapinha e presépio tradicional em escadinha, Lombo dos Palheiros, São Roque do Faial, Madeira- 2017-12-31 - IMG 6204.jpg, Paulo SP/ Wikimedia, CC BY 4.0
+- 131 newyear:timessquare: Times Square Ball from above.jpg, Anthony Quintano, CC BY 2.0
+- 132 newyear:noitefeliz: Franz Xaver Gruber (1787-1863).jpg, Sebastian Stief, Public domain
+- 135 newyear:polarexpress: Hermannstadt (Sibiu)-Steam locomotive museum-snow blower(Schneeschleuder)-03ASD.jpg, Asurnipal, CC BY-SA 4.0
+- 137 science:koch: Robert Koch.jpg, Wilhelm Fechner, Public domain
+- 139 space:kourou: Ariane 5ECA on its launch platform on its way to lauch pad ELA-3.jpg, elisabetta_monaco from Munich, Germany, CC BY 2.0
