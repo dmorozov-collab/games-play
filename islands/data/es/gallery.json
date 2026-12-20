@@ -1,0 +1,684 @@
+{
+"paintings": [
+{
+"id": "mona",
+"t": "La Gioconda (Mona Lisa)",
+"a": "Leonardo da Vinci",
+"y": 1503,
+"s": "Alto Renacimiento",
+"tier": 1,
+"f": "Leonardo trabajó en la Gioconda durante años y la llevaba siempre consigo. En 1911 la robaron del Louvre y estuvo desaparecida dos años.",
+"lv": 1
+},
+{
+"id": "starry",
+"t": "La noche estrellada",
+"a": "Vincent van Gogh",
+"y": 1889,
+"s": "Postimpresionismo",
+"tier": 1,
+"f": "Van Gogh pintó «La noche estrellada» de memoria, a partir de la vista desde su ventana en el sanatorio de Saint-Rémy. Él mismo la consideraba un fracaso.",
+"lv": 1
+},
+{
+"id": "sunflowers",
+"t": "Los girasoles",
+"a": "Vincent van Gogh",
+"y": 1888,
+"s": "Postimpresionismo",
+"tier": 1,
+"f": "Van Gogh pintó su serie de girasoles para decorar la habitación de su amigo Paul Gauguin en Arlés.",
+"lv": 1
+},
+{
+"id": "impression",
+"t": "Impresión, sol naciente",
+"a": "Claude Monet",
+"y": 1872,
+"s": "Impresionismo",
+"tier": 1,
+"f": "Un crítico se burló del título de este cuadro y llamó a los pintores «impresionistas». Así recibió su nombre todo un movimiento.",
+"lv": 1
+},
+{
+"id": "pearl",
+"t": "La joven de la perla",
+"a": "Johannes Vermeer",
+"y": 1665,
+"s": "Siglo de Oro neerlandés",
+"tier": 1,
+"f": "No es el retrato de una joven real, sino una «tronie», un estudio de un rostro con un traje exótico. Nadie sabe quién posó.",
+"lv": 1
+},
+{
+"id": "scream",
+"t": "El grito",
+"a": "Edvard Munch",
+"y": 1893,
+"s": "Expresionismo",
+"tier": 1,
+"f": "Munch hizo varias versiones de «El grito» en óleo, pastel y grabado. Una versión al pastel se vendió por unos 120 millones de dólares.",
+"lv": 1
+},
+{
+"id": "kiss",
+"t": "El beso",
+"a": "Gustav Klimt",
+"y": 1908,
+"s": "Modernismo",
+"tier": 1,
+"f": "Klimt usó pan de oro de verdad en «El beso». Es la cumbre de su «período dorado».",
+"lv": 1
+},
+{
+"id": "nightwatch",
+"t": "La ronda de noche",
+"a": "Rembrandt",
+"y": 1642,
+"s": "Barroco",
+"tier": 1,
+"f": "En realidad es una escena de día: la llamaron «La ronda de noche» porque el barniz viejo se había oscurecido mucho.",
+"lv": 1
+},
+{
+"id": "ninthwave",
+"t": "La novena ola",
+"a": "Iván Aivazovski",
+"y": 1850,
+"s": "Romanticismo",
+"tier": 1,
+"f": "Los marineros creían que la novena ola de una tormenta es la más peligrosa. Aivazovski pintaba el mar de memoria.",
+"lv": 1
+},
+{
+"id": "pinemorning",
+"t": "Mañana en un bosque de pinos",
+"a": "Iván Shishkin",
+"y": 1889,
+"s": "Realismo",
+"tier": 1,
+"f": "Los osos del cuadro de Shishkin los pintó Konstantín Savitski, pero luego se borró su firma.",
+"lv": 1
+},
+{
+"id": "blacksquare",
+"t": "Cuadrado negro",
+"a": "Kazimir Malévich",
+"y": 1915,
+"s": "Suprematismo",
+"tier": 1,
+"f": "Malévich expuso el «Cuadrado negro» en 1915 y lo colgó en lo alto de una esquina, donde en las casas rusas se ponían los iconos.",
+"lv": 1
+},
+{
+"id": "greatwave",
+"t": "La gran ola de Kanagawa",
+"a": "Katsushika Hokusai",
+"y": 1831,
+"s": "Ukiyo-e",
+"tier": 1,
+"f": "No es un óleo, sino una estampa xilográfica en color. Se imprimieron miles de copias.",
+"lv": 1
+},
+{
+"id": "lastsupper",
+"t": "La última cena",
+"a": "Leonardo da Vinci",
+"y": 1498,
+"s": "Alto Renacimiento",
+"tier": 1,
+"f": "Leonardo pintó «La última cena» directamente en una pared del refectorio de un convento de Milán, y la pintura empezó a desconcharse en vida suya.",
+"lv": 1
+},
+{
+"id": "pompeii",
+"t": "El último día de Pompeya",
+"a": "Karl Briulov",
+"y": 1833,
+"s": "Academicismo",
+"tier": 1,
+"f": "Briulov trabajó seis años en el lienzo. Entre los habitantes de Pompeya se pintó a sí mismo, como un pintor que lleva una caja de pinturas.",
+"lv": 1
+},
+{
+"id": "bogatyrs",
+"t": "Los bogatires",
+"a": "Víktor Vasnetsov",
+"y": 1898,
+"s": "Estilo neorruso",
+"tier": 1,
+"f": "Vasnetsov trabajó en este cuadro casi 20 años. Muestra a caballo a tres héroes de las leyendas rusas.",
+"lv": 1
+},
+{
+"id": "burlaki",
+"t": "Los sirgadores del Volga",
+"a": "Iliá Repin",
+"y": 1873,
+"s": "Realismo",
+"tier": 1,
+"f": "Repin pintó del natural a los sirgadores que arrastraban barcos por el río Volga. Un gran duque compró el cuadro antes de que estuviera terminado.",
+"lv": 1
+},
+{
+"id": "cafeterrace",
+"t": "Terraza de café por la noche",
+"a": "Vincent van Gogh",
+"y": 1888,
+"s": "Postimpresionismo",
+"tier": 1,
+"f": "Es el primer cuadro de Van Gogh con un cielo estrellado. Pintó el cielo nocturno sin una gota de negro.",
+"lv": 1
+},
+{
+"id": "waterlilies",
+"t": "Los nenúfares",
+"a": "Claude Monet",
+"y": 1906,
+"s": "Impresionismo",
+"tier": 1,
+"f": "Monet construyó un estanque de nenúfares en su jardín de Giverny y lo pintó durante los últimos 30 años de su vida.",
+"lv": 1
+},
+{
+"id": "peaches",
+"t": "La niña de los melocotones",
+"a": "Valentín Serov",
+"y": 1887,
+"s": "Impresionismo",
+"tier": 1,
+"f": "El cuadro muestra a Vera Mámontova, hija del mecenas Savva Mámontov. Serov tenía solo 22 años.",
+"lv": 1
+},
+{
+"id": "galette",
+"t": "Baile en el Moulin de la Galette",
+"a": "Pierre-Auguste Renoir",
+"y": 1876,
+"s": "Impresionismo",
+"tier": 2,
+"f": "Renoir pintó los bailes de Montmartre al aire libre, y sus amigos posaron para él. Es uno de los cuadros más caros del mundo.",
+"lv": 2
+},
+{
+"id": "jatte",
+"t": "Tarde de domingo en la isla de la Grande Jatte",
+"a": "Georges Seurat",
+"y": 1886,
+"s": "Puntillismo",
+"tier": 2,
+"f": "Seurat pasó dos años pintándolo con puntitos de color puro. La técnica se llama puntillismo.",
+"lv": 2
+},
+{
+"id": "cardplayers",
+"t": "Los jugadores de cartas",
+"a": "Paul Cézanne",
+"y": 1894,
+"s": "Postimpresionismo",
+"tier": 2,
+"f": "Cézanne pintó cinco versiones de «Los jugadores de cartas». Una se vendió por unos 250 millones de dólares.",
+"lv": 2
+},
+{
+"id": "hunterssnow",
+"t": "Cazadores en la nieve",
+"a": "Pieter Brueghel el Viejo",
+"y": 1565,
+"s": "Renacimiento nórdico",
+"tier": 2,
+"f": "El cuadro forma parte de una serie sobre las estaciones. Brueghel se inventó el paisaje: en Flandes no hay montañas así.",
+"lv": 2
+},
+{
+"id": "babel",
+"t": "La torre de Babel",
+"a": "Pieter Brueghel el Viejo",
+"y": 1563,
+"s": "Renacimiento nórdico",
+"tier": 2,
+"f": "Brueghel hizo que la torre de Babel pareciera el Coliseo romano. Se está construyendo y derrumbando a la vez.",
+"lv": 2
+},
+{
+"id": "meninas",
+"t": "Las meninas",
+"a": "Diego Velázquez",
+"y": 1656,
+"s": "Barroco",
+"tier": 2,
+"f": "Velázquez se pintó a sí mismo en el cuadro con el pincel en la mano. Los reyes aparecen reflejados en el espejo del fondo.",
+"lv": 2
+},
+{
+"id": "wanderer",
+"t": "El caminante sobre el mar de nubes",
+"a": "Caspar David Friedrich",
+"y": 1818,
+"s": "Romanticismo",
+"tier": 2,
+"f": "Es un símbolo del Romanticismo: un hombre está de espaldas a nosotros, y vemos el mundo a través de sus ojos.",
+"lv": 2
+},
+{
+"id": "haywain",
+"t": "El carro de heno",
+"a": "John Constable",
+"y": 1821,
+"s": "Romanticismo",
+"tier": 2,
+"f": "Al principio el cuadro no gustó en Inglaterra, pero en París ganó una medalla de oro e inspiró a los pintores franceses.",
+"lv": 2
+},
+{
+"id": "temeraire",
+"t": "El Temerario remolcado a dique seco",
+"a": "J. M. W. Turner",
+"y": 1839,
+"s": "Romanticismo",
+"tier": 2,
+"f": "El buque de guerra Temerario luchó en Trafalgar. Turner pintó su último viaje hacia el desguace, remolcado por un pequeño barco de vapor.",
+"lv": 2
+},
+{
+"id": "rooks",
+"t": "Han vuelto los grajos",
+"a": "Alekséi Savrásov",
+"y": 1871,
+"s": "Realismo",
+"tier": 2,
+"f": "Savrásov hizo sus bocetos en el pueblo de Molvítino. Este cuadro inició el «paisaje de estado de ánimo» ruso.",
+"lv": 2
+},
+{
+"id": "alyonushka",
+"t": "Aliónushka",
+"a": "Víktor Vasnetsov",
+"y": 1881,
+"s": "Estilo neorruso",
+"tier": 2,
+"f": "Vasnetsov se inspiró en un cuento sobre una hermana y un hermano, pero pintó del natural a una chica corriente de un pueblo.",
+"lv": 2
+},
+{
+"id": "ivanwolf",
+"t": "Iván Zarévich sobre el lobo gris",
+"a": "Víktor Vasnetsov",
+"y": 1889,
+"s": "Estilo neorruso",
+"tier": 2,
+"f": "La historia viene de un cuento popular ruso. El manzano en flor del cuadro es un símbolo de esperanza.",
+"lv": 2
+},
+{
+"id": "morozova",
+"t": "La boyarda Morózova",
+"a": "Vasili Súrikov",
+"y": 1887,
+"s": "Realismo",
+"tier": 2,
+"f": "Súrikov buscó mucho tiempo el rostro de la noble y lo encontró en su tía, que vino de visita desde los Urales.",
+"lv": 2
+},
+{
+"id": "snowtown",
+"t": "La toma de la ciudad de nieve",
+"a": "Vasili Súrikov",
+"y": 1891,
+"s": "Realismo",
+"tier": 2,
+"f": "El cuadro muestra un antiguo juego siberiano de invierno: un jinete debe romper una fortaleza hecha de nieve.",
+"lv": 2
+},
+{
+"id": "eternal",
+"t": "Sobre la paz eterna",
+"a": "Isaak Levitán",
+"y": 1894,
+"s": "Realismo",
+"tier": 2,
+"f": "Levitán decía que era su cuadro más personal: «Estoy todo yo en él».",
+"lv": 2
+},
+{
+"id": "composition8",
+"t": "Composición VIII",
+"a": "Vasili Kandinski",
+"y": 1923,
+"s": "Arte abstracto",
+"tier": 2,
+"f": "Kandinski creía que la pintura podía sonar como la música. Decía que oía los colores y veía los sonidos.",
+"lv": 2
+},
+{
+"id": "adele",
+"t": "Retrato de Adele Bloch-Bauer I",
+"a": "Gustav Klimt",
+"y": 1907,
+"s": "Modernismo",
+"tier": 2,
+"f": "Los nazis se apoderaron del cuadro, y un tribunal se lo devolvió a la familia en 2006. Hoy está en la Neue Galerie de Nueva York.",
+"lv": 2
+},
+{
+"id": "fifer",
+"t": "El pífano",
+"a": "Édouard Manet",
+"y": 1866,
+"s": "Realismo",
+"tier": 2,
+"f": "El Salón de París rechazó «El pífano»: al público no le gustó su fondo plano y sin profundidad. Hoy es un clásico.",
+"lv": 2
+},
+{
+"id": "folies",
+"t": "Un bar del Folies-Bergère",
+"a": "Édouard Manet",
+"y": 1882,
+"s": "Impresionismo",
+"tier": 2,
+"f": "Fue el último gran cuadro de Manet. El reflejo en el espejo detrás de la camarera está pintado «mal» a propósito.",
+"lv": 2
+},
+{
+"id": "napoleon",
+"t": "Napoleón cruzando los Alpes",
+"a": "Jacques-Louis David",
+"y": 1801,
+"s": "Neoclasicismo",
+"tier": 2,
+"f": "En realidad Napoleón cruzó los Alpes en una mula, no en un caballo encabritado. David pintó cinco versiones.",
+"lv": 2
+},
+{
+"id": "thirdmay",
+"t": "El 3 de mayo en Madrid",
+"a": "Francisco de Goya",
+"y": 1814,
+"s": "Romanticismo",
+"tier": 2,
+"f": "Goya pintó a soldados franceses fusilando a rebeldes españoles en 1808. Es una de las primeras pinturas contra la guerra y está en el Museo del Prado.",
+"lv": 2
+},
+{
+"id": "zaporozhian",
+"t": "Los cosacos zaporogos escriben una carta al sultán",
+"a": "Iliá Repin",
+"y": 1891,
+"s": "Realismo",
+"tier": 2,
+"f": "Repin trabajó en el cuadro más de 10 años. Para pintar a los cosacos posaron sus amigos, profesores e incluso un general.",
+"lv": 2
+},
+{
+"id": "dnieper",
+"t": "Noche de luna en el Dniéper",
+"a": "Arjip Kuindzhi",
+"y": 1880,
+"s": "Realismo",
+"tier": 2,
+"f": "Kuindzhi expuso este único cuadro en una sala oscura iluminada por una lámpara. Los visitantes buscaban una luz escondida detrás del lienzo.",
+"lv": 2
+},
+{
+"id": "arnolfini",
+"t": "El matrimonio Arnolfini",
+"a": "Jan van Eyck",
+"y": 1434,
+"s": "Renacimiento nórdico",
+"tier": 3,
+"f": "Encima del espejo el pintor escribió: «Jan van Eyck estuvo aquí». En el espejo se ven dos figuras más. Está en la National Gallery de Londres.",
+"lv": 3
+},
+{
+"id": "rocks",
+"t": "La Virgen de las rocas",
+"a": "Leonardo da Vinci",
+"y": 1486,
+"s": "Alto Renacimiento",
+"tier": 3,
+"f": "Hay dos versiones de «La Virgen de las rocas»: una en el Louvre y otra en la National Gallery de Londres.",
+"lv": 3
+},
+{
+"id": "athens",
+"t": "La escuela de Atenas",
+"a": "Rafael",
+"y": 1511,
+"s": "Alto Renacimiento",
+"tier": 3,
+"f": "Rafael reunió en un fresco a los grandes pensadores de la antigua Grecia. Se dice que Platón tiene la cara de Leonardo.",
+"lv": 3
+},
+{
+"id": "sistine",
+"t": "La Madona Sixtina",
+"a": "Rafael",
+"y": 1513,
+"s": "Alto Renacimiento",
+"tier": 3,
+"f": "Los dos angelitos pensativos de abajo se hicieron tan populares que se imprimen solos en postales.",
+"lv": 3
+},
+{
+"id": "matthew",
+"t": "La vocación de san Mateo",
+"a": "Caravaggio",
+"y": 1600,
+"s": "Barroco",
+"tier": 3,
+"f": "Caravaggio convirtió un rayo de luz en el protagonista: cae sobre Mateo siguiendo el gesto de Cristo.",
+"lv": 3
+},
+{
+"id": "fruitbasket",
+"t": "Canasta de frutas",
+"a": "Caravaggio",
+"y": 1599,
+"s": "Barroco",
+"tier": 3,
+"f": "Es uno de los primeros bodegones de la pintura italiana. La fruta tiene manchas y agujeros de gusano, todo a propósito.",
+"lv": 3
+},
+{
+"id": "prodigal",
+"t": "El regreso del hijo pródigo",
+"a": "Rembrandt",
+"y": 1668,
+"s": "Barroco",
+"tier": 3,
+"f": "Es uno de los últimos cuadros de Rembrandt. Se guarda en el Hermitage de San Petersburgo.",
+"lv": 3
+},
+{
+"id": "milkmaid",
+"t": "La lechera",
+"a": "Johannes Vermeer",
+"y": 1658,
+"s": "Siglo de Oro neerlandés",
+"tier": 3,
+"f": "Vermeer trabajaba muy despacio y pintó solo unos 35 cuadros en su vida. La leche cae de la jarra en un hilo fino.",
+"lv": 3
+},
+{
+"id": "horatii",
+"t": "El juramento de los Horacios",
+"a": "Jacques-Louis David",
+"y": 1784,
+"s": "Neoclasicismo",
+"tier": 3,
+"f": "El cuadro se convirtió en el manifiesto del Neoclasicismo: líneas rigurosas, una historia de la antigua Roma y el sentido del deber.",
+"lv": 3
+},
+{
+"id": "rainsteam",
+"t": "Lluvia, vapor y velocidad",
+"a": "J. M. W. Turner",
+"y": 1844,
+"s": "Romanticismo",
+"tier": 3,
+"f": "Turner fue de los primeros en pintar un tren. Si miras con atención, verás una liebre corriendo delante de la locomotora.",
+"lv": 3
+},
+{
+"id": "isledead",
+"t": "La isla de los muertos",
+"a": "Arnold Böcklin",
+"y": 1880,
+"s": "Simbolismo",
+"tier": 3,
+"f": "Böcklin pintó cinco versiones. El cuadro inspiró el poema sinfónico de Rajmáninov del mismo nombre.",
+"lv": 3
+},
+{
+"id": "bluedancers",
+"t": "Bailarinas azules",
+"a": "Edgar Degas",
+"y": 1897,
+"s": "Impresionismo",
+"tier": 3,
+"f": "Al final de su vida Degas perdía la vista y trabajaba cada vez más al pastel, con tizas de colores vivos.",
+"lv": 3
+},
+{
+"id": "rouen",
+"t": "La catedral de Ruan",
+"a": "Claude Monet",
+"y": 1894,
+"s": "Impresionismo",
+"tier": 3,
+"f": "Monet pintó la catedral de Ruan más de 30 veces a distintas horas del día para captar cómo cambiaba la luz.",
+"lv": 3
+},
+{
+"id": "montmartre",
+"t": "El bulevar Montmartre de noche",
+"a": "Camille Pissarro",
+"y": 1897,
+"s": "Impresionismo",
+"tier": 3,
+"f": "Es la única escena nocturna de Pissarro. Pintó el bulevar desde la ventana de su habitación de hotel.",
+"lv": 3
+},
+{
+"id": "goulue",
+"t": "Moulin Rouge: La Goulue",
+"a": "Henri de Toulouse-Lautrec",
+"y": 1891,
+"s": "Postimpresionismo",
+"tier": 3,
+"f": "Es un cartel para el cabaré Moulin Rouge. Toulouse-Lautrec convirtió los carteles de publicidad en arte de verdad.",
+"lv": 3
+},
+{
+"id": "gypsy",
+"t": "La gitana dormida",
+"a": "Henri Rousseau",
+"y": 1897,
+"s": "Arte naíf",
+"tier": 3,
+"f": "Rousseau era un aduanero que aprendió a pintar solo. Se reían de él, pero hoy es un maestro del arte naíf.",
+"lv": 3
+},
+{
+"id": "demon",
+"t": "El demonio sentado",
+"a": "Mijaíl Vrúbel",
+"y": 1890,
+"s": "Simbolismo",
+"tier": 3,
+"f": "Vrúbel pintó al Demonio durante años, inspirado por un poema de Lérmontov. Es el primer cuadro de su serie del «Demonio».",
+"lv": 3
+},
+{
+"id": "major",
+"t": "La petición de mano del mayor",
+"a": "Pável Fedótov",
+"y": 1848,
+"s": "Realismo",
+"tier": 3,
+"f": "Fedótov era oficial del ejército y lo dejó para pintar. En el cuadro, el mayor, el novio, se retuerce el bigote detrás de la puerta.",
+"lv": 3
+},
+{
+"id": "huntersrest",
+"t": "Cazadores en reposo",
+"a": "Vasili Perov",
+"y": 1871,
+"s": "Realismo",
+"tier": 3,
+"f": "El cazador del centro cuenta historias exageradas, y los que lo escuchan se las creen cada uno a su manera. Los tres eran amigos de Perov.",
+"lv": 3
+},
+{
+"id": "unknown",
+"t": "Retrato de una desconocida",
+"a": "Iván Kramskói",
+"y": 1883,
+"s": "Realismo",
+"tier": 3,
+"f": "Kramskói nunca dijo quién era la mujer del cuadro.",
+"lv": 3
+},
+{
+"id": "merchantwife",
+"t": "La mujer del comerciante tomando el té",
+"a": "Borís Kustódiev",
+"y": 1918,
+"s": "Modernismo",
+"tier": 3,
+"f": "Kustódiev pintó este cuadro tan alegre en 1918, un año de hambre, cuando ya no podía levantarse de la silla de ruedas.",
+"lv": 3
+},
+{
+"id": "shower",
+"t": "Chaparrón repentino sobre el puente Ōhashi",
+"a": "Utagawa Hiroshige",
+"y": 1857,
+"s": "Ukiyo-e",
+"tier": 3,
+"f": "A Van Gogh le gustaba tanto esta estampa que la copió al óleo.",
+"lv": 3
+},
+{
+"id": "gleaners",
+"t": "Las espigadoras",
+"a": "Jean-François Millet",
+"y": 1857,
+"s": "Realismo",
+"tier": 3,
+"f": "Millet pintó a campesinas pobres recogiendo las espigas que quedaban tras la cosecha. Al público rico le pareció escandaloso.",
+"lv": 3
+},
+{
+"id": "courbet",
+"t": "Buenos días, señor Courbet",
+"a": "Gustave Courbet",
+"y": 1854,
+"s": "Realismo",
+"tier": 3,
+"f": "Courbet se pintó a sí mismo con mochila y bastón, mientras su mecenas lo saluda con una respetuosa reverencia.",
+"lv": 3
+},
+{
+"id": "hare",
+"t": "La liebre joven",
+"a": "Alberto Durero",
+"y": 1502,
+"s": "Renacimiento nórdico",
+"tier": 3,
+"f": "Durero pintó la liebre a la acuarela con tanto detalle que se ve cada pelo. En su ojo se refleja la ventana del taller.",
+"lv": 3
+},
+{
+"id": "vision",
+"t": "La visión después del sermón",
+"a": "Paul Gauguin",
+"y": 1888,
+"s": "Postimpresionismo",
+"tier": 3,
+"f": "Gauguin pintó el suelo de rojo para mostrar que es una visión y no la realidad.",
+"lv": 3
+}
+]
+}
