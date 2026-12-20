@@ -9,7 +9,7 @@ def code = env('ISLANDS_VERSION_CODE', '1') as int
 
 android {
     namespace 'com.myriddle.knowledgeislands'
-    compileSdk 35
+    compileSdk 34
     buildToolsVersion '34.0.0'
 
     defaultConfig {

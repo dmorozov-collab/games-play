@@ -78,6 +78,14 @@ public class MainActivity extends AppCompatActivity {
         });
         Flavor.ads().init(this);
         Flavor.store().init(this, bridge);
+        web.setWebChromeClient(new android.webkit.WebChromeClient() {
+            @Override
+            public boolean onConsoleMessage(android.webkit.ConsoleMessage m) {
+                if (m.messageLevel() == android.webkit.ConsoleMessage.MessageLevel.ERROR)
+                    android.util.Log.w("IslandsJS", m.message() + " @" + m.sourceId() + ":" + m.lineNumber());
+                return true;
+            }
+        });
         web.loadUrl(ORIGIN + "/index.html");
         handleLink(getIntent());
     }
