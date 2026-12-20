@@ -28,18 +28,23 @@ BAD = re.compile(r'(non-?commercial|\bnc\b|\bnd\b|fair use|logo|trademark)', re.
 def api(**p):
     p.update(format='json', formatversion=2)
     req = urllib.request.Request(API + '?' + urllib.parse.urlencode(p), headers={'User-Agent': UA})
-    for i in range(4):
+    for i in range(3):
         try:
-            return json.load(urllib.request.urlopen(req, timeout=40))
-        except Exception as e:  # rate limit or network hiccup
-            time.sleep(3 * (i + 1)); err = e
+            d = json.load(urllib.request.urlopen(req, timeout=40))
+            if 'error' in d:  # e.g. cirrussearch-too-busy-error: wait and retry
+                raise RuntimeError(d['error'].get('code', 'api error'))
+            return d
+        except Exception as e:  # rate limit, busy search or network hiccup
+            time.sleep(5 * (i + 1)); err = e
     raise err
 
 
 def info(titles):
+    if not titles:
+        return []
     d = api(action='query', titles='|'.join(titles), prop='imageinfo', iiprop='url|extmetadata|mime', iiurlwidth=640)
     out = []
-    for pg in d['query']['pages']:
+    for pg in d.get('query', {}).get('pages', []):
         ii = (pg.get('imageinfo') or [None])[0]
         if not ii or not ii.get('mime', '').startswith('image/'):
             continue
@@ -51,12 +56,30 @@ def info(titles):
     return sorted(out, key=lambda x: order.get(x['title'], 99))
 
 
+def wiki_images(search):
+    """Lead images (hosted on Commons) of the top English Wikipedia search results; local non-free files drop out in info()."""
+    p = dict(action='query', generator='search', gsrsearch=search, gsrlimit=4, prop='pageimages', piprop='name', format='json', formatversion=2)
+    req = urllib.request.Request('https://en.wikipedia.org/w/api.php?' + urllib.parse.urlencode(p), headers={'User-Agent': UA})
+    for i in range(6):
+        try:
+            d = json.load(urllib.request.urlopen(req, timeout=40)); break
+        except Exception:  # 429 Too Many Requests: back off
+            time.sleep(15 * (i + 1))
+    else:
+        return []
+    pages = sorted(d.get('query', {}).get('pages', []), key=lambda x: x.get('index', 99))
+    return ['File:' + x['pageimage'].replace('_', ' ') for x in pages if x.get('pageimage')]
+
+
 def pick(search):
     if search.startswith('File:'):
         c = info([search])
     else:
-        d = api(action='query', list='search', srsearch=search + ' filetype:bitmap', srnamespace=6, srlimit=15)
-        c = info([x['title'] for x in d['query']['search']]) if d['query']['search'] else []
+        try:
+            d = api(action='query', list='search', srsearch=search + ' filetype:bitmap', srnamespace=6, srlimit=15)
+            c = info([x['title'] for x in d['query']['search']]) if d['query']['search'] else []
+        except Exception:  # Commons search busy: take the lead images of the top English Wikipedia articles
+            c = info(wiki_images(search)) or []
     for x in c:
         if OK.search(x['lic']) and not BAD.search(x['lic']):
             return x
@@ -90,10 +113,17 @@ def main():
                 missing.append(key + '  (' + search + ')'); continue
             f = os.path.join(CACHE, re.sub(r'[^\w.-]', '_', key) + '.jpg')
             req = urllib.request.Request(x['thumb'], headers={'User-Agent': UA})
-            Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=60).read())).convert('RGB').save(f, quality=92)
+            for i in range(6):
+                try:
+                    raw = urllib.request.urlopen(req, timeout=60).read(); break
+                except Exception:  # 429 from upload.wikimedia.org: back off
+                    time.sleep(15 * (i + 1))
+            else:
+                missing.append(key + '  (download failed, run again)'); continue
+            Image.open(io.BytesIO(raw)).convert('RGB').save(f, quality=92)
             p = dict(x, file=f, search=search); picked[key] = p
             json.dump(picked, open(picked_path, 'w'), ensure_ascii=False, indent=1)
-            time.sleep(0.5)
+            time.sleep(1.5)
         img = Image.open(p['file']).convert('RGB')
         person = bool(re.search(r'photo of|portrait|daguerreotype|publicity', what, re.I))
         sheet.paste(square(img, person), ((cell % COLS) * CELL, (cell // COLS) * CELL))

@@ -8,3 +8,145 @@
 - Карточки о настоящих произведениях показывают само произведение. Картины берутся из Галереи (см. выше): Мона Лиза, Звёздная ночь, Богатыри, Утро в сосновом лесу, Девятый вал, Грачи прилетели, Чёрный квадрат, Ночной дозор (Рембрандт), Впечатление (Моне), Тайная вечеря (Леонардо), Последний день Помпеи (История). Фото скульптур и зданий с Wikimedia Commons, лист cards_real (по порядку):
   0 Венера Милосская: Venus_de_Milo_Louvre_Ma399_n4.jpg, Jastrow, общественное достояние; 1 Мыслитель: The_Thinker_MET_DP-13618-011.jpg, Метрополитен-музей, CC0; 2 Медный всадник: The_Bronze_Horseman_2013_2.jpg, Perituss, CC0; 3 Собор Василия Блаженного: Catedral_de_San_Basilio,_Moscú,_Rusia,_2016-10-03,_DD_05-06_HDR.jpg, Diego Delso, общественное достояние; 4 Тадж-Махал: Taj_Mahal_(Edited).jpeg, Yann, обработка Jim Carter, CC BY-SA 4.0; 5 Эрмитаж: Winter_Palace_Panorama_4.jpg, Florstein (WikiPhoto.Space), CC BY-SA 4.0; 6 Микеланджело, «Сотворение Адама» (фрагмент): Michelangelo_-_Creation_of_Adam_(cropped).jpg, общественное достояние; 7 Пирамида Хеопса: Kheops-Pyramid.jpg, Nina, CC BY 2.5; 8 Великая Китайская стена: Great_Wall_of_China_July_2006.JPG, Velatrix, CC0; 9 Эйфелева башня: Tour_Eiffel_Wikimedia_Commons_(cropped).jpg, Benh LIEU SONG, общественное достояние; 10 Статуя Свободы: Statue_of_Liberty_frontal_2_crop.JPG, Daniel Schwen, общественное достояние. Фото кадрированы до квадрата. Произведения, которые ещё охраняются авторским правом (Пикассо, «Родина-мать зовёт!», пирамида Лувра), остаются с нейтральной иллюстрацией.
 - QR-коды: [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) 2.0.4 (Kazuhiko Arase), лицензия MIT, файл vendor/qrcode.js.
+
+# Real pictures of American cards (English set), sheet img/cards_us.webp, Wikimedia Commons
+
+- 0 art:gothic: Grant DeVolson Wood - American Gothic.jpg, Grant Wood, Public domain
+- 1 art:delaware: Washington Crossing the Delaware by Emanuel Leutze, MMA-NYC, 1851.jpg, Emanuel Leutze, Public domain
+- 2 art:whistler: Whistlers Mother high res.jpg, James McNeill Whistler, Public domain
+- 3 art:sousa: Elmer Chickering - John Philip Sousa.jpg, Elmer Chickering, Public domain
+- 5 art:rushmore: Dean Franklin - 06.04.03 Mount Rushmore Monument (by-sa).jpg, Dean Franklin, Public domain
+- 6 art:lincolnmem: Lincoln Memorial east side.JPG, Martin Falbisoner, CC BY-SA 3.0
+- 7 art:met: Metropolitan Museum of Art entrance NYC.JPG, Arad, CC BY-SA 3.0
+- 8 art:broadway: New York City, Manhattan, Theatre District, Times Square, Broadway Ave.jpg, (vincent desjardins), CC BY 2.0
+- 9 art:homer: Winslow Homer - The Gulf Stream - Metropolitan Museum of Art.jpg, Winslow Homer, Public domain
+- 10 art:sargent: Madame X (Madame Pierre Gautreau), John Singer Sargent, 1884 (unfree frame crop).jpg, John Singer Sargent (American, Florence 1856–1925 London) (1856 - 1925) – Artist Details on Google Art Project, Public domain
+- 11 art:cassatt: Mary Cassatt - The Child's Bath - Google Art Project.jpg, Mary Cassatt, Public domain
+- 12 art:okeeffe: Georgia O'Keeffe MET DP230868.jpg, Alfred Stieglitz, CC0
+- 13 art:rockwell: Rockwell-Norman-LOC.jpg, en:Underwood &amp; Underwood, Public domain
+- 14 art:warhol: Andy Warhol 1975.jpg, Walter Mori, Public domain
+- 15 art:goldengate: Golden Gate Bridge as seen from Marshall’s Beach, March 2018.jpg, Frank Schulenburg, CC BY-SA 4.0
+- 16 body:ether: Inside the Ether Dome at Massachusetts General Hospital.jpg, Kenneth C. Zirkel, CC BY-SA 4.0
+- 17 body:washvax: Washington and Lafayette at Valley Forge.jpg, John Ward Dunsmore, Public domain
+- 18 cinema:casablanca: Ingrid Bergman in Casablanca trailer(2).jpg, Trailer screenshot, Public domain
+- 19 cinema:gonewind: Vivien Leigh Gone Wind Restored.jpg, Vivien_Leigh_Gone_Wind2.jpg: Trailer screenshot
+derivative work: Wilfredo Rodríguez (Wilfredor) (talk), Public domain
+- 21 cinema:wonderful: It's a Wonderful Life - George with Mary.jpg, Frank Capra, Public domain
+- 22 cinema:somelikeit: Marilyn Monroe in Some Like it Hot trailer cropped.jpg, Self made screen capture from a public domain film trailer Trailer can be viewed here.  There are no copyright marks.
+
+L, Public domain
+- 23 cinema:homealone: Henry Demarest Lloyd House.jpg, Zol87, CC BY-SA 2.0
+- 24 cinema:groundhog: Punxsutawney Phil 2018.jpg, Chris Flook, CC BY-SA 4.0
+- 25 cinema:ghostbusters: Firehouse, Hook & Ladder Company 8.jpg, Jason Lee uploaded by QuercusJuglans, CC BY-SA 4.0
+- 26 cinema:princessbride: Cliffs-Of-Moher-OBriens-From-South.JPG, Bjørn Christian Tørrissen, CC BY-SA 3.0
+- 27 cinema:elf: Will Ferrell 2012.jpg, Eva Rinaldi, CC BY-SA 2.0
+- 28 cinema:steamboat: Earlypete.jpg, Walt Disney / Ub Iwerks, Public domain
+- 29 cinema:bugs: Walk of Fame, Hollywood (20986072759).jpg, Fabio Achilli from Milano, Italy, CC BY 2.0
+- 30 cinema:simpsons: MattGroening-byPhilipRomano.jpg, PhilipRomanoPhoto, CC BY 4.0
+- 31 cook:hamburger: Big Mac hamburger.jpg, Evan-Amos, CC0
+- 32 cook:hotdog: Hot dog with mustard.png, Czar, original photographed by Renee Comet, Public domain
+- 33 cook:cookie: Choc-Chip-Cookie.jpg, Evan-Amos, Public domain
+- 34 cook:macncheese: Original Mac n Cheese .jpg, Texasfoodgawker, CC BY-SA 4.0
+- 35 cook:bbq: Smoke Ring.jpg, mc, CC BY-SA 4.0
+- 36 cook:wings: Buffalo wings-01.jpg, Clotee Pridgen Allochuku, CC BY 2.0
+- 37 dino:amnh: Facade of the American museum of natural history NYC (4).jpg, Ferfive, CC BY 4.0
+- 38 hist:magnacarta: Magna Carta (British Library Cotton MS Augustus II.106).jpg, Original authors were the barons and King John of England. Uploaded by Earthsound., Public domain
+- 39 hist:blackdeath: The Triumph of Death by Pieter Bruegel the Elder.jpg, Pieter Bruegel the Elder, Public domain
+- 40 hist:crusades: Siege of Damascus, second crusade.jpg, Jean Colombe, in Passages d'outremer by Sébastien Mamerot, Public domain
+- 41 hist:joan: Ingres coronation charles vii.jpg, Jean-Auguste-Dominique Ingres, Public domain
+- 42 hist:lewisclark: Lewis and clark-expedition.jpg, Charles Marion Russell, Public domain
+- 43 hist:mayflower: Mayflower in Plymouth Harbor, by William Halsall.jpg, William Halsall, Public domain
+- 44 hist:teaparty: Boston Tea Party w.jpg, Original uploader was Cornischong at lb.wikipedia, Public domain
+- 45 hist:declaration: Declaration of Independence (1819), by John Trumbull.jpg, John Trumbull, Public domain
+- 46 hist:washington: Gilbert Stuart - George Washington (The Athenaeum Portrait) - Google Art Project.jpg, Gilbert Stuart, Public domain
+- 47 hist:constitution: Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg, Constitutional Convention, Public domain
+- 48 hist:franklin: Joseph Duplessis, self portrait.jpg, Joseph-Siffred Duplessis, Public domain
+- 49 hist:lincoln: Abraham Lincoln head on shoulders photo portrait.jpg, Alexander Gardner, Public domain
+- 50 hist:civilwar: Thure de Thulstrup - L. Prang and Co. - Battle of Gettysburg - Restoration by Adam Cuerden (cropped).jpg, Thure de Thulstrup / Adam Cuerden, Public domain
+- 51 hist:tubman: Harriet Tubman late in life3.jpg, Unknown authorUnknown author, Public domain
+- 52 hist:goldrush: Portrait of a California Gold Rush Miner, by George H. Johnson.jpg, George H. Johnson, Public domain
+- 53 hist:oregontrail: Oregon National Historic Trail in Wyoming.jpg, Bureau  of Land Management, Public domain
+- 54 hist:alaska: Alaska Purchase (hi-res).jpg, Edouard de Stoeckl and William H. Seward, Public domain
+- 55 hist:cleopatra: Bust of Cleopatra VII - Altes Museum - Berlin - Germany 2017.jpg, José Luiz, Public domain
+- 56 hist:elizabeth1: Elizabeth I (Armada Portrait).jpg, Formerly attributed to George Gower, Public domain
+- 57 hist:depression: Lange-MigrantMother02.jpg, Dorothea Lange, Public domain
+- 58 hist:pearlharbor: USS Arizona Memorial (aerial view).jpg, DoD photo by: PH3(AW/SW) JAYME PASTORIC, USN, Public domain
+- 59 hist:dday: Into the Jaws of Death 23-0455M edit.jpg, Chief Photographer's Mate (CPHoM) Robert F. Sargent, Public domain
+- 60 hist:mlk: Civil Rights March on Washington, D.C. (Dr. Martin Luther King, Jr. and Mathew Ahmann in a crowd.) - NARA - 542015 - Restoration.jpg, Rowland Scherman / Adam Cuerden, Public domain
+- 61 inv:edison: Edison and phonograph edit2.jpg, Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326), Public domain
+- 62 inv:carver: George Washington Carver c1910 - Restoration.jpg, Adam Cuerden, Public domain
+- 63 inv:ford: A321 final assembly (9351765668).jpg, DearEdward from New York, NY, USA, CC BY 2.0
+- 64 inv:hopper: Commodore Grace M. Hopper, USN (covered).jpg, James S. Davis, Public domain
+- 65 inv:goodyear: Southworth and Hawes - Charles Goodyear (Zeno Fotografie) crop.png, Southworth &amp; Hawes, Public domain
+- 66 inv:x1: Bell X-1 "Glamorous Glennis" (10437170016).jpg, Gary Todd from Xinzheng, China, CC0
+- 67 inv:goldenspike: East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration.jpg, Andrew J. Russell / Adam Cuerden, Public domain
+- 68 lit:seuss: Theodor Seuss Geisel (01037v).jpg, Al Ravenna, Public domain
+- 69 lit:oz: W. W. Denslow 1900.png, Unknown photographerUnknown photographer, Public domain
+- 70 lit:wildthings: Maurice Sendak 1975.jpg, Stephen Szurlej, Public domain
+- 71 lit:pooh: The original Winnie the Pooh toys.jpg, Spictacular (talk · contribs), Public domain
+- 72 lit:twain: Mark Twain by AF Bradley (cropped 2).jpg, A.F. Bradley, New York, Public domain
+- 73 lit:tomsawyer: Tom Sawyer 1876 frontispiece.jpg, True Williams, Public domain
+- 74 lit:huckfinn: E. W. Kemble - Adventures of Huckleberry Finn Cover.jpg, E. W. Kemble, Public domain
+- 75 lit:frog: TheCelebratedJumpingFrog.jpg, Mark Twain, Public domain
+- 76 lit:princepauper: The Prince and the pauper bookcover.jpg, unknown author, Public domain
+- 77 lit:halley: Lspn comet halley.jpg, NASA/W. Liller, Public domain
+- 78 lit:gatsby: The Great Gatsby Cover 1925 Retouched.jpg, Original cover illustration by Francis Cugat (1893–1981) and published by Charles Scribner's Sons. Digital restoration a, Public domain
+- 79 lit:mockingbird: President George W Bush awards the Presidential Medal of Freedom to Harper Lee.jpg, Eric Draper, Public domain
+- 80 lit:mobydick: Moby-Dick FE title page.jpg, The original uploader was Chick Bowen at English Wikipedia., Public domain
+- 81 lit:scarlet: Hester Prynne.jpg, Engraved by A. V. S. Anthony, Public domain
+- 82 lit:grapes: Dust storm approaching Stratford, Texas.jpg, George Everett Marsh Jr., Public domain
+- 83 lit:littlewomen: Houghton AC85.Aℓ194L.1869 pt.2aa - Little Women, title.jpg, Louisa May Alcott (author), May Alcott (illustrator), Public domain
+- 84 lit:poe: Edgar Allan Poe, circa 1849, restored, squared off.jpg, Unknown authorUnknown author; Restored by Yann Forget and Adam Cuerden, Public domain
+- 85 lit:whitman: Walt Whitman - Brady-Handy restored.png, Mathew Benjamin Brady, Public domain
+- 86 lit:dickinson: Emily Dickinson daguerreotype (Unrestored).jpg, Unknown authorUnknown author, Public domain
+- 87 lit:frost: Robert Frost NYWTS.jpg, Fred Palumbo, World Telegram staff photographer, Public domain
+- 88 lit:hughes: Robert Earl Jones in Langston Hughes' Don't You Want to be Free? (23 June 1938; photograph by Carl Van Vechten).jpg, Carl Van Vechten / Adam Cuerden, Public domain
+- 89 lit:angelou: Poet Maya Angelou recites a poem during President Clinton's first inauguration - DPLA - d4c2b0445361fbc3a46e1cf187041df9.jpg, President (1993-2001 : Clinton). White House Photograph Office. 1/20/1993-1/20/2001, Public domain
+- 90 lit:austen: CassandraAustenSilhouette.png, Unknown authorUnknown author, Public domain
+- 91 lit:holmes: Portrait of Sherlock Holmes by Sidney Paget-Cropped.jpg, Sidney Paget 1860-1908, Public domain
+- 92 lit:tolkien: Tolkien in Uniform 1916.jpg, Unknown authorUnknown author, Public domain
+- 93 lit:frankenstein: Frontispiece to Frankenstein 1831.jpg, Theodor von Holst, Public domain
+- 94 lit:crusoe: Robinson Crusoe and Man Friday Offterdinger.jpg, Carl Offterdinger (1829-89), Public domain
+- 95 lit:callwild: 1903 06 20 Call-of-the-Wild-Sat-Eve-Post-Cover (cropped).jpg, Charles Livingston Bull, Public domain
+- 96 lit:mohicans: Cole Thomas Indian Sacrifice 1826.jpg, Thomas Cole, Public domain
+- 97 lit:gulliver: Défilé des troupes de Lilliput.jpg, Martien19, CC BY-SA 4.0
+- 98 lit:potter: J. K. Rowling 2010.jpg, Daniel Ogren, CC BY 2.0
+- 99 lit:percy: Rick Riordan (cropped).jpg, Rhododendrites, CC BY-SA 4.0
+- 100 lit:fahrenheit: Ray Bradbury (1975) -cropped-.jpg, Alan Light, CC BY 2.0
+- 101 lit:oldman: Ernest Hemingway 1950.jpg, Not specified, owned by John F. Kennedy library, Public domain
+- 102 lit:catcher: J. D. Salinger (Catcher in the Rye portrait).jpg, Lotte Jacobi, Public domain
+- 103 lit:beloved: Toni Morrison.jpg, John Mathew Smith (celebrity-photos.com), CC BY-SA 2.0
+- 104 lit:uncletom: Uncle Tom's Cabin - Cassy and Tom.jpg, Unknown authorUnknown author, Public domain
+- 105 lit:miserables: Cosette-sweeping-les-miserables-emile-bayard-1862.jpg, Émile Bayard, Public domain
+- 106 lit:warpeace: Sergei-Prokudin-Gorski-Larg.jpg, Unknown authorUnknown author, Public domain
+- 107 lit:crime: Dostoevsky 1879.jpg, Constantin Shapiro, Public domain
+- 108 lit:dante: Domenico-Di-Michelino-Dante-and-the-Three-Kingdoms.jpg, Domenico di Michelino / After Alesso Baldovinetti, CC0
+- 109 music:copland: Aaron Copland in 1962.jpg, CBS Television, Public domain
+- 110 music:guitar: Fender Stratocaster 004-2.jpg, Fender_Stratocaster_004.JPG: Stra2caster
+derivative work: Atlantictire (talk), Public domain
+- 111 music:dylan: Joan Baez and Bob Dylan.jpg, Rowland Scherman, National Archives and Records Administration, Public domain
+- 112 music:yankee: Archibald Willard.jpg, Unknown/uncerdited, Public domain
+- 113 music:sinatra: Frank Sinatra (1957 Pal Joey publicity photo, looking over shoulder - cropped).jpg, "Copyright © 1957 Columbia Pictures Corp." Photographer unknown., Public domain
+- 114 myth:thunderbird: Wawadit'la(Mungo Martin House) a Kwakwaka'wakw big house.jpg, HighInBC Attribute to Ryan Bushby, CC BY-SA 2.5
+- 115 myth:coyote: Canis latrans (Yosemite, 2009).jpg, Yathin S Krishnappa, CC BY-SA 3.0
+- 116 myth:paulbunyan: Paul Bunyan and Babe the Blue Ox.jpg, Kubber333, CC BY-SA 4.0
+- 117 newyear:thanksgiving: Jennie Augusta Brownscombe - Detail image of The First Thanksgiving - 1914.jpg, Jennie Augusta Brownscombe (1850-1936), Public domain
+- 118 newyear:timessquare: Times Square Ball from above.jpg, Anthony Quintano, CC BY 2.0
+- 119 newyear:rockefeller: Rockefeller Christmas Tree.jpg, Praneeth Thalla, CC BY-SA 4.0
+- 121 newyear:stockings: Fireplace in parlor of Lodge, with Christmas stockings hung on mantle. No date given, ... (3857189796).jpg, Cornell University Library, No restrictions
+- 122 newyear:roseparade: Crossadorned float along with other floats in the Rose Parade 1925 (1).jpg, USC Digital Library, Public domain
+- 123 newyear:rudolph: 20070818-0001-strolling reindeer.jpg, Alexandre Buisse (Nattfodd), CC BY-SA 3.0
+- 124 newyear:jinglebells: One Horse Open Sleigh title page.jpg, James Lord Pierpont (d. 1893), Public domain
+- 125 newyear:whitechristmas: Bing Crosby 1951.jpg, CBS Radio, Public domain
+- 126 newyear:nightbefore: Merry Old Santa Claus by Thomas Nast.jpg, Thomas Nast, Public domain
+- 127 newyear:miracle34: Miracle on 34th Street (1947 film poster).jpg, "Copyright 1947 by Twentieth Century–Fox Film Corp.", Public domain
+- 128 newyear:polarexpress: Hermannstadt (Sibiu)-Steam locomotive museum-snow blower(Schneeschleuder)-03ASD.jpg, Asurnipal, CC BY-SA 4.0
+- 129 newyear:prospectcreek: Solstice along Dalton Highway (54642015743).jpg, BLM Alaska, Public domain
+- 130 newyear:utqiagvik: Barrow Alaska.jpg, Andrei from New York City/Juneau, U.S.A., CC BY 2.0
+- 131 science:lovelace: Ada Lovelace daguerreotype by Antoine Claudet 1843 - cropped.png, Antoine Claudet, Public domain
+- 132 science:goddard: 1st liquid fueled rocket Goddard, 1926, recreation, ignition.jpg, A team of engineers from Marshall Space Flight Center (MSFC) built a replica of the first liquid-fueled rocket., Public domain
+- 133 space:canaveral: STORIE Launch and Install on the Space Station (SVS15043 - 4~orig).jpg, NASA's Scientific Visualization Studio - SpaceX, CC0
+- 134 sport:nfl: Larry Fitzgerald catches TD at 2009 Pro Bowl.jpg, Mass Communication Specialist 2nd Class Michael A. Lantron, USN, Public domain
+- 135 sport:baseball: Pitcher and batter in youth league.jpg, Kathy, CC BY 2.0
+- 136 sport:miracle: EmpireStateWinterGames2020OpeningCeremony.jpg, DanielPenfield, CC BY-SA 4.0
+- 137 sport:uswnt: 2019 US Women's U-23 national soccer team players.jpg, Dana Orlosky, CC BY 2.0
