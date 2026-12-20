@@ -69,7 +69,8 @@
   function cardText(card) {
     const c = card.cloneNode(true);
     c.querySelectorAll('.rep-i,button').forEach((b) => b.remove());
-    return cut(c.innerText || c.textContent, 600);
+    c.querySelectorAll('div,p,br,li,.title').forEach((e) => e.after(' ')); // detached node: innerText has no line breaks
+    return cut(c.textContent, 600);
   }
   function toast(msg) {
     if (window.ISL && window.ISL.toast) return window.ISL.toast(msg, 2200);
