@@ -398,3 +398,34 @@ button.quest:active{transform:scale(.98)}
 .hotspot.hint .label{animation:hintPulse .7s ease-in-out 4}
 @keyframes hintPulse{50%{transform:scale(1.15);box-shadow:0 0 0 6px rgba(255,200,60,.55)}}
 .lang-opt{display:flex;flex-direction:column;gap:2px;text-align:left}.lang-opt small{font-weight:500;font-size:13px;opacity:.75}
+/* league: avatar frame (best league ever), badge (current league), header tint, +points chip */
+.lav{position:relative;display:inline-grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:#fff8e6}
+.lav img{width:80%;height:80%;object-fit:contain}
+.lav i{position:absolute;right:-6px;bottom:-6px;font-style:normal;font-size:16px;line-height:1;filter:drop-shadow(0 1px 1px rgba(0,0,0,.25))}
+.lav.sm{width:26px;height:26px}.lav.sm i{font-size:10px;right:-4px;bottom:-4px}
+.lrow .ln .lav img{width:80%;height:80%}
+.lav.md{width:60px;height:60px}.lav.md i{font-size:20px}
+.lav.vsa{width:64px;height:64px}.lav.vsa i{font-size:22px}
+.vs .lav.vsa img{width:80%;height:80%}
+.lav.big{width:120px;height:120px;margin:0 auto}.lav.big i{font-size:40px;right:-4px;bottom:-4px}
+.lav.lf0{box-shadow:0 0 0 3px #c4823f}
+.lav.lf1{box-shadow:0 0 0 3px #aab4c0,0 0 0 5px #e6ebf1}
+.lav.lf2{box-shadow:0 0 0 3px #f2b632,0 0 0 5px #ffe7a3}
+.lav.lf3{box-shadow:0 0 0 3px #2f6fd6,0 0 0 5px #a9c8ff}
+.lav.lf4{box-shadow:0 0 0 3px #d62f4f,0 0 0 5px #ffb3c1,0 0 10px 3px rgba(214,47,79,.35)}
+.lav.lf5{box-shadow:0 0 0 3px #1fa463,0 0 0 5px #a6f0c9,0 0 12px 4px rgba(31,164,99,.4)}
+.lav.lf6{box-shadow:0 0 0 3px #7fe3ff,0 0 0 6px #fff,0 0 0 8px #b18cff,0 0 16px 6px rgba(127,227,255,.6);animation:lavGlow 2.4s ease-in-out infinite}
+@keyframes lavGlow{50%{filter:brightness(1.12)}}
+.league-head{display:flex;align-items:center;gap:14px;padding:12px 14px;margin-bottom:8px;border-radius:18px;border:2px solid var(--edge);box-shadow:0 3px 0 var(--edge)}
+.league-head.lt0{background:linear-gradient(120deg,#f4d3ae,#fff3e0)}
+.league-head.lt1{background:linear-gradient(120deg,#dfe5ec,#f8fafc)}
+.league-head.lt2{background:linear-gradient(120deg,#ffe08a,#fff7d6)}
+.league-head.lt3{background:linear-gradient(120deg,#b9d3ff,#eef4ff)}
+.league-head.lt4{background:linear-gradient(120deg,#ffb7c4,#fff0f3)}
+.league-head.lt5{background:linear-gradient(120deg,#a8ecc8,#eefcf4)}
+.league-head.lt6{background:linear-gradient(120deg,#c9f2ff,#efe6ff 60%,#fff)}
+.lrules{font-size:14px;line-height:1.4}
+.lrules small{display:block;margin-top:6px;color:var(--ink2);font-weight:700}
+.card.lcard{width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.lp-pop{position:fixed;top:calc(env(safe-area-inset-top) + 56px);right:14px;z-index:60;background:var(--paper);border:2px solid var(--edge);border-radius:999px;padding:4px 10px;font-weight:900;font-size:14px;box-shadow:0 3px 0 var(--edge);animation:lpPop 1.1s ease-out forwards;pointer-events:none}
+@keyframes lpPop{0%{opacity:0;transform:translateY(6px) scale(.9)}15%{opacity:1;transform:none}75%{opacity:1}100%{opacity:0;transform:translateY(-14px)}}

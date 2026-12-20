@@ -17,6 +17,12 @@
   let ticker = null;
   function stopAll() { timers.forEach(clearTimeout); timers = []; if (ticker) clearInterval(ticker); ticker = null; }
   function owl() { return I.ART.owl; }
+  // VS card: my owl in my league frame; the friend's league badge if their link carries it
+  function vsAvatars(scr, them) {
+    if (!I.avatar) return;
+    const mine = scr.querySelector('.vs img'); if (mine) mine.outerHTML = I.avatar('vsa');
+    const re = scr.querySelector('.vs .re'); if (re && them != null) re.outerHTML = I.avatar('vsa', them);
+  }
   function withSeed(seed, fn) { const orig = Math.random; Math.random = I.seeded(String(seed)); try { return fn(); } finally { Math.random = orig; } }
   const randSeed = () => Math.floor(Math.random() * 2176782336).toString(36);
   function allDecks() { return I.DECKS.filter((d) => I.LESSONS[d] && I.T[d]); }
@@ -225,13 +231,15 @@
   const encR = (r) => r.map((x) => { const v = x > 0 ? Math.min(x, 199) : 200 + Math.min(-x, 199); return v.toString(36).padStart(2, '0'); }).join('');
   const decR = (s) => (s.match(/../g) || []).map((c) => { const v = parseInt(c, 36); return v >= 200 ? -(v - 200) : v; });
   const clean = (n) => String(n || '').replace(/[|]/g, ' ').slice(0, 16);
-  function packDuel(p) { return b64s(['2', p.id, p.s, p.k.map(encKey).join(','), clean(p.t), clean(p.a.n), encR(p.a.r), p.b ? clean(p.b.n) : '', p.b ? encR(p.b.r) : ''].join('|')); }
+  function packDuel(p) { return b64s(['2', p.id, p.s, p.k.map(encKey).join(','), clean(p.t), clean(p.a.n), encR(p.a.r), p.b ? clean(p.b.n) : '', p.b ? encR(p.b.r) : '', p.a.L != null ? p.a.L : '', p.b && p.b.L != null ? p.b.L : ''].join('|')); }
   function unpackDuel(str) {
     const raw = b64sd(str); if (!raw) return null;
     if (raw[0] === '{') { try { return JSON.parse(raw); } catch (e) { return null; } }
     const f = raw.split('|'); if (f[0] !== '2' || f.length < 7) return null;
     const p = { v: 1, id: f[1], s: f[2], k: f[3].split(',').map(decKey), t: f[4] || '', a: { n: f[5] || _t('Друг'), r: decR(f[6]) } };
     if (f[7] && f[8]) p.b = { n: f[7], r: decR(f[8]) };
+    if (/^[0-6]$/.test(f[9] || '')) p.a.L = +f[9];
+    if (p.b && /^[0-6]$/.test(f[10] || '')) p.b.L = +f[10];
     return p.k.length && p.a.r.length === p.k.length ? p : null;
   }
   function b64s(str) { const bytes = new TextEncoder().encode(str); let s = ''; bytes.forEach((b) => (s += String.fromCharCode(b))); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
@@ -306,7 +314,7 @@
     const go = scr.querySelector('[data-go]');
     if (go) go.onclick = () => { const set = qotdSet(day); playSet({ keys: set.keys, seed: set.seed, onQuit: renderQotdIntro }, (r) => qotdEnd(day, set, r)); };
     const sh = scr.querySelector('[data-share]'); if (sh) sh.onclick = () => qotdShare(day);
-    const du = scr.querySelector('[data-duel]'); if (du) du.onclick = () => askName((name) => { const set = qotdSet(day); sendDuel({ v: 1, id: randSeed(), k: set.keys, s: set.seed, t: _t('Вопросы дня ') + ruDate(day), a: { n: name, r: res.r } }); });
+    const du = scr.querySelector('[data-duel]'); if (du) du.onclick = () => askName((name) => { const set = qotdSet(day); sendDuel({ v: 1, id: randSeed(), k: set.keys, s: set.seed, t: _t('Вопросы дня ') + ruDate(day), a: { n: name, r: res.r, L: I.leagueTier() } }); });
     show(scr);
   }
   function qotdHistory() {
@@ -321,7 +329,7 @@
     const xp = Math.round(score / 4);
     const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + owl() + _t('"><div class="title">🌍 Вопросы дня</div><div class="card statrow"><div><b>') + score + _t('</b>очков</div><div><b>') + rRight(r) + _t('/10</b>верно</div><div><b>+') + xp + _t('</b>опыта</div></div><div class="cmp-marks big">') + markEmoji(rMarks(r)) + '</div>' + LEGEND + _t('<div class="sub">🔥 Дней подряд: ') + qotdStreak() + _t('</div><button class="btn c2" data-share>Поделиться результатом</button><button class="btn c3" data-duel>Вызвать друга на эти вопросы</button><button class="btn primary">Готово</button></div></div>')));
     scr.querySelector('[data-share]').onclick = () => qotdShare(day);
-    scr.querySelector('[data-duel]').onclick = () => askName((name) => sendDuel({ v: 1, id: randSeed(), k: set.keys, s: set.seed, t: _t('Вопросы дня ') + ruDate(day), a: { n: name, r } }));
+    scr.querySelector('[data-duel]').onclick = () => askName((name) => sendDuel({ v: 1, id: randSeed(), k: set.keys, s: set.seed, t: _t('Вопросы дня ') + ruDate(day), a: { n: name, r, L: I.leagueTier() } }));
     scr.querySelector('.btn.primary').onclick = () => I.maybeInterstitial(renderQotdIntro);
     show(scr);
     reward(xp);
@@ -329,7 +337,7 @@
   async function qotdShare(day) {
     const res = qotd()[day]; if (!res) return;
     const set = qotdSet(day);
-    const url = duelUrl({ v: 1, id: randSeed(), k: set.keys, s: set.seed, t: _t('Вопросы дня ') + ruDate(day), a: { n: S().name || _t('Друг'), r: res.r } });
+    const url = duelUrl({ v: 1, id: randSeed(), k: set.keys, s: set.seed, t: _t('Вопросы дня ') + ruDate(day), a: { n: S().name || _t('Друг'), r: res.r, L: I.leagueTier() } });
     const c = await resultCard({ title: _t('Вопросы дня · ') + ruDate(day), big: res.score, bigSub: _t('очков · ') + rRight(res.r) + _t(' из 10'), marks: rMarks(res.r), url });
     share({ text: _t('Острова знаний · Вопросы дня ') + ruDate(day) + '\n' + markEmoji(rMarks(res.r)) + _t('\n🟩 верно до 5 с · 🟨 верно дольше · 🟥 ошибка\n') + res.score + _t(' очков. Сыграй те же вопросы:'), url, canvas: c });
   }
@@ -358,7 +366,7 @@
     scr.querySelector('[data-new]').onclick = () => askName((name) => {
       const keys = pickKeys(DUEL_DIFFS, null, null, true), seed = randSeed();
       playSet({ keys, seed, onQuit: renderLinkIntro }, (r) => {
-        const p = { v: 1, id: randSeed(), k: keys, s: seed, a: { n: name, r } };
+        const p = { v: 1, id: randSeed(), k: keys, s: seed, a: { n: name, r, L: I.leagueTier() } };
         const rec = rememberDuel(p); rec.mine = 'a'; I.save();
         reward(Math.round(rScore(r) / 5));
         sendDuel(p, true);
@@ -398,10 +406,11 @@
     if (known && known.mine === 'a') return sendDuel(p);
     if (known && known.b) return duelResult(Object.assign({}, p, { b: known.b }), 'b');
     const scr = sky($('<div class="screen">' + topbar('<', titleBar(_t('⚔️ Вызов'))) + '<div class="arena-intro"><div class="card vs"><div><span class="re">🙂</span><b>' + esc(p.a.n) + '</b><small>' + rScore(p.a.r) + _t(' очков</small></div><div class="vsx">VS</div><div><img alt="" src="') + owl() + _t('"><b>Ты</b><small>?</small></div></div><div class="card facts" style="font-size:15px"><b>') + esc(p.a.n) + _t('</b> вызывает тебя') + (p.t ? ' (' + esc(p.t) + ')' : '') + _t('. Тебя ждут те же 10 вопросов, на каждый 15 секунд. После каждого ответа увидишь, как ответил(а) соперник.</div>') + appBtn(p) + _t('<button class="btn primary">Принять вызов</button></div></div>')));
+    vsAvatars(scr, p.a.L);
     scr.querySelector('.iconbtn').onclick = hub;
     scr.querySelector('.btn.primary').onclick = () => askName((name) => {
       playSet({ keys: p.k, seed: p.s, them: { name: p.a.n, r: p.a.r }, onQuit: hub }, (r) => {
-        const full = Object.assign({}, p, { b: { n: name, r } });
+        const full = Object.assign({}, p, { b: { n: name, r, L: I.leagueTier() } });
         const rec = rememberDuel(full); rec.mine = 'b'; I.save();
         duelResult(full, 'b', true);
       });
@@ -515,6 +524,7 @@
     const over = !alive || cup.rounds[cup.round].length === 1;
     const opp = !over && (() => { const pl = cup.rounds[cup.round], i = pl.findIndex((x) => x.me); return pl[i % 2 ? i - 1 : i + 1]; })();
     const scr = sky($('<div class="screen">' + topbar('<', titleBar(_t('🏆 Турнир'))) + '<div class="arena-intro">' + (lastMsg ? '<div class="sub">' + lastMsg + '</div>' : '') + '<div class="card cmp-bracket">' + cols + '</div>' + (over ? '' : '<div class="card vs"><div><img alt="" src="' + owl() + _t('"><b>Ты</b></div><div class="vsx">') + ROUND_NAMES[cup.round] + '</div><div><span class="re">' + opp.e + '</span><b>' + esc(opp.name) + '</b></div></div>') + '<button class="btn primary">' + (over ? _t('Готово') : _t('В бой!')) + '</button></div></div>'));
+    vsAvatars(scr);
     scr.querySelector('.iconbtn').onclick = () => (over ? hub() : confirmQuit(_t('Турнир будет прерван.'), hub));
     scr.querySelector('.btn.primary').onclick = () => (over ? I.maybeInterstitial(renderCupIntro) : cupMatch(cup, opp));
     show(scr);
@@ -910,6 +920,7 @@
     const lm = scr.querySelector('.league-mini'); if (lm) lm.onclick = I.renderLeague;
     show(scr);
     document.getElementById('app').appendChild(I.navbar('league'));
+    if (I.leagueNews && (I.state.league || {}).news) setTimeout(() => I.leagueNews(), 300);
   }
 
   // ---------- достижения ----------

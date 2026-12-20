@@ -588,6 +588,7 @@
   function statHit(t, ok) {
     if (!t || !t.qk || t.statDone || t.retry) return;
     t.statDone = true;
+    if (ok) lpHit(t);
     try { if (window.IslandsNet && window.IslandsNet.stat) window.IslandsNet.stat({ k: (XL ? LANG + '/' : '') + t.qk, ok: ok ? 1 : 0, lv: t.lv || 0 }); } catch (e) { /* stats never break the game */ }
   }
 
@@ -1401,7 +1402,7 @@
       const r = state.duelRank || 0;
       extra = '<div class="rivals">' + RIVALS.map((x, i) => '<div class="rival ' + (i < r ? 'won' : i === r ? 'cur' : 'lock') + '"><span>' + x.e + '</span><small>' + esc(x.name.split(' ')[1]) + '</small>' + (i < r ? '<i>✓</i>' : '') + '</div>').join('') + '</div>';
       const rv = RIVALS[Math.min(r, RIVALS.length - 1)];
-      extra += '<div class="card vs"><div><img alt="" src="' + ART.owl + _t('"><b>Ты</b></div><div class="vsx">VS</div><div><span class="re">') + rv.e + '</span><b>' + esc(rv.name) + '</b></div></div>';
+      extra += '<div class="card vs"><div>' + avatar('vsa') + _t('<b>Ты</b></div><div class="vsx">VS</div><div><span class="re">') + rv.e + '</span><b>' + esc(rv.name) + '</b></div></div>';
     }
     const bestLine = mode === 'duel' ? _t('побед ') + M.best() : _t('рекорд ') + M.best();
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">' + M.e + ' ' + M.name + '</div><div class="pill">' + bestLine + '</div></div><div class="arena-intro">' + extra + '<div class="card facts" style="font-size:15px">' + M.rules + '</div>' + leagueMini() + '<button class="btn primary">' + (mode === 'duel' ? _t('В бой!') : _t('Начать')) + '</button></div></div>'));
@@ -1582,61 +1583,135 @@
   }
 
   // ---------- weekly league (bots, offline) ----------
+  // League points come from knowledge, not from time spent: a right first answer to a question of the league's level
+  // or harder gives points (league level +10, each level above +5), easier questions give nothing.
+  // Rewards grow with the league; promotions pay; a shield saves from one demotion a month.
   const TIERS = [[_t('Бронзовая'), '🥉'], [_t('Серебряная'), '🥈'], [_t('Золотая'), '🥇'], [_t('Сапфировая'), '💎'], [_t('Рубиновая'), '♦️'], [_t('Изумрудная'), '💚'], [_t('Алмазная'), '👑']];
-  const TIER_XP = [180, 320, 500, 750, 1050, 1450, 2000];
+  const TIER_LV = [1, 2, 2, 3, 3, 3, 4];
+  const TIER_PTS = [120, 200, 300, 420, 560, 720, 900];
+  const LV_NAME = [_t('лёгкие'), _t('средние'), _t('сложные'), _t('ультра')];
+  const LEAGUE_PRIZE = [120, 90, 70, 40, 30, 25, 20, 10, 10, 10];
+  const tierMult = (t) => 1 + 0.4 * (t || 0);
+  const leaguePrize = (place, t) => Math.round(LEAGUE_PRIZE[place - 1] * tierMult(t));
+  const promoXp = (t) => 50 + 50 * t;
+  const firstXp = (t) => 100 * t;
+  const lvPts = (lv, t) => (lv >= TIER_LV[t || 0] ? 10 + 5 * (lv - TIER_LV[t || 0]) : 0);
   const BOT_NAMES = [_t('Ёжик Тим'), _t('Белка Зоя'), _t('Енот Бо'), _t('Бобр Бруно'), _t('Панда Пин'), _t('Лис Финик'), _t('Заяц Скок'), _t('Кот Мурзик'), _t('Пингвин Пуф'), _t('Сова Сима'), _t('Мишка Тоша'), _t('Выдра Ола'), _t('Тюлень Бип'), _t('Лама Лу'), _t('Хомяк Хома'), _t('Черепаха Тиша'), _t('Кенгуру Ру'), _t('Слонёнок Бим')];
   function weekStartDate(off) { const d = new Date(); d.setHours(0, 0, 0, 0); const wd = (d.getDay() + 6) % 7; d.setDate(d.getDate() - wd - 7 * (off || 0)); return d; }
   const dkey = (d) => d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
-  function weekXp(start) { let s = 0; for (let i = 0; i < 7; i++) { const d = new Date(start); d.setDate(d.getDate() + i); s += state.days[dkey(d)] || 0; } return s; }
+  const keyDate = (k) => { const [y, m, d] = k.split('-').map(Number); return new Date(y, m - 1, d); };
+  const monthKey = (d) => d.getFullYear() + '-' + (d.getMonth() + 1);
+  function weekLp(start) { const lp = state.lp || {}; let s = 0; for (let i = 0; i < 7; i++) { const d = new Date(start); d.setDate(d.getDate() + i); s += lp[dkey(d)] || 0; } return s; }
   function seeded(seed) { let x = 0; for (const c of seed) x = (x * 31 + c.charCodeAt(0)) >>> 0; return () => { x = (x * 1664525 + 1013904223) >>> 0; return x / 4294967296; }; }
   function leagueBots(week, tier) {
     const r = seeded(week + ':' + tier);
     const names = BOT_NAMES.slice().sort(() => r() - 0.5).slice(0, 9);
-    return names.map((n) => ({ name: n, target: Math.round(TIER_XP[tier] * (0.35 + r() * 1.3)), curve: 0.7 + r() * 0.6 }));
+    return names.map((n) => ({ name: n, target: Math.round(TIER_PTS[tier] * (0.35 + r() * 1.3)), curve: 0.7 + r() * 0.6 }));
   }
   function botNow(b, frac) { return Math.round(b.target * Math.pow(Math.min(1, frac), b.curve)); }
+  // a right answer: league points (called from statHit, so only the first try of a real question counts)
+  function lpHit(t) {
+    if (!t || !t.lv) return;
+    const tier = (state.league || {}).tier || 0, p = lvPts(t.lv, tier);
+    if (!p) return;
+    state.lp = state.lp || {};
+    state.lp[today()] = (state.lp[today()] || 0) + p;
+    save();
+    if (level(state.xp).l < 2) return;
+    const chip = $('<div class="lp-pop">+' + p + ' ' + TIERS[tier][1] + '</div>');
+    app.appendChild(chip); setTimeout(() => chip.remove(), 1100);
+  }
+  const shieldReady = (L, d) => L.shield !== monthKey(d || new Date());
+  function settleWeek(L, wk, N) {
+    const start = keyDate(wk), me = weekLp(start);
+    const bots = leagueBots(wk, L.tier).map((b) => b.target);
+    const place = 1 + bots.filter((x) => x >= me).length; // a tie goes to the bot: to move up you have to beat it
+    const old = L.tier;
+    if (me > 0 && place <= 3 && L.tier < TIERS.length - 1) L.tier++;
+    else if (place >= 8 && L.tier > 0) { if (shieldReady(L, start)) { L.shield = monthKey(start); N.shield = true; } else L.tier--; }
+    if (me > 0 && place === 1 && old === TIERS.length - 1) L.crowns = (L.crowns || 0) + 1;
+    let xp = me > 0 ? leaguePrize(place, old) : 0;
+    if (L.tier > old) { N.promo += promoXp(L.tier); if (L.tier > (L.best || 0)) { N.promo += firstXp(L.tier); N.first = true; } }
+    L.best = Math.max(L.best || 0, L.tier);
+    N.xp += xp; N.weeks++;
+    if (N.weeks === 1) { N.place = place; N.pts = me; N.chest = me > 0 && place <= 3; N.chestXp = xp; }
+  }
   function league() {
     const ws = weekStartDate(0), week = dkey(ws);
-    if (!state.league) state.league = { week, tier: 0, best: 0 };
+    if (!state.league) state.league = { week, tier: 0, best: 0, v: 2 };
     const L = state.league;
+    if (!L.v) { L.v = 2; L.week = week; save(); } // switched from weekly XP to league points: start fresh, nobody drops
     if (L.week !== week) {
-      // settle the stored week
-      const [y, m, d] = L.week.split('-').map(Number);
-      const prevStart = new Date(y, m - 1, d);
-      const me = weekXp(prevStart);
-      const table = leagueBots(L.week, L.tier).map((b) => b.target).concat([me]).sort((a, b) => b - a);
-      const place = table.indexOf(me) + 1;
-      const old = L.tier;
-      if (me > 0 && place <= 3 && L.tier < TIERS.length - 1) L.tier++;
-      else if (place >= 8 && L.tier > 0) L.tier--;
-      L.best = Math.max(L.best || 0, L.tier);
-      L.msg = L.tier > old ? _t('Повышение! Теперь ты в лиге «') + TIERS[L.tier][0] + '» ' + TIERS[L.tier][1] : L.tier < old ? _t('Лига понижена до «') + TIERS[L.tier][0] + _t('». Вернёшь своё!') : _t('Новая неделя лиги началась. Прошлое место: ') + place + '.';
-      L.week = week;
+      // settle every week since the stored one (a missed week counts too; the shield covers one a month)
+      const N = { from: L.tier, xp: 0, promo: 0, weeks: 0, first: false, shield: false };
+      let wk = L.week;
+      while (wk !== week && N.weeks < 12) { settleWeek(L, wk, N); const d = keyDate(wk); d.setDate(d.getDate() + 7); wk = dkey(d); if (d > ws) break; }
+      N.to = L.tier;
+      if (N.xp + N.promo) addXp(N.xp + N.promo);
+      L.news = N; L.week = week;
+      const old = keyDate(week); old.setDate(old.getDate() - 70);
+      Object.keys(state.lp || {}).forEach((k) => { if (keyDate(k) < old) delete state.lp[k]; });
       save();
     }
     const frac = (Date.now() - ws.getTime()) / (7 * DAY);
     const rows = leagueBots(week, L.tier).map((b) => ({ name: b.name, xp: botNow(b, frac) }));
-    rows.push({ name: _t('Ты'), xp: weekXp(ws), me: true });
-    rows.sort((a, b) => b.xp - a.xp || (a.me ? -1 : 1));
+    rows.push({ name: _t('Ты'), xp: weekLp(ws), me: true });
+    rows.sort((a, b) => b.xp - a.xp || (a.me ? 1 : -1));
     const daysLeft = Math.max(1, Math.ceil(7 - frac * 7));
     return { L, rows, place: rows.findIndex((r) => r.me) + 1, daysLeft };
+  }
+  const leagueTier = () => ((state.league || {}).tier || 0);
+  // owl in a league frame (best league ever) with the current league's badge
+  function avatar(cls, tier, frame) {
+    const t = tier == null ? leagueTier() : tier, f = frame == null ? (tier == null ? Math.max(t, (state.league || {}).best || 0) : t) : frame;
+    const on = tier != null || level(state.xp).l >= 2;
+    return '<span class="lav ' + (cls || '') + (on ? ' lf' + f : '') + '"><img alt="" src="' + ART.owl + '">' + (on ? '<i>' + TIERS[t][1] + '</i>' : '') + '</span>';
   }
   function leagueMini() {
     if (level(state.xp).l < 2) return '';
     const g = league();
     return '<button class="league-mini"><span>' + TIERS[g.L.tier][1] + '</span><b>' + TIERS[g.L.tier][0] + _t(' лига</b><small>место ') + g.place + _t(' из 10 ›</small></button>');
   }
+  const lvLine = (t) => [1, 2, 3, 4].filter((lv) => lv >= TIER_LV[t]).map((lv) => LV_NAME[lv - 1] + ' +' + lvPts(lv, t)).join(', ');
+  // results of the past week(s): chest, promotion, shield
+  function leagueNews(then) {
+    const L = (state.league || {}), N = L.news;
+    if (!N) return then && then();
+    delete L.news; save();
+    const up = N.to > N.from, down = N.to < N.from;
+    const head = up ? _t('Повышение!') : down ? _t('Лига понижена') : N.shield ? _t('Щит сработал!') : _t('Итоги недели');
+    const big = up ? TIERS[N.to][1] : N.shield ? '🛡️' : N.chest ? '🎁' : TIERS[N.to][1];
+    let txt = N.pts > 0 ? _t('Прошлая неделя: ') + N.place + _t(' место, ') + N.pts + _t(' очков лиги.') : _t('На прошлой неделе не было очков лиги.');
+    if (N.weeks > 1) txt += ' ' + _t('Пропущено недель: ') + (N.weeks - 1) + '.';
+    if (N.chest) txt += ' ' + _t('Сундук лиги: +') + N.chestXp + _t(' опыта.');
+    else if (N.xp) txt += ' ' + _t('Награда: +') + N.xp + _t(' опыта.');
+    if (up) txt += ' ' + _t('Теперь ты в лиге «') + TIERS[N.to][0] + '». ' + (N.first ? _t('Впервые здесь: +') : _t('За повышение: +')) + N.promo + _t(' опыта, новая рамка аватара.');
+    if (down) txt += ' ' + _t('Теперь ты в лиге «') + TIERS[N.to][0] + _t('». Вернёшь своё!');
+    if (N.shield) txt += ' ' + _t('Щит спас тебя от понижения. Новый щит будет в следующем месяце.');
+    const m = $('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:22px">' + head + '</div>' + (up ? avatar('big', N.to) : '<div class="big-emoji">' + big + '</div>') + '<div class="sub">' + esc(txt) + '</div><button class="btn primary">' + _t('Отлично') + '</button></div></div>');
+    m.querySelector('.btn').onclick = () => { m.remove(); const a = checkAchievements(); a.forEach((x, i) => setTimeout(() => toast(_t('🏆 Достижение: ') + x.name, 2000), 300 + i * 2200)); if (then) then(); };
+    app.appendChild(m);
+  }
   function renderLeague() {
     stopArena();
     const g = league();
-    if (g.L.msg) { const msg = g.L.msg; delete g.L.msg; save(); setTimeout(() => toast(msg, 2600), 300); }
-    const t = TIERS[g.L.tier];
-    const rows = g.rows.map((r, i) => '<div class="lrow ' + (r.me ? 'me ' : '') + (i < 3 && g.L.tier < TIERS.length - 1 ? 'up' : i >= 7 && g.L.tier > 0 ? 'down' : '') + '"><span class="lp">' + (i + 1) + '</span><span class="ln">' + (r.me ? '<img alt="" src="' + ART.owl + '">' : '') + esc(r.name) + '</span><b>' + r.xp + '</b></div>').join('');
+    const t = TIERS[g.L.tier], top = g.L.tier === TIERS.length - 1;
+    const rows = g.rows.map((r, i) => '<div class="lrow ' + (r.me ? 'me ' : '') + (i < 3 && !top ? 'up' : i >= 7 && g.L.tier > 0 ? 'down' : '') + '"><span class="lp">' + (i + 1) + '</span><span class="ln">' + (r.me ? avatar('sm') : '') + esc(r.name) + '</span><b>' + r.xp + '</b></div>').join('');
     const tiers = TIERS.map((x, i) => '<span class="' + (i === g.L.tier ? 'on' : i < g.L.tier ? 'past' : '') + '">' + x[1] + '</span>').join('');
-    const scr = sky($('<div class="screen with-nav"><div class="title">' + t[1] + ' ' + t[0] + _t(' лига</div><div class="league">') + tournCard() + '<div class="tiers">' + tiers + _t('</div><div class="sub">Опыт за эту неделю. До конца недели: ') + g.daysLeft + _t(' дн.<br>Первые три поднимутся в следующую лигу') + (g.L.tier > 0 ? _t(', последние три опустятся') : '') + '.</div><div class="card ltable">' + rows + _t('</div><div class="sub">Опыт дают уроки, задание дня, Лестница и Арена.</div></div></div>')));
+    const prize = [1, 2, 3].map((p) => ['🏆', '🥈', '🥉'][p - 1] + ' ' + leaguePrize(p, g.L.tier)).join(' · ');
+    const shield = g.L.tier === 0 ? '' : shieldReady(g.L) ? _t('🛡️ Щит готов: спасёт от одного понижения в этом месяце.') : _t('🛡️ Щит уже сработал в этом месяце. Новый будет в следующем.');
+    const how = _t('Очки лиги дают верные ответы с первой попытки. В этой лиге считаются: ') + lvLine(g.L.tier) + '.' + (TIER_LV[g.L.tier] > 1 ? ' ' + _t('Вопросы проще не считаются.') : '');
+    const rew = _t('Награды недели: ') + prize + _t(' опыта и сундук, остальным от ') + leaguePrize(10, g.L.tier) + '.' + (top ? '' : ' ' + _t('Повышение: +') + (promoXp(g.L.tier + 1) + (g.L.tier + 1 > (g.L.best || 0) ? firstXp(g.L.tier + 1) : 0)) + _t(' опыта и новая рамка.'));
+    const scr = sky($('<div class="screen with-nav"><div class="league-head lt' + g.L.tier + '">' + avatar('md') + '<div><div class="title" style="margin:0">' + t[0] + _t(' лига</div><div class="sub" style="text-align:left">Награды ×') + tierMult(g.L.tier).toFixed(1).replace('.0', '') + _t(' · до конца недели ') + g.daysLeft + _t(' дн.</div></div></div><div class="league">') + tournCard() + '<div class="tiers">' + tiers + '</div><div class="card facts lrules">' + esc(how) + '<br><small>' + esc(rew) + (shield ? '<br>' + esc(shield) : '') + '</small></div><div class="sub">' + (top ? _t('Это высшая лига. Удержись в ней!') : _t('Первые три поднимутся в следующую лигу')) + (g.L.tier > 0 ? _t(', последние три опустятся') : '') + '.</div><div class="card ltable">' + rows + _t('</div><div class="sub">Очки идут за вопросы островов, задания дня, Лестницы, Арены и турниров.</div></div></div>')));
     const tc = scr.querySelector('.tourn-mini'); if (tc) tc.onclick = renderTourn;
     show(scr);
     app.appendChild(navbar('league'));
+    if (g.L.news) setTimeout(() => leagueNews(), 300);
+  }
+  function leagueCard() {
+    if (level(state.xp).l < 2) return '';
+    const g = league(), L = g.L;
+    return '<button class="card rank lcard">' + avatar('md') + '<div><div class="sub" style="text-align:left">' + _t('Лига') + '</div><div class="arch-name">' + TIERS[L.tier][1] + ' ' + TIERS[L.tier][0] + '</div><div class="sub" style="text-align:left;font-size:13px">' + _t('Место ') + g.place + _t(' из 10. Лучшая лига: ') + TIERS[L.best || 0][0] + '.' + (L.tier > 0 ? ' 🛡️ ' + (shieldReady(L) ? _t('щит готов') : _t('щит в следующем месяце')) : '') + '</div></div></button>';
   }
 
 
@@ -1673,6 +1748,7 @@
   ];
   const tournLevel = (tier) => TOURN_LEVELS[(tier || 0) < 2 ? 0 : (tier || 0) < 4 ? 1 : 2];
   const TOURN_PRIZE = [300, 200, 120, 60, 60, 30, 30, 30, 30, 30];
+  const tournPrize = (place, tier) => Math.round(TOURN_PRIZE[place - 1] * tierMult(tier));
   const SEASON_PTS = [10, 7, 5, 3, 3, 1, 1, 1, 1, 1];
   const SEASON_TIERS = [[4, _t('Участник сезона'), '🎗️', 100], [12, _t('Звезда сезона'), '🌟', 250], [25, _t('Легенда сезона'), '🏅', 500]];
   const MONTHS = [_t('Январь'), _t('Февраль'), _t('Март'), _t('Апрель'), _t('Май'), _t('Июнь'), _t('Июль'), _t('Август'), _t('Сентябрь'), _t('Октябрь'), _t('Ноябрь'), _t('Декабрь')];
@@ -1691,10 +1767,11 @@
   function tournBots(week, tier) {
     const r = seeded('t' + week + ':' + tier);
     const names = BOT_NAMES.slice().sort(() => r() - 0.5).slice(0, 9);
-    return names.map((n) => ({ name: n, final: Math.round(TOURN_MAX * Math.min(0.96, 0.28 + 0.06 * tier + r() * 0.5)), at: 0.05 + r() * 0.85 }));
+    return names.map((n) => ({ name: n, final: Math.round(TOURN_MAX * Math.min(0.97, 0.28 + 0.06 * tier + r() * 0.5) * (0.9 + r() * 0.1)), at: 0.05 + r() * 0.85 }));
   }
   const botShown = (b, frac) => (frac < b.at * 0.5 ? 0 : frac < b.at ? Math.round(b.final * 0.8) : b.final);
   function tourn() {
+    if (state.league) league(); // settle the league first: the new week's tournament level follows the new league
     const ws = weekStartDate(0), week = dkey(ws);
     const tier = (state.league || {}).tier || 0;
     if (!state.tourn) state.tourn = { week, tier, best: 0, tries: {}, cups: [0, 0, 0], seasons: {}, paid: {} };
@@ -1703,7 +1780,7 @@
       // settle the stored week: place against the bots' final scores
       if (S.best > 0) {
         const table = tournBots(S.week, S.tier).map((b) => b.final).concat([S.best]).sort((a, b) => b - a);
-        const place = table.indexOf(S.best) + 1, prize = TOURN_PRIZE[place - 1];
+        const place = table.indexOf(S.best) + 1, prize = tournPrize(place, S.tier);
         if (place <= 3) S.cups[place - 1]++;
         const [y, m, d] = S.week.split('-').map(Number), sk = seasonKey(new Date(y, m - 1, d));
         S.seasons[sk] = (S.seasons[sk] || 0) + SEASON_PTS[place - 1];
@@ -1732,12 +1809,12 @@
   }
   function tournRow() {
     const g = tourn();
-    return { name: _t('Турнир недели: ') + themeName(g.theme), sub: g.S.best ? _t('рекорд ') + g.S.best + _t(', место ') + g.place + _t(' из 10') : _t('10 вопросов на скорость · приз 300 опыта'), dot: !g.S.best };
+    return { name: _t('Турнир недели: ') + themeName(g.theme), sub: g.S.best ? _t('рекорд ') + g.S.best + _t(', место ') + g.place + _t(' из 10') : _t('10 вопросов на скорость · приз ') + tournPrize(1, g.S.tier) + _t(' опыта'), dot: !g.S.best };
   }
   function tournCard() {
     if (level(state.xp).l < 2) return '';
     const g = tourn();
-    return _t('<button class="card tourn-mini"><span class="tm-e">🏟️</span><span><b>Турнир недели: ') + esc(themeName(g.theme)) + '</b><small>' + (g.S.best ? _t('Твой рекорд ') + g.S.best + _t(', место ') + g.place + _t(' из 10') : _t('10 вопросов на скорость · приз 🏆 и 300 опыта')) + '</small></span><i>›</i></button>';
+    return _t('<button class="card tourn-mini"><span class="tm-e">🏟️</span><span><b>Турнир недели: ') + esc(themeName(g.theme)) + '</b><small>' + (g.S.best ? _t('Твой рекорд ') + g.S.best + _t(', место ') + g.place + _t(' из 10') : _t('10 вопросов на скорость · приз 🏆 и ') + tournPrize(1, g.S.tier) + _t(' опыта')) + '</small></span><i>›</i></button>';
   }
   function renderTourn() {
     stopArena();
@@ -1748,7 +1825,7 @@
     const st = SEASON_TIERS.map((x) => '<span class="' + (g.season.pts >= x[0] ? 'on' : '') + '">' + x[2] + ' ' + x[0] + '</span>').join('');
     const cups = tournCups();
     const play = g.triesLeft > 0 ? _t('<button class="btn primary" data-play>Играть · попыток сегодня: ') + g.triesLeft + '</button>' : (S.extra === today() ? _t('<div class="sub">Попытки на сегодня кончились. Возвращайся завтра!</div>') : _t('<button class="btn c2" data-extra>Ещё попытка за рекламу <small>(AD)</small></button>'));
-    const scr = sky($(_t('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">🏟️ Турнир недели</div></div><div class="league"><div class="card facts" style="font-size:15px">Тема недели: <b>') + esc(themeName(g.theme)) + _t('</b>. Уровень: <b>') + tournLevel(g.S.tier).name + _t('</b> (по твоей лиге). ') + TOURN_N + _t(' вопросов, на каждый ') + TOURN_SEC + _t(' секунд: чем быстрее верный ответ, тем больше очков. В зачёт идёт лучшая попытка. До конца недели: ') + g.daysLeft + ' ' + plural(g.daysLeft, _t('день'), _t('дня'), _t('дней')) + _t('.<br><small>Призы: 🏆 300 опыта, 🥈 200, 🥉 120, 4–5 место 60, остальным 30.</small></div>') + play + '<div class="card ltable">' + rows + _t('</div><div class="card season"><div class="sub" style="text-align:left">Сезон «') + esc(seasonName(g.season.k)) + '»: <b>' + g.season.pts + _t('</b> очков</div><div class="tiers">') + st + _t('</div><div class="sub" style="text-align:left;font-size:12px">Очки сезона дают места в турнирах: 1 место 10, 2 место 7, 3 место 5. В конце месяца — звание сезона и опыт.<br>Твои кубки: 🏆 ') + cups[0] + ' · 🥈 ' + cups[1] + ' · 🥉 ' + cups[2] + '</div></div></div></div>'));
+    const scr = sky($(_t('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">🏟️ Турнир недели</div></div><div class="league"><div class="card facts" style="font-size:15px">Тема недели: <b>') + esc(themeName(g.theme)) + _t('</b>. Уровень: <b>') + tournLevel(g.S.tier).name + _t('</b> (по твоей лиге). ') + TOURN_N + _t(' вопросов, на каждый ') + TOURN_SEC + _t(' секунд: чем быстрее верный ответ, тем больше очков. В зачёт идёт лучшая попытка. До конца недели: ') + g.daysLeft + ' ' + plural(g.daysLeft, _t('день'), _t('дня'), _t('дней')) + '.<br><small>' + _t('Призы (по твоей лиге): 🏆 ') + tournPrize(1, S.tier) + _t(' опыта, 🥈 ') + tournPrize(2, S.tier) + ', 🥉 ' + tournPrize(3, S.tier) + _t(', 4–5 место ') + tournPrize(4, S.tier) + _t(', остальным ') + tournPrize(10, S.tier) + '.</small></div>' + play + '<div class="card ltable">' + rows + _t('</div><div class="card season"><div class="sub" style="text-align:left">Сезон «') + esc(seasonName(g.season.k)) + '»: <b>' + g.season.pts + _t('</b> очков</div><div class="tiers">') + st + _t('</div><div class="sub" style="text-align:left;font-size:12px">Очки сезона дают места в турнирах: 1 место 10, 2 место 7, 3 место 5. В конце месяца — звание сезона и опыт.<br>Твои кубки: 🏆 ') + cups[0] + ' · 🥈 ' + cups[1] + ' · 🥉 ' + cups[2] + '</div></div></div></div>'));
     scr.querySelector('.iconbtn').onclick = () => (window.Compete ? window.Compete.hub() : renderLeague());
     const pb = scr.querySelector('[data-play]'); if (pb) pb.onclick = startTourn;
     const xb = scr.querySelector('[data-extra]'); if (xb) xb.onclick = () => rewarded(_t('Ещё одна попытка в турнире'), () => { S.extra = today(); save(); renderTourn(); });
@@ -2311,7 +2388,12 @@
     { id: 'surv10', e: '❤️', name: _t('Живучий'), d: _t('Ответь верно 10 раз в Выживании'), ok: () => (state.survBest || 0) >= 10 },
     { id: 'surv25', e: '🛡️', name: _t('Несокрушимый'), d: _t('25 верных ответов в Выживании'), ok: () => (state.survBest || 0) >= 25 },
     { id: 'league1', e: '🥈', name: _t('Повышение'), d: _t('Поднимись в Серебряную лигу'), ok: () => ((state.league || {}).best || 0) >= 1 },
+    { id: 'league2', e: '🥇', name: _t('Золотой стандарт'), d: _t('Дойди до Золотой лиги'), ok: () => ((state.league || {}).best || 0) >= 2 },
     { id: 'league3', e: '💎', name: _t('Сапфир'), d: _t('Дойди до Сапфировой лиги'), ok: () => ((state.league || {}).best || 0) >= 3 },
+    { id: 'league4', e: '♦️', name: _t('Рубиновое сердце'), d: _t('Дойди до Рубиновой лиги'), ok: () => ((state.league || {}).best || 0) >= 4 },
+    { id: 'league5', e: '💚', name: _t('Изумрудный город'), d: _t('Дойди до Изумрудной лиги'), ok: () => ((state.league || {}).best || 0) >= 5 },
+    { id: 'league6', e: '👑', name: _t('Алмазный венец'), d: _t('Дойди до Алмазной лиги'), ok: () => ((state.league || {}).best || 0) >= 6 },
+    { id: 'leagueTop', e: '🌠', name: _t('Король лиги'), d: _t('Займи первое место в Алмазной лиге'), ok: () => ((state.league || {}).crowns || 0) >= 1 },
     { id: 'artAll', e: '🎨', name: _t('Ценитель прекрасного'), d: _t('Пройди весь остров «Искусство»'), ok: () => islandDone('art') },
     { id: 'sciAll', e: '⚗️', name: _t('Юный учёный'), d: _t('Пройди весь остров «Человек и наука»'), ok: () => islandDone('science') },
     { id: 'riddle200', e: '🦉', name: _t('Разгадчик'), d: _t('Набери 200 очков в Загадках Фили'), ok: () => (state.riddleBest || 0) >= 200 },
@@ -2378,7 +2460,8 @@
     const goals = [30, 50, 100, 150];
     const ach = ACH.map((a) => '<div class="ach ' + (state.ach[a.id] ? 'on' : '') + '" title="' + esc(a.d) + '"><span>' + a.e + '</span><b>' + esc(a.name) + '</b><small>' + esc(a.d) + '</small></div>').join('');
     const week = [6, 5, 4, 3, 2, 1, 0].map((i) => { const x = state.days[dayKey(i)] || 0; return '<i style="height:' + Math.max(4, Math.min(100, Math.round(100 * x / Math.max(state.goal, 1)))) + '%" class="' + (x >= state.goal ? 'hit' : '') + '"></i>'; }).join('');
-    const scr = sky($(_t('<div class="screen with-nav"><div class="title">Профиль</div><div class="profile"><div class="card statrow"><div><b>') + lv.l + _t('</b>уровень</div><div><b>') + state.xp + _t('</b>опыта</div><div><b>🔥 ') + streak() + _t('</b>серия</div><div><b>★ ') + totalStars() + _t('</b>звёзд</div></div>') + rankCard(lv.l) + archCard() + _t('<div class="card"><div class="sub" style="text-align:left">Опыт за неделю (цель ') + state.goal + _t(' в день)</div><div class="week">') + week + _t('</div><div class="sub" style="text-align:left;margin-top:10px">Цель дня</div><div class="goals">') + goals.map((g) => '<button data-g="' + g + '" class="' + (g === state.goal ? 'on' : '') + '">' + g + '</button>').join('') + _t('</div></div><div class="sub" style="text-align:left;margin:4px 4px 0">Достижения: ') + Object.keys(state.ach).length + _t(' из ') + ACH.length + '</div><div class="achs">' + ach + '</div><button class="btn c3" data-noads>' + (state.noAds ? _t('Реклама отключена ✓') : _t('Убрать рекламу')) + '</button><button class="btn" data-lang>🌐 ' + _t('Язык: ') + '<u>' + LANG_NAMES[LANG] + '</u>' + _t('</button><button class="btn" data-reset>Сбросить прогресс</button><div class="sub credits">Флаги: flag-icons (MIT). Данные стран: world-countries (ODbL).</div></div></div>')));
+    const scr = sky($(_t('<div class="screen with-nav"><div class="title">Профиль</div><div class="profile"><div class="card statrow"><div><b>') + lv.l + _t('</b>уровень</div><div><b>') + state.xp + _t('</b>опыта</div><div><b>🔥 ') + streak() + _t('</b>серия</div><div><b>★ ') + totalStars() + _t('</b>звёзд</div></div>') + rankCard(lv.l) + leagueCard() + archCard() + _t('<div class="card"><div class="sub" style="text-align:left">Опыт за неделю (цель ') + state.goal + _t(' в день)</div><div class="week">') + week + _t('</div><div class="sub" style="text-align:left;margin-top:10px">Цель дня</div><div class="goals">') + goals.map((g) => '<button data-g="' + g + '" class="' + (g === state.goal ? 'on' : '') + '">' + g + '</button>').join('') + _t('</div></div><div class="sub" style="text-align:left;margin:4px 4px 0">Достижения: ') + Object.keys(state.ach).length + _t(' из ') + ACH.length + '</div><div class="achs">' + ach + '</div><button class="btn c3" data-noads>' + (state.noAds ? _t('Реклама отключена ✓') : _t('Убрать рекламу')) + '</button><button class="btn" data-lang>🌐 ' + _t('Язык: ') + '<u>' + LANG_NAMES[LANG] + '</u>' + _t('</button><button class="btn" data-reset>Сбросить прогресс</button><div class="sub credits">Флаги: flag-icons (MIT). Данные стран: world-countries (ODbL).</div></div></div>')));
+    const lc = scr.querySelector('.lcard'); if (lc) lc.onclick = renderLeague;
     scr.querySelectorAll('.goals button').forEach((b) => (b.onclick = () => { state.goal = +b.dataset.g; save(); renderProfile(); }));
     scr.querySelector('[data-noads]').onclick = () => {
       if (state.noAds) return;
@@ -2487,7 +2570,7 @@
   // API for compete.js (competition modes live in a separate file)
   window.ISL = {
     get state() { return state; }, save, addXp, level, checkAchievements, levelUp, toast, $, esc, shuffle, pick, one, show, sky, navbar,
-    renderMap, renderLeague, leagueMini, anyTask, harden, choice, validKey, srsHit, questEvent, plural, stopArena, seeded, today, dayKey,
+    renderMap, renderLeague, leagueMini, leagueNews, leagueTier, avatar, TIERS, anyTask, harden, choice, validKey, srsHit, questEvent, plural, stopArena, seeded, today, dayKey,
     taskLv, keysLv, tasksAt, byLevel, cardLvs, keyLv, baseKey, splitKey, statHit, genLv, LV_NAMES, TOURN_LEVELS, TRIAL_LVS, DAILY_LVS, LADDER_LVS, buildTasks, masterTasks, qBase, cleanTasks, openDecks,
     FLAG_SAME, get COUNTRIES() { return COUNTRIES; }, weekStartDate, dkey, maybeInterstitial, whyOf, renderTourn, tournRow, rewarded, flag, nm, TEST, LESSONS, DECKS, ISL, T, FACTS, RIVALS, ACH, MT,
     get ART() { return ART; },
