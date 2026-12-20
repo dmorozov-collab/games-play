@@ -1,0 +1,116 @@
+#!/usr/bin/env python3
+"""Builds the real pictures of American cards (English set) from Wikimedia Commons.
+
+Reads tools/real_us.tsv (cell, card key, what to show, Commons search). For every row it searches Commons files,
+takes the first image whose licence is public domain, CC0, CC BY or CC BY-SA, crops it to a square and puts it into
+its cell of img/cards_us.webp (12 x 12 cells of 256 px). Then it writes data/en/real.json (only the cells that got a
+picture) and tools/real_us_credits.md (file, author, licence of every picture, for CREDITS.md).
+
+A row can name the exact Commons file instead of a search: put "File:Name.jpg" in the search column.
+Picked files are cached in tools/.real_us/ (not committed): run again after changing rows, only new rows download.
+Review the result: open tools/.real_us/contact.jpg and replace any wrong picture with an exact File: name.
+
+Usage: pip install pillow && python3 islands/tools/build_real_us.py
+"""
+import json, os, re, sys, io, time, urllib.parse, urllib.request
+from PIL import Image
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.join(HERE, '..')
+CACHE = os.path.join(HERE, '.real_us')
+COLS, CELL = 12, 256
+UA = 'KnowledgeIslandsQuiz/1.0 (educational quiz build script)'
+API = 'https://commons.wikimedia.org/w/api.php'
+OK = re.compile(r'^(public domain|no restrictions|pd\b|pd-|cc0|cc[ -]by(-sa)?[ -]?\d|cc[ -]by(-sa)?$)', re.I)
+BAD = re.compile(r'(non-?commercial|\bnc\b|\bnd\b|fair use|logo|trademark)', re.I)
+
+
+def api(**p):
+    p.update(format='json', formatversion=2)
+    req = urllib.request.Request(API + '?' + urllib.parse.urlencode(p), headers={'User-Agent': UA})
+    for i in range(4):
+        try:
+            return json.load(urllib.request.urlopen(req, timeout=40))
+        except Exception as e:  # rate limit or network hiccup
+            time.sleep(3 * (i + 1)); err = e
+    raise err
+
+
+def info(titles):
+    d = api(action='query', titles='|'.join(titles), prop='imageinfo', iiprop='url|extmetadata|mime', iiurlwidth=640)
+    out = []
+    for pg in d['query']['pages']:
+        ii = (pg.get('imageinfo') or [None])[0]
+        if not ii or not ii.get('mime', '').startswith('image/'):
+            continue
+        m = ii.get('extmetadata', {})
+        lic = re.sub('<[^>]+>', '', (m.get('LicenseShortName') or {}).get('value', '')).strip()
+        artist = re.sub('<[^>]+>', '', (m.get('Artist') or {}).get('value', '')).strip()
+        out.append({'title': pg['title'], 'lic': lic, 'artist': artist[:120], 'thumb': ii.get('thumburl') or ii['url'], 'page': ii.get('descriptionurl', '')})
+    order = {t: i for i, t in enumerate(titles)}
+    return sorted(out, key=lambda x: order.get(x['title'], 99))
+
+
+def pick(search):
+    if search.startswith('File:'):
+        c = info([search])
+    else:
+        d = api(action='query', list='search', srsearch=search + ' filetype:bitmap', srnamespace=6, srlimit=15)
+        c = info([x['title'] for x in d['query']['search']]) if d['query']['search'] else []
+    for x in c:
+        if OK.search(x['lic']) and not BAD.search(x['lic']):
+            return x
+    return None
+
+
+def square(img, portrait_bias):
+    w, h = img.size
+    s = min(w, h)
+    x = (w - s) // 2
+    y = 0 if (portrait_bias and h > w) else (h - s) // 2  # people: keep the head
+    if portrait_bias and h > w:
+        y = min(int(h * 0.05), h - s)
+    return img.crop((x, y, x + s, y + s)).resize((CELL, CELL), Image.LANCZOS)
+
+
+def main():
+    os.makedirs(CACHE, exist_ok=True)
+    rows = [l.rstrip('\n').split('\t') for l in open(os.path.join(HERE, 'real_us.tsv'), encoding='utf-8') if l.strip() and not l.startswith('#')]
+    picked_path = os.path.join(CACHE, 'picked.json')
+    picked = json.load(open(picked_path)) if os.path.exists(picked_path) else {}
+    n = max(int(r[0]) for r in rows) + 1
+    sheet = Image.new('RGB', (COLS * CELL, COLS * CELL), (245, 236, 220))  # square: app.js scales by cols both ways
+    items, credits, missing = {}, [], []
+    for cell, key, what, search in rows:
+        cell = int(cell)
+        p = picked.get(key)
+        if not p or p.get('search') != search:
+            x = pick(search)
+            if not x:
+                missing.append(key + '  (' + search + ')'); continue
+            f = os.path.join(CACHE, re.sub(r'[^\w.-]', '_', key) + '.jpg')
+            req = urllib.request.Request(x['thumb'], headers={'User-Agent': UA})
+            Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=60).read())).convert('RGB').save(f, quality=92)
+            p = dict(x, file=f, search=search); picked[key] = p
+            json.dump(picked, open(picked_path, 'w'), ensure_ascii=False, indent=1)
+            time.sleep(0.5)
+        img = Image.open(p['file']).convert('RGB')
+        person = bool(re.search(r'photo of|portrait|daguerreotype|publicity', what, re.I))
+        sheet.paste(square(img, person), ((cell % COLS) * CELL, (cell // COLS) * CELL))
+        items[key] = cell
+        credits.append('%d %s: %s, %s, %s' % (cell, key, p['title'].replace('File:', ''), p['artist'] or 'unknown author', p['lic']))
+    os.makedirs(os.path.join(ROOT, 'img'), exist_ok=True)
+    sheet.save(os.path.join(ROOT, 'img', 'cards_us.webp'), quality=82, method=6)
+    sheet.resize((sheet.width // 3, sheet.height // 3)).save(os.path.join(CACHE, 'contact.jpg'), quality=85)
+    json.dump({'sheet': 'img/cards_us.webp', 'cols': COLS, 'items': items}, open(os.path.join(ROOT, 'data', 'en', 'real.json'), 'w'), ensure_ascii=False, indent=1)
+    open(os.path.join(HERE, 'real_us_credits.md'), 'w', encoding='utf-8').write(
+        '# Real pictures of American cards (English set), sheet img/cards_us.webp, Wikimedia Commons\n\n' + '\n'.join('- ' + c for c in credits) + '\n')
+    print('pictures: %d of %d' % (len(items), len(rows)))
+    if missing:
+        print('no free picture found (card keeps its emoji, or set an exact File: name):')
+        for m in missing:
+            print(' -', m)
+
+
+if __name__ == '__main__':
+    main()
