@@ -63,5 +63,5 @@
   };
   document.title = window.L10N.title;
   // строки интерфейса нужного языка: обычный <script>, чтобы они были готовы до app.js
-  if (LANG !== 'ru') document.write('<script src="i18n/' + LANG + '.js?v=3"><\/script>');
+  if (LANG !== 'ru') document.write('<script src="i18n/' + LANG + '.js?v=4"><\/script>');
 })();

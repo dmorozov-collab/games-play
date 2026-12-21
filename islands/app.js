@@ -51,39 +51,68 @@
   // ---------- islands ----------
   // page 1 = lower map art, page 2 = upper map art. x/y in percent of the 9:16 page.
   const ISLANDS = [
-    { id: 'cinema',   name: _t('Кино'),       page: 8, x: 33, y: 29, unlock: 3, kind: 'facts' },
-    { id: 'music',    name: _t('Музыка'),     page: 8, x: 67, y: 48, unlock: 3, kind: 'facts' },
-    { id: 'cook',     name: _t('Кухня мира'), page: 8, x: 30, y: 68, unlock: 4, kind: 'facts' },
-    { id: 'myth',     name: _t('Мифология'),  page: 8, x: 66, y: 86, unlock: 5, kind: 'facts' },
-    { id: 'gallery',  name: _t('Галерея'),    page: 7, x: 27, y: 22, unlock: 4, mode: 'gallery' },
-    { id: 'ocean',    name: _t('Океан'),      page: 7, x: 70, y: 40, unlock: 3, kind: 'facts' },
-    { id: 'body',     name: _t('Тело человека'), page: 7, x: 33, y: 54, unlock: 5, kind: 'facts' },
-    { id: 'truth',    name: _t('Правда или выдумка'), page: 7, x: 68, y: 64, unlock: 3, mode: 'truth' },
-    { id: 'inv',      name: _t('Изобретения'), page: 7, x: 60, y: 84, old: [7, 40, 84], unlock: 6, kind: 'facts' },
-    { id: 'dino',     name: _t('Динозавры'),  page: 6, x: 32, y: 24, old: [6, 32, 24], unlock: 3, kind: 'facts' },
-    { id: 'sport',    name: _t('Спорт'),      page: 6, x: 68, y: 52, old: [6, 69, 40], unlock: 4, kind: 'facts' },
-    { id: 'quote',    name: _t('Кто сказал?'), page: 5, x: 28, y: 76, unlock: 2, mode: 'quote' },
-    { id: 'riddle',   name: _t('Загадки Фили'), page: 5, x: 68, y: 76, unlock: 2, mode: 'riddle', old: [6, 30, 57] },
-    { id: 'chrono',   name: _t('Машина времени'), page: 6, x: 32, y: 80, old: [6, 70, 75], unlock: 5, mode: 'chrono' },
-    { id: 'art',      name: _t('Искусство'),  page: 5, x: 69, y: 22, old: [5, 35, 28], unlock: 5, kind: 'facts' },
-    { id: 'science',  name: _t('Человек и наука'), page: 5, x: 32, y: 50, old: [5, 66, 63], unlock: 6, kind: 'facts' },
+    { id: 'cinema',   name: _t('Кино'),       page: 8, x: 33, y: 29, unlock: 6, kind: 'facts' },
+    { id: 'music',    name: _t('Музыка'),     page: 8, x: 67, y: 48, unlock: 7, kind: 'facts' },
+    { id: 'cook',     name: _t('Кухня мира'), page: 8, x: 30, y: 68, unlock: 9, kind: 'facts' },
+    { id: 'myth',     name: _t('Мифология'),  page: 8, x: 66, y: 86, unlock: 13, kind: 'facts' },
+    { id: 'gallery',  name: _t('Галерея'),    page: 7, x: 27, y: 22, unlock: 8, mode: 'gallery' },
+    { id: 'ocean',    name: _t('Океан'),      page: 7, x: 70, y: 40, unlock: 6, kind: 'facts' },
+    { id: 'body',     name: _t('Тело человека'), page: 7, x: 33, y: 54, unlock: 11, kind: 'facts' },
+    { id: 'truth',    name: _t('Правда или выдумка'), page: 7, x: 68, y: 64, unlock: 5, mode: 'truth' },
+    { id: 'inv',      name: _t('Изобретения'), page: 7, x: 60, y: 84, old: [7, 40, 84], unlock: 16, kind: 'facts' },
+    { id: 'dino',     name: _t('Динозавры'),  page: 6, x: 32, y: 24, old: [6, 32, 24], unlock: 4, kind: 'facts' },
+    { id: 'sport',    name: _t('Спорт'),      page: 6, x: 68, y: 52, old: [6, 69, 40], unlock: 8, kind: 'facts' },
+    { id: 'quote',    name: _t('Кто сказал?'), page: 5, x: 28, y: 76, unlock: 3, mode: 'quote' },
+    { id: 'riddle',   name: _t('Загадки Фили'), page: 5, x: 68, y: 76, unlock: 4, mode: 'riddle', old: [6, 30, 57] },
+    { id: 'chrono',   name: _t('Машина времени'), page: 6, x: 32, y: 80, old: [6, 70, 75], unlock: 12, mode: 'chrono' },
+    { id: 'art',      name: _t('Искусство'),  page: 5, x: 69, y: 22, old: [5, 35, 28], unlock: 12, kind: 'facts' },
+    { id: 'science',  name: _t('Человек и наука'), page: 5, x: 32, y: 50, old: [5, 66, 63], unlock: 15, kind: 'facts' },
     { id: 'duel',     name: _t('Дуэль'),      page: 4, x: 37, y: 26, old: [4, 63, 26], unlock: 3, mode: 'duel' },
     { id: 'blitz',    name: _t('Блиц'),       page: 4, x: 74, y: 45, old: [4, 26, 45], unlock: 2, mode: 'blitz' },
-    { id: 'surv',     name: _t('Выживание'),  page: 4, x: 36, y: 74, old: [4, 64, 74], unlock: 4, mode: 'surv' },
-    { id: 'hist',     name: _t('История'),    page: 3, x: 67, y: 22, old: [3, 33, 22], unlock: 6, kind: 'facts' },
-    { id: 'lit',      name: _t('Литература'), page: 3, x: 30, y: 40, old: [3, 70, 40], unlock: 5, kind: 'facts' },
-    { id: 'math',     name: _t('Математика'), page: 3, x: 68, y: 66, old: [3, 32, 66], unlock: 4, kind: 'math' },
-    { id: 'ladder',   name: _t('Лестница'),   page: 2, x: 35, y: 33, unlock: 3, mode: 'ladder' },
-    { id: 'bigger',   name: _t('Что больше?'), page: 2, x: 68, y: 50, unlock: 4, kind: 'country' },
-    { id: 'money',    name: _t('Валюты'),     page: 2, x: 31, y: 66, unlock: 5, kind: 'country' },
+    { id: 'surv',     name: _t('Выживание'),  page: 4, x: 36, y: 74, old: [4, 64, 74], unlock: 6, mode: 'surv' },
+    { id: 'hist',     name: _t('История'),    page: 3, x: 67, y: 22, old: [3, 33, 22], unlock: 14, kind: 'facts' },
+    { id: 'lit',      name: _t('Литература'), page: 3, x: 30, y: 40, old: [3, 70, 40], unlock: 10, kind: 'facts' },
+    { id: 'math',     name: _t('Математика'), page: 3, x: 68, y: 66, old: [3, 32, 66], unlock: 9, kind: 'math' },
+    { id: 'ladder',   name: _t('Лестница'),   page: 2, x: 35, y: 33, unlock: 4, mode: 'ladder' },
+    { id: 'bigger',   name: _t('Что больше?'), page: 2, x: 68, y: 50, unlock: 7, kind: 'country' },
+    { id: 'money',    name: _t('Валюты'),     page: 2, x: 31, y: 66, unlock: 11, kind: 'country' },
     { id: 'geo',      name: _t('География'),  page: 2, x: 66, y: 84, unlock: 3, kind: 'country' },
-    { id: 'space',    name: _t('Космос'),     page: 1, x: 33, y: 18, unlock: 4, kind: 'facts' },
+    { id: 'space',    name: _t('Космос'),     page: 1, x: 33, y: 18, unlock: 5, kind: 'facts' },
     { id: 'capitals', name: _t('Столицы'),    page: 1, x: 68, y: 34, unlock: 2, kind: 'country' },
     { id: 'flags',    name: _t('Флаги'),      page: 1, x: 34, y: 50, unlock: 1, kind: 'country' },
     { id: 'animals',  name: _t('Животные'),   page: 1, x: 68, y: 67, unlock: 2, kind: 'facts' },
     { id: 'review',   name: _t('Повторение'), page: 1, x: 42, y: 80, unlock: 1, mode: 'review' },
   ];
   const ISL = {}; ISLANDS.forEach((i) => (ISL[i.id] = i));
+  // ---------- what opens at which player level ----------
+  // islands: ISLANDS[].unlock; modes of the «Турниры» tab: HUB_UNLOCK. Playing with friends (link, nearby, party),
+  // questions of the day and holiday islands are open from level 1: invitations and events must always work.
+  const HUB_UNLOCK = { qotd: 1, link: 1, nearby: 1, party: 1, week: 2, race: 5, boss: 7, bet: 8, cup: 10, board: 10, conq: 12 };
+  const HUB_NAME = { week: _t('Турнир недели'), race: _t('Гонка с призраком'), boss: _t('Босс недели'), bet: _t('Ставка уверенности'), cup: _t('Турнир на выбывание'), board: _t('Табло тем'), conq: _t('Захват архипелага') };
+  // unlock levels before 21.12.2026 (everything open by level 6, all tournament modes at once): saves made then keep
+  // what they had open (state.kept), nothing is taken away
+  const OLD_UNLOCK = { cinema: 3, music: 3, cook: 4, myth: 5, gallery: 4, ocean: 3, body: 5, truth: 3, inv: 6, dino: 3, sport: 4, quote: 2, riddle: 2, chrono: 5, art: 5, science: 6, duel: 3, blitz: 2, surv: 4, hist: 6, lit: 5, math: 4, ladder: 3, bigger: 4, money: 5, geo: 3, space: 4, capitals: 2, flags: 1, animals: 2, review: 1 };
+  const unlockLv = (id) => (ISL[id] ? ISL[id].unlock : HUB_UNLOCK[id]) || 1;
+  function isOpen(id) { return level(state.xp).l >= unlockLv(id) || !!(state.kept || {})[id]; }
+  function keepOpened() {
+    if (state.unlockV >= 2) return;
+    const l = level(state.xp).l, kept = {};
+    if (state.xp > 0 || state.lessonsDone) {
+      Object.keys(OLD_UNLOCK).forEach((id) => { if (l >= OLD_UNLOCK[id] && l < unlockLv(id)) kept[id] = 1; });
+      Object.keys(HUB_UNLOCK).forEach((id) => { if (l < HUB_UNLOCK[id] && (id !== 'week' || l >= 2)) kept[id] = 1; });
+    }
+    state.kept = kept; state.unlockV = 2; save();
+  }
+  // names of what opens exactly at level l (islands on the map and tournament modes)
+  function opensAt(l) {
+    return ISLANDS.filter((i) => i.unlock === l && (i.mode || LESSONS[i.id]) && !(state.kept || {})[i.id]).map((i) => i.name)
+      .concat(Object.keys(HUB_NAME).filter((k) => HUB_UNLOCK[k] === l && !(state.kept || {})[k]).map((k) => HUB_NAME[k]));
+  }
+  // the next level that opens something: { l, names } or null
+  function nextUnlock() {
+    for (let l = level(state.xp).l + 1; l <= 30; l++) { const n = opensAt(l); if (n.length) return { l, names: n }; }
+    return null;
+  }
   // islands drawn whole (one picture each in the atlas map_isl, 3200x3999): [x, y, w, h] in the atlas,
   // then the rim of the island (widest row of grass) as a share of the picture: row, left, right. Bridges start at the rim.
   const ISL_ATLAS = [3200, 3999];
@@ -112,7 +141,7 @@
   function load() {
     try {
       let raw = localStorage.getItem(KEY);
-      if (!raw && XL) { const ru = JSON.parse(localStorage.getItem('islands.v1') || 'null'); if (ru) raw = JSON.stringify({ xp: ru.xp || 0, goal: ru.goal || 50, noAds: !!ru.noAds, lessonsDone: ru.lessonsDone || 0, days: ru.days || {} }); }
+      if (!raw && XL) { const ru = JSON.parse(localStorage.getItem('islands.v1') || 'null'); if (ru) raw = JSON.stringify({ xp: ru.xp || 0, goal: ru.goal || 50, noAds: !!ru.noAds, lessonsDone: ru.lessonsDone || 0, days: ru.days || {}, unlockV: ru.unlockV, kept: ru.kept }); }
       return Object.assign(fresh(), JSON.parse(raw || '{}'));
     }
     catch (e) { return fresh(); }
@@ -662,7 +691,7 @@
     const grow0 = (() => { try { return JSON.parse(localStorage.getItem('islands.grow') || '{}'); } catch (e) { return {}; } })(), grow1 = {}, growing = [];
     const placed = [];
     ISLANDS.filter((isl) => isl.mode || LESSONS[isl.id]).forEach((isl) => {
-      const open = lv.l >= isl.unlock;
+      const open = isOpen(isl.id);
       let label = esc(isl.name);
       if (isl.mode === 'review') { const due = dueReview().length; label += due ? ' <small class="badge">' + due + '</small>' : ''; }
       else if (isl.mode === 'ladder') label += state.ladderBest ? ' <small>' + state.ladderBest + '/15</small>' : '';
@@ -741,6 +770,12 @@
     const g = Math.min(1, todayXp() / state.goal);
     const ring = '<svg viewBox="0 0 36 36" class="ring"><circle cx="18" cy="18" r="15" class="bg"/><circle cx="18" cy="18" r="15" class="fg" stroke-dasharray="' + Math.round(94 * g) + ' 94"/></svg>';
     const el = $('<div class="hud"><div class="pill" style="flex:1"><span class="lvl">' + lv.l + '</span><div class="xpbar"><i style="width:' + Math.round(100 * lv.cur / lv.need) + '%"></i></div><span class="xpnum">' + lv.cur + '/' + lv.need + '</span></div><button class="pill goal">' + ring + '<span>🔥 ' + streak() + '</span></button></div>');
+    const nx = nextUnlock();
+    if (nx) {
+      const nu = $('<button class="next-un"><span>🔒 ' + _t('Ур. ') + nx.l + '</span>' + esc(nx.names.join(', ')) + '</button>');
+      nu.onclick = () => toast(_t('На уровне ') + nx.l + _t(' откроется: ') + nx.names.map((n) => '«' + n + '»').join(', ') + _t('. Осталось ') + (lv.need - lv.cur + (function () { let x = 0; for (let l = lv.l + 1; l < nx.l; l++) x += 100 + (l - 1) * 50; return x; })()) + _t(' опыта.'), 2600);
+      el.appendChild(nu);
+    }
     el.querySelector('.goal').onclick = () => toast(_t('Цель дня: ') + todayXp() + _t(' из ') + state.goal + _t(' опыта. Серия: ') + streak() + _t(' дн.'), 2200);
     return el;
   }
@@ -760,11 +795,13 @@
     if (dueReview().length >= 3) return _t('На острове «Повторение» ждут ') + dueReview().length + _t(' карточек. Повторять полезно!');
     if (!state.daily[today()] && state.lessonsDone >= 2) return _t('Загляни в «Задание дня»: 10 вопросов и бонус опыта!');
     if (lv < 2) return _t('Ещё немного, и откроются «Столицы» и «Животные».');
-    if (lv === 4 && !state.stars['math:0']) return _t('Наверху открылся остров «Математика». Задачи там не кончаются!');
-    if (lv >= 2 && !state.blitzBest) return _t('На самом верху карты открылась Арена! Попробуй «Блиц»: сколько ответов успеешь за 60 секунд?');
-    if (lv >= 3 && !state.duelWins) return _t('На Арене тебя ждёт Дуэль. Сможешь обыграть Ёжика Тима?');
+    if (lv === unlockLv('math') && !(state.kept || {}).math && !state.stars['math:0']) return _t('Наверху открылся остров «Математика». Задачи там не кончаются!');
+    if (isOpen('blitz') && !state.blitzBest) return _t('На самом верху карты открылась Арена! Попробуй «Блиц»: сколько ответов успеешь за 60 секунд?');
+    if (isOpen('duel') && !state.duelWins) return _t('На Арене тебя ждёт Дуэль. Сможешь обыграть Ёжика Тима?');
     if (!Object.keys(state.crowns || {}).length) { const d = ISLANDS.find((i) => LESSONS[i.id] && !i.mode && islandDone(i.id)); if (d) return _t('Ты прошёл все уроки острова «') + d.name + _t('»! Теперь там открылось Испытание. Получи золотую корону!'); }
-    if (lv >= 3 && !state.ladderBest) return _t('Наверху карты открылась башня «Лестница». Сможешь подняться на 15 ступеней?');
+    if (isOpen('ladder') && !state.ladderBest) return _t('Наверху карты открылась башня «Лестница». Сможешь подняться на 15 ступеней?');
+    const nx = nextUnlock();
+    if (nx) return _t('На уровне ') + nx.l + _t(' откроется: ') + nx.names.map((n) => '«' + n + '»').join(', ') + '.';
     return null;
   }
 
@@ -1091,7 +1128,7 @@
   }
 
   function levelUp(l) {
-    const unlocked = ISLANDS.filter((i) => i.unlock === l).map((i) => '«' + i.name + '»');
+    const unlocked = opensAt(l).map((n) => '«' + n + '»');
     const r = RANKS.find((x) => x[0] === l);
     toast(_t('Новый уровень: ') + l + '!' + (r ? _t(' Звание: «') + r[1] + '».' : '') + (unlocked.length ? _t(' Открыто: ') + unlocked.join(', ') : ''), 2600);
   }
@@ -1116,7 +1153,7 @@
   }
 
   // ---------- daily task ----------
-  function openDecks() { return DECKS.filter((d) => ISL[d] && LESSONS[d] && level(state.xp).l >= ISL[d].unlock); }
+  function openDecks() { return DECKS.filter((d) => ISL[d] && LESSONS[d] && isOpen(d)); }
   function randomKeys(n, maxDiff) {
     const keys = [];
     const decks = openDecks();
@@ -1154,7 +1191,8 @@
     if (!state.quests || state.quests.day !== d) {
       const r = seeded('q' + d);
       const lv = level(state.xp).l;
-      const pool = QUESTS.filter((q) => lv >= q.lv && (!q.need || q.need())).sort(() => r() - 0.5);
+      // a quest about a mode appears once that mode is open (year: the «Угадай год» game lives on the chrono island)
+      const pool = QUESTS.filter((q) => { const m = q.id === 'year' ? 'chrono' : q.id; return (ISL[m] ? isOpen(m) : lv >= q.lv) && (!q.need || q.need()); }).sort(() => r() - 0.5);
       const pickQ = pool.slice(0, 3).map((q) => ({ id: q.id, goal: q.n[Math.floor(r() * q.n.length)], prog: 0, done: false }));
       state.quests = { day: d, list: pickQ, chest: false };
       save();
@@ -1191,7 +1229,7 @@
   // a tap on a quest opens the island or mode where it is done
   function questGo(id) {
     const isl = { blitz: 'blitz', duel: 'duel', surv: 'surv', riddle: 'riddle', chrono: 'chrono', ladder: 'ladder', truth: 'truth', gallery: 'gallery', quote: 'quote', year: 'chrono' }[id];
-    if (isl && ISL[isl] && level(state.xp).l < ISL[isl].unlock) return toast(_t('Откроется на уровне ') + ISL[isl].unlock);
+    if (isl && ISL[isl] && !isOpen(isl)) return toast(_t('Откроется на уровне ') + ISL[isl].unlock);
     if (id === 'review') return startReview();
     if (id === 'daily') { if (state.daily[today()] !== undefined) return toast(_t('Задание дня уже выполнено')); return startDaily(); }
     if (id === 'ladder') return renderLadderIntro();
@@ -1204,8 +1242,7 @@
     renderMap(); goNextIsland();
   }
   function goNextIsland() {
-    const lv = level(state.xp).l;
-    const isl = ISLANDS.slice().reverse().find((i) => !i.mode && LESSONS[i.id] && lv >= i.unlock && !islandDone(i.id)) || ISLANDS.slice().reverse().find((i) => !i.mode && LESSONS[i.id] && lv >= i.unlock);
+    const isl = ISLANDS.slice().reverse().find((i) => !i.mode && LESSONS[i.id] && isOpen(i.id) && !islandDone(i.id)) || ISLANDS.slice().reverse().find((i) => !i.mode && LESSONS[i.id] && isOpen(i.id));
     if (!isl) return;
     setTimeout(() => {
       const map = app.querySelector('.map'), h = map && map.querySelector('[data-isl="' + isl.id + '"]');
@@ -2559,6 +2596,7 @@
     // old saves (iteration 1) used bare country ids as SRS keys
     Object.keys(state.srs).forEach((k) => { if (!k.includes(':')) { state.srs['flags:' + k] = state.srs[k]; delete state.srs[k]; } });
     if (/reset/.test(location.hash)) { state = fresh(); save(); }
+    keepOpened();
     const m = location.hash.match(/lvl(\d+)/);
     if (m) { let xp = 0; for (let i = 1; i < +m[1]; i++) xp += 100 + (i - 1) * 50; state.xp = Math.max(state.xp, xp); save(); }
     Object.keys(ART).forEach((k) => { if (k.startsWith('arch_')) ARCH_ART[k.slice(5)] = ART[k]; });
@@ -2573,6 +2611,7 @@
     renderMap, renderLeague, leagueMini, leagueNews, leagueTier, avatar, TIERS, anyTask, harden, choice, validKey, srsHit, questEvent, plural, stopArena, seeded, today, dayKey,
     taskLv, keysLv, tasksAt, byLevel, cardLvs, keyLv, baseKey, splitKey, statHit, genLv, LV_NAMES, TOURN_LEVELS, TRIAL_LVS, DAILY_LVS, LADDER_LVS, buildTasks, masterTasks, qBase, cleanTasks, openDecks,
     FLAG_SAME, get COUNTRIES() { return COUNTRIES; }, weekStartDate, dkey, maybeInterstitial, whyOf, renderTourn, tournRow, rewarded, flag, nm, TEST, LESSONS, DECKS, ISL, T, FACTS, RIVALS, ACH, MT,
+    isOpen, unlockLv, HUB_UNLOCK,
     get ART() { return ART; },
   };
   boot();

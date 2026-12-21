@@ -1071,5 +1071,12 @@ window.I18N_ES = {
 "Алмазный венец": "Corona de diamante",
 "Дойди до Алмазной лиги": "Llega a la liga Diamante",
 "Король лиги": "Rey de la liga",
-"Займи первое место в Алмазной лиге": "Queda primero en la liga Diamante"
+"Займи первое место в Алмазной лиге": "Queda primero en la liga Diamante",
+"Турнир недели": "Torneo semanal",
+"Босс недели": "Jefe de la semana",
+"Захват архипелага": "Conquista del archipiélago",
+"На уровне ": "En el nivel ",
+" откроется: ": " se abre: ",
+"Ур. ": "Niv. ",
+". Осталось ": ". Faltan "
 };

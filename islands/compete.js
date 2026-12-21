@@ -916,7 +916,13 @@
       ['race', '👻', _t('Гонка с призраком'), _t('рекорд ') + (S().ghost ? S().ghost.score : 0)],
       ...(window.Conquest ? [window.Conquest.row()] : []),
     ];
-    const scr = sky($(_t('<div class="screen with-nav"><div class="title">Соревнования</div><div class="lessons cmp-hub">') + I.leagueMini() + rows.map(([k, e, t, s, dot]) => '<button class="lesson-row" data-m="' + k + '"><span class="num">' + e + '</span><span class="flags"><span class="ltitle">' + esc(t) + (dot ? ' <i class="cmp-dot"></i>' : '') + '</span><small>' + esc(s) + '</small></span></button>').join('') + '</div></div>'));
+    // a mode opens at its player level (I.HUB_UNLOCK); a locked one shows the level and stays in the list
+    const open = (k) => !I.isOpen || I.isOpen(k);
+    rows.sort((a, b) => (open(a[0]) ? 0 : 1) - (open(b[0]) ? 0 : 1) || (open(a[0]) ? 0 : I.unlockLv(a[0]) - I.unlockLv(b[0])));
+    const scr = sky($(_t('<div class="screen with-nav"><div class="title">Соревнования</div><div class="lessons cmp-hub">') + I.leagueMini() + rows.map(([k, e, t, s, dot]) => open(k)
+      ? '<button class="lesson-row" data-m="' + k + '"><span class="num">' + e + '</span><span class="flags"><span class="ltitle">' + esc(t) + (dot ? ' <i class="cmp-dot"></i>' : '') + '</span><small>' + esc(s) + '</small></span></button>'
+      : '<button class="lesson-row locked" data-lock="' + k + '"><span class="num">🔒</span><span class="flags"><span class="ltitle">' + esc(t) + '</span><small>' + _t('Откроется на уровне ') + I.unlockLv(k) + '</small></span></button>').join('') + '</div></div>'));
+    scr.querySelectorAll('[data-lock]').forEach((b) => (b.onclick = () => toast(_t('Откроется на уровне ') + I.unlockLv(b.dataset.lock))));
     const go = { week: () => I.renderTourn(), qotd: renderQotdIntro, link: renderLinkIntro, nearby: renderNearbyIntro, party: renderPartySetup, cup: renderCupIntro, boss: renderBossIntro, bet: renderBetIntro, board: renderBoardIntro, race: renderRaceIntro, conq: () => window.Conquest.intro() };
     scr.querySelectorAll('[data-m]').forEach((b) => (b.onclick = () => go[b.dataset.m]()));
     const lm = scr.querySelector('.league-mini'); if (lm) lm.onclick = I.renderLeague;

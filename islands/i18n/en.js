@@ -1071,5 +1071,12 @@ window.I18N_EN = {
 "Алмазный венец": "Diamond Crown",
 "Дойди до Алмазной лиги": "Reach the Diamond League",
 "Король лиги": "King of the League",
-"Займи первое место в Алмазной лиге": "Finish first in the Diamond League"
+"Займи первое место в Алмазной лиге": "Finish first in the Diamond League",
+"Турнир недели": "Weekly tournament",
+"Босс недели": "Boss of the week",
+"Захват архипелага": "Island Conquest",
+"На уровне ": "At level ",
+" откроется: ": " you unlock: ",
+"Ур. ": "Lvl ",
+". Осталось ": ". Just "
 };
