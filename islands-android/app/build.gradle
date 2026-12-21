@@ -24,6 +24,7 @@ android {
         buildConfigField 'String', 'MAX_INTER', "\"${env('MAX_INTER')}\""
         buildConfigField 'String', 'YANDEX_REWARDED', "\"${env('YANDEX_REWARDED')}\""
         buildConfigField 'String', 'YANDEX_INTER', "\"${env('YANDEX_INTER')}\""
+        buildConfigField 'boolean', 'IAP', 'true'
         buildConfigField 'String', 'XIAOMI_APP_ID', "\"${env('XIAOMI_APP_ID')}\""
         buildConfigField 'String', 'HUAWEI_IAP_KEY', "\"${env('HUAWEI_IAP_KEY')}\""
         manifestPlaceholders = [rustoreAppId: env('RUSTORE_APP_ID', '0'), huaweiAppId: env('HUAWEI_APP_ID', '0')]
@@ -54,7 +55,7 @@ android {
         gp { dimension 'store'; buildConfigField 'String', 'STORE', '"gp"' }
         rustore { dimension 'store'; buildConfigField 'String', 'STORE', '"rustore"' }
         huawei { dimension 'store'; buildConfigField 'String', 'STORE', '"huawei"' }
-        xiaomi { dimension 'store'; buildConfigField 'String', 'STORE', '"xiaomi"' }
+        xiaomi { dimension 'store'; buildConfigField 'String', 'STORE', '"xiaomi"'; buildConfigField 'boolean', 'IAP', 'false' }  // no Mi payments profile: ships without the purchase
     }
     sourceSets {
         gp.java.srcDirs += 'src/max/java'

@@ -55,7 +55,9 @@ public final class Bridge {
         return "window.ISLANDS_NATIVE=true;window.ISLANDS_ADS=true;window.ISLANDS_PLATFORM='android';window.ISLANDS_STORE=" + q(BuildConfig.STORE) + ";"
                 + "window.ISLANDS_NOADS=" + noAds() + ";window.ISLANDS_APP_VERSION=" + q(ver) + ";"
                 + "(function(){function h(n){return{postMessage:function(m){IslandsAndroid.post(n,JSON.stringify(m||{}))}}}"
-                + "window.webkit=window.webkit||{};window.webkit.messageHandlers={islands:h('islands'),share:h('share')};})();";
+                + "window.webkit=window.webkit||{};window.webkit.messageHandlers={islands:h('islands'),share:h('share')};})();"
+                + (BuildConfig.IAP ? "" : "(function(){var s=document.createElement('style');s.textContent='[data-noads]{display:none!important}';"
+                + "(document.head||document.documentElement).appendChild(s);})();");
     }
 
     @JavascriptInterface
