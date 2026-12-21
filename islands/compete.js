@@ -231,11 +231,24 @@
   const encR = (r) => r.map((x) => { const v = x > 0 ? Math.min(x, 199) : 200 + Math.min(-x, 199); return v.toString(36).padStart(2, '0'); }).join('');
   const decR = (s) => (s.match(/../g) || []).map((c) => { const v = parseInt(c, 36); return v >= 200 ? -(v - 200) : v; });
   const clean = (n) => String(n || '').replace(/[|]/g, ' ').slice(0, 16);
-  function packDuel(p) { return b64s(['2', p.id, p.s, p.k.map(encKey).join(','), clean(p.t), clean(p.a.n), encR(p.a.r), p.b ? clean(p.b.n) : '', p.b ? encR(p.b.r) : '', p.a.L != null ? p.a.L : '', p.b && p.b.L != null ? p.b.L : ''].join('|')); }
+  // смешанная игра (p.mix): версия 3, вместо списка вопросов — план раундов и язык того, кто его составил
+  function packDuel(p) {
+    if (p.mix) return b64s(['3', p.id, p.s, p.mix.lang || LANG, packPlan(p.mix.plan), clean(p.t), clean(p.a.n), encR(p.a.r), p.b ? clean(p.b.n) : '', p.b ? encR(p.b.r) : '', p.a.L != null ? p.a.L : '', p.b && p.b.L != null ? p.b.L : ''].join('|'));
+    return b64s(['2', p.id, p.s, p.k.map(encKey).join(','), clean(p.t), clean(p.a.n), encR(p.a.r), p.b ? clean(p.b.n) : '', p.b ? encR(p.b.r) : '', p.a.L != null ? p.a.L : '', p.b && p.b.L != null ? p.b.L : ''].join('|'));
+  }
   function unpackDuel(str) {
     const raw = b64sd(str); if (!raw) return null;
     if (raw[0] === '{') { try { return JSON.parse(raw); } catch (e) { return null; } }
-    const f = raw.split('|'); if (f[0] !== '2' || f.length < 7) return null;
+    const f = raw.split('|');
+    if (f[0] === '3' && f.length >= 8) {
+      const plan = unpackPlan(f[4]); if (!plan) return null;
+      const p = { v: 1, id: f[1], s: f[2], k: [], mix: { lang: f[3], plan }, t: f[5] || '', a: { n: f[6] || _t('Друг'), r: decR(f[7]) } };
+      if (f[8] && f[9]) p.b = { n: f[8], r: decR(f[9]) };
+      if (/^[0-6]$/.test(f[10] || '')) p.a.L = +f[10];
+      if (p.b && /^[0-6]$/.test(f[11] || '')) p.b.L = +f[11];
+      return p.a.r.length === plan.length && (!p.b || p.b.r.length === plan.length) ? p : null;
+    }
+    if (f[0] !== '2' || f.length < 7) return null;
     const p = { v: 1, id: f[1], s: f[2], k: f[3].split(',').map(decKey), t: f[4] || '', a: { n: f[5] || _t('Друг'), r: decR(f[6]) } };
     if (f[7] && f[8]) p.b = { n: f[7], r: decR(f[8]) };
     if (/^[0-6]$/.test(f[9] || '')) p.a.L = +f[9];
@@ -273,6 +286,7 @@
   const QSEC = 15;
   const rScore = (r) => r.reduce((s, x) => s + (x > 0 ? 10 + speedPts(x * 100, QSEC) : 0), 0);
   const rRight = (r) => r.filter((x) => x > 0).length;
+  const pScore = (p, r) => (p && p.mix ? mixTotal(r) : rScore(r)); // p или запись истории (mix: 1)
   const rMarks = (r) => r.map((x) => (x > 0 ? (x <= 50 ? 'g' : 'y') : 'r')).join('');
   const LEGEND = _t('<div class="cmp-legend"><span><i class="g"></i>верно до 5 с</span><span><i class="y"></i>верно дольше</span><span><i class="r"></i>ошибка</span></div>');
   const markEmoji = (m) => m.split('').map((x) => (x === 'g' ? '🟩' : x === 'y' ? '🟨' : '🟥')).join('');
@@ -347,7 +361,7 @@
   const links = () => S().linkDuels || (S().linkDuels = []);
   function rememberDuel(p) {
     const L = links(), i = L.findIndex((x) => x.id === p.id);
-    const rec = { id: p.id, at: Date.now(), t: p.t || '', a: p.a, b: p.b || null, mine: (i >= 0 && L[i].mine) || null };
+    const rec = { id: p.id, at: Date.now(), t: p.t || '', a: p.a, b: p.b || null, mine: (i >= 0 && L[i].mine) || null, mix: p.mix ? 1 : 0 };
     if (i >= 0) L.splice(i, 1);
     L.unshift(rec); L.length = Math.min(L.length, 20);
     I.save();
@@ -358,20 +372,13 @@
     const hist = links().slice(0, 8).map((x) => {
       const me = x.mine === 'a' ? x.a : x.b, them = x.mine === 'a' ? x.b : x.a;
       if (!me) return '';
-      const res = them ? (rScore(me.r) > rScore(them.r) ? _t('🏆 победа') : rScore(me.r) === rScore(them.r) ? _t('🤝 ничья') : _t('поражение')) : _t('ждём ответа');
-      return '<div class="lrow"><span class="ln">' + (them ? esc(them.n) : _t('Вызов отправлен')) + '</span><small>' + rScore(me.r) + (them ? ' : ' + rScore(them.r) : '') + '</small><b class="cmp-res">' + res + '</b></div>';
+      const ms = pScore(x, me.r), ts = them ? pScore(x, them.r) : 0;
+      const res = them ? (ms > ts ? _t('🏆 победа') : ms === ts ? _t('🤝 ничья') : _t('поражение')) : _t('ждём ответа');
+      return '<div class="lrow"><span class="ln">' + (x.mix ? '🎲 ' : '') + (them ? esc(them.n) : _t('Вызов отправлен')) + '</span><small>' + ms + (them ? ' : ' + ts : '') + '</small><b class="cmp-res">' + res + '</b></div>';
     }).join('');
-    const scr = sky($('<div class="screen">' + topbar('<', titleBar(_t('🔗 Дуэль по ссылке'), (S().linkWins || 0) + _t(' побед'))) + _t('<div class="arena-intro"><div class="card facts" style="font-size:15px">Пройди 10 вопросов, и игра сделает <b>ссылку и QR-код</b>. Друг откроет их на своём телефоне, сыграет <b>те же вопросы</b> и увидит, кто сильнее. Ответной ссылкой он пришлёт тебе свой результат. Сервер не нужен, всё внутри ссылки.</div><button class="btn primary" data-new>Создать вызов</button><button class="btn c3" data-paste>У меня есть ссылка от друга</button>') + (hist ? _t('<div class="card ltable"><div class="sub" style="text-align:left">Последние дуэли</div>') + hist + '</div>' : '') + '</div></div>'));
+    const scr = sky($('<div class="screen">' + topbar('<', titleBar(_t('🔗 Дуэль по ссылке'), (S().linkWins || 0) + _t(' побед'))) + _t('<div class="arena-intro"><div class="card facts" style="font-size:15px">Выбери жанры раундов: блиц, табло тем, «Кто сказал?», «Правда или выдумка» и другие, или сыграй микс из всех. Потом пройди игру, и она сделает <b>ссылку и QR-код</b>. Друг откроет их на своём телефоне, сыграет <b>те же раунды</b> и увидит, кто сильнее. Ответной ссылкой он пришлёт тебе свой результат. Сервер не нужен, всё внутри ссылки.</div><button class="btn primary" data-new>Создать вызов</button><button class="btn c3" data-paste>У меня есть ссылка от друга</button>') + (hist ? _t('<div class="card ltable"><div class="sub" style="text-align:left">Последние дуэли</div>') + hist + '</div>' : '') + '</div></div>'));
     scr.querySelector('.iconbtn').onclick = hub;
-    scr.querySelector('[data-new]').onclick = () => askName((name) => {
-      const keys = pickKeys(DUEL_DIFFS, null, null, true), seed = randSeed();
-      playSet({ keys, seed, onQuit: renderLinkIntro }, (r) => {
-        const p = { v: 1, id: randSeed(), k: keys, s: seed, a: { n: name, r, L: I.leagueTier() } };
-        const rec = rememberDuel(p); rec.mine = 'a'; I.save();
-        reward(Math.round(rScore(r) / 5));
-        sendDuel(p, true);
-      });
-    });
+    scr.querySelector('[data-new]').onclick = () => askName((name) => renderFormat({ title: _t('🔗 Дуэль по ссылке'), back: renderLinkIntro, cta: _t('Играть') }, (fmt) => startMixDuel(name, fmt)));
     scr.querySelector('[data-paste]').onclick = pasteLink;
     show(scr);
   }
@@ -387,12 +394,12 @@
     stopAll();
     const url = duelUrl(p), me = p.b ? p.b : p.a, them = p.b ? p.a : null;
     if (!links().some((x) => x.id === p.id)) { const rec = rememberDuel(p); rec.mine = p.b ? 'b' : 'a'; I.save(); }
-    const head = them ? _t('Отправь ответ, чтобы ') + esc(them.n) + _t(' увидел(а) итог') : (fresh ? _t('Твой результат: ') + rScore(me.r) + _t(' очков') : _t('Вызов готов'));
+    const head = them ? _t('Отправь ответ, чтобы ') + esc(them.n) + _t(' увидел(а) итог') : (fresh ? _t('Твой результат: ') + pScore(p, me.r) + _t(' очков') : _t('Вызов готов'));
     const scr = sky($('<div class="screen">' + topbar('<', titleBar(_t('🔗 Вызов другу'))) + '<div class="arena-intro cmp-send"><div class="sub">' + head + '</div><div class="card cmp-qrbox">' + qrSvg(url) + _t('<div class="sub">Друг может навести камеру на этот код или открыть ссылку</div></div><button class="btn primary" data-share>Отправить ссылку</button><button class="btn c3" data-copy>Скопировать ссылку</button><button class="btn" data-done>Готово</button></div></div>')));
     scr.querySelector('.iconbtn').onclick = renderLinkIntro;
     scr.querySelector('[data-done]').onclick = () => I.maybeInterstitial(renderLinkIntro);
     scr.querySelector('[data-copy]').onclick = () => toast(copyText(url) ? _t('Ссылка скопирована') : _t('Не получилось скопировать'));
-    scr.querySelector('[data-share]').onclick = () => share({ text: them ? _t('Мой ответ на твой вызов в «Островах знаний»: ') + rScore(me.r) + _t(' очков. Смотри итог:') : (S().name || _t('Я')) + _t(' вызывает тебя на дуэль в «Островах знаний»! ') + rScore(me.r) + _t(' очков. Сможешь больше?'), url });
+    scr.querySelector('[data-share]').onclick = () => share({ text: them ? _t('Мой ответ на твой вызов в «Островах знаний»: ') + pScore(p, me.r) + _t(' очков. Смотри итог:') : (S().name || _t('Я')) + _t(' вызывает тебя на дуэль в «Островах знаний»! ') + pScore(p, me.r) + _t(' очков. Сможешь больше?'), url });
     show(scr);
   }
   function openDuel(p) {
@@ -405,6 +412,7 @@
     }
     if (known && known.mine === 'a') return sendDuel(p);
     if (known && known.b) return duelResult(Object.assign({}, p, { b: known.b }), 'b');
+    if (p.mix) return openMixDuel(p);
     const scr = sky($('<div class="screen">' + topbar('<', titleBar(_t('⚔️ Вызов'))) + '<div class="arena-intro"><div class="card vs"><div><span class="re">🙂</span><b>' + esc(p.a.n) + '</b><small>' + rScore(p.a.r) + _t(' очков</small></div><div class="vsx">VS</div><div><img alt="" src="') + owl() + _t('"><b>Ты</b><small>?</small></div></div><div class="card facts" style="font-size:15px"><b>') + esc(p.a.n) + _t('</b> вызывает тебя') + (p.t ? ' (' + esc(p.t) + ')' : '') + _t('. Тебя ждут те же 10 вопросов, на каждый 15 секунд. После каждого ответа увидишь, как ответил(а) соперник.</div>') + appBtn(p) + _t('<button class="btn primary">Принять вызов</button></div></div>')));
     vsAvatars(scr, p.a.L);
     scr.querySelector('.iconbtn').onclick = hub;
@@ -417,7 +425,23 @@
     });
     show(scr);
   }
+  function openMixDuel(p) {
+    const plan = p.mix.plan, N = plan.length;
+    const list = plan.map((R, i) => '<span class="mx-chip">' + MG[R.g].e + ' ' + esc(MG[R.g].name) + (i === N - 1 ? ' ×2' : '') + '</span>').join('');
+    const scr = sky($('<div class="screen">' + topbar('<', titleBar(_t('⚔️ Вызов'))) + '<div class="arena-intro"><div class="card vs"><div><span class="re">🙂</span><b>' + esc(p.a.n) + '</b><small>' + mixTotal(p.a.r) + _t(' очков</small></div><div class="vsx">VS</div><div><img alt="" src="') + owl() + _t('"><b>Ты</b><small>?</small></div></div><div class="card facts" style="font-size:15px"><b>') + esc(p.a.n) + _t('</b> вызывает тебя') + (p.t ? ' (' + esc(p.t) + ')' : '') + _t('. Тебя ждут те же раунды: ') + N + _t('. Последний — финал с двойными очками. После каждого раунда увидишь счёт соперника.</div><div class="mx-chips">') + list + '</div>' + appBtn(p) + _t('<button class="btn primary">Принять вызов</button></div></div>')));
+    vsAvatars(scr, p.a.L);
+    scr.querySelector('.iconbtn').onclick = hub;
+    scr.querySelector('.btn.primary').onclick = () => askName((name) => {
+      playMix({ plan, seed: p.s, lang: p.mix.lang, them: { name: p.a.n, r: p.a.r }, onQuit: hub }, (r) => {
+        const full = Object.assign({}, p, { b: { n: name, r, L: I.leagueTier() } });
+        const rec = rememberDuel(full); rec.mine = 'b'; I.save();
+        mixResult(full, 'b', true);
+      });
+    });
+    show(scr);
+  }
   function duelResult(p, mine, justPlayed) {
+    if (p.mix) return mixResult(p, mine, justPlayed);
     stopAll();
     const me = mine === 'a' ? p.a : p.b, them = mine === 'a' ? p.b : p.a;
     const ms = rScore(me.r), ts = rScore(them.r), win = ms > ts, tie = ms === ts;
@@ -816,25 +840,27 @@
     const ok = nbAvailable();
     const scr = sky($('<div class="screen">' + topbar('<', titleBar(_t('📡 Игра рядом'))) + _t('<div class="arena-intro"><div class="card facts" style="font-size:15px">Играйте вместе, <b>каждый на своём телефоне</b>, по Wi‑Fi или Bluetooth. Интернет и сервер не нужны. Один создаёт комнату и показывает QR-код, остальные сканируют его или вводят 4 цифры. До 6 игроков, у всех одни и те же вопросы, счёт виден в реальном времени.</div>') + (ok ? _t('<button class="btn primary" data-host>Создать комнату</button><button class="btn c3" data-join>Войти по коду</button>') + (nbBridge() ? _t('<button class="btn c2" data-scan>Сканировать QR-код</button>') : '') : _t('<div class="card sub">Игра рядом работает в приложении «Острова знаний» на iPhone. В браузере можно сыграть с другом через <b>дуэль по ссылке</b>.</div><button class="btn primary" data-link>Дуэль по ссылке</button>')) + '</div></div>'));
     scr.querySelector('.iconbtn').onclick = hub;
-    const h = scr.querySelector('[data-host]'); if (h) h.onclick = () => askName(nearbyHost);
+    const h = scr.querySelector('[data-host]'); if (h) h.onclick = () => askName((name) => renderFormat({ title: _t('📡 Игра рядом'), back: renderNearbyIntro, cta: _t('Создать комнату') }, (fmt) => nearbyHost(name, fmt)));
     const j = scr.querySelector('[data-join]'); if (j) j.onclick = () => askName(() => { const m = modal(_t('<div class="title" style="font-size:20px">Код комнаты</div><input class="cmp-input cmp-code" inputmode="numeric" maxlength="4" placeholder="0000"><button class="btn primary">Войти</button><button class="btn">Отмена</button>')); const inp = m.querySelector('input'), [a, b] = m.querySelectorAll('.btn'); a.onclick = () => { if (!/^\d{4}$/.test(inp.value)) return toast(_t('Нужно 4 цифры')); m.remove(); nearbyJoin(inp.value); }; b.onclick = () => m.remove(); setTimeout(() => inp.focus(), 50); });
     const sc = scr.querySelector('[data-scan]'); if (sc) sc.onclick = () => nbBridge().postMessage({ cmd: 'scan' });
     const l = scr.querySelector('[data-link]'); if (l) l.onclick = renderLinkIntro;
     show(scr);
   }
-  function nearbyHost(name) {
+  function nearbyHost(name, fmt) {
+    fmt = fmt || mixFmt();
     const room = String(1000 + Math.floor(Math.random() * 9000));
     nbOpen(room, true, name);
     const roster = () => [{ id: NB.myId, name }].concat(Object.keys(NB.peers).map((id) => ({ id, name: NB.peers[id].name })));
     const draw = () => {
       const list = roster().map((p, i) => '<div class="lrow"><span class="lp">' + (i + 1) + '</span><span class="ln">' + esc(p.name) + (p.id === NB.myId ? _t(' (ты)') : '') + '</span></div>').join('');
-      const scr = sky($('<div class="screen">' + topbar('<', titleBar(_t('📡 Комната ') + room)) + '<div class="arena-intro"><div class="card cmp-qrbox">' + qrSvg(APP_SCHEME + 'nearby?room=' + room) + '<div class="cmp-room">' + room + _t('</div><div class="sub">Пусть друзья отсканируют код или введут эти цифры</div></div><div class="card ltable">') + list + '</div><button class="btn primary" data-go' + (roster().length < 2 ? ' disabled style="opacity:.5"' : '') + _t('>Начать (') + roster().length + ')</button></div></div>'));
+      const scr = sky($('<div class="screen">' + topbar('<', titleBar(_t('📡 Комната ') + room)) + '<div class="arena-intro"><div class="card cmp-qrbox">' + qrSvg(APP_SCHEME + 'nearby?room=' + room) + '<div class="cmp-room">' + room + _t('</div><div class="sub">Пусть друзья отсканируют код или введут эти цифры</div></div><div class="sub mx-line">') + esc(fmtLine(fmt)) + '</div><div class="card ltable">' + list + '</div><button class="btn primary" data-go' + (roster().length < 2 ? ' disabled style="opacity:.5"' : '') + _t('>Начать (') + roster().length + ')</button></div></div>'));
       scr.querySelector('.iconbtn').onclick = () => { nbClose(); renderNearbyIntro(); };
-      scr.querySelector('[data-go]').onclick = () => { if (roster().length < 2) return toast(_t('Ждём хотя бы одного игрока')); const game = { t: 'start', keys: pickKeys(DUEL_DIFFS, null, null, true), seed: randSeed(), players: roster() }; NB.tr.send(game); nearbyPlay(game, name, true); };
+      scr.querySelector('[data-go]').onclick = () => { if (roster().length < 2) return toast(_t('Ждём хотя бы одного игрока')); const seed = randSeed(), plan = buildPlan(fmt, seed); const game = { t: 'start', keys: pickKeys(DUEL_DIFFS, null, null, true), seed, players: roster(), mix: packPlan(plan), lang: LANG }; NB.tr.send(game); nearbyPlayMix(game, name, true); };
       show(scr);
     };
-    NB.onState = () => { draw(); NB.tr.send({ t: 'lobby', players: roster() }); };
-    NB.onMsg = (m, from) => { if (m.t === 'hello' && NB.peers[from]) { NB.peers[from].name = m.name; draw(); NB.tr.send({ t: 'lobby', players: roster() }); } };
+    const lobby = () => ({ t: 'lobby', players: roster(), fmt: { preset: fmt.preset, genres: fmt.genres, n: fmt.n } });
+    NB.onState = () => { draw(); NB.tr.send(lobby()); };
+    NB.onMsg = (m, from) => { if (m.t === 'hello' && NB.peers[from]) { NB.peers[from].name = m.name; draw(); NB.tr.send(lobby()); } };
     draw();
   }
   function nearbyJoin(room) {
@@ -842,14 +868,14 @@
     if (!name) return askName(() => nearbyJoin(room));
     if (!nbAvailable()) return renderNearbyIntro();
     nbOpen(room, false, name);
-    const draw = (players) => {
+    const draw = (players, fmt) => {
       const list = (players || []).map((p, i) => '<div class="lrow"><span class="lp">' + (i + 1) + '</span><span class="ln">' + esc(p.name) + '</span></div>').join('');
-      const scr = sky($('<div class="screen">' + topbar('<', titleBar(_t('📡 Комната ') + room)) + '<div class="arena-intro"><div class="card facts" style="text-align:center">' + (players ? _t('Ты в комнате! Ждём, когда хозяин начнёт игру.') : _t('Ищем комнату ') + room + _t(' рядом…<br><small>Телефоны должны быть рядом, с включёнными Wi‑Fi и Bluetooth.</small>')) + '</div>' + (list ? '<div class="card ltable">' + list + '</div>' : '') + '</div></div>'));
+      const scr = sky($('<div class="screen">' + topbar('<', titleBar(_t('📡 Комната ') + room)) + '<div class="arena-intro"><div class="card facts" style="text-align:center">' + (players ? _t('Ты в комнате! Ждём, когда хозяин начнёт игру.') : _t('Ищем комнату ') + room + _t(' рядом…<br><small>Телефоны должны быть рядом, с включёнными Wi‑Fi и Bluetooth.</small>')) + '</div>' + (fmt && Array.isArray(fmt.genres) ? '<div class="sub mx-line">' + esc(fmtLine({ preset: fmt.preset, n: fmt.n, genres: fmt.genres.filter((g) => MG[g]) })) + '</div>' : '') + (list ? '<div class="card ltable">' + list + '</div>' : '') + '</div></div>'));
       scr.querySelector('.iconbtn').onclick = () => { nbClose(); renderNearbyIntro(); };
       show(scr);
     };
     NB.onState = (ev) => { if (ev.state === 'connected') NB.tr.send({ t: 'hello', name }); };
-    NB.onMsg = (m) => { if (m.t === 'lobby') draw(m.players); if (m.t === 'start') nearbyPlay(m, name, false); };
+    NB.onMsg = (m) => { if (m.t === 'lobby') draw(m.players, m.fmt); if (m.t === 'start') { const plan = m.mix && unpackPlan(m.mix); if (plan) nearbyPlayMix(m, name, false); else nearbyPlay(m, name, false); } };
     draw(null);
   }
   function nearbyPlay(game, name, isHost) {
@@ -885,10 +911,35 @@
     };
     step(0);
   }
+  // игра рядом со смешанными раундами: счёт обновляется после каждого задания, n — сколько раундов пройдено
+  function nearbyPlayMix(game, name, isHost) {
+    const plan = unpackPlan(game.mix), N = plan.length;
+    const table = {};
+    game.players.forEach((p) => (table[p.id] = { name: p.name, score: 0, n: 0 }));
+    const myId = isHost ? NB.myId : (game.players.find((p) => p.name === name) || {}).id || NB.myId;
+    if (!table[myId]) table[myId] = { name, score: 0, n: 0 };
+    const board = () => '<div class="cmp-live">' + Object.values(table).sort((a, b) => b.score - a.score).map((p) => '<span class="' + (p === table[myId] ? 'me' : '') + '">' + esc(p.name.slice(0, 8)) + ' <b>' + p.score + '</b></span>').join('') + '</div>';
+    const redrawBoard = () => { const el = document.querySelector('.cmp-live'); if (el) el.outerHTML = board(); };
+    let finished = false;
+    // старые версии игры не знают раундов и играют 10 вопросов: их «n» считается до 10
+    const allDone = () => Object.values(table).every((p) => p.n >= N);
+    const maybeEnd = () => { if (finished && allDone()) nearbyEnd(table, myId, isHost); };
+    NB.onMsg = (m, from) => {
+      if (m.t === 'ans') { const id = m.id || from; if (!table[id]) table[id] = { name: m.name || _t('Игрок'), score: 0, n: 0 }; table[id].score = m.score; table[id].n = m.n; if (isHost) NB.tr.send({ t: 'table', table }); redrawBoard(); maybeEnd(); }
+      if (m.t === 'table' && !isHost) { Object.keys(m.table).forEach((id) => { if (id !== myId) table[id] = m.table[id]; }); redrawBoard(); maybeEnd(); }
+    };
+    NB.onState = (ev) => { if (ev.state === 'notConnected' && table[ev.id]) { table[ev.id].n = N; table[ev.id].name += _t(' (вышел)'); redrawBoard(); maybeEnd(); } };
+    const live = (score, n) => { table[myId].score = score; table[myId].n = n; if (NB.tr) NB.tr.send({ t: 'ans', id: myId, name, score, n }); redrawBoard(); };
+    playMix({ plan, seed: game.seed, lang: game.lang, under: board, live, onQuit: () => { nbClose(); renderNearbyIntro(); } }, () => {
+      finished = true;
+      const scr = sky($(_t('<div class="screen"><div class="result"><div class="title">Ждём остальных…</div>') + board() + '</div></div>'));
+      show(scr); maybeEnd();
+    });
+  }
   function nearbyEnd(table, myId, isHost) {
     stopAll();
     const sorted = Object.entries(table).sort((a, b) => b[1].score - a[1].score);
-    const place = sorted.findIndex(([id]) => id === myId) + 1;
+    const place = 1 + sorted.filter(([, p]) => p.score > (table[myId] || { score: 0 }).score).length; // равный счёт — одно место
     const medals = ['🥇', '🥈', '🥉'];
     S().nearbyGames = (S().nearbyGames || 0) + 1; if (place === 1) S().nearbyWins = (S().nearbyWins || 0) + 1; I.save();
     const xp = place === 1 ? 50 : 25;
@@ -896,6 +947,481 @@
     scr.querySelector('.btn').onclick = () => { nbClose(); renderNearbyIntro(); };
     show(scr);
     reward(xp);
+  }
+
+
+  // ---------- 10. Смешанная игра с друзьями: раунды разных жанров (дуэль по ссылке и игра рядом) ----------
+  // Игра — это план из раундов. Раунд = один жанр и 2–12 заданий, любой раунд приносит до 100 очков,
+  // последний раунд — финал, его очки удваиваются. План (ключи вопросов и номера фраз, фактов, событий)
+  // составляет тот, кто бросает вызов или создаёт комнату, и передаёт его в ссылке или сообщении,
+  // поэтому у всех одни и те же задания. Фразы, загадки и события у каждого языка свои: если язык
+  // соперника другой, такие раунды берут свои задания той же сложности (факты «Правды или выдумки»
+  // во всех языках идут в одном порядке, поэтому совпадают).
+  const MG = {
+    isl: { c: 'i', e: '🏝️', easy: 1, name: _t('Вопросы островов'), rule: _t('3 вопроса из разных тем, на каждый 15 секунд. Чем быстрее верный ответ, тем больше очков.') },
+    blitz: { c: 'z', e: '⏱️', easy: 1, name: _t('Блиц'), rule: _t('30 секунд: ответь на как можно больше вопросов. За каждый верный ответ 10 очков.') },
+    truth: { c: 't', e: '🎭', easy: 1, name: _t('Правда или выдумка'), rule: _t('5 удивительных фактов: правда это или выдумка? За каждый верный ответ 20 очков.') },
+    quote: { c: 'q', e: '💬', easy: 1, name: _t('Кто сказал?'), rule: _t('4 знаменитые фразы: угадай, кто это сказал. За каждый верный ответ 25 очков.') },
+    pairs: { c: 'p', e: '🔗', name: _t('Соедини пары'), rule: _t('Соедини 4 пары за 45 секунд. 80 очков, минус 15 за каждую ошибку, и до 20 очков за скорость.') },
+    bet: { c: 'b', e: '🎲', name: _t('Ставка уверенности'), rule: _t('3 вопроса. Сначала видишь только тему и ставишь 10, 20 или 30 очков. Верно: ставка твоя, ошибка: столько же теряешь. Все три верно: ещё 10.') },
+    board: { c: 'd', e: '🧩', name: _t('Табло тем'), rule: _t('Выбери 3 клетки на табло: чем дороже, тем сложнее вопрос. Верно: цена твоя, ошибка: столько же теряешь. Все три верно: ещё 10.') },
+    riddle: { c: 'r', e: '🦉', name: _t('Загадки Фили'), rule: _t('2 загадки с подсказками. Угадал с первой подсказки: 50 очков, со второй: 35, с третьей: 20.') },
+    chrono: { c: 'c', e: '⏳', name: _t('Машина времени'), rule: _t('Дважды по 4 события: нажимай от самого древнего к новому. За каждое на своём месте 10 очков, за все четыре ещё 10.') },
+    year: { c: 'y', e: '🎯', name: _t('Угадай год'), rule: _t('2 события: двигай ползунок к нужному году. Чем ближе, тем больше очков, до 50 за каждое.') },
+  };
+  const MG_IDS = Object.keys(MG);
+  const MG_BY_C = {}; MG_IDS.forEach((g) => (MG_BY_C[MG[g].c] = g));
+  const MX_PRESETS = { mix: { genres: MG_IDS, n: 6 }, fast: { genres: ['isl', 'blitz', 'truth', 'quote'], n: 4 } };
+  const MX_LENS = [4, 6, 8];
+  const mixTotal = (r) => r.reduce((s, x) => s + x, 0) + (r.length ? r[r.length - 1] : 0); // вся игра: финал ×2
+  const mixPart = (r, N) => (r.length >= N ? mixTotal(r.slice(0, N)) : r.reduce((s, x) => s + x, 0)); // счёт по ходу игры
+  const mixData = () => I.MIXDATA || { RIDDLES: [], EVENTS: [], TRUTH: [], QUOTES: [] };
+  const MX_PAIR_DECKS = { f: 'flags', c: 'capitals', m: 'money' };
+
+  // ---- план игры ----
+  function idxPick(list, n, used, tag, filt) {
+    const all = list.map((x, i) => i).filter((i) => !used.has(tag + i) && (!filt || filt(list[i])));
+    const got = I.pick(all.length >= n ? all : list.map((x, i) => i), n);
+    got.forEach((i) => used.add(tag + i));
+    return got.sort((a, b) => (list[a].lv || 2) - (list[b].lv || 2));
+  }
+  function chronoIdx(used) {
+    const E = mixData().EVENTS;
+    for (let g = 0; g < 300; g++) {
+      const a = one(E);
+      const win = E.map((e, i) => i).filter((i) => E[i].y >= a.y && !used.has('c' + i));
+      if (win.length < 4) continue;
+      const set = I.pick(win, 4).sort((x, y) => E[x].y - E[y].y);
+      if (set.every((e, i) => !i || E[e].y - E[set[i - 1]].y >= 80)) { set.forEach((i) => used.add('c' + i)); return set; }
+    }
+    return I.pick(E.map((e, i) => i), 4);
+  }
+  function makeRound(g, used) {
+    const D = mixData();
+    switch (g) {
+      case 'isl': return { k: pickKeys([1, 2, 3], null, used, true) };
+      case 'blitz': return { k: pickKeys([1, 1, 2, 1, 2, 2, 1, 2, 2, 2, 1, 2], null, used, true) };
+      case 'bet': return { k: pickKeys([2, 2, 3], null, used, true) };
+      case 'board': {
+        let decks = I.pick(allDecks().filter((d) => [1, 2, 3].every((lv) => I.keysLv([d], lv, lv).some(isShared))), 3);
+        if (decks.length < 3) decks = decks.concat(I.pick(allDecks().filter((d) => !decks.includes(d)), 3 - decks.length));
+        const k = [];
+        decks.forEach((d) => [1, 2, 3].forEach((lv) => k.push(pickKeys([lv], [d], used, true)[0])));
+        return { k };
+      }
+      case 'pairs': {
+        for (let g2 = 0; g2 < 30; g2++) {
+          const c = one(Object.keys(MX_PAIR_DECKS)), d = MX_PAIR_DECKS[c];
+          const ids = I.pick(I.keysLv([d], 1, 2).map((k) => I.splitKey(k)[1]).filter((id) => !used.has('p' + id)), 4);
+          const t = ids.length === 4 && I.T[d].pairs && I.T[d].pairs(ids);
+          if (t && t.pairs.length === 4) { ids.forEach((id) => used.add('p' + id)); return { d: c, x: ids }; }
+        }
+        return { d: 'c', x: ['fr', 'de', 'it', 'es'] };
+      }
+      case 'truth': return { x: idxPick(D.TRUTH, 5, used, 't') };
+      case 'quote': return { x: idxPick(D.QUOTES, 4, used, 'q') };
+      case 'riddle': return { x: idxPick(D.RIDDLES, 2, used, 'r') };
+      case 'year': return { x: idxPick(D.EVENTS, 2, used, 'y', (e) => (e.lv || 2) <= 3) };
+      case 'chrono': return { x: chronoIdx(used).concat(chronoIdx(used)) };
+    }
+    return { k: pickKeys([1, 2, 3], null, used, true) };
+  }
+  function buildPlan(fmt, seed) {
+    return withSeed('mix:' + seed, () => {
+      const genres = fmt.genres.filter((g) => MG[g]);
+      if (!genres.length) genres.push('isl');
+      const n = fmt.n || 6, order = [];
+      let bag = [];
+      while (order.length < n) {
+        if (!bag.length) bag = shuffle(genres.slice());
+        let i = bag.findIndex((g) => g !== order[order.length - 1]); if (i < 0) i = 0;
+        order.push(bag.splice(i, 1)[0]);
+      }
+      // финал: табло или ставка, если они выбраны; лёгкие жанры в начале
+      const fin = order.findIndex((g) => g === 'board' || g === 'bet');
+      if (fin >= 0 && fin < n - 1) { const g = order[fin]; order.splice(fin, 1); order.push(g); }
+      const head = order.slice(0, n - 1), tail = order[n - 1];
+      const sorted = head.filter((g) => MG[g].easy).concat(head.filter((g) => !MG[g].easy));
+      for (let i = 1; i < sorted.length; i++) if (sorted[i] === sorted[i - 1]) { const j = sorted.findIndex((g, k) => k > i && g !== sorted[i] && sorted[k - 1] !== g && (k + 1 >= sorted.length || sorted[k + 1] !== sorted[i])); if (j > 0) { const t = sorted[i]; sorted[i] = sorted[j]; sorted[j] = t; } }
+      if (sorted.length && sorted[sorted.length - 1] === tail && genres.length > 1) { const j = sorted.findIndex((g, k) => g !== tail && (k === 0 || sorted[k - 1] !== tail) && (k + 1 >= sorted.length - 1 || sorted[k + 1] !== tail)); if (j >= 0) { const t = sorted[j]; sorted[j] = sorted[sorted.length - 1]; sorted[sorted.length - 1] = t; } }
+      const used = new Set();
+      return sorted.concat([tail]).map((g) => Object.assign({ g }, makeRound(g, used)));
+    });
+  }
+  // в ссылке: «i:ключ,ключ;t:3,17;p:c,fr,de,it,es»
+  const packPlan = (plan) => plan.map((R) => MG[R.g].c + ':' + (R.k ? R.k.map(encKey).join(',') : R.d ? R.d + ',' + R.x.join(',') : R.x.map((n) => n.toString(36)).join(','))).join(';');
+  function unpackPlan(s) {
+    const out = String(s || '').split(';').map((part) => {
+      const g = MG_BY_C[part[0]], v = part.slice(2).split(',').filter(Boolean);
+      if (!g || part[1] !== ':' || !v.length) return null;
+      if (['isl', 'blitz', 'bet', 'board'].includes(g)) return { g, k: v.map(decKey) };
+      if (g === 'pairs') return { g, d: v[0], x: v.slice(1) };
+      return { g, x: v.map((n) => parseInt(n, 36)).filter((n) => n >= 0) };
+    });
+    return out.length && out.every(Boolean) ? out : null;
+  }
+  // задания раунда из «чужого» языка или старой версии данных: свои той же сложности
+  function localIdx(R, lang, seed, ri) {
+    const D = mixData(), list = { truth: D.TRUTH, quote: D.QUOTES, riddle: D.RIDDLES, year: D.EVENTS, chrono: D.EVENTS }[R.g];
+    const same = R.g === 'truth' || lang === LANG;
+    if (same && R.x.length && R.x.every((i) => i < list.length)) return R.x;
+    return withSeed(seed + ':loc:' + ri, () => { const used = new Set(); return makeRound(R.g, used).x; });
+  }
+
+  // ---- экран выбора формата ----
+  function mixFmt() { const f = S().mixFmt; return f && f.genres && f.genres.length ? f : { preset: 'mix', genres: MG_IDS.slice(), n: 6 }; }
+  const fmtLine = (f) => (f.preset === 'mix' ? _t('Микс') : f.preset === 'fast' ? _t('Быстрая') : _t('Своя')) + ' · ' + f.n + ' ' + I.plural(f.n, _t('раунд'), _t('раунда'), _t('раундов')) + ' · ' + f.genres.map((g) => MG[g].e).join('');
+  function renderFormat(o, cb) { // o: {title, back, cta}
+    stopAll();
+    const f = JSON.parse(JSON.stringify(mixFmt()));
+    const draw = () => {
+      const seg = (k, t) => '<button class="mx-seg' + (f.preset === k ? ' on' : '') + '" data-p="' + k + '">' + t + '</button>';
+      const rows = MG_IDS.map((g) => { const on = f.genres.includes(g); return '<button class="lesson-row mx-g' + (on ? ' on' : '') + '" data-g="' + g + '"><span class="num">' + MG[g].e + '</span><span class="flags"><span class="ltitle">' + esc(MG[g].name) + '</span></span><span class="mx-chk">' + (on ? '✓' : '') + '</span></button>'; }).join('');
+      const lens = MX_LENS.map((n) => '<button class="mx-seg' + (f.n === n ? ' on' : '') + '" data-n="' + n + '">' + n + '</button>').join('');
+      const scr = sky($('<div class="screen">' + topbar('<', titleBar(o.title)) + '<div class="arena-intro mx-fmt"><div class="mx-segs">' + seg('mix', _t('🎲 Микс')) + seg('fast', _t('⚡ Быстрая')) + seg('own', _t('✏️ Своя')) + '</div><div class="sub">' + (f.preset === 'mix' ? _t('Все жанры вперемешку, финал с двойными очками.') : f.preset === 'fast' ? _t('4 коротких раунда из лёгких жанров.') : _t('Отметь жанры галочками.')) + '</div><div class="lessons mx-list">' + rows + _t('</div><div class="sub">Раундов в игре</div><div class="mx-segs">') + lens + '</div><button class="btn primary" data-go>' + o.cta + '</button></div></div>'));
+      scr.querySelector('.iconbtn').onclick = o.back;
+      scr.querySelectorAll('[data-p]').forEach((b) => (b.onclick = () => { f.preset = b.dataset.p; if (MX_PRESETS[f.preset]) { f.genres = MX_PRESETS[f.preset].genres.slice(); f.n = MX_PRESETS[f.preset].n; } draw(); }));
+      scr.querySelectorAll('[data-g]').forEach((b) => (b.onclick = () => {
+        const g = b.dataset.g, i = f.genres.indexOf(g);
+        if (i >= 0) { if (f.genres.length === 1) return toast(_t('Нужен хотя бы один жанр')); f.genres.splice(i, 1); } else f.genres.push(g);
+        f.genres.sort((a, c) => MG_IDS.indexOf(a) - MG_IDS.indexOf(c));
+        f.preset = 'own'; draw();
+      }));
+      scr.querySelectorAll('[data-n]').forEach((b) => (b.onclick = () => { f.n = +b.dataset.n; if (f.preset === 'fast' && f.n !== 4) f.preset = 'own'; if (f.preset === 'mix' && f.n !== 6) f.preset = 'own'; draw(); }));
+      scr.querySelector('[data-go]').onclick = () => { S().mixFmt = f; I.save(); cb(f); };
+      show(scr);
+    };
+    draw();
+  }
+
+  // ---- игра по плану ----
+  // o: {plan, seed, lang, them:{name, r}, onQuit, under() (html живого счёта), live(score, roundsDone)}
+  function playMix(o, done) {
+    const r = [], N = o.plan.length;
+    const quit = (stop) => confirmQuit(_t('Результат не сохранится.'), () => { if (stop) stop(); stopAll(); o.onQuit(); });
+    const intro = (ri) => {
+      stopAll();
+      if (ri >= N) return done(r);
+      const R = o.plan[ri], M = MG[R.g], fin = ri === N - 1;
+      const my = mixPart(r, N), th = o.them ? mixPart(o.them.r.slice(0, ri), N) : null;
+      const last = ri ? _t('Прошлый раунд: +') + r[ri - 1] + (o.them && o.them.r[ri - 1] != null ? ' · ' + esc(o.them.name) + ': +' + o.them.r[ri - 1] : '') : '';
+      const scr = sky($('<div class="screen">' + topbar('x', '<div class="ladder-top"><span>' + _t('Раунд ') + (ri + 1) + _t(' из ') + N + '</span><b>⭐ ' + my + '</b></div>') + (o.under ? o.under() : '') + '<div class="arena-intro mx-intro"><div class="mx-big">' + M.e + '</div><div class="title" style="font-size:24px;margin:0">' + esc(M.name) + '</div>' + (fin ? _t('<div class="pill mx-fin">Финал: очки ×2</div>') : '') + '<div class="card facts" style="font-size:15px">' + M.rule + '</div>' + (o.them ? '<div class="card statrow"><div><b>' + my + _t('</b>ты</div><div><b>') + th + '</b>' + esc(o.them.name) + '</div></div>' : '') + (last ? '<div class="sub">' + last + '</div>' : '') + _t('<button class="btn primary">Начать раунд</button></div></div>')));
+      scr.querySelector('.iconbtn').onclick = () => quit();
+      scr.querySelector('.btn.primary').onclick = () => {
+        const ctx = {
+          ri, R, seed: o.seed + ':' + ri, lang: o.lang, quit,
+          under: o.under || (() => ''),
+          top: (rs, extra) => '<div class="ladder-top"><span>' + M.e + ' ' + (ri + 1) + '/' + N + (extra ? ' · ' + extra : '') + '</span><b>⭐ ' + (my + rs * (fin ? 2 : 1)) + '</b></div>',
+          live: (rs) => { if (o.live) o.live(my + rs * (fin ? 2 : 1), ri); },
+        };
+        let ended = false; // раунд заканчивается один раз, даже если кнопку «Дальше» нажали дважды
+        MIX_RUN[R.g](ctx, (score) => { if (ended) return; ended = true; r.push(score); if (o.live) o.live(mixPart(r, N), ri + 1); intro(ri + 1); });
+      };
+      show(scr);
+    };
+    intro(0);
+  }
+
+  // ---- жанры ----
+  const clockHtml = (sec) => '<div class="tclock"><i style="animation-duration:' + sec + 's;animation-name:tclock"></i></div>';
+  function mxScreen(ctx, rs, extra, sec, body) {
+    const scr = sky($('<div class="screen cmp-q">' + topbar('x', ctx.top(rs, extra)) + (sec ? clockHtml(sec) : '') + ctx.under() + '<div class="task">' + body + '<div class="feedback"></div></div></div>'));
+    return scr;
+  }
+  // обычные вопросы через ask(): pts(ok, ms) → очки
+  function askSeries(ctx, tasks, sec, pts, done, o) {
+    let rs = 0;
+    const step = (i) => {
+      if (i >= tasks.length) return done(rs);
+      ask({ t: tasks[i], top: ctx.top(rs, (i + 1) + '/' + tasks.length), under: ctx.under(), time: sec, onQuit: (stop) => ctx.quit(stop) }, (ok, ms, timeout, scr) => {
+        const p = pts(ok, ms, i); rs += p; ctx.live(rs);
+        feedback(scr, ok, (ok ? _t('Верно! +') + p : (timeout ? _t('Время вышло. ') : '') + _t('Правильно: <b>') + esc(tasks[i].right) + '</b>') + (o && o.after ? o.after(i) : ''));
+        later(() => step(i + 1), ok ? 900 : 1700);
+      });
+    };
+    step(0);
+  }
+  const keyTasks = (ctx) => withSeed(ctx.seed, () => ctx.R.k.map((k) => taskFor(k)));
+  const MIX_RUN = {
+    isl(ctx, done) { askSeries(ctx, keyTasks(ctx), QSEC, (ok, ms) => (ok ? 24 + Math.round(9 * Math.max(0, QSEC * 1000 - ms) / (QSEC * 1000)) : 0), done); },
+    blitz(ctx, done) {
+      const tasks = keyTasks(ctx), end = Date.now() + 30000;
+      let rs = 0, right = 0;
+      const step = (i) => {
+        const left = (end - Date.now()) / 1000;
+        if (i >= tasks.length || left <= 0.3 || right >= 10) return done(rs);
+        ask({ t: tasks[i], top: ctx.top(rs, '⏱ ' + Math.ceil(left)), under: ctx.under(), time: left, onQuit: (stop) => ctx.quit(stop),
+          onTick: (ms, scr) => { const s = scr.querySelector('.ladder-top span'); if (s) s.textContent = MG.blitz.e + ' ⏱ ' + Math.max(0, Math.ceil((end - Date.now()) / 1000)); } }, (ok, ms, timeout, scr) => {
+          if (ok) { rs += 10; right++; } ctx.live(rs);
+          if (timeout) { feedback(scr, false, _t('Время вышло!')); return later(() => done(rs), 900); }
+          feedback(scr, ok, ok ? _t('Верно! +10') : _t('Правильно: <b>') + esc(tasks[i].right) + '</b>');
+          later(() => step(i + 1), ok ? 350 : 900);
+        });
+      };
+      step(0);
+    },
+    quote(ctx, done) {
+      const Q = mixData().QUOTES, idx = localIdx(ctx.R, ctx.lang, ctx.seed, ctx.ri);
+      const fam = (g) => (g === 'hist' || g === 'phil' ? 'hp' : g);
+      const tasks = withSeed(ctx.seed, () => idx.map((i) => {
+        const q = Q[i];
+        let pool = [...new Set(Q.filter((x) => fam(x.g) === fam(q.g) && x.a !== q.a).map((x) => x.a))];
+        if (pool.length < 3) pool = [...new Set(Q.filter((x) => x.a !== q.a).map((x) => x.a))];
+        return I.choice('quotes:' + q.a, _t('<div class="sub">Кто сказал или написал?</div>') + '<div class="q-text">' + window.L10N.q[0] + esc(q.q.replace(/[.]$/, '')) + window.L10N.q[1] + '</div>', q.a, I.pick(pool, 3), { why: q.s });
+      }));
+      askSeries(ctx, tasks, QSEC, (ok) => (ok ? 25 : 0), done, { after: (i) => '<br><small>' + esc(Q[idx[i]].s || '') + '</small>' });
+    },
+    truth(ctx, done) {
+      const T = mixData().TRUTH, idx = localIdx(ctx.R, ctx.lang, ctx.seed, ctx.ri), SEC = 12;
+      let rs = 0;
+      const step = (i) => {
+        stopAll();
+        if (i >= idx.length) return done(rs);
+        const f = T[idx[i]];
+        window.ISL_Q = { item: 'truth:' + f.t.slice(0, 60), kind: 'truth', ans: f.ok ? _t('правда') : _t('выдумка'), why: f.w };
+        const scr = mxScreen(ctx, rs, (i + 1) + '/' + idx.length, SEC, '<div class="card q-card tf-card"><div class="sub">' + esc(f.c) + '</div><div class="q-text">' + esc(f.t) + '</div></div><div class="tf-btns"><button class="btn c2"' + (I.TEST && f.ok ? ' data-ok' : '') + _t('>✅ Правда</button><button class="btn c0"') + (I.TEST && !f.ok ? ' data-ok' : '') + _t('>🎭 Выдумка</button></div><div class="tf-out"></div>'));
+        scr.querySelector('.iconbtn').onclick = () => ctx.quit();
+        let locked = false;
+        const btns = scr.querySelectorAll('.tf-btns .btn');
+        const answer = (said) => {
+          if (locked) return; locked = true; stopAll();
+          const ok = said === f.ok;
+          if (said != null) btns[said ? 0 : 1].classList.add(ok ? 'good' : 'bad');
+          if (!ok) btns[f.ok ? 0 : 1].classList.add('good');
+          if (ok) rs += 20; ctx.live(rs);
+          const out = scr.querySelector('.tf-out');
+          out.innerHTML = '<div class="card tf-why"><b>' + (ok ? _t('✓ Верно! +20') : said == null ? _t('Время вышло.') : '✗') + ' ' + (f.ok ? _t('Это правда.') : _t('Это выдумка.')) + '</b><p>' + esc(f.w) + _t('</p><button class="btn primary">Дальше</button></div>');
+          scr.querySelector('.tf-btns').style.display = 'none';
+          const ck = scr.querySelector('.tclock'); if (ck) ck.style.visibility = 'hidden';
+          out.querySelector('.btn').onclick = () => step(i + 1);
+        };
+        btns.forEach((b, k) => (b.onclick = () => answer(k === 0)));
+        later(() => answer(null), SEC * 1000);
+        show(scr);
+      };
+      step(0);
+    },
+    riddle(ctx, done) {
+      const RD = mixData().RIDDLES, idx = localIdx(ctx.R, ctx.lang, ctx.seed, ctx.ri), SEC = 40;
+      let rs = 0;
+      const step = (i) => {
+        stopAll();
+        if (i >= idx.length) return done(rs);
+        const r = RD[idx[i]];
+        const opts = withSeed(ctx.seed + ':' + i, () => shuffle([r.a].concat(I.pick(RD.filter((x) => x.cat === r.cat && x.a !== r.a).map((x) => x.a), 3))));
+        window.ISL_Q = { item: 'riddle:' + r.a, kind: 'riddle', ans: r.a, opts, why: r.clues.join(' / ') };
+        let shown = 1, locked = false;
+        const scr = mxScreen(ctx, rs, (i + 1) + '/' + idx.length, SEC, _t('<div class="card q-card riddle"><div class="sub">Загадка · ') + esc(String(r.cat).toLowerCase()) + _t('</div><div class="clues"></div><button class="btn c3 more">Ещё подсказка</button></div><div class="answers"></div>'));
+        scr.querySelector('.iconbtn').onclick = () => ctx.quit();
+        const clues = scr.querySelector('.clues'), more = scr.querySelector('.more');
+        const draw = () => { while (clues.children.length < shown) { const k = clues.children.length; clues.appendChild($('<p class="clue"><b>' + (k + 1) + '.</b> ' + esc(r.clues[k]) + '</p>')); } if (shown >= Math.min(3, r.clues.length)) more.remove(); };
+        draw();
+        more.onclick = () => { if (!locked) { shown++; draw(); } };
+        const ans = scr.querySelector('.answers');
+        const fin = (o) => {
+          if (locked) return; locked = true; stopAll();
+          const ok = o === r.a, p = ok ? [50, 35, 20][shown - 1] || 20 : 0;
+          btns.forEach((b, k) => { if (opts[k] === r.a) b.classList.add('good'); else if (opts[k] === o) b.classList.add('bad'); b.disabled = true; });
+          rs += p; ctx.live(rs);
+          feedback(scr, ok, ok ? r.e + _t(' Верно! +') + p : (o == null ? _t('Время вышло. ') : '') + _t('Это ') + r.e + ' <b>' + esc(r.a) + '</b>');
+          later(() => step(i + 1), ok ? 1100 : 1900);
+        };
+        const btns = opts.map((o, k) => { const b = $('<button class="btn c' + k + '"' + (I.TEST && o === r.a ? ' data-ok' : '') + '>' + esc(o) + '</button>'); b.onclick = () => fin(o); ans.appendChild(b); return b; });
+        later(() => fin(null), SEC * 1000);
+        show(scr);
+      };
+      step(0);
+    },
+    chrono(ctx, done) {
+      const E = mixData().EVENTS, idx = localIdx(ctx.R, ctx.lang, ctx.seed, ctx.ri), SEC = 45;
+      const sets = [idx.slice(0, 4), idx.slice(4, 8)].filter((s) => s.length === 4);
+      let rs = 0;
+      const step = (i) => {
+        stopAll();
+        if (i >= sets.length) return done(rs);
+        const set = sets[i].map((k) => E[k]), order = set.slice().sort((a, b) => a.y - b.y);
+        const cards = withSeed(ctx.seed + ':' + i, () => shuffle(set.slice()));
+        window.ISL_Q = { item: 'chrono', kind: 'chrono', ans: order.map((e) => e.t + ' — ' + I.yearStr(e.y)).join('; ') };
+        const picked = [];
+        const scr = mxScreen(ctx, rs, (i + 1) + '/' + sets.length, SEC, _t('<div class="card q-card"><div class="q-text" style="font-size:19px">Нажимай по порядку:<br>от самого древнего к новому</div></div><div class="chrono"></div>'));
+        scr.querySelector('.iconbtn').onclick = () => ctx.quit();
+        const box = scr.querySelector('.chrono');
+        let locked = false;
+        const els = cards.map((ev) => {
+          const b = $('<button class="cev"' + (I.TEST ? ' data-y="' + ev.y + '"' : '') + '><span class="ce">' + ev.e + '</span><span class="ct">' + esc(ev.t) + '</span><span class="cn"></span></button>');
+          b.onclick = () => {
+            if (locked) return;
+            const k = picked.indexOf(ev);
+            if (k >= 0) { if (k === picked.length - 1) { picked.pop(); b.querySelector('.cn').textContent = ''; b.classList.remove('on'); } return; }
+            picked.push(ev); b.classList.add('on'); b.querySelector('.cn').textContent = picked.length;
+            if (picked.length === 4) later(check, 300);
+          };
+          box.appendChild(b);
+          return b;
+        });
+        function check() {
+          if (locked) return; locked = true; stopAll();
+          let right = 0;
+          cards.forEach((ev, k) => {
+            const ok = picked.indexOf(ev) === order.indexOf(ev);
+            if (ok) right++;
+            els[k].classList.add(ok ? 'good' : 'bad');
+            els[k].querySelector('.cn').innerHTML = (order.indexOf(ev) + 1) + '<small>' + I.yearStr(ev.y) + '</small>';
+          });
+          const p = right * 10 + (right === 4 ? 10 : 0);
+          rs += p; ctx.live(rs);
+          feedback(scr, right >= 2, (right === 4 ? _t('Идеально! ') : _t('На своём месте: ') + right + _t(' из 4. ')) + '+' + p);
+          const nx = $(_t('<button class="btn primary">Дальше</button>'));
+          nx.onclick = () => step(i + 1);
+          scr.querySelector('.task').appendChild(nx);
+          const ck = scr.querySelector('.tclock'); if (ck) ck.style.visibility = 'hidden';
+        }
+        later(check, SEC * 1000);
+        show(scr);
+      };
+      step(0);
+    },
+    year(ctx, done) {
+      const E = mixData().EVENTS, idx = localIdx(ctx.R, ctx.lang, ctx.seed, ctx.ri), SEC = 30;
+      const ERA = (y) => (y >= 1800 ? { lo: 1750, hi: 2025, tol: 40 } : y >= 1400 ? { lo: 1350, hi: 1850, tol: 120 } : y >= 0 ? { lo: 0, hi: 1500, tol: 300 } : { lo: -3500, hi: 500, tol: 1000 });
+      let rs = 0;
+      const step = (i) => {
+        stopAll();
+        if (i >= idx.length) return done(rs);
+        const ev = E[idx[i]], Er = ERA(ev.y);
+        let v = Math.round((Er.lo + Er.hi) / 2);
+        window.ISL_Q = { item: 'timeline:' + ev.t, kind: 'year', ans: I.yearStr(ev.y) };
+        const scr = mxScreen(ctx, rs, (i + 1) + '/' + idx.length, SEC, _t('<div class="card q-card"><div class="sub">В каком году?</div><div class="q-text" style="font-size:20px">') + ev.e + ' ' + esc(ev.t) + '</div></div><div class="card yg"><div class="yg-val"></div><input type="range" min="' + Er.lo + '" max="' + Er.hi + '" step="1" value="' + v + '"' + (I.TEST ? ' data-y="' + ev.y + '"' : '') + '><div class="yg-ends"><span>' + I.yearStr(Er.lo) + '</span><span>' + I.yearStr(Er.hi) + _t('</span></div><div class="yg-steps"><button class="btn c3" data-d="-10">−10</button><button class="btn c3" data-d="-1">−1</button><button class="btn c3" data-d="1">+1</button><button class="btn c3" data-d="10">+10</button></div></div><button class="btn primary yg-go">Ответить</button>'));
+        scr.querySelector('.iconbtn').onclick = () => ctx.quit();
+        const rng = scr.querySelector('input'), val = scr.querySelector('.yg-val'), go = scr.querySelector('.yg-go');
+        const draw = () => (val.textContent = I.yearStr(v));
+        rng.oninput = () => { v = +rng.value; draw(); };
+        scr.querySelectorAll('[data-d]').forEach((b) => (b.onclick = () => { v = Math.max(Er.lo, Math.min(Er.hi, v + +b.dataset.d)); rng.value = v; draw(); }));
+        draw();
+        let locked = false;
+        const fin = () => {
+          if (locked) return; locked = true; stopAll();
+          const diff = Math.abs(v - ev.y), p = diff === 0 ? 50 : Math.max(0, Math.round(45 - diff * 45 / Er.tol));
+          rs += p; ctx.live(rs);
+          feedback(scr, p >= 25, (diff === 0 ? _t('🎯 Точно в год! ') : '') + _t('Правильно: <b>') + I.yearStr(ev.y) + '</b>' + (diff ? _t(', ты ошибся на ') + diff + ' ' + I.plural(diff, _t('год'), _t('года'), _t('лет')) : '') + '. +' + p);
+          rng.disabled = true; scr.querySelectorAll('.yg-steps .btn').forEach((b) => (b.disabled = true));
+          go.textContent = _t('Дальше'); go.onclick = () => step(i + 1);
+          const ck = scr.querySelector('.tclock'); if (ck) ck.style.visibility = 'hidden';
+        };
+        go.onclick = fin;
+        later(fin, SEC * 1000);
+        show(scr);
+      };
+      step(0);
+    },
+    pairs(ctx, done) {
+      const d = MX_PAIR_DECKS[ctx.R.d] || 'capitals', SEC = 45;
+      const t = withSeed(ctx.seed, () => (I.T[d].pairs && I.T[d].pairs(ctx.R.x)) || I.T.capitals.pairs(['fr', 'de', 'it', 'es']));
+      window.ISL_Q = { item: d + ':pairs', kind: 'pairs', ans: t.pairs.map((p) => p.r).join('; ') };
+      const n = t.pairs.length;
+      const [L, Rr] = withSeed(ctx.seed + ':o', () => [shuffle(t.pairs.map((_, i) => i)), shuffle(t.pairs.map((_, i) => i))]);
+      const scr = mxScreen(ctx, 0, '', SEC, '<div class="card q-card"><div class="q-text">' + esc(t.title) + '</div><div class="sub">' + esc(t.sub) + '</div></div><div class="pairs"></div>');
+      scr.querySelector('.iconbtn').onclick = () => ctx.quit();
+      const grid = scr.querySelector('.pairs'), t0 = Date.now();
+      let sel = null, left = n, errors = 0, locked = false;
+      const cells = [];
+      for (let i = 0; i < n; i++) {
+        const a = $('<button class="pair" data-side="L" data-id="' + L[i] + '">' + t.pairs[L[i]].l + '</button>');
+        const b = $('<button class="pair" data-side="R" data-id="' + Rr[i] + '">' + t.pairs[Rr[i]].r + '</button>');
+        grid.appendChild(a); grid.appendChild(b); cells.push(a, b);
+      }
+      const fin = () => {
+        if (locked) return; locked = true; stopAll();
+        const ms = Date.now() - t0, all = !left;
+        const p = Math.round(Math.max(0, 80 - 15 * errors) * (n - left) / n) + (all ? Math.round(20 * Math.max(0, SEC * 1000 - ms) / (SEC * 1000)) : 0);
+        ctx.live(p);
+        feedback(scr, all, (all ? _t('Все пары найдены! ') : _t('Время вышло. ')) + (errors ? _t('Ошибок: ') + errors + '. ' : '') + '+' + p);
+        later(() => done(p), 1600);
+      };
+      cells.forEach((c) => (c.onclick = () => {
+        if (locked || c.classList.contains('done')) return;
+        if (!sel || sel.dataset.side === c.dataset.side) { cells.forEach((x) => x.classList.remove('sel')); sel = c; c.classList.add('sel'); return; }
+        if (sel.dataset.id === c.dataset.id) { sel.classList.add('done'); c.classList.add('done'); sel.classList.remove('sel'); sel = null; left--; if (!left) fin(); }
+        else { errors++; [sel, c].forEach((x) => { x.classList.remove('sel'); x.classList.add('bad'); setTimeout(() => x.classList.remove('bad'), 350); }); sel = null; }
+      }));
+      later(fin, SEC * 1000);
+      show(scr);
+    },
+    bet(ctx, done) {
+      const keys = ctx.R.k, tasks = keyTasks(ctx);
+      let rs = 0, right = 0;
+      const step = (i) => {
+        stopAll();
+        if (i >= keys.length) { if (right === keys.length) { rs += 10; toast(_t('Все ставки сыграли! +10')); } ctx.live(rs); return done(rs); }
+        const lv = I.keyLv(keys[i]) || 2;
+        const scr = mxScreen(ctx, rs, (i + 1) + '/' + keys.length, 0, _t('<div class="card q-card"><div class="sub">Следующая тема</div><div class="q-text">') + esc(deckName(keys[i])) + _t('</div><div class="sub">Сложность: ') + '●'.repeat(lv) + '<span style="opacity:.3">' + '●'.repeat(4 - lv) + '</span> ' + I.LV_NAMES[lv].toLowerCase() + _t('</div></div><div class="sub">Сколько ставишь?</div><div class="answers"><button class="btn c3" data-b="10">Сомневаюсь · 10</button><button class="btn c0" data-b="20">Скорее знаю · 20</button><button class="btn c1" data-b="30">Точно знаю · 30</button></div>'));
+        scr.querySelector('.iconbtn').onclick = () => ctx.quit();
+        scr.querySelectorAll('[data-b]').forEach((b) => (b.onclick = () => {
+          const bet = +b.dataset.b;
+          ask({ t: tasks[i], top: ctx.top(rs, _t('ставка ') + bet), under: ctx.under(), time: 20, onQuit: (stop) => ctx.quit(stop) }, (ok, ms, timeout, s2) => {
+            rs += ok ? bet : -bet; if (ok) right++; ctx.live(rs);
+            feedback(s2, ok, ok ? _t('Верно! +') + bet : (timeout ? _t('Время вышло. ') : '') + _t('Правильно: <b>') + esc(tasks[i].right) + '</b>. −' + bet);
+            later(() => step(i + 1), ok ? 1000 : 1800);
+          });
+        }));
+        show(scr);
+      };
+      step(0);
+    },
+    board(ctx, done) {
+      const keys = ctx.R.k, tasks = keyTasks(ctx), PR = [10, 20, 30], PICKS = 3;
+      const decks = [0, 1, 2].map((r) => (keys[r * 3] || '').split(':')[0]);
+      const st = {};
+      let rs = 0, right = 0, taken = 0;
+      const screen = () => {
+        stopAll();
+        if (taken >= PICKS) { if (right === PICKS) { rs += 10; toast(_t('Все три верно! +10')); } ctx.live(rs); return done(rs); }
+        const cells = decks.map((d, r) => '<div class="cmp-brow"><span>' + esc((I.ISL[d] && I.ISL[d].name) || deckName(keys[r * 3])) + '</span>' + PR.map((p, c) => { const s = st[r * 3 + c]; return '<button class="cmp-cell ' + (s || '') + '" data-c="' + (r * 3 + c) + '"' + (s ? ' disabled' : '') + '>' + (s === 'ok' ? '✓' : s === 'no' ? '✗' : p) + '</button>'; }).join('') + '</div>').join('');
+        const scr = mxScreen(ctx, rs, _t('выбор ') + (taken + 1) + '/' + PICKS, 0, '<div class="card cmp-board">' + cells + _t('</div><div class="sub">Выбери тему и цену</div>'));
+        scr.querySelector('.iconbtn').onclick = () => ctx.quit();
+        scr.querySelectorAll('.cmp-cell:not([disabled])').forEach((b) => (b.onclick = () => {
+          const ci = +b.dataset.c, price = PR[ci % 3], t = tasks[ci];
+          ask({ t, top: ctx.top(rs, price), under: ctx.under(), time: 20, onQuit: (stop) => ctx.quit(stop) }, (ok, ms, timeout, s2) => {
+            st[ci] = ok ? 'ok' : 'no'; taken++; rs += ok ? price : -price; if (ok) right++; ctx.live(rs);
+            feedback(s2, ok, ok ? _t('Верно! +') + price : (timeout ? _t('Время вышло. ') : '') + _t('Правильно: <b>') + esc(t.right) + '</b>. −' + price);
+            later(screen, ok ? 1000 : 1800);
+          });
+        }));
+        show(scr);
+      };
+      screen();
+    },
+  };
+
+  // ---- дуэль по ссылке со смешанными раундами ----
+  function startMixDuel(name, fmt) {
+    const seed = randSeed(), plan = buildPlan(fmt, seed);
+    playMix({ plan, seed, lang: LANG, onQuit: renderLinkIntro }, (r) => {
+      const p = { v: 1, id: randSeed(), k: [], s: seed, mix: { plan, lang: LANG }, a: { n: name, r, L: I.leagueTier() } };
+      const rec = rememberDuel(p); rec.mine = 'a'; I.save();
+      reward(Math.round(mixTotal(r) / 8));
+      sendDuel(p, true);
+    });
+  }
+  function mixResult(p, mine, justPlayed) {
+    stopAll();
+    const me = mine === 'a' ? p.a : p.b, them = mine === 'a' ? p.b : p.a;
+    const ms = mixTotal(me.r), ts = mixTotal(them.r), win = ms > ts, tie = ms === ts;
+    const N = p.mix.plan.length;
+    let wins = 0, losses = 0;
+    const rows = p.mix.plan.map((R, i) => { const a = me.r[i], b = them.r[i]; if (a > b) wins++; else if (b > a) losses++; return '<div class="cmp-row"><span class="cmp-qt">' + (i + 1) + '. ' + MG[R.g].e + ' ' + esc(MG[R.g].name) + (i === N - 1 ? '<small>' + _t('финал ×2') + '</small>' : '') + '</span><b class="' + (a >= b ? 'ok' : 'no') + '">' + a + '</b><b class="' + (b >= a ? 'ok' : 'no') + '">' + b + '</b></div>'; }).join('');
+    let xp = 0;
+    if (justPlayed) {
+      const rec = links().find((x) => x.id === p.id);
+      if (rec && !rec.paid) { rec.paid = 1; xp = win ? 60 : tie ? 30 : 15; if (win) S().linkWins = (S().linkWins || 0) + 1; I.save(); }
+    }
+    const scr = sky($('<div class="screen">' + topbar('<', titleBar(win ? _t('🏆 Победа!') : tie ? _t('🤝 Ничья') : _t('Поражение'))) + '<div class="arena-intro"><div class="card statrow"><div><b>' + ms + _t('</b>ты</div><div><b>') + ts + '</b>' + esc(them.n) + '</div>' + (xp ? '<div><b>+' + xp + _t('</b>опыта</div>') : '') + '</div><div class="sub">' + _t('Раунды: ') + wins + ' : ' + losses + _t('</div><div class="card cmp-table"><div class="cmp-row head"><span class="cmp-qt"></span><b>Ты</b><b>') + esc(them.n.slice(0, 8)) + '</b></div>' + rows + '</div>' + (justPlayed ? _t('<button class="btn primary" data-reply>Отправить ответ ') + esc(them.n) + '</button>' : appBtn(p)) + _t('<button class="btn c2" data-new>Новый вызов</button><button class="btn" data-home>К соревнованиям</button></div></div>')));
+    scr.querySelector('.iconbtn').onclick = hub;
+    const rp = scr.querySelector('[data-reply]'); if (rp) rp.onclick = () => sendDuel(p);
+    scr.querySelector('[data-new]').onclick = renderLinkIntro;
+    scr.querySelector('[data-home]').onclick = () => I.maybeInterstitial(hub);
+    show(scr);
+    if (xp) reward(xp);
   }
 
   // ---------- хаб «Турниры» ----------
@@ -960,5 +1486,5 @@
       if (!ok) toast(_t('Ссылка на вызов повреждена'));
     }
   }
-  window.Compete = { hub, boot, openLink, kit: { ask, pickKeys, taskFor, feedback, topbar, titleBar, reward, stopAll, later, confirmQuit, modal }, _test: { pickKeys, taskFor, withSeed, b64e, b64d, parseLink, qotdSet, rScore, QOTD_DIFFS, DUEL_DIFFS, BET_DIFFS } };
+  window.Compete = { hub, boot, openLink, kit: { ask, pickKeys, taskFor, feedback, topbar, titleBar, reward, stopAll, later, confirmQuit, modal }, _test: { pickKeys, taskFor, withSeed, b64e, b64d, parseLink, qotdSet, rScore, QOTD_DIFFS, DUEL_DIFFS, BET_DIFFS, MG, buildPlan, packPlan, unpackPlan, packDuel, unpackDuel, playMix, mixTotal, renderFormat, openDuel, duelUrl } };
 })();
