@@ -45,9 +45,8 @@ done
 mkdir -p $OUT && sips -s format png -z 512 512 /tmp/islands-icon.png --out $OUT/icon-512.png >/dev/null
 
 # 3. Shared native pieces from the Unity games
-mkdir -p app/src/huawei/java/com/gamelib/huaweiiap app/src/xiaomi/java/com/gamelib/xiaomiiap app/libs
+mkdir -p app/src/huawei/java/com/gamelib/huaweiiap app/libs
 cp $GAMELIB/com.gamelib.iap.huawei/Android~/huaweiiap/src/main/java/com/gamelib/huaweiiap/*.java app/src/huawei/java/com/gamelib/huaweiiap/
-cp $GAMELIB/com.gamelib.iap.xiaomi/Android~/xiaomiiap/src/main/java/com/gamelib/xiaomiiap/*.java app/src/xiaomi/java/com/gamelib/xiaomiiap/
 T=$(mktemp -d); tar xzf $RUSTORE_PKG/ru.rustore.pay-11.2.0.tgz -C $T; tar xzf $RUSTORE_PKG/ru.rustore.core-10.5.1.tgz -C $T
 cp $T/package/Runtime/Android/RuStoreUnityPayClient.aar $T/package/Runtime/Android/RuStoreUnityCore.aar app/libs/; rm -rf $T
 

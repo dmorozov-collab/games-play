@@ -60,7 +60,7 @@ android {
     sourceSets {
         gp.java.srcDirs += 'src/max/java'
         huawei.java.srcDirs += ['src/max/java', 'src/unitystub/java']
-        xiaomi.java.srcDirs += ['src/max/java', 'src/unitystub/java']
+        xiaomi.java.srcDirs += 'src/max/java'
     }
 
     compileOptions {
@@ -86,5 +86,4 @@ dependencies {
     rustoreImplementation(name: 'RuStoreUnityPayClient', ext: 'aar')
     rustoreImplementation(name: 'RuStoreUnityCore', ext: 'aar')
     huaweiImplementation 'com.huawei.hms:iap:6.16.6.306'
-    xiaomiImplementation 'com.xiaomi.billingclient:billing:1.3.0'
 }
