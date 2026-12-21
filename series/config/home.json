@@ -1,5 +1,5 @@
 {
-  "v": 1,
+  "v": 2,
   "note": "Series home screen. Blocks render top to bottom. Banners are referenced by id from 'banners'. A copy is bundled in the app; the app also downloads config/home.json from the content site and uses it when valid.",
   "hero": ["PerfectHouse", "AshAcademy", "PragueCipher", "LastRound", "SeasonOfDeceit", "WorldTour", "PolePosition", "OneHundredPercent", "TwelfthStroke", "Dragons"],
   "chips": [
@@ -15,7 +15,6 @@
     {"type": "banner", "id": "ny-pack"},
     {"type": "row", "title": {"ru": "Новинки", "en": "New", "de": "Neu", "es": "Novedades", "fr": "Nouveautés", "pt": "Novidades"}, "ids": ["PerfectHouse", "AshAcademy", "PragueCipher", "OneHundredPercent", "LastRound", "SeasonOfDeceit", "WorldTour", "PolePosition", "TwelfthStroke"], "badge": "NEW"},
     {"type": "banner", "id": "pole"},
-    {"type": "row", "title": {"ru": "Хиты Series", "en": "Series hits", "de": "Series-Hits", "es": "Éxitos de Series", "fr": "Les hits de Series", "pt": "Sucessos da Series"}, "ids": ["Dragons", "teststory", "Contract", "BetweenWorlds", "JABBERWOCKY", "Law"], "badge": "HIT"},
     {"type": "pair", "ids": ["twelfth", "quiz"]},
     {"type": "row", "title": {"ru": "Романтика", "en": "Romance", "de": "Romantik", "es": "Romance", "fr": "Romance", "pt": "Romance"}, "tags": ["Romance", "Hot", "Celebrity"]},
     {"type": "banner", "id": "nightshift-s1"},
