@@ -1,0 +1,1438 @@
+{
+ "lessons": [
+  {
+   "title": "Inside the Planet",
+   "items": [
+    {
+     "id": "core",
+     "e": "🔥",
+     "name": "Earth's Core",
+     "fact": "At the center of the Earth is a core of iron and nickel. The outer core is liquid and the inner core solid, though it is as hot as the surface of the Sun.",
+     "qs": [
+      {
+       "q": "What is the Earth's core mostly made of?",
+       "a": "Iron and nickel",
+       "w": [
+        "Rock and sand",
+        "Ice",
+        "Gold"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why is the inner core solid, though it is hotter than 9,000 °F?",
+       "a": "Enormous pressure squeezes it",
+       "w": [
+        "There is no oxygen",
+        "The ocean cools it",
+        "It is made of diamond"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Who discovered in 1936 that the Earth has a solid inner core?",
+      "a": "Inge Lehmann",
+      "w": [
+       "Marie Curie",
+       "Alfred Wegener",
+       "Charles Richter"
+      ],
+      "x": "Danish seismologist Inge Lehmann noticed weak earthquake waves where there \"shouldn't\" be any. She explained them as reflections from a solid core inside the liquid one.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "crust",
+     "e": "🪨",
+     "name": "Earth's Crust",
+     "fact": "The crust is the thinnest layer of the Earth: 3–6 miles under the oceans and up to 40 miles under mountains. Beneath it lies the mantle.",
+     "qs": [
+      {
+       "q": "Which layer of the Earth is the thinnest?",
+       "a": "The crust",
+       "w": [
+        "The mantle",
+        "The outer core",
+        "The inner core"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where was the world's deepest borehole, over 7.5 miles deep, drilled?",
+       "a": "On the Kola Peninsula in Russia",
+       "w": [
+        "In the Sahara",
+        "In Antarctica",
+        "In Hawaii"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What share of the way to the Earth's center did the Kola Superdeep Borehole reach?",
+      "a": "About 0.2%",
+      "w": [
+       "About 2%",
+       "About 10%",
+       "About a quarter"
+      ],
+      "x": "The borehole reached 40,230 feet in 1989, while the center of the Earth is almost 4,000 miles down. At the bottom it was 356 °F instead of the expected 212 °F, and drilling stopped.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "plates",
+     "e": "🧩",
+     "name": "Plates and Pangaea",
+     "fact": "The crust is broken into plates that slowly move. About 300 million years ago all the continents were joined in the supercontinent Pangaea.",
+     "qs": [
+      {
+       "q": "What was the ancient supercontinent that all the continents came from?",
+       "a": "Pangaea",
+       "w": [
+        "Atlantis",
+        "Hyperborea",
+        "Lemuria"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who proposed in 1912 that the continents drift?",
+       "a": "Alfred Wegener",
+       "w": [
+        "Isaac Newton",
+        "Charles Darwin",
+        "Galileo Galilei"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "How fast do tectonic plates move?",
+      "a": "A few inches a year",
+      "w": [
+       "A few yards a day",
+       "A mile a year",
+       "They don't move"
+      ],
+      "x": "Plates creep about as fast as your fingernails grow. The Atlantic widens by about an inch a year, and over millions of years that adds up to thousands of miles.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "magfield",
+     "e": "🧲",
+     "name": "Magnetic Field",
+     "fact": "Liquid iron in the outer core creates the Earth's magnetic field. It protects the planet from the solar wind and turns a compass needle.",
+     "qs": [
+      {
+       "q": "Where does a compass needle point?",
+       "a": "North",
+       "w": [
+        "Always at the Sun",
+        "At the nearest mountain",
+        "At the equator"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What protects the Earth from the solar wind?",
+       "a": "The magnetic field",
+       "w": [
+        "The Moon",
+        "The clouds",
+        "The oceans"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What happens to the Earth's magnetic poles from time to time?",
+      "a": "They swap places",
+      "w": [
+       "They vanish forever",
+       "They move to the equator",
+       "Nothing, they never change"
+      ],
+      "x": "The north and south magnetic poles swap every few hundred thousand years, last time about 780,000 years ago. The record of this is frozen in lava on the ocean floor.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "age",
+     "e": "⏳",
+     "name": "Age of the Earth",
+     "fact": "The Earth is about 4.5 billion years old. Its age is measured by the decay of radioactive elements in rocks and meteorites.",
+     "qs": [
+      {
+       "q": "About how old is the Earth?",
+       "a": "4.5 billion years",
+       "w": [
+        "6,000 years",
+        "4.5 million years",
+        "45 billion years"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How do scientists find the age of ancient rocks?",
+       "a": "By the decay of radioactive elements",
+       "w": [
+        "By their color",
+        "By their smell",
+        "By their weight"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Where were the Earth's oldest crystals, about 4.4 billion years old, found?",
+      "a": "Australia",
+      "w": [
+       "Greenland",
+       "Canada",
+       "Antarctica"
+      ],
+      "x": "Tiny zircon crystals from the Jack Hills of Western Australia are the oldest known bits of Earth. They hint that the planet had water very early.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "mohs",
+     "e": "💎",
+     "name": "Mohs Scale",
+     "fact": "The Mohs scale ranks the hardness of minerals from 1 to 10: each mineral scratches the ones below it. Talc is 1, diamond is 10.",
+     "qs": [
+      {
+       "q": "What does the Mohs scale measure?",
+       "a": "The hardness of minerals",
+       "w": [
+        "Earthquake strength",
+        "Wind strength",
+        "Star brightness"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which mineral is the softest on the Mohs scale?",
+       "a": "Talc",
+       "w": [
+        "Quartz",
+        "Granite",
+        "Topaz"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which of these minerals on the Mohs scale will scratch window glass?",
+      "a": "Quartz",
+      "w": [
+       "Talc",
+       "Gypsum",
+       "Calcite"
+      ],
+      "x": "Glass has a hardness of about 5.5. Quartz (7) scratches it, but gypsum (2), calcite (3) and talc (1) don't. That's why sand, mostly quartz, scratches windows and glasses.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Volcanoes",
+   "items": [
+    {
+     "id": "ringoffire",
+     "e": "🌋",
+     "name": "Ring of Fire",
+     "fact": "Around the Pacific Ocean runs the Ring of Fire, a belt of volcanoes and earthquakes about 25,000 miles long.",
+     "qs": [
+      {
+       "q": "Around which ocean does the Ring of Fire run?",
+       "a": "The Pacific",
+       "w": [
+        "The Atlantic",
+        "The Indian",
+        "The Arctic"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What share of the Earth's active volcanoes lie in the Ring of Fire?",
+       "a": "About three quarters",
+       "w": [
+        "About a tenth",
+        "About half",
+        "Every single one"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Why are there so many volcanoes along the Ring of Fire?",
+      "a": "Ocean plates sink under neighboring plates",
+      "w": [
+       "The climate is hotter",
+       "The air is thinner",
+       "Meteorites fall there"
+      ],
+      "x": "A heavy ocean plate dives under its neighbor and melts deep down. The melt rises and feeds the volcanoes of Japan, Kamchatka, the Andes and Alaska.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "krakatoa",
+     "e": "💥",
+     "name": "Krakatoa",
+     "fact": "In 1883 the volcano Krakatoa in Indonesia exploded so violently that most of the island vanished. It was the loudest sound in recorded history.",
+     "qs": [
+      {
+       "q": "In which country is the volcano Krakatoa?",
+       "a": "Indonesia",
+       "w": [
+        "Italy",
+        "Iceland",
+        "Mexico"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the 1883 eruption of Krakatoa famous for?",
+       "a": "The loudest sound in history",
+       "w": [
+        "It created a new continent",
+        "It blotted out the Sun for a year",
+        "It happened under Antarctica"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "How far away was the Krakatoa explosion heard?",
+      "a": "Almost 3,000 miles",
+      "w": [
+       "30 miles",
+       "300 miles",
+       "30,000 miles"
+      ],
+      "x": "The roar was heard on Rodrigues Island in the Indian Ocean, 3,000 miles away, and mistaken for cannon fire. The pressure wave circled the whole planet several times.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "maunakea",
+     "e": "🏔️",
+     "name": "Mauna Kea",
+     "fact": "Mauna Kea is a dormant volcano in Hawaii. From its base on the ocean floor to its summit it rises over 33,000 feet — taller than Everest.",
+     "qs": [
+      {
+       "q": "On which islands does the volcano Mauna Kea stand?",
+       "a": "Hawaii",
+       "w": [
+        "The Canaries",
+        "The Kurils",
+        "The Maldives"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why is Mauna Kea sometimes called taller than Everest?",
+       "a": "If measured from its base on the ocean floor",
+       "w": [
+        "Its summit is higher",
+        "It grows 30 feet a year",
+        "Because of the clouds"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which Hawaiian volcano is the largest active volcano on Earth by volume?",
+      "a": "Mauna Loa",
+      "w": [
+       "Kīlauea",
+       "Mauna Kea",
+       "Haleakalā"
+      ],
+      "x": "Mauna Loa is Mauna Kea's neighbor, a huge \"shield\" mountain built of runny lava. In 2022 it erupted for the first time in 38 years.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "paricutin",
+     "e": "🌽",
+     "name": "Parícutin",
+     "fact": "The volcano Parícutin was born in 1943 right in a cornfield in Mexico. For the first time, scientists watched a volcano's life from day one.",
+     "qs": [
+      {
+       "q": "Where did the volcano Parícutin appear in 1943?",
+       "a": "In a cornfield",
+       "w": [
+        "At the bottom of a lake",
+        "In a city center",
+        "On a glacier"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which country is the volcano Parícutin?",
+       "a": "Mexico",
+       "w": [
+        "Chile",
+        "Japan",
+        "Italy"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "How much did Parícutin grow in its first year?",
+      "a": "Over 1,000 feet",
+      "w": [
+       "10 feet",
+       "100 feet",
+       "2 miles"
+      ],
+      "x": "Farmer Dionisio Pulido saw a crack open in his field and smoke pour out. The volcano erupted for 9 years and buried two villages, but no one was killed by the lava.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "iceland",
+     "e": "🇮🇸",
+     "name": "Iceland's Volcanoes",
+     "fact": "Iceland sits on the Mid-Atlantic Ridge, where two plates pull apart. In 2010 ash from one of its volcanoes grounded planes across Europe.",
+     "qs": [
+      {
+       "q": "Why were flights over Europe grounded for almost a week in 2010?",
+       "a": "Ash from an Icelandic volcano",
+       "w": [
+        "A hurricane",
+        "A solar storm",
+        "A pilots' strike"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why does Iceland have so many volcanoes?",
+       "a": "It sits where two plates pull apart",
+       "w": [
+        "It is near the equator",
+        "The Gulf Stream heats it",
+        "Meteorites fall there"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What does the name of the Icelandic volcano Eyjafjallajökull mean?",
+      "a": "Island mountains glacier",
+      "w": [
+       "Fire mountain",
+       "Sleeping giant",
+       "Smoking hill"
+      ],
+      "x": "Eyja means island, fjalla mountains and jökull glacier. Lava erupted under the glacier, the ice melted, and fine glassy ash shot high into the sky.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "lava",
+     "e": "🪨",
+     "name": "Lava and Pumice",
+     "fact": "Molten rock underground is magma; when it comes out, it is lava. As lava cools it makes basalt, pumice and black volcanic glass, obsidian.",
+     "qs": [
+      {
+       "q": "What is magma called once it reaches the surface?",
+       "a": "Lava",
+       "w": [
+        "Granite",
+        "Ash",
+        "Clay"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which volcanic rock floats on water?",
+       "a": "Pumice",
+       "w": [
+        "Basalt",
+        "Granite",
+        "Marble"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which volcanic glass did ancient people use for very sharp knives?",
+      "a": "Obsidian",
+      "w": [
+       "Quartz",
+       "Amber",
+       "Pumice"
+      ],
+      "x": "Obsidian is lava that cooled so fast it couldn't crystallize. Its edges are sharper than a steel razor, and the Aztecs made blades and mirrors from it.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Mountains, Canyons and Caves",
+   "items": [
+    {
+     "id": "himalaya",
+     "e": "⛰️",
+     "name": "The Himalayas",
+     "fact": "The Himalayas are the highest mountains on Earth. They rose when India crashed into Asia, and they are still growing.",
+     "qs": [
+      {
+       "q": "Which mountains are the highest on Earth?",
+       "a": "The Himalayas",
+       "w": [
+        "The Alps",
+        "The Andes",
+        "The Rockies"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why are the Himalayas still growing?",
+       "a": "The Indian plate keeps pushing into Asia",
+       "w": [
+        "Because of volcanoes",
+        "Because of snowfall",
+        "Glaciers build them up"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What is found high in the Himalayas, even near the top of Everest?",
+      "a": "Fossils of sea creatures",
+      "w": [
+       "Dinosaur bones",
+       "Meteorite craters",
+       "Ancient coins"
+      ],
+      "x": "The rocks at the top of Everest were once the floor of the ancient Tethys Ocean. When the plates collided, the seabed rose almost 30,000 feet, fossils and all.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "andes",
+     "e": "🦙",
+     "name": "The Andes",
+     "fact": "The Andes are the longest mountain range on land: about 4,300 miles along the western edge of South America.",
+     "qs": [
+      {
+       "q": "Which mountain range is the longest on land?",
+       "a": "The Andes",
+       "w": [
+        "The Himalayas",
+        "The Alps",
+        "The Rockies"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the highest peak of the Andes and of all the Americas?",
+       "a": "Aconcagua",
+       "w": [
+        "Kilimanjaro",
+        "Mont Blanc",
+        "Denali"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which is the highest volcano on Earth, standing in the Andes?",
+      "a": "Ojos del Salado",
+      "w": [
+       "Cotopaxi",
+       "Chimborazo",
+       "Aconcagua"
+      ],
+      "x": "Ojos del Salado, 22,615 feet, stands on the border of Chile and Argentina. Aconcagua is higher but not a volcano, and Cotopaxi is lower by more than 3,000 feet.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "kilimanjaro",
+     "e": "🏔️",
+     "name": "Kilimanjaro",
+     "fact": "Kilimanjaro is the highest mountain in Africa (19,341 ft). It is a free-standing dormant volcano with a cap of snow almost on the equator.",
+     "qs": [
+      {
+       "q": "On which continent is Kilimanjaro?",
+       "a": "Africa",
+       "w": [
+        "Asia",
+        "South America",
+        "Australia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which country is Kilimanjaro?",
+       "a": "Tanzania",
+       "w": [
+        "Kenya",
+        "Ethiopia",
+        "Egypt"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What is Kilimanjaro by origin?",
+      "a": "A volcano",
+      "w": [
+       "A folded mountain",
+       "A glacier",
+       "A coral reef"
+      ],
+      "x": "Kilimanjaro is made of three volcanic cones. It last erupted hundreds of thousands of years ago, and its glaciers have shrunk a lot in the past hundred years.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "grandcanyon",
+     "e": "🏜️",
+     "name": "Grand Canyon",
+     "fact": "The Grand Canyon in Arizona is about 277 miles long and up to a mile deep. The Colorado River carved it over millions of years.",
+     "qs": [
+      {
+       "q": "Which river carved the Grand Canyon?",
+       "a": "The Colorado",
+       "w": [
+        "The Mississippi",
+        "The Amazon",
+        "The Nile"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which U.S. state is the Grand Canyon?",
+       "a": "Arizona",
+       "w": [
+        "Alaska",
+        "Florida",
+        "New York"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "How old are the oldest rocks at the bottom of the Grand Canyon?",
+      "a": "Almost 2 billion years",
+      "w": [
+       "2,000 years",
+       "2 million years",
+       "200 million years"
+      ],
+      "x": "The canyon walls are like pages of Earth's history: the oldest layers at the bottom, younger ones on top. The rocks by the river formed almost 2 billion years ago.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sondoong",
+     "e": "🕳️",
+     "name": "Son Doong",
+     "fact": "Son Doong in Vietnam is the largest cave in the world. A city block of skyscrapers would fit inside, and it has its own jungle and clouds.",
+     "qs": [
+      {
+       "q": "In which country is the Son Doong cave?",
+       "a": "Vietnam",
+       "w": [
+        "Mexico",
+        "Russia",
+        "Slovenia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What grows inside the Son Doong cave?",
+       "a": "A real jungle",
+       "w": [
+        "Only moss",
+        "Ice crystals",
+        "Nothing"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Who found the entrance to the Son Doong cave?",
+      "a": "A local man sheltering from a storm",
+      "w": [
+       "French soldiers",
+       "A Japanese tourist",
+       "A drone"
+      ],
+      "x": "Hồ Khanh stumbled on the entrance in 1990, hearing a river inside, but couldn't find it again for years. He found it again in 2008, and in 2009 British cavers explored the cave.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "stalactite",
+     "e": "🧊",
+     "name": "Stalactites",
+     "fact": "In limestone caves dripping water leaves behind lime. Stone icicles, stalactites, grow down from the ceiling, and stalagmites grow up to meet them.",
+     "qs": [
+      {
+       "q": "What are the stone \"icicles\" hanging from a cave ceiling called?",
+       "a": "Stalactites",
+       "w": [
+        "Stalagmites",
+        "Crystallites",
+        "Minarets"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which mineral are stalactites usually made of?",
+       "a": "Calcite",
+       "w": [
+        "Quartz",
+        "Salt",
+        "Granite"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "How fast does a stalactite usually grow?",
+      "a": "About half an inch per century",
+      "w": [
+       "A yard a year",
+       "Half an inch a day",
+       "It doesn't grow"
+      ],
+      "x": "Each drop leaves a tiny layer of calcite. Yard-long stalactites take tens of thousands of years to grow, so don't touch them in caves: skin oils stop their growth.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Rivers, Lakes and Waterfalls",
+   "items": [
+    {
+     "id": "amazon",
+     "e": "🌊",
+     "name": "The Amazon",
+     "fact": "The Amazon carries more water than any other river. It pours more into the ocean than the next several rivers combined.",
+     "qs": [
+      {
+       "q": "Which river carries the most water on Earth?",
+       "a": "The Amazon",
+       "w": [
+        "The Nile",
+        "The Volga",
+        "The Mississippi"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which desert does the Nile flow through?",
+       "a": "The Sahara",
+       "w": [
+        "The Gobi",
+        "The Atacama",
+        "The Kalahari"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What share of the river water flowing into the oceans comes from the Amazon?",
+      "a": "About a fifth",
+      "w": [
+       "About a hundredth",
+       "About half",
+       "Almost all"
+      ],
+      "x": "The Amazon pours out about 7 million cubic feet of water per second. Its fresh water can be seen in the ocean hundreds of miles from its mouth.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baikal",
+     "e": "🏞️",
+     "name": "Lake Baikal",
+     "fact": "Lake Baikal in Siberia is the deepest (5,387 ft) and oldest lake on Earth. It holds about a fifth of the planet's fresh lake water.",
+     "qs": [
+      {
+       "q": "Which lake is the deepest in the world?",
+       "a": "Lake Baikal",
+       "w": [
+        "The Caspian Sea",
+        "Lake Superior",
+        "Lake Titicaca"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "About how old is Lake Baikal?",
+       "a": "About 25 million years",
+       "w": [
+        "About 2,000 years",
+        "About 10,000 years",
+        "About 1 million years"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What share of the Earth's fresh surface water is in Lake Baikal?",
+      "a": "About 20%",
+      "w": [
+       "About 1%",
+       "About 50%",
+       "About 90%"
+      ],
+      "x": "Baikal holds more water than all five Great Lakes of North America combined. Most lakes last tens of thousands of years; Baikal has lasted tens of millions.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "angel",
+     "e": "🌈",
+     "name": "Angel Falls",
+     "fact": "Angel Falls in Venezuela is the highest waterfall in the world: the water drops 3,212 feet off a flat-topped mountain.",
+     "qs": [
+      {
+       "q": "Which waterfall is the highest in the world?",
+       "a": "Angel Falls",
+       "w": [
+        "Niagara Falls",
+        "Victoria Falls",
+        "Iguazu Falls"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which country is Angel Falls?",
+       "a": "Venezuela",
+       "w": [
+        "Brazil",
+        "Canada",
+        "Norway"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Who is Angel Falls named after?",
+      "a": "An American pilot",
+      "w": [
+       "A guardian angel",
+       "A Spanish monk",
+       "A Native chief"
+      ],
+      "x": "Pilot Jimmie Angel flew over the falls in 1933, and in 1937 he landed his plane on top of the mountain. Getting back down on foot took him 11 days.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "niagara",
+     "e": "🛶",
+     "name": "Niagara Falls",
+     "fact": "Niagara Falls is on the border of the U.S. and Canada. It isn't the tallest, but it is one of the most powerful waterfalls in the world.",
+     "qs": [
+      {
+       "q": "Niagara Falls is on the border of which countries?",
+       "a": "The U.S. and Canada",
+       "w": [
+        "The U.S. and Mexico",
+        "Brazil and Argentina",
+        "Zambia and Zimbabwe"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Between which lakes does the Niagara River flow?",
+       "a": "Erie and Ontario",
+       "w": [
+        "Baikal and Ladoga",
+        "Victoria and Tanganyika",
+        "Michigan and Huron"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Who was the first to survive going over Niagara Falls in a barrel (1901)?",
+      "a": "A 63-year-old schoolteacher",
+      "w": [
+       "A circus acrobat",
+       "A firefighter",
+       "A ship's captain"
+      ],
+      "x": "Annie Edson Taylor hoped to get rich from the stunt. She survived with minor bruises but never made money and said she would advise no one to try it.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "caspian",
+     "e": "🌊",
+     "name": "Caspian Sea",
+     "fact": "The Caspian Sea is the largest lake on Earth. It is called a sea because of its size and salty water.",
+     "qs": [
+      {
+       "q": "Which lake is the largest by area on Earth?",
+       "a": "The Caspian Sea",
+       "w": [
+        "Lake Baikal",
+        "Lake Victoria",
+        "Lake Superior"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why is the Caspian Sea called a sea though it is a lake?",
+       "a": "It is huge and salty",
+       "w": [
+        "It connects to the ocean",
+        "Whales live in it",
+        "Peter the Great said so"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "How many countries border the Caspian Sea?",
+      "a": "Five",
+      "w": [
+       "Two",
+       "Three",
+       "Seven"
+      ],
+      "x": "The Caspian shores are shared by Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan. Its water is about a third as salty as the ocean.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "congo",
+     "e": "🐊",
+     "name": "The Congo",
+     "fact": "The Congo is the world's second-largest river by flow and the deepest: in places its bed lies 720 feet down.",
+     "qs": [
+      {
+       "q": "On which continent does the Congo River flow?",
+       "a": "Africa",
+       "w": [
+        "Asia",
+        "South America",
+        "Europe"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which river is the deepest in the world?",
+       "a": "The Congo",
+       "w": [
+        "The Amazon",
+        "The Nile",
+        "The Yangtze"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "How many times does the Congo River cross the equator?",
+      "a": "Twice",
+      "w": [
+       "Never",
+       "Once",
+       "Five times"
+      ],
+      "x": "The Congo makes a huge arc across the equator and back. So part of its basin is always in the rainy season, and the river is full all year round.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Deserts and Ice",
+   "items": [
+    {
+     "id": "sahara",
+     "e": "🐪",
+     "name": "The Sahara",
+     "fact": "The Sahara is the largest hot desert, almost the size of the United States. Just 6,000 to 10,000 years ago it had savannas, lakes and hippos.",
+     "qs": [
+      {
+       "q": "Which hot desert is the largest on Earth?",
+       "a": "The Sahara",
+       "w": [
+        "The Gobi",
+        "The Atacama",
+        "The Kalahari"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What was the Sahara like 6,000 to 10,000 years ago?",
+       "a": "A green savanna with lakes",
+       "w": [
+        "A glacier",
+        "A seabed",
+        "The same desert"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "How much of the Sahara is covered by sand dunes?",
+      "a": "About a quarter",
+      "w": [
+       "Almost all",
+       "About three quarters",
+       "None"
+      ],
+      "x": "Most of the Sahara is rocky plateaus and gravel plains. Sand seas, called ergs, cover about a quarter of the desert.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "antarcticdesert",
+     "e": "❄️",
+     "name": "Desert of Ice",
+     "fact": "A desert is a place with very little precipitation, not necessarily heat. That's why the largest desert on Earth is Antarctica.",
+     "qs": [
+      {
+       "q": "Which continent is almost entirely covered in ice?",
+       "a": "Antarctica",
+       "w": [
+        "Africa",
+        "Australia",
+        "Europe"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which desert is the largest in the world, counting cold ones?",
+       "a": "Antarctica",
+       "w": [
+        "The Sahara",
+        "The Gobi",
+        "The Arabian"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Where on Earth has almost no rain or snow fallen, perhaps for millions of years?",
+      "a": "In the Dry Valleys of Antarctica",
+      "w": [
+       "In the Sahara",
+       "In the Gobi Desert",
+       "In Death Valley"
+      ],
+      "x": "The McMurdo Dry Valleys are free of ice: winds pouring down from the mountains dry out the air. Scientists use them to prepare for expeditions to Mars.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "atacama",
+     "e": "🔭",
+     "name": "The Atacama",
+     "fact": "The Atacama in Chile is the driest desert on Earth outside the poles. Astronomers love its clear skies.",
+     "qs": [
+      {
+       "q": "In which country is the Atacama Desert?",
+       "a": "Chile",
+       "w": [
+        "Egypt",
+        "Mongolia",
+        "Australia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why are large telescopes built in the Atacama Desert?",
+       "a": "The air is dry and clear, with almost no clouds",
+       "w": [
+        "It is closer to the stars",
+        "There is no wind",
+        "The land is cheap"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What is tested in the Atacama Desert because it is so much like Mars?",
+      "a": "Mars rovers",
+      "w": [
+       "Submarines",
+       "Airplanes",
+       "Diving suits"
+      ],
+      "x": "The Atacama's soil is dry and almost lifeless, like Martian soil. Instruments that will search for life are tested there before they are sent to Mars.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "iceberg",
+     "e": "🧊",
+     "name": "Iceberg",
+     "fact": "Icebergs break off glaciers and ice shelves and drift on the ocean. Most of an iceberg is hidden under water.",
+     "qs": [
+      {
+       "q": "Where do icebergs come from?",
+       "a": "They break off glaciers",
+       "w": [
+        "A sea wave freezes",
+        "They fall from the sky",
+        "Rivers bring them"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How much of an iceberg is hidden under water?",
+       "a": "About 90%",
+       "w": [
+        "About 10%",
+        "About half",
+        "All of it"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What kind of water is an iceberg made of?",
+      "a": "Fresh water",
+      "w": [
+       "Salt water, like the sea",
+       "Saltier than the sea",
+       "Sweet with sugar"
+      ],
+      "x": "An iceberg is a piece of glacier, and a glacier is made of packed snow. So iceberg ice is fresh, and polar explorers melted it for drinking water.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "permafrost",
+     "e": "🦣",
+     "name": "Permafrost",
+     "fact": "Permafrost is ground that stays frozen for years on end. Woolly mammoth carcasses are perfectly preserved in it.",
+     "qs": [
+      {
+       "q": "What is permafrost?",
+       "a": "Ground that stays frozen for years",
+       "w": [
+        "Ice on mountaintops",
+        "Snow on a roof",
+        "A frozen sea"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "About what share of Russia lies on permafrost?",
+       "a": "About two thirds",
+       "w": [
+        "About a tenth",
+        "About a quarter",
+        "All of it"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "What did scientists revive in 2018 from permafrost tens of thousands of years old?",
+      "a": "Microscopic nematode worms",
+      "w": [
+       "A baby mammoth",
+       "A frog",
+       "A cave bear"
+      ],
+      "x": "Scientists from Pushchino found nematodes in the permafrost of Yakutia. Once thawed, the worms came to life and began moving and eating after tens of thousands of years in the ice.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "dunes",
+     "e": "🏜️",
+     "name": "Sand Dunes",
+     "fact": "Crescent-shaped dunes are called barchans. The wind rolls sand over the top, and the dune creeps across the desert.",
+     "qs": [
+      {
+       "q": "Why do sand dunes move?",
+       "a": "The wind carries the sand",
+       "w": [
+        "Camels push them",
+        "Earthquakes",
+        "Underground rivers"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What shape is a barchan dune?",
+       "a": "A crescent",
+       "w": [
+        "A square",
+        "A star",
+        "A perfect circle"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Why do some dunes \"sing\"?",
+      "a": "A sliding avalanche of sand hums",
+      "w": [
+       "Wind whistles in caves",
+       "Cicadas live there",
+       "It's an echo from mountains"
+      ],
+      "x": "When dry sand slides down a slope, the grains vibrate together and the dune hums with a low, organ-like sound. It can be heard miles away.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Weather",
+   "items": [
+    {
+     "id": "clouds",
+     "e": "☁️",
+     "name": "Clouds",
+     "fact": "Clouds are made of tiny water droplets and ice crystals. They are so small they float in the air.",
+     "qs": [
+      {
+       "q": "What are clouds made of?",
+       "a": "Water droplets and ice crystals",
+       "w": [
+        "Steam",
+        "Dust",
+        "Smoke"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which clouds bring thunderstorms?",
+       "a": "Cumulonimbus",
+       "w": [
+        "Cirrus",
+        "Stratus",
+        "Altocumulus"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "About how much does the water in an ordinary puffy cumulus cloud weigh?",
+      "a": "About 500 tons",
+      "w": [
+       "About two pounds",
+       "About a ton",
+       "About 5 million tons"
+      ],
+      "x": "A cloud about half a mile across holds roughly half a gram of water in every cubic meter — hundreds of tons in all. It doesn't fall because the droplets are tiny and held up by rising warm air.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hurricane",
+     "e": "🌀",
+     "name": "Hurricane",
+     "fact": "A hurricane is a huge whirlwind over a warm ocean, hundreds of miles wide. At its center is the calm \"eye.\"",
+     "qs": [
+      {
+       "q": "What is the calm center of a hurricane called?",
+       "a": "The eye",
+       "w": [
+        "The heart",
+        "The tail",
+        "The ear"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What are hurricanes called in the Pacific near Asia?",
+       "a": "Typhoons",
+       "w": [
+        "Tornadoes",
+        "Monsoons",
+        "Breezes"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Why don't hurricanes form right on the equator?",
+      "a": "There is no force there to spin the storm",
+      "w": [
+       "The water is cold",
+       "There is no wind",
+       "It is too dry"
+      ],
+      "x": "The spin comes from the Coriolis force caused by Earth's rotation. On the equator it is zero, so hurricanes form at least 5° away from it.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "snowflake",
+     "e": "❄️",
+     "name": "Snowflake",
+     "fact": "A snowflake is an ice crystal that grew in a cloud. Because of how water molecules fit together, it has six arms.",
+     "qs": [
+      {
+       "q": "How many arms does a snowflake have?",
+       "a": "Six",
+       "w": [
+        "Five",
+        "Eight",
+        "Twelve"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why is snow white though ice is clear?",
+       "a": "The crystals scatter all the light",
+       "w": [
+        "Snow is coated with chalk",
+        "Snow mixes with cloud air",
+        "The sun bleaches it"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Who first photographed a snowflake under a microscope (1885)?",
+      "a": "Farmer Wilson Bentley",
+      "w": [
+       "Albert Einstein",
+       "Thomas Edison",
+       "Louis Pasteur"
+      ],
+      "lv": 3,
+      "x": "Vermont farmer Wilson Bentley photographed more than 5,000 snowflakes and never found two alike. People called him \"Snowflake\" Bentley."
+     }
+    },
+    {
+     "id": "monsoon",
+     "e": "🌧️",
+     "name": "Monsoon",
+     "fact": "A monsoon is a wind that changes direction with the seasons. In summer it brings pouring rain to India.",
+     "qs": [
+      {
+       "q": "What does the summer monsoon bring to India?",
+       "a": "Pouring rain",
+       "w": [
+        "Sandstorms",
+        "Snow",
+        "Bitter frost"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why does the monsoon change direction?",
+       "a": "Land and sea heat up differently",
+       "w": [
+        "Because of the Moon's phases",
+        "Because of Africa's mountains",
+        "Because of river currents"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which place is considered one of the rainiest on Earth?",
+      "a": "Mawsynram in India",
+      "w": [
+       "London",
+       "Singapore",
+       "Seattle"
+      ],
+      "x": "Mawsynram gets about 467 inches of rain a year — more than ten times as much as Seattle. Nearby Cherrapunji once held the record for a single year.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "oymyakon",
+     "e": "🥶",
+     "name": "Oymyakon",
+     "fact": "Oymyakon in Yakutia, Siberia, is called the Pole of Cold of the Northern Hemisphere. Winter temperatures there fall below −76 °F.",
+     "qs": [
+      {
+       "q": "Where is Oymyakon, the \"Pole of Cold\" of the Northern Hemisphere?",
+       "a": "In Siberia",
+       "w": [
+        "In Norway",
+        "In Alaska",
+        "In Greenland"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where was the lowest temperature on Earth, −128.6 °F, measured?",
+       "a": "At Vostok Station in Antarctica",
+       "w": [
+        "In Oymyakon",
+        "At the North Pole",
+        "On Everest"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Why is Oymyakon so cold?",
+      "a": "Cold air pools in a basin among mountains",
+      "w": [
+       "It is closer to the pole than the Arctic",
+       "Winds blow from Antarctica",
+       "It sits on a glacier"
+      ],
+      "x": "Heavy frosty air flows down the slopes into the basin and stays there without wind. So Oymyakon is colder than the northern coasts.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "deathvalley",
+     "e": "🔥",
+     "name": "Death Valley",
+     "fact": "Death Valley in California is the hottest place on Earth. In 1913 it reached 134 °F in the shade.",
+     "qs": [
+      {
+       "q": "In which U.S. state is Death Valley?",
+       "a": "California",
+       "w": [
+        "Alaska",
+        "Michigan",
+        "Maine"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What heat record was measured in Death Valley in 1913?",
+       "a": "134 °F",
+       "w": [
+        "99 °F",
+        "113 °F",
+        "194 °F"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Why do rocks \"sail\" across a dry lakebed in Death Valley?",
+      "a": "Wind pushes them on thin sheets of ice",
+      "w": [
+       "Worms move them",
+       "A magnet pulls them",
+       "Tourists push them"
+      ],
+      "lv": 2,
+      "x": "The mystery was solved in 2014: in winter thin ice forms on shallow water, breaks into panels, and the wind slowly pushes the rocks. They leave long trails behind."
+     }
+    }
+   ]
+  }
+ ]
+}

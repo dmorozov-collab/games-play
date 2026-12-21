@@ -1,0 +1,1438 @@
+{
+ "lessons": [
+  {
+   "title": "Línguas do planeta",
+   "items": [
+    {
+     "id": "languages",
+     "e": "🌍",
+     "name": "Sete mil línguas",
+     "fact": "Na Terra se falam umas 7.000 línguas. Papua-Nova Guiné é o país com mais delas, e quase metade das línguas do mundo corre risco de desaparecer.",
+     "qs": [
+      {
+       "q": "Quantas línguas se falam na Terra, aproximadamente?",
+       "a": "Umas 7.000",
+       "w": [
+        "Umas 70",
+        "Umas 700",
+        "Umas 70.000"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que país se fala o maior número de línguas?",
+       "a": "Papua-Nova Guiné",
+       "w": [
+        "China",
+        "Rússia",
+        "Brasil"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que parte das línguas do mundo, segundo os linguistas, corre risco de desaparecer?",
+      "a": "Cerca de 40%",
+      "w": [
+       "Cerca de 1%",
+       "Cerca de 10%",
+       "Cerca de 90%"
+      ],
+      "x": "Muitas línguas só são conhecidas pelos mais velhos, e as crianças já falam a língua dos vizinhos ou da escola. No Brasil ainda se falam mais de 150 línguas indígenas, muitas delas ameaçadas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chinese",
+     "e": "🀄",
+     "name": "Chinês",
+     "fact": "Mais pessoas falam chinês como língua materna do que qualquer outra língua. Uma sílaba muda de sentido conforme o tom de voz.",
+     "qs": [
+      {
+       "q": "Que língua tem mais falantes nativos?",
+       "a": "O chinês",
+       "w": [
+        "O inglês",
+        "O espanhol",
+        "O hindi"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que muda o sentido da sílaba chinesa \"ma\": \"mãe\", \"cavalo\" ou \"xingar\"?",
+       "a": "O tom de voz",
+       "w": [
+        "O volume",
+        "A pausa",
+        "Um gesto de mão"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Quantos tons principais tem o mandarim, o chinês oficial?",
+      "a": "Quatro",
+      "w": [
+       "Dois",
+       "Sete",
+       "Doze"
+      ],
+      "x": "Os tons são alto e reto, subindo, descendo e subindo, e caindo de repente, além de um tom \"neutro\" leve. O cantonês tem ainda mais: seis ou mais.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "english",
+     "e": "🇬🇧",
+     "name": "Inglês",
+     "fact": "O inglês é a língua mais difundida do mundo se contarmos quem a aprendeu. Ele tem milhares de palavras vindas do francês.",
+     "qs": [
+      {
+       "q": "Que língua é falada por mais gente, contando quem a aprendeu?",
+       "a": "O inglês",
+       "w": [
+        "O francês",
+        "O russo",
+        "O alemão"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que língua os normandos levaram à Inglaterra em 1066, deixando milhares de palavras no inglês?",
+       "a": "O francês",
+       "w": [
+        "O espanhol",
+        "O italiano",
+        "O grego"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que letra aparece com mais frequência em textos em inglês?",
+      "a": "E",
+      "w": [
+       "A",
+       "T",
+       "S"
+      ],
+      "x": "A letra E é mais ou menos uma em cada oito letras de um texto em inglês. Os decifradores sabiam disso: a frequência das letras ajudava a quebrar cifras simples.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "spanish",
+     "e": "🇪🇸",
+     "name": "Espanhol",
+     "fact": "O espanhol é falado na Espanha e em quase toda a América Latina. É a segunda língua do mundo em falantes nativos, depois do chinês.",
+     "qs": [
+      {
+       "q": "Que país tem mais falantes de espanhol?",
+       "a": "México",
+       "w": [
+        "Espanha",
+        "Argentina",
+        "Colômbia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que letra existe no alfabeto espanhol, mas não no português?",
+       "a": "Ñ",
+       "w": [
+        "Ç",
+        "H",
+        "Q"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que país é, pelas estimativas, o segundo do mundo em falantes de espanhol?",
+      "a": "Estados Unidos",
+      "w": [
+       "Espanha",
+       "Colômbia",
+       "Argentina"
+      ],
+      "x": "Nos EUA dezenas de milhões de pessoas falam espanhol em casa ou como segunda língua. Pelas contas do Instituto Cervantes, são mais do que na Colômbia ou na Espanha.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "basque",
+     "e": "🏔️",
+     "name": "Basco",
+     "fact": "O basco, ou euskera, vive nas montanhas na fronteira entre a Espanha e a França. Ele não é parente de nenhuma outra língua da Terra.",
+     "qs": [
+      {
+       "q": "Onde se fala o basco?",
+       "a": "Na fronteira entre a Espanha e a França",
+       "w": [
+        "Na Escócia",
+        "Em Chipre",
+        "Na Noruega"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Por que o basco é famoso?",
+       "a": "Não é parente de nenhuma língua",
+       "w": [
+        "Não tem vogais",
+        "Só é cantado",
+        "É a língua mais nova"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Como os bascos chamam sua língua?",
+      "a": "Euskara",
+      "w": [
+       "Catalão",
+       "Galego",
+       "Ladino"
+      ],
+      "x": "O basco é mais antigo que o latim e sobreviveu a romanos, visigodos e mouros. Quase todas as línguas da Europa são parentes entre si, mas o basco é solitário: seus ancestrais já viviam lá antes dos indo-europeus.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "signlang",
+     "e": "🤟",
+     "name": "Línguas de sinais",
+     "fact": "As línguas de sinais são línguas completas, com gramática própria. Não existe uma só língua de sinais: no mundo há centenas, como a Libras, no Brasil.",
+     "qs": [
+      {
+       "q": "Existe uma língua de sinais para o mundo todo?",
+       "a": "Não, existem centenas",
+       "w": [
+        "Sim, uma só",
+        "Existem duas: oriental e ocidental",
+        "Só na Europa"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chama soletrar letras com os dedos na língua de sinais?",
+       "a": "Datilologia",
+       "w": [
+        "Caligrafia",
+        "Pantomima",
+        "Taquigrafia"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Com que língua de sinais a Libras, brasileira, é aparentada?",
+      "a": "A francesa",
+      "w": [
+       "A britânica",
+       "A espanhola",
+       "A chinesa"
+      ],
+      "lv": 3,
+      "x": "Em 1857 o professor surdo francês Ernest Huet ajudou a fundar no Rio de Janeiro a primeira escola de surdos do Brasil, o atual INES. Por isso a Libras é parente da língua de sinais francesa."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Como as pessoas escrevem",
+   "items": [
+    {
+     "id": "phoenician",
+     "e": "⛵",
+     "name": "Alfabeto fenício",
+     "fact": "Os fenícios, navegadores do atual Líbano, inventaram há uns 3.000 anos um alfabeto em que cada sinal era um som. Dele vieram as escritas grega, latina e cirílica.",
+     "qs": [
+      {
+       "q": "De onde vem a palavra \"alfabeto\"?",
+       "a": "Das primeiras letras gregas, alfa e beta",
+       "w": [
+        "Do rei Alfeu",
+        "Do latim \"abecê\"",
+        "Do nome de uma ilha"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que povo criou o alfabeto de onde vieram o grego e o latino?",
+       "a": "Os fenícios",
+       "w": [
+        "Os romanos",
+        "Os egípcios",
+        "Os vikings"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que letras o alfabeto fenício não tinha?",
+      "a": "Vogais",
+      "w": [
+       "Consoantes",
+       "Maiúsculas",
+       "Sibilantes"
+      ],
+      "x": "A escrita fenícia tinha 22 sinais, todos para consoantes. Os gregos pegaram os sinais de que não precisavam e os transformaram em vogais: assim o álef virou alfa.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "cyrillic",
+     "e": "📖",
+     "name": "Alfabeto cirílico",
+     "fact": "O alfabeto cirílico foi criado na Bulgária nos séculos IX–X a partir da escrita grega. Tem o nome de São Cirilo, e nele se escreve o russo.",
+     "qs": [
+      {
+       "q": "Em homenagem a quem o alfabeto cirílico tem esse nome?",
+       "a": "Do missionário São Cirilo",
+       "w": [
+        "Do príncipe Cirilo",
+        "Da cidade de Kirillov",
+        "Do rei Ciro"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que escrita o alfabeto cirílico se baseou?",
+       "a": "Na grega",
+       "w": [
+        "Na latina",
+        "Na árabe",
+        "Na rúnica"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que alfabeto Cirilo e Metódio inventaram de fato?",
+      "a": "O glagolítico",
+      "w": [
+       "O cirílico",
+       "O latino",
+       "As runas"
+      ],
+      "x": "Os irmãos criaram o glagolítico por volta de 863 para traduzir livros para o eslavo. O cirílico foi montado depois por seus discípulos, com letras gregas e algumas novas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hangul",
+     "e": "🇰🇷",
+     "name": "Hangul",
+     "fact": "O alfabeto coreano, o hangul, foi criado sob o rei Sejong em 1443. Dá para aprendê-lo em poucos dias.",
+     "qs": [
+      {
+       "q": "Como se chama o alfabeto coreano?",
+       "a": "Hangul",
+       "w": [
+        "Kana",
+        "Devanágari",
+        "Hanzi"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que soberano criou o alfabeto coreano hangul?",
+       "a": "O rei Sejong",
+       "w": [
+        "O imperador Qin Shi Huang",
+        "Gengis Khan",
+        "O rei Artur"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "O que mostram as formas de algumas consoantes do hangul?",
+      "a": "A posição da língua e dos lábios",
+      "w": [
+       "Animais",
+       "Estrelas",
+       "Partes de uma casa"
+      ],
+      "x": "Por exemplo, a letra do \"k\" parece uma língua encostada no céu da boca. Os linguistas elogiam o hangul como um dos sistemas de escrita mais bem pensados.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "braille",
+     "e": "✋",
+     "name": "Braille",
+     "fact": "O braille é lido com os dedos sobre pontos em relevo. Foi inventado por um adolescente francês cego, Louis Braille.",
+     "qs": [
+      {
+       "q": "Quantos pontos tem uma cela de braille?",
+       "a": "Seis",
+       "w": [
+        "Dois",
+        "Quatro",
+        "Dez"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quantos anos Louis Braille tinha quando inventou seu sistema?",
+       "a": "Uns 15",
+       "w": [
+        "6",
+        "40",
+        "70"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "De onde surgiu o braille?",
+      "a": "Da \"escrita noturna\" do exército",
+      "w": [
+       "Da notação musical",
+       "Do código Morse",
+       "De um tabuleiro de xadrez"
+      ],
+      "x": "O capitão Charles Barbier criou uma escrita de pontos para os soldados lerem ordens no escuro. Braille a simplificou: uma cela de seis pontos cabe sob a ponta de um dedo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "japanese",
+     "e": "🗾",
+     "name": "Escrita japonesa",
+     "fact": "Os japoneses escrevem com três sistemas ao mesmo tempo: os caracteres kanji e dois silabários, hiragana e katakana.",
+     "qs": [
+      {
+       "q": "Quantos sistemas de escrita os japoneses usam ao mesmo tempo?",
+       "a": "Três",
+       "w": [
+        "Um",
+        "Dois",
+        "Cinco"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como o japonês é escrito tradicionalmente?",
+       "a": "De cima para baixo, colunas da direita para a esquerda",
+       "w": [
+        "Só da esquerda para a direita",
+        "De baixo para cima",
+        "Em círculos"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Para que se usa normalmente o katakana no japonês?",
+      "a": "Para palavras estrangeiras",
+      "w": [
+       "Para nomes de imperadores",
+       "Para números",
+       "Para poemas"
+      ],
+      "x": "Em katakana se escrevem os empréstimos: kōhī é café e pan é pão — palavra que os japoneses aprenderam com os portugueses no século XVI. O hiragana escreve terminações e gramática, e os kanji, as raízes.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "arabic",
+     "e": "✍️",
+     "name": "Escrita árabe",
+     "fact": "O árabe é escrito da direita para a esquerda, as letras de uma palavra ficam ligadas e não há maiúsculas.",
+     "qs": [
+      {
+       "q": "Em que direção se escreve o árabe?",
+       "a": "Da direita para a esquerda",
+       "w": [
+        "Da esquerda para a direita",
+        "De cima para baixo",
+        "De baixo para cima"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Por que os algarismos 1, 2, 3 são chamados de arábicos, se foram inventados na Índia?",
+       "a": "A Europa os aprendeu com os árabes",
+       "w": [
+        "Um sultão árabe os desenhou",
+        "Foram achados na Arábia",
+        "É um erro de tradução"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Quantas letras tem o alfabeto árabe?",
+      "a": "28",
+      "w": [
+       "10",
+       "33",
+       "52"
+      ],
+      "x": "Cada uma das 28 letras muda de forma: é escrita de um jeito no começo, no meio e no fim da palavra. As vogais breves normalmente nem são escritas.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Jeitos incríveis de falar",
+   "items": [
+    {
+     "id": "silbo",
+     "e": "🎶",
+     "name": "Língua assobiada",
+     "fact": "Na ilha de La Gomera, nas Canárias, as pessoas conversam assobiando: é o silbo. O assobio atravessa vales profundos e é ouvido a quilômetros.",
+     "qs": [
+      {
+       "q": "Em que ilha se fala a língua assobiada silbo?",
+       "a": "La Gomera (Canárias)",
+       "w": [
+        "Sicília",
+        "Madagascar",
+        "Cuba"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Por que em La Gomera as pessoas se comunicam assobiando?",
+       "a": "O assobio atravessa vales e é ouvido a quilômetros",
+       "w": [
+        "É mais silencioso",
+        "Para os pássaros não entenderem",
+        "A lei exige"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Como as Canárias salvaram o silbo de desaparecer?",
+      "a": "Tornaram-no matéria obrigatória nas escolas",
+      "w": [
+       "Proibiram celulares",
+       "Pagaram salário aos assobiadores",
+       "Gravaram em discos"
+      ],
+      "x": "Desde 1999 o silbo é ensinado nas escolas de La Gomera, e em 2009 a UNESCO o incluiu na lista do patrimônio imaterial. Com assobios se transmite o espanhol comum.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "clicks",
+     "e": "🗣️",
+     "name": "Línguas de cliques",
+     "fact": "Algumas línguas do sul da África têm cliques no lugar de consoantes comuns. Uma delas é o xhosa.",
+     "qs": [
+      {
+       "q": "O que há de estranho no xhosa e nas línguas coissã da África?",
+       "a": "Sons de clique",
+       "w": [
+        "Não têm vogais",
+        "Só são cantadas",
+        "São assobiadas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que pessoa famosa tinha o xhosa como língua materna?",
+       "a": "Nelson Mandela",
+       "w": [
+        "Muhammad Ali",
+        "Bob Marley",
+        "Pelé"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "O que indica o X de isiXhosa, o nome da língua xhosa?",
+      "a": "Um clique",
+      "w": [
+       "O som \"ks\"",
+       "O acento",
+       "Uma letra muda"
+      ],
+      "x": "Na escrita, os cliques do xhosa são marcados com as letras c, q e x. O clique x é feito com a lateral da língua, como quando se toca um cavalo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "esperanto",
+     "e": "💚",
+     "name": "Esperanto",
+     "fact": "O esperanto é a língua artificial mais conhecida. Foi criado em 1887 para que os povos se entendessem com facilidade.",
+     "qs": [
+      {
+       "q": "Qual é a língua artificial mais conhecida para a comunicação entre os povos?",
+       "a": "O esperanto",
+       "w": [
+        "O latim",
+        "O sânscrito",
+        "O hebraico"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que significa a palavra \"esperanto\"?",
+       "a": "Aquele que espera",
+       "w": [
+        "Universal",
+        "Novo",
+        "Pacífico"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Qual era a profissão de Ludwik Zamenhof, criador do esperanto?",
+      "a": "Oftalmologista",
+      "w": [
+       "Rei",
+       "Marinheiro",
+       "General"
+      ],
+      "x": "Zamenhof cresceu em Białystok, onde poloneses, judeus, alemães e russos mal se entendiam. Ele assinou seu livro como \"Doktoro Esperanto\", e o pseudônimo virou o nome da língua.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "morse",
+     "e": "📡",
+     "name": "Código Morse",
+     "fact": "O código Morse transmite letras com sinais curtos e longos: pontos e traços. Foi criado nos anos 1830 para o telégrafo.",
+     "qs": [
+      {
+       "q": "O que o código Morse transmite?",
+       "a": "Letras com pontos e traços",
+       "w": [
+        "Notas musicais",
+        "Cores",
+        "Desenhos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Por que SOS foi escolhido como sinal de socorro?",
+       "a": "Três pontos, três traços, três pontos são fáceis de reconhecer",
+       "w": [
+        "Quer dizer \"Salvem nossas almas\"",
+        "Era o nome do primeiro navio salvo",
+        "São as primeiras letras do código"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Quem desenvolveu o código junto com Samuel Morse?",
+      "a": "Alfred Vail",
+      "w": [
+       "Thomas Edison",
+       "Nikola Tesla",
+       "Alexander Graham Bell"
+      ],
+      "x": "Vail, mecânico e sócio de Morse, deu às letras mais comuns os códigos mais curtos: o E é um ponto só. O \"Save Our Souls\" foi inventado depois.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "drums",
+     "e": "🥁",
+     "name": "Tambores falantes",
+     "fact": "Na África Ocidental, tambores levam mensagens inteiras de aldeia em aldeia. O tambor imita a melodia e o ritmo da fala.",
+     "qs": [
+      {
+       "q": "Onde se usam os \"tambores falantes\"?",
+       "a": "Na África Ocidental",
+       "w": [
+        "Na Antártida",
+        "Na Islândia",
+        "No Japão"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como um \"tambor falante\" transmite palavras?",
+       "a": "Imita os tons e o ritmo da fala",
+       "w": [
+        "Toca código Morse",
+        "Toca letras por número",
+        "Muda de cor"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Por que uma mensagem de tambor costuma ser mais longa que a frase falada?",
+      "a": "Acrescentam-se frases explicativas para não confundir palavras",
+      "w": [
+       "Os tocadores são lentos",
+       "O costume exige",
+       "O tambor não faz pausas"
+      ],
+      "x": "Muitas palavras têm os mesmos tons, então \"lua\" no tambor vira \"a lua que olha para a terra\". A fórmula longa evita confundir palavras parecidas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "emoji",
+     "e": "😀",
+     "name": "Emoji",
+     "fact": "Os primeiros emojis foram desenhados em 1999 pelo designer japonês Shigetaka Kurita para a internet no celular. Eram 176.",
+     "qs": [
+      {
+       "q": "De que língua vem a palavra \"emoji\"?",
+       "a": "Do japonês",
+       "w": [
+        "Do inglês",
+        "Do latim",
+        "Do francês"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que significa a palavra japonesa \"emoji\"?",
+       "a": "\"Desenho\" e \"caractere\"",
+       "w": [
+        "\"Emoção\"",
+        "\"Sorriso\"",
+        "\"Cara engraçada\""
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Onde estão guardados os primeiros 176 emojis?",
+      "a": "No Museu de Arte Moderna de Nova York",
+      "w": [
+       "No Louvre",
+       "No Museu Britânico",
+       "No MASP"
+      ],
+      "x": "Em japonês \"e\" é desenho e \"moji\" é caractere; a semelhança com \"emoção\" é pura coincidência. Em 2016 o MoMA de Nova York incluiu os emojis originais em seu acervo.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Palavras viajantes",
+   "items": [
+    {
+     "id": "robot",
+     "e": "🤖",
+     "name": "Robô",
+     "fact": "A palavra \"robô\" foi ouvida pela primeira vez em 1920, na peça \"R.U.R.\", do escritor tcheco Karel Čapek.",
+     "qs": [
+      {
+       "q": "De que língua vem a palavra \"robô\"?",
+       "a": "Do tcheco",
+       "w": [
+        "Do inglês",
+        "Do japonês",
+        "Do latim"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que significa a palavra tcheca \"robota\"?",
+       "a": "Trabalho pesado e forçado",
+       "w": [
+        "Homem de ferro",
+        "Máquina",
+        "Criado do rei"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Quem inventou de fato a palavra \"robô\"?",
+      "a": "Josef Čapek, irmão do escritor",
+      "w": [
+       "Isaac Asimov",
+       "Nikola Tesla",
+       "O próprio Karel Čapek"
+      ],
+      "x": "Karel Čapek queria chamar seus operários artificiais de \"labori\", mas o irmão, o pintor Josef, sugeriu \"roboti\". O próprio Karel contou essa história.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chocolate",
+     "e": "🍫",
+     "name": "Chocolate e tomate",
+     "fact": "As palavras \"chocolate\", \"tomate\" e \"coiote\" chegaram a outras línguas vindas do náuatle, a língua dos astecas, por meio do espanhol.",
+     "qs": [
+      {
+       "q": "De que povo vêm as palavras \"chocolate\" e \"tomate\"?",
+       "a": "Dos astecas",
+       "w": [
+        "Dos romanos",
+        "Dos egípcios",
+        "Dos indianos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chama a língua dos astecas, falada até hoje no México?",
+       "a": "Náuatle",
+       "w": [
+        "Quíchua",
+        "Maia quiché",
+        "Guarani"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Qual destas palavras, como \"chocolate\", veio do náuatle, a língua asteca?",
+      "a": "Coiote",
+      "w": [
+       "Jaguar",
+       "Lhama",
+       "Canguru"
+      ],
+      "x": "Coyotl em náuatle é coiote. Já \"jaguar\" vem do tupi, aqui do Brasil, \"lhama\" do quíchua dos Andes e \"canguru\" de uma língua aborígine da Austrália.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "algebra",
+     "e": "➗",
+     "name": "Álgebra",
+     "fact": "A palavra \"álgebra\" vem do título de um livro do sábio de Bagdá al-Khwarizmi, escrito por volta do ano 820.",
+     "qs": [
+      {
+       "q": "De que língua vem a palavra \"álgebra\"?",
+       "a": "Do árabe",
+       "w": [
+        "Do grego",
+        "Do latim",
+        "Do alemão"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O nome de quem virou a palavra \"algoritmo\"?",
+       "a": "Al-Khwarizmi",
+       "w": [
+        "Arquimedes",
+        "Euclides",
+        "Pitágoras"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "O que significa o árabe \"al-jabr\", que deu origem a \"álgebra\"?",
+      "a": "Restauração",
+      "w": [
+       "Número",
+       "Charada",
+       "Contar nos dedos"
+      ],
+      "x": "Al-jabr é passar um termo que subtrai para o outro lado da equação: \"restaurar\" o que falta. Na Península Ibérica, os algebristas eram também os que endireitavam ossos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "dollar",
+     "e": "💵",
+     "name": "Dólar",
+     "fact": "A palavra \"dólar\" vem do táler, uma moeda de prata cunhada desde 1520 em Joachimsthal, na Boêmia, atual Tchéquia.",
+     "qs": [
+      {
+       "q": "De que moeda vem a palavra \"dólar\"?",
+       "a": "Do táler",
+       "w": [
+        "Do dinar",
+        "Do ducado",
+        "Do rublo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que significa o alemão \"Thal\" no nome da cidade de Joachimsthal?",
+       "a": "Vale",
+       "w": [
+        "Prata",
+        "Rei",
+        "Moeda"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "Em que país atual foram cunhados os primeiros táleres?",
+      "a": "Tchéquia",
+      "w": [
+       "Inglaterra",
+       "Estados Unidos",
+       "Espanha"
+      ],
+      "x": "Joachimsthaler virou \"táler\", que em holandês ficou \"daalder\" e em inglês \"dollar\". Hoje a cidade se chama Jáchymov.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "kangaroo",
+     "e": "🦘",
+     "name": "Canguru",
+     "fact": "Uma história famosa diz que \"canguru\" significa \"não entendo você\". Na verdade, é uma palavra da língua aborígine guugu yimithirr.",
+     "qs": [
+      {
+       "q": "É verdade que \"canguru\" significa \"não entendo você\"?",
+       "a": "Não, é um mito",
+       "w": [
+        "Sim, em língua aborígine",
+        "Sim, em inglês",
+        "Sim, em holandês"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "A expedição de quem registrou pela primeira vez a palavra \"canguru\", em 1770?",
+       "a": "A de James Cook",
+       "w": [
+        "A de Cristóvão Colombo",
+        "A de Fernão de Magalhães",
+        "A de Vasco da Gama"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "O que significa a palavra gangurru em guugu yimithirr?",
+      "a": "Canguru-cinzento",
+      "w": [
+       "Saltador",
+       "Não entendo",
+       "Bolsa"
+      ],
+      "x": "Em 1972 o linguista John Haviland confirmou que os falantes de guugu yimithirr ainda chamam assim o grande canguru-cinzento. Assim acabou a história do \"não entendo\".",
+      "lv": 4
+     }
+    },
+    {
+     "id": "shampoo",
+     "e": "🧴",
+     "name": "Xampu",
+     "fact": "A palavra \"xampu\" vem do hindi: \"champo\" quer dizer \"massageie, aperte!\". Quem a levou para a Europa foi um indiano, Sake Dean Mahomed.",
+     "qs": [
+      {
+       "q": "De que língua vem a palavra \"xampu\"?",
+       "a": "Do hindi",
+       "w": [
+        "Do francês",
+        "Do japonês",
+        "Do turco"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que significava originalmente o hindi \"champo\"?",
+       "a": "Massagear, apertar",
+       "w": [
+        "Lavar",
+        "Espuma",
+        "Flor"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Onde Sake Dean Mahomed abriu, em 1814, um banho da moda com \"xampu\"?",
+      "a": "Em Brighton, na Inglaterra",
+      "w": [
+       "Em Paris",
+       "Em Délhi",
+       "Em Nova York"
+      ],
+      "x": "No seu banho os clientes recebiam massagem com óleos de ervas: isso era o \"xampu\". Mahomed virou \"cirurgião de xampu\" dos reis Jorge IV e Guilherme IV.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Mistérios da escrita",
+   "items": [
+    {
+     "id": "linearb",
+     "e": "🏺",
+     "name": "Linear B",
+     "fact": "As tabuletas com a escrita Linear B foram achadas em Creta e na Grécia. Michael Ventris as decifrou em 1952.",
+     "qs": [
+      {
+       "q": "Em que ilha foram achadas tabuletas em Linear B?",
+       "a": "Em Creta",
+       "w": [
+        "Na Sicília",
+        "Em Chipre",
+        "Em Malta"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Em que língua estavam os registros em Linear B?",
+       "a": "Em grego antigo",
+       "w": [
+        "Em egípcio",
+        "Em latim",
+        "Numa língua desconhecida"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Qual era a profissão de Michael Ventris, que decifrou o Linear B?",
+      "a": "Arquiteto",
+      "w": [
+       "Marinheiro",
+       "Médico",
+       "Piloto"
+      ],
+      "x": "Ventris se apaixonou pelo enigma aos 14 anos, depois de ouvir uma palestra de Arthur Evans. As tabuletas eram contas de armazém: ovelhas, vinho e carros de guerra. O Linear A continua sem leitura.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "maya",
+     "e": "🗿",
+     "name": "Escrita maia",
+     "fact": "Os maias foram o único povo da América pré-colombiana com uma escrita completa. A chave para decifrá-la foi achada pelo pesquisador soviético Yuri Knorozov.",
+     "qs": [
+      {
+       "q": "Que povo da América pré-colombiana tinha uma escrita completa?",
+       "a": "Os maias",
+       "w": [
+        "Os incas",
+        "Os iroqueses",
+        "Os apaches"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem deu o passo decisivo para decifrar a escrita maia?",
+       "a": "Yuri Knorozov",
+       "w": [
+        "Jean-François Champollion",
+        "Michael Ventris",
+        "Heinrich Schliemann"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "Por que só sobraram quatro livros maias?",
+      "a": "Frades espanhóis os queimaram",
+      "w": [
+       "Os cupins os comeram",
+       "Os maias não escreviam livros",
+       "Uma enchente os levou"
+      ],
+      "x": "Em 1562 o frei Diego de Landa queimou dezenas de códices maias. Ironicamente, suas próprias anotações sobre o \"alfabeto\" maia ajudaram Knorozov a ver que os sinais eram sílabas.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "voynich",
+     "e": "📕",
+     "name": "Manuscrito Voynich",
+     "fact": "O manuscrito Voynich é escrito com sinais desconhecidos e cheio de desenhos de plantas estranhas. Ninguém consegue lê-lo.",
+     "qs": [
+      {
+       "q": "Por que o manuscrito Voynich é famoso?",
+       "a": "Ninguém consegue lê-lo",
+       "w": [
+        "É o maior livro",
+        "É de ouro",
+        "Foi escrito por Shakespeare"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que está desenhado no manuscrito Voynich?",
+       "a": "Plantas desconhecidas, estrelas e banhistas",
+       "w": [
+        "Mapas da América",
+        "Retratos de reis",
+        "Máquinas de Leonardo"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "De que século é o pergaminho do manuscrito Voynich?",
+      "a": "Do século XV",
+      "w": [
+       "Do século I",
+       "Do século X",
+       "Do século XIX"
+      ],
+      "x": "A datação por radiocarbono de 2009 situou o pergaminho entre 1404 e 1438. O nome vem do livreiro Wilfrid Voynich, que o comprou em 1912. Ele fica guardado em Yale.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rongorongo",
+     "e": "🪵",
+     "name": "Rongorongo",
+     "fact": "O rongorongo é uma escrita não decifrada em tabuletas de madeira da Ilha de Páscoa. Restam só umas duas dúzias de tabuletas.",
+     "qs": [
+      {
+       "q": "Além dos moais, por que a Ilha de Páscoa é famosa?",
+       "a": "Pela escrita não decifrada rongorongo",
+       "w": [
+        "Pelas pirâmides",
+        "Por um vulcão mais alto que o Everest",
+        "Pelas geleiras"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que estão escritos os textos rongorongo?",
+       "a": "Em tabuletas de madeira",
+       "w": [
+        "Em tabuletas de argila",
+        "Em papiro",
+        "Em couro"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Como se leem as linhas do rongorongo?",
+      "a": "Vira-se a tabuleta no fim de cada linha",
+      "w": [
+       "Só da direita para a esquerda",
+       "De baixo para cima em círculo",
+       "Só no espelho"
+      ],
+      "x": "Cada linha do rongorongo está de cabeça para baixo em relação à anterior. Depois de ler uma linha, gira-se a tabuleta 180° e continua-se a leitura.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "runes",
+     "e": "🪨",
+     "name": "Runas",
+     "fact": "As runas são as letras dos antigos povos germânicos e escandinavos. Eram entalhadas em pedra, madeira e osso, por isso seus traços são retos e angulosos.",
+     "qs": [
+      {
+       "q": "Como se chamavam as letras dos antigos escandinavos?",
+       "a": "Runas",
+       "w": [
+        "Hieróglifos",
+        "Cuneiforme",
+        "Glifos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como se chama o antigo alfabeto rúnico, pelas suas seis primeiras letras?",
+       "a": "Futhark",
+       "w": [
+        "Abecedário",
+        "Kana",
+        "Alef-bet"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que símbolo moderno é feito de duas runas?",
+      "a": "O logotipo do Bluetooth",
+      "w": [
+       "O cifrão",
+       "O símbolo da reciclagem",
+       "O símbolo do euro"
+      ],
+      "x": "O Bluetooth tem o nome do rei dinamarquês Haroldo Dente-Azul, que uniu tribos. O logotipo são suas iniciais H e B em runas, fundidas num só sinal.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "syllabary",
+     "e": "🏛️",
+     "name": "Silabários",
+     "fact": "Nem toda escrita usa letras. Num silabário cada sinal é uma sílaba inteira, como no kana japonês ou na escrita cherokee.",
+     "qs": [
+      {
+       "q": "O que um sinal representa num silabário?",
+       "a": "Uma sílaba inteira",
+       "w": [
+        "Uma letra",
+        "Uma palavra inteira",
+        "Um número"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem criou sozinho, em 1821, uma escrita para o povo cherokee?",
+       "a": "Sequoyah",
+       "w": [
+        "Pocahontas",
+        "Touro Sentado",
+        "Gerônimo"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "O que há de incrível em Sequoyah, criador da escrita cherokee?",
+      "a": "Ele mesmo não sabia ler em nenhuma língua",
+      "w": [
+       "Tinha 10 anos",
+       "Era cego",
+       "Inventou num sonho"
+      ],
+      "x": "Sequoyah viu os brancos lendo \"folhas que falam\" e decidiu que seu povo também podia. Em poucos anos quase todos os cherokees sabiam ler, e segundo uma versão as sequoias têm o nome dele.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "O que os nomes significam",
+   "items": [
+    {
+     "id": "argentina",
+     "e": "🇦🇷",
+     "name": "Argentina",
+     "fact": "O nome Argentina vem do latim argentum, prata. Os espanhóis esperavam achar lá montanhas de prata.",
+     "qs": [
+      {
+       "q": "O que significa o nome Argentina?",
+       "a": "Prateada",
+       "w": [
+        "Ensolarada",
+        "Distante",
+        "Verde"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chama o grande estuário junto a Buenos Aires, também \"de prata\"?",
+       "a": "Rio da Prata",
+       "w": [
+        "Amazonas",
+        "Orinoco",
+        "Estreito de Magalhães"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que elemento químico se escreve Ag, da mesma raiz que Argentina?",
+      "a": "A prata",
+      "w": [
+       "O ouro",
+       "O alumínio",
+       "O mercúrio"
+      ],
+      "x": "Ag vem do latim argentum. Os espanhóis chamaram o rio de \"da Prata\" por causa das joias de prata dos povos indígenas, embora a prata viesse, na verdade, dos Andes.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "venezuela",
+     "e": "🏠",
+     "name": "Venezuela",
+     "fact": "Venezuela significa \"pequena Veneza\". Os marinheiros deram esse nome ao país ao ver casas indígenas sobre palafitas acima da água.",
+     "qs": [
+      {
+       "q": "O que significa o nome Venezuela?",
+       "a": "Pequena Veneza",
+       "w": [
+        "Terra das montanhas",
+        "Terra das onças",
+        "Rio de ouro"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Por que os marinheiros espanhóis se lembraram de Veneza?",
+       "a": "Viram casas sobre palafitas acima da água",
+       "w": [
+        "Havia canais com gôndolas",
+        "Venezianos navegavam ali",
+        "Havia muitas pontes de pedra"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Sobre que lago os marinheiros viram casas em palafitas em 1499?",
+      "a": "Maracaibo",
+      "w": [
+       "Titicaca",
+       "Nicarágua",
+       "Baikal"
+      ],
+      "lv": 3,
+      "x": "A expedição de Alonso de Ojeda, com Américo Vespúcio a bordo, viu aldeias de palafitas no lago Maracaibo. Ainda hoje há palafitas por lá — como as da Amazônia."
+     }
+    },
+    {
+     "id": "canada",
+     "e": "🍁",
+     "name": "Canadá",
+     "fact": "A palavra Canadá vem de uma língua iroquesa: \"kanata\" significa \"aldeia, povoado\".",
+     "qs": [
+      {
+       "q": "O que significa \"kanata\" numa língua iroquesa?",
+       "a": "Aldeia",
+       "w": [
+        "País grande",
+        "Lago",
+        "Bordo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quem decidiu, em 1535, que \"Canadá\" era o nome de toda a região?",
+       "a": "Jacques Cartier",
+       "w": [
+        "James Cook",
+        "Henry Hudson",
+        "Cristóvão Colombo"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "O que significa o nome da cidade canadense de Montreal?",
+      "a": "Monte real",
+      "w": [
+       "Porto novo",
+       "Rio branco",
+       "Cidade dos bordos"
+      ],
+      "lv": 2,
+      "x": "Os indígenas mostraram a Cartier o caminho \"para a kanata\", a aldeia deles. O francês tomou a palavra como nome de toda a terra. Montreal tem o nome do monte Royal, \"monte real\"."
+     }
+    },
+    {
+     "id": "sahara_name",
+     "e": "🐫",
+     "name": "Deserto do Saara",
+     "fact": "Alguns nomes se repetem: \"Saara\" em árabe quer dizer \"deserto\", então o \"deserto do Saara\" é o \"deserto do Deserto\".",
+     "qs": [
+      {
+       "q": "O que significa em árabe a palavra \"Saara\"?",
+       "a": "Deserto",
+       "w": [
+        "Areia",
+        "Sol",
+        "Calor"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que significa \"Iguaçu\" em tupi-guarani?",
+       "a": "Água grande",
+       "w": [
+        "Rio do sol",
+        "Pedra que canta",
+        "Mata fechada"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "O que significa o nome Mississippi na língua ojíbua?",
+      "a": "Grande rio",
+      "w": [
+       "Água barrenta",
+       "Pai dos peixes",
+       "Caminho longo"
+      ],
+      "x": "Muitos nomes do Brasil vêm do tupi: Iguaçu é \"água grande\" (y, água, e guasu, grande). E o Mississippi vem do ojíbua misi-ziibi, \"grande rio\", então \"rio Mississippi\" é \"rio Grande Rio\".",
+      "lv": 3
+     }
+    },
+    {
+     "id": "himalaya_name",
+     "e": "❄️",
+     "name": "Himalaia e Everest",
+     "fact": "\"Himalaia\" significa \"morada da neve\" em sânscrito. O nome inglês do Everest homenageia um topógrafo britânico.",
+     "qs": [
+      {
+       "q": "O que significa \"Himalaia\" em sânscrito?",
+       "a": "Morada da neve",
+       "w": [
+        "Teto do mundo",
+        "Casa dos deuses",
+        "Muro de pedra"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em homenagem a quem o monte Everest tem esse nome?",
+       "a": "De um topógrafo britânico",
+       "w": [
+        "Do primeiro alpinista",
+        "De um rei indiano",
+        "De um monge tibetano"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Como os tibetanos chamam o Everest?",
+      "a": "Chomolungma",
+      "w": [
+       "Kilimanjaro",
+       "Chogori",
+       "Annapurna"
+      ],
+      "x": "George Everest chefiou o mapeamento da Índia, mas ao que parece nunca viu a montanha e até era contra o nome. No Nepal ela se chama Sagarmatha.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "greenland",
+     "e": "🧊",
+     "name": "Groenlândia e Islândia",
+     "fact": "A gelada Groenlândia foi chamada de \"terra verde\", e a verde Islândia, de \"terra do gelo\". O nome da Groenlândia foi inventado por Érico, o Vermelho.",
+     "qs": [
+      {
+       "q": "O que significa o nome Islândia?",
+       "a": "Terra do gelo",
+       "w": [
+        "Terra verde",
+        "Ilha de fogo",
+        "Porto do norte"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Por que Érico, o Vermelho, chamou uma ilha gelada de \"Terra Verde\"?",
+       "a": "Para atrair colonos",
+       "w": [
+        "Era daltônico",
+        "Fazia calor de verdade",
+        "Era o nome do seu navio"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que parte da Groenlândia é coberta de gelo?",
+      "a": "Cerca de 80%",
+      "w": [
+       "Cerca de 10%",
+       "Cerca de 40%",
+       "Até o último metro"
+      ],
+      "x": "Segundo as sagas, Érico, o Vermelho, levou os primeiros colonos à Groenlândia por volta de 985, dizendo que um nome bonito atrairia gente. Em alguns lugares o gelo da Groenlândia passa de 3 km de espessura.",
+      "lv": 3
+     }
+    }
+   ]
+  }
+ ]
+}
