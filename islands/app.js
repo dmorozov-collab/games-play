@@ -51,6 +51,10 @@
   // ---------- islands ----------
   // page 1 = lower map art, page 2 = upper map art. x/y in percent of the 9:16 page.
   const ISLANDS = [
+    { id: 'plants',   name: _t('Растения'),   page: 9, x: 33, y: 82, unlock: 17, kind: 'facts' },
+    { id: 'earth',    name: _t('Планета Земля'), page: 9, x: 67, y: 64, unlock: 18, kind: 'facts' },
+    { id: 'words',    name: _t('Языки мира'), page: 9, x: 32, y: 45, unlock: 19, kind: 'facts' },
+    { id: 'travel',   name: _t('Путешественники'), page: 9, x: 66, y: 24, unlock: 20, kind: 'facts' },
     { id: 'cinema',   name: _t('Кино'),       page: 8, x: 33, y: 29, unlock: 6, kind: 'facts' },
     { id: 'music',    name: _t('Музыка'),     page: 8, x: 67, y: 48, unlock: 7, kind: 'facts' },
     { id: 'cook',     name: _t('Кухня мира'), page: 8, x: 30, y: 68, unlock: 9, kind: 'facts' },
@@ -116,12 +120,13 @@
   // islands drawn whole (one picture each in the atlas map_isl, 3200x3999): [x, y, w, h] in the atlas,
   // then the rim of the island (widest row of grass) as a share of the picture: row, left, right. Bridges start at the rim.
   const ISL_ATLAS = [3200, 3999];
+  const ISL_ATLAS2 = [1, 1]; // atlas map_isl2: islands of page 9
   const ISL_SPRITE = {"space":[0,0,597,700,0.527,0.015,0.998],"capitals":[0,2771,620,630,0.452,0.003,0.989],"flags":[624,3405,620,593,0.467,0.008,0.969],"animals":[1872,1408,620,677,0.43,0.032,0.989],"review":[2496,3405,620,516,0.419,0.0,0.998],"ladder":[601,0,505,700,0.659,0.018,0.962],"bigger":[1248,3405,620,593,0.474,0.002,0.998],"money":[1872,3405,620,583,0.491,0.006,0.997],"geo":[1248,2771,620,622,0.548,0.0,0.998],"hist":[0,3405,620,594,0.458,0.005,0.994],"lit":[1110,0,590,700,0.567,0.003,0.998],"math":[1872,2092,620,637,0.513,0.008,0.998],"duel":[1248,2092,620,648,0.461,0.008,0.987],"blitz":[1704,0,448,700,0.613,0.007,0.984],"surv":[2156,0,530,700,0.59,0.004,0.998],"art":[0,1408,620,680,0.465,0.027,0.995],"science":[0,704,580,700,0.546,0.0,0.981],"dino":[2496,1408,620,677,0.498,0.024,0.979],"sport":[1248,1408,620,678,0.497,0.003,0.998],"riddle":[584,704,509,700,0.614,0.008,0.998],"chrono":[2496,2092,620,637,0.488,0.002,0.997],"gallery":[1872,2771,620,618,0.435,0.008,0.994],"ocean":[1097,704,598,700,0.491,0.002,0.998],"body":[624,2771,620,626,0.482,0.003,0.998],"truth":[2318,704,620,691,0.443,0.002,0.976],"inv":[1699,704,615,700,0.57,0.008,0.995],"cinema":[624,1408,620,679,0.418,0.0,0.995],"music":[624,2092,620,650,0.492,0.003,0.998],"cook":[0,2092,620,675,0.459,0.013,0.985],"myth":[2496,2771,620,601,0.476,0.002,0.981],"quote":[2690,0,506,686,0.606,0.0,0.998]};
   // where an island stands on its map page, in % of the page: centre x, centre y, width
   const ISL_PLACE = {"space":[38.8,18.6,41.1],"capitals":[66.0,34.4,38.5],"flags":[34.4,51.2,38.9],"animals":[67.8,67.0,37.1],"review":[42.0,85.3,43.9],"ladder":[34.9,17,34.1],"bigger":[68.4,38,43.5],"money":[31.9,58,45.9],"geo":[66.2,78,49.5],"hist":[66.6,22,46.8],"lit":[31.8,47,46.2],"math":[66.5,73,48.0],"duel":[34.0,24,51.0],"blitz":[67.6,50.5,48.6],"surv":[31.4,78,46.8],"art":[69,21,52],"science":[32,49,50],"dino":[32,22,44],"sport":[68,50,46],"riddle":[68,77,40],"chrono":[32,79,45],"gallery":[31.9,24,45.0],"ocean":[70.6,35.7,41.6],"body":[31.8,51.9,46.0],"truth":[73.0,62.6,38.9],"inv":[60,81,44.5],"cinema":[32.1,26.6,45.5],"music":[70.2,45.5,42.6],"cook":[31.7,63.2,46.2],"myth":[67.5,82,46.6],"quote":[27,72,36]};
-  const DECKS = ['flags', 'capitals', 'animals', 'geo', 'space', 'bigger', 'money', 'math', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth'];
+  const DECKS = ['flags', 'capitals', 'animals', 'geo', 'space', 'bigger', 'money', 'math', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth', 'plants', 'earth', 'words', 'travel'];
   // fact decks loaded from data/<deck>.json (cook and myth: when their files appear)
-  const FACT_FILES = ['space', 'animals', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth', 'newyear'];
+  const FACT_FILES = ['space', 'animals', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth', 'plants', 'earth', 'words', 'travel', 'newyear'];
 
   const XP_CORRECT = 10, XP_COMBO = 5, XP_LESSON = 20, XP_DAILY = 50;
   const SRS_DAYS = [1, 3, 7, 14, 30];
@@ -673,11 +678,12 @@
   function renderMap() {
     const lv = level(state.xp);
     stopArena();
-    const map = $('<div class="map"><div class="map-col">' + (ART.map8 && ISLANDS.some((i) => i.page === 8 && LESSONS[i.id]) ? '<div class="map-inner p8"></div>' : '') + '<div class="map-inner p7"></div><div class="map-inner p6"></div><div class="map-inner p5"></div><div class="map-inner p4"></div><div class="map-inner p3"></div><div class="map-inner p2"></div><div class="map-inner p1"></div></div></div>');
+    const SPR9 = !!(ART.map_sky && ART.map_isl && ART.map_isl2) && ISLANDS.some((i) => i.page === 9 && LESSONS[i.id]);
+    const map = $('<div class="map"><div class="map-col">' + (SPR9 ? '<div class="map-inner p9"></div>' : '') + (ART.map8 && ISLANDS.some((i) => i.page === 8 && LESSONS[i.id]) ? '<div class="map-inner p8"></div>' : '') + '<div class="map-inner p7"></div><div class="map-inner p6"></div><div class="map-inner p5"></div><div class="map-inner p4"></div><div class="map-inner p3"></div><div class="map-inner p2"></div><div class="map-inner p1"></div></div></div>');
     const SPR = !!(ART.map_sky && ART.map_isl);
     if (SPR) {
       map.classList.add('sprites');
-      map.querySelectorAll('.map-inner').forEach((el) => { const n = +el.className.match(/p(\d)/)[1]; el.style.background = 'url(' + ART.map_sky + ') 0 ' + ((n - 1) / 7 * 100) + '% / 100% 800% no-repeat'; });
+      map.querySelectorAll('.map-inner').forEach((el) => { const n = Math.min(8, +el.className.match(/p(\d)/)[1]); el.style.background = 'url(' + ART.map_sky + ') 0 ' + ((n - 1) / 7 * 100) + '% / 100% 800% no-repeat'; });
     } else {
       if (map.querySelector('.p8')) map.querySelector('.p8').style.backgroundImage = 'url(' + ART.map8 + ')';
       map.querySelector('.p7').style.backgroundImage = 'url(' + (ART.map7 || ART.map6) + ')';
@@ -702,6 +708,7 @@
       else if (!open) label = '🔒 ' + label + _t(' <small>ур. ') + isl.unlock + '</small>';
       else label = ((state.crowns || {})[isl.id] ? '👑 ' : '') + label + ' <small>' + islandStars(isl.id) + '★</small>';
       if (!open && isl.mode) label = '🔒 ' + esc(isl.name) + _t(' <small>ур. ') + isl.unlock + '</small>';
+      if (isl.page === 9 && !SPR9) return;
       const SP = SPR && ISL_SPRITE[isl.id], page = !SP && isl.old ? isl.old[0] : isl.page;
       let hx = !SP && isl.old ? isl.old[1] : isl.x, hy = !SP && isl.old ? isl.old[2] : isl.y;
       const sp = SPR && ISL_SPRITE[isl.id], pl = ISL_PLACE[isl.id];
@@ -709,8 +716,8 @@
         const g = islandGrowth(isl, open), [cx, cy, w] = pl, h = w * 9 / 16 * sp[3] / sp[2];
         // the label hangs on the lower part of the island, whatever its size
         hx = cx + (isl.x - cx) * g.s; hy = cy + h * 0.12 * g.s;
-        const [AW, AH] = ISL_ATLAS;
-        const el = $('<div class="isl-spr' + (g.locked ? ' locked' : '') + '" style="left:' + (cx - w / 2) + '%;top:' + (cy - h / 2) + '%;width:' + w + '%;height:' + h + '%;background-image:url(' + ART.map_isl + ');background-size:' + (AW / sp[2] * 100) + '% ' + (AH / sp[3] * 100) + '%;background-position:' + (sp[0] / (AW - sp[2]) * 100) + '% ' + (sp[1] / (AH - sp[3]) * 100) + '%">' + (g.done && ART.map_pen ? '<img class="isl-pen" alt="" src="' + ART.map_pen + '">' : '') + '</div>');
+        const [AW, AH] = sp[7] === 2 ? ISL_ATLAS2 : ISL_ATLAS;
+        const el = $('<div class="isl-spr' + (g.locked ? ' locked' : '') + '" style="left:' + (cx - w / 2) + '%;top:' + (cy - h / 2) + '%;width:' + w + '%;height:' + h + '%;background-image:url(' + (sp[7] === 2 ? ART.map_isl2 : ART.map_isl) + ');background-size:' + (AW / sp[2] * 100) + '% ' + (AH / sp[3] * 100) + '%;background-position:' + (sp[0] / (AW - sp[2]) * 100) + '% ' + (sp[1] / (AH - sp[3]) * 100) + '%">' + (g.done && ART.map_pen ? '<img class="isl-pen" alt="" src="' + ART.map_pen + '">' : '') + '</div>');
         const from = grow0[isl.id] || g.s;
         el.style.transform = 'scale(' + from + ')';
         grow1[isl.id] = g.s;
@@ -1774,7 +1781,7 @@
   const EVENT_ISL = (ev) => ({ id: ev.id, name: ev.name, unlock: 1, event: ev });
 
   // ---------- weekly tournament (bots, offline) ----------
-  const TOURN_THEMES = ['cinema', 'music', 'hist', 'space', 'capitals', 'animals', 'lit', 'sport', 'art', 'science', 'flags', 'ocean', 'inv', 'dino', 'body', 'geo', 'cook', 'myth'];
+  const TOURN_THEMES = ['cinema', 'music', 'hist', 'space', 'capitals', 'animals', 'lit', 'sport', 'art', 'science', 'flags', 'ocean', 'inv', 'dino', 'body', 'geo', 'cook', 'myth', 'plants', 'earth', 'words', 'travel'];
   const TOURN_N = 10, TOURN_SEC = 12, TOURN_TRIES = 3, TOURN_MAX = TOURN_N * (50 + TOURN_SEC * 5);
   // level of the weekly tournament follows the league: bronze/silver medium, gold/sapphire hard, higher ultra.
   // floor: no question below this level gets into the tournament.
@@ -2354,11 +2361,11 @@
 
   // ---------- knowledge spheres & archetypes ----------
   const SPHERES = [
-    { id: 'geo', w: 1, name: _t('География'), decks: ['flags', 'capitals', 'geo', 'money', 'bigger', 'cook'], who: _t('Магеллан'), e: '🧭' },
-    { id: 'nature', w: 2.5, name: _t('Природа'), decks: ['animals', 'dino', 'ocean'], who: _t('Дарвин'), e: '🦜' },
+    { id: 'geo', w: 1, name: _t('География'), decks: ['flags', 'capitals', 'geo', 'money', 'bigger', 'cook', 'earth', 'travel'], who: _t('Магеллан'), e: '🧭' },
+    { id: 'nature', w: 2.5, name: _t('Природа'), decks: ['animals', 'dino', 'ocean', 'plants'], who: _t('Дарвин'), e: '🦜' },
     { id: 'space', w: 3, name: _t('Космос'), decks: ['space'], who: _t('Коперник'), e: '🔭' },
     { id: 'math', w: 8, name: _t('Математика'), decks: ['math'], who: _t('Пифагор'), e: '📐' },
-    { id: 'lit', w: 3, name: _t('Литература'), decks: ['lit', 'myth'], who: _t('Пушкин'), e: '🪶' },
+    { id: 'lit', w: 3, name: _t('Литература'), decks: ['lit', 'myth', 'words'], who: _t('Пушкин'), e: '🪶' },
     { id: 'hist', w: 3, name: _t('История'), decks: ['hist'], who: _t('Геродот'), e: '🏛️' },
     { id: 'art', w: 3, name: _t('Искусство'), decks: ['art', 'cinema', 'music'], who: _t('Леонардо'), e: '🎨' },
     { id: 'science', w: 3, name: _t('Наука'), decks: ['science', 'body', 'inv'], who: _t('Ломоносов'), e: '⚗️' },
@@ -2454,6 +2461,10 @@
     { id: 'musicAll', e: '🎼', name: _t('Меломан'), d: _t('Пройди весь остров «Музыка»'), ok: () => islandDone('music') },
     { id: 'cookAll', e: '🍲', name: _t('Гурман'), d: _t('Пройди весь остров «Кухня мира»'), ok: () => islandDone('cook') },
     { id: 'mythAll', e: '🔱', name: _t('Знаток мифов'), d: _t('Пройди весь остров «Мифология»'), ok: () => islandDone('myth') },
+    { id: 'plantsAll', e: '🌻', name: _t('Ботаник'), d: _t('Пройди весь остров «Растения»'), ok: () => islandDone('plants') },
+    { id: 'earthAll', e: '🌋', name: _t('Геолог'), d: _t('Пройди весь остров «Планета Земля»'), ok: () => islandDone('earth') },
+    { id: 'wordsAll', e: '🗣️', name: _t('Полиглот'), d: _t('Пройди весь остров «Языки мира»'), ok: () => islandDone('words') },
+    { id: 'travelAll', e: '🧭', name: _t('Первопроходец'), d: _t('Пройди весь остров «Путешественники»'), ok: () => islandDone('travel') },
     { id: 'nyAll', e: '🎄', name: _t('Новогоднее чудо'), d: _t('Пройди все уроки Новогоднего острова'), ok: () => islandDone('newyear') },
     { id: 'tourn3', e: '🥉', name: _t('Призёр турнира'), d: _t('Займи место в тройке Турнира недели'), ok: () => tournCups().some((c) => c > 0) },
     { id: 'tourn1', e: '🏆', name: _t('Чемпион недели'), d: _t('Выиграй Турнир недели'), ok: () => tournCups()[0] > 0 },

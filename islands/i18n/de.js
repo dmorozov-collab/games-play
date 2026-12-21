@@ -1,5 +1,17 @@
 /* Deutsche Oberflächentexte (Deutschland, Österreich, Schweiz) (generated; key = Russian text in the code) */
 window.I18N_DE = {
+"Растения": "Pflanzen",
+"Планета Земля": "Planet Erde",
+"Языки мира": "Sprachen der Welt",
+"Путешественники": "Entdecker",
+"Ботаник": "Botaniker",
+"Геолог": "Geologe",
+"Полиглот": "Polyglott",
+"Первопроходец": "Pionier",
+"Пройди весь остров «Растения»": "Schaffe die ganze Pflanzen-Insel",
+"Пройди весь остров «Планета Земля»": "Schaffe die ganze Planet-Erde-Insel",
+"Пройди весь остров «Языки мира»": "Schaffe die ganze Sprachen-der-Welt-Insel",
+"Пройди весь остров «Путешественники»": "Schaffe die ganze Entdecker-Insel",
 "Кино": "Kino",
 "Музыка": "Musik",
 "Кухня мира": "Weltküche",

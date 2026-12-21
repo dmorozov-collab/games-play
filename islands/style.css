@@ -351,6 +351,8 @@ button{font-family:inherit;color:inherit}
 
 /* map page 8 (Кино, Музыка, …) above page 7 */
 .map-inner.p8{margin-bottom:-10dvh;z-index:0}
+.map-inner.p9{margin-bottom:-10dvh;z-index:0}
+.map-inner.p9 + .p8{-webkit-mask-image:linear-gradient(transparent,#000 10%);mask-image:linear-gradient(transparent,#000 10%)}
 .map-inner.p8 + .p7{z-index:0;-webkit-mask-image:linear-gradient(transparent,#000 10%);mask-image:linear-gradient(transparent,#000 10%)}
 
 /* seasonal event */

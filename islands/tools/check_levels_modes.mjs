@@ -55,7 +55,7 @@ const report = await page.evaluate(() => {
     ts.forEach((t) => { if (!lvOk(t) || t.lv < 2) note('испытание', d + ': вопрос уровня ' + t.lv); });
   });
   // 4. weekly tournament: every theme at every tournament level
-  const themes = ['cinema', 'music', 'hist', 'space', 'capitals', 'animals', 'lit', 'sport', 'art', 'science', 'flags', 'ocean', 'inv', 'dino', 'body', 'geo', 'cook', 'myth', 'newyear'].filter((d) => I.LESSONS[d]);
+  const themes = ['cinema', 'music', 'hist', 'space', 'capitals', 'animals', 'lit', 'sport', 'art', 'science', 'flags', 'ocean', 'inv', 'dino', 'body', 'geo', 'cook', 'myth', 'plants', 'earth', 'words', 'travel', 'newyear'].filter((d) => I.LESSONS[d]);
   for (let r = 0; r < 10; r++) themes.forEach((d) => I.TOURN_LEVELS.forEach((L) => {
     const ts = I.tasksAt(L.lvs, [d], null, L.floor);
     if (ts.length < 10) note('турнир недели', d + ' (' + L.name + '): только ' + ts.length + ' вопросов');

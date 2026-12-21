@@ -1,5 +1,17 @@
 /* Textos da interface em português (Brasil) (generated; key = Russian text in the code) */
 window.I18N_PT = {
+"Растения": "Plantas",
+"Планета Земля": "Planeta Terra",
+"Языки мира": "Línguas do mundo",
+"Путешественники": "Exploradores",
+"Ботаник": "Botânico",
+"Геолог": "Geólogo",
+"Полиглот": "Poliglota",
+"Первопроходец": "Desbravador",
+"Пройди весь остров «Растения»": "Termine toda a ilha das Plantas",
+"Пройди весь остров «Планета Земля»": "Termine toda a ilha do Planeta Terra",
+"Пройди весь остров «Языки мира»": "Termine toda a ilha das Línguas do mundo",
+"Пройди весь остров «Путешественники»": "Termine toda a ilha dos Exploradores",
 "Кино": "Cinema",
 "Музыка": "Música",
 "Кухня мира": "Cozinha do mundo",

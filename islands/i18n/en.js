@@ -1,5 +1,17 @@
 /* English UI strings for the American set (generated; key = Russian text in the code) */
 window.I18N_EN = {
+"Растения": "Plants",
+"Планета Земля": "Planet Earth",
+"Языки мира": "World Languages",
+"Путешественники": "Explorers",
+"Ботаник": "Botanist",
+"Геолог": "Geologist",
+"Полиглот": "Polyglot",
+"Первопроходец": "Trailblazer",
+"Пройди весь остров «Растения»": "Finish the whole Plants island",
+"Пройди весь остров «Планета Земля»": "Finish the whole Planet Earth island",
+"Пройди весь остров «Языки мира»": "Finish the whole World Languages island",
+"Пройди весь остров «Путешественники»": "Finish the whole Explorers island",
 "Политика конфиденциальности": "Privacy Policy",
 "Поддержка": "Support",
 "Кино": "Movies",
