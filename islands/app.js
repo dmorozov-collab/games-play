@@ -2622,7 +2622,9 @@
     renderMap, renderLeague, leagueMini, leagueNews, leagueTier, avatar, TIERS, anyTask, harden, choice, validKey, srsHit, questEvent, plural, stopArena, seeded, today, dayKey,
     taskLv, keysLv, tasksAt, byLevel, cardLvs, keyLv, baseKey, splitKey, statHit, genLv, LV_NAMES, TOURN_LEVELS, TRIAL_LVS, DAILY_LVS, LADDER_LVS, buildTasks, masterTasks, qBase, cleanTasks, openDecks,
     FLAG_SAME, get COUNTRIES() { return COUNTRIES; }, weekStartDate, dkey, maybeInterstitial, whyOf, renderTourn, tournRow, rewarded, flag, nm, TEST, LESSONS, DECKS, ISL, T, FACTS, RIVALS, ACH, MT,
-    isOpen, unlockLv, HUB_UNLOCK,
+    isOpen, unlockLv, HUB_UNLOCK, yearStr,
+    // content of the mini-game islands, for mixed games with friends (compete.js)
+    get MIXDATA() { return { RIDDLES, EVENTS, TRUTH, QUOTES }; },
     get ART() { return ART; },
   };
   boot();

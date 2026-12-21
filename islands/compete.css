@@ -99,3 +99,23 @@
 .cmp-legend span{display:flex;align-items:center;gap:4px}
 .cmp-legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
 .cmp-legend i.g{background:#5fa36a}.cmp-legend i.y{background:#f2c14e}.cmp-legend i.r{background:#d4675a}
+
+/* смешанная игра с друзьями: выбор формата и раунды */
+.mx-fmt{gap:10px}
+.mx-segs{display:flex;gap:6px}
+.mx-seg{flex:1;font:inherit;font-size:15px;font-weight:800;color:var(--ink);background:var(--paper2);border:2px solid var(--edge);border-radius:14px;padding:10px 4px;cursor:pointer}
+.mx-seg.on{background:#fff0c9;border-color:var(--gold2);color:#8a5a12}
+.mx-list{gap:6px}
+.mx-list .lesson-row{padding:8px 12px;min-height:0}
+.mx-list .lesson-row .num{font-size:22px}
+.mx-g{opacity:.55}
+.mx-g.on{opacity:1}
+.mx-chk{margin-left:auto;width:28px;height:28px;flex:none;border-radius:9px;border:2px solid var(--edge);background:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;color:#fff}
+.mx-g.on .mx-chk{background:var(--green2);border-color:var(--green2)}
+.mx-intro{align-items:center;text-align:center;gap:10px}
+.mx-intro > .card,.mx-intro > .btn{align-self:stretch}
+.mx-big{font-size:64px;line-height:1}
+.mx-fin{background:#fff0c9;color:#b5741d;font-weight:900}
+.mx-chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.mx-chip{background:var(--paper2);border-radius:12px;padding:4px 10px;font-size:13px;font-weight:800}
+.mx-line{font-weight:800}
