@@ -9,7 +9,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 CODE=${1:?versionCode}; NAME=${2:?versionName}; shift 2
-FLAVORS=(${@:-gp rustore huawei xiaomi})
+FLAVORS=("$@"); [ ${#FLAVORS[@]} -eq 0 ] && FLAVORS=(gp rustore huawei xiaomi)
 U=/Volumes/Builds/UnityEditors/2022.3.62f2/PlaybackEngines/AndroidPlayer
 FREE=$(df -g / | awk 'NR==2{print $4}'); [ "$FREE" -lt 30 ] && { echo "system disk has ${FREE} GB free (<30): not building"; exit 3; }
 export GRADLE_USER_HOME=/Volumes/Builds/islands-android/gradle-home
