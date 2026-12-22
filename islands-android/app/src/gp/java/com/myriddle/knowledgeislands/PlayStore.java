@@ -121,6 +121,18 @@ final class PlayStore implements Store {
     }
 
     @Override
+    public void price(Activity activity, final PriceCallback cb) {
+        connect(() -> client.queryProductDetailsAsync(QueryProductDetailsParams.newBuilder().setProductList(Collections.singletonList(
+                QueryProductDetailsParams.Product.newBuilder().setProductId(NO_ADS).setProductType(BillingClient.ProductType.INAPP).build())).build(),
+                (r, res) -> bridgeMain(() -> {
+                    List<ProductDetails> details = res.getProductDetailsList();
+                    ProductDetails.OneTimePurchaseOfferDetails o = r.getResponseCode() == BillingClient.BillingResponseCode.OK && !details.isEmpty()
+                            ? details.get(0).getOneTimePurchaseOfferDetails() : null;
+                    cb.done(o == null ? "" : o.getFormattedPrice());
+                })));
+    }
+
+    @Override
     public void restore(Activity activity, final Result cb) {
         connect(() -> client.queryPurchasesAsync(QueryPurchasesParams.newBuilder().setProductType(BillingClient.ProductType.INAPP).build(),
                 (r, list) -> bridgeMain(() -> {

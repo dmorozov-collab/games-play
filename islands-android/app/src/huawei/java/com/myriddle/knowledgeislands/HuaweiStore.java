@@ -67,6 +67,24 @@ final class HuaweiStore extends BridgeStore {
         }), true);
     }
 
+    /** Price only when HMS IAP is already usable: no sign-in prompt just to show it. */
+    @Override
+    public void price(Activity activity, final PriceCallback cb) {
+        UnityPlayer.currentActivity = activity;
+        HuaweiIapBridge.isEnvReady(expect(env -> {
+            if (!env.optBoolean("ok")) { cb.done(""); return; }
+            HuaweiIapBridge.obtainProductInfo(expect(o -> {
+                org.json.JSONArray ps = o.optJSONArray("products");
+                String price = "";
+                for (int i = 0; ps != null && i < ps.length(); i++) {
+                    JSONObject p = ps.optJSONObject(i);
+                    if (p != null && NO_ADS.equals(p.optString("productId"))) price = p.optString("price");
+                }
+                cb.done(price);
+            }), NON_CONSUMABLE, NO_ADS);
+        }), false);
+    }
+
     @Override
     public void onActivityResult(Activity activity, int requestCode, int resultCode, Intent data) {}
 

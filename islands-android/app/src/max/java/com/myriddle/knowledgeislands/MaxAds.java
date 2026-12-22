@@ -22,7 +22,8 @@ final class MaxAds implements Ads {
     private MaxInterstitialAd inter;
     private RewardCallback pendingReward;
     private boolean earned;
-    private Runnable pendingInter;
+    private InterCallback pendingInter;
+    private boolean interShown;
     private int rewardedRetry, interRetry;
     private boolean noAds;
     private Activity activity;
@@ -75,7 +76,7 @@ final class MaxAds implements Ads {
             inter = new MaxInterstitialAd(BuildConfig.MAX_INTER, activity);
             inter.setListener(new MaxAdListener() {
                 @Override public void onAdLoaded(MaxAd ad) { interRetry = 0; }
-                @Override public void onAdDisplayed(MaxAd ad) {}
+                @Override public void onAdDisplayed(MaxAd ad) { interShown = true; }
                 @Override public void onAdHidden(MaxAd ad) { finishInter(); }
                 @Override public void onAdClicked(MaxAd ad) {}
                 @Override public void onAdLoadFailed(String unit, MaxError e) {
@@ -89,9 +90,9 @@ final class MaxAds implements Ads {
     }
 
     private void finishInter() {
-        Runnable r = pendingInter;
+        InterCallback r = pendingInter;
         pendingInter = null;
-        if (r != null) r.run();
+        if (r != null) r.done(interShown);
         if (!noAds) inter.loadAd();
     }
 
@@ -104,9 +105,10 @@ final class MaxAds implements Ads {
     }
 
     @Override
-    public void showInter(Activity a, Runnable done) {
-        if (noAds || inter == null || !inter.isReady()) { done.run(); if (inter == null) loadInter(); return; }
+    public void showInter(Activity a, InterCallback done) {
+        if (noAds || inter == null || !inter.isReady()) { done.done(false); if (inter == null) loadInter(); return; }
         pendingInter = done;
+        interShown = false;
         inter.showAd(a);
     }
 }

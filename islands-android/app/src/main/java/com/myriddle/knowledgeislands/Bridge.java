@@ -22,7 +22,7 @@ import java.io.FileOutputStream;
 
 /**
  * JS <-> native bridge with the same contract as islands-ios (Monetization.swift, Nearby.swift):
- *   islands {cmd: rewarded|inter|buyNoAds|restore|open, id, url} -> islandsNative.onRewarded / onInterDone / onNoAds
+ *   islands {cmd: rewarded|inter|price|buyNoAds|restore|open, id, url} -> islandsNative.onRewarded / onInterDone(id, shown) / onPrice / onNoAds
  *   share   {text, url, image(data URL)}                         -> system share sheet
  *   links   knowledgeislands://… and https://dmorozov-collab.github.io/games-play/islands/#… -> window.IslandsOpenLink(url)
  * Nearby play (MultipeerConnectivity on iOS) has no Android transport yet, so no "nearby" handler is exposed.
@@ -80,8 +80,11 @@ public final class Bridge {
                 Flavor.ads().showRewarded(activity, ok -> js("islandsNative.onRewarded(" + q(id) + ", " + ok + ")"));
                 break;
             case "inter":
-                if (noAds()) { js("islandsNative.onInterDone(" + q(id) + ")"); return; }
-                Flavor.ads().showInter(activity, () -> js("islandsNative.onInterDone(" + q(id) + ")"));
+                if (noAds()) { js("islandsNative.onInterDone(" + q(id) + ", false)"); return; }
+                Flavor.ads().showInter(activity, shown -> js("islandsNative.onInterDone(" + q(id) + ", " + shown + ")"));
+                break;
+            case "price":
+                Flavor.store().price(activity, p -> js("islandsNative.onPrice(" + q(id) + ", " + q(p == null ? "" : p) + ")"));
                 break;
             case "buyNoAds":
                 Flavor.store().buyNoAds(activity, (owned, msg) -> {

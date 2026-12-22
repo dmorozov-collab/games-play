@@ -154,6 +154,28 @@ final class RuStorePay implements Store {
     @Override
     public void restore(Activity activity, Result cb) { current = activity; refresh(cb); }
 
+    /** Product.amountLabel is RuStore's formatted price, e.g. "149 ₽". */
+    @Override
+    public void price(Activity activity, final PriceCallback cb) {
+        try {
+            Object c = client();
+            Method m = c.getClass().getMethod("getProducts", String[].class, Class.forName(W + "callbacks.ProductsResponseListener"));
+            m.invoke(c, new String[]{NO_ADS}, listener("ProductsResponseListener", (r, e) -> {
+                String label = "";
+                if (e == null && r instanceof List) for (Object p : (List<?>) r) {
+                    if (!NO_ADS.equals(String.valueOf(field(p, "productId")))) continue;
+                    Object l = field(p, "amountLabel");
+                    if (l != null) label = String.valueOf(l);
+                }
+                if (e != null) Log.w(TAG, "getProducts: " + e);
+                cb.done(label);
+            }));
+        } catch (Throwable t) {
+            Log.e(TAG, "getProducts", t);
+            cb.done("");
+        }
+    }
+
     @Override
     public void onActivityResult(Activity activity, int requestCode, int resultCode, Intent data) {}
 

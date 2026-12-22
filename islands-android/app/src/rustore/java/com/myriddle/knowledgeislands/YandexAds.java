@@ -87,14 +87,15 @@ final class YandexAds implements Ads {
     }
 
     @Override
-    public void showInter(Activity a, final Runnable doneCb) {
+    public void showInter(Activity a, final InterCallback doneCb) {
         final InterstitialAd ad = inter;
-        if (noAds || ad == null) { doneCb.run(); return; }
+        if (noAds || ad == null) { doneCb.done(false); return; }
         inter = null;
         final boolean[] done = {false};
+        final boolean[] shown = {false};
         ad.setAdEventListener(new InterstitialAdEventListener() {
-            private void finish() { if (done[0]) return; done[0] = true; doneCb.run(); loadInter(); }
-            @Override public void onAdShown() {}
+            private void finish() { if (done[0]) return; done[0] = true; doneCb.done(shown[0]); loadInter(); }
+            @Override public void onAdShown() { shown[0] = true; }
             @Override public void onAdFailedToShow(AdError e) { finish(); }
             @Override public void onAdDismissed() { finish(); }
             @Override public void onAdClicked() {}
