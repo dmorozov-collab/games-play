@@ -4,11 +4,13 @@ import WebKit
 import StoreKit
 import AppTrackingTransparency
 import AppLovinSDK
+import AdSupport
 
 // JS <-> native bridge for ads (AppLovin MAX) and the "Убрать рекламу" purchase (StoreKit 2).
 // JS posts window.webkit.messageHandlers.islands.postMessage({cmd, id}):
 //   rewarded {id}  -> islandsNative.onRewarded(id, ok)
-//   inter    {id}  -> islandsNative.onInterDone(id)
+//   inter    {id}  -> islandsNative.onInterDone(id, shown)
+//   price    {id}  -> islandsNative.onPrice(id, displayPrice)
 //   buyNoAds {id}  -> islandsNative.onNoAds(id, owned, message)
 //   restore  {id}  -> islandsNative.onNoAds(id, owned, message)
 // At page start native sets window.ISLANDS_ADS = true and window.ISLANDS_NOADS = <owned>.
@@ -23,7 +25,10 @@ final class Monetization: NSObject, WKScriptMessageHandler, MARewardedAdDelegate
     private var pendingRewarded: String?
     private var rewardEarned = false
     private var pendingInter: String?
+    private var interShown = false
     private var retry = [String: Int]()
+
+    static let isTestFlight = Bundle.main.appStoreReceiptURL?.lastPathComponent == "sandboxReceipt"
 
     private func info(_ key: String) -> String {
         (Bundle.main.object(forInfoDictionaryKey: key) as? String ?? "").trimmingCharacters(in: .whitespaces)
@@ -36,6 +41,14 @@ final class Monetization: NSObject, WKScriptMessageHandler, MARewardedAdDelegate
         guard !key.isEmpty else { return }
         let cfg = ALSdkInitializationConfiguration(sdkKey: key) { b in
             b.mediationProvider = ALMediationProviderMAX
+            // TestFlight builds: AppLovin test ads, so the tester always sees an ad. App Store builds get real ads.
+            if Self.isTestFlight {
+                var ids = [String]()
+                let idfa = ASIdentifierManager.shared().advertisingIdentifier.uuidString
+                if idfa != "00000000-0000-0000-0000-000000000000" { ids.append(idfa) }
+                if let idfv = UIDevice.current.identifierForVendor?.uuidString { ids.append(idfv) }
+                b.testDeviceAdvertisingIdentifiers = ids
+            }
         }
         ALSdk.shared().initialize(with: cfg) { [weak self] _ in
             self?.loadRewarded()
@@ -75,6 +88,7 @@ final class Monetization: NSObject, WKScriptMessageHandler, MARewardedAdDelegate
         case "inter": showInter(id)
         case "buyNoAds": Task { await buyNoAds(id) }
         case "restore": Task { await restore(id) }
+        case "price": Task { await price(id) }
         case "open": openExternal(body["url"] as? String)
         default: break
         }
@@ -113,8 +127,8 @@ final class Monetization: NSObject, WKScriptMessageHandler, MARewardedAdDelegate
     }
     private func showInter(_ id: String) {
         DispatchQueue.main.async {
-            guard !self.noAds, let ad = self.interAd, ad.isReady else { self.js("islandsNative.onInterDone(\(self.q(id)))"); self.loadInter(); return }
-            self.pendingInter = id
+            guard !self.noAds, let ad = self.interAd, ad.isReady else { self.js("islandsNative.onInterDone(\(self.q(id)), false)"); self.loadInter(); return }
+            self.pendingInter = id; self.interShown = false
             ad.show()
         }
     }
@@ -126,7 +140,7 @@ final class Monetization: NSObject, WKScriptMessageHandler, MARewardedAdDelegate
             loadRewarded()
         } else if ad.format == .interstitial, let id = pendingInter {
             pendingInter = nil
-            js("islandsNative.onInterDone(\(q(id)))")
+            js("islandsNative.onInterDone(\(q(id)), \(interShown))")
             loadInter()
         }
     }
@@ -138,7 +152,7 @@ final class Monetization: NSObject, WKScriptMessageHandler, MARewardedAdDelegate
             if unit == self.info("IslandsRewardedUnit") { self.loadRewarded() } else { self.loadInter() }
         }
     }
-    func didDisplay(_ ad: MAAd) {}
+    func didDisplay(_ ad: MAAd) { if ad.format == .interstitial { interShown = true } }
     func didClick(_ ad: MAAd) {}
     func didHide(_ ad: MAAd) { finish(ad) }
     func didFail(toDisplay ad: MAAd, withError error: MAError) { finish(ad) }
@@ -182,6 +196,11 @@ final class Monetization: NSObject, WKScriptMessageHandler, MARewardedAdDelegate
         } catch {
             js("islandsNative.onNoAds(\(q(id)), false, \(q("Покупка не прошла. Попробуй позже.")))")
         }
+    }
+    // local App Store price of «Убрать рекламу» (displayPrice), shown on the Buy button
+    private func price(_ id: String) async {
+        let p = try? await Product.products(for: [Self.noAdsProduct]).first
+        js("islandsNative.onPrice(\(q(id)), \(q(p?.displayPrice ?? "")))")
     }
     private func restore(_ id: String) async {
         try? await AppStore.sync()

@@ -2519,6 +2519,7 @@
       const done = (owned, msg) => { btns.forEach((b) => (b.disabled = false)); if (msg) toast(msg, 2200); if (owned) { state.noAds = true; save(); m.remove(); renderProfile(); } };
       ok.onclick = () => { if (!NATIVE_ADS) return done(true, ''); btns.forEach((b) => (b.disabled = true)); callNative('buyNoAds', done); };
       if (rs) rs.onclick = () => { btns.forEach((b) => (b.disabled = true)); callNative('restore', done); };
+      if (NATIVE_ADS) callNative('price', (p) => { if (p) ok.textContent = ok.textContent.trim() + ' · ' + p; }); // local App Store price
       no.onclick = () => m.remove();
       app.appendChild(m);
     };
@@ -2552,7 +2553,8 @@
   function takeCb(id) { const cb = nativeCb[id]; delete nativeCb[id]; return cb; }
   window.islandsNative = {
     onRewarded: (id, ok) => { const cb = takeCb(id); if (cb) cb(ok); },
-    onInterDone: (id) => { const cb = takeCb(id); if (cb) cb(); },
+    onInterDone: (id, shown) => { const cb = takeCb(id); if (cb) cb(shown); }, // shown === false: no ad was ready
+    onPrice: (id, price) => { const cb = takeCb(id); if (cb) cb(price); },
     onNoAds: (id, owned, msg) => {
       if (owned && !state.noAds) { state.noAds = true; save(); }
       const cb = takeCb(id); if (cb) cb(owned, msg && _t(msg)); // native texts are Russian; the English set translates them
@@ -2563,9 +2565,10 @@
   let lastFullAd = 0;
   function showRewarded(cb) {
     if (!NATIVE_ADS) return cb();
-    callNative('rewarded', (ok) => { lastFullAd = Date.now(); if (ok) cb(); else toast(_t('Видео пока не загрузилось. Попробуй чуть позже.'), 2200); });
+    callNative('rewarded', (ok) => { if (ok) { lastFullAd = Date.now(); cb(); } else toast(_t('Видео пока не загрузилось. Попробуй чуть позже.'), 2200); });
   }
   function rewarded(what, cb) {
+    if (NATIVE_ADS) return showRewarded(cb); // the button already says it is a video (AD mark): play it at once
     const m = $(_t('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Видео за награду</div><div class="sub">') + esc(what) + '.<br>' + (NATIVE_ADS ? _t('Посмотри короткое видео и получи награду.') : _t('В игре здесь будет короткий ролик. В прототипе — сразу награда.')) + _t('</div><button class="btn primary">Смотреть</button><button class="btn">Не сейчас</button></div></div>'));
     const [ok, no] = m.querySelectorAll('.btn');
     ok.onclick = () => { m.remove(); showRewarded(cb); };
@@ -2573,14 +2576,23 @@
     app.appendChild(m);
   }
   function rewardedFake(cb) { showRewarded(cb); }
-  let sinceAd = 0;
   function maybeInterstitial(next) {
-    sinceAd++;
+    // games finished since the last full-screen ad; kept in the save, so closing the app does not reset it
+    // every finished thing counts: a lesson, a test, a tournament, a game in any mode
+    state.sinceAd = (state.sinceAd || 0) + 1; state.gamesDone = (state.gamesDone || 0) + 1; save();
     const now = Date.now();
-    // rules: never for no-ads buyers, not in the first 3 lessons or first minute, every 3rd lesson at most, ≥90 s apart
-    if (state.noAds || state.lessonsDone <= 3 || sinceAd < 3 || now - sessionStart < 60000 || now - lastFullAd < 90000) return next();
-    sinceAd = 0;
-    if (NATIVE_ADS) { lastFullAd = now; return callNative('inter', () => { lastFullAd = Date.now(); next(); }); }
+    // rules: never for no-ads buyers, not in the first 3 finished games or the first minute, every 3rd game, ≥90 s apart
+    if (state.noAds || Math.max(state.gamesDone, state.lessonsDone || 0) <= 3 || state.sinceAd < 3 || now - sessionStart < 60000 || now - lastFullAd < 90000) return next();
+    if (NATIVE_ADS) {
+      const before = lastFullAd;
+      lastFullAd = now;
+      return callNative('inter', (shown) => {
+        // no ad was ready: keep the count, so the next finished game tries again instead of waiting 3 more
+        if (shown === false) lastFullAd = before; else { lastFullAd = Date.now(); state.sinceAd = 0; save(); }
+        next();
+      });
+    }
+    state.sinceAd = 0; save();
     const m = $(_t('<div class="modal-bg"><div class="modal"><div class="sub">Здесь будет межстраничная реклама (не чаще раза в 3 урока, первые 3 урока без неё).</div><button class="btn primary">Закрыть</button></div></div>'));
     m.querySelector('.btn').onclick = () => { m.remove(); next(); };
     app.appendChild(m);

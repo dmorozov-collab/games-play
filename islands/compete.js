@@ -453,7 +453,7 @@
       if (rec && !rec.paid) { rec.paid = 1; xp = justPlayed ? (win ? 60 : tie ? 30 : 15) : 0; if (win) S().linkWins = (S().linkWins || 0) + 1; I.save(); }
     }
     const scr = sky($('<div class="screen">' + topbar('<', titleBar(win ? _t('🏆 Победа!') : tie ? _t('🤝 Ничья') : _t('Поражение'))) + '<div class="arena-intro"><div class="card statrow"><div><b>' + ms + _t('</b>ты</div><div><b>') + ts + '</b>' + esc(them.n) + '</div>' + (xp ? '<div><b>+' + xp + _t('</b>опыта</div>') : '') + _t('</div><div class="card cmp-table"><div class="cmp-row head"><span class="cmp-qt"></span><b>Ты</b><b>') + esc(them.n.slice(0, 8)) + '</b></div>' + rows + '</div>' + (justPlayed ? _t('<button class="btn primary" data-reply>Отправить ответ ') + esc(them.n) + '</button>' : appBtn(p)) + _t('<button class="btn c2" data-new>Новый вызов</button><button class="btn" data-home>К соревнованиям</button></div></div>')));
-    scr.querySelector('.iconbtn').onclick = hub;
+    scr.querySelector('.iconbtn').onclick = justPlayed ? () => I.maybeInterstitial(hub) : hub;
     const rp = scr.querySelector('[data-reply]'); if (rp) rp.onclick = () => sendDuel(p);
     scr.querySelector('[data-new]').onclick = renderLinkIntro;
     scr.querySelector('[data-home]').onclick = () => I.maybeInterstitial(hub);
@@ -514,8 +514,8 @@
     S().partyGames = (S().partyGames || 0) + 1; I.save();
     const scr = sky($('<div class="screen"><div class="result"><div class="title">' + (tie ? _t('🤝 Ничья на первом месте!') : _t('🏆 Победил(а) ') + esc(sorted[0].n) + '!') + '</div><div class="card ltable">' + sorted.map((p, i) => '<div class="lrow"><span class="lp">' + (medals[i] || i + 1) + '</span><span class="ln">' + esc(p.n) + '</span><small>' + p.right + _t(' верно</small><b>') + p.score + '</b></div>').join('') + _t('</div><button class="btn c2">Ещё раз</button><button class="btn primary">Готово</button></div></div>')));
     const [again, done] = scr.querySelectorAll('.btn');
-    again.onclick = () => startParty(names, rounds, diff);
-    done.onclick = hub;
+    again.onclick = () => I.maybeInterstitial(() => startParty(names, rounds, diff));
+    done.onclick = () => I.maybeInterstitial(hub);
     show(scr);
     reward(20);
   }
@@ -944,7 +944,7 @@
     S().nearbyGames = (S().nearbyGames || 0) + 1; if (place === 1) S().nearbyWins = (S().nearbyWins || 0) + 1; I.save();
     const xp = place === 1 ? 50 : 25;
     const scr = sky($('<div class="screen"><div class="result"><div class="title">' + (place === 1 ? _t('🏆 Ты победил(а)!') : _t('Твоё место: ') + place) + '</div><div class="card ltable">' + sorted.map(([id, p], i) => '<div class="lrow ' + (id === myId ? 'me' : '') + '"><span class="lp">' + (medals[i] || i + 1) + '</span><span class="ln">' + esc(p.name) + '</span><b>' + p.score + '</b></div>').join('') + _t('</div><button class="btn primary">Готово</button></div></div>')));
-    scr.querySelector('.btn').onclick = () => { nbClose(); renderNearbyIntro(); };
+    scr.querySelector('.btn').onclick = () => { nbClose(); I.maybeInterstitial(renderNearbyIntro); };
     show(scr);
     reward(xp);
   }
@@ -1416,7 +1416,7 @@
       if (rec && !rec.paid) { rec.paid = 1; xp = win ? 60 : tie ? 30 : 15; if (win) S().linkWins = (S().linkWins || 0) + 1; I.save(); }
     }
     const scr = sky($('<div class="screen">' + topbar('<', titleBar(win ? _t('🏆 Победа!') : tie ? _t('🤝 Ничья') : _t('Поражение'))) + '<div class="arena-intro"><div class="card statrow"><div><b>' + ms + _t('</b>ты</div><div><b>') + ts + '</b>' + esc(them.n) + '</div>' + (xp ? '<div><b>+' + xp + _t('</b>опыта</div>') : '') + '</div><div class="sub">' + _t('Раунды: ') + wins + ' : ' + losses + _t('</div><div class="card cmp-table"><div class="cmp-row head"><span class="cmp-qt"></span><b>Ты</b><b>') + esc(them.n.slice(0, 8)) + '</b></div>' + rows + '</div>' + (justPlayed ? _t('<button class="btn primary" data-reply>Отправить ответ ') + esc(them.n) + '</button>' : appBtn(p)) + _t('<button class="btn c2" data-new>Новый вызов</button><button class="btn" data-home>К соревнованиям</button></div></div>')));
-    scr.querySelector('.iconbtn').onclick = hub;
+    scr.querySelector('.iconbtn').onclick = justPlayed ? () => I.maybeInterstitial(hub) : hub;
     const rp = scr.querySelector('[data-reply]'); if (rp) rp.onclick = () => sendDuel(p);
     scr.querySelector('[data-new]').onclick = renderLinkIntro;
     scr.querySelector('[data-home]').onclick = () => I.maybeInterstitial(hub);
