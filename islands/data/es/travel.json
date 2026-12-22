@@ -1433,6 +1433,484 @@
      }
     }
    ]
+  },
+  {
+   "title": "Más alto, más hondo, más lejos",
+   "items": [
+    {
+     "id": "messner",
+     "e": "🧗",
+     "name": "Reinhold Messner",
+     "fact": "El italiano Reinhold Messner es uno de los mejores alpinistas de la historia. En 1978 él y Peter Habeler subieron por primera vez al Everest sin botellas de oxígeno.",
+     "qs": [
+      {
+       "q": "¿Qué hicieron por primera vez Reinhold Messner y Peter Habeler en el Everest en 1978?",
+       "a": "Subir sin botellas de oxígeno",
+       "w": [
+        "Bajar en paracaídas",
+        "Pasar la noche en la cima",
+        "Subir con un perro"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuántas montañas de la Tierra superan los 8000 metros?",
+       "a": "14",
+       "w": [
+        "1",
+        "5",
+        "50"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué continente cruzaron a pie Reinhold Messner y Arved Fuchs entre 1989 y 1990?",
+      "a": "La Antártida",
+      "w": [
+       "África",
+       "Australia",
+       "América del Sur"
+      ],
+      "x": "Recorrieron más de 2000 kilómetros con esquís, pasando por el Polo Sur, sin perros ni motores. En 1980 Messner volvió a subir al Everest, esta vez solo.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cousteau",
+     "e": "🤿",
+     "name": "Jacques Cousteau",
+     "fact": "El francés Jacques Cousteau mostró el mundo submarino a millones de personas. Hacía películas y navegaba en el barco Calypso.",
+     "qs": [
+      {
+       "q": "¿Qué exploró Jacques Cousteau?",
+       "a": "El mundo submarino",
+       "w": [
+        "Los volcanes",
+        "Las pirámides",
+        "El espacio"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llamaba el famoso barco de Jacques Cousteau?",
+       "a": "Calypso",
+       "w": [
+        "Nautilus",
+        "Beagle",
+        "Kon-Tiki"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué premio ganó en Cannes en 1956 la película de Cousteau «El mundo del silencio»?",
+      "a": "La Palma de Oro",
+      "w": [
+       "El León de Oro",
+       "El Oso de Oro",
+       "El Globo de Oro"
+      ],
+      "x": "Durante casi medio siglo fue el único documental con el máximo premio de Cannes. El siguiente fue «Fahrenheit 9/11» en 2004. La película de Cousteau también ganó un Óscar.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "slocum",
+     "e": "⛵",
+     "name": "Joshua Slocum",
+     "fact": "Joshua Slocum fue el primero en dar la vuelta al mundo solo. Navegó de 1895 a 1898 en el Spray, un viejo barco que él mismo reconstruyó.",
+     "qs": [
+      {
+       "q": "¿Qué hizo Joshua Slocum por primera vez en la historia?",
+       "a": "Dar la vuelta al mundo solo",
+       "w": [
+        "Cruzar a nado el canal de la Mancha",
+        "Llegar al Polo Norte",
+        "Ver la Antártida"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuánto duró más o menos la vuelta al mundo en solitario de Joshua Slocum?",
+       "a": "Tres años",
+       "w": [
+        "Tres semanas",
+        "Ochenta días",
+        "Diez años"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo protegió Joshua Slocum su barco de los visitantes nocturnos en Tierra del Fuego?",
+      "a": "Esparció tachuelas en la cubierta",
+      "w": [
+       "Llevaba un perro feroz",
+       "Colgó redes alrededor",
+       "Untó los costados con brea"
+      ],
+      "x": "Unos asaltantes descalzos subieron a bordo a oscuras, pisaron las puntas y saltaron al agua gritando. Lo cuenta en su libro «Navegando solo alrededor del mundo».",
+      "lv": 4
+     }
+    },
+    {
+     "id": "heyerdahl",
+     "e": "🌾",
+     "name": "Thor Heyerdahl",
+     "fact": "El noruego Thor Heyerdahl ponía a prueba las viejas leyendas. En 1970 cruzó el Atlántico en una barca de papiro, la Ra II.",
+     "qs": [
+      {
+       "q": "¿De qué estaba hecha la barca Ra de Thor Heyerdahl?",
+       "a": "De papiro",
+       "w": [
+        "De acero",
+        "De vidrio",
+        "De hielo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué quería demostrar Thor Heyerdahl con el viaje de la Ra?",
+       "a": "Los antiguos podían cruzar océanos",
+       "w": [
+        "Existe un continente más",
+        "El papiro es más fuerte que el hierro",
+        "La vela es más rápida que el motor"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué quemó Thor Heyerdahl su barca de juncos Tigris en 1978?",
+      "a": "Como protesta contra la guerra",
+      "w": [
+       "Para pedir socorro",
+       "Por una antigua costumbre",
+       "Porque hacía agua"
+      ],
+      "x": "Las guerras en torno al mar Rojo no dejaban seguir a la barca, así que la tripulación la quemó en Yibuti y escribió una carta a la ONU. Heyerdahl siempre viajaba con gente de muchos países para demostrar que podían entenderse. En la Ra iba el mexicano Santiago Genovés.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "konyukhov",
+     "e": "🎈",
+     "name": "Fiódor Kóniujov",
+     "fact": "El ruso Fiódor Kóniujov ha dado la vuelta al mundo a vela, ha subido al Everest y ha cruzado océanos a remo. En 2016 rodeó la Tierra solo en globo.",
+     "qs": [
+      {
+       "q": "¿Cómo dio la vuelta a la Tierra en solitario Fiódor Kóniujov en 2016?",
+       "a": "En globo",
+       "w": [
+        "En helicóptero",
+        "En ala delta",
+        "En dirigible"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuántos días duró la vuelta al mundo en globo de Fiódor Kóniujov?",
+       "a": "11",
+       "w": [
+        "3",
+        "40",
+        "80"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿De quién era el récord de la vuelta al mundo en globo en solitario que batió Fiódor Kóniujov?",
+      "a": "De Steve Fossett",
+      "w": [
+       "De Richard Branson",
+       "De Bertrand Piccard",
+       "De Charles Lindbergh"
+      ],
+      "x": "El estadounidense Steve Fossett rodeó la Tierra en 2002 en más de 13 días. Los dos salieron de Australia, y Kóniujov aterrizó también allí.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baumgartner",
+     "e": "🪂",
+     "name": "Felix Baumgartner",
+     "fact": "En 2012 el austriaco Felix Baumgartner saltó en paracaídas desde la estratosfera, a unos 39 kilómetros de altura. Al caer, superó al sonido.",
+     "qs": [
+      {
+       "q": "¿Desde qué altura saltó Felix Baumgartner en 2012?",
+       "a": "Unos 39 kilómetros",
+       "w": [
+        "4 kilómetros",
+        "12 kilómetros",
+        "400 kilómetros"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué superó Felix Baumgartner en caída libre?",
+       "a": "La velocidad del sonido",
+       "w": [
+        "La velocidad de la luz",
+        "La velocidad de la Luna",
+        "La velocidad de un cohete"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Quién saltó en 2014 desde aún más alto que Felix Baumgartner?",
+      "a": "Alan Eustace",
+      "w": [
+       "Elon Musk",
+       "Tom Cruise",
+       "Jeff Bezos"
+      ],
+      "x": "Eustace, un directivo de Google, saltó desde más de 41 kilómetros casi sin publicidad. Iba colgado del globo con un traje espacial, sin cápsula.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Hacia lo desconocido",
+   "items": [
+    {
+     "id": "orellana",
+     "e": "🛶",
+     "name": "Francisco de Orellana",
+     "fact": "En 1541 y 1542 el extremeño Francisco de Orellana fue el primer europeo que recorrió el Amazonas desde cerca de los Andes hasta el océano.",
+     "qs": [
+      {
+       "q": "¿Qué río recorrió Francisco de Orellana antes que ningún otro europeo?",
+       "a": "El Amazonas",
+       "w": [
+        "El Nilo",
+        "El Misisipi",
+        "El Volga"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por quiénes se llama así el río Amazonas?",
+       "a": "Por unas guerreras míticas",
+       "w": [
+        "Por una reina española",
+        "Por la hija del capitán",
+        "Por una diosa de la lluvia"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué buscaba la expedición de la que se separó Francisco de Orellana?",
+      "a": "El Dorado y la canela",
+      "w": [
+       "Las fuentes del Nilo",
+       "Un paso hacia el Ártico",
+       "La isla de Pascua"
+      ],
+      "x": "Los hombres de Gonzalo Pizarro pasaban hambre en la selva y Orellana se adelantó a buscar comida. No pudo volver contra la corriente y siguió hasta el Atlántico. Los españoles contaron que en el camino lucharon con mujeres guerreras.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "laperouse",
+     "e": "🚢",
+     "name": "La Pérouse",
+     "fact": "En 1785 el francés La Pérouse salió a explorar el Pacífico con dos barcos. En 1788 la expedición dejó Australia y desapareció.",
+     "qs": [
+      {
+       "q": "¿Qué le pasó a la expedición de La Pérouse en 1788?",
+       "a": "Desapareció",
+       "w": [
+        "Descubrió la Antártida",
+        "Volvió con oro",
+        "La capturaron los piratas"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué dos islas separa el estrecho de La Pérouse?",
+       "a": "Sajalín y Hokkaido",
+       "w": [
+        "Sicilia y Malta",
+        "Cuba y Haití",
+        "Java y Sumatra"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "Según la leyenda, ¿qué rey preguntó por La Pérouse justo antes de su ejecución?",
+      "a": "Luis XVI",
+      "w": [
+       "Carlos I",
+       "Luis XIV",
+       "Enrique VIII"
+      ],
+      "x": "Luis XVI había ayudado a planear el viaje. Los restos de los barcos, la Boussole y la Astrolabe, no aparecieron hasta el siglo XIX, junto a la isla de Vanikoro.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baret",
+     "e": "🌺",
+     "name": "Jeanne Baret",
+     "fact": "Jeanne Baret fue la primera mujer que dio la vuelta al mundo. Para poder embarcar se disfrazó de hombre.",
+     "qs": [
+      {
+       "q": "¿Por qué se disfrazó de hombre Jeanne Baret en 1766?",
+       "a": "No se admitían mujeres a bordo",
+       "w": [
+        "Había perdido una apuesta",
+        "Era espía del rey",
+        "La ropa de hombre abrigaba más"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuál era el trabajo de Jeanne Baret en la vuelta al mundo?",
+       "a": "Ayudante de un botánico",
+       "w": [
+        "Ayudante de cocina",
+        "Médica del barco",
+        "Timonel"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué planta de colores vivos lleva el nombre del jefe de la expedición de Jeanne Baret?",
+      "a": "La buganvilla",
+      "w": [
+       "La magnolia",
+       "La camelia",
+       "La begonia"
+      ],
+      "x": "El jefe era Louis Antoine de Bougainville. Baret recogía plantas con Philibert Commerson, y la buganvilla se encontró cerca de Río de Janeiro. Más tarde la corona francesa le concedió una pensión.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lewisclark",
+     "e": "🦅",
+     "name": "Lewis y Clark",
+     "fact": "Entre 1804 y 1806 Meriwether Lewis y William Clark cruzaron América del Norte hasta el Pacífico y regresaron.",
+     "qs": [
+      {
+       "q": "¿A qué océano llegó la expedición de Lewis y Clark?",
+       "a": "Al Pacífico",
+       "w": [
+        "Al Índico",
+        "Al Ártico",
+        "Al Antártico"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué presidente de Estados Unidos envió la expedición de Lewis y Clark?",
+       "a": "Thomas Jefferson",
+       "w": [
+        "Abraham Lincoln",
+        "George Washington",
+        "Theodore Roosevelt"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Quién ayudó a Lewis y Clark como intérprete, con un bebé a cuestas?",
+      "a": "Sacagawea",
+      "w": [
+       "Pocahontas",
+       "Calamity Jane",
+       "Hiawatha"
+      ],
+      "x": "Sacagawea, del pueblo shoshone, tenía unos 16 años. La tribu a la que pidieron caballos la dirigía su hermano. Al ver a una mujer con un bebé, los pueblos indígenas entendían que el grupo venía en paz.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "franklin",
+     "e": "🧊",
+     "name": "Expedición de Franklin",
+     "fact": "En 1845 John Franklin partió con los barcos Erebus y Terror en busca del paso del Noroeste. Murieron los 129 hombres.",
+     "qs": [
+      {
+       "q": "¿Qué buscaba la expedición de John Franklin en 1845?",
+       "a": "El paso del Noroeste",
+       "w": [
+        "El polo sur magnético",
+        "La Atlántida perdida",
+        "El oro de Alaska"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llamaban los barcos de la expedición perdida de John Franklin?",
+       "a": "Erebus y Terror",
+       "w": [
+        "Niña y Pinta",
+        "Trinidad y Victoria",
+        "Boussole y Astrolabe"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "¿Los relatos de quiénes ayudaron a hallar los barcos de Franklin 170 años después?",
+      "a": "De los inuit",
+      "w": [
+       "De los balleneros",
+       "De los piratas",
+       "De los vikingos"
+      ],
+      "x": "Los inuit contaron de generación en generación dónde se había hundido un gran barco. El Erebus apareció en 2014 y el Terror en 2016, muy bien conservado en el agua helada.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "arsenyev",
+     "e": "🐅",
+     "name": "Vladímir Arséniev",
+     "fact": "A principios del siglo XX Vladímir Arséniev exploró los bosques salvajes del Lejano Oriente ruso, tierra del tigre siberiano. Contó sus viajes en varios libros.",
+     "qs": [
+      {
+       "q": "¿Qué región salvaje exploró Vladímir Arséniev?",
+       "a": "El Lejano Oriente ruso",
+       "w": [
+        "Las Rocosas de Canadá",
+        "El Sáhara",
+        "La Amazonia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se llamaba el cazador y guía del libro de Vladímir Arséniev?",
+       "a": "Dersu Uzala",
+       "w": [
+        "Chingachgook",
+        "Queequeg",
+        "Tenzing Norgay"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué director ganó el Óscar con una película basada en el libro de Vladímir Arséniev?",
+      "a": "Akira Kurosawa",
+      "w": [
+       "Andréi Tarkovski",
+       "Steven Spielberg",
+       "Ingmar Bergman"
+      ],
+      "x": "«Dersu Uzala» fue una película conjunta de la Unión Soviética y Japón. Se estrenó en 1975 y ganó el Óscar a la mejor película en lengua extranjera. El protagonista fue Maxim Munzuk, un actor de Tuvá.",
+      "lv": 4
+     }
+    }
+   ]
   }
  ]
 }

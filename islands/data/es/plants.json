@@ -1433,6 +1433,484 @@
      }
     }
    ]
+  },
+  {
+   "title": "Frutas, bayas y frutos secos",
+   "items": [
+    {
+     "id": "apple",
+     "e": "🍎",
+     "name": "Manzano",
+     "fact": "El antepasado de todos los manzanos de huerto es un manzano silvestre que aún crece en las montañas de Kazajistán. Hoy existen miles de variedades de manzana.",
+     "qs": [
+      {
+       "q": "¿Por qué flota una manzana en el agua?",
+       "a": "Una cuarta parte es aire",
+       "w": [
+        "Su piel tiene cera",
+        "Su pulpa tiene mucho azúcar",
+        "Su corazón está hueco"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En las montañas de qué país crece el antepasado silvestre del manzano?",
+       "a": "Kazajistán",
+       "w": [
+        "Italia",
+        "Canadá",
+        "Noruega"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué se injertan los manzanos en vez de sembrar sus semillas?",
+      "a": "De la semilla salen otras manzanas",
+      "w": [
+       "Las semillas nunca germinan",
+       "De la semilla solo sale un arbusto",
+       "Las semillas contagian plagas"
+      ],
+      "x": "Cada semilla es una mezcla nueva de dos padres, y sus manzanas casi seguro serán distintas, a menudo ácidas. Para conservar una variedad se une una ramita del árbol elegido a las raíces de otro.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "banana",
+     "e": "🍌",
+     "name": "Plátano",
+     "fact": "La planta del plátano no es un árbol, sino una hierba gigante: su «tronco» está hecho de hojas enrolladas. Para la botánica, el plátano o banana es una baya.",
+     "qs": [
+      {
+       "q": "¿En qué crecen en realidad los plátanos?",
+       "a": "En una hierba gigante",
+       "w": [
+        "En una palmera",
+        "En una liana",
+        "En un arbusto"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué es un plátano para la botánica?",
+       "a": "Una baya",
+       "w": [
+        "Un fruto seco",
+        "Una vaina",
+        "Una raíz"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué casi desapareció de las tiendas la banana Gros Michel en los años cincuenta?",
+      "a": "Un hongo arrasó las plantaciones",
+      "w": [
+       "Las manzanas gustaban más",
+       "Resultó ser venenosa",
+       "Se prohibió transportarla"
+      ],
+      "x": "El mal de Panamá, un hongo del suelo, destruyó las plantaciones de Gros Michel, y el mundo se pasó a la variedad Cavendish. Todas sus plantas son copias unas de otras, así que una nueva forma del hongo también la amenaza.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pineapple",
+     "e": "🍍",
+     "name": "Piña",
+     "fact": "Una piña son decenas de frutos unidos: cada «escama» nació de una flor distinta. Es originaria de América del Sur.",
+     "qs": [
+      {
+       "q": "¿Dónde crecen las piñas tropicales, también llamadas ananás?",
+       "a": "En plantas bajas, a ras de suelo",
+       "w": [
+        "En lo alto de las palmeras",
+        "En lianas muy largas",
+        "Bajo tierra, como las zanahorias"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué se forma una sola piña tropical?",
+       "a": "De muchas flores unidas",
+       "w": [
+        "De una sola flor grande",
+        "De una raíz",
+        "De una hoja enrollada"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué hacían los ricos ingleses del siglo XVIII con una piña para presumir?",
+      "a": "La alquilaban para la mesa",
+      "w": [
+       "La llevaban en el sombrero",
+       "La regalaban a los criados",
+       "La enterraban en la entrada"
+      ],
+      "x": "Una piña de invernadero costaba una fortuna. Se alquilaba por una noche para adornar la mesa, y después la compraba alguien lo bastante rico para comérsela.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "strawberry",
+     "e": "🍓",
+     "name": "Fresa",
+     "fact": "Las «semillas» de la fresa son sus verdaderos frutos, diminutos y secos. La parte roja es la base de la flor, que se hincha.",
+     "qs": [
+      {
+       "q": "¿Dónde están las «semillas» de la fresa?",
+       "a": "Por fuera",
+       "w": [
+        "En el centro",
+        "En las hojas",
+        "En las raíces"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Para la botánica, ¿qué son las «semillas» de la fresa?",
+       "a": "Frutos",
+       "w": [
+        "Yemas",
+        "Polen",
+        "Esporas"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Quién llevó a Europa la gran fresa chilena, antepasada de la fresa de huerto?",
+      "a": "Amédée Frézier",
+      "w": [
+       "Cristóbal Colón",
+       "James Cook",
+       "Charles Darwin"
+      ],
+      "x": "Frézier, un oficial francés, estudiaba los fuertes españoles de Chile y en 1714 volvió con varias plantas. En Francia la fresa chilena se cruzó con otra de América del Norte. Por casualidad, su apellido se parece a «fraise», fresa en francés.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "peanut",
+     "e": "🥜",
+     "name": "Cacahuete",
+     "fact": "El cacahuete, o maní, parece un fruto seco, pero es pariente de los guisantes y los frijoles. Sus vainas maduran bajo tierra.",
+     "qs": [
+      {
+       "q": "¿De qué planta es pariente el cacahuete o maní?",
+       "a": "Del guisante",
+       "w": [
+        "Del roble",
+        "Del nogal",
+        "Del girasol"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde maduran los cacahuetes?",
+       "a": "Bajo tierra",
+       "w": [
+        "En lo alto de la mata",
+        "En las ramas de un árbol",
+        "Bajo el agua"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo llegan bajo tierra las vainas del cacahuete?",
+      "a": "El tallo de la flor las empuja",
+      "w": [
+       "Las entierran los ratones",
+       "Las flores se abren bajo tierra",
+       "Crecen en las raíces, como la patata"
+      ],
+      "x": "Las flores amarillas del cacahuete se abren sobre el suelo. Después, el tallito de la futura vaina se alarga, se dobla hacia abajo y la mete en la tierra, donde madura.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "avocado",
+     "e": "🥑",
+     "name": "Aguacate",
+     "fact": "El aguacate, o palta, viene de México y América Central, donde se come desde hace miles de años. Para la botánica es una baya con una sola semilla grande.",
+     "qs": [
+      {
+       "q": "¿Cuál es el ingrediente principal del guacamole?",
+       "a": "El aguacate",
+       "w": [
+        "El pepino",
+        "La espinaca",
+        "El guisante"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué país produce más aguacates?",
+       "a": "México",
+       "w": [
+        "España",
+        "China",
+        "Egipto"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿En qué trabajaba Rudolph Hass, en cuyo jardín nació la variedad de aguacate más popular?",
+      "a": "Era cartero",
+      "w": [
+       "Era médico",
+       "Era panadero",
+       "Era sacerdote"
+      ],
+      "x": "Hass, que vivía en California, quería cortar aquel arbolito raro, pero a sus hijos les encantó la fruta. Lo patentó en 1935, y hoy la mayoría de los aguacates que se venden en el mundo son Hass.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Récords y leyendas",
+   "items": [
+    {
+     "id": "ginkgo",
+     "e": "🍂",
+     "name": "Ginkgo",
+     "fact": "Al ginkgo lo llaman fósil viviente: sus parientes ya crecían en la Tierra antes que los dinosaurios, y solo queda él. Sus hojas parecen abanicos.",
+     "qs": [
+      {
+       "q": "¿A qué se parece la hoja del ginkgo?",
+       "a": "A un abanico",
+       "w": [
+        "A una aguja",
+        "A una estrella",
+        "A un corazón"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Por qué llaman al ginkgo «fósil viviente»?",
+       "a": "Casi no ha cambiado en millones de años",
+       "w": [
+        "Lo encontraron dentro de una cueva",
+        "Solo crece sobre rocas desnudas",
+        "Su madera es dura como un hueso"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿A qué desastre sobrevivieron varios ginkgos que siguen en pie?",
+      "a": "A la bomba atómica de Hiroshima",
+      "w": [
+       "A la erupción del Vesubio",
+       "Al terremoto de Lisboa",
+       "Al gran incendio de Londres"
+      ],
+      "x": "La explosión de 1945 quemó ginkgos que estaban a uno o dos kilómetros del centro, pero volvieron a brotar. Hoy están protegidos y llevan placas especiales.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "wolffia",
+     "e": "💚",
+     "name": "Lenteja de agua y Wolffia",
+     "fact": "La Wolffia, pariente de la lenteja de agua, es la planta con flores más pequeña del mundo. Mide menos de un milímetro y flota en el agua.",
+     "qs": [
+      {
+       "q": "¿Dónde crece la lenteja de agua?",
+       "a": "En la superficie de los estanques",
+       "w": [
+        "En los acantilados",
+        "En los desiertos",
+        "En los troncos de los árboles"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué récord tiene la planta Wolffia?",
+       "a": "La flor más pequeña",
+       "w": [
+        "La flor más venenosa",
+        "La raíz más larga",
+        "El crecimiento más rápido"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué le falta a la Wolffia, a diferencia de la lenteja de agua común?",
+      "a": "Raíces",
+      "w": [
+       "Flores",
+       "Color verde",
+       "Frutos"
+      ],
+      "x": "La Wolffia es solo una bolita verde sin raíces, hojas ni tallo. Aun así florece, y en Tailandia se come: tiene muchas proteínas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moss",
+     "e": "🌱",
+     "name": "Musgo",
+     "fact": "Los musgos aparecieron hace cientos de millones de años y viven sin raíces ni flores. Absorben el agua por toda su superficie.",
+     "qs": [
+      {
+       "q": "¿Qué no tienen los musgos?",
+       "a": "Raíces verdaderas",
+       "w": [
+        "Color verde",
+        "Hojitas",
+        "Necesidad de agua"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se reproducen los musgos?",
+       "a": "Con esporas",
+       "w": [
+        "Con bulbos",
+        "Con semillas",
+        "Con bellotas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Para qué se recogía el musgo esfagno en la Primera Guerra Mundial?",
+      "a": "Para hacer vendajes",
+      "w": [
+       "Para dar de comer a los caballos",
+       "Para ocultar barcos",
+       "Para trenzar cuerdas"
+      ],
+      "x": "El esfagno retiene unas 20 veces su peso en agua y frena a las bacterias. Cuando faltaba el algodón, se hacían con él compresas para las heridas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rose",
+     "e": "🌹",
+     "name": "Rosa",
+     "fact": "La gente cultiva rosas desde hace miles de años, y existen más de 30 000 variedades. En Cataluña es tradición regalarlas el 23 de abril, día de Sant Jordi.",
+     "qs": [
+      {
+       "q": "¿Qué flor se regala en Cataluña el día de Sant Jordi, junto con un libro?",
+       "a": "La rosa",
+       "w": [
+        "El tulipán",
+        "La margarita",
+        "El clavel"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué país es famoso por su Valle de las Rosas y su aceite de rosas?",
+       "a": "Bulgaria",
+       "w": [
+        "Finlandia",
+        "Irlanda",
+        "Cuba"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué rosas representaban a las casas de Lancaster y York en la guerra de las Dos Rosas?",
+      "a": "Roja la de Lancaster, blanca la de York",
+      "w": [
+       "Blanca la de Lancaster, roja la de York",
+       "Blancas las dos",
+       "Rojas las dos"
+      ],
+      "x": "Las guerras por el trono inglés empezaron en 1455 y duraron unos 30 años. El vencedor, Enrique Tudor, se casó con Isabel de York, y las dos rosas se unieron en una: la rosa Tudor, roja y blanca.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "edelweiss",
+     "e": "🏔️",
+     "name": "Edelweiss",
+     "fact": "El edelweiss, o flor de las nieves, crece en lo alto de las montañas, también en los Pirineos. Sus «pétalos» blancos son hojas cubiertas de vello espeso.",
+     "qs": [
+      {
+       "q": "¿Dónde crece el edelweiss en la naturaleza?",
+       "a": "En la alta montaña",
+       "w": [
+        "En el fondo del mar",
+        "En los pantanos",
+        "En la selva"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué significa la palabra alemana «edelweiss»?",
+       "a": "Blanco noble",
+       "w": [
+        "Estrella de montaña",
+        "Rey de la nieve",
+        "Flor callada"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Para qué le sirve al edelweiss su vello blanco?",
+      "a": "Lo protege del sol y del viento",
+      "w": [
+       "Atrae a los pájaros",
+       "Atrapa insectos pequeños",
+       "Ayuda a volar a sus semillas"
+      ],
+      "x": "En la montaña hay mucha luz ultravioleta, viento y frío. Los pelitos absorben los rayos dañinos y evitan que la planta se seque.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "seedvault",
+     "e": "🏦",
+     "name": "Banco mundial de semillas",
+     "fact": "En el archipiélago noruego de Svalbard, dentro de una montaña del Ártico, está el Banco Mundial de Semillas. Guarda copias de cultivos de todo el planeta.",
+     "qs": [
+      {
+       "q": "¿Para qué se construyó el Banco Mundial de Semillas de Svalbard?",
+       "a": "Para salvar cultivos tras un desastre",
+       "w": [
+        "Para vender semillas a los granjeros",
+        "Para alimentar a las aves polares",
+        "Para cultivar flores en invierno"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué se puso el Banco Mundial de Semillas en Svalbard?",
+       "a": "El suelo helado mantiene el frío sin luz",
+       "w": [
+        "Allí está la tierra más fértil",
+        "Allí viven muchos jardineros",
+        "Allí nunca se hace de noche"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿La guerra de qué país obligó a sacar por primera vez semillas del banco de Svalbard?",
+      "a": "Siria",
+      "w": [
+       "Afganistán",
+       "Yugoslavia",
+       "Libia"
+      ],
+      "x": "En 2015 los científicos retiraron muestras de trigo, cebada y legumbres: su propio banco estaba en Alepo, donde había combates. Multiplicaron las semillas en el Líbano y Marruecos y devolvieron una parte a Svalbard.",
+      "lv": 4
+     }
+    }
+   ]
   }
  ]
 }

@@ -1433,6 +1433,484 @@
      }
     }
    ]
+  },
+  {
+   "title": "Línguas com história",
+   "items": [
+    {
+     "id": "latin",
+     "e": "🏛️",
+     "name": "Latim",
+     "fact": "O latim era falado na Roma antiga. Dele nasceram o português, o espanhol, o italiano, o francês e o romeno.",
+     "qs": [
+      {
+       "q": "Em que Estado antigo se falava latim?",
+       "a": "Em Roma",
+       "w": [
+        "No Egito",
+        "Na China",
+        "Na Pérsia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Qual destas línguas vem do latim, como o português?",
+       "a": "O romeno",
+       "w": [
+        "O húngaro",
+        "O búlgaro",
+        "O finlandês"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Em que país um caixa eletrônico pode oferecer o menu em latim?",
+      "a": "No Vaticano",
+      "w": [
+       "Na Grécia",
+       "No México",
+       "Em San Marino"
+      ],
+      "x": "O latim é a língua oficial da Santa Sé. Para as coisas novas inventam-se palavras: computador, por exemplo, é «instrumentum computatorium».",
+      "lv": 3
+     }
+    },
+    {
+     "id": "hebrew",
+     "e": "🌱",
+     "name": "Hebraico",
+     "fact": "Por quase dois mil anos o hebraico foi língua de livros e orações. No fim do século XIX ele voltou a ser falado.",
+     "qs": [
+      {
+       "q": "Em que país se fala hebraico hoje?",
+       "a": "Em Israel",
+       "w": [
+        "Na Turquia",
+        "No Irã",
+        "Na Índia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que a história do hebraico tem de única?",
+       "a": "Ele reviveu depois de séculos",
+       "w": [
+        "Um só poeta o inventou",
+        "Ninguém nunca o escreveu",
+        "Só se fala sussurrando"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Quem foi a primeira criança em séculos a ter o hebraico como língua materna?",
+      "a": "O filho de Eliezer Ben-Yehuda",
+      "w": [
+       "A filha de Theodor Herzl",
+       "O filho do rei Salomão",
+       "O neto de Albert Einstein"
+      ],
+      "x": "Ben-Yehuda só falava hebraico com o filho e inventava as palavras que faltavam, como «dicionário» e «sorvete». Também começou o primeiro grande dicionário do hebraico moderno.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sanskrit",
+     "e": "🪷",
+     "name": "Sânscrito",
+     "fact": "O sânscrito é uma língua antiga da Índia, a dos textos sagrados e de enormes poemas épicos. É parente distante do português, do grego e do latim.",
+     "qs": [
+      {
+       "q": "Em que país nasceu o sânscrito?",
+       "a": "Na Índia",
+       "w": [
+        "No Japão",
+        "Na Grécia",
+        "No México"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que poema antigo foi escrito em sânscrito?",
+       "a": "O «Mahabharata»",
+       "w": [
+        "A «Ilíada»",
+        "A «Eneida»",
+        "O «Kalevala»"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Por que ficou famoso o antigo sábio Panini?",
+      "a": "Descreveu a gramática do sânscrito",
+      "w": [
+       "Inventou um tipo de sanduíche",
+       "Traduziu a «Ilíada» para o sânscrito",
+       "Mediu o tamanho da Terra"
+      ],
+      "x": "Há mais de dois mil anos Panini descreveu o sânscrito em quase 4.000 regras curtas. São tão exatas que lembram um programa de computador. O sanduíche não tem nada a ver com ele.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hungarian",
+     "e": "🇭🇺",
+     "name": "Húngaro",
+     "fact": "O húngaro não se parece com as línguas vizinhas. Os parentes dele são o finlandês, o estoniano e algumas línguas da Sibéria.",
+     "qs": [
+      {
+       "q": "De qual destas línguas o húngaro é parente?",
+       "a": "Do finlandês",
+       "w": [
+        "Do alemão",
+        "Do romeno",
+        "Do polonês"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que tempero em pó tem um nome que veio do húngaro?",
+       "a": "Páprica",
+       "w": [
+        "Baunilha",
+        "Canela",
+        "Gengibre"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "As línguas de quais povos são as mais próximas do húngaro?",
+      "a": "Khanty e mansi, da Sibéria",
+      "w": [
+       "Bascos e catalães, da Espanha",
+       "Tchecos e eslovacos",
+       "Turcos e tártaros"
+      ],
+      "x": "Os antepassados dos húngaros vieram de além dos montes Urais há mais de mil anos. Os khanty e os mansi vivem na Sibéria ocidental, e palavras como «peixe» e «mão» ainda são parecidas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "icelandic",
+     "e": "🇮🇸",
+     "name": "Islandês",
+     "fact": "O islandês mudou tão pouco que os islandeses conseguem ler sagas escritas há 800 anos. Para coisas novas, eles criam palavras próprias.",
+     "qs": [
+      {
+       "q": "Por que os islandeses conseguem ler sagas escritas há 800 anos?",
+       "a": "A língua quase não mudou",
+       "w": [
+        "As sagas são desenhos",
+        "As sagas estão em inglês",
+        "Todos aprendem latim"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De onde vem o sobrenome da maioria dos islandeses?",
+       "a": "Do nome do pai ou da mãe",
+       "w": [
+        "Da cidade natal",
+        "Da profissão",
+        "Do mês de nascimento"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que duas palavras os islandeses juntaram para dizer «computador», «tölva»?",
+      "a": "«Número» e «profetisa»",
+      "w": [
+       "«Esperta» e «caixa»",
+       "«Rápida» e «mesa»",
+       "«Luz» e «janela»"
+      ],
+      "x": "«Tala» é «número», e «völva» é uma «profetisa» das velhas sagas. Assim eles evitam palavras estrangeiras: telefone é «sími», de uma palavra antiga que queria dizer «fio».",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tokpisin",
+     "e": "🏝️",
+     "name": "Tok pisin",
+     "fact": "Em Papua-Nova Guiné há centenas de línguas, e as pessoas têm uma em comum: o tok pisin. Ele nasceu de um inglês simplificado.",
+     "qs": [
+      {
+       "q": "De que língua vem a maioria das palavras do tok pisin?",
+       "a": "Do inglês",
+       "w": [
+        "Do chinês",
+        "Do russo",
+        "Do árabe"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Por que o povo de Papua-Nova Guiné precisava do tok pisin?",
+       "a": "Para conversar entre tribos",
+       "w": [
+        "Para escrever poemas",
+        "Para falar com animais",
+        "Para guardar segredos"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "O que quer dizer em tok pisin «gras bilong het», «grama da cabeça»?",
+      "a": "Cabelo",
+      "w": [
+       "Chapéu",
+       "Pensamentos",
+       "Travesseiro"
+      ],
+      "x": "Em inglês soaria como «grass belong head». Barba é «gras bilong fes», «grama do rosto», e hospital é «haus sik», «casa dos doentes».",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Brincadeiras com palavras",
+   "items": [
+    {
+     "id": "palindrome",
+     "e": "🪞",
+     "name": "Palíndromo",
+     "fact": "Um palíndromo se lê igual de frente para trás e de trás para a frente. Um famoso em português é «Socorram-me, subi no ônibus em Marrocos».",
+     "qs": [
+      {
+       "q": "Qual destas palavras é um palíndromo?",
+       "a": "Arara",
+       "w": [
+        "Escola",
+        "Jardim",
+        "Janela"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como se chama uma frase que se lê igual nos dois sentidos?",
+       "a": "Palíndromo",
+       "w": [
+        "Anagrama",
+        "Trocadilho",
+        "Trava-língua"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "O que quer dizer o palíndromo finlandês «saippuakauppias»?",
+      "a": "Vendedor de sabão",
+      "w": [
+       "Rena",
+       "Estrada na floresta",
+       "Brisa do mar"
+      ],
+      "x": "«Saippua» é «sabão», e «kauppias», «vendedor». Os finlandeses esticam ainda mais: «saippuakivikauppias», com 19 letras, é quem vende pedra-sabão.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pangram",
+     "e": "🦊",
+     "name": "Pangrama",
+     "fact": "Um pangrama é uma frase curta que usa todas as letras do alfabeto. Um conhecido em português, só sem K, W e Y, é «Um pequeno jabuti xereta viu dez cegonhas felizes».",
+     "qs": [
+      {
+       "q": "O que o pangrama «Um pequeno jabuti xereta viu dez cegonhas felizes» tem de especial?",
+       "a": "Usa todas as letras, menos K, W e Y",
+       "w": [
+        "Pode ser lido de trás para a frente",
+        "Cada palavra rima com a seguinte",
+        "Foi escrito por Machado de Assis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Para que servem mais os pangramas no computador?",
+       "a": "Para mostrar como é uma fonte",
+       "w": [
+        "Para medir a velocidade da internet",
+        "Para testar o som",
+        "Para inventar uma senha"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Quem pula por cima do cachorro preguiçoso no pangrama inglês mais famoso?",
+      "a": "Uma rápida raposa marrom",
+      "w": [
+       "Um pequeno coelho cinza",
+       "Um velho cavalo branco",
+       "Um gordo gato laranja"
+      ],
+      "x": "«The quick brown fox jumps over the lazy dog» tem as 26 letras do alfabeto inglês. Com essa frase se testavam máquinas de escrever e linhas de telégrafo.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "longword",
+     "e": "📏",
+     "name": "As palavras mais longas",
+     "fact": "Em alemão e finlandês dá para juntar palavras quase sem fim. E no País de Gales há um vilarejo com um nome de 58 letras.",
+     "qs": [
+      {
+       "q": "Que língua é famosa pelas palavras compostas enormes?",
+       "a": "Alemão",
+       "w": [
+        "Chinês",
+        "Francês",
+        "Vietnamita"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Onde fica o vilarejo com nome de 58 letras que começa com Llanfairpwllgwyngyll?",
+       "a": "No País de Gales",
+       "w": [
+        "Na Islândia",
+        "Na Baviera",
+        "Na Nova Zelândia"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "De que tratava a lei alemã com nome de 63 letras, revogada em 2013?",
+      "a": "Da rotulagem da carne bovina",
+      "w": [
+       "Da velocidade nas estradas",
+       "De um imposto sobre cachorros",
+       "Das férias escolares"
+      ],
+      "x": "O nome começava com «Rindfleischetikettierungs…», e a lei tratava do controle da carne na época da doença da vaca louca. Quando foi revogada, os jornais se despediram da palavra mais longa das leis alemãs.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rooster",
+     "e": "🐓",
+     "name": "Como canta o galo",
+     "fact": "Os galos cantam igual em toda parte, mas as pessoas ouvem de jeitos diferentes. Em francês é «cocorico», e em japonês, «kokekokko».",
+     "qs": [
+      {
+       "q": "Como canta o galo em inglês?",
+       "a": "Cock-a-doodle-doo",
+       "w": [
+        "Bow-wow",
+        "Cocorico",
+        "Tweet-tweet"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que animal diz «wan-wan» em japonês?",
+       "a": "O cachorro",
+       "w": [
+        "A vaca",
+        "O gato",
+        "O sapo"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Como se chamam as palavras que imitam sons, como «miau», «bum» e «cocoricó»?",
+      "a": "Onomatopeias",
+      "w": [
+       "Sinônimos",
+       "Antônimos",
+       "Palíndromos"
+      ],
+      "x": "A palavra é grega e quer dizer «criação de nomes». Elas mudam de uma língua para outra porque cada uma tem o seu próprio conjunto de sons.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "weekdays",
+     "e": "🌙",
+     "name": "Dias da semana",
+     "fact": "Em muitas línguas os dias levam nomes de astros e deuses. O português é diferente: conta as «feiras», do latim «feria», dia de descanso religioso.",
+     "qs": [
+      {
+       "q": "Que dia da semana vem logo depois da quinta-feira?",
+       "a": "Sexta-feira",
+       "w": [
+        "Sábado",
+        "Quarta-feira",
+        "Terça-feira"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que quer dizer «feira» em «segunda-feira», do latim «feria»?",
+       "a": "Dia de descanso religioso",
+       "w": [
+        "Mercado de rua",
+        "Dia de trabalho",
+        "Festa da colheita"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que deus nórdico está escondido em «Thursday», quinta-feira em inglês?",
+      "a": "Thor",
+      "w": [
+       "Odin",
+       "Loki",
+       "Balder"
+      ],
+      "x": "Os romanos dedicaram esse dia a Júpiter, deus do raio, e os povos germânicos o trocaram pelo seu próprio deus do trovão, Thor. A quarta-feira, «Wednesday», ficou para Odin, e a segunda, «Monday», para a Lua.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "okay",
+     "e": "👌",
+     "name": "A palavra «OK»",
+     "fact": "«OK» é entendido em quase todos os países. Nasceu nos Estados Unidos no século XIX como uma piada de jornal.",
+     "qs": [
+      {
+       "q": "Em que país surgiu a palavra «OK»?",
+       "a": "Nos Estados Unidos",
+       "w": [
+        "No Japão",
+        "Na Espanha",
+        "Na Índia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que século surgiu a palavra «OK»?",
+       "a": "No XIX",
+       "w": [
+        "No XVII",
+        "No XII",
+        "No XXI"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "De que piada escrita vem, muito provavelmente, a palavra «OK»?",
+      "a": "De «oll korrect», «tudo certo» com erros",
+      "w": [
+       "De «old king», «velho rei»",
+       "De «only kids», «só crianças»",
+       "De «open kitchen», «cozinha aberta»"
+      ],
+      "x": "Em 1839 um jornal de Boston abreviou de brincadeira «all correct» escrito errado. Em 1840 os partidários do presidente Van Buren, apelidado de Old Kinderhook, adotaram a palavra.",
+      "lv": 4
+     }
+    }
+   ]
   }
  ]
 }

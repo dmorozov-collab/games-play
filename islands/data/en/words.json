@@ -1433,6 +1433,484 @@
      }
     }
    ]
+  },
+  {
+   "title": "Languages With a Past",
+   "items": [
+    {
+     "id": "latin",
+     "e": "🏛️",
+     "name": "Latin",
+     "fact": "Latin was spoken in ancient Rome. Italian, French, Spanish, Portuguese and Romanian all grew out of it.",
+     "qs": [
+      {
+       "q": "In which ancient state did people speak Latin?",
+       "a": "Rome",
+       "w": [
+        "Egypt",
+        "China",
+        "Persia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which of these languages comes from Latin?",
+       "a": "Romanian",
+       "w": [
+        "Hungarian",
+        "Bulgarian",
+        "Finnish"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "In which country might an ATM offer you a menu in Latin?",
+      "a": "Vatican City",
+      "w": [
+       "Greece",
+       "Mexico",
+       "San Marino"
+      ],
+      "x": "Latin is the official language of the Holy See. New Latin words are coined for modern things: a computer, for example, is instrumentum computatorium.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "hebrew",
+     "e": "🌱",
+     "name": "Hebrew",
+     "fact": "For almost two thousand years Hebrew was a language of books and prayers. In the late 19th century it became a spoken language again.",
+     "qs": [
+      {
+       "q": "In which country do people speak Hebrew today?",
+       "a": "Israel",
+       "w": [
+        "Turkey",
+        "Iran",
+        "India"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What makes the history of Hebrew unique?",
+       "a": "It was revived after centuries",
+       "w": [
+        "One poet invented it",
+        "Nobody ever wrote it down",
+        "It is only whispered"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Who became the first child in centuries to grow up with Hebrew as a native language?",
+      "a": "The son of Eliezer Ben-Yehuda",
+      "w": [
+       "The daughter of Theodor Herzl",
+       "The son of King Solomon",
+       "The grandson of Albert Einstein"
+      ],
+      "x": "Ben-Yehuda spoke only Hebrew to his son and coined missing words himself, such as \"dictionary\" and \"ice cream.\" He also began the first great dictionary of modern Hebrew.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sanskrit",
+     "e": "🪷",
+     "name": "Sanskrit",
+     "fact": "Sanskrit is an ancient language of India, used for sacred texts and huge epic poems. It's a distant relative of English, Greek and Latin.",
+     "qs": [
+      {
+       "q": "In which country did Sanskrit arise?",
+       "a": "India",
+       "w": [
+        "Japan",
+        "Greece",
+        "Mexico"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which ancient poem was written in Sanskrit?",
+       "a": "The Mahabharata",
+       "w": [
+        "The Iliad",
+        "The Aeneid",
+        "The Kalevala"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What was the ancient scholar Panini famous for?",
+      "a": "Describing Sanskrit grammar",
+      "w": [
+       "Inventing a kind of sandwich",
+       "Translating the Iliad",
+       "Measuring the Earth"
+      ],
+      "x": "More than two thousand years ago Panini described Sanskrit in almost 4,000 short rules. They are so exact that they're compared to a computer program. The sandwich has nothing to do with him.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hungarian",
+     "e": "🇭🇺",
+     "name": "Hungarian",
+     "fact": "Hungarian is unlike the languages of its neighbors. Its relatives are Finnish, Estonian and some languages of Siberia.",
+     "qs": [
+      {
+       "q": "Which of these languages is related to Hungarian?",
+       "a": "Finnish",
+       "w": [
+        "German",
+        "Romanian",
+        "Polish"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "The name of which ground spice came to English from Hungarian?",
+       "a": "Paprika",
+       "w": [
+        "Vanilla",
+        "Cinnamon",
+        "Ginger"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Whose languages are the closest relatives of Hungarian?",
+      "a": "The Khanty and Mansi of Siberia",
+      "w": [
+       "The Basques and Catalans of Spain",
+       "The Czechs and Slovaks",
+       "The Turks and Tatars"
+      ],
+      "x": "The ancestors of the Hungarians came to Europe from beyond the Ural Mountains over a thousand years ago. The Khanty and Mansi live in western Siberia, and some of their words, such as \"fish\" and \"hand,\" are still similar.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "icelandic",
+     "e": "🇮🇸",
+     "name": "Icelandic",
+     "fact": "Icelandic has changed so little that Icelanders can read sagas written down 800 years ago. For new things they coin words of their own.",
+     "qs": [
+      {
+       "q": "Why can Icelanders read sagas written down 800 years ago?",
+       "a": "Their language has hardly changed",
+       "w": [
+        "The sagas are drawn as pictures",
+        "The sagas are in English",
+        "Everyone there learns Latin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How do most Icelanders get their last name?",
+       "a": "From a parent's first name",
+       "w": [
+        "From their hometown",
+        "From their job",
+        "From their birth month"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which two words did Icelanders join to make tölva, their word for \"computer\"?",
+      "a": "\"Number\" and \"prophetess\"",
+      "w": [
+       "\"Smart\" and \"box\"",
+       "\"Fast\" and \"table\"",
+       "\"Light\" and \"window\""
+      ],
+      "x": "Tala is \"number\" and völva is a \"prophetess\" from the old sagas. This way Icelanders keep foreign words out: their telephone is sími, from an old word for \"thread.\"",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tokpisin",
+     "e": "🏝️",
+     "name": "Tok Pisin",
+     "fact": "Papua New Guinea has hundreds of languages, so people there share one: Tok Pisin. It grew out of simplified English.",
+     "qs": [
+      {
+       "q": "Which language gave Tok Pisin most of its words?",
+       "a": "English",
+       "w": [
+        "Chinese",
+        "Russian",
+        "Arabic"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why did the people of Papua New Guinea need Tok Pisin?",
+       "a": "To talk between tribes",
+       "w": [
+        "To write poetry",
+        "To speak to animals",
+        "To keep secrets"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What does gras bilong het, \"grass of the head,\" mean in Tok Pisin?",
+      "a": "Hair",
+      "w": [
+       "A hat",
+       "Thoughts",
+       "A pillow"
+      ],
+      "x": "Say it aloud and you'll hear \"grass belong head.\" A beard is gras bilong fes, \"grass of the face,\" and a hospital is haus sik, \"sick house.\"",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Word Games",
+   "items": [
+    {
+     "id": "palindrome",
+     "e": "🪞",
+     "name": "Palindrome",
+     "fact": "A palindrome reads the same forward and backward. A famous one is \"A man, a plan, a canal: Panama!\"",
+     "qs": [
+      {
+       "q": "Which of these words is a palindrome?",
+       "a": "Racecar",
+       "w": [
+        "School",
+        "Garden",
+        "Window"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What do you call a phrase reading the same both ways?",
+       "a": "A palindrome",
+       "w": [
+        "An anagram",
+        "A pun",
+        "A tongue twister"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What does the Finnish palindrome saippuakauppias mean?",
+      "a": "Soap seller",
+      "w": [
+       "Reindeer",
+       "Forest road",
+       "Sea breeze"
+      ],
+      "x": "Saippua is \"soap\" and kauppias is \"seller.\" Finns can stretch it even further: saippuakivikauppias, 19 letters, is a seller of soapstone.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pangram",
+     "e": "🦊",
+     "name": "Pangram",
+     "fact": "A pangram is a short sentence that uses every letter of the alphabet. In English it's \"The quick brown fox jumps over the lazy dog.\"",
+     "qs": [
+      {
+       "q": "What is special about the pangram \"The quick brown fox jumps over the lazy dog\"?",
+       "a": "It has every letter of the alphabet",
+       "w": [
+        "It reads the same backward",
+        "All its words start alike",
+        "Shakespeare wrote it"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What are pangrams most often used for on a computer?",
+       "a": "To show what a font looks like",
+       "w": [
+        "To measure internet speed",
+        "To test the speakers",
+        "To make up a password"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What do you pack \"my box\" with in another famous English pangram?",
+      "a": "Five dozen liquor jugs",
+      "w": [
+       "Six old silver spoons",
+       "Ten big lazy cats",
+       "Four quiet zebras"
+      ],
+      "x": "\"Pack my box with five dozen liquor jugs\" also has all 26 letters and is even shorter than the one about the fox. Such sentences were used to test typewriters and telegraph lines.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "longword",
+     "e": "📏",
+     "name": "Longest Words",
+     "fact": "In German and Finnish you can glue words together almost without end. And Wales has a village whose name has 58 letters.",
+     "qs": [
+      {
+       "q": "Which language is famous for very long compound words?",
+       "a": "German",
+       "w": [
+        "Chinese",
+        "French",
+        "Vietnamese"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where is the village with a 58-letter name starting with Llanfairpwllgwyngyll?",
+       "a": "Wales",
+       "w": [
+        "Iceland",
+        "Bavaria",
+        "New Zealand"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What was the German law with a 63-letter name, repealed in 2013, about?",
+      "a": "Beef labeling checks",
+      "w": [
+       "Highway speed limits",
+       "A tax on dogs",
+       "School vacations"
+      ],
+      "x": "The law's name began with Rindfleischetikettierungs… and dealt with beef checks in the days of mad cow disease. When it was repealed, newspapers said goodbye to the longest word in German law.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rooster",
+     "e": "🐓",
+     "name": "What the Rooster Says",
+     "fact": "Roosters crow alike everywhere, but people hear them differently. In French it's \"cocorico,\" in Japanese \"kokekokko.\"",
+     "qs": [
+      {
+       "q": "What does a rooster say in English?",
+       "a": "Cock-a-doodle-doo",
+       "w": [
+        "Bow-wow",
+        "Cocorico",
+        "Tweet-tweet"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which animal says \"wan-wan\" in Japanese?",
+       "a": "A dog",
+       "w": [
+        "A cow",
+        "A cat",
+        "A frog"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What do we call words that imitate sounds, like \"meow,\" \"boom\" or \"buzz\"?",
+      "a": "Onomatopoeia",
+      "w": [
+       "Synonyms",
+       "Antonyms",
+       "Palindromes"
+      ],
+      "x": "The word is Greek and means \"making names.\" Sound words differ between languages because each language has its own set of sounds.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "weekdays",
+     "e": "🌙",
+     "name": "Days of the Week",
+     "fact": "In many languages the days of the week are named after heavenly bodies and gods. English days honor the Sun, the Moon, Saturn and the gods of the North.",
+     "qs": [
+      {
+       "q": "Which day of the week is named after the Moon?",
+       "a": "Monday",
+       "w": [
+        "Friday",
+        "Tuesday",
+        "Thursday"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which planet is Saturday named after?",
+       "a": "Saturn",
+       "w": [
+        "Jupiter",
+        "Mars",
+        "Venus"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which Norse god is hidden in the word Wednesday?",
+      "a": "Odin",
+      "w": [
+       "Thor",
+       "Loki",
+       "Balder"
+      ],
+      "x": "Odin was called Woden in Old English, so Wednesday is \"Woden's day.\" The next day, Thursday, went to Thor the thunderer, and Friday to the goddess Frigg.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "okay",
+     "e": "👌",
+     "name": "The Word \"OK\"",
+     "fact": "\"OK\" is understood in almost every country. It was born in America in the 19th century as a newspaper joke.",
+     "qs": [
+      {
+       "q": "In which country did the word \"OK\" appear?",
+       "a": "The United States",
+       "w": [
+        "Japan",
+        "Spain",
+        "India"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which century did the word \"OK\" appear?",
+       "a": "The 19th",
+       "w": [
+        "The 17th",
+        "The 12th",
+        "The 21st"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which joke spelling is the most likely source of \"OK\"?",
+      "a": "Oll korrect",
+      "w": [
+       "Old king",
+       "Only kids",
+       "Open kitchen"
+      ],
+      "x": "In 1839 a Boston paper jokingly shortened a misspelled \"all correct.\" In 1840 supporters of President Martin Van Buren, nicknamed Old Kinderhook, picked the word up.",
+      "lv": 4
+     }
+    }
+   ]
   }
  ]
 }

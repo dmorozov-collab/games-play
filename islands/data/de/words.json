@@ -1433,6 +1433,484 @@
      }
     }
    ]
+  },
+  {
+   "title": "Sprachen mit Geschichte",
+   "items": [
+    {
+     "id": "latin",
+     "e": "🏛️",
+     "name": "Latein",
+     "fact": "Latein sprach man im alten Rom. Daraus entstanden Italienisch, Französisch, Spanisch, Portugiesisch und Rumänisch.",
+     "qs": [
+      {
+       "q": "In welchem antiken Staat sprach man Latein?",
+       "a": "In Rom",
+       "w": [
+        "In Ägypten",
+        "In China",
+        "In Persien"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche dieser Sprachen stammt vom Latein ab?",
+       "a": "Rumänisch",
+       "w": [
+        "Ungarisch",
+        "Bulgarisch",
+        "Finnisch"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "In welchem Staat kann ein Geldautomat ein Menü auf Latein anbieten?",
+      "a": "Im Vatikan",
+      "w": [
+       "In Griechenland",
+       "In Mexiko",
+       "In San Marino"
+      ],
+      "x": "Latein ist die Amtssprache des Heiligen Stuhls. Für neue Dinge erfindet man neue Wörter: Ein Computer heißt zum Beispiel „instrumentum computatorium“.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "hebrew",
+     "e": "🌱",
+     "name": "Hebräisch",
+     "fact": "Fast zweitausend Jahre lang war Hebräisch die Sprache der Bücher und Gebete. Ende des 19. Jahrhunderts wurde es wieder zur gesprochenen Sprache.",
+     "qs": [
+      {
+       "q": "In welchem Land spricht man heute Hebräisch?",
+       "a": "In Israel",
+       "w": [
+        "In der Türkei",
+        "Im Iran",
+        "In Indien"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was ist an der Geschichte des Hebräischen einzigartig?",
+       "a": "Es lebte nach Jahrhunderten wieder auf",
+       "w": [
+        "Ein einzelner Dichter erfand es",
+        "Niemand schrieb es jemals auf",
+        "Man flüstert es nur"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wer war seit Jahrhunderten das erste Kind mit Hebräisch als Muttersprache?",
+      "a": "Der Sohn von Elieser Ben-Jehuda",
+      "w": [
+       "Die Tochter von Theodor Herzl",
+       "Der Sohn von König Salomo",
+       "Der Enkel von Albert Einstein"
+      ],
+      "x": "Ben-Jehuda sprach mit seinem Sohn nur Hebräisch und erfand fehlende Wörter selbst, etwa „Wörterbuch“ und „Eis“. Er begann auch das erste große Wörterbuch des modernen Hebräisch.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sanskrit",
+     "e": "🪷",
+     "name": "Sanskrit",
+     "fact": "Sanskrit ist eine alte Sprache Indiens, in der heilige Texte und riesige Epen verfasst sind. Es ist entfernt mit Deutsch, Griechisch und Latein verwandt.",
+     "qs": [
+      {
+       "q": "In welchem Land entstand Sanskrit?",
+       "a": "In Indien",
+       "w": [
+        "In Japan",
+        "In Griechenland",
+        "In Mexiko"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches alte Epos ist auf Sanskrit verfasst?",
+       "a": "Das „Mahabharata“",
+       "w": [
+        "Die „Ilias“",
+        "Die „Aeneis“",
+        "Das „Kalevala“"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Wofür ist der antike Gelehrte Panini berühmt?",
+      "a": "Er beschrieb die Sanskrit-Grammatik",
+      "w": [
+       "Er erfand ein belegtes Brötchen",
+       "Er übersetzte die „Ilias“",
+       "Er maß den Umfang der Erde"
+      ],
+      "x": "Vor mehr als zweitausend Jahren beschrieb Panini Sanskrit in fast 4.000 kurzen Regeln. Sie sind so genau, dass man sie mit einem Computerprogramm vergleicht. Mit dem Brötchen hat er nichts zu tun.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hungarian",
+     "e": "🇭🇺",
+     "name": "Ungarisch",
+     "fact": "Ungarisch ähnelt den Sprachen der Nachbarn nicht. Verwandt ist es mit Finnisch, Estnisch und einigen Sprachen Sibiriens.",
+     "qs": [
+      {
+       "q": "Mit welcher dieser Sprachen ist Ungarisch verwandt?",
+       "a": "Mit Finnisch",
+       "w": [
+        "Mit Deutsch",
+        "Mit Rumänisch",
+        "Mit Polnisch"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welches Fahrzeug verdankt seinen Namen dem ungarischen Dorf Kocs?",
+       "a": "Die Kutsche",
+       "w": [
+        "Der Schlitten",
+        "Das Kanu",
+        "Der Karren"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Die Sprachen welcher Völker sind dem Ungarischen am nächsten?",
+      "a": "Chanten und Mansen in Sibirien",
+      "w": [
+       "Basken und Katalanen in Spanien",
+       "Tschechen und Slowaken",
+       "Türken und Tataren"
+      ],
+      "x": "Die Vorfahren der Ungarn kamen vor über tausend Jahren von jenseits des Urals nach Europa. Chanten und Mansen leben in Westsibirien, und Wörter wie „Fisch“ und „Hand“ klingen dort noch immer ähnlich.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "icelandic",
+     "e": "🇮🇸",
+     "name": "Isländisch",
+     "fact": "Isländisch hat sich so wenig verändert, dass Isländer 800 Jahre alte Sagas lesen können. Für neue Dinge erfinden sie eigene Wörter.",
+     "qs": [
+      {
+       "q": "Warum können Isländer 800 Jahre alte Sagas lesen?",
+       "a": "Ihre Sprache blieb fast gleich",
+       "w": [
+        "Die Sagas sind gemalt",
+        "Die Sagas sind auf Englisch",
+        "Alle lernen Latein"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Woher haben die meisten Isländer ihren Nachnamen?",
+       "a": "Vom Vornamen eines Elternteils",
+       "w": [
+        "Vom Namen ihrer Heimatstadt",
+        "Von ihrem Beruf",
+        "Von ihrem Geburtsmonat"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Aus welchen zwei Wörtern bildeten die Isländer „tölva“, ihr Wort für Computer?",
+      "a": "„Zahl“ und „Seherin“",
+      "w": [
+       "„Klug“ und „Kiste“",
+       "„Schnell“ und „Tisch“",
+       "„Licht“ und „Fenster“"
+      ],
+      "x": "„Tala“ heißt „Zahl“, und „völva“ ist die „Seherin“ der alten Sagas. So halten die Isländer Fremdwörter fern: Das Telefon heißt „sími“, nach einem alten Wort für „Faden“.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tokpisin",
+     "e": "🏝️",
+     "name": "Tok Pisin",
+     "fact": "In Papua-Neuguinea gibt es Hunderte Sprachen, und die Menschen teilen sich eine gemeinsame: Tok Pisin. Sie entstand aus vereinfachtem Englisch.",
+     "qs": [
+      {
+       "q": "Aus welcher Sprache stammen die meisten Wörter des Tok Pisin?",
+       "a": "Englisch",
+       "w": [
+        "Chinesisch",
+        "Russisch",
+        "Arabisch"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wozu brauchten die Menschen in Papua-Neuguinea Tok Pisin?",
+       "a": "Zum Reden zwischen den Stämmen",
+       "w": [
+        "Zum Dichten von Liedern",
+        "Zum Sprechen mit Tieren",
+        "Zum Bewahren von Geheimnissen"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was bedeutet „gras bilong het“, „Gras des Kopfes“, auf Tok Pisin?",
+      "a": "Haare",
+      "w": [
+       "Hut",
+       "Gedanken",
+       "Kissen"
+      ],
+      "x": "Auf Englisch klänge das wie „grass belong head“. Der Bart heißt „gras bilong fes“, „Gras des Gesichts“, und das Krankenhaus „haus sik“. Einige Wörter kamen sogar aus dem Deutschen, denn der Nordosten Neuguineas war bis 1914 deutsche Kolonie.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Spiele mit Wörtern",
+   "items": [
+    {
+     "id": "palindrome",
+     "e": "🪞",
+     "name": "Palindrom",
+     "fact": "Ein Palindrom liest sich vorwärts und rückwärts gleich. Ein bekanntes deutsches Beispiel ist „Reliefpfeiler“.",
+     "qs": [
+      {
+       "q": "Welches dieser Wörter ist ein Palindrom?",
+       "a": "Rentner",
+       "w": [
+        "Schule",
+        "Garten",
+        "Fenster"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie nennt man einen Satz, der sich in beide Richtungen gleich liest?",
+       "a": "Palindrom",
+       "w": [
+        "Anagramm",
+        "Kalauer",
+        "Zungenbrecher"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was bedeutet das finnische Palindrom „saippuakauppias“?",
+      "a": "Seifenhändler",
+      "w": [
+       "Rentier",
+       "Waldweg",
+       "Meeresbrise"
+      ],
+      "x": "„Saippua“ heißt „Seife“ und „kauppias“ „Händler“. Die Finnen können es noch verlängern: „saippuakivikauppias“ mit 19 Buchstaben ist ein Händler für Speckstein.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pangram",
+     "e": "🦊",
+     "name": "Pangramm",
+     "fact": "Ein Pangramm ist ein kurzer Satz mit allen Buchstaben des Alphabets. Auf Deutsch kennt man „Franz jagt im komplett verwahrlosten Taxi quer durch Bayern“.",
+     "qs": [
+      {
+       "q": "Was ist am Pangramm „Franz jagt im komplett verwahrlosten Taxi quer durch Bayern“ besonders?",
+       "a": "Es enthält alle Buchstaben von A bis Z",
+       "w": [
+        "Es liest sich rückwärts genauso",
+        "Alle Wörter reimen sich aufeinander",
+        "Es stammt aus Goethes „Faust“"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wozu dienen Pangramme am Computer meistens?",
+       "a": "Zum Zeigen einer Schriftart",
+       "w": [
+        "Zum Messen des Internets",
+        "Zum Testen der Lautsprecher",
+        "Zum Ausdenken von Passwörtern"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wer springt im berühmtesten englischen Pangramm über den faulen Hund?",
+      "a": "Ein flinker brauner Fuchs",
+      "w": [
+       "Ein kleines graues Kaninchen",
+       "Ein altes weißes Pferd",
+       "Ein dicker roter Kater"
+      ],
+      "x": "„The quick brown fox jumps over the lazy dog“ enthält alle 26 Buchstaben des englischen Alphabets. Mit dem Satz testete man Schreibmaschinen und Telegrafenleitungen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "longword",
+     "e": "📏",
+     "name": "Die längsten Wörter",
+     "fact": "Im Deutschen und Finnischen kann man Wörter fast endlos zusammensetzen. Und in Wales gibt es ein Dorf, dessen Name 58 Buchstaben hat.",
+     "qs": [
+      {
+       "q": "Wie nennt man Wörter wie „Donaudampfschifffahrt“, die aus mehreren Wörtern bestehen?",
+       "a": "Komposita",
+       "w": [
+        "Synonyme",
+        "Verben",
+        "Palindrome"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo liegt das Dorf mit dem 58 Buchstaben langen Namen, der mit Llanfairpwllgwyngyll beginnt?",
+       "a": "In Wales",
+       "w": [
+        "Auf Island",
+        "In Bayern",
+        "In Neuseeland"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Worum ging es im deutschen Gesetz mit dem 63 Buchstaben langen Namen, das 2013 aufgehoben wurde?",
+      "a": "Um das Etikettieren von Rindfleisch",
+      "w": [
+       "Um Tempolimits auf der Autobahn",
+       "Um die Steuer für Hunde",
+       "Um die Dauer der Schulferien"
+      ],
+      "x": "Es war das „Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz“ aus Mecklenburg-Vorpommern. Es regelte Kontrollen aus der Zeit des Rinderwahns. Als es aufgehoben wurde, verabschiedeten Zeitungen das längste Wort der deutschen Gesetze.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rooster",
+     "e": "🐓",
+     "name": "Wie der Hahn kräht",
+     "fact": "Hähne krähen überall gleich, aber die Menschen hören sie verschieden. Auf Französisch heißt es „cocorico“, auf Japanisch „kokekokko“.",
+     "qs": [
+      {
+       "q": "Wie kräht der Hahn auf Englisch?",
+       "a": "Cock-a-doodle-doo",
+       "w": [
+        "Bow-wow",
+        "Cocorico",
+        "Tweet-tweet"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Tier macht auf Japanisch „wan-wan“?",
+       "a": "Der Hund",
+       "w": [
+        "Die Kuh",
+        "Die Katze",
+        "Der Frosch"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Wie nennt man Wörter, die Geräusche nachahmen, wie „miau“, „bumm“ oder „kikeriki“?",
+      "a": "Onomatopoetika",
+      "w": [
+       "Synonyme",
+       "Antonyme",
+       "Palindrome"
+      ],
+      "x": "Das Wort ist griechisch, auf Deutsch sagt man auch Lautmalerei. Solche Wörter unterscheiden sich von Sprache zu Sprache, weil jede ihren eigenen Vorrat an Lauten hat.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "weekdays",
+     "e": "🌙",
+     "name": "Wochentage",
+     "fact": "In vielen Sprachen heißen die Wochentage nach Himmelskörpern und Göttern. Im Deutschen stecken Sonne, Mond und germanische Götter darin.",
+     "qs": [
+      {
+       "q": "Nach welchem Himmelskörper ist der Montag benannt?",
+       "a": "Nach dem Mond",
+       "w": [
+        "Nach dem Mars",
+        "Nach der Venus",
+        "Nach dem Saturn"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Nach welchem Gott ist der Donnerstag benannt?",
+       "a": "Nach Donar",
+       "w": [
+        "Nach Wotan",
+        "Nach Loki",
+        "Nach Balder"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welcher Gott steckt im englischen „Wednesday“, während wir einfach „Mittwoch“ sagen?",
+      "a": "Odin",
+      "w": [
+       "Thor",
+       "Loki",
+       "Balder"
+      ],
+      "x": "Auf Altenglisch hieß Odin „Woden“, der Mittwoch war also „Wodens Tag“. Im Deutschen setzte sich der Name „Mitte der Woche“ durch, vermutlich um den heidnischen Gott zu vermeiden. Donar ist der deutsche Name des Donnergottes Thor.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "okay",
+     "e": "👌",
+     "name": "Das Wort „OK“",
+     "fact": "„OK“ versteht man in fast jedem Land. Es entstand im 19. Jahrhundert in Amerika als Zeitungsscherz.",
+     "qs": [
+      {
+       "q": "In welchem Land entstand das Wort „OK“?",
+       "a": "In den USA",
+       "w": [
+        "In Japan",
+        "In Spanien",
+        "In Indien"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Jahrhundert entstand das Wort „OK“?",
+       "a": "Im 19.",
+       "w": [
+        "Im 17.",
+        "Im 12.",
+        "Im 21."
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Von welcher Scherzschreibweise stammt das Wort „OK“ höchstwahrscheinlich?",
+      "a": "Oll korrect",
+      "w": [
+       "Old king",
+       "Only kids",
+       "Open kitchen"
+      ],
+      "x": "1839 kürzte eine Bostoner Zeitung zum Spaß ein falsch geschriebenes „all correct“ („alles richtig“) ab. 1840 übernahmen es die Anhänger von Präsident Van Buren, der den Spitznamen Old Kinderhook trug.",
+      "lv": 4
+     }
+    }
+   ]
   }
  ]
 }

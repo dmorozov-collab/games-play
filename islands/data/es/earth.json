@@ -1433,6 +1433,484 @@
      }
     }
    ]
+  },
+  {
+   "title": "Islas y costas",
+   "items": [
+    {
+     "id": "galapagos",
+     "e": "🐢",
+     "name": "Islas Galápagos",
+     "fact": "Las Galápagos son islas volcánicas del Pacífico. Lo que Darwin vio allí le ayudó a crear la teoría de la evolución.",
+     "qs": [
+      {
+       "q": "¿A qué país pertenecen las islas Galápagos?",
+       "a": "A Ecuador",
+       "w": [
+        "A México",
+        "A Australia",
+        "A España"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué científico visitó las islas Galápagos en 1835?",
+       "a": "Charles Darwin",
+       "w": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Louis Pasteur"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué hacen las iguanas marinas de las Galápagos que no hace ningún otro lagarto?",
+      "a": "Bucean en el mar en busca de algas",
+      "w": [
+       "Planean de árbol en árbol",
+       "Construyen presas en los ríos",
+       "Brillan en la oscuridad"
+      ],
+      "x": "Las iguanas marinas son los únicos lagartos que se alimentan en el mar. La sal que les sobra la «estornudan» por la nariz.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "madagascar",
+     "e": "🐒",
+     "name": "Madagascar",
+     "fact": "Madagascar es la cuarta isla más grande del mundo. Se separó de los continentes hace tanto que la mayoría de sus animales no viven en ningún otro lugar.",
+     "qs": [
+      {
+       "q": "¿Qué animales viven en libertad solo en Madagascar y en islitas cercanas?",
+       "a": "Los lémures",
+       "w": [
+        "Los koalas",
+        "Los perezosos",
+        "Los pandas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Frente a las costas de qué continente está la isla de Madagascar?",
+       "a": "África",
+       "w": [
+        "América del Sur",
+        "Australia",
+        "Europa"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿De qué país actual se separó Madagascar por última vez, hace unos 88 millones de años?",
+      "a": "De la India",
+      "w": [
+       "De Brasil",
+       "De Australia",
+       "De Japón"
+      ],
+      "x": "Primero Madagascar y la India se separaron juntas de África. Luego la India viajó al norte y chocó con Asia, y Madagascar se quedó sola.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "socotra",
+     "e": "🌳",
+     "name": "Socotra",
+     "fact": "Socotra es una isla del océano Índico que parece de otro planeta. Sus árboles de sangre de dragón parecen paraguas abiertos.",
+     "qs": [
+      {
+       "q": "¿A qué se parecen los árboles de sangre de dragón de Socotra?",
+       "a": "A paraguas abiertos",
+       "w": [
+        "A botellas gordas",
+        "A velas altas",
+        "A anclas del revés"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿A qué país pertenece la isla de Socotra?",
+       "a": "A Yemen",
+       "w": [
+        "A la India",
+        "A Egipto",
+        "A Grecia"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "¿Qué es la «sangre de dragón» que se exporta desde Socotra hace siglos?",
+      "a": "Resina roja de un árbol",
+      "w": [
+       "Zumo de bayas",
+       "Tinte de conchas marinas",
+       "Vino"
+      ],
+      "x": "Al cortar la corteza del árbol brota una resina rojo oscuro. Se usaba para curar heridas, teñir telas y, según algunos, barnizar violines. En Canarias crece un pariente suyo: el drago.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "surtsey",
+     "e": "🌋",
+     "name": "Isla de Surtsey",
+     "fact": "En 1963 surgió del mar una isla nueva frente a Islandia, creada por un volcán submarino. La llamaron Surtsey.",
+     "qs": [
+      {
+       "q": "¿Cómo apareció la isla de Surtsey?",
+       "a": "La creó un volcán submarino",
+       "w": [
+        "La construyó la gente",
+        "Se desprendió de Groenlandia",
+        "La formó un río"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quién puede desembarcar en la isla de Surtsey?",
+       "a": "Solo científicos",
+       "w": [
+        "Todos los turistas",
+        "Solo pescadores",
+        "Solo niños"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué planta sorprendió a los científicos en Surtsey, aunque no podía haber llegado sola?",
+      "a": "Una tomatera",
+      "w": [
+       "Un cactus",
+       "Una piña",
+       "Un girasol"
+      ],
+      "x": "La isla está cerrada para observar cómo la vida ocupa por sí sola la lava desnuda. La tomatera creció donde un visitante había usado la lava como baño a escondidas: las semillas habían pasado por su estómago. La arrancaron enseguida.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "atoll",
+     "e": "🏝️",
+     "name": "Atolón",
+     "fact": "Un atolón es una isla de coral en forma de anillo con una laguna dentro. Todo un país, las Maldivas, está hecho de atolones.",
+     "qs": [
+      {
+       "q": "¿Qué forma tiene un atolón?",
+       "a": "De anillo",
+       "w": [
+        "De triángulo",
+        "De cruz",
+        "De espiral"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué destacan las Maldivas entre todos los países?",
+       "a": "Es el país más bajo",
+       "w": [
+        "Es el país más frío",
+        "Tiene el pico más alto",
+        "Tiene el río más largo"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Según la teoría de Darwin, ¿qué había antes en el lugar de la laguna de un atolón?",
+      "a": "Un volcán",
+      "w": [
+       "Un glaciar",
+       "Una ciudad",
+       "Un lago de agua dulce"
+      ],
+      "x": "Los corales crecen alrededor de una isla volcánica. El volcán se hunde poco a poco y los corales siguen creciendo hacia arriba, hasta que solo queda el anillo. En los años cincuenta se perforó el atolón Enewetak y bajo el coral apareció roca volcánica.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "fjord",
+     "e": "🚣",
+     "name": "Fiordos",
+     "fact": "Un fiordo es un brazo de mar estrecho y profundo entre paredes de roca. Noruega es el país más famoso por ellos.",
+     "qs": [
+      {
+       "q": "¿Qué país es el más famoso por sus fiordos?",
+       "a": "Noruega",
+       "w": [
+        "Egipto",
+        "Polonia",
+        "Cuba"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué excavó los valles que se convirtieron en fiordos?",
+       "a": "Los glaciares",
+       "w": [
+        "El viento",
+        "Los ríos subterráneos",
+        "Los meteoritos"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué profundidad máxima tiene más o menos el Sognefjord, el fiordo más largo de Noruega?",
+      "a": "1300 metros",
+      "w": [
+       "30 metros",
+       "130 metros",
+       "13 kilómetros"
+      ],
+      "x": "El Sognefjord entra más de 200 kilómetros en la tierra. Un glaciar excavó el fondo muy por debajo del nivel del mar y, cuando se derritió, el océano inundó el valle.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Tesoros y cicatrices de la Tierra",
+   "items": [
+    {
+     "id": "ruby",
+     "e": "💍",
+     "name": "Rubí y zafiro",
+     "fact": "El rubí y el zafiro son el mismo mineral, el corindón. El color depende de pequeñísimas impurezas.",
+     "qs": [
+      {
+       "q": "¿De qué color es el rubí?",
+       "a": "Rojo",
+       "w": [
+        "Verde",
+        "Azul",
+        "Negro"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué tienen en común el rubí y el zafiro?",
+       "a": "Son el mismo mineral",
+       "w": [
+        "Están hechos de vidrio",
+        "Solo se hallan en el mar",
+        "Son más blandos que la tiza"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué resultó ser el famoso «Rubí del Príncipe Negro» de la corona británica?",
+      "a": "Una espinela",
+      "w": [
+       "Un vidrio",
+       "Un granate",
+       "Un ámbar"
+      ],
+      "x": "Durante siglos nadie distinguía la espinela roja del rubí. La piedra, casi del tamaño de un huevo de gallina, perteneció según la tradición al rey Pedro I de Castilla antes de llegar a Inglaterra.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "opal",
+     "e": "🌈",
+     "name": "Ópalo",
+     "fact": "El ópalo brilla con todos los colores del arcoíris. La mayoría de los ópalos preciosos se extrae en Australia.",
+     "qs": [
+      {
+       "q": "¿Qué país es el más famoso por sus minas de ópalo?",
+       "a": "Australia",
+       "w": [
+        "Islandia",
+        "Alemania",
+        "Japón"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué hace tan bello al ópalo precioso?",
+       "a": "Lanza destellos de colores",
+       "w": [
+        "Brilla en la oscuridad",
+        "Es claro como el agua",
+        "Cambia de forma"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué mucha gente de Coober Pedy, la capital del ópalo, vive bajo tierra?",
+      "a": "Para escapar del calor",
+      "w": [
+       "Para huir de los cocodrilos",
+       "Para guardar los ópalos del sol",
+       "Está prohibido construir arriba"
+      ],
+      "x": "En verano este pueblo australiano supera los 45 °C, pero en las casas excavadas en la roca hay unos 24 °C todo el año. Bajo tierra hay incluso iglesias y un hotel.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "coal",
+     "e": "🔥",
+     "name": "Carbón",
+     "fact": "El carbón es lo que queda de antiguos bosques pantanosos, aplastados bajo tierra durante millones de años. En él aparecen huellas de hojas.",
+     "qs": [
+      {
+       "q": "¿De qué se formó el carbón mineral?",
+       "a": "De plantas antiguas",
+       "w": [
+        "De lava endurecida",
+        "De huesos de dinosaurio",
+        "De sal marina"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué se encuentra a veces en los trozos de carbón mineral?",
+       "a": "Huellas de hojas",
+       "w": [
+        "Pisadas humanas",
+        "Conchas marinas",
+        "Cristales de hielo"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué se marchó la gente de Centralia, un pueblo de Estados Unidos?",
+      "a": "Debajo arde el carbón",
+      "w": [
+       "Lo inundó un río",
+       "Se quedó sin agua",
+       "Le cayó un meteorito"
+      ],
+      "x": "El fuego arde desde 1962. Seguramente empezó en un basurero y pasó a las vetas de carbón. Nadie pudo apagarlo, y queda carbón para muchas décadas más.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "barringer",
+     "e": "☄️",
+     "name": "Cráter de Arizona",
+     "fact": "Hace unos 50 000 años cayó en Arizona un meteorito de hierro. Dejó un cráter de más de un kilómetro de ancho.",
+     "qs": [
+      {
+       "q": "¿Qué formó el gran cráter Barringer, en Arizona?",
+       "a": "El impacto de un meteorito",
+       "w": [
+        "La explosión de un volcán",
+        "Un terremoto",
+        "Una prueba nuclear"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quiénes se entrenaron en el cráter de Arizona en los años sesenta?",
+       "a": "Los astronautas del Apolo",
+       "w": [
+        "Los escaladores del Everest",
+        "Los buzos de la Marina",
+        "Los esquiadores olímpicos"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué buscó en vano Daniel Barringer bajo el cráter de Arizona durante casi 30 años?",
+      "a": "Un meteorito de hierro",
+      "w": [
+       "El oro de los incas",
+       "Un río subterráneo",
+       "Huesos de dinosaurio"
+      ],
+      "x": "Barringer creía que debajo había millones de toneladas de hierro. En realidad, casi todo el meteorito se fundió y se evaporó con el choque. Pero acertó en lo principal: el cráter lo hizo un golpe llegado del espacio.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tunguska",
+     "e": "🌲",
+     "name": "Bólido de Tunguska",
+     "fact": "El 30 de junio de 1908 un cuerpo del espacio explotó sobre los bosques de Siberia. La explosión derribó unos 80 millones de árboles.",
+     "qs": [
+      {
+       "q": "¿Dónde ocurrió la explosión de Tunguska de 1908?",
+       "a": "En Siberia",
+       "w": [
+        "En Alaska",
+        "En Groenlandia",
+        "En Mongolia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué le hizo al bosque la explosión de Tunguska?",
+       "a": "Derribó millones de árboles",
+       "w": [
+        "Lo convirtió en un lago",
+        "Lo cubrió de arena",
+        "Lo enterró en nieve"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué no se encontró un gran cráter en Tunguska?",
+      "a": "El cuerpo estalló en el aire",
+      "w": [
+       "La gente rellenó el cráter",
+       "Lo tapó un glaciar",
+       "El cuerpo cayó en un río"
+      ],
+      "x": "El cuerpo, de decenas de metros, se rompió a varios kilómetros del suelo. Justo debajo los árboles quedaron en pie, pero sin ramas. Por eso el 30 de junio es el Día del Asteroide.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "naica",
+     "e": "🔮",
+     "name": "Cueva de los Cristales",
+     "fact": "En la mina de Naica, en México, se halló una cueva con cristales de más de 10 metros. Son de los más grandes de la Tierra.",
+     "qs": [
+      {
+       "q": "¿Por qué es famosa la cueva de la mina de Naica, en México?",
+       "a": "Por sus cristales gigantes",
+       "w": [
+        "Por sus pinturas rupestres",
+        "Por su ciudad subterránea",
+        "Por sus murciélagos blancos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué mineral son los cristales gigantes de Naica?",
+       "a": "De yeso",
+       "w": [
+        "De diamante",
+        "De sal",
+        "De ámbar"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué una persona sin protección solo aguanta unos minutos en la cueva de Naica?",
+      "a": "Hace mucho calor y humedad",
+      "w": [
+       "Hace un frío helador",
+       "Los cristales son venenosos",
+       "Hay un ruido ensordecedor"
+      ],
+      "x": "En la cueva hay casi 60 °C porque debajo hay magma. Calentaba un agua llena de minerales, y los cristales crecieron durante cientos de miles de años. Los científicos trabajaban allí con trajes llenos de hielo.",
+      "lv": 3
+     }
+    }
+   ]
   }
  ]
 }

@@ -1433,6 +1433,484 @@
      }
     }
    ]
+  },
+  {
+   "title": "Höher, tiefer, weiter",
+   "items": [
+    {
+     "id": "messner",
+     "e": "🧗",
+     "name": "Reinhold Messner",
+     "fact": "Der Südtiroler Reinhold Messner ist einer der größten Bergsteiger. 1978 bestiegen er und Peter Habeler den Everest als Erste ohne Sauerstoffflaschen.",
+     "qs": [
+      {
+       "q": "Was schafften Reinhold Messner und Peter Habeler 1978 am Everest als Erste?",
+       "a": "Aufstieg ohne Sauerstoffflaschen",
+       "w": [
+        "Abstieg mit dem Fallschirm",
+        "Eine Nacht auf dem Gipfel",
+        "Aufstieg mit einem Hund"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie viele Berge der Erde sind höher als 8.000 Meter?",
+       "a": "14",
+       "w": [
+        "1",
+        "5",
+        "50"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welchen Kontinent durchquerten Reinhold Messner und Arved Fuchs 1989/90 zu Fuß?",
+      "a": "Die Antarktis",
+      "w": [
+       "Afrika",
+       "Australien",
+       "Südamerika"
+      ],
+      "x": "Sie legten über 2.000 Kilometer auf Skiern zurück und kamen dabei am Südpol vorbei, ohne Hunde und Motoren. 1980 bestieg Messner den Everest noch einmal, diesmal ganz allein.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cousteau",
+     "e": "🤿",
+     "name": "Jacques Cousteau",
+     "fact": "Der Franzose Jacques Cousteau zeigte Millionen Menschen die Unterwasserwelt. Er drehte Filme und fuhr auf dem Schiff Calypso.",
+     "qs": [
+      {
+       "q": "Was erforschte Jacques Cousteau?",
+       "a": "Die Unterwasserwelt",
+       "w": [
+        "Vulkane",
+        "Pyramiden",
+        "Den Weltraum"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie hieß das berühmte Schiff von Jacques Cousteau?",
+       "a": "Calypso",
+       "w": [
+        "Nautilus",
+        "Beagle",
+        "Kon-Tiki"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welchen Preis gewann Cousteaus Film „Die schweigende Welt“ 1956 in Cannes?",
+      "a": "Die Goldene Palme",
+      "w": [
+       "Den Goldenen Löwen",
+       "Den Goldenen Bären",
+       "Den Golden Globe"
+      ],
+      "x": "Fast ein halbes Jahrhundert war es der einzige Dokumentarfilm mit dem Hauptpreis von Cannes. Der nächste war 2004 „Fahrenheit 9/11“. Cousteaus Film gewann auch einen Oscar.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "slocum",
+     "e": "⛵",
+     "name": "Joshua Slocum",
+     "fact": "Joshua Slocum segelte als Erster allein um die Welt. Von 1895 bis 1898 war er mit der Spray unterwegs, einem alten Boot, das er selbst umgebaut hatte.",
+     "qs": [
+      {
+       "q": "Was schaffte Joshua Slocum als Erster?",
+       "a": "Allein um die Welt zu segeln",
+       "w": [
+        "Den Ärmelkanal zu durchschwimmen",
+        "Den Nordpol zu erreichen",
+        "Die Antarktis zu sehen"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie lange dauerte die Weltumsegelung von Joshua Slocum ungefähr?",
+       "a": "Drei Jahre",
+       "w": [
+        "Drei Wochen",
+        "Achtzig Tage",
+        "Zehn Jahre"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Wie schützte Joshua Slocum sein Boot vor nächtlichen Besuchern bei Feuerland?",
+      "a": "Er streute Reißnägel an Deck",
+      "w": [
+       "Er hielt einen bissigen Hund",
+       "Er spannte ringsum Netze",
+       "Er schmierte Teer an die Seiten"
+      ],
+      "x": "Barfüßige Räuber kletterten im Dunkeln an Bord, traten in die Spitzen und sprangen schreiend ins Wasser. Davon erzählt er in seinem Buch „Allein um die Welt“.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "heyerdahl",
+     "e": "🌾",
+     "name": "Thor Heyerdahl",
+     "fact": "Der Norweger Thor Heyerdahl prüfte alte Legenden in der Praxis. 1970 überquerte er den Atlantik in einem Papyrusboot, der Ra II.",
+     "qs": [
+      {
+       "q": "Woraus war Thor Heyerdahls Boot Ra gebaut?",
+       "a": "Aus Papyrus",
+       "w": [
+        "Aus Stahl",
+        "Aus Glas",
+        "Aus Eis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was wollte Thor Heyerdahl mit der Fahrt der Ra beweisen?",
+       "a": "Schon früh waren Ozeanreisen möglich",
+       "w": [
+        "Es gibt noch einen Kontinent",
+        "Papyrus ist stärker als Eisen",
+        "Segel sind schneller als Motoren"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Warum verbrannte Thor Heyerdahl 1978 sein Schilfboot Tigris?",
+      "a": "Aus Protest gegen den Krieg",
+      "w": [
+       "Als Notsignal für Retter",
+       "Nach einem alten Brauch",
+       "Weil es ein Leck hatte"
+      ],
+      "x": "Kriege rund um das Rote Meer versperrten dem Boot den Weg, also verbrannte die Mannschaft es vor Dschibuti und schrieb einen Brief an die UNO. Heyerdahl fuhr immer mit Menschen aus vielen Ländern; auf der Tigris war der Deutsche Detlef Soitzek dabei.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "konyukhov",
+     "e": "🎈",
+     "name": "Fjodor Konjuchow",
+     "fact": "Der Russe Fjodor Konjuchow segelte um die Welt, bestieg den Everest und ruderte über Ozeane. 2016 umrundete er die Erde allein im Ballon.",
+     "qs": [
+      {
+       "q": "Womit umrundete Fjodor Konjuchow 2016 allein die Erde?",
+       "a": "Mit einem Ballon",
+       "w": [
+        "Mit einem Hubschrauber",
+        "Mit einem Drachen",
+        "Mit einem Zeppelin"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie viele Tage dauerte die Ballonfahrt von Fjodor Konjuchow um die Erde?",
+       "a": "11",
+       "w": [
+        "3",
+        "40",
+        "80"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Wessen Rekord für die Solo-Ballonfahrt um die Welt brach Fjodor Konjuchow?",
+      "a": "Den von Steve Fossett",
+      "w": [
+       "Den von Richard Branson",
+       "Den von Bertrand Piccard",
+       "Den von Charles Lindbergh"
+      ],
+      "x": "Der Amerikaner Steve Fossett umrundete die Erde 2002 in mehr als 13 Tagen. Beide starteten in Australien, und Konjuchow landete auch dort.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baumgartner",
+     "e": "🪂",
+     "name": "Felix Baumgartner",
+     "fact": "2012 sprang der Österreicher Felix Baumgartner aus etwa 39 Kilometern Höhe mit dem Fallschirm aus der Stratosphäre. Im Fall war er schneller als der Schall.",
+     "qs": [
+      {
+       "q": "Aus welcher Höhe sprang Felix Baumgartner 2012?",
+       "a": "Etwa 39 Kilometer",
+       "w": [
+        "4 Kilometer",
+        "12 Kilometer",
+        "400 Kilometer"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was übertraf Felix Baumgartner im freien Fall?",
+       "a": "Die Schallgeschwindigkeit",
+       "w": [
+        "Die Lichtgeschwindigkeit",
+        "Das Tempo des Mondes",
+        "Das Tempo einer Rakete"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wer sprang 2014 aus noch größerer Höhe als Felix Baumgartner?",
+      "a": "Alan Eustace",
+      "w": [
+       "Elon Musk",
+       "Tom Cruise",
+       "Jeff Bezos"
+      ],
+      "x": "Eustace, ein Google-Manager, sprang aus über 41 Kilometern Höhe, fast ohne Werbung. Er hing im Raumanzug direkt unter dem Ballon, ohne Kapsel.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Ins Unbekannte",
+   "items": [
+    {
+     "id": "orellana",
+     "e": "🛶",
+     "name": "Francisco de Orellana",
+     "fact": "1541 und 1542 fuhr der Spanier Francisco de Orellana als erster Europäer den Amazonas hinab, von den Anden bis zum Ozean.",
+     "qs": [
+      {
+       "q": "Welchen Fluss befuhr Francisco de Orellana als erster Europäer?",
+       "a": "Den Amazonas",
+       "w": [
+        "Den Nil",
+        "Den Mississippi",
+        "Die Wolga"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Nach wem ist der Amazonas benannt?",
+       "a": "Nach Kriegerinnen der Sage",
+       "w": [
+        "Nach einer spanischen Königin",
+        "Nach der Tochter des Kapitäns",
+        "Nach einer Regengöttin"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was suchte die Expedition, von der sich Francisco de Orellana trennte?",
+      "a": "Eldorado und Zimt",
+      "w": [
+       "Die Quelle des Nils",
+       "Einen Weg in die Arktis",
+       "Die Osterinsel"
+      ],
+      "x": "Gonzalo Pizarros Männer hungerten im Dschungel, und Orellana fuhr voraus, um Essen zu suchen. Gegen die Strömung kam er nicht zurück, also fuhr er bis zum Atlantik. Unterwegs kämpften die Spanier nach eigenen Berichten gegen Kriegerinnen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "laperouse",
+     "e": "🚢",
+     "name": "La Pérouse",
+     "fact": "1785 brach der Franzose La Pérouse mit zwei Schiffen auf, um den Pazifik zu erforschen. 1788 verließ die Expedition Australien und verschwand.",
+     "qs": [
+      {
+       "q": "Was geschah 1788 mit der Expedition von La Pérouse?",
+       "a": "Sie verschwand",
+       "w": [
+        "Sie entdeckte die Antarktis",
+        "Sie kam mit Gold zurück",
+        "Piraten kaperten sie"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche zwei Inseln trennt die La-Pérouse-Straße?",
+       "a": "Sachalin und Hokkaido",
+       "w": [
+        "Sizilien und Malta",
+        "Kuba und Haiti",
+        "Java und Sumatra"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "Welcher König fragte der Legende nach kurz vor seiner Hinrichtung nach La Pérouse?",
+      "a": "Ludwig XVI.",
+      "w": [
+       "Karl I.",
+       "Ludwig XIV.",
+       "Heinrich VIII."
+      ],
+      "x": "Ludwig XVI. hatte die Reise selbst mitgeplant. Die Wracks der Boussole und der Astrolabe fand man erst im 19. Jahrhundert bei der Insel Vanikoro.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baret",
+     "e": "🌺",
+     "name": "Jeanne Baret",
+     "fact": "Jeanne Baret umrundete als erste Frau die Welt. Um an Bord zu kommen, verkleidete sie sich als Mann.",
+     "qs": [
+      {
+       "q": "Warum verkleidete sich Jeanne Baret 1766 als Mann?",
+       "a": "Frauen durften nicht an Bord",
+       "w": [
+        "Sie hatte eine Wette verloren",
+        "Sie war Spionin des Königs",
+        "Männerkleidung war wärmer"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was war die Aufgabe von Jeanne Baret auf der Weltreise?",
+       "a": "Gehilfin eines Botanikers",
+       "w": [
+        "Gehilfin des Kochs",
+        "Ärztin des Schiffs",
+        "Steuerfrau"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welche bunte Pflanze heißt nach dem Leiter der Expedition von Jeanne Baret?",
+      "a": "Bougainvillea",
+      "w": [
+       "Magnolie",
+       "Kamelie",
+       "Begonie"
+      ],
+      "x": "Der Leiter war Louis Antoine de Bougainville. Baret sammelte Pflanzen mit Philibert Commerson, und die Bougainvillea fand man bei Rio de Janeiro. Später bewilligte ihr die französische Krone eine Rente.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lewisclark",
+     "e": "🦅",
+     "name": "Lewis und Clark",
+     "fact": "Von 1804 bis 1806 durchquerten Meriwether Lewis und William Clark Nordamerika bis zum Pazifik und kehrten zurück.",
+     "qs": [
+      {
+       "q": "Welchen Ozean erreichte die Expedition von Lewis und Clark?",
+       "a": "Den Pazifik",
+       "w": [
+        "Den Indischen Ozean",
+        "Das Nordpolarmeer",
+        "Das Südpolarmeer"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher US-Präsident schickte Lewis und Clark auf Expedition?",
+       "a": "Thomas Jefferson",
+       "w": [
+        "Abraham Lincoln",
+        "George Washington",
+        "Theodore Roosevelt"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Wer half Lewis und Clark als Dolmetscherin, mit einem Baby auf dem Rücken?",
+      "a": "Sacagawea",
+      "w": [
+       "Pocahontas",
+       "Calamity Jane",
+       "Nscho-tschi"
+      ],
+      "x": "Sacagawea vom Volk der Shoshone war etwa 16 Jahre alt. Den Stamm, den man um Pferde bat, führte ihr Bruder an. Wer eine Frau mit Baby sah, verstand, dass die Gruppe in Frieden kam.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "franklin",
+     "e": "🧊",
+     "name": "Franklin-Expedition",
+     "fact": "1845 brach John Franklin mit den Schiffen Erebus und Terror auf, um die Nordwestpassage zu suchen. Alle 129 Männer kamen um.",
+     "qs": [
+      {
+       "q": "Was suchte die Expedition von John Franklin 1845?",
+       "a": "Die Nordwestpassage",
+       "w": [
+        "Den magnetischen Südpol",
+        "Das versunkene Atlantis",
+        "Das Gold Alaskas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie hießen die Schiffe der verschollenen Franklin-Expedition?",
+       "a": "Erebus und Terror",
+       "w": [
+        "Niña und Pinta",
+        "Trinidad und Victoria",
+        "Boussole und Astrolabe"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "Wessen Erzählungen halfen 170 Jahre später, die Schiffe der Franklin-Expedition zu finden?",
+      "a": "Die der Inuit",
+      "w": [
+       "Die der Walfänger",
+       "Die der Piraten",
+       "Die der Wikinger"
+      ],
+      "x": "Die Inuit gaben über Generationen weiter, wo ein großes Schiff gesunken war. Die Erebus fand man 2014, die Terror 2016, bestens erhalten im eiskalten Wasser.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "arsenyev",
+     "e": "🐅",
+     "name": "Wladimir Arsenjew",
+     "fact": "Anfang des 20. Jahrhunderts erforschte Wladimir Arsenjew die wilden Wälder im Fernen Osten Russlands, die Heimat des Sibirischen Tigers. Seine Reisen beschrieb er in Büchern.",
+     "qs": [
+      {
+       "q": "Welche wilde Gegend erforschte Wladimir Arsenjew?",
+       "a": "Russlands Fernen Osten",
+       "w": [
+        "Die Rocky Mountains",
+        "Die Sahara",
+        "Das Amazonasgebiet"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie hieß der Jäger und Führer im Buch von Wladimir Arsenjew?",
+       "a": "Dersu Usala",
+       "w": [
+        "Chingachgook",
+        "Winnetou",
+        "Tenzing Norgay"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welcher Regisseur bekam für einen Film nach dem Buch von Wladimir Arsenjew den Oscar?",
+      "a": "Akira Kurosawa",
+      "w": [
+       "Andrei Tarkowski",
+       "Steven Spielberg",
+       "Ingmar Bergman"
+      ],
+      "x": "„Uzala, der Kirgise“ war ein gemeinsamer Film der Sowjetunion und Japans. Er kam 1975 heraus und gewann den Oscar als bester fremdsprachiger Film. Die Hauptrolle spielte Maxim Munsuk, ein Schauspieler aus Tuwa.",
+      "lv": 4
+     }
+    }
+   ]
   }
  ]
 }

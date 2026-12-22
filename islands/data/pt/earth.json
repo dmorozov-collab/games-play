@@ -1433,6 +1433,484 @@
      }
     }
    ]
+  },
+  {
+   "title": "Ilhas e costas",
+   "items": [
+    {
+     "id": "galapagos",
+     "e": "🐢",
+     "name": "Ilhas Galápagos",
+     "fact": "As Galápagos são ilhas vulcânicas no Pacífico. O que Darwin viu ali o ajudou a criar a teoria da evolução.",
+     "qs": [
+      {
+       "q": "A que país pertencem as ilhas Galápagos?",
+       "a": "Ao Equador",
+       "w": [
+        "Ao México",
+        "À Austrália",
+        "À Espanha"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que cientista visitou as ilhas Galápagos em 1835?",
+       "a": "Charles Darwin",
+       "w": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Louis Pasteur"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "O que as iguanas-marinhas das Galápagos fazem que nenhum outro lagarto faz?",
+      "a": "Mergulham no mar atrás de algas",
+      "w": [
+       "Planam de uma árvore a outra",
+       "Constroem represas nos rios",
+       "Brilham no escuro"
+      ],
+      "x": "As iguanas-marinhas são os únicos lagartos que se alimentam no mar. O sal que sobra elas «espirram» pelo nariz.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "madagascar",
+     "e": "🐒",
+     "name": "Madagascar",
+     "fact": "Madagascar é a quarta maior ilha do mundo. Separou-se dos continentes há tanto tempo que a maioria dos seus animais não vive em nenhum outro lugar.",
+     "qs": [
+      {
+       "q": "Que animais vivem soltos só em Madagascar e em ilhotas vizinhas?",
+       "a": "Lêmures",
+       "w": [
+        "Coalas",
+        "Preguiças",
+        "Pandas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Perto de que continente fica a ilha de Madagascar?",
+       "a": "África",
+       "w": [
+        "América do Sul",
+        "Oceania",
+        "Europa"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "De que país atual Madagascar se separou por último, há uns 88 milhões de anos?",
+      "a": "Da Índia",
+      "w": [
+       "Do Brasil",
+       "Da Austrália",
+       "Do Japão"
+      ],
+      "x": "Primeiro Madagascar e a Índia se soltaram juntas da África. Depois a Índia foi para o norte e bateu na Ásia, e Madagascar ficou sozinha.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "socotra",
+     "e": "🌳",
+     "name": "Socotra",
+     "fact": "Socotra é uma ilha do oceano Índico que parece outro planeta. Os seus dragoeiros lembram guarda-chuvas abertos.",
+     "qs": [
+      {
+       "q": "Com o que se parecem os dragoeiros da ilha de Socotra?",
+       "a": "Com guarda-chuvas abertos",
+       "w": [
+        "Com garrafas gordas",
+        "Com velas compridas",
+        "Com âncoras de ponta-cabeça"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "A que país pertence a ilha de Socotra?",
+       "a": "Ao Iêmen",
+       "w": [
+        "À Índia",
+        "Ao Egito",
+        "À Grécia"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "O que é o «sangue de dragão» exportado de Socotra há séculos?",
+      "a": "Resina vermelha de árvore",
+      "w": [
+       "Suco de frutinhas",
+       "Tinta de conchas do mar",
+       "Vinho"
+      ],
+      "x": "Quando se corta a casca do dragoeiro, sai uma resina vermelho-escura. Ela servia para tratar feridas, tingir tecidos e, segundo alguns, envernizar violinos.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "surtsey",
+     "e": "🌋",
+     "name": "Ilha de Surtsey",
+     "fact": "Em 1963 uma ilha nova surgiu do mar perto da Islândia, criada por um vulcão submarino. Ganhou o nome de Surtsey.",
+     "qs": [
+      {
+       "q": "Como surgiu a ilha de Surtsey?",
+       "a": "Um vulcão submarino a criou",
+       "w": [
+        "As pessoas a construíram",
+        "Ela se soltou da Groenlândia",
+        "Um rio a formou"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem pode desembarcar na ilha de Surtsey?",
+       "a": "Só cientistas",
+       "w": [
+        "Todos os turistas",
+        "Só pescadores",
+        "Só crianças"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que planta surpreendeu os cientistas em Surtsey, embora não pudesse ter chegado sozinha?",
+      "a": "Um tomateiro",
+      "w": [
+       "Um cacto",
+       "Um abacaxi",
+       "Um girassol"
+      ],
+      "x": "A ilha é fechada para que se observe como a vida ocupa sozinha a lava nua. O tomateiro nasceu onde um visitante tinha usado a lava como banheiro, escondido: as sementes passaram pelo estômago dele. A planta foi logo arrancada.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "atoll",
+     "e": "🏝️",
+     "name": "Atol",
+     "fact": "Um atol é uma ilha de coral em forma de anel com uma lagoa dentro. O Brasil tem o seu, o Atol das Rocas, e as Maldivas são um país inteiro de atóis.",
+     "qs": [
+      {
+       "q": "Que forma tem um atol?",
+       "a": "De anel",
+       "w": [
+        "De triângulo",
+        "De cruz",
+        "De espiral"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chama o único atol do Atlântico Sul, que pertence ao Brasil?",
+       "a": "Atol das Rocas",
+       "w": [
+        "Fernando de Noronha",
+        "Abrolhos",
+        "Ilhabela"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Segundo a teoria de Darwin, o que havia antes no lugar da lagoa de um atol?",
+      "a": "Um vulcão",
+      "w": [
+       "Uma geleira",
+       "Uma cidade",
+       "Um lago de água doce"
+      ],
+      "x": "Os corais crescem em volta de uma ilha vulcânica. O vulcão afunda aos poucos, e os corais continuam subindo até sobrar só o anel. Nos anos 1950 perfuraram o atol Enewetak e acharam rocha vulcânica embaixo do coral.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "fjord",
+     "e": "🚣",
+     "name": "Fiordes",
+     "fact": "Um fiorde é um braço de mar estreito e fundo entre paredões de rocha. O país mais famoso por eles é a Noruega.",
+     "qs": [
+      {
+       "q": "Que país é o mais famoso pelos seus fiordes?",
+       "a": "Noruega",
+       "w": [
+        "Egito",
+        "Polônia",
+        "Cuba"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que escavou os vales que viraram fiordes?",
+       "a": "Geleiras",
+       "w": [
+        "O vento",
+        "Rios subterrâneos",
+        "Meteoritos"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Qual é mais ou menos a profundidade máxima do Sognefjord, o maior fiorde da Noruega?",
+      "a": "1.300 metros",
+      "w": [
+       "30 metros",
+       "130 metros",
+       "13 quilômetros"
+      ],
+      "x": "O Sognefjord entra mais de 200 quilômetros terra adentro. Uma geleira escavou o fundo muito abaixo do nível do mar e, quando ela derreteu, o oceano inundou o vale.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Tesouros e cicatrizes da Terra",
+   "items": [
+    {
+     "id": "ruby",
+     "e": "💍",
+     "name": "Rubi e safira",
+     "fact": "O rubi e a safira são o mesmo mineral, o coríndon. A cor depende de impurezas minúsculas.",
+     "qs": [
+      {
+       "q": "De que cor é o rubi?",
+       "a": "Vermelho",
+       "w": [
+        "Verde",
+        "Azul",
+        "Preto"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que o rubi e a safira têm em comum?",
+       "a": "São o mesmo mineral",
+       "w": [
+        "São feitos de vidro",
+        "Só existem no mar",
+        "São mais moles que giz"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "O que se descobriu sobre o famoso «Rubi do Príncipe Negro» da coroa britânica?",
+      "a": "É um espinélio",
+      "w": [
+       "É um pedaço de vidro",
+       "É uma granada",
+       "É um âmbar"
+      ],
+      "x": "Por séculos ninguém distinguia o espinélio vermelho do rubi. A pedra, quase do tamanho de um ovo de galinha, ainda enfeita a coroa imperial britânica.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "opal",
+     "e": "🌈",
+     "name": "Opala",
+     "fact": "A opala brilha com todas as cores do arco-íris. A maior parte das opalas preciosas vem da Austrália, mas o Brasil também tem as suas, em Pedro II, no Piauí.",
+     "qs": [
+      {
+       "q": "Em que estado brasileiro ficam as minas de opala de Pedro II?",
+       "a": "Piauí",
+       "w": [
+        "Paraná",
+        "Amazonas",
+        "Rio de Janeiro"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que faz a opala preciosa ser tão bonita?",
+       "a": "Ela brilha em várias cores",
+       "w": [
+        "Ela acende no escuro",
+        "Ela é clara como a água",
+        "Ela muda de forma"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Por que muita gente de Coober Pedy, a capital australiana da opala, mora debaixo da terra?",
+      "a": "Para escapar do calor",
+      "w": [
+       "Para fugir dos crocodilos",
+       "Para guardar as opalas do sol",
+       "É proibido construir em cima"
+      ],
+      "x": "No verão essa cidadezinha passa dos 45 °C, mas nas casas escavadas na rocha faz uns 24 °C o ano todo. Embaixo da terra há até igrejas e um hotel.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "coal",
+     "e": "🔥",
+     "name": "Carvão mineral",
+     "fact": "O carvão mineral é o que sobrou de florestas pantanosas antigas, esmagadas debaixo da terra por milhões de anos. Nele aparecem marcas de folhas.",
+     "qs": [
+      {
+       "q": "De que se formou o carvão mineral?",
+       "a": "De plantas antigas",
+       "w": [
+        "De lava endurecida",
+        "De ossos de dinossauro",
+        "De sal do mar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que às vezes se encontra nos pedaços de carvão mineral?",
+       "a": "Marcas de folhas",
+       "w": [
+        "Pegadas humanas",
+        "Conchas do mar",
+        "Cristais de gelo"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Por que os moradores deixaram Centralia, uma cidadezinha dos Estados Unidos?",
+      "a": "Há carvão queimando embaixo",
+      "w": [
+       "Um rio a inundou",
+       "A água acabou",
+       "Caiu um meteorito nela"
+      ],
+      "x": "O fogo queima desde 1962. Provavelmente começou em um lixão e passou para as camadas de carvão. Ninguém conseguiu apagá-lo, e ainda há carvão para muitas décadas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "barringer",
+     "e": "☄️",
+     "name": "Cratera do Arizona",
+     "fact": "Há uns 50 mil anos caiu no Arizona um meteorito de ferro. Ele deixou uma cratera com mais de um quilômetro de largura.",
+     "qs": [
+      {
+       "q": "O que formou a grande cratera Barringer, no Arizona?",
+       "a": "O impacto de um meteorito",
+       "w": [
+        "A explosão de um vulcão",
+        "Um terremoto",
+        "Um teste nuclear"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem treinou na cratera do Arizona nos anos 1960?",
+       "a": "Os astronautas da Apollo",
+       "w": [
+        "Os alpinistas do Everest",
+        "Os mergulhadores da Marinha",
+        "Os esquiadores olímpicos"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "O que Daniel Barringer procurou em vão sob a cratera do Arizona por quase 30 anos?",
+      "a": "Um meteorito de ferro",
+      "w": [
+       "O ouro dos incas",
+       "Um rio subterrâneo",
+       "Ossos de dinossauro"
+      ],
+      "x": "Barringer achava que havia milhões de toneladas de ferro lá embaixo. Na verdade, quase todo o meteorito derreteu e evaporou no choque. Mas ele acertou no principal: a cratera foi feita por uma pancada vinda do espaço.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tunguska",
+     "e": "🌲",
+     "name": "Evento de Tunguska",
+     "fact": "Em 30 de junho de 1908 um corpo vindo do espaço explodiu sobre as florestas da Sibéria. A explosão derrubou uns 80 milhões de árvores.",
+     "qs": [
+      {
+       "q": "Onde aconteceu a explosão de Tunguska, em 1908?",
+       "a": "Na Sibéria",
+       "w": [
+        "No Alasca",
+        "Na Groenlândia",
+        "Na Mongólia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que a explosão de Tunguska fez com a floresta?",
+       "a": "Derrubou milhões de árvores",
+       "w": [
+        "Transformou tudo em lago",
+        "Cobriu tudo de areia",
+        "Enterrou tudo na neve"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Por que não acharam uma cratera grande em Tunguska?",
+      "a": "O corpo explodiu no ar",
+      "w": [
+       "As pessoas taparam a cratera",
+       "Uma geleira a cobriu",
+       "O corpo caiu em um rio"
+      ],
+      "x": "O corpo, com dezenas de metros, se partiu a vários quilômetros do chão. Bem embaixo da explosão as árvores ficaram de pé, mas sem galhos. Por isso 30 de junho é o Dia do Asteroide.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "naica",
+     "e": "🔮",
+     "name": "Caverna dos Cristais",
+     "fact": "Na mina de Naica, no México, acharam uma caverna com cristais de mais de 10 metros. Eles estão entre os maiores da Terra.",
+     "qs": [
+      {
+       "q": "Por que é famosa a caverna da mina de Naica, no México?",
+       "a": "Pelos cristais gigantes",
+       "w": [
+        "Pelas pinturas rupestres",
+        "Pela cidade subterrânea",
+        "Pelos morcegos brancos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De que mineral são os cristais gigantes de Naica?",
+       "a": "Gipsita, a pedra do gesso",
+       "w": [
+        "Diamante, a pedra mais dura",
+        "Halita, o sal de cozinha",
+        "Âmbar, a resina antiga"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "Por que uma pessoa sem proteção só aguenta alguns minutos na caverna de Naica?",
+      "a": "É muito quente e úmida",
+      "w": [
+       "É gelada demais",
+       "Os cristais são venenosos",
+       "O barulho é ensurdecedor"
+      ],
+      "x": "Lá dentro faz quase 60 °C, porque embaixo há magma. Ele aquecia uma água cheia de minerais, e os cristais cresceram por centenas de milhares de anos. Os cientistas trabalhavam com roupas cheias de gelo.",
+      "lv": 3
+     }
+    }
+   ]
   }
  ]
 }

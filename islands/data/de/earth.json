@@ -1433,6 +1433,484 @@
      }
     }
    ]
+  },
+  {
+   "title": "Inseln und Küsten",
+   "items": [
+    {
+     "id": "galapagos",
+     "e": "🐢",
+     "name": "Galápagos-Inseln",
+     "fact": "Die Galápagos-Inseln sind vulkanische Inseln im Pazifik. Was Darwin dort sah, half ihm bei der Evolutionstheorie.",
+     "qs": [
+      {
+       "q": "Zu welchem Land gehören die Galápagos-Inseln?",
+       "a": "Ecuador",
+       "w": [
+        "Mexiko",
+        "Australien",
+        "Spanien"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welcher Forscher besuchte 1835 die Galápagos-Inseln?",
+       "a": "Charles Darwin",
+       "w": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Louis Pasteur"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was können die Meerechsen der Galápagos-Inseln, was keine andere Echse tut?",
+      "a": "Im Meer nach Algen tauchen",
+      "w": [
+       "Von Baum zu Baum gleiten",
+       "Dämme in Flüssen bauen",
+       "Im Dunkeln leuchten"
+      ],
+      "x": "Meerechsen sind die einzigen Echsen, die ihr Futter im Meer suchen. Überschüssiges Salz „niesen“ sie durch die Nase aus.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "madagascar",
+     "e": "🐒",
+     "name": "Madagaskar",
+     "fact": "Madagaskar ist die viertgrößte Insel der Welt. Sie trennte sich vor so langer Zeit von den Kontinenten, dass die meisten ihrer Tiere nirgendwo sonst leben.",
+     "qs": [
+      {
+       "q": "Welche Tiere leben wild nur auf Madagaskar und kleinen Nachbarinseln?",
+       "a": "Lemuren",
+       "w": [
+        "Koalas",
+        "Faultiere",
+        "Pandas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Vor der Küste welches Kontinents liegt die Insel Madagaskar?",
+       "a": "Afrika",
+       "w": [
+        "Südamerika",
+        "Australien",
+        "Europa"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Von welchem heutigen Land trennte sich Madagaskar zuletzt, vor rund 88 Millionen Jahren?",
+      "a": "Indien",
+      "w": [
+       "Brasilien",
+       "Australien",
+       "Japan"
+      ],
+      "x": "Zuerst lösten sich Madagaskar und Indien gemeinsam von Afrika. Dann driftete Indien nach Norden und stieß auf Asien, und Madagaskar blieb allein zurück.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "socotra",
+     "e": "🌳",
+     "name": "Sokotra",
+     "fact": "Sokotra ist eine Insel im Indischen Ozean, die wie ein fremder Planet aussieht. Ihre Drachenblutbäume ähneln aufgespannten Regenschirmen.",
+     "qs": [
+      {
+       "q": "Wie sehen die Drachenblutbäume von Sokotra aus?",
+       "a": "Wie aufgespannte Schirme",
+       "w": [
+        "Wie bauchige Flaschen",
+        "Wie hohe Kerzen",
+        "Wie umgedrehte Anker"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Zu welchem Land gehört die Insel Sokotra?",
+       "a": "Jemen",
+       "w": [
+        "Indien",
+        "Ägypten",
+        "Griechenland"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "Was ist das „Drachenblut“, das seit Jahrhunderten von Sokotra kommt?",
+      "a": "Rotes Baumharz",
+      "w": [
+       "Beerensaft",
+       "Muschelfarbe",
+       "Rotwein"
+      ],
+      "x": "Ritzt man die Rinde des Drachenblutbaums an, tritt dunkelrotes Harz aus. Damit behandelte man Wunden, färbte Stoffe und lackierte angeblich auch Geigen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "surtsey",
+     "e": "🌋",
+     "name": "Insel Surtsey",
+     "fact": "1963 stieg vor Island eine neue Insel aus dem Meer, erschaffen von einem Unterwasservulkan. Man nannte sie Surtsey.",
+     "qs": [
+      {
+       "q": "Wie entstand die Insel Surtsey?",
+       "a": "Durch einen Unterwasservulkan",
+       "w": [
+        "Menschen schütteten sie auf",
+        "Sie brach von Grönland ab",
+        "Ein Fluss spülte sie an"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer darf die Insel Surtsey betreten?",
+       "a": "Nur Forscher",
+       "w": [
+        "Alle Touristen",
+        "Nur Fischer",
+        "Nur Kinder"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welche Pflanze überraschte die Forscher auf Surtsey, obwohl sie nicht von selbst dorthin gelangt sein konnte?",
+      "a": "Eine Tomate",
+      "w": [
+       "Ein Kaktus",
+       "Eine Ananas",
+       "Eine Sonnenblume"
+      ],
+      "x": "Die Insel ist gesperrt, damit man beobachten kann, wie das Leben nackte Lava von allein besiedelt. Die Tomate wuchs, wo ein Besucher heimlich die Lava als Toilette benutzt hatte: Die Samen waren durch seinen Magen gewandert. Man entfernte sie sofort.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "atoll",
+     "e": "🏝️",
+     "name": "Atoll",
+     "fact": "Ein Atoll ist eine ringförmige Koralleninsel mit einer Lagune in der Mitte. Ein ganzes Land, die Malediven, besteht aus Atollen.",
+     "qs": [
+      {
+       "q": "Welche Form hat ein Atoll?",
+       "a": "Einen Ring",
+       "w": [
+        "Ein Dreieck",
+        "Ein Kreuz",
+        "Eine Spirale"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wofür sind die Malediven unter allen Ländern bekannt?",
+       "a": "Sie sind das flachste Land",
+       "w": [
+        "Sie sind das kälteste Land",
+        "Sie haben den höchsten Berg",
+        "Sie haben den längsten Fluss"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was stand laut Darwins Theorie früher dort, wo heute die Lagune eines Atolls ist?",
+      "a": "Ein Vulkan",
+      "w": [
+       "Ein Gletscher",
+       "Eine Stadt",
+       "Ein Süßwassersee"
+      ],
+      "x": "Korallen wachsen rund um eine Vulkaninsel. Der Vulkan sinkt langsam ab, die Korallen bauen weiter nach oben, bis nur der Ring bleibt. In den 1950ern fand man bei Bohrungen im Eniwetok-Atoll Vulkangestein unter den Korallen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "fjord",
+     "e": "🚣",
+     "name": "Fjorde",
+     "fact": "Ein Fjord ist ein schmaler, tiefer Meeresarm zwischen steilen Felsen. Am berühmtesten ist Norwegen dafür.",
+     "qs": [
+      {
+       "q": "Welches Land ist am meisten für seine Fjorde berühmt?",
+       "a": "Norwegen",
+       "w": [
+        "Ägypten",
+        "Polen",
+        "Kuba"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was schürfte die Täler aus, die zu Fjorden wurden?",
+       "a": "Gletscher",
+       "w": [
+        "Wind",
+        "Unterirdische Flüsse",
+        "Meteoriten"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie tief ist der Sognefjord, der längste Fjord Norwegens, ungefähr an der tiefsten Stelle?",
+      "a": "1.300 Meter",
+      "w": [
+       "30 Meter",
+       "130 Meter",
+       "13 Kilometer"
+      ],
+      "x": "Der Sognefjord reicht über 200 Kilometer ins Land. Ein Gletscher grub den Grund weit unter den Meeresspiegel, und als er schmolz, füllte das Meer das Tal.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Schätze und Narben der Erde",
+   "items": [
+    {
+     "id": "ruby",
+     "e": "💍",
+     "name": "Rubin und Saphir",
+     "fact": "Rubin und Saphir sind dasselbe Mineral, nämlich Korund. Die Farbe hängt von winzigen Beimengungen ab.",
+     "qs": [
+      {
+       "q": "Welche Farbe hat ein Rubin?",
+       "a": "Rot",
+       "w": [
+        "Grün",
+        "Blau",
+        "Schwarz"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was haben Rubin und Saphir gemeinsam?",
+       "a": "Sie sind dasselbe Mineral",
+       "w": [
+        "Sie bestehen aus Glas",
+        "Man findet sie nur im Meer",
+        "Sie sind weicher als Kreide"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Als was entpuppte sich der berühmte „Black Prince’s Ruby“ in der britischen Krone?",
+      "a": "Als Spinell",
+      "w": [
+       "Als Glas",
+       "Als Granat",
+       "Als Bernstein"
+      ],
+      "x": "Jahrhundertelang konnte niemand roten Spinell von Rubin unterscheiden. Der Stein, fast so groß wie ein Hühnerei, schmückt noch heute die Imperial State Crown.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "opal",
+     "e": "🌈",
+     "name": "Opal",
+     "fact": "Ein Opal schillert in allen Farben des Regenbogens. Die meisten Edelopale kommen aus Australien.",
+     "qs": [
+      {
+       "q": "Welches Land ist am meisten für seine Opale berühmt?",
+       "a": "Australien",
+       "w": [
+        "Island",
+        "Dänemark",
+        "Japan"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was macht den Edelopal so schön?",
+       "a": "Er schillert in vielen Farben",
+       "w": [
+        "Er leuchtet im Dunkeln",
+        "Er ist klar wie Wasser",
+        "Er verändert seine Form"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Warum wohnen viele Menschen in der Opalstadt Coober Pedy unter der Erde?",
+      "a": "Um der Hitze zu entgehen",
+      "w": [
+       "Aus Angst vor Krokodilen",
+       "Um Opale vor Licht zu schützen",
+       "Oben ist Bauen verboten"
+      ],
+      "x": "Im Sommer wird es in dieser australischen Stadt über 45 °C heiß, in den Felswohnungen sind es das ganze Jahr etwa 24 °C. Unter der Erde gibt es sogar Kirchen und ein Hotel.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "coal",
+     "e": "🔥",
+     "name": "Steinkohle",
+     "fact": "Steinkohle ist der Rest uralter Sumpfwälder, die Millionen Jahre unter der Erde zusammengepresst wurden. Oft findet man darin Blattabdrücke.",
+     "qs": [
+      {
+       "q": "Woraus entstand Steinkohle?",
+       "a": "Aus uralten Pflanzen",
+       "w": [
+        "Aus erstarrter Lava",
+        "Aus Dinosaurierknochen",
+        "Aus Meersalz"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Jahr schloss mit Prosper-Haniel die letzte Zeche für Steinkohle in Deutschland?",
+       "a": "2018",
+       "w": [
+        "1968",
+        "1989",
+        "2005"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Warum verließen die Menschen die US-Kleinstadt Centralia?",
+      "a": "Unter ihr brennt Kohle",
+      "w": [
+       "Ein Fluss überflutete sie",
+       "Ihr ging das Wasser aus",
+       "Ein Meteorit traf sie"
+      ],
+      "x": "Das Feuer brennt seit 1962. Wahrscheinlich begann es auf einer Müllkippe und griff auf die Kohleflöze über. Niemand konnte es löschen, und die Kohle reicht noch für viele Jahrzehnte.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "barringer",
+     "e": "☄️",
+     "name": "Krater in Arizona",
+     "fact": "Vor rund 50.000 Jahren schlug in Arizona ein Eisenmeteorit ein. Er hinterließ einen Krater von mehr als einem Kilometer Breite. Auch in Deutschland gibt es einen Einschlagkrater: das Nördlinger Ries.",
+     "qs": [
+      {
+       "q": "Wodurch entstand das Nördlinger Ries in Bayern?",
+       "a": "Durch einen Asteroideneinschlag",
+       "w": [
+        "Durch einen Vulkanausbruch",
+        "Durch ein Erdbeben",
+        "Durch einen Bergwerkseinsturz"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer trainierte in den 1960ern im Meteoritenkrater von Arizona?",
+       "a": "Apollo-Astronauten",
+       "w": [
+        "Everest-Bergsteiger",
+        "Marinetaucher",
+        "Olympia-Skifahrer"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Was suchte Daniel Barringer fast 30 Jahre vergeblich unter dem Krater in Arizona?",
+      "a": "Einen Eisenmeteoriten",
+      "w": [
+       "Das Gold der Inka",
+       "Einen unterirdischen Fluss",
+       "Dinosaurierknochen"
+      ],
+      "x": "Barringer glaubte, dass dort Millionen Tonnen Eisen lägen. Tatsächlich schmolz und verdampfte der Meteorit beim Aufprall größtenteils. In der Hauptsache hatte er recht: Den Krater schlug ein Körper aus dem All.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tunguska",
+     "e": "🌲",
+     "name": "Tunguska-Ereignis",
+     "fact": "Am 30. Juni 1908 explodierte ein Körper aus dem All über den Wäldern Sibiriens. Die Explosion fällte rund 80 Millionen Bäume.",
+     "qs": [
+      {
+       "q": "Wo geschah 1908 die Tunguska-Explosion?",
+       "a": "In Sibirien",
+       "w": [
+        "In Alaska",
+        "In Grönland",
+        "In der Mongolei"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was richtete die Tunguska-Explosion im Wald an?",
+       "a": "Sie fällte Millionen Bäume",
+       "w": [
+        "Sie machte ihn zum See",
+        "Sie bedeckte ihn mit Sand",
+        "Sie begrub ihn im Schnee"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Warum fand man an der Tunguska keinen großen Krater?",
+      "a": "Der Körper explodierte in der Luft",
+      "w": [
+       "Menschen schütteten den Krater zu",
+       "Ein Gletscher verdeckte ihn",
+       "Der Körper fiel in einen Fluss"
+      ],
+      "x": "Der Körper war einige Dutzend Meter groß und zerbrach mehrere Kilometer über dem Boden. Direkt darunter blieben die Bäume stehen, aber ohne Äste. Deshalb ist der 30. Juni der Tag der Asteroiden.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "naica",
+     "e": "🔮",
+     "name": "Höhle der Kristalle",
+     "fact": "In der Mine von Naica in Mexiko fand man eine Höhle mit über 10 Meter langen Kristallen. Sie gehören zu den größten der Erde.",
+     "qs": [
+      {
+       "q": "Wofür ist die Höhle in der mexikanischen Mine Naica berühmt?",
+       "a": "Für riesige Kristalle",
+       "w": [
+        "Für Höhlenmalereien",
+        "Für eine unterirdische Stadt",
+        "Für weiße Fledermäuse"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Aus welchem Mineral bestehen die Riesenkristalle von Naica?",
+       "a": "Aus Gips",
+       "w": [
+        "Aus Diamant",
+        "Aus Salz",
+        "Aus Bernstein"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "Warum hält man es ohne Schutz nur Minuten in der Kristallhöhle von Naica aus?",
+      "a": "Es ist extrem heiß und feucht",
+      "w": [
+       "Es ist eiskalt",
+       "Die Kristalle sind giftig",
+       "Der Lärm ist ohrenbetäubend"
+      ],
+      "x": "In der Höhle sind es fast 60 °C, denn darunter liegt Magma. Es erwärmte mineralreiches Wasser, und die Kristalle wuchsen Hunderttausende Jahre lang. Forscher arbeiteten dort in Anzügen voller Eis.",
+      "lv": 3
+     }
+    }
+   ]
   }
  ]
 }

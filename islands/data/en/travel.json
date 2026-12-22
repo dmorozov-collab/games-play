@@ -1433,6 +1433,484 @@
      }
     }
    ]
+  },
+  {
+   "title": "Higher, Deeper, Farther",
+   "items": [
+    {
+     "id": "messner",
+     "e": "🧗",
+     "name": "Reinhold Messner",
+     "fact": "Italy's Reinhold Messner is one of the greatest mountaineers. In 1978 he and Peter Habeler were the first to climb Everest without bottled oxygen.",
+     "qs": [
+      {
+       "q": "What did Reinhold Messner and Peter Habeler do on Everest for the first time in 1978?",
+       "a": "Climbed without bottled oxygen",
+       "w": [
+        "Came down by parachute",
+        "Spent the night on the summit",
+        "Climbed with a dog"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How many mountains on Earth are higher than 8,000 meters (26,247 feet)?",
+       "a": "14",
+       "w": [
+        "1",
+        "5",
+        "50"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which continent did Reinhold Messner and Arved Fuchs cross on foot in 1989–1990?",
+      "a": "Antarctica",
+      "w": [
+       "Africa",
+       "Australia",
+       "South America"
+      ],
+      "x": "They covered well over a thousand miles on skis by way of the South Pole, with no dogs or engines. In 1980 Messner climbed Everest again, this time alone.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cousteau",
+     "e": "🤿",
+     "name": "Jacques Cousteau",
+     "fact": "France's Jacques Cousteau showed the underwater world to millions of people. He made films and sailed on the ship Calypso.",
+     "qs": [
+      {
+       "q": "What did Jacques Cousteau explore?",
+       "a": "The underwater world",
+       "w": [
+        "Volcanoes",
+        "Pyramids",
+        "Outer space"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What was the name of Jacques Cousteau's famous ship?",
+       "a": "Calypso",
+       "w": [
+        "Nautilus",
+        "Beagle",
+        "Kon-Tiki"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which prize did Cousteau's film The Silent World win at Cannes in 1956?",
+      "a": "The Palme d'Or",
+      "w": [
+       "The Golden Lion",
+       "The Golden Bear",
+       "The Golden Globe"
+      ],
+      "x": "For almost half a century it was the only documentary to win the top prize at Cannes. The next was Fahrenheit 9/11 in 2004. Cousteau's film also won an Oscar.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "slocum",
+     "e": "⛵",
+     "name": "Joshua Slocum",
+     "fact": "Joshua Slocum was the first to sail around the world alone. From 1895 to 1898 he traveled in the Spray, an old boat he had rebuilt himself.",
+     "qs": [
+      {
+       "q": "What was Joshua Slocum the first person to do?",
+       "a": "Sail around the world alone",
+       "w": [
+        "Swim the English Channel",
+        "Reach the North Pole",
+        "Catch sight of Antarctica"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "About how long did Joshua Slocum's solo voyage around the world take?",
+       "a": "Three years",
+       "w": [
+        "Three weeks",
+        "Eighty days",
+        "Ten years"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "How did Joshua Slocum guard his boat from night visitors near Tierra del Fuego?",
+      "a": "He scattered tacks on the deck",
+      "w": [
+       "He kept a fierce dog",
+       "He hung nets all around",
+       "He smeared the sides with tar"
+      ],
+      "x": "Barefoot raiders climbed aboard in the dark, stepped on the points and leaped overboard howling. He tells the story in his book Sailing Alone Around the World.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "heyerdahl",
+     "e": "🌾",
+     "name": "Thor Heyerdahl",
+     "fact": "Norway's Thor Heyerdahl put old legends to the test. In 1970 he crossed the Atlantic in a papyrus boat, the Ra II.",
+     "qs": [
+      {
+       "q": "What was Thor Heyerdahl's boat Ra made of?",
+       "a": "Papyrus",
+       "w": [
+        "Steel",
+        "Glass",
+        "Ice"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What did Thor Heyerdahl want to prove by sailing the Ra?",
+       "a": "Ancient people could cross oceans",
+       "w": [
+        "There is one more continent",
+        "Papyrus is stronger than iron",
+        "Sails are faster than engines"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Why did Thor Heyerdahl burn his reed boat Tigris in 1978?",
+      "a": "To protest against war",
+      "w": [
+       "To send a distress signal",
+       "To follow an old custom",
+       "Because it was leaking"
+      ],
+      "x": "Wars around the Red Sea kept the boat from sailing on, so the crew burned it off Djibouti and wrote a letter to the United Nations. Heyerdahl always sailed with people from many countries to show they could get along.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "konyukhov",
+     "e": "🎈",
+     "name": "Fedor Konyukhov",
+     "fact": "Russia's Fedor Konyukhov has sailed around the world, climbed Everest and rowed across oceans. In 2016 he flew around the Earth alone in a balloon.",
+     "qs": [
+      {
+       "q": "How did Fedor Konyukhov travel around the Earth alone in 2016?",
+       "a": "In a balloon",
+       "w": [
+        "In a helicopter",
+        "On a hang glider",
+        "In a blimp"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How many days did Fedor Konyukhov's balloon flight around the Earth take?",
+       "a": "11",
+       "w": [
+        "3",
+        "40",
+        "80"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Whose record for a solo balloon flight around the world did Fedor Konyukhov break?",
+      "a": "Steve Fossett's",
+      "w": [
+       "Richard Branson's",
+       "Bertrand Piccard's",
+       "Charles Lindbergh's"
+      ],
+      "x": "The American Steve Fossett circled the Earth in 2002 in more than 13 days. Both men started in Australia, and Konyukhov landed there too.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baumgartner",
+     "e": "🪂",
+     "name": "Felix Baumgartner",
+     "fact": "In 2012 Austria's Felix Baumgartner parachuted from the stratosphere, about 24 miles up. As he fell, he outran sound.",
+     "qs": [
+      {
+       "q": "From what height did Felix Baumgartner jump in 2012?",
+       "a": "About 24 miles",
+       "w": [
+        "2 miles",
+        "7 miles",
+        "250 miles"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What did Felix Baumgartner break in free fall?",
+       "a": "The speed of sound",
+       "w": [
+        "The speed of light",
+        "The speed of the Moon",
+        "The speed of a rocket"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Who jumped from even higher than Felix Baumgartner in 2014?",
+      "a": "Alan Eustace",
+      "w": [
+       "Elon Musk",
+       "Tom Cruise",
+       "Jeff Bezos"
+      ],
+      "x": "Eustace, a Google executive, jumped from over 25 miles up with almost no publicity. He hung right under the balloon in a spacesuit, without a capsule.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Into the Unknown",
+   "items": [
+    {
+     "id": "orellana",
+     "e": "🛶",
+     "name": "Francisco de Orellana",
+     "fact": "In 1541–1542 Spain's Francisco de Orellana became the first European to travel the Amazon from near the Andes to the ocean.",
+     "qs": [
+      {
+       "q": "Which river was Francisco de Orellana the first European to travel down?",
+       "a": "The Amazon",
+       "w": [
+        "The Nile",
+        "The Mississippi",
+        "The Volga"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who is the Amazon River named after?",
+       "a": "Women warriors of myth",
+       "w": [
+        "A Spanish queen",
+        "The captain's daughter",
+        "A rain goddess"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What was the expedition that Francisco de Orellana split off from looking for?",
+      "a": "El Dorado and cinnamon",
+      "w": [
+       "The source of the Nile",
+       "A way to the Arctic",
+       "Easter Island"
+      ],
+      "x": "Gonzalo Pizarro's men were starving in the jungle, and Orellana went ahead to find food. He couldn't return against the current, so he went on down to the Atlantic. The Spaniards said they fought women warriors on the way.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "laperouse",
+     "e": "🚢",
+     "name": "La Pérouse",
+     "fact": "In 1785 the French captain La Pérouse set out to explore the Pacific with two ships. In 1788 the expedition left Australia and vanished.",
+     "qs": [
+      {
+       "q": "What happened to the La Pérouse expedition in 1788?",
+       "a": "It vanished",
+       "w": [
+        "It discovered Antarctica",
+        "It came home with gold",
+        "Pirates captured it"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which two islands does La Pérouse Strait separate?",
+       "a": "Sakhalin and Hokkaido",
+       "w": [
+        "Sicily and Malta",
+        "Cuba and Haiti",
+        "Java and Sumatra"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "Which king, legend says, asked for news of La Pérouse just before his execution?",
+      "a": "Louis XVI",
+      "w": [
+       "Charles I",
+       "Louis XIV",
+       "Henry VIII"
+      ],
+      "x": "Louis XVI had helped plan the voyage himself. The wrecks of the Boussole and the Astrolabe were found only in the 19th century, near the island of Vanikoro.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baret",
+     "e": "🌺",
+     "name": "Jeanne Baret",
+     "fact": "Jeanne Baret was the first woman to sail around the world. To get on board, she disguised herself as a man.",
+     "qs": [
+      {
+       "q": "Why did Jeanne Baret disguise herself as a man in 1766?",
+       "a": "Women weren't allowed on ships",
+       "w": [
+        "She had lost a bet",
+        "She was a spy for the king",
+        "Men's clothes were warmer"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What was Jeanne Baret's job on the voyage around the world?",
+       "a": "A botanist's assistant",
+       "w": [
+        "A cook's assistant",
+        "The ship's doctor",
+        "The helmsman"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which bright plant is named after the leader of Jeanne Baret's expedition?",
+      "a": "Bougainvillea",
+      "w": [
+       "Magnolia",
+       "Camellia",
+       "Begonia"
+      ],
+      "x": "The leader was Louis Antoine de Bougainville. Baret collected plants with Philibert Commerson, and the bougainvillea was found near Rio de Janeiro. Later the French crown granted her a pension.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lewisclark",
+     "e": "🦅",
+     "name": "Lewis and Clark",
+     "fact": "In 1804–1806 Meriwether Lewis and William Clark crossed North America to the Pacific and came back.",
+     "qs": [
+      {
+       "q": "Which ocean did the Lewis and Clark expedition reach?",
+       "a": "The Pacific",
+       "w": [
+        "The Indian",
+        "The Arctic",
+        "The Southern"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which president sent out the Lewis and Clark expedition?",
+       "a": "Thomas Jefferson",
+       "w": [
+        "Abraham Lincoln",
+        "George Washington",
+        "Theodore Roosevelt"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What live animal did Lewis and Clark send to President Jefferson?",
+      "a": "A prairie dog",
+      "w": [
+       "A grizzly bear",
+       "A bald eagle",
+       "A rattlesnake"
+      ],
+      "lv": 4,
+      "x": "The expedition caught it by pouring water into its burrow, and in 1805 it reached Washington alive along with a magpie. Lewis and Clark described more than a hundred animals new to science."
+     }
+    },
+    {
+     "id": "franklin",
+     "e": "🧊",
+     "name": "Franklin's Lost Expedition",
+     "fact": "In 1845 John Franklin took the ships Erebus and Terror to look for the Northwest Passage. All 129 men died.",
+     "qs": [
+      {
+       "q": "What was John Franklin's expedition looking for in 1845?",
+       "a": "The Northwest Passage",
+       "w": [
+        "The South Magnetic Pole",
+        "The lost city of Atlantis",
+        "Alaskan gold"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What were the ships of John Franklin's lost expedition called?",
+       "a": "Erebus and Terror",
+       "w": [
+        "Niña and Pinta",
+        "Discovery and Resolution",
+        "Monitor and Merrimack"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "Whose stories helped find the ships of Franklin's expedition 170 years later?",
+      "a": "The Inuit",
+      "w": [
+       "The whalers",
+       "The pirates",
+       "The Vikings"
+      ],
+      "x": "For generations the Inuit had passed down where a big ship had sunk. Erebus was found in 2014 and Terror in 2016, beautifully preserved in the icy water.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "arsenyev",
+     "e": "🐅",
+     "name": "Vladimir Arsenyev",
+     "fact": "In the early 20th century Vladimir Arsenyev explored the wild forests of Russia's Far East, home of the Siberian tiger. He described his journeys in books.",
+     "qs": [
+      {
+       "q": "Which wild region did Vladimir Arsenyev explore?",
+       "a": "Russia's Far East",
+       "w": [
+        "The Canadian Rockies",
+        "The Sahara",
+        "The Amazon"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What was the name of the hunter and guide in Vladimir Arsenyev's book?",
+       "a": "Dersu Uzala",
+       "w": [
+        "Chingachgook",
+        "Queequeg",
+        "Tenzing Norgay"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which director made an Oscar-winning film from Vladimir Arsenyev's book?",
+      "a": "Akira Kurosawa",
+      "w": [
+       "Andrei Tarkovsky",
+       "Steven Spielberg",
+       "Ingmar Bergman"
+      ],
+      "x": "Dersu Uzala was made by the Soviet Union and Japan together. It came out in 1975 and won the Oscar for best foreign language film. The title role was played by Maxim Munzuk, an actor from Tuva.",
+      "lv": 4
+     }
+    }
+   ]
   }
  ]
 }

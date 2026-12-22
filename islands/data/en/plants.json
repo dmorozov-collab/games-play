@@ -1433,6 +1433,484 @@
      }
     }
    ]
+  },
+  {
+   "title": "Fruits, Berries and Nuts",
+   "items": [
+    {
+     "id": "apple",
+     "e": "🍎",
+     "name": "Apple Tree",
+     "fact": "The ancestor of all orchard apples is a wild apple that still grows in the mountains of Kazakhstan. Today there are thousands of apple varieties.",
+     "qs": [
+      {
+       "q": "Why does an apple float in water?",
+       "a": "It's one-quarter air",
+       "w": [
+        "Its skin is waxed",
+        "Its flesh is full of sugar",
+        "Its core is hollow"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In the mountains of which country does the wild ancestor of orchard apples grow?",
+       "a": "Kazakhstan",
+       "w": [
+        "Italy",
+        "Canada",
+        "Norway"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Why do growers graft apple trees instead of planting seeds?",
+      "a": "A seed grows different apples",
+      "w": [
+       "Apple seeds never sprout",
+       "A seed grows only a bush",
+       "Seeds spread orchard diseases"
+      ],
+      "x": "Every seed is a new mix of two parents, so its apples will almost surely be different, often sour. To keep a variety, growers join a twig from the right tree to another tree's roots.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "banana",
+     "e": "🍌",
+     "name": "Banana",
+     "fact": "A banana plant isn't a tree but a giant herb: its \"trunk\" is made of rolled leaves. To a botanist, the banana is a berry.",
+     "qs": [
+      {
+       "q": "What do bananas really grow on?",
+       "a": "A giant herb",
+       "w": [
+        "A palm tree",
+        "A vine",
+        "A shrub"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What do botanists call a banana?",
+       "a": "A berry",
+       "w": [
+        "A nut",
+        "A pod",
+        "A root"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Why did the Gros Michel banana almost vanish from stores in the 1950s?",
+      "a": "A fungus killed the plantations",
+      "w": [
+       "Apples became more popular",
+       "It turned out to be poisonous",
+       "Shipping it was banned"
+      ],
+      "x": "Panama disease, a soil fungus, wiped out Gros Michel plantations, and the world switched to the Cavendish. All Cavendish plants are copies of one another, so a new form of the fungus threatens them too.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pineapple",
+     "e": "🍍",
+     "name": "Pineapple",
+     "fact": "A pineapple is dozens of fruits fused together: each \"scale\" grew from its own flower. It comes from South America.",
+     "qs": [
+      {
+       "q": "Where do pineapples grow?",
+       "a": "On low, leafy plants",
+       "w": [
+        "On tall palm trees",
+        "On long vines",
+        "Underground, like carrots"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does a single pineapple form from?",
+       "a": "Many fused flowers",
+       "w": [
+        "One big flower",
+        "A root",
+        "A rolled leaf"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What did wealthy people in 18th-century England do with pineapples to show off?",
+      "a": "Rented them for the table",
+      "w": [
+       "Wore them on hats",
+       "Gave them to servants",
+       "Buried them under doorsteps"
+      ],
+      "x": "A hothouse pineapple cost a fortune. People rented one for an evening as a table decoration, and later it was sold to someone rich enough to eat it.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "strawberry",
+     "e": "🍓",
+     "name": "Strawberry",
+     "fact": "The \"seeds\" on a strawberry are its real fruits, tiny dry nutlets. The red flesh is the swollen base of the flower.",
+     "qs": [
+      {
+       "q": "Where are a strawberry's \"seeds\"?",
+       "a": "On the outside",
+       "w": [
+        "In the very center",
+        "In the leaves",
+        "In the roots"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "To a botanist, what are the \"seeds\" on a strawberry?",
+       "a": "Fruits",
+       "w": [
+        "Buds",
+        "Pollen",
+        "Spores"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Who brought Europe the large Chilean strawberry, an ancestor of the garden strawberry?",
+      "a": "Amédée Frézier",
+      "w": [
+       "Christopher Columbus",
+       "James Cook",
+       "Charles Darwin"
+      ],
+      "x": "Frézier, a French officer, was studying Spanish forts in Chile and brought plants home in 1714. In France the Chilean strawberry crossed with a North American one. By coincidence, his name resembles fraise, French for \"strawberry.\"",
+      "lv": 4
+     }
+    },
+    {
+     "id": "peanut",
+     "e": "🥜",
+     "name": "Peanut",
+     "fact": "We call the peanut a nut, but it's a relative of peas and beans. Its pods ripen underground.",
+     "qs": [
+      {
+       "q": "Which plant is a relative of the peanut?",
+       "a": "The pea",
+       "w": [
+        "The oak",
+        "The walnut",
+        "The sunflower"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where do peanuts ripen?",
+       "a": "Underground",
+       "w": [
+        "At the top of the bush",
+        "On tree branches",
+        "Underwater"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "How do peanut pods end up underground?",
+      "a": "The flower stalk pushes them in",
+      "w": [
+       "Mice bury them",
+       "The flowers open underground",
+       "They grow on roots like potatoes"
+      ],
+      "x": "Yellow peanut flowers open above ground. Then the stalk under the young pod grows longer, bends down and pushes the pod into the soil, where it ripens.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "avocado",
+     "e": "🥑",
+     "name": "Avocado",
+     "fact": "Avocados come from Mexico and Central America, where people have eaten them for thousands of years. To a botanist, the avocado is a berry with one big seed.",
+     "qs": [
+      {
+       "q": "What is the main ingredient of guacamole?",
+       "a": "Avocado",
+       "w": [
+        "Cucumber",
+        "Spinach",
+        "Peas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which country grows the most avocados?",
+       "a": "Mexico",
+       "w": [
+        "Spain",
+        "China",
+        "Egypt"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What was the job of Rudolph Hass, whose yard produced the most popular avocado variety?",
+      "a": "Mail carrier",
+      "w": [
+       "Doctor",
+       "Baker",
+       "Priest"
+      ],
+      "x": "Hass, who lived in California, wanted to cut the odd little tree down, but his children loved the fruit. He patented it in 1935, and now most avocados sold worldwide are Hass.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Record-Breakers and Legends",
+   "items": [
+    {
+     "id": "ginkgo",
+     "e": "🍂",
+     "name": "Ginkgo",
+     "fact": "The ginkgo is called a living fossil: its relatives grew on Earth before the dinosaurs, and it's the only one left. Its leaves look like fans.",
+     "qs": [
+      {
+       "q": "What does a ginkgo leaf look like?",
+       "a": "A fan",
+       "w": [
+        "A needle",
+        "A star",
+        "A heart"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why is the ginkgo called a \"living fossil\"?",
+       "a": "It has hardly changed in millions of years",
+       "w": [
+        "It was found inside a cave",
+        "It grows only on bare rocks",
+        "Its wood is as hard as bone"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which disaster did several ginkgo trees still standing today survive?",
+      "a": "The atomic bomb in Hiroshima",
+      "w": [
+       "The eruption of Vesuvius",
+       "The San Francisco earthquake",
+       "The Great Fire of London"
+      ],
+      "x": "The 1945 blast burned ginkgos about a mile or less from its center, but they sprouted again. Today they are protected and marked with special signs.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "wolffia",
+     "e": "💚",
+     "name": "Duckweed and Wolffia",
+     "fact": "Wolffia, a relative of duckweed, is the smallest flowering plant in the world. It's less than a millimeter long and floats on water.",
+     "qs": [
+      {
+       "q": "Where does duckweed grow?",
+       "a": "On the surface of ponds",
+       "w": [
+        "On cliffs",
+        "In deserts",
+        "On tree trunks"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What record does the plant wolffia hold?",
+       "a": "The smallest flower",
+       "w": [
+        "The most poisonous flower",
+        "The longest root",
+        "The fastest growth"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What does wolffia lack, unlike common duckweed?",
+      "a": "Roots",
+      "w": [
+       "Flowers",
+       "Green color",
+       "Fruits"
+      ],
+      "x": "Wolffia is just a green speck with no roots, leaves or stem. Still, it can bloom, and in Thailand people eat it: it's rich in protein.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moss",
+     "e": "🌱",
+     "name": "Moss",
+     "fact": "Mosses appeared hundreds of millions of years ago and live without roots or flowers. They soak up water with their whole surface.",
+     "qs": [
+      {
+       "q": "What do mosses not have?",
+       "a": "True roots",
+       "w": [
+        "Green color",
+        "Tiny leaves",
+        "A need for water"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How do mosses reproduce?",
+       "a": "With spores",
+       "w": [
+        "With bulbs",
+        "With seeds",
+        "With nuts"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Why did people gather sphagnum moss during World War I?",
+      "a": "To make bandages",
+      "w": [
+       "To feed horses",
+       "To hide ships",
+       "To weave ropes"
+      ],
+      "x": "Sphagnum holds about 20 times its weight in water and slows bacteria. When cotton ran short, it was made into wound dressings.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rose",
+     "e": "🌹",
+     "name": "Rose",
+     "fact": "People have grown roses for thousands of years, and there are over 30,000 varieties. The rose is the national flower of the United States.",
+     "qs": [
+      {
+       "q": "What is the national flower of the United States?",
+       "a": "The rose",
+       "w": [
+        "The tulip",
+        "The daisy",
+        "The orchid"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which country is famous for its Rose Valley and rose oil?",
+       "a": "Bulgaria",
+       "w": [
+        "Finland",
+        "Ireland",
+        "Cuba"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which roses stood for the houses of Lancaster and York in the Wars of the Roses?",
+      "a": "Red for Lancaster, white for York",
+      "w": [
+       "White for Lancaster, red for York",
+       "White for both houses",
+       "Red for both houses"
+      ],
+      "x": "The wars for the English throne began in 1455 and lasted some 30 years. The winner, Henry Tudor, married Elizabeth of York, and the two roses became one: the red and white Tudor rose.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "edelweiss",
+     "e": "🏔️",
+     "name": "Edelweiss",
+     "fact": "Edelweiss grows high in the mountains. Its white \"petals\" are really leaves covered with thick fuzz.",
+     "qs": [
+      {
+       "q": "Where does edelweiss grow in nature?",
+       "a": "High in the mountains",
+       "w": [
+        "On the sea floor",
+        "In swamps",
+        "In jungles"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does the German word \"edelweiss\" mean?",
+       "a": "Noble white",
+       "w": [
+        "Mountain star",
+        "Snow king",
+        "Quiet flower"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Why does edelweiss have white fuzz?",
+      "a": "To guard against sun and wind",
+      "w": [
+       "To attract mountain birds",
+       "To catch small insects",
+       "To help its seeds fly"
+      ],
+      "x": "Mountains have strong ultraviolet light, wind and cold. The hairs absorb harmful rays and keep the plant from drying out.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "seedvault",
+     "e": "🏦",
+     "name": "Seed Vault",
+     "fact": "The Svalbard Global Seed Vault is built inside a mountain on an Arctic island of Norway. It holds backup samples of crops from all over the world.",
+     "qs": [
+      {
+       "q": "Why was the Svalbard Global Seed Vault built?",
+       "a": "To save crops in case of disaster",
+       "w": [
+        "To sell seeds to farmers",
+        "To feed polar birds",
+        "To grow flowers in winter"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why was the Global Seed Vault put on icy Svalbard?",
+       "a": "Permafrost keeps it cold without power",
+       "w": [
+        "The soil there is the richest",
+        "Many gardeners live there",
+        "It never gets dark there"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "War in which country led to the first withdrawal of seeds from the Svalbard vault?",
+      "a": "Syria",
+      "w": [
+       "Afghanistan",
+       "Yugoslavia",
+       "Libya"
+      ],
+      "x": "In 2015 scientists took back samples of wheat, barley and beans: their own seed bank was in Aleppo, where there was fighting. They grew more seeds in Lebanon and Morocco and returned some to Svalbard.",
+      "lv": 4
+     }
+    }
+   ]
   }
  ]
 }

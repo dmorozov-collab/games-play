@@ -1433,6 +1433,484 @@
      }
     }
    ]
+  },
+  {
+   "title": "Obst, Beeren und Nüsse",
+   "items": [
+    {
+     "id": "apple",
+     "e": "🍎",
+     "name": "Apfelbaum",
+     "fact": "Der Urahn aller Gartenapfelbäume ist ein Wildapfel, der noch heute in den Bergen Kasachstans wächst. Inzwischen gibt es Tausende Apfelsorten.",
+     "qs": [
+      {
+       "q": "Warum schwimmt ein Apfel im Wasser?",
+       "a": "Er besteht zu einem Viertel aus Luft",
+       "w": [
+        "Seine Schale ist mit Wachs überzogen",
+        "Sein Fleisch enthält viel Zucker",
+        "Sein Kerngehäuse ist völlig leer"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In den Bergen welches Landes wächst der wilde Urahn der Gartenäpfel?",
+       "a": "Kasachstan",
+       "w": [
+        "Italien",
+        "Kanada",
+        "Norwegen"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Warum veredelt man Apfelbäume, statt Kerne zu säen?",
+      "a": "Aus Kernen wachsen andere Äpfel",
+      "w": [
+       "Apfelkerne keimen nie",
+       "Aus Kernen wachsen nur Büsche",
+       "Kerne übertragen Krankheiten"
+      ],
+      "x": "Jeder Kern ist eine neue Mischung zweier Eltern, und die Äpfel werden fast sicher anders, oft sauer. Um eine Sorte zu erhalten, setzt man einen Zweig des gewünschten Baums auf fremde Wurzeln.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "banana",
+     "e": "🍌",
+     "name": "Banane",
+     "fact": "Die Bananenpflanze ist kein Baum, sondern eine riesige Staude: Ihr „Stamm“ besteht aus gerollten Blättern. Botanisch ist die Banane eine Beere.",
+     "qs": [
+      {
+       "q": "Woran wachsen Bananen wirklich?",
+       "a": "An einer Riesenstaude",
+       "w": [
+        "An einer Palme",
+        "An einer Liane",
+        "An einem Strauch"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was ist die Banane für Botaniker?",
+       "a": "Eine Beere",
+       "w": [
+        "Eine Nuss",
+        "Eine Schote",
+        "Eine Wurzel"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Warum verschwand die Bananensorte Gros Michel in den 1950ern fast aus den Läden?",
+      "a": "Ein Pilz vernichtete die Plantagen",
+      "w": [
+       "Äpfel wurden beliebter",
+       "Sie erwies sich als giftig",
+       "Ihr Transport wurde verboten"
+      ],
+      "x": "Die Panamakrankheit, ein Bodenpilz, zerstörte die Gros-Michel-Plantagen, und die Welt stieg auf die Sorte Cavendish um. Deren Pflanzen sind Kopien voneinander, deshalb bedroht eine neue Form des Pilzes auch sie.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pineapple",
+     "e": "🍍",
+     "name": "Ananas",
+     "fact": "Eine Ananas besteht aus Dutzenden verwachsener Früchte: Jede „Schuppe“ entstand aus einer eigenen Blüte. Sie stammt aus Südamerika.",
+     "qs": [
+      {
+       "q": "Wo wachsen Ananas?",
+       "a": "An niedrigen Pflanzen am Boden",
+       "w": [
+        "Hoch oben auf Palmen",
+        "An langen Lianen",
+        "Unter der Erde wie Möhren"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Woraus entsteht eine einzelne Ananas?",
+       "a": "Aus vielen verwachsenen Blüten",
+       "w": [
+        "Aus einer großen Blüte",
+        "Aus einer Wurzel",
+        "Aus einem gerollten Blatt"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Was machten reiche Engländer im 18. Jahrhundert mit Ananas, um anzugeben?",
+      "a": "Sie mieteten sie für die Tafel",
+      "w": [
+       "Sie trugen sie auf dem Hut",
+       "Sie schenkten sie den Dienern",
+       "Sie vergruben sie vor der Tür"
+      ],
+      "x": "Eine Ananas aus dem Gewächshaus kostete ein Vermögen. Man lieh sie für einen Abend als Tischschmuck, und später kaufte sie jemand, der reich genug war, sie zu essen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "strawberry",
+     "e": "🍓",
+     "name": "Erdbeere",
+     "fact": "Die „Kernchen“ der Erdbeere sind ihre eigentlichen Früchte, winzige Nüsschen. Das rote Fleisch ist der angeschwollene Blütenboden.",
+     "qs": [
+      {
+       "q": "Wo sitzen die „Kernchen“ der Erdbeere?",
+       "a": "Außen",
+       "w": [
+        "Ganz in der Mitte",
+        "In den Blättern",
+        "In den Wurzeln"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was sind die „Kernchen“ der Erdbeere für Botaniker?",
+       "a": "Nüsschen",
+       "w": [
+        "Knospen",
+        "Pollen",
+        "Sporen"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Wer brachte die große Chile-Erdbeere, eine Ahnin der Gartenerdbeere, nach Europa?",
+      "a": "Amédée Frézier",
+      "w": [
+       "Christoph Kolumbus",
+       "James Cook",
+       "Charles Darwin"
+      ],
+      "x": "Der französische Offizier Frézier untersuchte spanische Festungen in Chile und brachte 1714 Pflanzen mit. In Frankreich kreuzte sich die Chile-Erdbeere mit einer nordamerikanischen. Zufällig klingt sein Name wie „fraise“, französisch für Erdbeere.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "peanut",
+     "e": "🥜",
+     "name": "Erdnuss",
+     "fact": "Die Erdnuss heißt zwar Nuss, ist aber mit Erbsen und Bohnen verwandt. Ihre Hülsen reifen unter der Erde.",
+     "qs": [
+      {
+       "q": "Mit welcher Pflanze ist die Erdnuss verwandt?",
+       "a": "Mit der Erbse",
+       "w": [
+        "Mit der Eiche",
+        "Mit der Walnuss",
+        "Mit der Sonnenblume"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo reifen Erdnüsse?",
+       "a": "Unter der Erde",
+       "w": [
+        "Oben am Strauch",
+        "An den Ästen eines Baums",
+        "Unter Wasser"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie kommen die Hülsen der Erdnuss unter die Erde?",
+      "a": "Der Blütenstiel schiebt sie hinein",
+      "w": [
+       "Mäuse vergraben sie im Boden",
+       "Die Blüten öffnen sich unterirdisch",
+       "Sie wachsen an Wurzeln wie Kartoffeln"
+      ],
+      "x": "Die gelben Blüten der Erdnuss öffnen sich über dem Boden. Dann wächst der Stiel der jungen Hülse, biegt sich nach unten und schiebt sie in die Erde, wo sie reift.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "avocado",
+     "e": "🥑",
+     "name": "Avocado",
+     "fact": "Die Avocado kommt aus Mexiko und Mittelamerika, wo man sie seit Jahrtausenden isst. Botanisch ist sie eine Beere mit einem einzigen großen Kern.",
+     "qs": [
+      {
+       "q": "Was ist die Hauptzutat von Guacamole?",
+       "a": "Avocado",
+       "w": [
+        "Gurke",
+        "Spinat",
+        "Erbsen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Land erntet die meisten Avocados?",
+       "a": "Mexiko",
+       "w": [
+        "Spanien",
+        "China",
+        "Ägypten"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was war Rudolph Hass von Beruf, in dessen Garten die beliebteste Avocadosorte entstand?",
+      "a": "Briefträger",
+      "w": [
+       "Arzt",
+       "Bäcker",
+       "Pfarrer"
+      ],
+      "x": "Hass lebte in Kalifornien und wollte das seltsame Bäumchen fällen, aber seine Kinder liebten die Früchte. 1935 ließ er die Sorte patentieren, und heute sind die meisten Avocados der Welt Hass-Avocados.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Rekorde und Legenden",
+   "items": [
+    {
+     "id": "ginkgo",
+     "e": "🍂",
+     "name": "Ginkgo",
+     "fact": "Der Ginkgo gilt als lebendes Fossil: Seine Verwandten wuchsen schon vor den Dinosauriern auf der Erde, nur er blieb übrig. Goethe widmete seinem fächerförmigen Blatt ein Gedicht.",
+     "qs": [
+      {
+       "q": "Welcher Dichter schrieb ein Gedicht über das Blatt des Ginkgo?",
+       "a": "Goethe",
+       "w": [
+        "Schiller",
+        "Heine",
+        "Rilke"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Warum nennt man den Ginkgo ein „lebendes Fossil“?",
+       "a": "Er blieb Jahrmillionen fast unverändert",
+       "w": [
+        "Man fand ihn tief in einer Höhle",
+        "Er wächst nur auf nacktem Fels",
+        "Sein Holz ist so hart wie Knochen"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welche Katastrophe überstanden mehrere Ginkgos, die heute noch stehen?",
+      "a": "Die Atombombe von Hiroshima",
+      "w": [
+       "Den Ausbruch des Vesuvs",
+       "Das Erdbeben von Lissabon",
+       "Den Großen Brand von London"
+      ],
+      "x": "Die Explosion von 1945 verbrannte Ginkgos ein bis zwei Kilometer vom Zentrum, doch sie trieben wieder aus. Heute sind sie geschützt und tragen besondere Schilder.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "wolffia",
+     "e": "💚",
+     "name": "Wasserlinse",
+     "fact": "Die Zwergwasserlinse Wolffia ist die kleinste Blütenpflanze der Welt. Sie misst weniger als einen Millimeter und schwimmt auf dem Wasser.",
+     "qs": [
+      {
+       "q": "Wo wachsen Wasserlinsen?",
+       "a": "Auf Teichen",
+       "w": [
+        "An Felswänden",
+        "In der Wüste",
+        "An Baumstämmen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welchen Rekord hält die Zwergwasserlinse Wolffia?",
+       "a": "Die kleinste Blüte",
+       "w": [
+        "Die giftigste Blüte",
+        "Die längste Wurzel",
+        "Das schnellste Wachstum"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Was fehlt der Zwergwasserlinse im Unterschied zur gewöhnlichen Wasserlinse?",
+      "a": "Wurzeln",
+      "w": [
+       "Blüten",
+       "Grüne Farbe",
+       "Früchte"
+      ],
+      "x": "Die Zwergwasserlinse ist nur ein grünes Kügelchen ohne Wurzeln, Blätter und Stängel. Trotzdem kann sie blühen, und in Thailand isst man sie: Sie enthält viel Eiweiß.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moss",
+     "e": "🌱",
+     "name": "Moos",
+     "fact": "Moose entstanden vor Hunderten Millionen Jahren und kommen ohne Wurzeln und Blüten aus. Wasser nehmen sie mit der ganzen Oberfläche auf.",
+     "qs": [
+      {
+       "q": "Was haben Moose nicht?",
+       "a": "Echte Wurzeln",
+       "w": [
+        "Grüne Farbe",
+        "Blättchen",
+        "Durst"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie vermehren sich Moose?",
+       "a": "Durch Sporen",
+       "w": [
+        "Durch Zwiebeln",
+        "Durch Samen",
+        "Durch Nüsse"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wofür sammelte man im Ersten Weltkrieg Torfmoos?",
+      "a": "Für Wundverbände",
+      "w": [
+       "Für Pferdefutter",
+       "Zum Tarnen von Schiffen",
+       "Zum Flechten von Seilen"
+      ],
+      "x": "Torfmoos speichert etwa das 20-Fache seines Gewichts an Wasser und bremst Bakterien. Als Watte knapp wurde, machte man daraus Wundkissen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rose",
+     "e": "🌹",
+     "name": "Rose",
+     "fact": "Menschen züchten seit Jahrtausenden Rosen, es gibt mehr als 30.000 Sorten. Am Dom von Hildesheim wächst ein Rosenstock, der viele Hundert Jahre alt ist.",
+     "qs": [
+      {
+       "q": "Wie heißen die roten Früchte der Rose, aus denen man Tee macht?",
+       "a": "Hagebutten",
+       "w": [
+        "Holunderbeeren",
+        "Preiselbeeren",
+        "Vogelbeeren"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Land ist für sein Rosental und sein Rosenöl berühmt?",
+       "a": "Bulgarien",
+       "w": [
+        "Finnland",
+        "Irland",
+        "Kuba"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welche Rosen standen in den Rosenkriegen für die Häuser Lancaster und York?",
+      "a": "Rot für Lancaster, Weiß für York",
+      "w": [
+       "Weiß für Lancaster, Rot für York",
+       "Weiß für beide Häuser",
+       "Rot für beide Häuser"
+      ],
+      "x": "Die Kriege um den englischen Thron begannen 1455 und dauerten rund 30 Jahre. Der Sieger Heinrich Tudor heiratete Elisabeth von York, und aus zwei Rosen wurde eine: die rot-weiße Tudor-Rose.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "edelweiss",
+     "e": "🏔️",
+     "name": "Edelweiß",
+     "fact": "Das Edelweiß wächst hoch in den Bergen, auch in den Alpen. Seine weißen „Blütenblätter“ sind dicht behaarte Laubblätter.",
+     "qs": [
+      {
+       "q": "Wo wächst das Edelweiß in der Natur?",
+       "a": "Hoch in den Bergen",
+       "w": [
+        "Auf dem Meeresgrund",
+        "In Sümpfen",
+        "Im Dschungel"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Auf welcher österreichischen Münze ist ein Edelweiß zu sehen?",
+       "a": "2 Cent",
+       "w": [
+        "50 Cent",
+        "1 Euro",
+        "2 Euro"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "Wozu hat das Edelweiß weiße Härchen?",
+      "a": "Als Schutz vor Sonne und Wind",
+      "w": [
+       "Als Köder für Bergvögel",
+       "Als Falle für Insekten",
+       "Als Flügel für die Samen"
+      ],
+      "x": "In den Bergen gibt es starkes UV-Licht, Wind und Kälte. Die Härchen schlucken schädliche Strahlung und bewahren die Pflanze vor dem Austrocknen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "seedvault",
+     "e": "🏦",
+     "name": "Saatgut-Tresor",
+     "fact": "Auf Spitzbergen liegt tief in einem Berg der Welt-Saatgut-Tresor. Er bewahrt Reserveproben von Nutzpflanzen aus aller Welt auf.",
+     "qs": [
+      {
+       "q": "Wozu wurde der Saatgut-Tresor auf Spitzbergen gebaut?",
+       "a": "Um Nutzpflanzen für den Notfall zu retten",
+       "w": [
+        "Um Samen an Bauern zu verkaufen",
+        "Um Polarvögel zu füttern",
+        "Um im Winter Blumen zu züchten"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum liegt der Saatgut-Tresor gerade auf Spitzbergen?",
+       "a": "Der Frostboden kühlt auch ohne Strom",
+       "w": [
+        "Dort ist der Boden am fruchtbarsten",
+        "Dort leben besonders viele Gärtner",
+        "Dort wird es niemals dunkel"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Der Krieg in welchem Land führte zur ersten Entnahme aus dem Saatgut-Tresor?",
+      "a": "Syrien",
+      "w": [
+       "Afghanistan",
+       "Jugoslawien",
+       "Libyen"
+      ],
+      "x": "2015 holten Forscher Proben von Weizen, Gerste und Hülsenfrüchten zurück: Ihre eigene Samenbank lag in Aleppo, wo gekämpft wurde. Sie vermehrten die Samen im Libanon und in Marokko und brachten einen Teil wieder nach Spitzbergen.",
+      "lv": 4
+     }
+    }
+   ]
   }
  ]
 }

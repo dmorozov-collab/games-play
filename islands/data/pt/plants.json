@@ -1433,6 +1433,484 @@
      }
     }
    ]
+  },
+  {
+   "title": "Frutas, bagas e castanhas",
+   "items": [
+    {
+     "id": "apple",
+     "e": "🍎",
+     "name": "Macieira",
+     "fact": "O ancestral de todas as macieiras de pomar é uma macieira silvestre que ainda cresce nas montanhas do Cazaquistão. Hoje existem milhares de variedades de maçã.",
+     "qs": [
+      {
+       "q": "Por que a maçã boia na água?",
+       "a": "Um quarto dela é ar",
+       "w": [
+        "A casca tem cera",
+        "A polpa tem muito açúcar",
+        "O miolo é oco"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Nas montanhas de que país cresce o ancestral silvestre da macieira?",
+       "a": "Cazaquistão",
+       "w": [
+        "Itália",
+        "Canadá",
+        "Noruega"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Por que se enxertam macieiras em vez de plantar as sementes?",
+      "a": "Da semente nascem outras maçãs",
+      "w": [
+       "As sementes nunca germinam",
+       "Da semente só sai um arbusto",
+       "As sementes espalham pragas"
+      ],
+      "x": "Cada semente é uma mistura nova de dois pais, e as maçãs quase com certeza serão diferentes, muitas vezes azedas. Para manter uma variedade, une-se um galhinho da árvore escolhida às raízes de outra.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "banana",
+     "e": "🍌",
+     "name": "Bananeira",
+     "fact": "A bananeira não é uma árvore, e sim uma erva gigante: o «tronco» é feito de folhas enroladas. Para a botânica, a banana é uma baga.",
+     "qs": [
+      {
+       "q": "Em que tipo de planta as bananas crescem de verdade?",
+       "a": "Em uma erva gigante",
+       "w": [
+        "Em uma palmeira",
+        "Em um cipó",
+        "Em um arbusto"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que é a banana para a botânica?",
+       "a": "Uma baga",
+       "w": [
+        "Uma noz",
+        "Uma vagem",
+        "Uma raiz"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Por que a banana Gros Michel quase sumiu das lojas nos anos 1950?",
+      "a": "Um fungo acabou com as plantações",
+      "w": [
+       "As maçãs ficaram mais populares",
+       "Descobriram que era venenosa",
+       "Proibiram o transporte dela"
+      ],
+      "x": "O mal-do-panamá, um fungo do solo, destruiu as plantações de Gros Michel, e o comércio mundial trocou para a Cavendish, a nossa nanica. Todas as plantas dela são cópias umas das outras, por isso uma nova forma do fungo também a ameaça.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pineapple",
+     "e": "🍍",
+     "name": "Abacaxi",
+     "fact": "Um abacaxi são dezenas de frutos grudados: cada «escama» nasceu de uma flor. Ele é da América do Sul, e os povos indígenas já o cultivavam muito antes de 1500.",
+     "qs": [
+      {
+       "q": "Onde crescem os abacaxis?",
+       "a": "Em plantas baixas, perto do chão",
+       "w": [
+        "No alto das palmeiras",
+        "Em cipós bem compridos",
+        "Debaixo da terra, como cenouras"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De que se forma um único abacaxi?",
+       "a": "De muitas flores unidas",
+       "w": [
+        "De uma só flor grande",
+        "De uma raiz",
+        "De uma folha enrolada"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "O que os ingleses ricos do século XVIII faziam com o abacaxi para se exibir?",
+      "a": "Alugavam para enfeitar a mesa",
+      "w": [
+       "Usavam no chapéu",
+       "Davam de presente aos criados",
+       "Enterravam na porta de casa"
+      ],
+      "x": "Um abacaxi de estufa custava uma fortuna. Alugava-se um por uma noite para enfeitar a mesa, e depois ele era vendido a alguém rico o bastante para comê-lo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "strawberry",
+     "e": "🍓",
+     "name": "Morango",
+     "fact": "As «sementes» do morango são os seus frutos de verdade, minúsculos e secos. A parte vermelha é a base da flor, que incha.",
+     "qs": [
+      {
+       "q": "Onde ficam as «sementes» do morango?",
+       "a": "Do lado de fora",
+       "w": [
+        "Bem no centro",
+        "Nas folhas",
+        "Nas raízes"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Para a botânica, o que são as «sementes» do morango?",
+       "a": "Frutos",
+       "w": [
+        "Brotos",
+        "Pólen",
+        "Esporos"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Quem levou para a Europa o grande morango do Chile, ancestral do morango de hoje?",
+      "a": "Amédée Frézier",
+      "w": [
+       "Cristóvão Colombo",
+       "James Cook",
+       "Charles Darwin"
+      ],
+      "x": "Frézier, um oficial francês, estudava os fortes espanhóis no Chile e voltou com mudas em 1714. Na França o morango chileno cruzou com um da América do Norte. Por coincidência, o nome dele lembra «fraise», morango em francês.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "peanut",
+     "e": "🥜",
+     "name": "Amendoim",
+     "fact": "O amendoim parece uma castanha, mas é parente da ervilha e do feijão. As vagens amadurecem debaixo da terra.",
+     "qs": [
+      {
+       "q": "De que planta o amendoim é parente?",
+       "a": "Do feijão",
+       "w": [
+        "Do carvalho",
+        "Da nogueira",
+        "Do girassol"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Onde o amendoim amadurece?",
+       "a": "Debaixo da terra",
+       "w": [
+        "No alto do pé",
+        "Nos galhos de uma árvore",
+        "Debaixo d'água"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Como as vagens do amendoim vão parar debaixo da terra?",
+      "a": "A haste da flor as empurra",
+      "w": [
+       "Os ratos as enterram",
+       "As flores se abrem no subsolo",
+       "Elas crescem na raiz, como a mandioca"
+      ],
+      "x": "As flores amarelas do amendoim se abrem acima do chão. Depois a haste da futura vagem se alonga, se curva para baixo e a empurra para dentro da terra, onde ela amadurece.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "avocado",
+     "e": "🥑",
+     "name": "Abacate",
+     "fact": "O abacate vem do México e da América Central, onde é comido há milhares de anos. Para a botânica, é uma baga com um caroço grande.",
+     "qs": [
+      {
+       "q": "Qual é o ingrediente principal do guacamole?",
+       "a": "Abacate",
+       "w": [
+        "Pepino",
+        "Espinafre",
+        "Ervilha"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que país produz mais abacates?",
+       "a": "México",
+       "w": [
+        "Espanha",
+        "China",
+        "Egito"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Qual era a profissão de Rudolph Hass, em cujo quintal nasceu a variedade de abacate mais vendida no mundo?",
+      "a": "Carteiro",
+      "w": [
+       "Médico",
+       "Padeiro",
+       "Padre"
+      ],
+      "x": "Hass, que morava na Califórnia, queria cortar aquela arvorezinha estranha, mas os filhos adoraram a fruta. Ele a patenteou em 1935. No Brasil ela é conhecida como avocado.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Recordistas e lendas",
+   "items": [
+    {
+     "id": "ginkgo",
+     "e": "🍂",
+     "name": "Ginkgo",
+     "fact": "O ginkgo é chamado de fóssil vivo: seus parentes já cresciam na Terra antes dos dinossauros, e só restou ele. As folhas parecem leques.",
+     "qs": [
+      {
+       "q": "Com o que se parece a folha do ginkgo?",
+       "a": "Com um leque",
+       "w": [
+        "Com uma agulha",
+        "Com uma estrela",
+        "Com um coração"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Por que o ginkgo é chamado de «fóssil vivo»?",
+       "a": "Quase não mudou em milhões de anos",
+       "w": [
+        "Foi achado dentro de uma caverna",
+        "Só cresce em cima de pedras",
+        "A madeira é dura como osso"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "A que desastre sobreviveram alguns ginkgos que estão de pé até hoje?",
+      "a": "À bomba atômica de Hiroshima",
+      "w": [
+       "À erupção do Vesúvio",
+       "Ao terremoto de Lisboa",
+       "Ao grande incêndio de Londres"
+      ],
+      "x": "A explosão de 1945 queimou ginkgos que estavam a um ou dois quilômetros do centro, mas eles brotaram de novo. Hoje são protegidos e têm placas especiais.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "wolffia",
+     "e": "💚",
+     "name": "Lentilha-d'água e Wolffia",
+     "fact": "A Wolffia, parente da lentilha-d'água, é a menor planta com flores do mundo. Tem menos de um milímetro e flutua na água.",
+     "qs": [
+      {
+       "q": "Onde cresce a lentilha-d'água?",
+       "a": "Na superfície dos lagos",
+       "w": [
+        "Nos penhascos",
+        "Nos desertos",
+        "Nos troncos das árvores"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que recorde tem a planta Wolffia?",
+       "a": "A menor flor",
+       "w": [
+        "A flor mais venenosa",
+        "A raiz mais comprida",
+        "O crescimento mais rápido"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "O que falta à Wolffia, ao contrário da lentilha-d'água comum?",
+      "a": "Raízes",
+      "w": [
+       "Flores",
+       "Cor verde",
+       "Frutos"
+      ],
+      "x": "A Wolffia é só uma bolinha verde sem raízes, folhas nem caule. Mesmo assim floresce, e na Tailândia as pessoas a comem: ela tem muita proteína.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moss",
+     "e": "🌱",
+     "name": "Musgo",
+     "fact": "Os musgos surgiram há centenas de milhões de anos e vivem sem raízes nem flores. Absorvem água por toda a superfície.",
+     "qs": [
+      {
+       "q": "O que os musgos não têm?",
+       "a": "Raízes de verdade",
+       "w": [
+        "Cor verde",
+        "Folhinhas",
+        "Necessidade de água"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como os musgos se reproduzem?",
+       "a": "Por esporos",
+       "w": [
+        "Por bulbos",
+        "Por sementes",
+        "Por castanhas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Para que se colhia o musgo esfagno na Primeira Guerra Mundial?",
+      "a": "Para fazer curativos",
+      "w": [
+       "Para alimentar cavalos",
+       "Para esconder navios",
+       "Para trançar cordas"
+      ],
+      "x": "O esfagno segura umas 20 vezes o seu peso em água e freia as bactérias. Quando faltava algodão, ele virava compressa para os feridos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rose",
+     "e": "🌹",
+     "name": "Rosa",
+     "fact": "As pessoas cultivam rosas há milhares de anos, e existem mais de 30 mil variedades. Cartola cantou que «as rosas não falam».",
+     "qs": [
+      {
+       "q": "Que flores «não falam» no samba famoso de Cartola?",
+       "a": "As rosas",
+       "w": [
+        "As orquídeas",
+        "As margaridas",
+        "Os girassóis"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que país é famoso pelo Vale das Rosas e pelo óleo de rosas?",
+       "a": "Bulgária",
+       "w": [
+        "Finlândia",
+        "Irlanda",
+        "Cuba"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que rosas representavam as casas de Lancaster e York na Guerra das Rosas?",
+      "a": "Vermelha a de Lancaster, branca a de York",
+      "w": [
+       "Branca a de Lancaster, vermelha a de York",
+       "Brancas as duas",
+       "Vermelhas as duas"
+      ],
+      "x": "As guerras pelo trono inglês começaram em 1455 e duraram uns 30 anos. O vencedor, Henrique Tudor, casou com Isabel de York, e as duas rosas viraram uma: a rosa Tudor, vermelha e branca.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "edelweiss",
+     "e": "🏔️",
+     "name": "Edelvais",
+     "fact": "O edelvais cresce no alto das montanhas da Europa. As «pétalas» brancas são folhas cobertas de pelinhos.",
+     "qs": [
+      {
+       "q": "Onde o edelvais cresce na natureza?",
+       "a": "No alto das montanhas",
+       "w": [
+        "No fundo do mar",
+        "Nos pântanos",
+        "Na floresta tropical"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que significa em alemão o nome do edelvais, «Edelweiss»?",
+       "a": "Branco nobre",
+       "w": [
+        "Estrela da montanha",
+        "Rei da neve",
+        "Flor quieta"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Para que servem os pelinhos brancos do edelvais?",
+      "a": "Protegem do sol e do vento",
+      "w": [
+       "Atraem os pássaros",
+       "Capturam insetos pequenos",
+       "Ajudam as sementes a voar"
+      ],
+      "x": "No alto das montanhas há muita luz ultravioleta, vento e frio. Os pelinhos absorvem os raios nocivos e não deixam a planta secar.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "seedvault",
+     "e": "🏦",
+     "name": "Cofre de sementes",
+     "fact": "No arquipélago norueguês de Svalbard, dentro de uma montanha do Ártico, fica o Cofre Global de Sementes. Ele guarda cópias de plantas cultivadas do mundo todo, inclusive do Brasil.",
+     "qs": [
+      {
+       "q": "Para que foi construído o Cofre Global de Sementes de Svalbard?",
+       "a": "Para salvar cultivos após um desastre",
+       "w": [
+        "Para vender sementes a fazendeiros",
+        "Para alimentar aves polares",
+        "Para plantar flores no inverno"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Por que o Cofre Global de Sementes fica na gelada Svalbard?",
+       "a": "O solo congelado mantém o frio sem luz",
+       "w": [
+        "Lá está a terra mais fértil",
+        "Lá moram muitos jardineiros",
+        "Lá nunca anoitece"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "A guerra em que país levou à primeira retirada de sementes do cofre de Svalbard?",
+      "a": "Síria",
+      "w": [
+       "Afeganistão",
+       "Iugoslávia",
+       "Líbia"
+      ],
+      "x": "Em 2015 os cientistas retiraram amostras de trigo, cevada e leguminosas: o banco deles ficava em Aleppo, onde havia combates. Eles multiplicaram as sementes no Líbano e no Marrocos e devolveram uma parte a Svalbard.",
+      "lv": 4
+     }
+    }
+   ]
   }
  ]
 }
