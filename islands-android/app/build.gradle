@@ -15,7 +15,7 @@ android {
     defaultConfig {
         applicationId 'com.myriddle.knowledgeislands'
         minSdk 24
-        targetSdk 35
+        targetSdk 36
         versionCode code
         versionName env('ISLANDS_VERSION_NAME', '1.0')
         resConfigs 'en', 'ru', 'de', 'es', 'pt'
@@ -68,6 +68,8 @@ android {
         targetCompatibility JavaVersion.VERSION_1_8
     }
     bundle { language { enableSplit = false } }
+    // Play's 16 KB page-size check: keep native libs compressed (their ELF segments are already 16 KB aligned).
+    packagingOptions { jniLibs { useLegacyPackaging true } }
     lint { checkReleaseBuilds false; abortOnError false }
 }
 

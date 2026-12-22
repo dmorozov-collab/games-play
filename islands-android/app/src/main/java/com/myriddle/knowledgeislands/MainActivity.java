@@ -15,6 +15,7 @@ import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 
+import androidx.activity.OnBackPressedCallback;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.webkit.WebViewAssetLoader;
 
@@ -54,6 +55,10 @@ public class MainActivity extends AppCompatActivity {
         s.setAllowContentAccess(false);
         s.setTextZoom(100); // the layout is designed for 100%; system font size must not break it
         setContentView(web);
+        // Target 36: the system no longer calls onBackPressed, so back goes through the dispatcher.
+        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+            @Override public void handleOnBackPressed() { handleBack(); }
+        });
         hideBars();
 
         bridge = new Bridge(this, web);
@@ -129,9 +134,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     // System back: close an open dialog, else press the screen's own "<" button, else leave the game.
-    @SuppressWarnings("deprecation")
-    @Override
-    public void onBackPressed() {
+    private void handleBack() {
         web.evaluateJavascript(
                 "(function(){var m=document.querySelectorAll('.modal-bg');if(m.length){var b=m[m.length-1].querySelectorAll('.btn');" +
                 "if(b.length>1){b[b.length-1].click();return 1}return 2}" +

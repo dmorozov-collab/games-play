@@ -1,7 +1,7 @@
 #!/bin/zsh
 # Build "Острова знаний" for Android stores. Run on the Mac.
 # Usage: ./build.sh <versionCode> <versionName> [flavors...]   flavors: gp rustore huawei xiaomi (default: all)
-# Output: /Volumes/Builds/islands-android/builds/<versionName>-<code>/  (gp: AAB; others: APK + AAB), SHA256SUMS.
+# Output: /Volumes/Builds/islands-android/builds/<versionName>-<code>/  (APK + AAB for every store; the gp APK is for emulator checks), SHA256SUMS.
 # Toolchain: Unity 2022.3's JDK 11, Android SDK and Gradle 7.5.1 (no Android Studio on the Mac).
 # Secrets never live in git: signing from ~/relaunch-vault/islands/android/credentials.json, MAX key from
 # ~/relaunch-vault/islands/max_sdk_key, store ids / ad units from ~/relaunch-vault/islands/android/stores.env (optional).
@@ -64,13 +64,13 @@ export ISLANDS_VERSION_CODE=$CODE ISLANDS_VERSION_NAME=$NAME
 
 # 5. Gradle
 TASKS=()
-for f in "${FLAVORS[@]}"; do F=${(C)f}; TASKS+=(bundle${F}Release); [ $f != gp ] && TASKS+=(assemble${F}Release); done
+for f in "${FLAVORS[@]}"; do F=${(C)f}; TASKS+=(bundle${F}Release assemble${F}Release); done
 $JAVA_HOME/bin/java -Xmx64m -cp $U/Tools/gradle/lib/gradle-launcher-7.5.1.jar org.gradle.launcher.GradleMain \
   --no-daemon --continue -q -p . "${TASKS[@]}"
 
 for f in "${FLAVORS[@]}"; do
   cp /Volumes/Builds/islands-android/gradle-build/app/outputs/bundle/${f}Release/app-$f-release.aab $OUT/islands-$NAME-$CODE-$f.aab
-  [ $f != gp ] && cp /Volumes/Builds/islands-android/gradle-build/app/outputs/apk/$f/release/app-$f-release.apk $OUT/islands-$NAME-$CODE-$f.apk
+  cp /Volumes/Builds/islands-android/gradle-build/app/outputs/apk/$f/release/app-$f-release.apk $OUT/islands-$NAME-$CODE-$f.apk
 done
 (cd $OUT && shasum -a 256 *.aab *.apk 2>/dev/null > SHA256SUMS)
 ls -l $OUT
