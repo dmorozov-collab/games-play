@@ -2519,7 +2519,9 @@
       const done = (owned, msg) => { btns.forEach((b) => (b.disabled = false)); if (msg) toast(msg, 2200); if (owned) { state.noAds = true; save(); m.remove(); renderProfile(); } };
       ok.onclick = () => { if (!NATIVE_ADS) return done(true, ''); btns.forEach((b) => (b.disabled = true)); callNative('buyNoAds', done); };
       if (rs) rs.onclick = () => { btns.forEach((b) => (b.disabled = true)); callNative('restore', done); };
-      if (NATIVE_ADS) callNative('price', (p) => { if (p) ok.textContent = ok.textContent.trim() + ' · ' + p; }); // local App Store price
+      // local App Store price: ready from launch; if it has not come yet, it fills in on the same line
+      const label = ok.textContent.trim(), setPrice = (p) => { if (p) { noAdsPrice = p; ok.textContent = label + ' · ' + p; } };
+      if (NATIVE_ADS) { if (noAdsPrice) setPrice(noAdsPrice); else callNative('price', setPrice); }
       no.onclick = () => m.remove();
       app.appendChild(m);
     };
@@ -2560,6 +2562,9 @@
       const cb = takeCb(id); if (cb) cb(owned, msg && _t(msg)); // native texts are Russian; the English set translates them
     },
   };
+  // App Store price of «Убрать рекламу», asked once at launch so the Buy button shows it at once
+  let noAdsPrice = '';
+  if (NATIVE_ADS) setTimeout(() => callNative('price', (p) => { if (p) noAdsPrice = p; }), 0);
   if (window.ISLANDS_NOADS) setTimeout(() => { if (state && !state.noAds) { state.noAds = true; save(); } }, 0);
   const sessionStart = Date.now();
   let lastFullAd = 0;
