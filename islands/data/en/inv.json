@@ -28,6 +28,17 @@
         "They didn't know it at all"
        ],
        "lv": 4
+      },
+      {
+       "q": "Which wheel was used by craftsmen even before carts?",
+       "a": "The potter's wheel",
+       "w": [
+        "The grindstone",
+        "The steering wheel",
+        "The water mill"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0
@@ -57,6 +68,17 @@
         "Leather"
        ],
        "lv": 1
+      },
+      {
+       "q": "What did people write on clay tablets with?",
+       "a": "A pointed stick",
+       "w": [
+        "A goose quill",
+        "A brush",
+        "Chalk"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 1
@@ -86,6 +108,17 @@
         "Persia"
        ],
        "lv": 2
+      },
+      {
+       "q": "What is most paper made from today?",
+       "a": "Wood",
+       "w": [
+        "Silk",
+        "Clay",
+        "Seaweed"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 2
@@ -115,6 +148,18 @@
         "At the Sun"
        ],
        "lv": 3
+      },
+      {
+       "q": "What did the Chinese use a magnetic spoon for before it helped sailors?",
+       "a": "Fortune-telling",
+       "w": [
+        "Hunting",
+        "Cooking",
+        "Medicine"
+       ],
+       "x": "Magnetic spoons helped people choose the right position for a house or a tomb. Chinese ships began to carry a compass around the 11th century.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 3
@@ -144,6 +189,18 @@
         "Sand"
        ],
        "lv": 1
+      },
+      {
+       "q": "Who invented the pendulum clock in 1656?",
+       "a": "Christiaan Huygens",
+       "w": [
+        "Galileo Galilei",
+        "Isaac Newton",
+        "Benjamin Franklin"
+       ],
+       "x": "Galileo studied the pendulum and thought about such clocks, but it was the Dutchman Huygens who built a working one.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 4
@@ -173,6 +230,18 @@
         "Clay"
        ],
        "lv": 1
+      },
+      {
+       "q": "On which island near Venice were the secrets of glass kept for centuries?",
+       "a": "Murano",
+       "w": [
+        "Capri",
+        "Sicily",
+        "Malta"
+       ],
+       "x": "In 1291 the glassmakers were moved to Murano, and giving away their secrets was punished very harshly.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 5
@@ -207,6 +276,18 @@
         "None"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which book was the first printed in the English colonies of North America?",
+       "a": "The Bay Psalm Book",
+       "w": [
+        "Poor Richard's Almanack",
+        "Common Sense",
+        "Robinson Crusoe"
+       ],
+       "lv": 4,
+       "x": "It was printed in Cambridge, Massachusetts, in 1640. One copy sold for more than 14 million dollars in 2013.",
+       "n": 1
       }
      ],
      "pi": 6
@@ -236,6 +317,17 @@
         "With colored lights"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which Morse code signal asks for help?",
+       "a": "SOS",
+       "w": [
+        "OK",
+        "HELP",
+        "WWW"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 7
@@ -265,6 +357,18 @@
         "Guglielmo Marconi"
        ],
        "lv": 3
+      },
+      {
+       "q": "Whom did Alexander Graham Bell teach before he invented the telephone?",
+       "a": "Deaf students",
+       "w": [
+        "Opera singers",
+        "Sailors",
+        "Actors"
+       ],
+       "x": "Bell's mother and wife could not hear, and he taught at schools for the deaf.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 8
@@ -294,6 +398,18 @@
         "In 1905"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which distress signal did the Titanic's radio operators send along with SOS?",
+       "a": "CQD",
+       "w": [
+        "OK",
+        "QWE",
+        "WWW"
+       ],
+       "x": "CQD was an older signal of the Marconi company. Operator Jack Phillips sent both.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 9
@@ -323,6 +439,17 @@
         "Touchscreen"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which event of 1969 did hundreds of millions of people watch on TV?",
+       "a": "The Moon landing",
+       "w": [
+        "The opening of the Eiffel Tower",
+        "The Wright brothers' first flight",
+        "The launch of the Titanic"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 10
@@ -352,6 +479,18 @@
         "Russia"
        ],
        "lv": 2
+      },
+      {
+       "q": "What is shown on the world's first postage stamp?",
+       "a": "Queen Victoria",
+       "w": [
+        "A sailing ship",
+        "London Bridge",
+        "A carrier pigeon"
+       ],
+       "x": "The Penny Black came out in 1840. It does not name the country, and British stamps still don't.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 11
@@ -386,6 +525,18 @@
         "The Wright brothers"
        ],
        "lv": 4
+      },
+      {
+       "q": "What was the old bicycle with a huge front wheel called?",
+       "a": "Penny-farthing",
+       "w": [
+        "Handcar",
+        "Tandem",
+        "Scooter"
+       ],
+       "x": "The penny and the farthing were a large and a small British coin, and the bicycle's wheels were just as different.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 12
@@ -415,6 +566,17 @@
         "Compressed air"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which mountains did workers have to tunnel through to build the railroad from California?",
+       "a": "The Sierra Nevada",
+       "w": [
+        "The Appalachians",
+        "The Alps",
+        "The Ozarks"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -455,6 +617,17 @@
         "Six"
        ],
        "lv": 3
+      },
+      {
+       "q": "What fuel did Karl Benz's first car run on?",
+       "a": "Gasoline",
+       "w": [
+        "Coal",
+        "Firewood",
+        "Electricity"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 14
@@ -484,6 +657,18 @@
         "1927"
        ],
        "lv": 3
+      },
+      {
+       "q": "What did the Wright brothers do before airplanes?",
+       "a": "They fixed bicycles",
+       "w": [
+        "They built steamships",
+        "They baked bread",
+        "They sold watches"
+       ],
+       "x": "Money from their bicycle shop in Dayton, Ohio, paid for the experiments, and bicycle-style chains drove the propellers.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 15
@@ -513,6 +698,17 @@
         "Copernicus"
        ],
        "lv": 2
+      },
+      {
+       "q": "What is a drone with four rotors called?",
+       "a": "Quadcopter",
+       "w": [
+        "Airship",
+        "Glider",
+        "Biplane"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 16
@@ -542,6 +738,17 @@
         "The parachute"
        ],
        "lv": 2
+      },
+      {
+       "q": "In which country were gunpowder rockets first launched?",
+       "a": "China",
+       "w": [
+        "England",
+        "Egypt",
+        "Mexico"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 17
@@ -576,6 +783,18 @@
         "Made it 100 times brighter"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which metal with the highest melting point became the filament of light bulbs?",
+       "a": "Tungsten",
+       "w": [
+        "Iron",
+        "Aluminum",
+        "Silver"
+       ],
+       "x": "Tungsten melts at about 6,200 °F. Before it, filaments were made of carbon.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 18
@@ -605,6 +824,17 @@
         "About 7 tons"
        ],
        "lv": 3
+      },
+      {
+       "q": "What should you not put in a microwave?",
+       "a": "A metal spoon",
+       "w": [
+        "A glass cup",
+        "A ceramic plate",
+        "A paper towel"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 19
@@ -634,6 +864,17 @@
         "−40 °F"
        ],
        "lv": 3
+      },
+      {
+       "q": "How did people keep food cold at home before refrigerators?",
+       "a": "With ice from rivers and lakes",
+       "w": [
+        "With hot sand",
+        "With wet paper",
+        "With fresh paint"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 20
@@ -663,6 +904,18 @@
         "The sound of thunder"
        ],
        "lv": 4
+      },
+      {
+       "q": "What was the pin that ancient Romans fastened their cloaks with called?",
+       "a": "Fibula",
+       "w": [
+        "Velcro",
+        "Snap",
+        "Paper clip"
+       ],
+       "x": "A fibula is a metal pin that looks like a safety pin. It fastened cloaks and tunics.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 21
@@ -692,6 +945,17 @@
         "Italy"
        ],
        "lv": 4
+      },
+      {
+       "q": "What two parts is Velcro made of?",
+       "a": "Hooks and loops",
+       "w": [
+        "Magnets and iron",
+        "Glue and paper",
+        "Snaps and holes"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 22
@@ -721,6 +985,17 @@
         "It sat on the roof"
        ],
        "lv": 3
+      },
+      {
+       "q": "Why does a vacuum cleaner suck in dust?",
+       "a": "The pressure inside is lower",
+       "w": [
+        "There is a magnet inside",
+        "There is glue inside",
+        "It is colder inside"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 23
@@ -755,6 +1030,17 @@
         "Franklin"
        ],
        "lv": 3
+      },
+      {
+       "q": "What are batteries that can be used again and again called?",
+       "a": "Rechargeable",
+       "w": [
+        "Disposable",
+        "Wireless",
+        "Waterproof"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 24
@@ -784,6 +1070,17 @@
         "He shot at clouds"
        ],
        "lv": 2
+      },
+      {
+       "q": "Why does lightning go down a lightning rod and not through the house?",
+       "a": "Metal conducts electricity better",
+       "w": [
+        "Metal is colder than walls",
+        "Lightning likes shiny things",
+        "The house is too heavy"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 25
@@ -813,6 +1110,18 @@
         "Marconi"
        ],
        "lv": 2
+      },
+      {
+       "q": "Falls on which river sent electric power to the city of Buffalo in 1896?",
+       "a": "Niagara",
+       "w": [
+        "Mississippi",
+        "Colorado",
+        "Hudson"
+       ],
+       "x": "The plant used alternating current, the system of Tesla and Westinghouse, and that settled the argument for good.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 26
@@ -842,6 +1151,18 @@
         "No, he never used one"
        ],
        "lv": 2
+      },
+      {
+       "q": "What is a telescope that gathers light with a mirror instead of a lens called?",
+       "a": "Reflector",
+       "w": [
+        "Refractor",
+        "Periscope",
+        "Barometer"
+       ],
+       "x": "Newton built the first one that worked in 1668. In a refractor a lens gathers the light.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 27
@@ -871,6 +1192,17 @@
         "Yes, but 10 years later"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which element is named after Mendeleev?",
+       "a": "Mendelevium",
+       "w": [
+        "Curium",
+        "Dubnium",
+        "Nobelium"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 28
@@ -900,6 +1232,18 @@
         "In batteries"
        ],
        "lv": 2
+      },
+      {
+       "q": "To which object in space is distance measured by bouncing a laser off it?",
+       "a": "The Moon",
+       "w": [
+        "The Sun",
+        "The North Star",
+        "Jupiter"
+       ],
+       "x": "Astronauts and Soviet rovers left reflectors on the Moon. The distance is measured to within about an inch.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 29
@@ -934,6 +1278,17 @@
         "It's weaker"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which two digits does a computer use inside?",
+       "a": "0 and 1",
+       "w": [
+        "1 and 2",
+        "5 and 10",
+        "7 and 9"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 30
@@ -963,6 +1318,18 @@
         "It became a logo"
        ],
        "lv": 3
+      },
+      {
+       "q": "What is finding and fixing errors in a program called?",
+       "a": "Debugging",
+       "w": [
+        "Rebooting",
+        "Streaming",
+        "Uploading"
+       ],
+       "x": "The word means getting rid of bugs. In 1947 a real moth was found in a computer and taped into the logbook.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 31
@@ -992,6 +1359,17 @@
         "It was planned"
        ],
        "lv": 3
+      },
+      {
+       "q": "What is the device that gives you Wi-Fi at home called?",
+       "a": "Router",
+       "w": [
+        "Printer",
+        "Scanner",
+        "Monitor"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 32
@@ -1021,6 +1399,17 @@
         "It was forbidden"
        ],
        "lv": 2
+      },
+      {
+       "q": "What is a program for viewing websites called?",
+       "a": "Browser",
+       "w": [
+        "Antivirus",
+        "Calculator",
+        "Spreadsheet"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 33
@@ -1050,6 +1439,17 @@
         "2004"
        ],
        "lv": 3
+      },
+      {
+       "q": "How many squares make up each Tetris piece?",
+       "a": "Four",
+       "w": [
+        "Three",
+        "Five",
+        "Six"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 34
@@ -1079,6 +1479,17 @@
         "A rotor"
        ],
        "lv": 2
+      },
+      {
+       "q": "What is the name of the NASA rover that landed on Mars in 2021?",
+       "a": "Perseverance",
+       "w": [
+        "Apollo",
+        "Voyager",
+        "Hubble"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 35
@@ -1113,6 +1524,18 @@
         "The tape recorder"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which nursery rhyme did Edison say into his first phonograph?",
+       "a": "Mary Had a Little Lamb",
+       "w": [
+        "Humpty Dumpty",
+        "Jack and Jill",
+        "Twinkle, Twinkle, Little Star"
+       ],
+       "lv": 3,
+       "x": "In 1877 he recited it into the horn, and the machine repeated his words back from tinfoil.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1152,6 +1575,18 @@
         "To sell to Europe"
        ],
        "lv": 3
+      },
+      {
+       "q": "What was the Jesup Wagon that George Washington Carver designed?",
+       "a": "A traveling school for farmers",
+       "w": [
+        "A peanut harvester",
+        "A racing carriage",
+        "A mobile theater"
+       ],
+       "lv": 4,
+       "x": "From 1906 it brought tools and lessons to farmers in Alabama who could not come to the institute.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1191,6 +1626,18 @@
         "The Cadillac"
        ],
        "lv": 2
+      },
+      {
+       "q": "What daily pay did Henry Ford surprise America with in 1914?",
+       "a": "Five dollars",
+       "w": [
+        "Fifty cents",
+        "Fifty dollars",
+        "One hundred dollars"
+       ],
+       "lv": 3,
+       "x": "It was about twice the usual pay, and the day was cut to eight hours. Workers stopped quitting the assembly line.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1230,6 +1677,18 @@
         "The Marines"
        ],
        "lv": 3
+      },
+      {
+       "q": "What was Grace Hopper's nickname?",
+       "a": "Amazing Grace",
+       "w": [
+        "Iron Lady",
+        "Lady Ada",
+        "Captain Code"
+       ],
+       "lv": 3,
+       "x": "The Navy named the destroyer USS Hopper after her, and the ship uses the same nickname.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1269,6 +1728,17 @@
         "Fireproof"
        ],
        "lv": 2
+      },
+      {
+       "q": "What does natural rubber come from?",
+       "a": "The sap of a tree",
+       "w": [
+        "Sheep's wool",
+        "A mineral",
+        "Fish scales"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1308,6 +1778,18 @@
         "Enola Gay"
        ],
        "lv": 3
+      },
+      {
+       "q": "How did the X-1 rocket plane get into the sky?",
+       "a": "It was dropped from a bomber",
+       "w": [
+        "It took off from a ship",
+        "It was shot from a cannon",
+        "It was lifted by a balloon"
+       ],
+       "lv": 3,
+       "x": "A B-29 carried it up high and let go. That way the X-1 saved its fuel for the dash itself.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1352,6 +1834,17 @@
         "Watchmaker"
        ],
        "lv": 3
+      },
+      {
+       "q": "How many colors are there on an ordinary Rubik's Cube?",
+       "a": "Six",
+       "w": [
+        "Four",
+        "Eight",
+        "Nine"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1392,6 +1885,17 @@
         "\"Brick\" in Swedish"
        ],
        "lv": 3
+      },
+      {
+       "q": "What is the LEGO line with big bricks for toddlers called?",
+       "a": "DUPLO",
+       "w": [
+        "TECHNIC",
+        "ARCHITECTURE",
+        "CITY"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1432,6 +1936,18 @@
         "\"Magic eye\""
        ],
        "lv": 3
+      },
+      {
+       "q": "How many mirrors does a kaleidoscope usually have inside?",
+       "a": "Three",
+       "w": [
+        "One",
+        "Ten",
+        "Twenty"
+       ],
+       "x": "Three mirrors form a triangle, and the pattern repeats in every direction.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1472,6 +1988,17 @@
         "To train memory"
        ],
        "lv": 4
+      },
+      {
+       "q": "What do you collect for passing \"Go\" in Monopoly?",
+       "a": "$200",
+       "w": [
+        "A fine",
+        "A house",
+        "A second turn"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1512,6 +2039,18 @@
         "On Aztec stones"
        ],
        "lv": 4
+      },
+      {
+       "q": "How is the string held inside a yo-yo?",
+       "a": "By a loop around the axle",
+       "w": [
+        "By a drop of glue",
+        "By a magnet",
+        "By a hook on top"
+       ],
+       "x": "The loop lets a yo-yo \"sleep,\" or spin at the bottom. A tug makes the string grip, and the toy climbs up.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1552,6 +2091,17 @@
         "Four"
        ],
        "lv": 1
+      },
+      {
+       "q": "What is chess called when players get only a few minutes for the whole game?",
+       "a": "Blitz",
+       "w": [
+        "Gambit",
+        "Castling",
+        "Endgame"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1597,6 +2147,17 @@
         "Clay pots"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which fish do Americans buy in cans most often?",
+       "a": "Tuna",
+       "w": [
+        "Catfish",
+        "Trout",
+        "Shark"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -1637,6 +2198,17 @@
         "To count workdays"
        ],
        "lv": 2
+      },
+      {
+       "q": "What fabric are jeans made of?",
+       "a": "Denim",
+       "w": [
+        "Silk",
+        "Velvet",
+        "Felt"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -1677,6 +2249,17 @@
         "Wool"
        ],
        "lv": 4
+      },
+      {
+       "q": "Why does a tea bag brew so fast?",
+       "a": "The leaves are cut very small",
+       "w": [
+        "Sugar is added",
+        "The paper is hot",
+        "It contains dry milk"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -1717,6 +2300,18 @@
         "Dishes were banned"
        ],
        "lv": 2
+      },
+      {
+       "q": "What was sprinkled on ice to freeze ice cream without a freezer?",
+       "a": "Salt",
+       "w": [
+        "Sugar",
+        "Sand",
+        "Flour"
+       ],
+       "x": "Salt melts ice, and the mixture gets much colder than 32 °F. Ice cream was made this way for centuries.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -1757,6 +2352,17 @@
         "An awning"
        ],
        "lv": 3
+      },
+      {
+       "q": "What is the frame of a modern umbrella usually made of?",
+       "a": "Metal ribs",
+       "w": [
+        "Thick cardboard",
+        "Willow twigs",
+        "Glass tubes"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -1797,6 +2403,18 @@
         "There's no eye"
        ],
        "lv": 4
+      },
+      {
+       "q": "How many threads does an ordinary sewing machine need to make a stitch?",
+       "a": "Two",
+       "w": [
+        "One",
+        "Three",
+        "Five"
+       ],
+       "x": "The top thread comes from the needle, the bottom one from the bobbin. They lock together inside the fabric.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -1813,6 +2431,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Everyday Things",
+   "n": 1,
+   "items": [
+    {
+     "id": "pencil",
+     "e": "✏️",
+     "name": "Pencil",
+     "fact": "There is no lead in a pencil: its core is graphite mixed with clay. The more clay, the harder the pencil.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What is the core of an ordinary pencil made of?",
+       "a": "Graphite and clay",
+       "w": [
+        "Lead and tin",
+        "Coal and tar",
+        "Chalk and paint"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What did people use to erase pencil marks before rubber erasers?",
+       "a": "Bread",
+       "w": [
+        "A wet rag",
+        "Dry sand",
+        "A goose feather"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "In which army did Nicolas Conté, inventor of the graphite-and-clay pencil core, serve?",
+      "a": "The French army",
+      "w": [
+       "The Russian army",
+       "The Prussian army",
+       "The Spanish army"
+      ],
+      "lv": 4,
+      "x": "In the 1790s France was at war and cut off from English graphite. Conté mixed graphite dust with clay and baked it."
+     }
+    },
+    {
+     "id": "matches",
+     "e": "🔥",
+     "name": "Matches",
+     "fact": "The first matches that lit by friction were sold by English pharmacist John Walker in 1827. Safety matches were invented in Sweden.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which country did safety matches come from?",
+       "a": "Sweden",
+       "w": [
+        "Italy",
+        "China",
+        "Spain"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What do you strike a safety match on?",
+       "a": "The side of the box",
+       "w": [
+        "Glass",
+        "Paper",
+        "A wet stone"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Which substance is on the striking side of a matchbox?",
+      "a": "Red phosphorus",
+      "w": [
+       "Yellow sulfur",
+       "White chalk",
+       "Black powder"
+      ],
+      "lv": 4,
+      "x": "White phosphorus was poisonous and could catch fire by itself. Red is safer, and it was moved from the match head to the box."
+     }
+    },
+    {
+     "id": "toothbrush",
+     "e": "🪥",
+     "name": "Toothbrush",
+     "fact": "The bristle toothbrush was invented in China in the 15th century. The bristles came from pigs, and nylon took over in 1938.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What were the bristles of the first Chinese toothbrushes made of?",
+       "a": "Pig hair",
+       "w": [
+        "Horse mane",
+        "Fish bones",
+        "Bird feathers"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How many times a day should you brush your teeth?",
+       "a": "Two",
+       "w": [
+        "Zero",
+        "Five",
+        "Ten"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Which came first, nylon stockings or the nylon toothbrush?",
+      "a": "The toothbrush",
+      "w": [
+       "The stockings",
+       "Both on the same day",
+       "There are no nylon toothbrushes"
+      ],
+      "lv": 4,
+      "x": "The nylon-bristle toothbrush came out in 1938 and was the first nylon product. Stockings went on sale later."
+     }
+    },
+    {
+     "id": "toilet",
+     "e": "🚽",
+     "name": "Flush Toilet",
+     "fact": "In 1596 John Harington, a godson of Elizabeth I, described a flush toilet. It took about two hundred years to catch on.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Whose godson was John Harington, inventor of a flush toilet?",
+       "a": "Queen Elizabeth I's",
+       "w": [
+        "Shakespeare's",
+        "The king of France's",
+        "The pope's"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why does the pipe under a sink have a bend with water in it?",
+       "a": "To block smells",
+       "w": [
+        "To save water",
+        "To warm the pipe",
+        "To catch coins"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What did watchmaker Alexander Cumming add to the toilet in 1775?",
+      "a": "An S-shaped pipe",
+      "w": [
+       "Paper towels",
+       "A wooden seat",
+       "A pull chain"
+      ],
+      "lv": 4,
+      "x": "Some water always stays in the bend, and it blocks the way for smells from the sewer."
+     }
+    },
+    {
+     "id": "elevator",
+     "e": "🛗",
+     "name": "Elevator",
+     "fact": "In 1853 Elisha Otis founded his elevator company, and soon he stood on a lift and had its rope cut. The brake held, and people began to trust elevators.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What did Elisha Otis invent for the elevator?",
+       "a": "A brake in case the rope breaks",
+       "w": [
+        "A mirror in the cab",
+        "Floor buttons",
+        "Elevator music"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which buildings became practical thanks to elevators?",
+       "a": "Skyscrapers",
+       "w": [
+        "Bridges",
+        "Log cabins",
+        "Stadiums"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "In which tower have elevators run along slanted legs since 1889?",
+      "a": "The Eiffel Tower",
+      "w": [
+       "The Leaning Tower of Pisa",
+       "Big Ben",
+       "The Space Needle"
+      ],
+      "lv": 3,
+      "x": "The legs of the Eiffel Tower are curved, so an ordinary straight elevator would not work at the bottom."
+     }
+    },
+    {
+     "id": "barcode",
+     "e": "🏷️",
+     "name": "Barcode",
+     "fact": "The first item sold with a barcode was a pack of chewing gum. It was scanned at a supermarket in Troy, Ohio, on June 26, 1974.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What reads a barcode at the checkout?",
+       "a": "A scanner",
+       "w": [
+        "A magnet",
+        "A scale",
+        "A thermometer"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which item was the first to be sold with a barcode?",
+       "a": "Chewing gum",
+       "w": [
+        "Milk",
+        "A newspaper",
+        "A car"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What gave Norman Woodland the idea for the barcode?",
+      "a": "Morse code",
+      "w": [
+       "Piano keys",
+       "Zebra stripes",
+       "A garden fence"
+      ],
+      "lv": 4,
+      "x": "He drew dots and dashes in the sand, then pulled them downward and got thin and thick lines."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "City and Road",
+   "n": 1,
+   "items": [
+    {
+     "id": "trafficlight",
+     "e": "🚦",
+     "name": "Traffic Light",
+     "fact": "The first traffic light was set up in London in 1868. It burned gas, and a police officer switched it by hand.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "At which traffic light color may you go?",
+       "a": "Green",
+       "w": [
+        "Red",
+        "Yellow",
+        "Any color"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What did the first traffic light in London run on?",
+       "a": "Gas",
+       "w": [
+        "Batteries",
+        "A steam boiler",
+        "Sunlight"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What happened to London's first traffic light after a few weeks?",
+      "a": "It exploded",
+      "w": [
+       "It was stolen",
+       "A carriage knocked it down",
+       "A museum bought it"
+      ],
+      "lv": 4,
+      "x": "A gas leak caused the blast and a police officer was hurt. After that traffic lights were forgotten for almost half a century."
+     }
+    },
+    {
+     "id": "metro",
+     "e": "🚇",
+     "name": "Subway",
+     "fact": "The first subway opened in London in 1863, and steam engines pulled its trains. Boston opened the first subway in the U.S. in 1897, and New York followed in 1904.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In which city did the world's first subway open?",
+       "a": "London",
+       "w": [
+        "Paris",
+        "Moscow",
+        "New York"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What pulled the trains in London's first subway?",
+       "a": "Steam engines",
+       "w": [
+        "Horses",
+        "Electric engines",
+        "Cables with an anchor"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In which city of mainland Europe did a subway open first, in 1896?",
+      "a": "Budapest",
+      "w": [
+       "Berlin",
+       "Madrid",
+       "Rome"
+      ],
+      "lv": 4,
+      "x": "It was built for the thousandth birthday of Hungary. The line still runs and is on the UNESCO World Heritage List."
+     }
+    },
+    {
+     "id": "seatbelt",
+     "e": "🚗",
+     "name": "Seat Belt",
+     "fact": "Volvo engineer Nils Bohlin invented the three-point seat belt in 1959. The company let everyone use the patent, and that saved a huge number of lives.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which company was the first to put three-point seat belts in cars?",
+       "a": "Volvo",
+       "w": [
+        "Ford",
+        "Ferrari",
+        "Toyota"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "When should you buckle up in a car?",
+       "a": "Always",
+       "w": [
+        "Only on the highway",
+        "Only at night",
+        "Only in winter"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "What did Nils Bohlin, inventor of the car seat belt, design before that?",
+      "a": "Ejection seats for planes",
+      "w": [
+       "Submarines",
+       "Racing bicycles",
+       "Sewing machines"
+      ],
+      "lv": 4,
+      "x": "At Saab, Bohlin worked on seats that throw a pilot out of the cockpit, so he knew well what holds a body during a jolt."
+     }
+    },
+    {
+     "id": "parachute",
+     "e": "🪂",
+     "name": "Parachute",
+     "fact": "André-Jacques Garnerin made the first jump from a great height in Paris in 1797, from a balloon. In 1911 Gleb Kotelnikov created a parachute packed in a backpack.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What does a parachute do?",
+       "a": "Slows a fall",
+       "w": [
+        "Speeds up a fall",
+        "Heats the air",
+        "Steers a plane"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What did Garnerin jump from with a parachute in 1797?",
+       "a": "A balloon",
+       "w": [
+        "An airplane",
+        "A helicopter",
+        "The Eiffel Tower"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What was Gleb Kotelnikov's job when he invented the backpack parachute?",
+      "a": "Actor",
+      "w": [
+       "Pilot",
+       "Doctor",
+       "Sailor"
+      ],
+      "lv": 4,
+      "x": "Kotelnikov acted in a theater. In 1910 he saw pilot Lev Matsievich fall to his death and decided to invent a lifesaving pack."
+     }
+    },
+    {
+     "id": "gps",
+     "e": "📍",
+     "name": "Satellite Navigation",
+     "fact": "A phone finds its place from satellite signals. It compares how long the signal from each one took and works out the spot.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Where does a phone get signals from to find its location?",
+       "a": "Satellites",
+       "w": [
+        "The Moon",
+        "Clouds",
+        "Airplanes"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which country runs the GPS satellites?",
+       "a": "The United States",
+       "w": [
+        "Japan",
+        "Brazil",
+        "Australia"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Signals from how many satellites does a receiver need to find its exact place and height?",
+      "a": "Four",
+      "w": [
+       "One",
+       "Two",
+       "Twenty"
+      ],
+      "lv": 4,
+      "x": "Three satellites give the position, and the fourth is needed to correct the receiver's own clock."
+     }
+    },
+    {
+     "id": "tire",
+     "e": "🛞",
+     "name": "Air-Filled Tire",
+     "fact": "In 1888 veterinarian John Dunlop put air-filled tubes on his son's tricycle. The ride got smoother, and that is how the Dunlop company began.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What are bicycle tires pumped up with?",
+       "a": "Air",
+       "w": [
+        "Water",
+        "Sand",
+        "Oil"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What did John Dunlop first make air-filled tires for?",
+       "a": "His son's tricycle",
+       "w": [
+        "His own carriage",
+        "A train",
+        "An airplane"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Who patented an air-filled tire about 40 years before Dunlop?",
+      "a": "Robert Thomson",
+      "w": [
+       "Charles Goodyear",
+       "Henry Ford",
+       "Karl Benz"
+      ],
+      "lv": 4,
+      "x": "The Scottish inventor called them \"aerial wheels\" and tried them on carriages in the 1840s. There were no bicycles for them yet, and the idea was forgotten."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

@@ -28,6 +28,17 @@
         "No la conocían"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Qué rueda usaban los artesanos ya antes de los carros?",
+       "a": "El torno de alfarero",
+       "w": [
+        "La piedra de afilar",
+        "El volante",
+        "El molino de agua"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0
@@ -57,6 +68,17 @@
         "Cuero"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Con qué se escribía en las tablillas de arcilla?",
+       "a": "Con un palito afilado",
+       "w": [
+        "Con una pluma de ganso",
+        "Con un pincel",
+        "Con tiza"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 1
@@ -86,6 +108,17 @@
         "En Persia"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De qué se hace hoy la mayor parte del papel?",
+       "a": "De madera",
+       "w": [
+        "De seda",
+        "De arcilla",
+        "De algas"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 2
@@ -115,6 +148,18 @@
         "Al Sol"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Para qué usaban los chinos la cuchara magnética antes de navegar con ella?",
+       "a": "Para adivinar",
+       "w": [
+        "Para cazar",
+        "Para cocinar",
+        "Para curar"
+       ],
+       "x": "Ayudaba a colocar bien una casa o una tumba. En el mar los chinos empezaron a usar la brújula hacia el siglo XI.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 3
@@ -144,6 +189,18 @@
         "La arena"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Quién inventó en 1656 el reloj de péndulo?",
+       "a": "Christiaan Huygens",
+       "w": [
+        "Galileo Galilei",
+        "Isaac Newton",
+        "Leonardo da Vinci"
+       ],
+       "x": "Galileo estudió el péndulo y pensó en un reloj así, pero el que funcionaba lo construyó el holandés Huygens.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 4
@@ -173,6 +230,18 @@
         "De arcilla"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿En qué isla junto a Venecia se guardaron durante siglos los secretos del vidrio?",
+       "a": "En Murano",
+       "w": [
+        "En Capri",
+        "En Sicilia",
+        "En Malta"
+       ],
+       "x": "En 1291 trasladaron a los maestros a Murano, y revelar los secretos se castigaba con dureza.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 5
@@ -207,6 +276,18 @@
         "Ninguna"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿En qué ciudad funcionó en 1539 la primera imprenta de América?",
+       "a": "En Ciudad de México",
+       "w": [
+        "En Lima",
+        "En La Habana",
+        "En Buenos Aires"
+       ],
+       "lv": 3,
+       "x": "La llevó el impresor Juan Pablos, enviado por el taller de los Cromberger de Sevilla.",
+       "n": 1
       }
      ],
      "pi": 6
@@ -236,6 +317,17 @@
         "Con luces de colores"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué señal en código morse pide ayuda?",
+       "a": "SOS",
+       "w": [
+        "OK",
+        "HELP",
+        "WWW"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 7
@@ -265,6 +357,18 @@
         "Guglielmo Marconi"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿A quién daba clase Alexander Graham Bell antes de inventar el teléfono?",
+       "a": "A alumnos sordos",
+       "w": [
+        "A cantantes de ópera",
+        "A marineros",
+        "A actores"
+       ],
+       "x": "Su madre y su mujer no oían, y él enseñaba en escuelas para personas sordas.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 8
@@ -294,6 +398,18 @@
         "En 1905"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué señal de socorro mandaron los radistas del Titanic además de SOS?",
+       "a": "CQD",
+       "w": [
+        "OK",
+        "QWE",
+        "WWW"
+       ],
+       "x": "CQD era una señal más antigua de la compañía Marconi. El radista Phillips envió las dos.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 9
@@ -323,6 +439,17 @@
         "Táctiles"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué suceso de 1969 vieron por televisión cientos de millones de personas?",
+       "a": "La llegada a la Luna",
+       "w": [
+        "La apertura de la Torre Eiffel",
+        "El primer vuelo de los Wright",
+        "La botadura del Titanic"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 10
@@ -352,6 +479,18 @@
         "En Rusia"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué aparece en el primer sello de correos del mundo?",
+       "a": "La reina Victoria",
+       "w": [
+        "Un velero",
+        "El puente de Londres",
+        "Una paloma mensajera"
+       ],
+       "x": "El Penny Black salió en 1840. No llevaba el nombre del país, y los sellos británicos siguen sin llevarlo.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 11
@@ -386,6 +525,18 @@
         "Los hermanos Wright"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Cómo se llama la bicicleta antigua con una rueda delantera enorme?",
+       "a": "Biciclo",
+       "w": [
+        "Tándem",
+        "Patinete",
+        "Triciclo"
+       ],
+       "x": "Los ingleses la llamaban «penny-farthing», por dos monedas, una grande y otra pequeña, como sus ruedas.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 12
@@ -415,6 +566,18 @@
         "Santander"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué arma llevaba el submarino de Isaac Peral?",
+       "a": "Un tubo lanzatorpedos",
+       "w": [
+        "Un cañón de bronce",
+        "Una catapulta",
+        "Un arpón gigante"
+       ],
+       "lv": 3,
+       "x": "Fue de los primeros que podían lanzar un torpedo bajo el agua. Aun así, la Armada abandonó el proyecto.",
+       "n": 1
       }
      ],
      "qh": {
@@ -454,6 +617,17 @@
         "Seis"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Con qué combustible andaba el primer automóvil de Karl Benz?",
+       "a": "Con gasolina",
+       "w": [
+        "Con carbón",
+        "Con leña",
+        "Con electricidad"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 14
@@ -483,6 +657,18 @@
         "1927"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿A qué se dedicaban los hermanos Wright antes de los aviones?",
+       "a": "A arreglar y hacer bicicletas",
+       "w": [
+        "A construir barcos",
+        "A hacer pan",
+        "A vender relojes"
+       ],
+       "x": "Con el dinero de su taller de Dayton pagaron los ensayos, y unas cadenas como las de bicicleta movían las hélices.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 15
@@ -512,6 +698,17 @@
         "Copérnico"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama un dron con cuatro hélices?",
+       "a": "Cuadricóptero",
+       "w": [
+        "Dirigible",
+        "Planeador",
+        "Biplano"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 16
@@ -541,6 +738,17 @@
         "El paracaídas"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué país se lanzaron los primeros cohetes de pólvora?",
+       "a": "En China",
+       "w": [
+        "En Inglaterra",
+        "En Egipto",
+        "En México"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 17
@@ -575,6 +783,18 @@
         "La hizo 100 veces más brillante"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué metal, el que se funde a mayor temperatura, fue el filamento de las bombillas?",
+       "a": "El wolframio",
+       "w": [
+        "El hierro",
+        "El aluminio",
+        "La plata"
+       ],
+       "x": "Se funde a unos 3400 °C y también se llama tungsteno. Antes los filamentos eran de carbón.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 18
@@ -604,6 +824,17 @@
         "Unas 3 toneladas"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué no se debe meter en el microondas?",
+       "a": "Una cuchara de metal",
+       "w": [
+        "Una taza de vidrio",
+        "Un plato de cerámica",
+        "Una servilleta de papel"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 19
@@ -633,6 +864,17 @@
         "−40 °C"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Con qué se enfriaba la comida en casa antes de la nevera?",
+       "a": "Con hielo de ríos, lagos y montañas",
+       "w": [
+        "Con arena caliente",
+        "Con papel mojado",
+        "Con pintura fresca y mucha sal"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 20
@@ -662,6 +904,18 @@
         "En el sonido del trueno"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Cómo se llamaba el broche con que los romanos sujetaban la capa?",
+       "a": "Fíbula",
+       "w": [
+        "Velcro",
+        "Corchete",
+        "Clip"
+       ],
+       "x": "Es un broche de metal parecido a un imperdible. Sujetaba capas y túnicas.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 21
@@ -691,6 +945,17 @@
         "Italia"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿De qué dos partes se compone el velcro?",
+       "a": "Ganchos y bucles",
+       "w": [
+        "Imanes y hierro",
+        "Pegamento y papel",
+        "Botones y agujeros"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 22
@@ -720,6 +985,17 @@
         "Estaba en el tejado"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Por qué la aspiradora se traga el polvo?",
+       "a": "Dentro hay menos presión",
+       "w": [
+        "Dentro hay un imán",
+        "Dentro hay pegamento",
+        "Dentro hace más frío"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 23
@@ -754,6 +1030,17 @@
         "Con Franklin"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo se llaman las pilas que se pueden usar muchas veces?",
+       "a": "Recargables",
+       "w": [
+        "Desechables",
+        "Inalámbricas",
+        "Impermeables"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 24
@@ -783,6 +1070,17 @@
         "Disparó a las nubes"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Por qué el rayo baja por el pararrayos y no por la casa?",
+       "a": "El metal conduce mejor",
+       "w": [
+        "El metal está más frío",
+        "Al rayo le gusta el brillo",
+        "La casa pesa demasiado"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 25
@@ -812,6 +1110,18 @@
         "Marconi"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Las cataratas de qué río dieron corriente a la ciudad de Búfalo en 1896?",
+       "a": "Las del Niágara",
+       "w": [
+        "Las del Nilo",
+        "Las del Misisipi",
+        "Las del Támesis"
+       ],
+       "x": "La central usaba corriente alterna, el sistema de Tesla y Westinghouse, y eso zanjó la discusión.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 26
@@ -841,6 +1151,18 @@
         "No, nunca usó uno"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama el telescopio que reúne la luz con un espejo y no con una lente?",
+       "a": "Reflector",
+       "w": [
+        "Refractor",
+        "Periscopio",
+        "Barómetro"
+       ],
+       "x": "El primero que funcionó lo construyó Newton en 1668. En el refractor la luz la reúne una lente.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 27
@@ -870,6 +1192,17 @@
         "Sí, pero 10 años después"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué elemento lleva el nombre de Mendeléyev?",
+       "a": "El mendelevio",
+       "w": [
+        "El curio",
+        "El dubnio",
+        "El nobelio"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 28
@@ -899,6 +1232,18 @@
         "En las pilas"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Hasta qué astro se mide la distancia haciendo rebotar un láser?",
+       "a": "Hasta la Luna",
+       "w": [
+        "Hasta el Sol",
+        "Hasta la estrella Polar",
+        "Hasta Júpiter"
+       ],
+       "x": "Astronautas y robots soviéticos dejaron allí reflectores. La distancia se mide con precisión de centímetros.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 29
@@ -933,6 +1278,17 @@
         "Es más débil"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué dos cifras usa por dentro un ordenador?",
+       "a": "0 y 1",
+       "w": [
+        "1 y 2",
+        "5 y 10",
+        "7 y 9"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 30
@@ -962,6 +1318,18 @@
         "Se convirtió en un logotipo"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama buscar y corregir los errores de un programa?",
+       "a": "Depurar",
+       "w": [
+        "Reiniciar",
+        "Descargar",
+        "Compartir"
+       ],
+       "x": "En inglés se dice «debugging», algo así como «quitar los bichos».",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 31
@@ -991,6 +1359,17 @@
         "Estaba previsto"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama el aparato que da wifi en casa?",
+       "a": "Router",
+       "w": [
+        "Impresora",
+        "Escáner",
+        "Monitor"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 32
@@ -1020,6 +1399,17 @@
         "Estaba prohibido"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama el programa para ver páginas web?",
+       "a": "Navegador",
+       "w": [
+        "Antivirus",
+        "Calculadora",
+        "Archivador"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 33
@@ -1049,6 +1439,17 @@
         "2004"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿De cuántos cuadraditos está hecha cada pieza del Tetris?",
+       "a": "De cuatro",
+       "w": [
+        "De tres",
+        "De cinco",
+        "De seis"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 34
@@ -1078,6 +1479,17 @@
         "Rotor"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llamaba el primer robot que rodó por la Luna, soviético?",
+       "a": "Lunojod 1",
+       "w": [
+        "Sputnik 1",
+        "Vostok 1",
+        "Mir 1"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 35
@@ -1112,6 +1524,18 @@
         "Francisco de Goya"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Quién fundó la marca Chupa Chups?",
+       "a": "Enric Bernat",
+       "w": [
+        "Salvador Dalí",
+        "Amancio Ortega",
+        "Isaac Peral"
+       ],
+       "lv": 3,
+       "x": "El empresario catalán contaba que los niños se manchaban al sacarse el caramelo de la boca, y le puso un palo.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1151,6 +1575,17 @@
         "Maestro"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo se fregaba el suelo antes de la fregona?",
+       "a": "De rodillas, con un trapo",
+       "w": [
+        "Con una aspiradora",
+        "Con un robot",
+        "Con una manguera a presión"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1190,6 +1625,18 @@
         "Leonardo Torres Quevedo"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué truco hacen algunos trenes Talgo al cruzar de España a Francia?",
+       "a": "Cambian el ancho de sus ruedas",
+       "w": [
+        "Cambian de color",
+        "Pasan a rodar por carretera",
+        "Flotan sobre imanes"
+       ],
+       "lv": 3,
+       "x": "Las vías españolas tradicionales son más anchas. El tren pasa despacio por un aparato que mueve las ruedas.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1229,6 +1676,18 @@
         "El teléfono móvil"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué canal de televisión mexicano fundó González Camarena en 1952?",
+       "a": "El Canal 5",
+       "w": [
+        "El Canal Once",
+        "El Canal 13",
+        "El Canal 40"
+       ],
+       "lv": 4,
+       "x": "Sus siglas, XHGC, llevan las iniciales de sus apellidos.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1268,6 +1727,17 @@
         "Estados Unidos"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿A qué se dedicaba László Bíró cuando ideó el bolígrafo?",
+       "a": "Era periodista",
+       "w": [
+        "Era marinero",
+        "Era panadero",
+        "Era torero"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1307,6 +1777,18 @@
         "Enseñaba las reglas"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama el teleférico de Torres Quevedo en el Niágara?",
+       "a": "Spanish Aerocar",
+       "w": [
+        "Queen Victoria",
+        "Sky Tower",
+        "Golden Gate"
+       ],
+       "lv": 4,
+       "x": "Pasa sobre un remolino del río y sigue llevando viajeros más de cien años después.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1351,6 +1833,17 @@
         "Relojero"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cuántos colores tiene un cubo de Rubik corriente?",
+       "a": "Seis",
+       "w": [
+        "Cuatro",
+        "Ocho",
+        "Nueve"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1391,6 +1884,17 @@
         "«Ladrillo» en sueco"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama la línea de LEGO con piezas grandes para los más pequeños?",
+       "a": "DUPLO",
+       "w": [
+        "TECHNIC",
+        "ARCHITECTURE",
+        "CITY"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1431,6 +1935,18 @@
         "«Ojo mágico»"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cuántos espejos suele llevar dentro un caleidoscopio?",
+       "a": "Tres",
+       "w": [
+        "Uno",
+        "Diez",
+        "Veinte"
+       ],
+       "x": "Los tres forman un triángulo, y el dibujo se repite en todas las direcciones.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1471,6 +1987,17 @@
         "Para entrenar la memoria"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Qué recibe el jugador al pasar por la «Salida» en el Monopoly?",
+       "a": "Dinero",
+       "w": [
+        "Una multa",
+        "Una casa",
+        "Otro turno"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1511,6 +2038,18 @@
         "En piedras aztecas"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Cómo se sujeta la cuerda dentro del yoyó?",
+       "a": "Con un lazo en el eje",
+       "w": [
+        "Con una gota de pegamento",
+        "Con un imán",
+        "Con un gancho arriba"
+       ],
+       "x": "El lazo le permite «dormir», es decir, girar abajo. Con un tirón la cuerda se agarra y el yoyó sube.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1551,6 +2090,17 @@
         "Cuatro"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama el ajedrez en que se dan pocos minutos para toda la partida?",
+       "a": "Blitz o relámpago",
+       "w": [
+        "Gambito de dama",
+        "Enroque",
+        "Final de torres"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1596,6 +2146,17 @@
         "En vasijas de barro"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué pescado pequeño y plateado se vende en latas con aceite?",
+       "a": "La sardina",
+       "w": [
+        "El lucio",
+        "La carpa",
+        "El pez espada"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -1636,6 +2197,17 @@
         "Para contar los días de trabajo"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De qué tela son los vaqueros?",
+       "a": "De mezclilla",
+       "w": [
+        "De seda",
+        "De terciopelo",
+        "De fieltro"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -1676,6 +2248,17 @@
         "De lana"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Por qué la bolsita de té es tan rápida?",
+       "a": "La hoja va muy picada",
+       "w": [
+        "Lleva azúcar",
+        "El papel está caliente",
+        "Lleva leche en polvo"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -1716,6 +2299,18 @@
         "Se prohibieron los platos"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué se echaba al hielo para hacer helado sin congelador?",
+       "a": "Sal",
+       "w": [
+        "Azúcar",
+        "Arena",
+        "Harina"
+       ],
+       "x": "La sal derrite el hielo y la mezcla baja mucho de cero. Así se hizo el helado durante siglos.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -1756,6 +2351,17 @@
         "Toldo"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿De qué suele ser el armazón de un paraguas moderno?",
+       "a": "De varillas de metal",
+       "w": [
+        "De cartón grueso",
+        "De ramas de sauce",
+        "De tubos de vidrio"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -1796,6 +2402,18 @@
         "No tiene ojo"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Cuántos hilos necesita una máquina de coser corriente para dar una puntada?",
+       "a": "Dos",
+       "w": [
+        "Uno",
+        "Tres",
+        "Cinco"
+       ],
+       "x": "El de arriba sale de la aguja y el de abajo, de la canilla. Se enlazan dentro de la tela.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -1812,6 +2430,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Cosas de cada día",
+   "n": 1,
+   "items": [
+    {
+     "id": "pencil",
+     "e": "✏️",
+     "name": "Lápiz",
+     "fact": "El lápiz no lleva plomo: la mina es de grafito con arcilla. Cuanta más arcilla, más duro es el lápiz.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué está hecha la mina de un lápiz corriente?",
+       "a": "De grafito y arcilla",
+       "w": [
+        "De plomo y estaño",
+        "De carbón y resina",
+        "De tiza y pintura"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Con qué se borraba el lápiz antes de la goma?",
+       "a": "Con miga de pan",
+       "w": [
+        "Con un trapo mojado",
+        "Con arena seca",
+        "Con una pluma de ganso"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿En qué ejército sirvió Nicolas Conté, inventor de la mina de grafito y arcilla?",
+      "a": "En el francés",
+      "w": [
+       "En el ruso",
+       "En el prusiano",
+       "En el español"
+      ],
+      "lv": 4,
+      "x": "En la década de 1790 Francia estaba en guerra y sin grafito inglés. Conté mezcló polvo de grafito con arcilla y lo coció."
+     }
+    },
+    {
+     "id": "matches",
+     "e": "🔥",
+     "name": "Cerillas",
+     "fact": "Las primeras cerillas que se encendían por fricción las vendió el farmacéutico inglés John Walker en 1827. Las de seguridad se inventaron en Suecia.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué país vienen las cerillas de seguridad?",
+       "a": "De Suecia",
+       "w": [
+        "De Italia",
+        "De China",
+        "De Estados Unidos"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Contra qué se frota una cerilla de seguridad?",
+       "a": "El lado de la caja",
+       "w": [
+        "Un vidrio",
+        "Un papel",
+        "Una piedra mojada"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué sustancia lleva el lado rugoso de la caja de cerillas?",
+      "a": "Fósforo rojo",
+      "w": [
+       "Azufre amarillo",
+       "Tiza blanca",
+       "Pólvora negra"
+      ],
+      "lv": 4,
+      "x": "El fósforo blanco era venenoso y ardía solo. El rojo es más seguro, y lo pasaron de la cabeza de la cerilla a la caja."
+     }
+    },
+    {
+     "id": "toothbrush",
+     "e": "🪥",
+     "name": "Cepillo de dientes",
+     "fact": "El cepillo con cerdas se inventó en China en el siglo XV. Las cerdas eran de cerdo, y en 1938 llegaron las de nailon.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué eran las cerdas de los primeros cepillos chinos?",
+       "a": "De pelo de cerdo",
+       "w": [
+        "De crin de caballo",
+        "De espinas de pescado",
+        "De plumas de ave"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuántas veces al día hay que cepillarse los dientes como mínimo?",
+       "a": "Dos",
+       "w": [
+        "Ninguna",
+        "Seis",
+        "Diez"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué apareció antes: las medias de nailon o el cepillo de nailon?",
+      "a": "El cepillo",
+      "w": [
+       "Las medias",
+       "El mismo día",
+       "No hay cepillos de nailon"
+      ],
+      "lv": 4,
+      "x": "El cepillo de nailon salió en 1938 y fue el primer producto de ese material. Las medias se vendieron después."
+     }
+    },
+    {
+     "id": "toilet",
+     "e": "🚽",
+     "name": "Inodoro",
+     "fact": "En 1596 John Harington, ahijado de Isabel I de Inglaterra, describió un inodoro con cisterna. Tardó dos siglos en ponerse de moda.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De quién era ahijado John Harington, inventor de un inodoro con cisterna?",
+       "a": "De la reina Isabel I",
+       "w": [
+        "De Shakespeare",
+        "Del rey de Francia",
+        "Del papa"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Para qué tiene un codo con agua la tubería del lavabo?",
+       "a": "Para frenar el olor",
+       "w": [
+        "Para ahorrar agua",
+        "Para calentar el tubo",
+        "Para atrapar monedas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué añadió al inodoro el relojero Alexander Cumming en 1775?",
+      "a": "Un tubo en forma de S",
+      "w": [
+       "Toallas de papel",
+       "Un asiento de madera",
+       "Una cadena para tirar"
+      ],
+      "lv": 4,
+      "x": "En la curva siempre queda agua, que cierra el paso a los olores del desagüe."
+     }
+    },
+    {
+     "id": "elevator",
+     "e": "🛗",
+     "name": "Ascensor",
+     "fact": "Elisha Otis se subió a la plataforma de un elevador y mandó cortar la cuerda. El freno la sujetó, y la gente empezó a confiar en los ascensores.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué inventó Elisha Otis para el ascensor?",
+       "a": "Un freno por si se rompe la cuerda",
+       "w": [
+        "Un espejo en la cabina",
+        "Los botones de los pisos",
+        "La música de la cabina"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué edificios fueron cómodos gracias a los ascensores?",
+       "a": "Los rascacielos",
+       "w": [
+        "Los puentes",
+        "Las cabañas",
+        "Los estadios"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En qué torre suben los ascensores por patas inclinadas desde 1889?",
+      "a": "En la Torre Eiffel",
+      "w": [
+       "En la Torre de Pisa",
+       "En la Giralda",
+       "En el Big Ben"
+      ],
+      "lv": 3,
+      "x": "Las patas de la Torre Eiffel son curvas, así que abajo no servía un ascensor recto normal."
+     }
+    },
+    {
+     "id": "barcode",
+     "e": "🏷️",
+     "name": "Código de barras",
+     "fact": "El primer producto vendido con código de barras fue un paquete de chicles. Pasó por la caja en Estados Unidos el 26 de junio de 1974.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Con qué se lee el código de barras en la caja?",
+       "a": "Con un escáner",
+       "w": [
+        "Con un imán",
+        "Con una báscula",
+        "Con un termómetro"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué producto fue el primero en venderse con código de barras?",
+       "a": "Chicles",
+       "w": [
+        "Leche",
+        "Un periódico",
+        "Un coche"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué le dio a Norman Woodland la idea del código de barras?",
+      "a": "El código morse",
+      "w": [
+       "Las teclas del piano",
+       "Las rayas de la cebra",
+       "Una valla del jardín"
+      ],
+      "lv": 4,
+      "x": "Dibujó puntos y rayas en la arena, los alargó hacia abajo y salieron líneas finas y gruesas."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Ciudad y carretera",
+   "n": 1,
+   "items": [
+    {
+     "id": "trafficlight",
+     "e": "🚦",
+     "name": "Semáforo",
+     "fact": "El primer semáforo se instaló en Londres en 1868. Funcionaba con gas y lo cambiaba un policía.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Con qué luz del semáforo se puede cruzar?",
+       "a": "Con la verde",
+       "w": [
+        "Con la roja",
+        "Con la amarilla",
+        "Con cualquiera"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Con qué funcionaba el primer semáforo de Londres?",
+       "a": "Con gas",
+       "w": [
+        "Con pilas",
+        "Con una caldera de vapor",
+        "Con luz del sol"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué le pasó al primer semáforo de Londres a las pocas semanas?",
+      "a": "Explotó",
+      "w": [
+       "Lo robaron",
+       "Lo tiró un carruaje",
+       "Lo compró un museo"
+      ],
+      "lv": 4,
+      "x": "Una fuga de gas causó la explosión y un policía resultó herido. Después nadie pensó en semáforos durante casi medio siglo."
+     }
+    },
+    {
+     "id": "metro",
+     "e": "🚇",
+     "name": "Metro",
+     "fact": "El primer metro se abrió en Londres en 1863, y sus trenes los arrastraban locomotoras de vapor. El de Buenos Aires llegó en 1913 y el de Madrid, en 1919.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿En qué ciudad se abrió el primer metro del mundo?",
+       "a": "En Londres",
+       "w": [
+        "En París",
+        "En Madrid",
+        "En Nueva York"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué arrastraba los trenes del primer metro de Londres?",
+       "a": "Locomotoras de vapor",
+       "w": [
+        "Caballos",
+        "Locomotoras eléctricas",
+        "Cables con ancla"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿En qué ciudad de la Europa continental se abrió primero el metro, en 1896?",
+      "a": "En Budapest",
+      "w": [
+       "En Berlín",
+       "En Madrid",
+       "En Roma"
+      ],
+      "lv": 4,
+      "x": "Se construyó para los mil años de Hungría. La línea sigue funcionando y es Patrimonio de la Humanidad."
+     }
+    },
+    {
+     "id": "seatbelt",
+     "e": "🚗",
+     "name": "Cinturón de seguridad",
+     "fact": "El ingeniero de Volvo Nils Bohlin ideó en 1959 el cinturón de tres puntos. La empresa dejó que todos usaran la patente, y eso salvó muchísimas vidas.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué marca puso primero en sus coches el cinturón de tres puntos?",
+       "a": "Volvo",
+       "w": [
+        "Ford",
+        "Ferrari",
+        "Toyota"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuándo hay que abrocharse el cinturón en el coche?",
+       "a": "Siempre",
+       "w": [
+        "Solo en la autopista",
+        "Solo de noche",
+        "Solo en invierno"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué diseñaba antes Nils Bohlin, inventor del cinturón del coche?",
+      "a": "Asientos eyectables de avión",
+      "w": [
+       "Submarinos",
+       "Bicicletas de carreras",
+       "Máquinas de coser"
+      ],
+      "lv": 4,
+      "x": "En Saab, Bohlin trabajó en asientos que lanzan al piloto fuera de la cabina, y sabía bien qué sujeta el cuerpo en un tirón."
+     }
+    },
+    {
+     "id": "parachute",
+     "e": "🪂",
+     "name": "Paracaídas",
+     "fact": "André-Jacques Garnerin hizo en París en 1797 el primer salto desde gran altura, desde un globo. En 1911 Gleb Kotélnikov creó el paracaídas de mochila.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Para qué sirve un paracaídas?",
+       "a": "Para frenar la caída",
+       "w": [
+        "Para caer más rápido",
+        "Para calentar el aire",
+        "Para dirigir un avión"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Desde qué saltó Garnerin con paracaídas en 1797?",
+       "a": "Desde un globo",
+       "w": [
+        "Desde un avión",
+        "Desde un helicóptero",
+        "Desde la Torre Eiffel"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué profesión tenía Gleb Kotélnikov cuando inventó el paracaídas de mochila?",
+      "a": "Actor",
+      "w": [
+       "Piloto",
+       "Médico",
+       "Marinero"
+      ],
+      "lv": 4,
+      "x": "Actuaba en el teatro. En 1910 vio morir en una caída al piloto Lev Matsiévich y decidió inventar una mochila salvavidas."
+     }
+    },
+    {
+     "id": "gps",
+     "e": "📍",
+     "name": "Navegación por satélite",
+     "fact": "El móvil sabe dónde está gracias a los satélites. Compara cuánto ha tardado la señal de cada uno y calcula el punto.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De dónde recibe señales el móvil para saber dónde está?",
+       "a": "De los satélites",
+       "w": [
+        "De la Luna",
+        "De las nubes",
+        "De los aviones"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama el sistema europeo de navegación por satélite?",
+       "a": "Galileo",
+       "w": [
+        "GPS",
+        "GLONASS",
+        "BeiDou"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Las señales de cuántos satélites hacen falta para hallar el lugar y la altura exactos?",
+      "a": "De cuatro",
+      "w": [
+       "De uno",
+       "De dos",
+       "De veinte"
+      ],
+      "lv": 4,
+      "x": "Tres dan la posición, y el cuarto hace falta para corregir el reloj del propio receptor."
+     }
+    },
+    {
+     "id": "tire",
+     "e": "🛞",
+     "name": "Neumático",
+     "fact": "En 1888 el veterinario John Dunlop puso tubos con aire en el triciclo de su hijo. Rodaba mucho mejor, y así empezó la empresa Dunlop.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Con qué se inflan los neumáticos de la bicicleta?",
+       "a": "Con aire",
+       "w": [
+        "Con agua",
+        "Con arena",
+        "Con aceite"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Para qué hizo John Dunlop sus primeros neumáticos?",
+       "a": "Para el triciclo de su hijo",
+       "w": [
+        "Para su carruaje",
+        "Para un tren",
+        "Para un avión"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Quién ideó la vulcanización, que hizo resistente el caucho?",
+      "a": "Charles Goodyear",
+      "w": [
+       "Henry Ford",
+       "Karl Benz",
+       "Robert Thomson"
+      ],
+      "lv": 4,
+      "x": "En 1839 Goodyear calentó caucho con azufre. La empresa Goodyear tomó su nombre después de su muerte."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

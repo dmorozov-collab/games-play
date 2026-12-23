@@ -28,6 +28,18 @@
         "1912"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was brachten die Brüder Lumière außer dem Kino der Fotografie?",
+       "a": "Farbfotos",
+       "w": [
+        "Unterwasserfotos",
+        "Fotos aus Flugzeugen",
+        "Sofortbilder"
+       ],
+       "x": "1907 brachten sie die Autochrom-Platten mit gefärbter Kartoffelstärke heraus, das erste bequeme Verfahren für Farbfotos.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -40,7 +52,8 @@
        "Im Théâtre des Variétés"
       ],
       "x": "Die Lumières zeigten 10 kurze Filme im „Indischen Salon“ im Keller des Grand Café. Es kamen etwa 30 Leute, doch nach wenigen Wochen standen Schlangen auf der Straße.",
-      "lv": 4
+      "lv": 4,
+      "o": 1
      }
     },
     {
@@ -68,6 +81,17 @@
         "Der Film wurde nie öffentlich gezeigt"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie lang war der Film Ankunft eines Zuges ungefähr?",
+       "a": "Eine Minute",
+       "w": [
+        "Eine Stunde",
+        "Fünf Sekunden",
+        "Zwei Stunden"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -108,6 +132,18 @@
         "Auf den Meeresgrund"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche Panne brachte Méliès auf den Verschwindetrick?",
+       "a": "Die Kamera klemmte",
+       "w": [
+        "Das Licht ging aus",
+        "Die Kulisse fiel um",
+        "Ein Kostüm riss"
+       ],
+       "x": "Er erzählte, die Kamera sei auf einem Pariser Platz stehen geblieben. Im Film wurde dann aus einem Pferdebus plötzlich ein Leichenwagen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 2,
@@ -148,6 +184,18 @@
         "Lichtschrift"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welcher Beruf verschwand mit dem Tonfilm aus den Kinos?",
+       "a": "Klavierspieler",
+       "w": [
+        "Kartenverkäufer",
+        "Filmvorführer",
+        "Platzanweiser"
+       ],
+       "x": "Musiker begleiteten die Stummfilme. Als der Ton auf dem Filmstreifen war, brauchte man sie nicht mehr.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 3,
@@ -188,6 +236,18 @@
         "IMAX"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche Farbe haben Dorothys Schuhe im Film Der Zauberer von Oz?",
+       "a": "Rubinrot",
+       "w": [
+        "Silber",
+        "Durchsichtig",
+        "Gold"
+       ],
+       "x": "Im Buch sind sie silbern, aber Rot sah auf Farbfilm besser aus.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -228,6 +288,17 @@
         "1950"
        ],
        "lv": 3
+      },
+      {
+       "q": "In welcher Stadt werden die Oscars verliehen?",
+       "a": "In Los Angeles",
+       "w": [
+        "In New York",
+        "In London",
+        "In Cannes"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 5,
@@ -273,6 +344,18 @@
         "Auf einer Brücke in Sankt Petersburg"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Farbe hatte die handbemalte Fahne im schwarz-weißen Panzerkreuzer Potemkin?",
+       "a": "Rot",
+       "w": [
+        "Blau",
+        "Gelb",
+        "Grün"
+       ],
+       "x": "Rot war auf Schwarz-Weiß-Film nicht zu erkennen, also wurden die Bilder mit der Fahne von Hand gefärbt.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -313,6 +396,18 @@
         "Auf Schiffen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wessen Aussehen bekommt der Maschinenmensch in Metropolis?",
+       "a": "Das von Maria",
+       "w": [
+        "Das von Freder",
+        "Das des Erfinders Rotwang",
+        "Das einer Königin"
+       ],
+       "lv": 4,
+       "x": "Brigitte Helm spielte Mensch und Maschine. Das Kostüm war so hart und schwer, dass sie blaue Flecken bekam.",
+       "n": 1
       }
      ],
      "qh": {
@@ -352,6 +447,18 @@
         "Einen Vampir"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie heißt der Schlafwandler in Das Cabinet des Dr. Caligari?",
+       "a": "Cesare",
+       "w": [
+        "Orlok",
+        "Faust",
+        "Mabuse"
+       ],
+       "lv": 4,
+       "x": "Conrad Veidt spielte ihn. Später war er der deutsche Major Strasser in Casablanca.",
+       "n": 1
       }
      ],
      "qh": {
@@ -391,6 +498,18 @@
         "Leni Riefenstahl"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Tiere kommen im Film Nosferatu mit dem Schiff in die Stadt?",
+       "a": "Ratten",
+       "w": [
+        "Schlangen",
+        "Wölfe",
+        "Raben"
+       ],
+       "lv": 3,
+       "x": "Mit ihnen bringt Graf Orlok die Pest. Gedreht wurde unter anderem in Wismar und Lübeck.",
+       "n": 1
       }
      ],
      "qh": {
@@ -430,6 +549,18 @@
         "Werner Herzog"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer spielte den Kapitän in Das Boot?",
+       "a": "Jürgen Prochnow",
+       "w": [
+        "Herbert Grönemeyer",
+        "Götz George",
+        "Mario Adorf"
+       ],
+       "lv": 3,
+       "x": "An Bord nennt man ihn „den Alten“. Der Sänger Herbert Grönemeyer spielte den Leutnant Werner.",
+       "n": 1
       }
      ],
      "qh": {
@@ -469,6 +600,18 @@
         "Georgi Danelija"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchem Land wurden die Straßen der Zukunft für Tarkowskis Solaris gefilmt?",
+       "a": "In Japan",
+       "w": [
+        "In den USA",
+        "In der DDR",
+        "In Brasilien"
+       ],
+       "x": "Das Team filmte die Hochstraßen und Tunnel von Tokio. 1971 sahen sie wie eine Stadt der Zukunft aus.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 10,
@@ -514,6 +657,17 @@
         "Frank Capra"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was war der Held von Citizen Kane?",
+       "a": "Ein Zeitungsmagnat",
+       "w": [
+        "Ein Boxer",
+        "Ein Astronaut",
+        "Ein Detektiv"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -554,6 +708,18 @@
         "Riesige Schuhe"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchem Film gerät Chaplin als Arbeiter in die Zahnräder?",
+       "a": "Moderne Zeiten",
+       "w": [
+        "Goldrausch",
+        "Der Vagabund und das Kind",
+        "Lichter der Großstadt"
+       ],
+       "x": "Der Film von 1936 verspottete das Fließband. Es wird kaum gesprochen, obwohl es längst Tonfilme gab.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -594,6 +760,17 @@
         "Er schrieb die Musik"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Tiere greifen in Hitchcocks Film von 1963 Menschen an?",
+       "a": "Vögel",
+       "w": [
+        "Ratten",
+        "Bienen",
+        "Haie"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -634,6 +811,17 @@
         "Zwölf Uhr mittags"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche Waffe tragen die Samurai in Kurosawas Filmen?",
+       "a": "Katana-Schwerter",
+       "w": [
+        "Degen",
+        "Äxte",
+        "Keulen"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 15,
@@ -674,6 +862,18 @@
         "Brian De Palma"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer spielte Don Corleone im ersten Teil von Der Pate?",
+       "a": "Marlon Brando",
+       "w": [
+        "Robert De Niro",
+        "Al Pacino",
+        "Sean Connery"
+       ],
+       "x": "De Niro spielte den jungen Corleone im zweiten Teil. Beide gewannen für dieselbe Rolle einen Oscar.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 16,
@@ -714,6 +914,17 @@
         "Robert Zemeckis"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wer spielte Jack im Film Titanic von 1997?",
+       "a": "Leonardo DiCaprio",
+       "w": [
+        "Brad Pitt",
+        "Tom Cruise",
+        "Johnny Depp"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -759,6 +970,17 @@
         "Das Budget des Films"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie heißt ein einzelner Versuch, eine Szene zu drehen?",
+       "a": "Take",
+       "w": [
+        "Titel",
+        "Akt",
+        "Pause"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -799,6 +1021,18 @@
         "Der Projektor zeichnet mit einem Strahl"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie entsteht Zeitlupe?",
+       "a": "Man dreht mehr Bilder pro Sekunde",
+       "w": [
+        "Man senkt die Helligkeit",
+        "Man rückt die Leinwand weg",
+        "Man lässt jedes zweite Bild weg"
+       ],
+       "x": "Dreht man 120 Bilder pro Sekunde und zeigt 24, dauert die Bewegung fünfmal so lang.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -839,6 +1073,17 @@
         "Motion Capture"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was passiert, wenn man vor einem Greenscreen ein grünes Hemd trägt?",
+       "a": "Das Hemd verschwindet",
+       "w": [
+        "Das Licht geht aus",
+        "Das Hemd wird rot",
+        "Nichts ändert sich"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 20,
@@ -879,6 +1124,17 @@
         "Ein Cutter für Wiederholungen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer ist beim Dreh für die Kamera und die Wirkung des Lichts zuständig?",
+       "a": "Kameramann oder Kamerafrau",
+       "w": [
+        "Souffleur oder Souffleuse",
+        "Maskenbildner",
+        "Kostümbildner"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 21,
@@ -919,6 +1175,18 @@
         "Die Kamera macht sie selbst"
        ],
        "lv": 2
+      },
+      {
+       "q": "Nach wem heißen Geräuschemacher im Englischen „Foley Artists“?",
+       "a": "Nach Jack Foley",
+       "w": [
+        "Nach Georges Méliès",
+        "Nach John Foliot",
+        "Nach Martha Foll"
+       ],
+       "x": "Ab Ende der 1920er nahm Jack Foley bei Universal Schritte und Rascheln auf, während er auf die Leinwand schaute.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -959,6 +1227,17 @@
         "Es gibt keinen Unterschied"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie heißt der übersetzte Text unten im Bild?",
+       "a": "Untertitel",
+       "w": [
+        "Filmplakat",
+        "Drehbuch",
+        "Abspann"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1004,6 +1283,18 @@
         "Neun"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welchen besonderen Oscar bekam Disney für Schneewittchen?",
+       "a": "Einen großen und sieben kleine",
+       "w": [
+        "Einen aus Glas",
+        "Acht gleich große",
+        "Einen aus Schokolade"
+       ],
+       "x": "Kinderstar Shirley Temple überreichte ihn 1939: eine normale Figur und sieben winzige.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1044,6 +1335,17 @@
         "In einer Stadt"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wen wollte der Igel in Der Igel im Nebel besuchen?",
+       "a": "Einen kleinen Bären",
+       "w": [
+        "Einen Hasen",
+        "Eine alte Eule",
+        "Ein weißes Pferd"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 25,
@@ -1084,6 +1386,17 @@
         "Illumination"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie heißt der Cowboy in Toy Story?",
+       "a": "Woody",
+       "w": [
+        "Buzz",
+        "Rex",
+        "Andy"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 26,
@@ -1124,6 +1437,18 @@
         "Sie wurden in einer Nudelfabrik gedreht"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer spielte den namenlosen Revolverhelden in Zwei glorreiche Halunken?",
+       "a": "Clint Eastwood",
+       "w": [
+        "John Wayne",
+        "Charles Bronson",
+        "Henry Fonda"
+       ],
+       "x": "Drei Filme von Sergio Leone machten ihn zum Star, und später führte er selbst Regie.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 27,
@@ -1164,6 +1489,17 @@
         "Angst"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wann spielt ein Film noir am häufigsten?",
+       "a": "In einer Regennacht",
+       "w": [
+        "An einem Sonnenmorgen",
+        "An einem Schneetag",
+        "An einem heißen Mittag"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1204,6 +1540,18 @@
         "Ridley Scott"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was wirft der Affenmensch am Anfang von 2001: Odyssee im Weltraum in die Luft?",
+       "a": "Einen Knochen",
+       "w": [
+        "Einen Stein",
+        "Einen Speer",
+        "Eine Fackel"
+       ],
+       "x": "Der Knochen fliegt hoch, und im nächsten Bild schwebt dort ein Raumschiff. Das ist einer der berühmtesten Schnitte der Filmgeschichte.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1249,6 +1597,17 @@
         "Hamburg"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welches Kleidungsstück machte Marlene Dietrich für Frauen berühmt?",
+       "a": "Den Hosenanzug",
+       "w": [
+        "Den Minirock",
+        "Den Bikini",
+        "Das Dirndl"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1288,6 +1647,17 @@
         "Zehnmal"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Haarfarbe hat Lola in Lola rennt?",
+       "a": "Rot",
+       "w": [
+        "Blau",
+        "Schwarz",
+        "Grün"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1327,6 +1697,17 @@
         "Die Erfindung des Internets"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer spielte Alex in Good Bye, Lenin!?",
+       "a": "Daniel Brühl",
+       "w": [
+        "Til Schweiger",
+        "Moritz Bleibtreu",
+        "Elyas M'Barek"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1366,6 +1747,18 @@
         "Einen Grammy"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer spielte den Stasi-Hauptmann in Das Leben der Anderen?",
+       "a": "Ulrich Mühe",
+       "w": [
+        "Sebastian Koch",
+        "Bruno Ganz",
+        "Armin Mueller-Stahl"
+       ],
+       "lv": 4,
+       "x": "Mühe war selbst Schauspieler in der DDR gewesen. Sebastian Koch spielte den abgehörten Schriftsteller.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1405,6 +1798,18 @@
         "Elf"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie heißt der junge Soldat, dem Im Westen nichts Neues folgt?",
+       "a": "Paul Bäumer",
+       "w": [
+        "Hans Castorp",
+        "Emil Tischbein",
+        "Franz Biberkopf"
+       ],
+       "lv": 3,
+       "x": "Er meldet sich mit seinen Schulfreunden freiwillig. Die anderen drei sind Helden von Thomas Mann, Kästner und Döblin.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1444,6 +1849,17 @@
         "Im Dezember"
        ],
        "lv": 3
+      },
+      {
+       "q": "Warum ist der Preis der Berlinale ein Bär?",
+       "a": "Der Bär ist Berlins Wappentier",
+       "w": [
+        "Der Gründer hieß Bär",
+        "Der erste Siegerfilm zeigte Bären",
+        "Im Kino lebte ein Bär"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1483,6 +1899,17 @@
         "Astronaut"
        ],
        "lv": 2
+      },
+      {
+       "q": "Woraus ist die Brücke, über die Miguel in Coco geht?",
+       "a": "Aus orangen Blütenblättern",
+       "w": [
+        "Aus blauem Eis",
+        "Aus alten Gitarren",
+        "Aus buntem Papier"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1527,6 +1954,17 @@
         "3D"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was macht Micky am Steuer zu Beginn von Steamboat Willie?",
+       "a": "Er pfeift ein Lied",
+       "w": [
+        "Er schläft",
+        "Er isst eine Möhre",
+        "Er liest eine Karte"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1566,6 +2004,17 @@
         "Zwölf"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche Rasse hat Spike, der Hund, der Tom Angst macht?",
+       "a": "Bulldogge",
+       "w": [
+        "Pudel",
+        "Dackel",
+        "Husky"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1605,6 +2054,18 @@
         "Trey Parker"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie viele Finger haben die Simpsons an jeder Hand?",
+       "a": "Vier",
+       "w": [
+        "Drei",
+        "Fünf",
+        "Sechs"
+       ],
+       "lv": 3,
+       "x": "Trickfilmzeichner lassen seit Langem einen Finger weg: Das geht schneller und sieht besser aus. Gott hat in der Serie fünf.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1644,6 +2105,17 @@
         "Einen Grammy"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welches sprechende Tier begleitet Shrek auf seiner Reise?",
+       "a": "Ein Esel",
+       "w": [
+        "Ein Pferd",
+        "Eine Gans",
+        "Ein Schwein"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1683,6 +2155,17 @@
         "Ein Traum wird wahr"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie heißt der Schneemann in Die Eiskönigin?",
+       "a": "Olaf",
+       "w": [
+        "Sven",
+        "Hans",
+        "Kristoff"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1727,6 +2210,18 @@
         "1999"
        ],
        "lv": 3
+      },
+      {
+       "q": "Womit entstand das Summen der Lichtschwerter?",
+       "a": "Mit dem Brummen eines Projektors",
+       "w": [
+        "Mit dem Knattern eines Motorrads",
+        "Mit dem Rauschen eines Wasserfalls",
+        "Mit dem Klirren eines Glases"
+       ],
+       "x": "Ben Burtt mischte das Brummen eines alten Projektors mit den Störgeräuschen eines Fernsehers.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1767,6 +2262,17 @@
         "2015"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wer baute die Zeitmaschine in Zurück in die Zukunft?",
+       "a": "Doc Brown",
+       "w": [
+        "Marty McFly",
+        "Biff Tannen",
+        "George McFly"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1807,6 +2313,17 @@
         "Christopher Nolan"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie heißt der Hobbit, der den Ring nach Mordor trägt?",
+       "a": "Frodo",
+       "w": [
+        "Bilbo",
+        "Merry",
+        "Pippin"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1847,6 +2364,18 @@
         "Die Schauspieler wollten nicht mit ihm drehen"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was sagt der Held in Der weiße Hai, als er das Tier aus der Nähe sieht?",
+       "a": "Dass sie ein größeres Boot brauchen",
+       "w": [
+        "Dass sie einen neuen Haken brauchen",
+        "Dass er sofort nach Hause will",
+        "Dass es nur ein Delfin ist"
+       ],
+       "x": "Der Satz fiel dem Schauspieler Roy Scheider selbst ein und wurde einer der bekanntesten der Filmgeschichte.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1887,6 +2416,17 @@
         "Paul McCartney"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie heißt Simbas böser Onkel?",
+       "a": "Scar",
+       "w": [
+        "Mufasa",
+        "Rafiki",
+        "Timon"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1927,6 +2467,17 @@
         "Solaris"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Farbe hat die Haut der Na'vi in Avatar?",
+       "a": "Blau",
+       "w": [
+        "Grün",
+        "Rot",
+        "Gelb"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1943,6 +2494,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Kino aus aller Welt",
+   "n": 1,
+   "items": [
+    {
+     "id": "bollywood",
+     "e": "💃",
+     "name": "Bollywood",
+     "fact": "Bollywood nennt man die Filmstudios von Mumbai. Indien dreht mehr Filme im Jahr als jedes andere Land, und fast in jedem wird gesungen und getanzt.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welchem Land liegt Bollywood?",
+       "a": "In Indien",
+       "w": [
+        "In den USA",
+        "In China",
+        "In Ägypten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Ohne was kann man sich einen indischen Film kaum vorstellen?",
+       "a": "Ohne Lieder und Tänze",
+       "w": [
+        "Ohne Schnee",
+        "Ohne Roboter",
+        "Ohne Dinosaurier"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Aus welchen zwei Wörtern besteht der Name „Bollywood“?",
+      "a": "Bombay und Hollywood",
+      "w": [
+       "Bolero und Hollywood",
+       "Bolivien und Hollywood",
+       "Ball und Wald"
+      ],
+      "lv": 3,
+      "x": "Bombay ist der alte Name von Mumbai, dem Zentrum des Kinos in der Sprache Hindi."
+     }
+    },
+    {
+     "id": "miyazaki",
+     "e": "🐉",
+     "name": "Hayao Miyazaki",
+     "fact": "Hayao Miyazaki hat das Studio Ghibli mitgegründet und bis ins Alter von Hand gezeichnet. Sein Film Chihiros Reise ins Zauberland gewann einen Oscar.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchem Land kommt der Trickfilmer Hayao Miyazaki?",
+       "a": "Aus Japan",
+       "w": [
+        "Aus Südkorea",
+        "Aus China",
+        "Aus Frankreich"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt der Waldgeist, der zum Zeichen von Studio Ghibli wurde?",
+       "a": "Totoro",
+       "w": [
+        "Pikachu",
+        "Godzilla",
+        "Naruto"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was bedeutete das Wort „Ghibli“, nach dem Miyazaki sein Studio nannte?",
+      "a": "Ein heißer Wüstenwind",
+      "w": [
+       "Ein altes Haus",
+       "Ein Geist des Waldes",
+       "Ein weißes Papier"
+      ],
+      "lv": 4,
+      "x": "So heißt der Wind in Libyen, und ein italienisches Flugzeug trug seinen Namen. Miyazaki liebt die Fliegerei."
+     }
+    },
+    {
+     "id": "fellini",
+     "e": "🎪",
+     "name": "Federico Fellini",
+     "fact": "Der Italiener Federico Fellini liebte Zirkus, Träume und Karneval. Vier seiner Filme gewannen den Oscar als bester fremdsprachiger Film.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchem Land kam der Regisseur Federico Fellini?",
+       "a": "Aus Italien",
+       "w": [
+        "Aus Spanien",
+        "Aus Frankreich",
+        "Aus Griechenland"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Brunnen in Rom badet die Heldin von Das süße Leben?",
+       "a": "Im Trevi-Brunnen",
+       "w": [
+        "Im Neptunbrunnen",
+        "Im Tritonenbrunnen",
+        "Im Schildkrötenbrunnen"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welches Wort kam durch eine Figur aus Das süße Leben in die Sprachen der Welt?",
+      "a": "Paparazzi",
+      "w": [
+       "Drehbuch",
+       "Statist",
+       "Pizza"
+      ],
+      "lv": 4,
+      "x": "Ein Fotograf im Film heißt Paparazzo. So nennt man seitdem alle, die Fotos von Stars jagen."
+     }
+    },
+    {
+     "id": "godzilla",
+     "e": "🦖",
+     "name": "Godzilla",
+     "fact": "Godzilla stieg zum ersten Mal 1954 in einem japanischen Film aus dem Meer. Das Ungeheuer erinnerte an die Angst vor Atomtests.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welchem Land wurde Godzilla erfunden?",
+       "a": "In Japan",
+       "w": [
+        "In den USA",
+        "In China",
+        "In Südkorea"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie wurde Godzilla im ersten Film dargestellt?",
+       "a": "Ein Mann im Kostüm zertrat Modelle",
+       "w": [
+        "Er wurde am Computer gezeichnet",
+        "Man filmte eine echte Echse",
+        "Er war aus Knete"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Aus welchen zwei Wörtern besteht Godzillas japanischer Name „Gojira“?",
+      "a": "Gorilla und Wal",
+      "w": [
+       "Berg und Echse",
+       "Donner und Meer",
+       "Feuer und Drache"
+      ],
+      "lv": 4,
+      "x": "Auf Japanisch heißt „gorira“ Gorilla und „kujira“ Wal. Erst später kam die Idee, das Ungeheuer zum Dinosaurier zu machen."
+     }
+    },
+    {
+     "id": "brucelee",
+     "e": "🥋",
+     "name": "Bruce Lee",
+     "fact": "Bruce Lee machte Kung-Fu-Filme auf der ganzen Welt berühmt. Er bewegte sich so schnell, dass man seine Schläge im Film kaum sah.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wodurch wurde der Schauspieler Bruce Lee berühmt?",
+       "a": "Durch Kampfkunst",
+       "w": [
+        "Durch Operngesang",
+        "Durch Stummfilmkomödien",
+        "Durch Trickfilmstimmen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt der Kampfstil, den Bruce Lee schuf?",
+       "a": "Jeet Kune Do",
+       "w": [
+        "Sumo",
+        "Taekwondo",
+        "Capoeira"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "In welchem Tanz war der junge Bruce Lee Meister?",
+      "a": "Im Cha-Cha-Cha",
+      "w": [
+       "Im Walzer",
+       "Im Tango",
+       "In der Polka"
+      ],
+      "lv": 4,
+      "x": "1958 wurde er in Hongkong Cha-Cha-Cha-Meister. Die flinken Füße halfen ihm später beim Kung-Fu."
+     }
+    },
+    {
+     "id": "amelie",
+     "e": "🍒",
+     "name": "Die fabelhafte Welt der Amélie",
+     "fact": "Der Film von Jean-Pierre Jeunet erzählt von einer Pariser Kellnerin, die heimlich Gutes tut. Das Café aus dem Film gibt es noch.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welcher Stadt lebt die Filmheldin Amélie?",
+       "a": "In Paris",
+       "w": [
+        "In Lyon",
+        "In Brüssel",
+        "In Genf"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was arbeitet die Filmheldin Amélie?",
+       "a": "Sie ist Kellnerin",
+       "w": [
+        "Sie ist Lehrerin",
+        "Sie ist Malerin",
+        "Sie ist Schauspielerin"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was reist in Die fabelhafte Welt der Amélie um die Welt und schickt Fotos?",
+      "a": "Ein Gartenzwerg",
+      "w": [
+       "Ein Teddybär",
+       "Ein roter Schirm",
+       "Ein Vogel aus Ton"
+      ],
+      "lv": 4,
+      "x": "Amélie gab den Zwerg ihres Vaters einer Stewardess mit, um ihm Lust aufs Reisen zu machen."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Geheimnisse der Leinwand",
+   "n": 1,
+   "items": [
+    {
+     "id": "bond",
+     "e": "🕴️",
+     "name": "James Bond",
+     "fact": "Agent 007 kam 1962 mit dem Film James Bond jagt Dr. No ins Kino. Seitdem haben ihn mehrere Schauspieler gespielt.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welche Nummer hat James Bond?",
+       "a": "007",
+       "w": [
+        "001",
+        "013",
+        "100"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer spielte Bond im ersten Kinofilm, James Bond jagt Dr. No?",
+       "a": "Sean Connery",
+       "w": [
+        "Roger Moore",
+        "Pierce Brosnan",
+        "Daniel Craig"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Von wem lieh sich der Autor Ian Fleming den Namen James Bond?",
+      "a": "Von einem Vogelkundler",
+      "w": [
+       "Von seinem Arzt",
+       "Von einem König Englands",
+       "Von einem Kapitän"
+      ],
+      "lv": 4,
+      "x": "Der Vogelforscher James Bond schrieb ein Buch über die Vögel der Karibik. Es stand bei Fleming im Regal, und der Name gefiel ihm, weil er so schlicht war."
+     }
+    },
+    {
+     "id": "stopmotion",
+     "e": "🧸",
+     "name": "Stop-Motion",
+     "fact": "Man bewegt eine Puppe ein winziges Stück und macht ein Bild, wieder und wieder. Eine Sekunde so eines Films kann einen ganzen Tag dauern.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was macht man bei Stop-Motion zwischen zwei Bildern mit der Puppe?",
+       "a": "Man bewegt sie ein Stück",
+       "w": [
+        "Man malt sie neu an",
+        "Man wäscht sie",
+        "Man tauscht sie aus"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Woraus sind Wallace und Gromit?",
+       "a": "Aus Knetmasse",
+       "w": [
+        "Aus Holz",
+        "Aus Papier",
+        "Aus Glas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was nahm Ladislas Starewitsch in den 1910er-Jahren als Puppen für seine Trickfilme?",
+      "a": "Getrocknete Insekten",
+      "w": [
+       "Kleine Zinnsoldaten",
+       "Porzellanpuppen",
+       "Alte Socken"
+      ],
+      "lv": 4,
+      "x": "Seine Käfer wirkten so lebendig, dass manche Zuschauer glaubten, sie seien dressiert."
+     }
+    },
+    {
+     "id": "storyboard",
+     "e": "📝",
+     "name": "Storyboard",
+     "fact": "Vor dem Dreh wird der Film wie ein Comic gezeichnet. Das ist das Storyboard: Es hilft, Kamera, Licht und Stunts zu planen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wie sieht ein Storyboard aus?",
+       "a": "Wie ein Comic",
+       "w": [
+        "Wie eine Landkarte",
+        "Wie ein Notenblatt",
+        "Wie ein Kreuzworträtsel"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wann zeichnet man das Storyboard?",
+       "a": "Vor dem Dreh",
+       "w": [
+        "Nach der Premiere",
+        "Während der Vorstellung",
+        "Vor dem Abspann"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In welchem Studio wurden Storyboards in den 1930ern üblich?",
+      "a": "Bei Walt Disney",
+      "w": [
+       "Bei den Brüdern Lumière",
+       "Bei der UFA",
+       "Bei Studio Ghibli"
+      ],
+      "lv": 3,
+      "x": "Die Zeichner hängten Blätter an die Wand und tauschten sie aus. Später plante man auch Spielfilme so."
+     }
+    },
+    {
+     "id": "cannes",
+     "e": "🌴",
+     "name": "Filmfestspiele von Cannes",
+     "fact": "Jedes Frühjahr laufen in Cannes in Südfrankreich neue Filme. Der Hauptpreis heißt Goldene Palme.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welchem Land finden die Filmfestspiele von Cannes statt?",
+       "a": "In Frankreich",
+       "w": [
+        "In Italien",
+        "In Spanien",
+        "In Deutschland"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt der Hauptpreis von Cannes?",
+       "a": "Goldene Palme",
+       "w": [
+        "Goldener Löwe",
+        "Goldener Bär",
+        "Goldener Globus"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Für welchen Film bekam Volker Schlöndorff 1979 die Goldene Palme?",
+      "a": "Die Blechtrommel",
+      "w": [
+       "Die Ehe der Maria Braun",
+       "Paris, Texas",
+       "Das weiße Band"
+      ],
+      "lv": 4,
+      "x": "Er teilte sie mit Apocalypse Now von Francis Ford Coppola. Der Film nach dem Roman von Günter Grass gewann danach auch einen Oscar."
+     }
+    },
+    {
+     "id": "threed",
+     "e": "🥽",
+     "name": "3D-Kino",
+     "fact": "Im 3D-Kino sieht jedes Auge ein eigenes Bild, und die Brille hält sie auseinander. Das Gehirn setzt daraus ein räumliches Bild zusammen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was bekommt man im 3D-Kino?",
+       "a": "Eine Brille",
+       "w": [
+        "Kopfhörer",
+        "Einen Helm",
+        "Eine Taschenlampe"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Warum wirkt ein 3D-Film räumlich?",
+       "a": "Jedes Auge sieht ein anderes Bild",
+       "w": [
+        "Die Leinwand ist gewölbt",
+        "Die Sitze bewegen sich",
+        "Das Licht ist heller als sonst"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welche Farbe hatten die Gläser der alten 3D-Brillen aus Pappe?",
+      "a": "Rot und Blau",
+      "w": [
+       "Schwarz und Weiß",
+       "Gelb und Grün",
+       "Rosa und Grau"
+      ],
+      "lv": 3,
+      "x": "Jedes farbige Glas ließ nur sein eigenes Bild durch. Heutige Brillen trennen das Licht anders, und die Farben bleiben echt."
+     }
+    },
+    {
+     "id": "trailer",
+     "e": "🎞️",
+     "name": "Trailer",
+     "fact": "Ein kurzer Clip mit den besten Momenten eines Films heißt Trailer. Vor dem Film laufen meist mehrere hintereinander.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wozu dient ein Trailer?",
+       "a": "Um Zuschauer anzulocken",
+       "w": [
+        "Um den Schauspielern zu danken",
+        "Um den Ton zu testen",
+        "Um eine Pause zu füllen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt ein ganz kurzer Clip, der nur neugierig machen soll?",
+       "a": "Teaser",
+       "w": [
+        "Abspann",
+        "Klappe",
+        "Remake"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Warum heißt der Clip „Trailer“, also „der Hinterherkommende“?",
+      "a": "Er lief nach dem Film",
+      "w": [
+       "Er kam auf einem Anhänger",
+       "Er wurde zuletzt gedreht",
+       "Er lief in Dauerschleife"
+      ],
+      "lv": 4,
+      "x": "Früher lief er am Ende der Vorstellung, aber da gingen die Leute schon. Man zog ihn nach vorn, und der Name blieb."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }
