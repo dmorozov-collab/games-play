@@ -42,6 +42,8 @@
     arch_frost: REMOTE + '640ef44e-5284-4f82-aab8-d5951472191c.webp',
     ev_spaceweek: REMOTE + '9bbddb2d-141e-4988-a20a-3f57297c0224.webp',
     arch_cosmo: REMOTE + 'c8174b35-a6b9-4fd8-aac9-acc9c43c3946.webp',
+    owl_space: REMOTE + '32e3a093-8bf1-4f25-a741-d49255dade9e.webp', // Space Week: astronaut owl and night sky
+    sky_space: REMOTE + '8eadfbfa-3b8f-4ae7-b2a9-925ef677fa5e.webp',
     map_sky: REMOTE + '0aa2e4e0-fd92-4b5d-81da-105e56995966.webp',
     map_isl: REMOTE + 'd97a3f33-e622-47b3-86a8-3d856413708c.webp',
     map_isl2: REMOTE + 'eb8f1184-0d5d-4c06-a730-7a35f2668952.webp',
@@ -198,7 +200,15 @@
   const areaStr = (km) => fmt(EN ? Math.round(km * 0.386102) : km) + (EN ? ' sq mi' : _t(' км²'));
   function starsHtml(n) { let s = ''; for (let i = 0; i < 3; i++) s += i < n ? '★' : '<span class="off">★</span>'; return s; }
   function toast(msg, ms) { const t = $('<div class="toast">' + esc(msg) + '</div>'); app.appendChild(t); setTimeout(() => t.remove(), ms || 1400); }
-  function sky(el) { el.style.backgroundImage = 'url(' + ART.sky + ')'; return el; }
+  // deck: a seasonal event with its own look (skin) repaints the screens of its island and lessons
+  const skinOf = (deck) => (SEASON_EVENTS.find((e) => e.id === deck && e.skin) || {}).skin;
+  const owlOf = (deck) => (skinOf(deck) && ART['owl_' + skinOf(deck)]) || ART.owl;
+  function sky(el, deck) {
+    const skin = skinOf(deck);
+    el.style.backgroundImage = 'url(' + ((skin && ART['sky_' + skin]) || ART.sky) + ')';
+    if (skin) { el.classList.add('skin-' + skin); el.prepend($('<div class="stars-bg"><i></i><i></i><b></b></div>')); }
+    return el;
+  }
   function show(el) { app.innerHTML = ''; app.appendChild(el); return el; }
   const flagImg = (id, cls) => '<img class="' + (cls || 'q-flag') + '" alt="" src="' + flag(id) + '">';
 
@@ -757,6 +767,7 @@
       const eb = $('<button class="ev-banner"><span class="ev-e">' + ev.e + '</span><span><b>' + esc(ev.name) + '</b><small>' + (got ? _t('Образ получен ✓ · ') : '') + _t('ещё ') + eventDaysLeft(ev) + ' ' + plural(eventDaysLeft(ev), _t('день'), _t('дня'), _t('дней')) + '</small></span><i>›</i></button>');
       eb.onclick = () => renderIsland(EVENT_ISL(ev));
       if (!done && !got) eb.classList.add('pulse');
+      evSkin(eb, ev);
       const hd = app.querySelector('.hud'); hd.classList.add('with-ev'); hd.appendChild(eb);
     }
     app.appendChild(navbar('map'));
@@ -821,17 +832,18 @@
   // ---------- island ----------
   function renderIsland(isl) {
     const lessons = LESSONS[isl.id];
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">' + esc(isl.name) + '</div><div class="pill">★ ' + islandStars(isl.id) + '/' + lessons.length * 3 + '</div></div><div class="lessons"></div></div>'));
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">' + esc(isl.name) + '</div><div class="pill">★ ' + islandStars(isl.id) + '/' + lessons.length * 3 + '</div></div><div class="lessons"></div></div>'), isl.id);
     scr.querySelector('.iconbtn').onclick = renderMap;
     const list = scr.querySelector('.lessons');
     if (isl.event) {
       const ev = isl.event, got = (state.ach || {})[ev.ach], doneN = lessons.filter((_, i) => (state.stars[isl.id + ':' + i] || 0) > 0).length;
-      list.appendChild($('<div class="card ev-head">' + (ART[ev.art] ? '<img alt="" src="' + ART[ev.art] + '">' : '<div class="big-emoji">' + ev.e + '</div>') + '<div class="sub">' + (eventNow() === ev ? _t('Событие до ') + esc(ev.until) + '. ' : _t('Событие закончилось, но уроки остались. ')) + (got ? _t('Образ «') + esc(ev.rewardName) + _t('» уже в твоей коллекции ✓') : _t('Пройди все ') + lessons.length + (lessons.length < 5 ? _t(' урока') : _t(' уроков')) + _t(' и получи образ «') + esc(ev.rewardName) + _t('» в коллекцию. Пройдено: ') + doneN + _t(' из ') + lessons.length + '.') + '</div>' + (ARCH_ART[ev.reward] ? '<img class="ev-reward' + (got ? ' on' : '') + '" alt="" src="' + ARCH_ART[ev.reward] + '">' : '') + '</div>'));
+      list.appendChild($('<div class="card ev-head">' + (ART[ev.art] ? '<img alt="" src="' + ART[ev.art] + '">' : '<div class="big-emoji">' + ev.e + '</div>') + '<div class="sub">' + (eventNow() === ev ? _t('Событие до ') + esc(ev.until) + '. ' : _t('Событие закончилось, но уроки остались. ')) + (got ? _t('Образ «') + esc(ev.rewardName) + _t('» уже в твоей коллекции ✓') : _t('Пройди все ') + lessons.length + (lessons.length < 5 ? _t(' урока') : _t(' уроков')) + _t(' и получи образ «') + esc(ev.rewardName) + _t('» в коллекцию. Пройдено: ') + doneN + _t(' из ') + lessons.length + '.') + '</div>' + (ARCH_ART[ev.reward] ? (ev.skin ? '<div class="ev-ring" style="--p:' + (got ? 100 : Math.round(100 * doneN / lessons.length)) + '%"><img class="ev-reward on" alt="" src="' + ARCH_ART[ev.reward] + '"></div>' : '<img class="ev-reward' + (got ? ' on' : '') + '" alt="" src="' + ARCH_ART[ev.reward] + '">') : '') + '</div>'));
     }
     // a door to the event of this island: while the event is on, and later for those who started it
     const guest = SEASON_EVENTS.find((e) => e.host === isl.id && LESSONS[e.id] && (eventNow() === e || islandStars(e.id) > 0));
     if (guest) {
       const door = $('<button class="ev-banner ev-door"><span class="ev-e">' + guest.e + '</span><span><b>' + esc(guest.name) + '</b><small>' + _t('Особые уроки') + ' · ★ ' + islandStars(guest.id) + '/' + LESSONS[guest.id].length * 3 + '</small></span><i>›</i></button>');
+      evSkin(door, guest);
       door.onclick = () => renderIsland(EVENT_ISL(guest));
       list.appendChild(door);
     }
@@ -952,7 +964,7 @@
     const xp = win ? (first ? 150 : 50) : run.firstTry * 3;
     const lv = addXp(xp);
     const newAch = checkAchievements();
-    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + (win ? (first ? _t('Корона твоя! 👑') : _t('Испытание пройдено!')) : _t('Испытание не пройдено')) + '</div>' + (win ? '<div class="crown-big">👑</div>' : '') + '<div class="card statrow"><div><b>' + run.firstTry + '/' + run.tasks.length + _t('</b>верно</div><div><b>+') + xp + _t('</b>опыта</div></div><div class="sub">') + (win ? (first ? _t('Остров «') + esc(run.isl.name) + _t('» покорён. Корона теперь горит на карте.') : _t('Ты снова доказал, что знаешь этот остров.')) : _t('Повтори уроки острова и попробуй ещё раз. У тебя получится!')) + _t('</div><button class="btn c2" data-again>Ещё раз</button><button class="btn primary">К острову</button></div></div>')));
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + owlOf(run.deck) + '"><div class="title">' + (win ? (first ? _t('Корона твоя! 👑') : _t('Испытание пройдено!')) : _t('Испытание не пройдено')) + '</div>' + (win ? '<div class="crown-big">👑</div>' : '') + '<div class="card statrow"><div><b>' + run.firstTry + '/' + run.tasks.length + _t('</b>верно</div><div><b>+') + xp + _t('</b>опыта</div></div><div class="sub">') + (win ? (first ? _t('Остров «') + esc(run.isl.name) + _t('» покорён. Корона теперь горит на карте.') : _t('Ты снова доказал, что знаешь этот остров.')) : _t('Повтори уроки острова и попробуй ещё раз. У тебя получится!')) + _t('</div><button class="btn c2" data-again>Ещё раз</button><button class="btn primary">К острову</button></div></div>')), run.deck);
     scr.querySelector('[data-again]').onclick = () => startTrial(run.isl);
     scr.querySelector('.btn.primary').onclick = () => maybeInterstitial(() => renderIsland(run.isl));
     show(scr);
@@ -970,7 +982,7 @@
     const id = run.ids[i];
     qref({ item: run.deck + ':' + id, kind: 'learn' });
     const dots = run.ids.map((_, k) => '<i class="' + (k === i ? 'on' : '') + '"></i>').join('');
-    const scr = sky($(_t('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button><div class="sub" style="flex:1">Узнай · ') + (i + 1) + _t(' из ') + run.ids.length + '</div></div><div class="learn">' + learnCard(run.deck, id) + '<div class="dots">' + dots + '</div></div><button class="btn primary">' + (i + 1 < run.ids.length ? _t('Дальше') : _t('Проверим себя!')) + '</button></div>'));
+    const scr = sky($(_t('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button><div class="sub" style="flex:1">Узнай · ') + (i + 1) + _t(' из ') + run.ids.length + '</div></div><div class="learn">' + learnCard(run.deck, id) + '<div class="dots">' + dots + '</div></div><button class="btn primary">' + (i + 1 < run.ids.length ? _t('Дальше') : _t('Проверим себя!')) + '</button></div>'), run.deck);
     scr.querySelector('.iconbtn').onclick = run.back;
     scr.querySelector('.btn').onclick = () => (i + 1 < run.ids.length ? renderLearn(run, i + 1) : renderTask(run));
     show(scr);
@@ -979,12 +991,12 @@
   function taskScreen(run, inner) {
     const pct = Math.round(100 * run.pos / run.tasks.length);
     const top = run.ladder ? ladderTop(run) : run.arena ? arenaTop(run) : run.trial ? trialTop(run) : run.tourn ? tournTop(run) : '<div class="progress"><i style="width:' + pct + '%"></i></div>';
-    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + top + '</div><div class="task"></div><div class="feedback"></div></div>'));
+    const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + top + '</div><div class="task"></div><div class="feedback"></div></div>'), run.deck);
     scr.querySelector('.iconbtn').onclick = () => { if (run.trial || run.tourn) { run.quit = true; clearTimeout(run.tm); } (run.ladder ? ladderQuit(run) : run.arena ? arenaQuit(run) : run.back()); };
     const task = scr.querySelector('.task');
     task.appendChild(inner);
     const ans = task.querySelector('.answers,.flaggrid,.tf,.pairs');
-    if (ans && !run.ladder) ans.parentNode.insertBefore($('<img class="owl-mid" alt="" src="' + ART.owl + '">'), ans);
+    if (ans && !run.ladder) ans.parentNode.insertBefore($('<img class="owl-mid" alt="" src="' + owlOf(run.deck) + '">'), ans);
     show(scr);
     return scr;
   }
@@ -1134,7 +1146,7 @@
     const title = run.review ? _t('Повторение пройдено!') : run.daily ? _t('Задание дня выполнено!') : run.hard ? _t('Мастер-урок пройден!') : _t('Урок пройден!');
     const msg = !run.review && !run.daily && !run.hard && stars === 2 && acc >= 0.9 ? _t('Отлично! Третья звезда ждёт в мастер-уроке: пройди этот урок ещё раз.') : run.mistakes.size ? _t('Ошибки (') + run.mistakes.size + _t(') я отправил на остров «Повторение».') : _t('Ни одной ошибки, ты молодец!');
     const goalLine = todayXp() >= state.goal && todayXp() - run.xp < state.goal ? _t('<div class="goalhit">🎉 Цель дня выполнена! Серия: ') + streak() + _t(' дн.</div>') : '';
-    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + title + '</div>' + (run.review || run.daily ? '' : '<div class="big-stars">' + starsHtml(stars) + '</div>') + '<div class="card statrow"><div><b>' + Math.round(acc * 100) + _t('%</b>точность</div><div><b>+') + run.xp + _t('</b>опыта</div></div>') + goalLine + '<div class="sub">' + esc(msg) + _t('</div><button class="btn c2" data-x2>x2 опыта за рекламу <small>(AD)</small></button><button class="btn primary">Дальше</button></div></div>')));
+    const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + owlOf(run.deck) + '"><div class="title">' + title + '</div>' + (run.review || run.daily ? '' : '<div class="big-stars">' + starsHtml(stars) + '</div>') + '<div class="card statrow"><div><b>' + Math.round(acc * 100) + _t('%</b>точность</div><div><b>+') + run.xp + _t('</b>опыта</div></div>') + goalLine + '<div class="sub">' + esc(msg) + _t('</div><button class="btn c2" data-x2>x2 опыта за рекламу <small>(AD)</small></button><button class="btn primary">Дальше</button></div></div>')), run.deck);
     const x2 = scr.querySelector('[data-x2]');
     x2.onclick = () => rewarded(_t('Удваиваем опыт'), () => { const l2 = addXp(run.xp); x2.remove(); toast('+' + run.xp + _t(' опыта')); if (l2.after > l2.before) levelUp(l2.after); });
     scr.querySelector('.btn.primary').onclick = () => maybeInterstitial(() => (run.isl && !run.review ? renderIsland(run.isl) : renderMap()));
@@ -1773,7 +1785,7 @@
   const SEASON_EVENTS = [
     { id: 'newyear', name: _t('Новогодний остров'), e: '🎄', from: XL ? [12, 1] : [12, 15], to: XL ? [1, 6] : [1, 14], until: L10N.until, art: 'ev_newyear', reward: 'frost', rewardName: _t('Дед Мороз'), ach: 'nyAll' },
     // Space Week: around April 12, the day of the first human space flight. host: the island that also shows a door to it
-    { id: 'spaceweek', name: _t('Неделя космоса'), e: '🚀', from: [4, 6], to: [4, 12], until: L10N.untilSpace, art: 'ev_spaceweek', reward: 'cosmo', rewardName: _t('Филя-космонавт'), ach: 'swAll', host: 'space',
+    { id: 'spaceweek', name: _t('Неделя космоса'), e: '🚀', from: [4, 6], to: [4, 12], until: L10N.untilSpace, art: 'ev_spaceweek', reward: 'cosmo', rewardName: _t('Филя-космонавт'), ach: 'swAll', host: 'space', skin: 'space',
       tip: _t('Началась Неделя космоса! Пройди 7 уроков до 12 апреля и получи образ «Филя-космонавт».'), won: _t('Неделя космоса пройдена! Образ «Филя-космонавт» уже в Коллекции образов в профиле.') },
   ];
   const FORCE_EVENT = /event/.test(location.hash); // #event or #event=spaceweek: show an event out of season
@@ -2495,8 +2507,15 @@
     got.forEach((a) => { const ev = SEASON_EVENTS.find((x) => x.ach === a.id); if (ev) setTimeout(() => eventRewardModal(ev), 900); });
     return got;
   }
+  // the banner of an event with its own look shows the event's picture
+  function evSkin(el, ev) {
+    if (!ev.skin) return;
+    el.classList.add('ev-' + ev.skin);
+    if (ART[ev.art]) el.style.setProperty('--art', 'url(' + ART[ev.art] + ')');
+  }
   function eventRewardModal(ev) {
     const m = $(_t('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:22px">🎁 Новый образ!</div>') + (ARCH_ART[ev.reward] ? '<img class="ev-reward on big" alt="" src="' + ARCH_ART[ev.reward] + '">' : '<div class="big-emoji">' + ev.e + '</div>') + (ev.won ? '<div class="sub">' + esc(ev.won) + '</div><button class="btn primary">' + _t('Ура!') + '</button></div></div>' : _t('<div class="sub">Ты прошёл ') + esc(ev.name) + _t(' и получил образ «') + esc(ev.rewardName) + _t('». Он уже в Коллекции образов в профиле.</div><button class="btn primary">Ура!</button></div></div>')));
+    if (ev.skin) { m.classList.add('ev-gift', 'gift-' + ev.skin); m.querySelector('.modal').prepend($('<div class="stars-bg"><i></i><i></i><b></b></div>')); }
     m.querySelector('.btn').onclick = () => m.remove();
     app.appendChild(m);
   }

@@ -437,3 +437,36 @@ button.quest:active{transform:scale(.98)}
 .next-un span{color:#5a3b14;margin-right:6px}
 .hud .ev-banner{order:2}
 .ev-door{flex-basis:auto;width:100%}
+
+/* ---------- Space Week look: night sky, twinkling stars, a shooting star ---------- */
+.stars-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
+.stars-bg i{position:absolute;inset:0;background-image:radial-gradient(1.6px 1.6px at 22px 34px,#fff,transparent),radial-gradient(1.2px 1.2px at 96px 88px,#ffe9b8,transparent),radial-gradient(2px 2px at 150px 22px,#d9d3ff,transparent),radial-gradient(1.3px 1.3px at 58px 142px,#fff,transparent),radial-gradient(1.7px 1.7px at 132px 164px,#fff,transparent);background-size:180px 190px;animation:swTwinkle 4s ease-in-out infinite}
+.stars-bg i + i{background-size:250px 230px;background-position:70px 50px;animation-duration:6s;animation-delay:-3s}
+.stars-bg b{position:absolute;top:9%;left:78%;width:90px;height:2px;border-radius:2px;background:linear-gradient(90deg,#fff,rgba(255,255,255,0));transform:rotate(-32deg);opacity:0;animation:swShoot 9s ease-in 2s infinite}
+@keyframes swTwinkle{50%{opacity:.25}}
+@keyframes swShoot{0%{opacity:0;transform:rotate(-32deg) translateX(0)}1.5%{opacity:1}7%,100%{opacity:0;transform:rotate(-32deg) translateX(-300px)}}
+.skin-space{isolation:isolate;background-color:#231d52}
+.skin-space > .topbar > .title,.skin-space > .topbar > .sub,.skin-space .result > .title{color:#fff6e0;text-shadow:0 2px 8px rgba(20,12,60,.7)}
+.skin-space .result > .sub{color:#e6defc;text-shadow:0 1px 6px rgba(20,12,60,.8)}
+.skin-space .dots i{background:rgba(255,255,255,.35)}
+.skin-space .dots i.on{background:var(--gold)}
+.skin-space .card{box-shadow:0 5px 0 var(--edge),0 0 34px rgba(150,130,255,.35)}
+.skin-space .owl-mid,.skin-space .result .owl{animation:swFloat 5s ease-in-out infinite;filter:drop-shadow(0 0 16px rgba(170,190,255,.45))}
+@keyframes swFloat{0%,100%{transform:translateY(4px) rotate(-3deg)}50%{transform:translateY(-10px) rotate(3deg)}}
+.skin-space .lesson-row.locked:not(.trial){opacity:1;background:rgba(74,64,138,.78);border-color:rgba(170,158,230,.55);box-shadow:0 3px 0 rgba(30,22,80,.7);color:#e9e3ff}
+.skin-space .lesson-row.locked:not(.trial) .num{background:rgba(255,255,255,.16)}
+.skin-space .lesson-row.locked:not(.trial) .stars{opacity:.45}
+.skin-space .ev-head{padding:0 0 14px;overflow:hidden;flex:none}
+.skin-space .ev-head > img:first-child{border-radius:0;max-height:30vh;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+.skin-space .ev-head .sub{padding:0 16px}
+.ev-ring{width:92px;height:92px;border-radius:50%;padding:7px;background:conic-gradient(var(--gold2) var(--p),#e4d6bd 0)}
+.ev-ring .ev-reward{display:block;width:100%;height:100%;box-shadow:none}
+.ev-banner.ev-space{color:#fff6e0;border-color:#8d7fd6;box-shadow:0 3px 0 #3b2f7d;background:linear-gradient(90deg,#2b2466 30%,rgba(43,36,102,.82) 55%,rgba(43,36,102,.12)),var(--art,none) right 42%/62% auto no-repeat #2b2466;text-shadow:0 1px 4px rgba(20,12,60,.8)}
+.ev-banner.ev-space small{color:#d9d0ff}
+.ev-banner.ev-space i{color:#ffd76a}
+.gift-space{background:rgba(18,12,54,.6)}
+.gift-space .modal{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(circle at 50% 42%,#5a4cae,#2b2466 62%);border-top-color:#8d7fd6}
+.gift-space .title{color:#fff6e0}
+.gift-space .sub{color:#e6defc}
+.gift-space .ev-reward.big{width:170px;height:170px;clip-path:none;box-shadow:0 0 0 5px var(--gold),0 0 46px 10px rgba(255,214,110,.55);animation:pop .7s cubic-bezier(.2,1.5,.5,1) both}
+@media (prefers-reduced-motion:reduce){.stars-bg i,.stars-bg b,.skin-space .owl-mid,.skin-space .result .owl{animation:none}}
