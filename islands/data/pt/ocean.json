@@ -28,6 +28,17 @@
         "O Atlântico mais a terra"
        ],
        "lv": 2
+      },
+      {
+       "q": "Que círculo de vulcões cerca o oceano Pacífico?",
+       "a": "O de Fogo",
+       "w": [
+        "O de Pedra",
+        "O de Ouro",
+        "O de Prata"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0
@@ -57,6 +68,18 @@
         "Nada"
        ],
        "lv": 3
+      },
+      {
+       "q": "Como se chama a cordilheira submarina no meio do Atlântico?",
+       "a": "Dorsal Mesoatlântica",
+       "w": [
+        "Serra da Mantiqueira",
+        "Andes",
+        "Dorsal de Lomonosov"
+       ],
+       "x": "Ela vai de norte a sul por quase todo o oceano e aparece fora d'água na Islândia.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 1
@@ -86,6 +109,17 @@
         "O Austral"
        ],
        "lv": 2
+      },
+      {
+       "q": "Que grande ilha fica no oceano Índico perto da África?",
+       "a": "Madagascar",
+       "w": [
+        "Groenlândia",
+        "Cuba",
+        "Islândia"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 2
@@ -115,6 +149,17 @@
         "O Atlântico"
        ],
        "lv": 1
+      },
+      {
+       "q": "Como se chama a rota marítima ao longo da costa norte da Rússia?",
+       "a": "Rota do Mar do Norte",
+       "w": [
+        "Rota da Seda",
+        "Rota das Especiarias",
+        "Caminho de Santiago"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 3
@@ -144,6 +189,18 @@
         "Na Antiguidade"
        ],
        "lv": 3
+      },
+      {
+       "q": "Como os marinheiros chamavam as latitudes do sul por causa dos ventos?",
+       "a": "Quarenta Rugidores",
+       "w": [
+        "Dez Tranquilos",
+        "Vinte Cantores",
+        "Oitenta Dorminhocos"
+       ],
+       "x": "Depois vêm os Cinquenta Furiosos e os Sessenta Uivantes: quase não há terra para barrar o vento.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 4
@@ -173,6 +230,18 @@
         "Os vulcões submarinos"
        ],
        "lv": 1
+      },
+      {
+       "q": "Quantas marés altas por dia a maioria das costas tem?",
+       "a": "Duas",
+       "w": [
+        "Uma por mês",
+        "Sete",
+        "Vinte"
+       ],
+       "x": "Com o giro da Terra, a costa passa por dois inchaços de água: o do lado da Lua e o do lado oposto.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 5
@@ -206,7 +275,19 @@
         "Focas",
         "Lulas"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "Quanto mede uma baleia-azul adulta?",
+       "a": "Uns 30 metros",
+       "w": [
+        "Uns 3 metros",
+        "Uns 10 metros",
+        "Uns 100 metros"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 6
@@ -225,7 +306,8 @@
         "No fundo do mar",
         "Deitados em águas rasas"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
       },
       {
        "q": "O que cada golfinho tem?",
@@ -236,6 +318,17 @@
         "Sua própria caverna"
        ],
        "lv": 3
+      },
+      {
+       "q": "Com o que o golfinho respira?",
+       "a": "Com pulmões, pelo respiradouro",
+       "w": [
+        "Com brânquias",
+        "Com a pele",
+        "Pela boca debaixo d'água"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 7
@@ -265,6 +358,18 @@
         "No número de dentes"
        ],
        "lv": 3
+      },
+      {
+       "q": "Quem costuma liderar uma família de orcas?",
+       "a": "A fêmea mais velha",
+       "w": [
+        "O maior macho",
+        "O filhote mais rápido",
+        "Ninguém"
+       ],
+       "x": "As avós lembram onde há peixe nos anos ruins e guiam filhos e netos.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 8
@@ -294,6 +399,18 @@
         "Só se ouvem de perto"
        ],
        "lv": 3
+      },
+      {
+       "q": "Em que disco com sons da Terra há cantos de baleias-jubarte?",
+       "a": "No das sondas Voyager",
+       "w": [
+        "No do Titanic",
+        "No do Louvre",
+        "No do Everest"
+       ],
+       "x": "Os discos de ouro partiram para as estrelas em 1977. Além das baleias, levam saudações em 55 línguas e música.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 9
@@ -323,6 +440,17 @@
         "Cajado de mago"
        ],
        "lv": 2
+      },
+      {
+       "q": "Em que águas vivem os narvais?",
+       "a": "Nas árticas",
+       "w": [
+        "Nas tropicais",
+        "No mar Negro",
+        "Perto da Antártida"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 10
@@ -352,6 +480,18 @@
         "Tem dois"
        ],
        "lv": 3
+      },
+      {
+       "q": "Como dormem os cachalotes?",
+       "a": "Em pé, na vertical",
+       "w": [
+        "Na praia",
+        "De costas",
+        "Agarrados às algas"
+       ],
+       "x": "Eles ficam parados como colunas, de cabeça para cima, e cochilam de 10 a 15 minutos por vez.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 11
@@ -386,6 +526,18 @@
         "Ele não tem esqueleto"
        ],
        "lv": 3
+      },
+      {
+       "q": "Que tubarão pode viver uns 400 anos?",
+       "a": "O da Groenlândia",
+       "w": [
+        "O branco",
+        "O tigre",
+        "O martelo"
+       ],
+       "x": "A idade foi calculada pelo cristalino do olho. Ele cresce mais ou menos um centímetro por ano.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 12
@@ -404,7 +556,8 @@
         "O peixe-lua",
         "O esturjão-beluga"
        ],
-       "lv": 1
+       "lv": 1,
+       "o": 1
       },
       {
        "q": "O que o tubarão-baleia come?",
@@ -414,7 +567,19 @@
         "Golfinhos",
         "Tartarugas"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "O tubarão-baleia é perigoso para as pessoas?",
+       "a": "Não, come bichos minúsculos",
+       "w": [
+        "Sim, devora gente",
+        "Sim, é venenoso",
+        "Sim, dá choques"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 13
@@ -444,6 +609,17 @@
         "A anêmona dorme de dia"
        ],
        "lv": 2
+      },
+      {
+       "q": "Em que animação o herói é um peixe-palhaço?",
+       "a": "Procurando Nemo",
+       "w": [
+        "A Pequena Sereia",
+        "Madagascar",
+        "Carros"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 14
@@ -473,6 +649,17 @@
         "Um milhão"
        ],
        "lv": 3
+      },
+      {
+       "q": "Com o que o cavalo-marinho se segura nas algas?",
+       "a": "Com a cauda",
+       "w": [
+        "Com os cascos",
+        "Com os dentes",
+        "Com as orelhas"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 15
@@ -502,6 +689,17 @@
         "É proibido comer"
        ],
        "lv": 2
+      },
+      {
+       "q": "Como o baiacu assusta o inimigo?",
+       "a": "Incha como uma bola",
+       "w": [
+        "Pula na praia",
+        "Assobia alto",
+        "Entra numa concha"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 16
@@ -531,6 +729,18 @@
         "É o peixe mais velho"
        ],
        "lv": 3
+      },
+      {
+       "q": "Por que o peixe-lua fica deitado de lado na superfície?",
+       "a": "Aquece-se após ir ao fundo",
+       "w": [
+        "Está hibernando",
+        "Caça gaivotas",
+        "Está morrendo"
+       ],
+       "x": "Ele desce centenas de metros em água fria atrás de águas-vivas e depois se aquece ao sol.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 17
@@ -554,7 +764,8 @@
         "Nos corações",
         "Nos olhos"
        ],
-       "lv": 3
+       "lv": 3,
+       "o": 1
       },
       {
        "q": "De que cor é o sangue do polvo?",
@@ -564,7 +775,19 @@
         "Verde",
         "Transparente"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "Quantos braços tem um polvo?",
+       "a": "Oito",
+       "w": [
+        "Seis",
+        "Dez",
+        "Doze"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 18
@@ -593,7 +816,19 @@
         "Sim, dois",
         "Só a imortal"
        ],
-       "lv": 1
+       "lv": 1,
+       "o": 1
+      },
+      {
+       "q": "Como a água-viva costuma nadar?",
+       "a": "Contrai o sino e empurra a água",
+       "w": [
+        "Rema com os tentáculos",
+        "Balança a cauda chata",
+        "Rola pelo fundo como bola"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 19
@@ -623,6 +858,17 @@
         "Suco de algas"
        ],
        "lv": 3
+      },
+      {
+       "q": "O que acontece se a estrela-do-mar perde um braço?",
+       "a": "Nasce outro novo",
+       "w": [
+        "Ela morre",
+        "Ela vira água-viva",
+        "O braço vira peixe"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 20
@@ -652,6 +898,18 @@
         "As ondas de rádio"
        ],
        "lv": 3
+      },
+      {
+       "q": "Com que rapidez a tamarutaca dá seu golpe?",
+       "a": "Mais rápido que uma piscada",
+       "w": [
+        "Devagar como um caracol",
+        "Em um minuto inteiro",
+        "Como uma folha cai"
+       ],
+       "x": "O golpe dura milésimos de segundo. A água em volta ferve em bolhas que atordoam a presa.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 21
@@ -681,6 +939,17 @@
         "A maior velocidade"
        ],
        "lv": 3
+      },
+      {
+       "q": "Por que as lontras-marinhas dormem de mãos dadas ou enroladas em algas?",
+       "a": "Para a corrente não levá-las",
+       "w": [
+        "Para não gelar os bigodes",
+        "Para esconder comida",
+        "Para sonhar juntas"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 22
@@ -710,6 +979,18 @@
         "Uns 5 cm"
        ],
        "lv": 2
+      },
+      {
+       "q": "Como o tardígrado sobrevive à seca?",
+       "a": "Seca e fica paralisado",
+       "w": [
+        "Cava até o centro da Terra",
+        "Vai embora voando",
+        "Bebe sangue"
+       ],
+       "x": "Seco, ele se encolhe como um barrilzinho e quase para o metabolismo. Uma gota d'água o desperta até anos depois.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 23
@@ -744,6 +1025,17 @@
         "No Austral"
        ],
        "lv": 1
+      },
+      {
+       "q": "Qual é a profundidade aproximada da fossa das Marianas?",
+       "a": "Uns 11 quilômetros",
+       "w": [
+        "Cerca de 1 quilômetro",
+        "Uns 3 quilômetros",
+        "Uns 40 quilômetros"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 24
@@ -773,6 +1065,17 @@
         "Vive sozinho"
        ],
        "lv": 3
+      },
+      {
+       "q": "Para que o peixe-diabo-negro tem uma isca luminosa na cabeça?",
+       "a": "Para atrair presas",
+       "w": [
+        "Para guiar navios",
+        "Para aquecer ovos",
+        "Para ver a própria cauda"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 25
@@ -802,6 +1105,18 @@
         "Que estão crescendo"
        ],
        "lv": 2
+      },
+      {
+       "q": "Quem dá aos corais quase toda a comida e a cor?",
+       "a": "Algas que vivem neles",
+       "w": [
+        "Baleias que passam",
+        "A lama",
+        "Os ouriços-do-mar"
+       ],
+       "x": "Algas microscópicas fazem açúcar com a luz. Por isso os recifes crescem em água clara e rasa.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 26
@@ -831,6 +1146,18 @@
         "México"
        ],
        "lv": 1
+      },
+      {
+       "q": "Que estrela-do-mar destrói os corais da Grande Barreira?",
+       "a": "Coroa-de-espinhos",
+       "w": [
+        "Estrela Polar",
+        "Estrela-da-areia",
+        "Ofiúro"
+       ],
+       "x": "Uma só devora vários metros quadrados de coral vivo por ano.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 27
@@ -860,6 +1187,18 @@
         "Combustível de navios"
        ],
        "lv": 2
+      },
+      {
+       "q": "De que cor brilha a maioria dos seres do mar?",
+       "a": "Azul",
+       "w": [
+        "Vermelho",
+        "Roxo",
+        "Marrom"
+       ],
+       "x": "A luz azul é a que vai mais longe na água, por isso é vista melhor.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 28
@@ -889,6 +1228,17 @@
         "Os desertos"
        ],
        "lv": 2
+      },
+      {
+       "q": "Por que o fitoplâncton vive na camada de cima da água?",
+       "a": "Precisa da luz do sol",
+       "w": [
+        "Tem medo dos peixes",
+        "Embaixo é quente demais",
+        "É mais leve que o ar"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 29
@@ -923,6 +1273,17 @@
         "Um incêndio causado por um raio"
        ],
        "lv": 3
+      },
+      {
+       "q": "De quantas maravilhas do mundo antigo o Farol de Alexandria fazia parte?",
+       "a": "De sete",
+       "w": [
+        "De três",
+        "De dez",
+        "De doze"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 30
@@ -952,6 +1313,18 @@
         "Na centésima"
        ],
        "lv": 1
+      },
+      {
+       "q": "Que navio recolheu os sobreviventes do Titanic?",
+       "a": "Carpathia",
+       "w": [
+        "Lusitania",
+        "Britannic",
+        "Olympic"
+       ],
+       "x": "O Carpathia correu entre os blocos de gelo e salvou pouco mais de 700 pessoas.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 31
@@ -981,6 +1354,18 @@
         "Odisseia Submarina"
        ],
        "lv": 4
+      },
+      {
+       "q": "Por que o mergulhador não deve subir depressa do fundo?",
+       "a": "Formam-se bolhas no sangue",
+       "w": [
+        "Acaba o ar",
+        "Os pés congelam",
+        "O cilindro explode"
+       ],
+       "x": "É a doença descompressiva. Por isso os mergulhadores sobem devagar e fazem paradas.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 32
@@ -1010,6 +1395,17 @@
         "No mar Báltico"
        ],
        "lv": 2
+      },
+      {
+       "q": "Como se chamam os pedacinhos minúsculos de plástico no mar?",
+       "a": "Microplásticos",
+       "w": [
+        "Plâncton",
+        "Massinha",
+        "Isopor"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 33
@@ -1039,6 +1435,18 @@
         "Kon-Tiki"
        ],
        "lv": 4
+      },
+      {
+       "q": "Que diretor de cinema desceu sozinho ao fundo da fossa das Marianas em 2012?",
+       "a": "James Cameron",
+       "w": [
+        "Steven Spielberg",
+        "George Lucas",
+        "Peter Jackson"
+       ],
+       "x": "O criador de Titanic e Avatar desceu no Deepsea Challenger.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 34
@@ -1068,6 +1476,18 @@
         "Que a Terra é redonda"
        ],
        "lv": 2
+      },
+      {
+       "q": "Em homenagem a quem a jangada de Thor Heyerdahl se chamou Kon-Tiki?",
+       "a": "A um deus do sol do antigo Peru",
+       "w": [
+        "A um rei da Noruega",
+        "A uma ilha da Polinésia",
+        "Ao cachorro do capitão"
+       ],
+       "x": "Diz a lenda que Kon-Tiki foi embora para o oeste pelo oceano. Heyerdahl quis repetir a viagem.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 35
@@ -1102,6 +1522,18 @@
         "O siri-azul"
        ],
        "lv": 3
+      },
+      {
+       "q": "Quantas pernas tem um caranguejo, contando as pinças?",
+       "a": "Dez",
+       "w": [
+        "Seis",
+        "Oito",
+        "Doze"
+       ],
+       "x": "Caranguejos, lagostas e camarões são da ordem dos decápodes, «dez patas».",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1142,6 +1574,18 @@
         "De escamas de peixe"
        ],
        "lv": 2
+      },
+      {
+       "q": "Com que frequência se acha uma pérola redonda em conchas selvagens?",
+       "a": "Uma em milhares de conchas",
+       "w": [
+        "Uma em cada concha",
+        "Dez em cada concha",
+        "Uma a cada três conchas"
+       ],
+       "x": "Por isso quase todas as pérolas das lojas vêm de criações.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1182,6 +1626,17 @@
         "Brilha no escuro"
        ],
        "lv": 2
+      },
+      {
+       "q": "De que cor nascem os filhotes de foca no gelo do Baikal?",
+       "a": "Brancos como a neve",
+       "w": [
+        "Pretos",
+        "Listrados",
+        "Avermelhados"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1222,6 +1677,18 @@
         "Viaja nos navios"
        ],
        "lv": 2
+      },
+      {
+       "q": "Como os albatrozes namoram?",
+       "a": "Dançam em par",
+       "w": [
+        "Brigam",
+        "Dão pedras de presente",
+        "Apostam corrida a nado"
+       ],
+       "x": "Os jovens ensaiam a dança durante anos. O casal costuma ficar junto a vida toda.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1262,6 +1729,18 @@
         "Cafeína"
        ],
        "lv": 2
+      },
+      {
+       "q": "Com que rapidez cresce o kelp gigante?",
+       "a": "Até meio metro por dia",
+       "w": [
+        "Um milímetro por ano",
+        "Um metro por ano",
+        "Cem metros por dia"
+       ],
+       "x": "Ele cresce mais rápido que quase qualquer planta da terra e chega a dezenas de metros.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 40,
@@ -1302,6 +1781,17 @@
         "Tubarões pequenos"
        ],
        "lv": 2
+      },
+      {
+       "q": "Onde fica a boca do ouriço-do-mar?",
+       "a": "Embaixo",
+       "w": [
+        "Em cima",
+        "De lado",
+        "Na ponta de um espinho"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1347,6 +1837,17 @@
         "Pela costa do Alasca"
        ],
        "lv": 2
+      },
+      {
+       "q": "Onde nasce a quente corrente do Golfo?",
+       "a": "No golfo do México",
+       "w": [
+        "No mar Báltico",
+        "No Amazonas",
+        "Perto da Groenlândia"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1387,6 +1888,18 @@
         "Do indonésio"
        ],
        "lv": 2
+      },
+      {
+       "q": "Por que os navios em alto-mar quase não percebem um tsunami?",
+       "a": "Lá a onda é baixa e muito comprida",
+       "w": [
+        "Ele vem à noite",
+        "Ele é transparente",
+        "Ele desvia dos navios"
+       ],
+       "x": "Em alto-mar a onda tem menos de um metro, mas é rápida como um avião. Perto da praia ela freia e cresce.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1427,6 +1940,17 @@
         "Manchas de petróleo"
        ],
        "lv": 3
+      },
+      {
+       "q": "Que navegador cruzou o mar dos Sargaços em 1492?",
+       "a": "Cristóvão Colombo",
+       "w": [
+        "James Cook",
+        "Vasco da Gama",
+        "Pedro Álvares Cabral"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1467,6 +1991,18 @@
         "A água é escura por causa do petróleo"
        ],
        "lv": 2
+      },
+      {
+       "q": "Por que mais a margem do mar Morto é famosa?",
+       "a": "É o lugar mais baixo em terra firme",
+       "w": [
+        "Tem a cachoeira mais alta",
+        "Lá vivem pinguins",
+        "É o lugar mais frio"
+       ],
+       "x": "A superfície do lago fica mais de 430 metros abaixo do nível do mar e continua baixando.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1507,6 +2043,18 @@
         "Um gás do fundo afunda navios todo ano"
        ],
        "lv": 2
+      },
+      {
+       "q": "Que navio foi achado navegando sem tripulação em 1872?",
+       "a": "Mary Celeste",
+       "w": [
+        "Titanic",
+        "Santa Maria",
+        "Mayflower"
+       ],
+       "x": "Ele foi achado entre os Açores e Portugal, longe do Triângulo das Bermudas. O mistério nunca foi resolvido.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1547,6 +2095,17 @@
         "A rotação da Terra"
        ],
        "lv": 1
+      },
+      {
+       "q": "Sobre o que os surfistas descem as ondas?",
+       "a": "Prancha",
+       "w": [
+        "Snowboard",
+        "Skate",
+        "Patinete"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1592,6 +2151,17 @@
         "Uns 100 m"
        ],
        "lv": 3
+      },
+      {
+       "q": "Como as lendas escandinavas chamavam um monstro parecido com uma lula-gigante?",
+       "a": "Kraken",
+       "w": [
+        "Fenrir",
+        "Minotauro",
+        "Ciclope"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -1632,6 +2202,18 @@
         "Dentro das esponjas"
        ],
        "lv": 2
+      },
+      {
+       "q": "Por que a moreia abre e fecha a boca o tempo todo?",
+       "a": "Bombeia água para respirar",
+       "w": [
+        "Ameaça os rivais",
+        "Chama a fêmea",
+        "Mastiga a comida"
+       ],
+       "x": "Assim a água passa pelas brânquias. Dá medo, mas o peixe só está respirando.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -1672,6 +2254,18 @@
         "Para assustar os inimigos"
        ],
        "lv": 4
+      },
+      {
+       "q": "As raias-elétricas têm ossos?",
+       "a": "Não, o esqueleto é de cartilagem",
+       "w": [
+        "Sim, como a tilápia",
+        "Sim, mas só na cauda",
+        "Não, elas não têm esqueleto"
+       ],
+       "x": "As raias são parentes dos tubarões, que também têm esqueleto de cartilagem.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -1712,6 +2306,18 @@
         "O atum"
        ],
        "lv": 3
+      },
+      {
+       "q": "O que o peixe-espada adulto não tem?",
+       "a": "Dentes",
+       "w": [
+        "Olhos",
+        "Nadadeiras",
+        "Cauda"
+       ],
+       "x": "Os filhotes têm dentes, mas os perdem na vida adulta junto com as escamas.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -1752,6 +2358,18 @@
         "Nenhuma, tem placas de osso"
        ],
        "lv": 2
+      },
+      {
+       "q": "Quem caça grandes tubarões-brancos?",
+       "a": "As orcas",
+       "w": [
+        "Os golfinhos comuns",
+        "As focas",
+        "Os pelicanos"
+       ],
+       "x": "Na África do Sul as orcas comem o fígado gorduroso dos tubarões, e eles abandonam aquelas águas.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -1792,6 +2410,18 @@
         "Chegou nadando por um canal"
        ],
        "lv": 3
+      },
+      {
+       "q": "Por que o peixe-leão não vira praga nos seus mares de origem?",
+       "a": "Lá há predadores que o comem",
+       "w": [
+        "Lá faz frio",
+        "Lá as pessoas o alimentam",
+        "Lá não há peixes"
+       ],
+       "x": "No Caribe e no Brasil os peixes não o reconhecem como presa nem como inimigo, e ele se multiplica rápido.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -1808,6 +2438,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Marinheiros, estreitos e canais",
+   "n": 1,
+   "items": [
+    {
+     "id": "panama",
+     "e": "🚢",
+     "name": "Canal do Panamá",
+     "fact": "O canal do Panamá liga os oceanos Atlântico e Pacífico. Os navios sobem por eclusas, como por degraus de água, e depois descem do outro lado.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Que oceanos o canal do Panamá liga?",
+       "a": "Atlântico e Pacífico",
+       "w": [
+        "Pacífico e Índico",
+        "Ártico e Pacífico",
+        "Índico e Atlântico"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como um navio sobe no canal do Panamá?",
+       "a": "A eclusa se enche de água",
+       "w": [
+        "Um helicóptero o puxa",
+        "Ele anda sobre rodas",
+        "O vento o empurra"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que insetos mataram milhares de operários do canal do Panamá?",
+      "a": "Os mosquitos",
+      "w": [
+       "As formigas",
+       "As vespas",
+       "Os gafanhotos"
+      ],
+      "lv": 4,
+      "x": "Os mosquitos transmitiam febre amarela e malária. A obra só terminou depois que secaram as poças e puseram telas nas janelas."
+     }
+    },
+    {
+     "id": "submarine",
+     "e": "🛥️",
+     "name": "Submarino",
+     "fact": "Para mergulhar, o submarino enche tanques de água, e para subir ele a expulsa com ar. Um submarino nuclear pode passar meses sem vir à tona.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "O que o submarino deixa entrar nos tanques para mergulhar?",
+       "a": "Água",
+       "w": [
+        "Areia",
+        "Ar",
+        "Combustível"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como se chama o tubo com espelhos usado para olhar de dentro do submarino?",
+       "a": "Periscópio",
+       "w": [
+        "Telescópio",
+        "Microscópio",
+        "Sonar"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "O que o submarino nuclear Nautilus fez pela primeira vez em 1958?",
+      "a": "Passou sob o gelo pelo Polo Norte",
+      "w": [
+       "Chegou ao fundo da fossa das Marianas",
+       "Achou o Titanic afundado",
+       "Tirou ouro do fundo do mar"
+      ],
+      "lv": 4,
+      "x": "O Nautilus americano cruzou por baixo do gelo do Ártico. Um submarino comum, a bateria, não aguentaria tanto tempo sem ar."
+     }
+    },
+    {
+     "id": "knot",
+     "e": "🪢",
+     "name": "Nó náutico",
+     "fact": "Os marinheiros não só dão nós nas cordas como medem com eles a velocidade. Um nó é uma milha náutica por hora, cerca de 1,85 km por hora.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "O que os marinheiros medem em nós?",
+       "a": "A velocidade do navio",
+       "w": [
+        "A profundidade do mar",
+        "A altura das ondas",
+        "O peso da carga"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Qual é mais longa: a milha náutica ou a terrestre?",
+       "a": "A náutica",
+       "w": [
+        "A terrestre",
+        "São iguais",
+        "No mar não há milhas"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Por que a velocidade dos navios é medida em nós?",
+      "a": "Jogavam no mar uma corda com nós",
+      "w": [
+       "Os nós seguravam as velas",
+       "Era o nome de um capitão",
+       "Faziam corridas de nós"
+      ],
+      "lv": 4,
+      "x": "O marinheiro jogava da popa uma tabuinha presa a uma corda e contava quantos nós passavam pelas mãos enquanto corria a areia da ampulheta."
+     }
+    },
+    {
+     "id": "mangrove",
+     "e": "🌿",
+     "name": "Manguezais",
+     "fact": "As árvores do mangue crescem na água salgada das costas tropicais. As raízes ficam para fora da lama, freiam as ondas e escondem peixinhos.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Onde crescem as árvores do mangue?",
+       "a": "Na água salgada junto à costa",
+       "w": [
+        "No alto das montanhas",
+        "No deserto",
+        "Em cima do gelo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como os manguezais ajudam quem vive na costa?",
+       "a": "Freiam ondas de tempestades e tsunamis",
+       "w": [
+        "Espantam tubarões com luz",
+        "Tiram o sal do mar todo",
+        "Esquentam a água"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Onde ficam os Sundarbans, o maior manguezal contínuo do mundo?",
+      "a": "Na Índia e em Bangladesh",
+      "w": [
+       "Na Austrália e em Fiji",
+       "No Panamá",
+       "No Egito"
+      ],
+      "lv": 4,
+      "x": "Eles ficam no delta do Ganges e do Bramaputra. Lá vivem tigres-de-bengala que nadam muito bem entre as ilhotas. O Brasil também tem manguezais enormes, na costa da Amazônia."
+     }
+    },
+    {
+     "id": "strait",
+     "e": "🚢",
+     "name": "Estreitos",
+     "fact": "Um estreito é uma faixa de água entre duas margens que liga mares ou oceanos. O estreito de Bering separa a Ásia da América do Norte.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Que estreito separa a Rússia do Alasca?",
+       "a": "O de Bering",
+       "w": [
+        "O de Gibraltar",
+        "O Bósforo",
+        "O canal da Mancha"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que estreito liga o Mediterrâneo ao Atlântico?",
+       "a": "O de Gibraltar",
+       "w": [
+        "O Bósforo",
+        "O de Magalhães",
+        "O de Bering"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Qual é o estreito mais largo do mundo?",
+      "a": "A passagem de Drake",
+      "w": [
+       "O canal da Mancha",
+       "O de Bering",
+       "O canal de Moçambique"
+      ],
+      "lv": 4,
+      "x": "Entre a América do Sul e a Antártida há uns 800 a 1.000 quilômetros de água. A passagem de Drake é famosa por algumas das piores tempestades do planeta."
+     }
+    },
+    {
+     "id": "suezcanal",
+     "e": "🛳️",
+     "name": "Canal de Suez",
+     "fact": "O canal de Suez atravessa o Egito e liga o Mediterrâneo ao mar Vermelho. Os navios que vão da Europa à Índia não precisam mais contornar a África.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Que mares o canal de Suez liga?",
+       "a": "Mediterrâneo e Vermelho",
+       "w": [
+        "Negro e Cáspio",
+        "Báltico e Branco",
+        "Caribe e do Japão"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que continente os navios contornavam antes do canal de Suez?",
+       "a": "África",
+       "w": [
+        "Oceania",
+        "América do Sul",
+        "Antártida"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Que navio de contêineres bloqueou o canal de Suez em março de 2021?",
+      "a": "Ever Given",
+      "w": [
+       "Emma Maersk",
+       "Queen Mary",
+       "Exxon Valdez"
+      ],
+      "lv": 4,
+      "x": "O navio de 400 metros encalhou atravessado e ficou ali seis dias. Centenas de navios esperaram na fila."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Os esquisitões do fundo do mar",
+   "n": 1,
+   "items": [
+    {
+     "id": "seacucumber",
+     "e": "🥒",
+     "name": "Pepino-do-mar",
+     "fact": "O pepino-do-mar, ou holotúria, é um animal parente da estrela-do-mar. Ele se arrasta pelo fundo e passa areia pelo corpo para tirar comida.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "O que é um pepino-do-mar?",
+       "a": "Um animal",
+       "w": [
+        "Uma alga",
+        "Uma verdura",
+        "Um fungo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que muitos pepinos-do-mar comem?",
+       "a": "Restos de comida na areia",
+       "w": [
+        "Caranguejos ainda vivos",
+        "Peixes grandes",
+        "Água pura"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Com o que o pepino-do-mar pode afastar um predador?",
+      "a": "Jogando fora as tripas",
+      "w": [
+       "Brilhando em vermelho",
+       "Atirando uma agulha",
+       "Dando um estalo"
+      ],
+      "lv": 4,
+      "x": "As tripas grudentas distraem o inimigo enquanto ele foge. Em poucas semanas crescem outras."
+     }
+    },
+    {
+     "id": "hermitcrab",
+     "e": "🐚",
+     "name": "Caranguejo-eremita",
+     "fact": "O caranguejo-eremita tem a barriga mole e a esconde numa concha vazia que era de outro. Quando ele cresce, precisa de uma casa maior.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Onde mora o caranguejo-eremita?",
+       "a": "Numa concha vazia",
+       "w": [
+        "Na toca de uma toupeira",
+        "No oco de uma árvore",
+        "Num botão de flor"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Por que o caranguejo-eremita troca de concha?",
+       "a": "Cresceu e a velha ficou apertada",
+       "w": [
+        "A velha enferrujou",
+        "Cansou da cor",
+        "Muda para o inverno"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Quem o caranguejo-eremita costuma pôr na concha para se proteger?",
+      "a": "Uma anêmona",
+      "w": [
+       "Um cavalo-marinho",
+       "Uma água-viva",
+       "Uma estrela-do-mar"
+      ],
+      "lv": 3,
+      "x": "A anêmona queima os inimigos do caranguejo e em troca ganha restos de comida e carona. Essa amizade se chama simbiose."
+     }
+    },
+    {
+     "id": "nautilus",
+     "e": "🌀",
+     "name": "Náutilo",
+     "fact": "O náutilo é um parente do polvo com concha em espiral. Seus antepassados viveram antes dos dinossauros, e ele quase não mudou.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "De que animal o náutilo de concha em espiral é parente?",
+       "a": "Do polvo",
+       "w": [
+        "Do caracol de jardim",
+        "Da tartaruga",
+        "Do caranguejo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chamava o submarino do capitão Nemo?",
+       "a": "Nautilus",
+       "w": [
+        "Moby Dick",
+        "Aurora",
+        "Netuno"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Como o náutilo sobe e desce na água?",
+      "a": "Troca água por gás dentro da concha",
+      "w": [
+       "Rema com os tentáculos",
+       "Agarra-se a peixes que passam",
+       "Enche uma nadadeira como balão"
+      ],
+      "lv": 4,
+      "x": "A concha é dividida em câmaras. Tirando a água delas, o molusco fica mais leve, igual a um submarino."
+     }
+    },
+    {
+     "id": "nudibranch",
+     "e": "🌈",
+     "name": "Nudibrânquios",
+     "fact": "Os nudibrânquios são lesmas-do-mar que parecem flores coloridas. Os adultos não têm concha, mas as cores avisam: tenho gosto ruim.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Para que os nudibrânquios têm cores tão vivas?",
+       "a": "Para avisar que têm gosto ruim",
+       "w": [
+        "Para atrair peixinhos",
+        "Para se aquecer ao sol",
+        "Para iluminar o fundo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que os nudibrânquios adultos não têm?",
+       "a": "Concha",
+       "w": [
+        "Boca",
+        "Brânquias",
+        "Cabeça"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "O que alguns nudibrânquios aproveitam das anêmonas que comem?",
+      "a": "As células que queimam",
+      "w": [
+       "Os tentáculos inteiros",
+       "Os olhos",
+       "As ovas"
+      ],
+      "lv": 4,
+      "x": "Eles engolem essas células sem dispará-las e as guardam na ponta dos apêndices das costas. Assim passam a queimar também."
+     }
+    },
+    {
+     "id": "giantclam",
+     "e": "🦪",
+     "name": "Ostra-gigante",
+     "fact": "A ostra-gigante, ou tridacna, é o maior molusco de duas conchas, com mais de 200 kg. No corpo dela vivem algas que a alimentam.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Qual é o maior molusco de duas conchas?",
+       "a": "Tridacna",
+       "w": [
+        "Mexilhão",
+        "Ostra comum",
+        "Vieira"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quem ajuda a ostra-gigante a se alimentar?",
+       "a": "Algas que vivem no corpo dela",
+       "w": [
+        "Pequenos caranguejos",
+        "Golfinhos",
+        "Tartarugas marinhas"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "O que dizem os cientistas sobre ostras-gigantes que prendem o pé de mergulhadores?",
+      "a": "Não há casos confirmados",
+      "w": [
+       "Acontece todo ano",
+       "Tubarões morrem assim",
+       "Elas fazem isso à noite"
+      ],
+      "lv": 3,
+      "x": "As tridacnas grandes fecham devagar e muitas vezes não por completo. A ostra devoradora de gente é uma lenda do século passado."
+     }
+    },
+    {
+     "id": "blobfish",
+     "e": "😮",
+     "name": "Peixe-bolha",
+     "fact": "No fundo do mar o peixe-bolha parece um peixe comum. Mas na superfície, sem a pressão enorme, o corpo gelatinoso se desmancha numa cara triste.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Por que o peixe-bolha parece uma gelatina triste nas fotos?",
+       "a": "Sem a pressão do fundo o corpo se deforma",
+       "w": [
+        "Ele é assim a vida toda",
+        "Ele incha para assustar o inimigo",
+        "O corpo derrete com o ar quente"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "A que profundidade vive o peixe-bolha?",
+       "a": "Cerca de um quilômetro",
+       "w": [
+        "Cerca de um metro",
+        "Uns dez metros",
+        "Só em rios"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que título o peixe-bolha ganhou numa votação na internet em 2013?",
+      "a": "Animal mais feio",
+      "w": [
+       "Peixe do ano",
+       "Animal mais bonzinho",
+       "Melhor nadador"
+      ],
+      "lv": 3,
+      "x": "A votação foi da Sociedade de Preservação dos Animais Feios. Ela lembra que não são só os pandas fofos que precisam ser salvos."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

@@ -28,6 +28,17 @@
         "Der Atlantik plus das Land"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welcher Vulkanring umgibt den Pazifik?",
+       "a": "Der Feuerring",
+       "w": [
+        "Der Steinring",
+        "Der Goldring",
+        "Der Silberring"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0
@@ -57,6 +68,18 @@
         "Gar nicht"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie heißt das Unterwassergebirge mitten im Atlantik?",
+       "a": "Mittelatlantischer Rücken",
+       "w": [
+        "Großes Barriereriff",
+        "Anden",
+        "Lomonossow-Rücken"
+       ],
+       "x": "Es zieht sich von Nord nach Süd durch fast den ganzen Ozean und ragt in Island aus dem Wasser.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 1
@@ -86,6 +109,17 @@
         "Der Südliche"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche große Insel liegt im Indischen Ozean vor Afrika?",
+       "a": "Madagaskar",
+       "w": [
+        "Grönland",
+        "Kuba",
+        "Island"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 2
@@ -115,6 +149,17 @@
         "Der Atlantik"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie heißt der Seeweg entlang der Nordküste Russlands?",
+       "a": "Nordostpassage",
+       "w": [
+        "Seidenstraße",
+        "Gewürzroute",
+        "Bernsteinstraße"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 3
@@ -144,6 +189,18 @@
         "In der Antike"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie nannten Seeleute die stürmischen südlichen Breiten?",
+       "a": "Brüllende Vierziger",
+       "w": [
+        "Stille Zehner",
+        "Singende Zwanziger",
+        "Schlafende Achtziger"
+       ],
+       "x": "Danach kommen die Rasenden Fünfziger und die Heulenden Sechziger: Dort hält kaum Land den Wind auf.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 4
@@ -173,6 +230,18 @@
         "Unterwasservulkane"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie oft am Tag gibt es an den meisten Küsten Flut?",
+       "a": "Zweimal",
+       "w": [
+        "Einmal im Monat",
+        "Siebenmal",
+        "Zwanzigmal"
+       ],
+       "x": "Die Erde dreht sich, und die Küste kommt durch zwei Wasserberge: auf der Mondseite und gegenüber.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 5
@@ -206,7 +275,19 @@
         "Robben",
         "Tintenfische"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "Wie lang wird ein Blauwal?",
+       "a": "Etwa 30 Meter",
+       "w": [
+        "Etwa 3 Meter",
+        "Etwa 10 Meter",
+        "Etwa 100 Meter"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 6
@@ -225,7 +306,8 @@
         "Auf dem Meeresgrund",
         "Liegend im flachen Wasser"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
       },
       {
        "q": "Was hat jeder Delfin?",
@@ -236,6 +318,17 @@
         "Seine eigene Höhle"
        ],
        "lv": 3
+      },
+      {
+       "q": "Womit atmet der Delfin?",
+       "a": "Mit der Lunge durch das Blasloch",
+       "w": [
+        "Mit Kiemen",
+        "Mit der Haut",
+        "Mit dem Mund unter Wasser"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 7
@@ -265,6 +358,18 @@
         "In der Zahl der Zähne"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wer führt meist eine Orca-Familie an?",
+       "a": "Das älteste Weibchen",
+       "w": [
+        "Das größte Männchen",
+        "Das schnellste Jungtier",
+        "Niemand"
+       ],
+       "x": "Großmütter wissen, wo es in mageren Jahren Fisch gibt, und führen Kinder und Enkel dorthin.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 8
@@ -294,6 +399,18 @@
         "Man hört sie nur aus der Nähe"
        ],
        "lv": 3
+      },
+      {
+       "q": "Auf welcher Platte mit Klängen der Erde singen Buckelwale?",
+       "a": "Auf der der Voyager-Sonden",
+       "w": [
+        "Auf der der „Titanic“",
+        "Auf der im Louvre",
+        "Auf der am Mount Everest"
+       ],
+       "x": "Die goldenen Platten flogen 1977 zu den Sternen. Außer Walen enthalten sie Grüße in 55 Sprachen und Musik.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 9
@@ -323,6 +440,17 @@
         "Für einen Zauberstab"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchen Gewässern leben Narwale?",
+       "a": "In arktischen",
+       "w": [
+        "In tropischen",
+        "Im Schwarzen Meer",
+        "Vor Antarktika"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 10
@@ -352,6 +480,18 @@
         "Er hat zwei"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie schlafen Pottwale?",
+       "a": "Senkrecht im Wasser",
+       "w": [
+        "Am Strand",
+        "Auf dem Rücken",
+        "An Algen geklammert"
+       ],
+       "x": "Pottwale schweben wie Säulen mit dem Kopf nach oben und dösen jeweils nur 10 bis 15 Minuten.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 11
@@ -386,6 +526,18 @@
         "Er hat keins"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welcher Hai kann rund 400 Jahre alt werden?",
+       "a": "Grönlandhai",
+       "w": [
+        "Weißer Hai",
+        "Tigerhai",
+        "Hammerhai"
+       ],
+       "x": "Das Alter bestimmte man an der Augenlinse. Dieser Hai wächst nur etwa einen Zentimeter im Jahr.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 12
@@ -404,7 +556,8 @@
         "Der Mondfisch",
         "Der Hausen"
        ],
-       "lv": 1
+       "lv": 1,
+       "o": 1
       },
       {
        "q": "Was frisst der Walhai?",
@@ -414,7 +567,19 @@
         "Delfine",
         "Schildkröten"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "Ist der Walhai für Menschen gefährlich?",
+       "a": "Nein, er frisst winzige Tiere",
+       "w": [
+        "Ja, er frisst Menschen",
+        "Ja, er ist giftig",
+        "Ja, er gibt Stromstöße ab"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 13
@@ -444,6 +609,17 @@
         "Die Anemone schläft tagsüber"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchem Animationsfilm ist der Held ein Clownfisch?",
+       "a": "Findet Nemo",
+       "w": [
+        "Arielle, die Meerjungfrau",
+        "Madagascar",
+        "Cars"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 14
@@ -473,6 +649,17 @@
         "Eine Million"
        ],
        "lv": 3
+      },
+      {
+       "q": "Womit hält sich das Seepferdchen an Pflanzen fest?",
+       "a": "Mit dem Schwanz",
+       "w": [
+        "Mit den Hufen",
+        "Mit den Zähnen",
+        "Mit den Ohren"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 15
@@ -502,6 +689,17 @@
         "Essen ist verboten"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie erschreckt der Kugelfisch einen Feind?",
+       "a": "Er bläst sich auf",
+       "w": [
+        "Er springt an Land",
+        "Er pfeift laut",
+        "Er kriecht in eine Muschel"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 16
@@ -531,6 +729,18 @@
         "Ältester Fisch"
        ],
        "lv": 3
+      },
+      {
+       "q": "Warum liegt der Mondfisch oft seitlich an der Oberfläche?",
+       "a": "Er wärmt sich nach dem Tauchen auf",
+       "w": [
+        "Er hält Winterschlaf",
+        "Er fängt Möwen",
+        "Er stirbt"
+       ],
+       "x": "Er taucht Hunderte Meter tief ins kalte Wasser nach Quallen und wärmt sich danach in der Sonne.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 17
@@ -554,7 +764,8 @@
         "In den Herzen",
         "In den Augen"
        ],
-       "lv": 3
+       "lv": 3,
+       "o": 1
       },
       {
        "q": "Welche Farbe hat das Blut des Kraken?",
@@ -564,7 +775,19 @@
         "Grün",
         "Durchsichtig"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "Wie viele Arme hat ein Krake?",
+       "a": "Acht",
+       "w": [
+        "Sechs",
+        "Zehn",
+        "Zwölf"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 18
@@ -593,7 +816,19 @@
         "Ja, zwei",
         "Nur die unsterbliche"
        ],
-       "lv": 1
+       "lv": 1,
+       "o": 1
+      },
+      {
+       "q": "Wie schwimmt eine Qualle meist?",
+       "a": "Sie zieht den Schirm zusammen und stößt Wasser aus",
+       "w": [
+        "Sie rudert mit den Tentakeln wie mit Rudern",
+        "Sie schlägt mit einem flachen Schwanz",
+        "Sie rollt wie ein Ball über den Grund"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 19
@@ -623,6 +858,17 @@
         "Algensaft"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was passiert, wenn ein Seestern einen Arm verliert?",
+       "a": "Ein neuer wächst nach",
+       "w": [
+        "Er stirbt",
+        "Er wird zur Qualle",
+        "Der Arm wird zum Fisch"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 20
@@ -652,6 +898,18 @@
         "Radiowellen"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie schnell schlägt der Fangschreckenkrebs zu?",
+       "a": "Schneller als ein Wimpernschlag",
+       "w": [
+        "Langsam wie eine Schnecke",
+        "In einer ganzen Minute",
+        "Wie ein fallendes Blatt"
+       ],
+       "x": "Der Schlag dauert wenige Tausendstelsekunden. Das Wasser brodelt in Bläschen, die die Beute betäuben.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 21
@@ -681,6 +939,17 @@
         "Die höchste Geschwindigkeit"
        ],
        "lv": 3
+      },
+      {
+       "q": "Warum halten schlafende Seeotter Pfötchen oder wickeln sich in Seetang?",
+       "a": "Damit die Strömung sie nicht forttreibt",
+       "w": [
+        "Damit der Bart nicht friert",
+        "Um Futter zu verstecken",
+        "Um gemeinsam zu träumen"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 22
@@ -710,6 +979,18 @@
         "Etwa 5 cm"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie übersteht das Bärtierchen Trockenheit?",
+       "a": "Es trocknet aus und erstarrt",
+       "w": [
+        "Es gräbt sich zum Erdkern",
+        "Es fliegt davon",
+        "Es trinkt Blut"
+       ],
+       "x": "Trocken schrumpft es zu einem Tönnchen und stellt den Stoffwechsel fast ein. Ein Wassertropfen weckt es noch nach Jahren.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 23
@@ -744,6 +1025,17 @@
         "Im Südlichen Ozean"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie tief ist der Marianengraben ungefähr?",
+       "a": "Etwa 11 Kilometer",
+       "w": [
+        "Etwa 1 Kilometer",
+        "Etwa 3 Kilometer",
+        "Etwa 40 Kilometer"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 24
@@ -773,6 +1065,17 @@
         "Es lebt allein"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wozu trägt der Tiefseeanglerfisch eine Leuchtangel am Kopf?",
+       "a": "Um Beute anzulocken",
+       "w": [
+        "Um Schiffen zu leuchten",
+        "Um Eier zu wärmen",
+        "Um den eigenen Schwanz zu sehen"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 25
@@ -802,6 +1105,18 @@
         "Sie wachsen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer liefert den Korallen das meiste Futter und die Farbe?",
+       "a": "Algen, die in ihnen leben",
+       "w": [
+        "Vorbeiziehende Wale",
+        "Schlamm",
+        "Seeigel"
+       ],
+       "x": "Winzige Algen machen aus Licht Zucker. Darum wachsen Riffe in klarem, flachem Wasser.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 26
@@ -831,6 +1146,18 @@
         "Mexiko"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welcher Seestern zerstört Korallen am Great Barrier Reef?",
+       "a": "Dornenkronenseestern",
+       "w": [
+        "Sonnenblumenseestern",
+        "Kammseestern",
+        "Schlangenstern"
+       ],
+       "x": "Ein einziger frisst im Jahr mehrere Quadratmeter lebender Korallen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 27
@@ -860,6 +1187,18 @@
         "Schiffstreibstoff"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welcher Farbe leuchten die meisten Meerestiere?",
+       "a": "Blau",
+       "w": [
+        "Rot",
+        "Lila",
+        "Braun"
+       ],
+       "x": "Blaues Licht reicht im Wasser am weitesten, darum sieht man es am besten.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 28
@@ -889,6 +1228,17 @@
         "Die Wüsten"
        ],
        "lv": 2
+      },
+      {
+       "q": "Warum lebt Phytoplankton in der obersten Wasserschicht?",
+       "a": "Es braucht Sonnenlicht",
+       "w": [
+        "Es fürchtet Fische",
+        "Unten ist es zu warm",
+        "Es ist leichter als Luft"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 29
@@ -923,6 +1273,17 @@
         "Ein Feuer durch Blitzschlag"
        ],
        "lv": 3
+      },
+      {
+       "q": "Zu wie vielen Weltwundern der Antike zählte der Leuchtturm von Alexandria?",
+       "a": "Zu sieben",
+       "w": [
+        "Zu drei",
+        "Zu zehn",
+        "Zu zwölf"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 30
@@ -952,6 +1313,18 @@
         "Auf der hundertsten"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welches Schiff nahm die Überlebenden der „Titanic“ auf?",
+       "a": "„Carpathia“",
+       "w": [
+        "„Lusitania“",
+        "„Britannic“",
+        "„Olympic“"
+       ],
+       "x": "Die „Carpathia“ raste mit voller Kraft durchs Eis und rettete etwas mehr als 700 Menschen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 31
@@ -981,6 +1354,18 @@
         "Unterwasser-Odyssee"
        ],
        "lv": 4
+      },
+      {
+       "q": "Warum darf ein Taucher nicht schnell aus der Tiefe auftauchen?",
+       "a": "Im Blut bilden sich Bläschen",
+       "w": [
+        "Die Luft geht aus",
+        "Die Füße frieren ein",
+        "Die Flasche platzt"
+       ],
+       "x": "Das ist die Taucherkrankheit. Darum steigen Taucher langsam auf und machen Pausen.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 32
@@ -1010,6 +1395,17 @@
         "In der Ostsee"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie heißen die winzigen Plastikteilchen im Meer?",
+       "a": "Mikroplastik",
+       "w": [
+        "Plankton",
+        "Knete",
+        "Schaumstoff"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 33
@@ -1039,6 +1435,18 @@
         "Kon-Tiki"
        ],
        "lv": 4
+      },
+      {
+       "q": "Welcher Regisseur tauchte 2012 allein zum Grund des Marianengrabens?",
+       "a": "James Cameron",
+       "w": [
+        "Steven Spielberg",
+        "George Lucas",
+        "Peter Jackson"
+       ],
+       "x": "Der Schöpfer von „Titanic“ und „Avatar“ tauchte in der „Deepsea Challenger“.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 34
@@ -1068,6 +1476,18 @@
         "Dass die Erde rund ist"
        ],
        "lv": 2
+      },
+      {
+       "q": "Nach wem ist Thor Heyerdahls Floß „Kon-Tiki“ benannt?",
+       "a": "Nach einem Sonnengott des alten Peru",
+       "w": [
+        "Nach einem König Norwegens",
+        "Nach einer Insel Polynesiens",
+        "Nach dem Hund des Kapitäns"
+       ],
+       "x": "Der Sage nach fuhr Kon-Tiki nach Westen übers Meer. Heyerdahl wollte die Reise wiederholen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 35
@@ -1102,6 +1522,18 @@
         "Die Blaukrabbe"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie viele Beine hat eine Krabbe samt Scheren?",
+       "a": "Zehn",
+       "w": [
+        "Sechs",
+        "Acht",
+        "Zwölf"
+       ],
+       "x": "Krabben, Hummer und Garnelen gehören zu den Zehnfußkrebsen.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1142,6 +1574,18 @@
         "Aus Fischschuppen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie oft findet man in wilden Muscheln eine runde Perle?",
+       "a": "Einmal in Tausenden Muscheln",
+       "w": [
+        "In jeder Muschel eine",
+        "In jeder Muschel zehn",
+        "In jeder dritten Muschel"
+       ],
+       "x": "Deshalb stammen fast alle Perlen im Laden aus Zuchtfarmen.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1182,6 +1626,17 @@
         "Sie leuchtet im Dunkeln"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Farbe haben Robbenbabys auf dem Eis des Baikalsees?",
+       "a": "Weiß wie Schnee",
+       "w": [
+        "Schwarz",
+        "Gestreift",
+        "Rötlich"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1222,6 +1677,18 @@
         "Er reist auf Schiffen mit"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie werben Albatrosse umeinander?",
+       "a": "Sie tanzen zu zweit",
+       "w": [
+        "Sie kämpfen",
+        "Sie schenken Steine",
+        "Sie schwimmen um die Wette"
+       ],
+       "x": "Junge Vögel üben den Tanz jahrelang. Ein Paar bleibt oft ein Leben lang zusammen.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1262,6 +1729,18 @@
         "Koffein"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie schnell wächst Riesentang?",
+       "a": "Bis zu einem halben Meter am Tag",
+       "w": [
+        "Einen Millimeter im Jahr",
+        "Einen Meter im Jahr",
+        "Hundert Meter am Tag"
+       ],
+       "x": "Riesentang wächst schneller als fast jede Landpflanze und wird Dutzende Meter hoch.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 40,
@@ -1302,6 +1781,17 @@
         "Kleine Haie"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wo sitzt der Mund des Seeigels?",
+       "a": "Unten",
+       "w": [
+        "Oben",
+        "An der Seite",
+        "An der Spitze eines Stachels"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1347,6 +1837,17 @@
         "An der Küste Alaskas"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wo beginnt der warme Golfstrom?",
+       "a": "Im Golf von Mexiko",
+       "w": [
+        "In der Ostsee",
+        "Im Amazonas",
+        "Vor Grönland"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1387,6 +1888,18 @@
         "Aus dem Indonesischen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Warum bemerken Schiffe auf offener See einen Tsunami oft nicht?",
+       "a": "Die Welle ist dort flach und sehr lang",
+       "w": [
+        "Er kommt nachts",
+        "Er ist durchsichtig",
+        "Er weicht Schiffen aus"
+       ],
+       "x": "Auf offener See ist die Welle keinen Meter hoch, aber schnell wie ein Flugzeug. An der Küste bremst sie und wächst.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1427,6 +1940,17 @@
         "Ölteppiche"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welcher Seefahrer durchquerte 1492 die Sargassosee?",
+       "a": "Christoph Kolumbus",
+       "w": [
+        "James Cook",
+        "Vasco da Gama",
+        "Alexander von Humboldt"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1467,6 +1991,18 @@
         "Das Wasser ist dunkel vom Öl"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wofür ist das Ufer des Toten Meeres noch berühmt?",
+       "a": "Es ist der tiefste Ort an Land",
+       "w": [
+        "Dort ist der höchste Wasserfall",
+        "Dort leben Pinguine",
+        "Dort ist es am kältesten"
+       ],
+       "x": "Der Seespiegel liegt über 430 Meter unter dem Meeresspiegel und sinkt weiter.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1507,6 +2043,18 @@
         "Ein Gas vom Grund versenkt jedes Jahr Schiffe"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welches Schiff fand man 1872 ohne Besatzung auf See?",
+       "a": "„Mary Celeste“",
+       "w": [
+        "„Titanic“",
+        "„Santa María“",
+        "„Mayflower“"
+       ],
+       "x": "Man fand es zwischen den Azoren und Portugal, weit weg vom Bermudadreieck. Das Rätsel wurde nie gelöst.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1547,6 +2095,17 @@
         "Die Erddrehung"
        ],
        "lv": 1
+      },
+      {
+       "q": "Worauf reiten Surfer die Wellen?",
+       "a": "Auf dem Surfbrett",
+       "w": [
+        "Auf dem Snowboard",
+        "Auf dem Skateboard",
+        "Auf dem Roller"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1592,6 +2151,17 @@
         "Etwa 100 m"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie hieß in skandinavischen Sagen ein Ungeheuer, das einem Riesenkalmar ähnelt?",
+       "a": "Krake oder Kraken",
+       "w": [
+        "Fenriswolf",
+        "Minotaurus",
+        "Zyklop"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -1632,6 +2202,18 @@
         "In Schwämmen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Warum öffnet und schließt die Muräne ständig das Maul?",
+       "a": "Sie pumpt Wasser zum Atmen",
+       "w": [
+        "Sie droht Rivalen",
+        "Sie ruft ein Weibchen",
+        "Sie kaut ihr Futter"
+       ],
+       "x": "So strömt Wasser durch die Kiemen. Es sieht bedrohlich aus, doch der Fisch atmet nur.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -1672,6 +2254,18 @@
         "Um Feinde zu erschrecken"
        ],
        "lv": 4
+      },
+      {
+       "q": "Haben Zitterrochen Knochen?",
+       "a": "Nein, ihr Skelett ist aus Knorpel",
+       "w": [
+        "Ja, wie eine Forelle",
+        "Ja, aber nur im Schwanz",
+        "Nein, sie haben kein Skelett"
+       ],
+       "x": "Rochen sind nahe Verwandte der Haie, deren Skelett auch aus Knorpel besteht.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -1712,6 +2306,18 @@
         "Der Thunfisch"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was fehlt dem erwachsenen Schwertfisch?",
+       "a": "Zähne",
+       "w": [
+        "Augen",
+        "Flossen",
+        "Ein Schwanz"
+       ],
+       "x": "Jungfische haben Zähne, doch bis zum Erwachsenenalter verschwinden sie samt den Schuppen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -1752,6 +2358,18 @@
         "Keine, er hat Knochenplatten"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer jagt große Weiße Haie?",
+       "a": "Orcas",
+       "w": [
+        "Gemeine Delfine",
+        "Robben",
+        "Pelikane"
+       ],
+       "x": "Vor Südafrika fressen Orcas die fette Leber der Haie, und die Haie meiden dann diese Gewässer.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -1792,6 +2410,18 @@
         "Er schwamm durch einen Kanal"
        ],
        "lv": 3
+      },
+      {
+       "q": "Warum wird der Rotfeuerfisch in seiner Heimat nicht zur Plage?",
+       "a": "Dort gibt es Räuber, die ihn fressen",
+       "w": [
+        "Dort ist es kalt",
+        "Dort füttern ihn Menschen",
+        "Dort gibt es keine Fische"
+       ],
+       "x": "In der Karibik erkennen ihn die Fische weder als Beute noch als Feind, und er vermehrt sich rasch.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -1808,6 +2438,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Seeleute, Meerengen und Kanäle",
+   "n": 1,
+   "items": [
+    {
+     "id": "panama",
+     "e": "🚢",
+     "name": "Panamakanal",
+     "fact": "Der Panamakanal verbindet Atlantik und Pazifik. Schiffe steigen in Schleusen wie auf Wasserstufen hinauf und fahren auf der anderen Seite wieder hinunter.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welche Ozeane verbindet der Panamakanal?",
+       "a": "Atlantik und Pazifik",
+       "w": [
+        "Pazifik und Indischen Ozean",
+        "Arktischen Ozean und Pazifik",
+        "Indischen Ozean und Atlantik"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie wird ein Schiff im Panamakanal angehoben?",
+       "a": "Die Schleuse füllt sich mit Wasser",
+       "w": [
+        "Ein Hubschrauber zieht es",
+        "Es fährt auf Rädern",
+        "Der Wind schiebt es"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welche Insekten töteten Tausende Bauarbeiter am Panamakanal?",
+      "a": "Stechmücken",
+      "w": [
+       "Ameisen",
+       "Wespen",
+       "Heuschrecken"
+      ],
+      "lv": 4,
+      "x": "Mücken übertrugen Gelbfieber und Malaria. Erst als man Pfützen trockenlegte und Netze an die Fenster hängte, wurde der Kanal fertig."
+     }
+    },
+    {
+     "id": "submarine",
+     "e": "🛥️",
+     "name": "U-Boot",
+     "fact": "Zum Tauchen lässt ein U-Boot Wasser in besondere Tanks, zum Auftauchen drückt es das Wasser mit Luft hinaus. Ein Atom-U-Boot kann monatelang unten bleiben.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was lässt ein U-Boot zum Tauchen in seine Tanks?",
+       "a": "Wasser",
+       "w": [
+        "Sand",
+        "Luft",
+        "Treibstoff"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt das Rohr mit Spiegeln, durch das man aus dem U-Boot schaut?",
+       "a": "Periskop",
+       "w": [
+        "Teleskop",
+        "Mikroskop",
+        "Echolot"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Was gelang dem Atom-U-Boot „Nautilus“ 1958 als Erstem?",
+      "a": "Die Fahrt unter dem Eis am Nordpol",
+      "w": [
+       "Die Fahrt zum Grund des Marianengrabens",
+       "Der Fund der „Titanic“",
+       "Die Bergung von Gold"
+      ],
+      "lv": 4,
+      "x": "Die amerikanische „Nautilus“ fuhr unter dem Eis der Arktis über den Nordpol. Ein gewöhnliches Boot mit Batterien hätte so lange ohne Luft nicht durchgehalten."
+     }
+    },
+    {
+     "id": "knot",
+     "e": "🪢",
+     "name": "Seemannsknoten",
+     "fact": "Seeleute binden mit Knoten nicht nur Seile, sie messen damit auch die Geschwindigkeit. Ein Knoten ist eine Seemeile pro Stunde, etwa 1,85 km pro Stunde.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was messen Seeleute in Knoten?",
+       "a": "Die Geschwindigkeit des Schiffs",
+       "w": [
+        "Die Tiefe des Meeres",
+        "Die Höhe der Wellen",
+        "Das Gewicht der Ladung"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was ist länger: die Seemeile oder die englische Landmeile?",
+       "a": "Die Seemeile",
+       "w": [
+        "Die Landmeile",
+        "Beide sind gleich",
+        "Auf See gibt es keine Meilen"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Warum misst man die Geschwindigkeit von Schiffen in Knoten?",
+      "a": "Man warf ein Seil mit Knoten aus",
+      "w": [
+       "Knoten hielten die Segel",
+       "So hieß ein Kapitän",
+       "Man knüpfte um die Wette"
+      ],
+      "lv": 4,
+      "x": "Ein Matrose warf ein Brettchen an einer Leine über das Heck und zählte, wie viele Knoten durch seine Hände glitten, während die Sanduhr lief."
+     }
+    },
+    {
+     "id": "mangrove",
+     "e": "🌿",
+     "name": "Mangroven",
+     "fact": "Mangroven wachsen direkt im Salzwasser tropischer Küsten. Ihre Wurzeln ragen aus dem Schlamm, bremsen Wellen und verstecken Jungfische.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wo wachsen Mangroven?",
+       "a": "Im Salzwasser an der Küste",
+       "w": [
+        "Auf hohen Berggipfeln",
+        "In der Wüste",
+        "Auf Eisschollen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie helfen Mangrovenwälder den Menschen an der Küste?",
+       "a": "Sie bremsen Sturmwellen und Tsunamis",
+       "w": [
+        "Sie verjagen Haie mit Licht",
+        "Sie entsalzen das ganze Meer",
+        "Sie heizen das Wasser"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wo liegen die Sundarbans, der größte Mangrovenwald der Welt?",
+      "a": "In Indien und Bangladesch",
+      "w": [
+       "In Australien und Fidschi",
+       "In Brasilien",
+       "In Ägypten"
+      ],
+      "lv": 4,
+      "x": "Die Sundarbans liegen im Delta von Ganges und Brahmaputra. Dort leben Bengaltiger, die gut zwischen den Inselchen schwimmen."
+     }
+    },
+    {
+     "id": "strait",
+     "e": "🚢",
+     "name": "Meerengen",
+     "fact": "Eine Meerenge ist ein schmaler Wasserstreifen zwischen zwei Ufern, der Meere verbindet. Die Beringstraße trennt Asien von Nordamerika.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welche Meerenge trennt Russland von Alaska?",
+       "a": "Die Beringstraße",
+       "w": [
+        "Die Straße von Gibraltar",
+        "Der Bosporus",
+        "Der Ärmelkanal"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Meerenge verbindet Mittelmeer und Atlantik?",
+       "a": "Die Straße von Gibraltar",
+       "w": [
+        "Der Bosporus",
+        "Die Magellanstraße",
+        "Die Beringstraße"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welche Meeresstraße ist die breiteste der Welt?",
+      "a": "Die Drakestraße",
+      "w": [
+       "Der Ärmelkanal",
+       "Die Beringstraße",
+       "Die Straße von Mosambik"
+      ],
+      "lv": 4,
+      "x": "Zwischen Südamerika und der Antarktis liegen etwa 800 bis 1000 Kilometer Wasser. Die Drakestraße ist berüchtigt für einige der schwersten Stürme der Erde."
+     }
+    },
+    {
+     "id": "suezcanal",
+     "e": "🛳️",
+     "name": "Suezkanal",
+     "fact": "Der Suezkanal führt durch Ägypten und verbindet das Mittelmeer mit dem Roten Meer. Schiffe von Europa nach Indien müssen nicht mehr um Afrika herum.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welche Meere verbindet der Suezkanal?",
+       "a": "Mittelmeer und Rotes Meer",
+       "w": [
+        "Schwarzes und Kaspisches Meer",
+        "Ostsee und Weißes Meer",
+        "Karibik und Japanisches Meer"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welchen Kontinent umfuhren Schiffe vor dem Bau des Suezkanals?",
+       "a": "Afrika",
+       "w": [
+        "Australien",
+        "Südamerika",
+        "Antarktika"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Welches Containerschiff blockierte im März 2021 den Suezkanal?",
+      "a": "„Ever Given“",
+      "w": [
+       "„Emma Maersk“",
+       "„Queen Mary“",
+       "„Exxon Valdez“"
+      ],
+      "lv": 4,
+      "x": "Das 400 Meter lange Schiff lief quer auf Grund und steckte sechs Tage fest. Hunderte Schiffe warteten in der Schlange."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Sonderlinge am Meeresgrund",
+   "n": 1,
+   "items": [
+    {
+     "id": "seacucumber",
+     "e": "🥒",
+     "name": "Seegurke",
+     "fact": "Die Seegurke ist ein Tier und mit dem Seestern verwandt. Sie kriecht über den Grund, schluckt Sand und holt sich daraus ihre Nahrung.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was ist eine Seegurke?",
+       "a": "Ein Tier",
+       "w": [
+        "Eine Alge",
+        "Ein Gemüse",
+        "Ein Pilz"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was fressen viele Seegurken?",
+       "a": "Nahrungsreste im Sand",
+       "w": [
+        "Lebende Krabben",
+        "Große Fische",
+        "Reines Wasser"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Womit kann eine Seegurke einen Feind abschrecken?",
+      "a": "Sie stößt ihre Innereien aus",
+      "w": [
+       "Sie leuchtet rot auf",
+       "Sie schießt eine Nadel ab",
+       "Sie knackt laut"
+      ],
+      "lv": 4,
+      "x": "Die klebrigen Innereien lenken den Feind ab, während die Seegurke davonkriecht. In wenigen Wochen wachsen neue nach."
+     }
+    },
+    {
+     "id": "hermitcrab",
+     "e": "🐚",
+     "name": "Einsiedlerkrebs",
+     "fact": "Der Einsiedlerkrebs hat einen weichen Hinterleib und versteckt ihn in einem fremden leeren Schneckenhaus. Wächst er, braucht er ein größeres Haus.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wo wohnt der Einsiedlerkrebs?",
+       "a": "In einem leeren Schneckenhaus",
+       "w": [
+        "In einem Maulwurfsbau",
+        "In einem hohlen Baum",
+        "In einer Blütenknospe"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Warum wechselt der Einsiedlerkrebs sein Haus?",
+       "a": "Er ist gewachsen, das alte ist zu eng",
+       "w": [
+        "Das alte ist verrostet",
+        "Die Farbe gefällt ihm nicht mehr",
+        "Er häutet sich für den Winter"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Wen setzt der Einsiedlerkrebs oft zum Schutz auf sein Haus?",
+      "a": "Eine Seeanemone",
+      "w": [
+       "Ein Seepferdchen",
+       "Eine Qualle",
+       "Einen Seestern"
+      ],
+      "lv": 3,
+      "x": "Die Seeanemone nesselt die Feinde des Krebses und bekommt dafür Futterreste und eine Mitfahrt. Solche Freundschaft heißt Symbiose."
+     }
+    },
+    {
+     "id": "nautilus",
+     "e": "🌀",
+     "name": "Nautilus",
+     "fact": "Der Nautilus oder das Perlboot ist ein Verwandter des Kraken mit gewundenem Gehäuse. Seine Vorfahren lebten vor den Dinosauriern, und er hat sich kaum verändert.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Mit welchem Tier ist der Nautilus verwandt?",
+       "a": "Mit dem Kraken",
+       "w": [
+        "Mit der Weinbergschnecke",
+        "Mit der Schildkröte",
+        "Mit der Krabbe"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie hieß das U-Boot von Kapitän Nemo?",
+       "a": "„Nautilus“",
+       "w": [
+        "„Moby Dick“",
+        "„Aurora“",
+        "„Neptun“"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie steigt und sinkt der Nautilus im Wasser?",
+      "a": "Er tauscht im Gehäuse Wasser gegen Gas",
+      "w": [
+       "Er rudert mit den Fangarmen",
+       "Er hängt sich an Fische",
+       "Er bläst eine Flosse auf wie einen Ballon"
+      ],
+      "lv": 4,
+      "x": "Das Gehäuse ist in Kammern geteilt. Pumpt das Tier Wasser heraus, wird es leichter, genau wie ein U-Boot."
+     }
+    },
+    {
+     "id": "nudibranch",
+     "e": "🌈",
+     "name": "Nacktschnecken des Meeres",
+     "fact": "Meeresnacktschnecken sehen aus wie bunte Blüten. Erwachsene haben kein Gehäuse, aber ihre Farben warnen: Ich schmecke scheußlich.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wozu sind Meeresnacktschnecken so bunt?",
+       "a": "Sie warnen: Ich schmecke nicht",
+       "w": [
+        "Sie locken kleine Fische an",
+        "Sie wärmen sich in der Sonne",
+        "Sie beleuchten den Grund"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was haben erwachsene Meeresnacktschnecken nicht?",
+       "a": "Ein Gehäuse",
+       "w": [
+        "Einen Mund",
+        "Kiemen",
+        "Einen Kopf"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was übernehmen manche Meeresnacktschnecken von gefressenen Seeanemonen?",
+      "a": "Nesselzellen",
+      "w": [
+       "Ganze Fangarme",
+       "Augen",
+       "Eier"
+      ],
+      "lv": 4,
+      "x": "Sie schlucken die Nesselzellen, ohne sie auszulösen, und speichern sie in den Spitzen ihrer Rückenanhänge. Nun brennen sie selbst."
+     }
+    },
+    {
+     "id": "giantclam",
+     "e": "🦪",
+     "name": "Riesenmuschel",
+     "fact": "Die Große Riesenmuschel ist die größte Muschel der Welt und wiegt über 200 kg. In ihrem Körper leben Algen, die sie ernähren.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welche Muschel ist die größte der Welt?",
+       "a": "Riesenmuschel",
+       "w": [
+        "Miesmuschel",
+        "Auster",
+        "Jakobsmuschel"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer hilft der Riesenmuschel beim Essen?",
+       "a": "Algen in ihrem Körper",
+       "w": [
+        "Kleine Krabben",
+        "Delfine",
+        "Meeresschildkröten"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Was sagen Forscher zu Geschichten, Riesenmuscheln hielten Taucher am Fuß fest?",
+      "a": "Es gibt keinen bestätigten Fall",
+      "w": [
+       "Das passiert jedes Jahr",
+       "So sterben Haie",
+       "Sie tun es nachts"
+      ],
+      "lv": 3,
+      "x": "Große Riesenmuscheln schließen sich langsam und oft nicht ganz. Die menschenfressende Muschel ist ein Schauermärchen des letzten Jahrhunderts."
+     }
+    },
+    {
+     "id": "blobfish",
+     "e": "😮",
+     "name": "Blobfisch",
+     "fact": "In der Tiefe sieht der Blobfisch wie ein normaler Fisch aus. Doch an der Oberfläche, ohne den gewaltigen Druck, zerfließt sein Körper zu einem traurigen Gesicht.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Warum sieht der Blobfisch auf Fotos wie trauriger Pudding aus?",
+       "a": "Ohne den Druck der Tiefe zerfließt er",
+       "w": [
+        "So sieht er sein Leben lang aus",
+        "Er bläst sich auf, um Feinde zu erschrecken",
+        "Er schmilzt an warmer Luft"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Tiefe lebt der Blobfisch?",
+       "a": "In etwa einem Kilometer",
+       "w": [
+        "In etwa einem Meter",
+        "In etwa zehn Metern",
+        "Nur in Flüssen"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welchen Titel gewann der Blobfisch 2013 bei einer Abstimmung im Internet?",
+      "a": "Hässlichstes Tier",
+      "w": [
+       "Fisch des Jahres",
+       "Liebstes Tier",
+       "Bester Schwimmer"
+      ],
+      "lv": 3,
+      "x": "Die Abstimmung veranstaltete die Gesellschaft zur Erhaltung hässlicher Tiere. Sie erinnert daran, dass nicht nur niedliche Pandas Schutz brauchen."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

@@ -28,6 +28,17 @@
         "In der Arktis"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wozu dient dem Löwen die Mähne?",
+       "a": "Sie zeigt Rivalen und Löwinnen seine Stärke",
+       "w": [
+        "Sie wärmt nachts in der Wüste",
+        "Sie versteckt ihn im Gras",
+        "Sie hält Fliegen von den Jungen fern"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -79,6 +90,17 @@
        ],
        "x": "In einer Studie von 2006 malte man einer Elefantenkuh ein Zeichen auf die Stirn, und sie berührte es mit dem Rüssel, während sie in den Spiegel sah. Menschenaffen, Delfine und Elstern bestehen diesen Test auch.",
        "lv": 4
+      },
+      {
+       "q": "Woran erkennt man den Afrikanischen Elefanten am leichtesten?",
+       "a": "An den größeren Ohren",
+       "w": [
+        "An den fehlenden Stoßzähnen",
+        "Am kürzeren Rüssel",
+        "An den Streifen"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -130,6 +152,18 @@
        ],
        "x": "Die Giraffenzunge ist bis zu 50 cm lang und dunkel, fast violett. Man vermutet, dass die dunkle Farbe sie vor Sonnenbrand schützt, denn die Giraffe rupft den ganzen Tag Akazienblätter.",
        "lv": 4
+      },
+      {
+       "q": "Wie viele Stunden am Tag schläft eine erwachsene Giraffe in der Savanne?",
+       "a": "Weniger als zwei",
+       "w": [
+        "Etwa sechs",
+        "Etwa zehn",
+        "Etwa vierzehn"
+       ],
+       "x": "Liegend ist eine Giraffe wehrlos, darum döst sie immer nur ein paar Minuten, oft im Stehen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 2,
@@ -142,7 +176,8 @@
        "Dreißig"
       ],
       "x": "Fast alle Säugetiere haben 7 Halswirbel. Bei der Giraffe sind sie nur sehr lang, jeder etwa 25 cm.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -170,6 +205,18 @@
         "Mit der Giraffe"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie nennt man eine Kreuzung aus Zebra und Pferd?",
+       "a": "Zebroid",
+       "w": [
+        "Maultier",
+        "Maulesel",
+        "Okapi"
+       ],
+       "x": "Maultier und Maulesel stammen von Pferd und Esel. Jede Kreuzung von Zebras mit Pferden oder Eseln heißt Zebroid.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 3,
@@ -210,6 +257,18 @@
         "Nie, sie fressen im Wasser"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was bedeutet das griechische Wort „Hippopotamos“?",
+       "a": "Pferd des Flusses",
+       "w": [
+        "Dicker Stier",
+        "Schwein des Wassers",
+        "Großes Maul"
+       ],
+       "x": "„Hippos“ heißt auf Griechisch Pferd und „potamos“ Fluss.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -255,6 +314,18 @@
         "Etwa 1000 km/h"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Laute macht der Gepard wie eine Hauskatze?",
+       "a": "Er schnurrt und miaut",
+       "w": [
+        "Er brüllt wie ein Löwe",
+        "Er bellt",
+        "Er pfeift"
+       ],
+       "x": "Geparde können nicht brüllen: Ihr Kehlkopf ähnelt eher dem der Kleinkatzen.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 5,
@@ -306,6 +377,18 @@
        ],
        "x": "Die tiefen Gesänge des Blauwals erreichen 188 Dezibel und reisen Hunderte Kilometer unter Wasser. Das menschliche Ohr hört nur einen Teil davon.",
        "lv": 4
+      },
+      {
+       "q": "Wie viel wiegt ein neugeborener Blauwal ungefähr?",
+       "a": "Etwa 2,5 Tonnen",
+       "w": [
+        "Etwa 50 kg",
+        "Etwa 300 kg",
+        "Etwa 20 Tonnen"
+       ],
+       "x": "Das Kalb ist bei der Geburt etwa 7 Meter lang und nimmt mit der fetten Milch täglich Dutzende Kilo zu.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -318,7 +401,8 @@
        "Robben"
       ],
       "x": "Das größte Tier der Geschichte frisst Krill, der kleinen Garnelen ähnelt. Ein Blauwal frisst mehrere Tonnen am Tag und filtert das Wasser durch die Barten im Maul.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -346,6 +430,17 @@
         "Mit über 1000 km/h"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wo nisten Wanderfalken in Städten?",
+       "a": "Auf Simsen hoher Gebäude",
+       "w": [
+        "In alten Kellern",
+        "In Nistkästen für Stare",
+        "Am Boden in Parks"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -386,6 +481,18 @@
         "Der Pinguin"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie viele Zehen hat ein Strauß an jedem Fuß?",
+       "a": "Zwei",
+       "w": [
+        "Drei",
+        "Vier",
+        "Fünf"
+       ],
+       "x": "Der Strauß ist der einzige Vogel mit zwei Zehen pro Fuß: So läuft er besser.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -426,6 +533,18 @@
         "Der Zaunkönig"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie oft pro Sekunde schlagen die meisten Kolibris mit den Flügeln?",
+       "a": "Etwa 50-mal",
+       "w": [
+        "Etwa 5-mal",
+        "Etwa 500-mal",
+        "Etwa 2000-mal"
+       ],
+       "x": "Die kleinsten Arten schaffen 80 Schläge pro Sekunde, darum summt ein Kolibri im Flug.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -471,6 +590,18 @@
         "Asien"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wozu dient dem Känguru der Schwanz, wenn es langsam geht?",
+       "a": "Als fünftes Bein",
+       "w": [
+        "Zum Fliegenverscheuchen",
+        "Zum Winken",
+        "Zum Graben"
+       ],
+       "x": "Beim Grasen stützt sich der Schwanz auf den Boden und schiebt den Körper stärker voran als die Beine.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 10,
@@ -511,6 +642,18 @@
         "Nein, ein Affe"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wessen Fingerabdrücke sehen menschlichen sehr ähnlich?",
+       "a": "Die des Koalas",
+       "w": [
+        "Die der Katze",
+        "Die des Kängurus",
+        "Die des Eichhörnchens"
+       ],
+       "x": "Die Fingerkuppen des Koalas haben Schleifen und Wirbel. Selbst unter dem Mikroskop verwechselt man sie leicht mit unseren.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 11,
@@ -551,6 +694,18 @@
         "Es kann nicht schwimmen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wozu verschlucken Krokodile Steine?",
+       "a": "Um die Nahrung besser zu zerkleinern",
+       "w": [
+        "Um die Zähne zu schärfen",
+        "Um sich zu wärmen",
+        "Um lauter zu brüllen"
+       ],
+       "x": "Steine im Magen helfen, die Fleischbrocken zu zerreiben, die ein Krokodil ganz verschluckt.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -591,6 +746,18 @@
         "Etwa 10 Tage"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was kann Snowball, der aus Studien bekannte Kakadu?",
+       "a": "Zu Musik tanzen",
+       "w": [
+        "Kreuzworträtsel lösen",
+        "Porträts malen",
+        "Trompete spielen"
+       ],
+       "x": "Snowball bewegte sich genau im Takt und erfand über ein Dutzend Tanzschritte. So zeigte sich, dass nicht nur Menschen Rhythmusgefühl haben.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -631,6 +798,18 @@
         "Er ist fast stumm"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wozu baute man in Australien einen über 5000 Kilometer langen Zaun?",
+       "a": "Um Dingos von Schafen fernzuhalten",
+       "w": [
+        "Um Kängurus aufzuhalten",
+        "Um Sand zu stoppen",
+        "Um Bundesstaaten zu trennen"
+       ],
+       "x": "Der Dingozaun zieht sich durch den Südosten des Landes und gehört zu den längsten Bauwerken der Erde.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -676,6 +855,17 @@
         "Im Regenwald"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wen jagt der Eisbär vor allem?",
+       "a": "Robben",
+       "w": [
+        "Pinguine",
+        "Hirsche",
+        "Wale"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 15,
@@ -688,7 +878,8 @@
        "Grau"
       ],
       "x": "Die schwarze Haut unter dem Fell nimmt die Sonnenwärme auf. Das Fell selbst ist nicht weiß, sondern durchsichtig; weiß wirkt es, weil es das Licht streut.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -716,6 +907,17 @@
         "Der Zwergpinguin"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie groß wird ein Kaiserpinguin?",
+       "a": "Gut einen Meter",
+       "w": [
+        "Etwa 30 cm",
+        "Etwa 60 cm",
+        "Etwa zwei Meter"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 16,
@@ -756,6 +958,18 @@
         "Um Muschelschalen zu knacken"
        ],
        "lv": 1
+      },
+      {
+       "q": "Womit sucht das Walross im Dunkeln am Grund nach Muscheln?",
+       "a": "Mit empfindlichen Barthaaren",
+       "w": [
+        "Mit den Stoßzähnen",
+        "Mit der Schwanzflosse",
+        "Mit den Ohren"
+       ],
+       "x": "Ein Walross hat mehrere Hundert steife Barthaare und tastet mit jedem den Boden ab.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -768,7 +982,8 @@
        "Um Eis zu brechen und zu atmen"
       ],
       "x": "Das Walross schlägt die Zähne ins Eis und zieht sich hoch; sein lateinischer Name bedeutet deshalb „der mit den Zähnen geht“. Die Männchen zeigen damit auch, wer stärker ist.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -796,6 +1011,18 @@
         "Im Regenwald"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was ändert sich im Winter an den Augen des Rentiers?",
+       "a": "Die spiegelnde Schicht wird von golden zu blau",
+       "w": [
+        "Die Pupille wird viereckig",
+        "Ein drittes Lid wächst",
+        "Sie bleiben bis zum Frühling zu"
+       ],
+       "x": "Die blaue Schicht fängt mehr Licht ein, und das Ren sieht in der Polarnacht besser.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -808,7 +1035,8 @@
        "Sie fressen Fleisch"
       ],
       "x": "Rentierweibchen behalten das Geweih den ganzen Winter und vertreiben damit andere Rentiere vom Futter. Den Schlitten des Weihnachtsmanns ziehen also wahrscheinlich Weibchen.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -836,6 +1064,17 @@
         "Tundrakatze"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welchem Tier folgt der Polarfuchs, um dessen Reste zu fressen?",
+       "a": "Dem Eisbären",
+       "w": [
+        "Dem Walross",
+        "Dem Hasen",
+        "Dem Elch"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -881,6 +1120,18 @@
         "Gar nicht"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie erkennen Delfine einander?",
+       "a": "Am eigenen Pfiff",
+       "w": [
+        "An der Augenfarbe",
+        "An der Form der Fluke",
+        "Am Geruch"
+       ],
+       "x": "Jeder Delfin hat seinen Pfiff, und andere „rufen“ ihn, indem sie diesen Laut wiederholen.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 20,
@@ -921,6 +1172,18 @@
         "Schwarz"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie lange leben die meisten Kraken?",
+       "a": "Ein bis zwei Jahre",
+       "w": [
+        "Zehn Jahre",
+        "Dreißig Jahre",
+        "Hundert Jahre"
+       ],
+       "x": "Selbst der Riesenkrake lebt nur 3 bis 5 Jahre. Das Weibchen stirbt meist kurz nach dem Schlüpfen der Jungen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 21,
@@ -961,6 +1224,18 @@
         "Meeresschildkröten"
        ],
        "lv": 2
+      },
+      {
+       "q": "Woran unterscheiden Forscher einzelne Walhaie?",
+       "a": "Am Muster der weißen Punkte",
+       "w": [
+        "An der Stimme",
+        "An der Zahl der Flossen",
+        "An der Augenfarbe"
+       ],
+       "x": "Das Muster hinter den Kiemen ist einmalig. Die Fotos vergleicht ein Programm, das für Sternkarten erdacht wurde.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -973,7 +1248,8 @@
        "Von Meeresschildkröten"
       ],
       "x": "Der größte Fisch der Erde ist für Menschen ungefährlich. Er schwimmt mit offenem Maul und filtert das Plankton heraus.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -1001,6 +1277,17 @@
         "An den, der Afrika am nächsten ist"
        ],
        "lv": 2
+      },
+      {
+       "q": "Warum sind Plastiktüten für Meeresschildkröten gefährlich?",
+       "a": "Sie halten sie für Quallen und schlucken sie",
+       "w": [
+        "Tüten zerkratzen den Panzer",
+        "Das Rascheln erschreckt sie",
+        "Tüten erwärmen das Wasser zu stark"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1041,6 +1328,17 @@
         "Nur die erwachsenen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Womit fängt die Qualle ihre Beute?",
+       "a": "Mit brennenden Tentakeln",
+       "w": [
+        "Mit Zähnen",
+        "Mit Scheren",
+        "Mit klebriger Zunge"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1086,6 +1384,18 @@
         "Nur Beeren und Honig"
        ],
        "lv": 1
+      },
+      {
+       "q": "Was unterscheidet die Winterruhe des Bären vom Winterschlaf des Igels?",
+       "a": "Seine Körpertemperatur sinkt kaum",
+       "w": [
+        "Er schläft mit offenen Augen",
+        "Er frisst jeden Tag",
+        "Er schläft im Stehen"
+       ],
+       "x": "Der Igel kühlt fast bis null Grad ab, der Bär nur um wenige Grad. Deshalb kann er schnell aufwachen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 25,
@@ -1126,6 +1436,18 @@
         "Gegen die Kälte"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wer führt laut Forschern ein Wolfsrudel in der Natur?",
+       "a": "Die Eltern der anderen Wölfe",
+       "w": [
+        "Die wildesten Fremden",
+        "Die jüngsten Männchen",
+        "Die Sieger der Kämpfe"
+       ],
+       "x": "Ein wildes Rudel ist meist eine Familie: Eltern und ihre Jungen verschiedenen Alters.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 26,
@@ -1138,7 +1460,8 @@
        "Um sich zu wärmen"
       ],
       "x": "Ein Heulen hört man kilometerweit. Es hilft, das Rudel zu sammeln, und warnt andere Wölfe, dass das Revier besetzt ist.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -1166,6 +1489,17 @@
         "Keine"
        ],
        "lv": 1
+      },
+      {
+       "q": "Was frisst ein Igel im Wald wirklich?",
+       "a": "Käfer und Würmer",
+       "w": [
+        "Äpfel und Birnen",
+        "Getrocknete Pilze",
+        "Nüsse und Zapfen"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 27,
@@ -1206,6 +1540,17 @@
         "Es wirft sie weg"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wozu braucht das Eichhörnchen einen buschigen Schwanz?",
+       "a": "Für Gleichgewicht und Wärme",
+       "w": [
+        "Zum Fegen des Nests",
+        "Zum Fliegenfangen",
+        "Zum Tragen von Nüssen"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1246,6 +1591,18 @@
         "Nichts"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie tief kann ein Elch nach Wasserpflanzen tauchen?",
+       "a": "Etwa 5 Meter",
+       "w": [
+        "Etwa 20 Zentimeter",
+        "Etwa 50 Meter",
+        "Elche tauchen nicht"
+       ],
+       "x": "Elche schwimmen ausgezeichnet und tauchen nach saftigen Wasserpflanzen, die viel Natrium enthalten.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1258,7 +1615,8 @@
        "Die Zähne"
       ],
       "x": "Nach der Brunft im Herbst fällt das Elchgeweih ab, und im Frühling wächst ein neues, bedeckt mit einer gut durchbluteten Haut. Es wächst sehr schnell.",
-      "lv": 1
+      "lv": 1,
+      "o": 1
      }
     }
    ]
@@ -1291,6 +1649,18 @@
         "Australien"
        ],
        "lv": 1
+      },
+      {
+       "q": "Was ist der „sechste Finger“ des Großen Pandas?",
+       "a": "Ein vergrößerter Handwurzelknochen",
+       "w": [
+        "Eine zweite Kralle an der Tatze",
+        "Eine dicke Hautfalte",
+        "Ein Büschel harter Haare"
+       ],
+       "x": "Dieser falsche Daumen hilft dem Panda, Bambushalme zu halten.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1331,6 +1701,17 @@
         "In Südamerika"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was unterscheidet den Tiger von den meisten Katzen?",
+       "a": "Er badet gern",
+       "w": [
+        "Er lebt in Rudeln",
+        "Er frisst kein Fleisch",
+        "Er fürchtet die Dunkelheit"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1371,6 +1752,17 @@
         "In den Anden"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was bauen Orang-Utans jeden Abend aus Ästen?",
+       "a": "Ein Schlafnest",
+       "w": [
+        "Einen Speer",
+        "Ein Floß",
+        "Einen Zaun"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 32,
@@ -1383,7 +1775,8 @@
        "„König der Bäume“"
       ],
       "x": "Auf Malaiisch heißt „orang“ Mensch und „hutan“ Wald. Orang-Utans verbringen fast ihr ganzes Leben in den Bäumen.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -1411,6 +1804,18 @@
         "Keinen"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie viele Reihen Wimpern schützen die Augen des Kamels vor Sand?",
+       "a": "Zwei",
+       "w": [
+        "Eine",
+        "Fünf",
+        "Gar keine"
+       ],
+       "x": "Zwei Reihen langer Wimpern und fest verschließbare Nüstern retten das Kamel im Sandsturm.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 33,
@@ -1451,6 +1856,18 @@
         "Brasilien"
        ],
        "lv": 2
+      },
+      {
+       "q": "Warum schillern Pfauenfedern blaugrün, obwohl sie keinen blauen Farbstoff haben?",
+       "a": "Licht bricht sich an winzigen Schichten",
+       "w": [
+        "Die Sonne färbt sie",
+        "Pfauen fressen blaue Beeren",
+        "Wachs überzieht sie"
+       ],
+       "x": "Die Feder ist dunkel, doch ihre Struktur wirft verschiedene Farben zurück. Denselben Trick nutzen die Flügel der Morphofalter.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 34,
@@ -1496,6 +1913,18 @@
         "Gar nicht"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie viel Honig erzeugt eine Arbeitsbiene in ihrem ganzen Leben?",
+       "a": "Weniger als einen Teelöffel",
+       "w": [
+        "Ein volles Glas",
+        "Eine Literflasche",
+        "Einen vollen Eimer"
+       ],
+       "x": "In ihren wenigen Lebenswochen schafft sie etwa ein Zwölftel Teelöffel.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 35,
@@ -1508,7 +1937,8 @@
        "Mit Mustern in der Wabe"
       ],
       "x": "Die Biene tanzt einen Schwänzeltanz. Der Winkel zur Senkrechten zeigt die Richtung im Verhältnis zur Sonne, die Dauer die Entfernung. Karl von Frisch bekam dafür den Nobelpreis.",
-      "lv": 1
+      "lv": 1,
+      "o": 1
      }
     },
     {
@@ -1536,6 +1966,17 @@
         "In einem Loch am Flussufer"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie finden Ameisen den Weg zum Futter, das eine andere entdeckt hat?",
+       "a": "Über eine Duftspur",
+       "w": [
+        "Nach den Sternen",
+        "Durch Rufe",
+        "Nach den Baumschatten"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1576,6 +2017,18 @@
         "Nichts"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welcher Schmetterling fliegt jeden Herbst von Kanada nach Mexiko?",
+       "a": "Monarchfalter",
+       "w": [
+        "Schwalbenschwanz",
+        "Kleiner Fuchs",
+        "Zitronenfalter"
+       ],
+       "x": "Monarchfalter legen bis zu 4000 Kilometer zurück. Im Frühling kehren erst ihre Kinder, Enkel und Urenkel in den Norden zurück.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1588,7 +2041,8 @@
        "Mit den Augen"
       ],
       "x": "Schmetterlinge haben Geschmackssinneszellen an den Beinen. Landet ein Weibchen auf einem Blatt, „kostet“ es, ob es für seine Raupen taugt.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -1616,6 +2070,18 @@
         "Nein, ein Reptil"
        ],
        "lv": 1
+      },
+      {
+       "q": "Was ist an der Wasserspinne einzigartig?",
+       "a": "Sie lebt unter Wasser in einer Luftblase",
+       "w": [
+        "Sie kann fliegen",
+        "Sie frisst nur Blätter",
+        "Sie leuchtet im Dunkeln"
+       ],
+       "x": "Sie webt unter Wasser eine Glocke und füllt sie mit Luft, die sie an den Haaren des Hinterleibs hinunterträgt.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1656,6 +2122,18 @@
         "Sie machen Honig"
        ],
        "lv": 1
+      },
+      {
+       "q": "Was verraten die Punkte des Marienkäfers?",
+       "a": "Zu welcher Art er gehört",
+       "w": [
+        "Sein Alter in Jahren",
+        "Die Zahl seiner Kinder",
+        "Wie viele Blattläuse er fraß"
+       ],
+       "x": "Der Siebenpunkt hat immer sieben Punkte, der Zweipunkt zwei. Mit dem Alter ändert sich die Zahl nicht.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1701,6 +2179,17 @@
         "Es ist sehr groß"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie viele Krallen können Faultiere an den Vorderbeinen haben?",
+       "a": "Zwei oder drei",
+       "w": [
+        "Eine oder zwei",
+        "Vier oder fünf",
+        "Immer sechs"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 40,
@@ -1741,6 +2230,17 @@
         "Ein Seevogel"
        ],
        "lv": 1
+      },
+      {
+       "q": "Warum darf man keine wilden Aras von Wilderern kaufen?",
+       "a": "Viele Arten sind vom Aussterben bedroht",
+       "w": [
+        "Sie sind giftig",
+        "Sie können im Käfig nicht fressen",
+        "Sie verlieren ihre Federn"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1781,6 +2281,17 @@
         "Es versteckt sich in einem Bau"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welche weiche Wolle stammt von einem nahen Verwandten des Lamas?",
+       "a": "Alpaka",
+       "w": [
+        "Mohair",
+        "Kaschmir",
+        "Angora"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1821,6 +2332,18 @@
         "In der Antarktis"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie kommen die Jungen der Großen Anakonda zur Welt?",
+       "a": "Lebend, ohne Eiablage",
+       "w": [
+        "Aus Eiern im Sand",
+        "Aus Laich im Wasser",
+        "Aus einem Kokon"
+       ],
+       "x": "Die Eier entwickeln sich im Körper der Mutter, dann kommen zwei bis drei Dutzend etwa 70 Zentimeter lange Schlangen zur Welt.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1861,6 +2384,18 @@
         "Er lebt nur in Wüsten"
        ],
        "lv": 2
+      },
+      {
+       "q": "Worin unterscheiden sich die Flecken von Jaguar und Leopard?",
+       "a": "Beim Jaguar sind Punkte in den Rosetten",
+       "w": [
+        "Beim Jaguar sind sie blau",
+        "Beim Jaguar sind sie nur am Schwanz",
+        "Beim Jaguar sind sie viereckig"
+       ],
+       "x": "Beim Leoparden sind die Rosetten meist leer, beim Jaguar größer und mit einem oder mehreren Punkten darin.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1906,6 +2441,18 @@
         "360 Grad"
        ],
        "lv": 3
+      },
+      {
+       "q": "Warum liegen die Ohren der Schleiereule und vieler Eulen verschieden hoch?",
+       "a": "Um Beute genau zu orten",
+       "w": [
+        "Damit der Kopf leichter ist",
+        "Damit es im Winter wärmer ist",
+        "Um besser zu schlafen"
+       ],
+       "x": "Der Schall erreicht beide Ohren mit winzigem Unterschied, und die Eule bestimmt seine Richtung auf wenige Grad genau.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1946,6 +2493,17 @@
         "Mit Pfiffen wie Gänse"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wen bringt der Storch einer alten Sage nach ins Haus?",
+       "a": "Die Kinder",
+       "w": [
+        "Diebe",
+        "Den Regen",
+        "Gäste"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1986,6 +2544,18 @@
         "Dicht im Kreis"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie viele Eier legt ein Flamingo meist pro Saison?",
+       "a": "Eines",
+       "w": [
+        "Fünf",
+        "Zehn",
+        "Zwanzig"
+       ],
+       "x": "Das Paar baut einen Schlammturm mit einer Mulde und bebrütet das einzige Ei abwechselnd.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -2026,6 +2596,17 @@
         "In einem Beutel am Hals"
        ],
        "lv": 4
+      },
+      {
+       "q": "Wozu trommelt der Specht im Frühling an einen trockenen Baum?",
+       "a": "Er lockt ein Weibchen und markiert sein Revier",
+       "w": [
+        "Er schärft den stumpfen Schnabel",
+        "Er scheucht Käfer aus der Rinde",
+        "Er wärmt sich nach dem Winter auf"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -2066,6 +2647,18 @@
         "Nur solange der Mensch in der Nähe ist"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welcher Vogel versteckt Vorräte und merkt sich Tausende Verstecke?",
+       "a": "Tannenhäher",
+       "w": [
+        "Spatz",
+        "Taube",
+        "Schwalbe"
+       ],
+       "x": "Der Tannenhäher aus der Familie der Rabenvögel versteckt im Herbst Zehntausende Zirbelnüsse. Aus vergessenen wachsen neue Bäume.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -2111,6 +2704,17 @@
         "Um Insekten anzulocken"
        ],
        "lv": 3
+      },
+      {
+       "q": "Womit fängt das Chamäleon Insekten?",
+       "a": "Mit der klebrigen Zungenspitze",
+       "w": [
+        "Mit dem Schwanz",
+        "Mit den Vorderbeinen",
+        "Mit einem Netz"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -2151,6 +2755,18 @@
         "Brasilien"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie kann ein Komodowaran-Weibchen ohne Männchen Junge bekommen?",
+       "a": "Aus unbefruchteten Eiern",
+       "w": [
+        "Durch Teilung des Körpers",
+        "Aus dem Schwanz",
+        "Gar nicht"
+       ],
+       "x": "Das heißt Jungfernzeugung oder Parthenogenese. Beobachtet wurde sie 2006 in englischen Zoos.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -2191,6 +2807,18 @@
         "Auf Rügen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie heißt der obere Teil des Schildkrötenpanzers?",
+       "a": "Carapax",
+       "w": [
+        "Plastron",
+        "Äquator",
+        "Haube"
+       ],
+       "x": "Der Carapax bedeckt den Rücken, das Plastron den Bauch. Der Panzer ist mit den Rippen verwachsen, herausklettern kann die Schildkröte nicht.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -2231,6 +2859,18 @@
         "In Höhlen Sloweniens"
        ],
        "lv": 3
+      },
+      {
+       "q": "Der Name welches Aztekengottes steckt im Wort „Axolotl“?",
+       "a": "Xolotl",
+       "w": [
+        "Quetzalcoatl",
+        "Tlaloc",
+        "Huitzilopochtli"
+       ],
+       "x": "Der Sage nach verwandelte sich der Gott Xolotl in einen Axolotl, um dem Tod zu entgehen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -2271,6 +2911,18 @@
         "Zum Würzen"
        ],
        "lv": 3
+      },
+      {
+       "q": "Warum sind Pfeilgiftfrösche aus dem Terrarium nicht giftig?",
+       "a": "Ihnen fehlen die passenden Insekten",
+       "w": [
+        "Sie bewegen sich zu wenig",
+        "Ihnen fehlen Feinde",
+        "Sie sehen kaum Sonne"
+       ],
+       "x": "Die Frösche stellen das Gift nicht selbst her, sie sammeln es aus ihrer Nahrung.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 54,
@@ -2316,6 +2968,18 @@
         "Persien"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welchen Geschmack nehmen Katzen nicht wahr?",
+       "a": "Süß",
+       "w": [
+        "Salzig",
+        "Bitter",
+        "Sauer"
+       ],
+       "x": "Bei Katzen ist das Gen für den Süß-Rezeptor defekt: Ein Jäger braucht keinen Zucker.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 55,
@@ -2356,6 +3020,17 @@
         "Stern und Schwärzchen"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche Hunderasse wurde als Retter in den verschneiten Alpen berühmt?",
+       "a": "Bernhardiner",
+       "w": [
+        "Dackel",
+        "Pudel",
+        "Windhund"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 56,
@@ -2396,6 +3071,17 @@
         "An der Größe"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie heißt die Rasse der kleinen Pferde von den Shetlandinseln?",
+       "a": "Shetlandpony",
+       "w": [
+        "Araber",
+        "Haflinger",
+        "Kaltblut"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 57,
@@ -2436,6 +3122,17 @@
         "Sie spielt wie ein Hund mit einem Knochen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Erkennt der Stier das Rot am Tuch des Toreros?",
+       "a": "Nein, ihn reizt die Bewegung",
+       "w": [
+        "Ja, er hasst Rot",
+        "Ja, aber nur in der Sonne",
+        "Nein, er ist völlig blind"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 58,
@@ -2476,6 +3173,17 @@
         "Vom Perlhuhn"
        ],
        "lv": 4
+      },
+      {
+       "q": "Wovon hängt ab, ob die Eierschale weiß oder braun ist?",
+       "a": "Von der Hühnerrasse",
+       "w": [
+        "Von der Frische des Eis",
+        "Von der Jahreszeit",
+        "Von der Farbe des Hahns"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 59,
@@ -2521,6 +3229,18 @@
         "Mit dem Magnetfeld"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welcher Anteil aller Säugetierarten sind Fledertiere, also Fledermäuse und Flughunde?",
+       "a": "Etwa jede fünfte",
+       "w": [
+        "Etwa jede hundertste",
+        "Etwa die Hälfte",
+        "Nur ein Dutzend Arten"
+       ],
+       "x": "Es gibt über 1400 Arten von Fledertieren. Nur Nagetiere haben mehr.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 60,
@@ -2561,6 +3281,18 @@
         "Um den Weg zu beleuchten"
        ],
        "lv": 2
+      },
+      {
+       "q": "Warum nennt man das Licht der Glühwürmchen kalt?",
+       "a": "Es gibt kaum Wärme ab",
+       "w": [
+        "Es ist immer blau",
+        "Man sieht es nur im Winter",
+        "Es spiegelt den Mond"
+       ],
+       "x": "Eine alte Glühbirne macht es umgekehrt: Sie heizt mehr, als sie leuchtet.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 61,
@@ -2601,6 +3333,17 @@
         "Getrocknete Käferlarven"
        ],
        "lv": 3
+      },
+      {
+       "q": "Hat der Europäische Maulwurf Augen?",
+       "a": "Ja, aber winzige",
+       "w": [
+        "Nein, er ist blind geboren",
+        "Ja, große wie eine Eule",
+        "Nur als Jungtier"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 62,
@@ -2641,6 +3384,18 @@
         "Zum Festhalten im Schlaf"
        ],
        "lv": 3
+      },
+      {
+       "q": "Zu welcher Säugetiergruppe gehört das Fingertier aus Madagaskar?",
+       "a": "Zu den Lemuren",
+       "w": [
+        "Zu den Nagetieren",
+        "Zu den Fledermäusen",
+        "Zu den Beuteltieren"
+       ],
+       "x": "Weil seine Schneidezähne ein Leben lang wachsen, hielt man es einst für ein Eichhörnchen.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 63,
@@ -2681,6 +3436,17 @@
         "Um Wespen zu verscheuchen"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie sieht die schwarze Zeichnung im Gesicht des Waschbären aus?",
+       "a": "Wie eine Maske",
+       "w": [
+        "Wie ein Schmetterling",
+        "Wie ein Kreuz",
+        "Wie ein Schnurrbart"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 64,
@@ -2697,6 +3463,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Tierische Baumeister",
+   "n": 1,
+   "items": [
+    {
+     "id": "beaver",
+     "e": "🦫",
+     "name": "Biber",
+     "fact": "Biber fällen Bäume mit den Zähnen und bauen Dämme. Hinter dem Damm entsteht ein Teich, und darin bauen sie ihre Burg mit einem Eingang unter Wasser.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Womit fällt der Biber Bäume?",
+       "a": "Mit den Zähnen",
+       "w": [
+        "Mit dem Schwanz",
+        "Mit den Krallen",
+        "Mit der Stirn"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wozu bauen Biber Dämme?",
+       "a": "Damit Wasser den Eingang zur Burg verdeckt",
+       "w": [
+        "Um Fische zu fangen",
+        "Um darauf das Fell zu trocknen",
+        "Um sich zu sonnen"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Warum sind die Schneidezähne des Bibers orange?",
+      "a": "Ihr Zahnschmelz enthält viel Eisen",
+      "w": [
+       "Rinde färbt sie",
+       "Zahnstein bedeckt sie",
+       "Sie enthalten viel Kupfer"
+      ],
+      "lv": 4,
+      "x": "Eisen macht den Schmelz härter und widerstandsfähiger gegen Säuren. Die Rückseite ist weicher und nutzt sich schneller ab, darum bleiben die Zähne immer scharf."
+     }
+    },
+    {
+     "id": "termite",
+     "e": "🏰",
+     "name": "Termiten",
+     "fact": "Termiten bauen aus Lehm und Speichel mehrere Meter hohe Türme. Innen strömt Luft durch Gänge, darum wird es im Bau nicht zu heiß.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Woraus bauen Termiten ihre Türme?",
+       "a": "Aus Lehm und Speichel",
+       "w": [
+        "Aus Blättern und Honig",
+        "Aus Wachs",
+        "Aus Spinnfäden"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was fressen Termiten vor allem?",
+       "a": "Holz und trockenes Gras",
+       "w": [
+        "Nektar",
+        "Kleine Fliegen",
+        "Pilze von Steinen"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welche Insekten sind die nächsten Verwandten der Termiten?",
+      "a": "Schaben",
+      "w": [
+       "Ameisen",
+       "Bienen",
+       "Wespen"
+      ],
+      "lv": 4,
+      "x": "Termiten nennt man oft weiße Ameisen, doch mit Ameisen sind sie nicht verwandt. Körperbau und Gene zeigen: Sie stammen von urzeitlichen Schaben ab."
+     }
+    },
+    {
+     "id": "weaver",
+     "e": "🪺",
+     "name": "Webervögel",
+     "fact": "Webervögel flechten ihre Nester aus Grashalmen und machen richtige Knoten. Siedelweber bauen auf einem Baum ein riesiges Nest für Hunderte Vögel.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Woraus flicht der Webervogel sein Nest?",
+       "a": "Aus Grashalmen",
+       "w": [
+        "Aus Lehm",
+        "Aus Federn",
+        "Aus Spinnfäden"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Auf welchem Kontinent leben die meisten Arten von Webervögeln?",
+       "a": "In Afrika",
+       "w": [
+        "In Europa",
+        "In Nordamerika",
+        "In Australien"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Womit beeindruckt das Männchen des Webervogels meist das Weibchen?",
+      "a": "Mit einem geflochtenen Nest",
+      "w": [
+       "Mit lautem Gesang",
+       "Mit einem Fisch als Geschenk",
+       "Mit einem Tanz auf dem Wasser"
+      ],
+      "lv": 3,
+      "x": "Das Männchen webt ein Nest und lädt das Weibchen flügelschlagend zur Besichtigung ein. Gefällt es ihr nicht, zerlegt er es oft und webt ein neues."
+     }
+    },
+    {
+     "id": "wasp",
+     "e": "🐝",
+     "name": "Papierwespen",
+     "fact": "Wespen schaben Holz ab, zerkauen es mit Speichel und formen ein Nest aus echtem Papier. Die Waben innen sind sechseckig wie bei Bienen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Woraus besteht das Nest einer Papierwespe?",
+       "a": "Aus zerkautem Holz",
+       "w": [
+        "Aus Wachs",
+        "Aus Lehm und Sand",
+        "Aus Blättern"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was unterscheidet die Wespe von der Honigbiene, wenn sie einen Menschen sticht?",
+       "a": "Sie kann mehrmals stechen",
+       "w": [
+        "Sie stirbt nach dem Stich",
+        "Sie verliert ihre Flügel",
+        "Sie sticht nur nachts"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welche Wespe überwintert und gründet im Frühling ein neues Nest?",
+      "a": "Eine junge Königin",
+      "w": [
+       "Ein altes Männchen",
+       "Eine Arbeiterin",
+       "Eine Larve"
+      ],
+      "lv": 3,
+      "x": "Im Herbst sterben Arbeiterinnen, Männchen und die alte Königin. Junge Königinnen verstecken sich in Ritzen und unter Rinde, und im Frühling beginnt jede ein Nest von vorn."
+     }
+    },
+    {
+     "id": "prairiedog",
+     "e": "🐿️",
+     "name": "Präriehunde",
+     "fact": "Präriehunde aus Nordamerika sind Nagetiere, verwandt mit den Zieseln. Sie graben unterirdische Städte mit Kammern, Vorratsräumen und Wachhügeln.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was für Tiere sind Präriehunde?",
+       "a": "Nagetiere",
+       "w": [
+        "Wildhunde",
+        "Beuteltiere",
+        "Kleine Füchse"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Warum heißen Präriehunde Hunde?",
+       "a": "Ihr Ruf klingt wie Bellen",
+       "w": [
+        "Sie haben Hängeohren",
+        "Sie wedeln mit dem Schwanz",
+        "Jäger haben sie gezähmt"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie begrüßen Präriehunde ihre Verwandten?",
+      "a": "Sie berühren sich mit den Zähnen",
+      "w": [
+       "Sie geben Pfötchen",
+       "Sie wedeln mit dem Schwanz",
+       "Sie schlagen Purzelbäume"
+      ],
+      "lv": 4,
+      "x": "Bei der Begegnung drücken sie Schnauzen und Zähne aneinander. So erkennen sie die Familie und verjagen Fremde."
+     }
+    },
+    {
+     "id": "bowerbird",
+     "e": "🎁",
+     "name": "Laubenvogel",
+     "fact": "Das Männchen des Laubenvogels baut aus Zweigen eine Laube und schmückt sie mit Blüten, Beeren und Muscheln. Sie ist kein Nest, sondern eine Bühne für das Weibchen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wozu baut der Laubenvogel seine Laube?",
+       "a": "Um dem Weibchen zu gefallen",
+       "w": [
+        "Um Eier auszubrüten",
+        "Um Schutz vor Regen zu finden",
+        "Um Futter zu lagern"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo leben Laubenvögel?",
+       "a": "In Australien und Neuguinea",
+       "w": [
+        "In Kanada und Grönland",
+        "In Indien und Sri Lanka",
+        "In Ägypten und Libyen"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Gegenstände welcher Farbe sammelt der Seidenlaubenvogel am liebsten?",
+      "a": "Blaue",
+      "w": [
+       "Rote",
+       "Gelbe",
+       "Weiße"
+      ],
+      "lv": 4,
+      "x": "Der Seidenlaubenvogel trägt blaue Federn, Blüten und sogar Plastikdeckel zu seiner Laube. Die Männchen stehlen einander die schönsten blauen Stücke."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Die seltsamsten Säugetiere",
+   "n": 1,
+   "items": [
+    {
+     "id": "platypus",
+     "e": "🦆",
+     "name": "Schnabeltier",
+     "fact": "Das Schnabeltier ist ein Säugetier mit Entenschnabel und Schwimmhäuten. Es legt Eier, säugt seine Jungen aber mit Milch.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welches Säugetier legt Eier und hat dabei eine Schnauze wie eine Ente?",
+       "a": "Schnabeltier",
+       "w": [
+        "Otter",
+        "Biber",
+        "Faultier"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Land leben wilde Schnabeltiere?",
+       "a": "In Australien",
+       "w": [
+        "In Brasilien",
+        "In Indien",
+        "In Kanada"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Womit vergiftet das männliche Schnabeltier Gegner?",
+      "a": "Mit einem Sporn am Hinterbein",
+      "w": [
+       "Mit dem Rand des Schnabels",
+       "Mit dem Speichel",
+       "Mit dem Fell"
+      ],
+      "lv": 4,
+      "x": "Männchen haben an den Hinterbeinen Sporne, die mit einer Giftdrüse verbunden sind. Für Menschen ist das Gift nicht tödlich, aber der Schmerz kann wochenlang anhalten."
+     }
+    },
+    {
+     "id": "pangolin",
+     "e": "🌰",
+     "name": "Schuppentier",
+     "fact": "Das Schuppentier ist mit großen Schuppen bedeckt wie ein Tannenzapfen. Bei Gefahr rollt es sich zu einer festen Kugel, die selbst ein Löwe kaum öffnen kann.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was tut das Schuppentier bei Gefahr?",
+       "a": "Es rollt sich zur Kugel",
+       "w": [
+        "Es spuckt Gift",
+        "Es spielt im Wasser einen Stein",
+        "Es fliegt auf einen Baum"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was frisst das Schuppentier?",
+       "a": "Ameisen und Termiten",
+       "w": [
+        "Rinde",
+        "Eidechsen",
+        "Früchte"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Woraus bestehen die Schuppen des Schuppentiers?",
+      "a": "Aus Keratin wie unsere Nägel",
+      "w": [
+       "Aus Knochen",
+       "Aus Chitin wie bei Käfern",
+       "Aus Kalk"
+      ],
+      "lv": 3,
+      "x": "Keratin ist das Eiweiß in Nägeln, Haaren und im Horn des Nashorns. Wilderer rotten Schuppentiere aus, weil man ihnen erfundene Heilkräfte zuschreibt."
+     }
+    },
+    {
+     "id": "okapi",
+     "e": "🦓",
+     "name": "Okapi",
+     "fact": "Das Okapi hat gestreifte Beine wie ein Zebra, ist aber mit der Giraffe verwandt. Es lebt nur in den Regenwäldern des Kongo.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Mit welchem Tier ist das Okapi mit den gestreiften Beinen nah verwandt?",
+       "a": "Mit der Giraffe",
+       "w": [
+        "Mit dem Zebra",
+        "Mit dem Pferd",
+        "Mit der Antilope"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo leben wilde Okapis?",
+       "a": "In den Wäldern des Kongo",
+       "w": [
+        "In der Savanne Kenias",
+        "In den Bergen Äthiopiens",
+        "Auf Madagaskar"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "In welchem Jahr beschrieben europäische Forscher das Okapi?",
+      "a": "1901",
+      "w": [
+       "1758",
+       "1839",
+       "1956"
+      ],
+      "lv": 4,
+      "x": "Lange hielten Europäer die Berichte über das Okapi für erfunden. Erst 1901 wurde es beschrieben und zunächst für einen Verwandten des Pferdes gehalten."
+     }
+    },
+    {
+     "id": "capybara",
+     "e": "🛁",
+     "name": "Capybara",
+     "fact": "Das Capybara oder Wasserschwein ist das größte Nagetier der Welt und kann über 60 kg wiegen. Es schwimmt sehr gut und sitzt stundenlang im Wasser.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welches Nagetier ist das größte der Welt?",
+       "a": "Capybara",
+       "w": [
+        "Biber",
+        "Nutria",
+        "Stachelschwein"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Auf welchem Kontinent leben wilde Capybaras?",
+       "a": "In Südamerika",
+       "w": [
+        "In Afrika",
+        "In Asien",
+        "In Australien"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Warum sitzen Augen, Ohren und Nase des Capybaras so weit oben am Kopf?",
+      "a": "Um fast untergetaucht zu sehen und zu atmen",
+      "w": [
+       "Um die Sterne zu beobachten",
+       "Damit kein Sand in die Nase kommt",
+       "Um an Zweige heranzukommen"
+      ],
+      "lv": 3,
+      "x": "Im Wasser versteckt sich das Capybara vor Jaguar und Hitze, nur der obere Teil des Kopfes schaut heraus. So sind auch die Köpfe von Flusspferd und Krokodil gebaut."
+     }
+    },
+    {
+     "id": "molerat",
+     "e": "🐀",
+     "name": "Nacktmull",
+     "fact": "Der Nacktmull ist ein fast haarloses Nagetier aus Afrika. Er lebt unter der Erde in großen Familien, in denen nur ein Weibchen, die Königin, Junge bekommt.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wie ist eine Nacktmull-Familie organisiert?",
+       "a": "Eine Königin bekommt Junge, der Rest arbeitet",
+       "w": [
+        "Jedes Paar hat einen eigenen Bau",
+        "Das älteste Männchen herrscht",
+        "Alle leben allein"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie alt kann ein Nacktmull werden?",
+       "a": "Über 30 Jahre",
+       "w": [
+        "Etwa 2 Jahre",
+        "Etwa 5 Jahre",
+        "Bis zu 80 Jahre"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Wie viele Minuten hält ein Nacktmull ohne Sauerstoff aus?",
+      "a": "Etwa 18",
+      "w": [
+       "Etwa 1",
+       "Etwa 3",
+       "Etwa 90"
+      ],
+      "lv": 4,
+      "x": "In einem Versuch von 2017 überlebten Nacktmulle 18 Minuten ohne Sauerstoff. Ihre Zellen stellten auf Fruktose um, wie es Pflanzen tun."
+     }
+    },
+    {
+     "id": "tasdevil",
+     "e": "😈",
+     "name": "Tasmanischer Teufel",
+     "fact": "Der Tasmanische Teufel ist das größte fleischfressende Beuteltier, etwa so groß wie ein kleiner Hund. Seinen Namen verdankt er seinen schaurigen Schreien in der Nacht.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Woher hat der Tasmanische Teufel seinen Namen?",
+       "a": "Von den schaurigen Schreien nachts",
+       "w": [
+        "Von den Hörnern",
+        "Von der roten Farbe",
+        "Vom feurigen Atem"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Zu welcher Tiergruppe gehört der Tasmanische Teufel?",
+       "a": "Zu den Beuteltieren",
+       "w": [
+        "Zu den Hunden",
+        "Zu den Bären",
+        "Zu den Nagetieren"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was hat die Zahl der Tasmanischen Teufel seit den 1990er-Jahren stark verringert?",
+      "a": "Ein ansteckender Gesichtstumor",
+      "w": [
+       "Eine Kaninchenplage",
+       "Strenger Frost",
+       "Wassermangel"
+      ],
+      "lv": 4,
+      "x": "Der Tumor wird durch Bisse bei Kämpfen übertragen. Um die Art zu retten, hält man gesunde Tiere in Schutzgebieten und auf Inseln."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

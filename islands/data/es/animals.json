@@ -28,6 +28,17 @@
         "En el Ártico"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Para qué le sirve la melena al león?",
+       "a": "Muestra su fuerza a rivales y leonas",
+       "w": [
+        "Lo abriga de noche en el desierto",
+        "Lo esconde entre la hierba",
+        "Espanta las moscas de los cachorros"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -79,6 +90,17 @@
        ],
        "x": "En un estudio de 2006 le pintaron una marca en la frente a una elefanta, y ella se la tocó con la trompa mirándose al espejo. Los grandes simios, los delfines y las urracas también superan esta prueba.",
        "lv": 4
+      },
+      {
+       "q": "¿Qué distingue más fácilmente al elefante africano del asiático?",
+       "a": "El africano tiene orejas más grandes",
+       "w": [
+        "El africano no tiene colmillos",
+        "El asiático no tiene trompa",
+        "El asiático tiene rayas"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -130,6 +152,18 @@
        ],
        "x": "La lengua de una jirafa mide hasta 50 cm y es oscura, casi morada. Se cree que el color oscuro la protege de las quemaduras del sol, porque la jirafa arranca hojas de acacia todo el día.",
        "lv": 4
+      },
+      {
+       "q": "¿Cuántas horas al día duerme más o menos una jirafa adulta en la sabana?",
+       "a": "Menos de dos",
+       "w": [
+        "Unas seis",
+        "Unas diez",
+        "Unas catorce"
+       ],
+       "x": "En el suelo la jirafa está indefensa, por eso echa cabezadas de unos minutos, muchas veces de pie.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 2,
@@ -142,7 +176,8 @@
        "Treinta"
       ],
       "x": "Casi todos los mamíferos tienen 7 vértebras en el cuello. Las de la jirafa simplemente son muy largas, unos 25 cm cada una.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -170,6 +205,18 @@
         "De la jirafa"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama el híbrido de cebra y caballo?",
+       "a": "Cebroide",
+       "w": [
+        "Mula",
+        "Burdégano",
+        "Okapi"
+       ],
+       "x": "La mula y el burdégano nacen de caballos y burros; cualquier cruce de cebra con caballo o burro es un cebroide.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 3,
@@ -210,6 +257,18 @@
         "Nunca, comen en el agua"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué significa la palabra griega «hipopótamo»?",
+       "a": "Caballo de río",
+       "w": [
+        "Toro gordo",
+        "Cerdo de agua",
+        "Boca grande"
+       ],
+       "x": "En griego «hippos» es caballo y «potamos» es río.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -255,6 +314,18 @@
         "A unos 1000 km/h"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué sonidos hace el guepardo, como un gato doméstico?",
+       "a": "Ronronea y maúlla",
+       "w": [
+        "Ruge como un león",
+        "Ladra",
+        "Silba"
+       ],
+       "x": "El guepardo no puede rugir: su laringe se parece más a la de los felinos pequeños.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 5,
@@ -306,6 +377,18 @@
        ],
        "x": "Los cantos graves de la ballena azul llegan a 188 decibelios y viajan cientos de kilómetros bajo el agua. El oído humano solo capta una parte de esos sonidos.",
        "lv": 4
+      },
+      {
+       "q": "¿Cuánto pesa más o menos una ballena azul recién nacida?",
+       "a": "Unas 2,5 toneladas",
+       "w": [
+        "Unos 50 kg",
+        "Unos 300 kg",
+        "Unas 20 toneladas"
+       ],
+       "x": "La cría nace con unos 7 metros y, con una leche muy grasa, engorda decenas de kilos al día.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -318,7 +401,8 @@
        "Focas"
       ],
       "x": "El animal más grande de la historia come kril, parecido a pequeñas gambas. Una ballena azul come varias toneladas al día filtrando el agua por sus barbas.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -346,6 +430,17 @@
         "A más de 1000 km/h"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Dónde anidan los halcones peregrinos en las ciudades?",
+       "a": "En cornisas de edificios altos",
+       "w": [
+        "En sótanos viejos",
+        "En casitas para pájaros",
+        "En el suelo de los parques"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -386,6 +481,18 @@
         "El pingüino"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cuántos dedos tiene el avestruz en cada pata?",
+       "a": "Dos",
+       "w": [
+        "Tres",
+        "Cuatro",
+        "Cinco"
+       ],
+       "x": "Es la única ave con dos dedos en cada pata: así corre mejor.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -426,6 +533,18 @@
         "El reyezuelo"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cuántas veces por segundo aletea la mayoría de los colibríes?",
+       "a": "Unas 50",
+       "w": [
+        "Unas 5",
+        "Unas 500",
+        "Unas 2000"
+       ],
+       "x": "Las especies más pequeñas llegan a 80 aleteos por segundo, por eso el colibrí zumba al volar.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -471,6 +590,18 @@
         "Asia"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Para qué usa la cola el canguro cuando camina despacio?",
+       "a": "Como quinta pata",
+       "w": [
+        "Para espantar moscas",
+        "Para hacer señales",
+        "Para cavar"
+       ],
+       "x": "Mientras pasta, la cola se apoya en el suelo y empuja el cuerpo hacia delante con más fuerza que las patas.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 10,
@@ -511,6 +642,18 @@
         "No, es un mono"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué animal tiene huellas dactilares muy parecidas a las humanas?",
+       "a": "El koala",
+       "w": [
+        "El gato",
+        "El canguro",
+        "La ardilla"
+       ],
+       "x": "Las yemas del koala tienen lazos y espirales. Hasta con microscopio es fácil confundirlas con las humanas.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 11,
@@ -551,6 +694,18 @@
         "No sabe nadar"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Para qué tragan piedras los cocodrilos?",
+       "a": "Para triturar mejor la comida",
+       "w": [
+        "Para afilarse los dientes",
+        "Para calentarse",
+        "Para rugir más fuerte"
+       ],
+       "x": "Las piedras del estómago ayudan a deshacer los trozos de carne que el cocodrilo traga enteros.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -591,6 +746,18 @@
         "Unos 10 días"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué sabe hacer Snowball, la cacatúa famosa en artículos científicos?",
+       "a": "Bailar al ritmo de la música",
+       "w": [
+        "Resolver crucigramas",
+        "Pintar retratos",
+        "Tocar la trompeta"
+       ],
+       "x": "Snowball seguía el ritmo con exactitud e inventó más de una docena de pasos. Así se demostró que el sentido del ritmo no es solo humano.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -631,6 +798,18 @@
         "Casi no hace ruido"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Para qué construyeron en Australia una valla de más de 5000 kilómetros?",
+       "a": "Para alejar a los dingos de las ovejas",
+       "w": [
+        "Para frenar a los canguros",
+        "Para detener la arena",
+        "Para separar los estados"
+       ],
+       "x": "La valla del dingo recorre el sureste del país y es una de las construcciones más largas de la Tierra.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -676,6 +855,17 @@
         "En la selva tropical"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿A quién caza sobre todo el oso polar?",
+       "a": "A las focas",
+       "w": [
+        "A los pingüinos",
+        "A los ciervos",
+        "A las ballenas"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 15,
@@ -688,7 +878,8 @@
        "Gris"
       ],
       "x": "La piel negra bajo el pelaje absorbe el calor del sol. El pelo en sí no es blanco sino transparente; parece blanco porque dispersa la luz.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -716,6 +907,17 @@
         "El pingüino azul"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cuánto mide de alto un pingüino emperador?",
+       "a": "Algo más de un metro",
+       "w": [
+        "Unos 30 cm",
+        "Unos 60 cm",
+        "Unos dos metros"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 16,
@@ -756,6 +958,18 @@
         "Para romper conchas de almejas"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Con qué busca almejas la morsa en el fondo oscuro?",
+       "a": "Con sus bigotes sensibles",
+       "w": [
+        "Con los colmillos",
+        "Con la cola",
+        "Con las orejas"
+       ],
+       "x": "La morsa tiene varios cientos de bigotes rígidos y con cada uno palpa el fondo.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -768,7 +982,8 @@
        "Para romper el hielo y respirar"
       ],
       "x": "La morsa clava los colmillos en el hielo y tira de sí misma hacia arriba; por eso su nombre latino significa «la que camina con los dientes». Los machos también los usan para mostrar quién es más fuerte.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -796,6 +1011,18 @@
         "En la selva tropical"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué cambia en los ojos del reno en invierno?",
+       "a": "La capa reflectante pasa de dorada a azul",
+       "w": [
+        "La pupila se vuelve cuadrada",
+        "Le crece un tercer párpado",
+        "Se cierran hasta la primavera"
+       ],
+       "x": "La capa azul capta más luz, y el reno ve mejor en la noche polar.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -808,7 +1035,8 @@
        "Son carnívoros"
       ],
       "x": "Las hembras de reno conservan las cuernas todo el invierno y las usan para apartar a otros renos de la comida. Así que el trineo de Papá Noel seguramente lo tiran hembras.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -836,6 +1064,17 @@
         "Gato de la tundra"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿A qué animal sigue el zorro ártico para comerse sus sobras?",
+       "a": "Al oso polar",
+       "w": [
+        "A la morsa",
+        "A la liebre",
+        "Al alce"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -881,6 +1120,18 @@
         "No pueden"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cómo se reconocen los delfines entre sí?",
+       "a": "Por un silbido propio",
+       "w": [
+        "Por el color de los ojos",
+        "Por la forma de la cola",
+        "Por el olor"
+       ],
+       "x": "Cada delfín tiene su silbido, y los demás lo «llaman» repitiéndolo.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 20,
@@ -921,6 +1172,18 @@
         "Negra"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cuánto viven más o menos la mayoría de los pulpos?",
+       "a": "Uno o dos años",
+       "w": [
+        "Diez años",
+        "Treinta años",
+        "Cien años"
+       ],
+       "x": "Incluso el pulpo gigante vive solo de 3 a 5 años. La hembra suele morir poco después de que nazcan las crías.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 21,
@@ -961,6 +1224,18 @@
         "Tortugas marinas"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo distinguen los científicos a cada tiburón ballena?",
+       "a": "Por el dibujo de sus manchas blancas",
+       "w": [
+        "Por la voz",
+        "Por el número de aletas",
+        "Por el color de los ojos"
+       ],
+       "x": "El dibujo detrás de las branquias es único. Las fotos se comparan con un programa creado para mapas de estrellas.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -973,7 +1248,8 @@
        "De tortugas marinas"
       ],
       "x": "El pez más grande de la Tierra es inofensivo para las personas. Nada con la boca abierta y filtra el plancton.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -1001,6 +1277,17 @@
         "A la más cercana a África"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Por qué son peligrosas las bolsas de plástico para las tortugas marinas?",
+       "a": "Las tragan creyendo que son medusas",
+       "w": [
+        "Les arañan el caparazón",
+        "Las asustan con su ruido",
+        "Calientan demasiado el agua"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1041,6 +1328,17 @@
         "Solo las adultas"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Con qué atrapa sus presas la medusa?",
+       "a": "Con tentáculos urticantes",
+       "w": [
+        "Con dientes",
+        "Con pinzas",
+        "Con una lengua pegajosa"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1086,6 +1384,18 @@
         "Solo bayas y miel"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿En qué se diferencia el sueño invernal del oso del de un erizo?",
+       "a": "Su temperatura apenas baja",
+       "w": [
+        "Duerme con los ojos abiertos",
+        "Come todos los días",
+        "Duerme de pie"
+       ],
+       "x": "El erizo se enfría casi hasta cero grados y el oso solo unos pocos. Por eso el oso puede despertarse rápido.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 25,
@@ -1126,6 +1436,18 @@
         "Para no pasar frío"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Quiénes dirigen una manada de lobos salvajes, según los científicos?",
+       "a": "Los padres de los demás lobos",
+       "w": [
+        "Los forasteros más fieros",
+        "Los machos más jóvenes",
+        "Los ganadores de las peleas"
+       ],
+       "x": "Una manada salvaje suele ser una familia: los padres y sus hijos de varias edades.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 26,
@@ -1138,7 +1460,8 @@
        "Para calentarse"
       ],
       "x": "Un aullido se oye a kilómetros. Ayuda a reunir a la manada y avisa a otros lobos de que el territorio está ocupado.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -1166,6 +1489,17 @@
         "Ninguna"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué come en realidad el erizo en el bosque?",
+       "a": "Escarabajos y lombrices",
+       "w": [
+        "Manzanas y peras",
+        "Setas secas",
+        "Nueces y piñas"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 27,
@@ -1206,6 +1540,17 @@
         "Las tira"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Para qué necesita la ardilla una cola peluda?",
+       "a": "Para el equilibrio y el calor",
+       "w": [
+        "Para barrer su nido",
+        "Para cazar moscas",
+        "Para llevar nueces"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1246,6 +1591,18 @@
         "Nada"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿A qué profundidad puede bucear un alce en busca de plantas?",
+       "a": "A unos 5 metros",
+       "w": [
+        "A unos 20 centímetros",
+        "A unos 50 metros",
+        "El alce no bucea"
+       ],
+       "x": "Los alces nadan muy bien y bucean en busca de plantas acuáticas ricas en sodio.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1258,7 +1615,8 @@
        "Los dientes"
       ],
       "x": "Tras la época de celo de otoño, al alce se le caen las cuernas, y en primavera le crecen otras nuevas, cubiertas de una piel llena de vasos sanguíneos. Crecen muy deprisa.",
-      "lv": 1
+      "lv": 1,
+      "o": 1
      }
     }
    ]
@@ -1291,6 +1649,18 @@
         "Australia"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué es el «sexto dedo» del panda gigante?",
+       "a": "Un hueso agrandado de la muñeca",
+       "w": [
+        "Una segunda uña",
+        "Un pliegue grueso de piel",
+        "Un mechón de pelo duro"
+       ],
+       "x": "Este falso pulgar ayuda al panda a sujetar los tallos de bambú.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1331,6 +1701,17 @@
         "En América del Sur"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué se diferencia el tigre de la mayoría de los felinos?",
+       "a": "Le encanta bañarse",
+       "w": [
+        "Vive en manadas",
+        "No come carne",
+        "Le teme a la oscuridad"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1371,6 +1752,17 @@
         "En los Andes"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué hacen con ramas los orangutanes cada tarde?",
+       "a": "Un nido para dormir",
+       "w": [
+        "Una lanza",
+        "Una balsa",
+        "Una valla"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 32,
@@ -1383,7 +1775,8 @@
        "«Rey de los árboles»"
       ],
       "x": "En malayo «orang» significa persona y «hutan», bosque. Los orangutanes pasan casi toda su vida en los árboles.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -1411,6 +1804,18 @@
         "Ninguna"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cuántas filas de pestañas protegen de la arena los ojos del camello?",
+       "a": "Dos",
+       "w": [
+        "Una",
+        "Cinco",
+        "Ninguna"
+       ],
+       "x": "Dos filas de largas pestañas y unas fosas nasales que se cierran salvan al camello en la tormenta de arena.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 33,
@@ -1451,6 +1856,18 @@
         "Brasil"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Por qué las plumas del pavo real se ven azul verdosas si no tienen pigmento azul?",
+       "a": "La luz juega en sus capas microscópicas",
+       "w": [
+        "Las tiñe el sol",
+        "El pavo come bayas azules",
+        "Las cubre una cera"
+       ],
+       "x": "La pluma es oscura, pero su estructura refleja distintos colores. El mismo truco usan las alas de las mariposas morfo.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 34,
@@ -1496,6 +1913,18 @@
         "No puede"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cuánta miel produce en toda su vida una abeja obrera?",
+       "a": "Menos de una cucharadita",
+       "w": [
+        "Un vaso entero",
+        "Un frasco de un litro",
+        "Un cubo lleno"
+       ],
+       "x": "En sus pocas semanas de vida produce cerca de una doceava parte de una cucharadita.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 35,
@@ -1508,7 +1937,8 @@
        "Con dibujos en el panal"
       ],
       "x": "La abeja hace una danza del contoneo. Su ángulo respecto a la vertical indica la dirección respecto al Sol, y su duración, la distancia. Karl von Frisch ganó el Nobel por este descubrimiento.",
-      "lv": 1
+      "lv": 1,
+      "o": 1
      }
     },
     {
@@ -1536,6 +1966,17 @@
         "En un agujero de la orilla del río"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cómo encuentran las hormigas la comida que halló una compañera?",
+       "a": "Por un rastro de olor",
+       "w": [
+        "Por las estrellas",
+        "Por un grito",
+        "Por la sombra de los árboles"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1576,6 +2017,18 @@
         "Nada"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué mariposa vuela cada otoño de Canadá a México?",
+       "a": "La monarca",
+       "w": [
+        "La macaón",
+        "La ortiguera",
+        "La limonera"
+       ],
+       "x": "Las monarcas recorren hasta 4000 kilómetros. En primavera vuelven al norte sus hijas, nietas y bisnietas.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1588,7 +2041,8 @@
        "Los ojos"
       ],
       "x": "Las mariposas tienen sensores del gusto en las patas. Cuando una hembra se posa en una hoja, la «prueba» para ver si sirve para sus orugas.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -1616,6 +2070,18 @@
         "No, un reptil"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué hace única a la araña de agua?",
+       "a": "Vive bajo el agua en una burbuja de aire",
+       "w": [
+        "Sabe volar",
+        "Solo come hojas",
+        "Brilla en la oscuridad"
+       ],
+       "x": "Teje una campana bajo el agua y la llena con el aire que lleva en los pelos del vientre.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1656,6 +2122,18 @@
         "Hacen miel"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué indican los puntos de una mariquita?",
+       "a": "A qué especie pertenece",
+       "w": [
+        "Su edad en años",
+        "Cuántos hijos tiene",
+        "Cuántos pulgones comió"
+       ],
+       "x": "La mariquita de siete puntos tiene siempre siete y la de dos puntos, dos. El número no cambia con la edad.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1701,6 +2179,17 @@
         "Muy grande"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cuántas garras pueden tener los perezosos en las patas delanteras?",
+       "a": "Dos o tres",
+       "w": [
+        "Una o dos",
+        "Cuatro o cinco",
+        "Siempre seis"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 40,
@@ -1741,6 +2230,17 @@
         "Un ave marina"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Por qué no se deben comprar guacamayos salvajes a los furtivos?",
+       "a": "Muchas especies están en peligro",
+       "w": [
+        "Son venenosos",
+        "No saben comer en jaula",
+        "Se les caen las plumas"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1781,6 +2281,17 @@
         "Se esconde en una madriguera"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué lana suave da un pariente cercano de la llama?",
+       "a": "La alpaca",
+       "w": [
+        "El mohair",
+        "El cachemir",
+        "La angora"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1821,6 +2332,18 @@
         "En la Antártida"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cómo nacen las crías de la anaconda verde?",
+       "a": "Vivas, sin puesta de huevos",
+       "w": [
+        "De huevos en la arena",
+        "De huevas en el agua",
+        "De un capullo"
+       ],
+       "x": "Los huevos se desarrollan dentro de la madre y nacen dos o tres docenas de crías de unos 70 centímetros.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1861,6 +2384,18 @@
         "Solo vive en desiertos"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué se diferencian las manchas del jaguar de las del leopardo?",
+       "a": "Tienen puntos dentro de las rosetas",
+       "w": [
+        "Son azules",
+        "Solo están en la cola",
+        "Son cuadradas"
+       ],
+       "x": "Las rosetas del leopardo suelen estar vacías; las del jaguar son más grandes y con uno o varios puntos dentro.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1906,6 +2441,18 @@
         "360 grados"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Por qué la lechuza y muchos búhos tienen las orejas a distinta altura?",
+       "a": "Para oír con exactitud dónde está la presa",
+       "w": [
+        "Para que pese menos la cabeza",
+        "Para pasar menos frío",
+        "Para dormir mejor"
+       ],
+       "x": "El sonido llega a cada oído con una diferencia mínima, y el ave calcula su origen casi al grado.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1946,6 +2493,17 @@
         "Silban como los gansos"
        ],
        "lv": 3
+      },
+      {
+       "q": "Según la tradición, ¿qué trae la cigüeña a las casas?",
+       "a": "Bebés",
+       "w": [
+        "Ladrones",
+        "Lluvia",
+        "Invitados"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1986,6 +2544,18 @@
         "Apiñados en círculo"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cuántos huevos suele poner un flamenco por temporada?",
+       "a": "Uno",
+       "w": [
+        "Cinco",
+        "Diez",
+        "Veinte"
+       ],
+       "x": "La pareja levanta una torrecita de barro con un hueco arriba y empolla por turnos su único huevo.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -2026,6 +2596,17 @@
         "En una bolsa del cuello"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Para qué tamborilea el pájaro carpintero en un árbol seco en primavera?",
+       "a": "Para llamar a su pareja y marcar territorio",
+       "w": [
+        "Para afilar el pico gastado",
+        "Para sacar escarabajos de la corteza",
+        "Para calentarse tras el invierno"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -2066,6 +2647,18 @@
         "Solo mientras la persona está cerca"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué ave esconde comida y recuerda miles de escondites?",
+       "a": "El cascanueces",
+       "w": [
+        "El gorrión",
+        "La paloma",
+        "La golondrina"
+       ],
+       "x": "El cascanueces, primo de los cuervos, esconde en otoño decenas de miles de piñones. De los olvidados nacen nuevos pinos.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -2111,6 +2704,17 @@
         "Para atraer insectos"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Con qué caza insectos el camaleón?",
+       "a": "Con la punta pegajosa de la lengua",
+       "w": [
+        "Con la cola",
+        "Con las patas delanteras",
+        "Con una telaraña"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -2151,6 +2755,18 @@
         "Brasil"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo puede tener crías sin macho una hembra de dragón de Komodo?",
+       "a": "Con huevos sin fecundar",
+       "w": [
+        "Partiéndose en dos",
+        "De la cola",
+        "No puede"
+       ],
+       "x": "Esto se llama partenogénesis. Se observó en zoológicos ingleses en 2006.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -2191,6 +2807,18 @@
         "En los cayos de Florida"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama la parte de arriba del caparazón de la tortuga?",
+       "a": "Espaldar",
+       "w": [
+        "Plastrón",
+        "Ecuador",
+        "Capota"
+       ],
+       "x": "El espaldar cubre la espalda y el plastrón, el vientre. El caparazón está unido a las costillas y la tortuga no puede salir de él.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -2231,6 +2859,18 @@
         "En cuevas de Eslovenia"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿El nombre de qué dios azteca se oye en la palabra «ajolote»?",
+       "a": "Xólotl",
+       "w": [
+        "Quetzalcóatl",
+        "Tláloc",
+        "Huitzilopochtli"
+       ],
+       "x": "Según la leyenda, el dios Xólotl se transformó en ajolote para huir de la muerte.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -2271,6 +2911,18 @@
         "Para sazonar la comida"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Por qué no son venenosas las ranas dardo criadas en terrario?",
+       "a": "No reciben los insectos necesarios",
+       "w": [
+        "Se mueven muy poco",
+        "No tienen depredadores",
+        "Casi no ven el sol"
+       ],
+       "x": "Las ranas no fabrican el veneno: lo acumulan de su comida.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 54,
@@ -2316,6 +2968,18 @@
         "Persia"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué sabor no notan los gatos?",
+       "a": "El dulce",
+       "w": [
+        "El salado",
+        "El amargo",
+        "El ácido"
+       ],
+       "x": "En los gatos no funciona el gen del receptor de lo dulce: un cazador no necesita azúcar.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 55,
@@ -2356,6 +3020,17 @@
         "Estrella y Negrita"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué raza se hizo famosa por salvar gente en los Alpes nevados?",
+       "a": "El san bernardo",
+       "w": [
+        "El teckel",
+        "El caniche",
+        "El galgo"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 56,
@@ -2396,6 +3071,17 @@
         "Por la altura"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama la raza de caballitos de las islas Shetland?",
+       "a": "Poni de Shetland",
+       "w": [
+        "Árabe",
+        "Andaluz",
+        "Percherón"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 57,
@@ -2436,6 +3122,17 @@
         "Juega, como un perro con un hueso"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Distingue el toro el color rojo de la muleta?",
+       "a": "No, lo enfada el movimiento",
+       "w": [
+        "Sí, odia el rojo",
+        "Sí, pero solo al sol",
+        "No, es del todo ciego"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 58,
@@ -2476,6 +3173,17 @@
         "De la pintada"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿De qué depende que la cáscara del huevo sea blanca o marrón?",
+       "a": "De la raza de la gallina",
+       "w": [
+        "De lo fresco que sea",
+        "De la estación del año",
+        "Del color del gallo"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 59,
@@ -2521,6 +3229,18 @@
         "Por el campo magnético"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué parte de las especies de mamíferos son murciélagos?",
+       "a": "Una de cada cinco",
+       "w": [
+        "Una de cada cien",
+        "La mitad",
+        "Solo una docena de especies"
+       ],
+       "x": "Hay más de 1400 especies de murciélagos. Solo los roedores tienen más.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 60,
@@ -2561,6 +3281,18 @@
         "Para alumbrar el camino"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Por qué se llama fría a la luz de la luciérnaga?",
+       "a": "Casi no da calor",
+       "w": [
+        "Siempre es azul",
+        "Solo se ve en invierno",
+        "Refleja la luna"
+       ],
+       "x": "Una bombilla incandescente hace lo contrario: calienta más de lo que alumbra.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 61,
@@ -2601,6 +3333,17 @@
         "Larvas de escarabajo secas"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Tiene ojos el topo común?",
+       "a": "Sí, pero muy pequeños",
+       "w": [
+        "No, nace ciego",
+        "Sí, grandes como los de un búho",
+        "Solo las crías"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 62,
@@ -2641,6 +3384,18 @@
         "Para agarrarse a las ramas al dormir"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿A qué grupo de mamíferos pertenece el aye-aye de Madagascar?",
+       "a": "A los lémures",
+       "w": [
+        "A los roedores",
+        "A los murciélagos",
+        "A los marsupiales"
+       ],
+       "x": "Como sus dientes delanteros crecen toda la vida, antes lo tomaron por una ardilla.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 63,
@@ -2681,6 +3436,17 @@
         "Espanta a las avispas"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿A qué se parece el dibujo negro de la cara del mapache?",
+       "a": "A un antifaz",
+       "w": [
+        "A una mariposa",
+        "A una cruz",
+        "A un bigote"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 64,
@@ -2697,6 +3463,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Animales constructores",
+   "n": 1,
+   "items": [
+    {
+     "id": "beaver",
+     "e": "🦫",
+     "name": "Castor",
+     "fact": "Los castores talan árboles con los dientes y construyen presas. Detrás de la presa se forma un estanque, y allí levantan su madriguera con entrada bajo el agua.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Con qué tala árboles el castor?",
+       "a": "Con los dientes",
+       "w": [
+        "Con la cola",
+        "Con las garras",
+        "Con la frente"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Para qué construyen presas los castores?",
+       "a": "Para que el agua tape la entrada a su casa",
+       "w": [
+        "Para pescar",
+        "Para secarse el pelo encima",
+        "Para tomar el sol"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué los dientes delanteros del castor son naranjas?",
+      "a": "Su esmalte tiene mucho hierro",
+      "w": [
+       "Los tiñe la corteza",
+       "Los cubre el sarro",
+       "Tienen mucho cobre"
+      ],
+      "lv": 4,
+      "x": "El hierro hace el esmalte más duro y resistente a los ácidos. La parte de atrás es más blanda y se gasta antes, por eso los dientes siempre están afilados."
+     }
+    },
+    {
+     "id": "termite",
+     "e": "🏰",
+     "name": "Termitas",
+     "fact": "Las termitas construyen con barro y saliva torres de varios metros de altura. Dentro hay pasillos por los que circula el aire, así que en el nido no hace demasiado calor.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Con qué construyen sus torres las termitas?",
+       "a": "Con barro y saliva",
+       "w": [
+        "Con hojas y miel",
+        "Con cera",
+        "Con telaraña"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué comen sobre todo las termitas?",
+       "a": "Madera y hierba seca",
+       "w": [
+        "Néctar",
+        "Moscas pequeñas",
+        "Setas de las rocas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué insectos son los parientes más cercanos de las termitas?",
+      "a": "Las cucarachas",
+      "w": [
+       "Las hormigas",
+       "Las abejas",
+       "Las avispas"
+      ],
+      "lv": 4,
+      "x": "A las termitas se las llama hormigas blancas, pero no son parientes de las hormigas. Su cuerpo y sus genes muestran que descienden de cucarachas antiguas."
+     }
+    },
+    {
+     "id": "weaver",
+     "e": "🪺",
+     "name": "Pájaros tejedores",
+     "fact": "Los tejedores trenzan sus nidos con briznas de hierba y hacen nudos de verdad. Los tejedores sociales construyen en un árbol un nido enorme para cientos de aves.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Con qué trenza su nido el pájaro tejedor?",
+       "a": "Con briznas de hierba",
+       "w": [
+        "Con barro",
+        "Con plumas",
+        "Con telaraña"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué continente viven más especies de pájaros tejedores?",
+       "a": "En África",
+       "w": [
+        "En Europa",
+        "En América del Norte",
+        "En Oceanía"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Con qué suele conquistar a la hembra el macho del tejedor?",
+      "a": "Con un nido trenzado",
+      "w": [
+       "Con un canto fuerte",
+       "Con un pez de regalo",
+       "Con un baile en el agua"
+      ],
+      "lv": 3,
+      "x": "El macho teje un nido y aletea para invitar a la hembra a verlo. Si a ella no le gusta, muchas veces lo deshace y teje otro."
+     }
+    },
+    {
+     "id": "wasp",
+     "e": "🐝",
+     "name": "Avispas papeleras",
+     "fact": "Las avispas raspan madera, la mastican con saliva y moldean un nido de auténtico papel. Las celdas son hexagonales, como en un panal.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué está hecho el nido de la avispa papelera?",
+       "a": "De madera masticada",
+       "w": [
+        "De cera",
+        "De barro y arena",
+        "De hojas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué se diferencia una avispa de una abeja de la miel cuando pica a una persona?",
+       "a": "Puede picar muchas veces",
+       "w": [
+        "Muere tras picar",
+        "Pierde las alas",
+        "Solo pica de noche"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué avispa pasa el invierno y funda un nido nuevo en primavera?",
+      "a": "Una reina joven",
+      "w": [
+       "Un macho viejo",
+       "Una obrera",
+       "Una larva"
+      ],
+      "lv": 3,
+      "x": "En otoño mueren las obreras, los machos y la reina vieja. Las reinas jóvenes se esconden en grietas y bajo la corteza, y en primavera cada una empieza un nido desde cero."
+     }
+    },
+    {
+     "id": "prairiedog",
+     "e": "🐿️",
+     "name": "Perritos de la pradera",
+     "fact": "Los perritos de la pradera de América del Norte son roedores, parientes de las ardillas. Excavan ciudades subterráneas con habitaciones, despensas y montículos de vigilancia.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué son los perritos de la pradera?",
+       "a": "Roedores",
+       "w": [
+        "Perros salvajes",
+        "Marsupiales",
+        "Zorros pequeños"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué se llama perritos a los perritos de la pradera?",
+       "a": "Su grito parece un ladrido",
+       "w": [
+        "Tienen orejas caídas",
+        "Mueven la cola",
+        "Los domesticaron los cazadores"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se saludan los perritos de la pradera de una familia?",
+      "a": "Se tocan los dientes",
+      "w": [
+       "Se dan la pata",
+       "Mueven la cola",
+       "Dan volteretas"
+      ],
+      "lv": 4,
+      "x": "Al encontrarse juntan los hocicos y los dientes. Así reconocen a los suyos y echan a los extraños."
+     }
+    },
+    {
+     "id": "bowerbird",
+     "e": "🎁",
+     "name": "Pájaro pergolero",
+     "fact": "El macho del pergolero construye con ramitas una glorieta y la adorna con flores, bayas y conchas. No es un nido, sino un escenario para gustar a la hembra.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Para qué construye su glorieta el pájaro pergolero?",
+       "a": "Para gustar a la hembra",
+       "w": [
+        "Para empollar huevos",
+        "Para protegerse de la lluvia",
+        "Para guardar comida"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde viven los pájaros pergoleros?",
+       "a": "En Australia y Nueva Guinea",
+       "w": [
+        "En Canadá y Groenlandia",
+        "En la India y Sri Lanka",
+        "En Egipto y Libia"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿De qué color son los objetos que más reúne el pergolero satinado?",
+      "a": "Azul",
+      "w": [
+       "Rojo",
+       "Amarillo",
+       "Blanco"
+      ],
+      "lv": 4,
+      "x": "El pergolero satinado lleva a su glorieta plumas azules, flores y hasta tapones de plástico. Los machos se roban unos a otros las cosas azules más bonitas."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Los mamíferos más raros",
+   "n": 1,
+   "items": [
+    {
+     "id": "platypus",
+     "e": "🦆",
+     "name": "Ornitorrinco",
+     "fact": "El ornitorrinco es un mamífero con pico de pato y patas palmeadas. Pone huevos, pero alimenta a sus crías con leche.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué mamífero con pico pone huevos?",
+       "a": "El ornitorrinco",
+       "w": [
+        "La nutria",
+        "El castor",
+        "El perezoso"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué país viven los ornitorrincos salvajes?",
+       "a": "En Australia",
+       "w": [
+        "En Brasil",
+        "En la India",
+        "En Canadá"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Con qué inyecta veneno el macho del ornitorrinco?",
+      "a": "Con un espolón de la pata",
+      "w": [
+       "Con el borde del pico",
+       "Con la saliva",
+       "Con el pelo"
+      ],
+      "lv": 4,
+      "x": "Los machos tienen en las patas traseras unos espolones unidos a una glándula de veneno. No es mortal para las personas, pero el dolor puede durar semanas."
+     }
+    },
+    {
+     "id": "pangolin",
+     "e": "🌰",
+     "name": "Pangolín",
+     "fact": "El pangolín está cubierto de grandes escamas, como una piña. Ante el peligro se enrolla en una bola que ni un león consigue abrir fácilmente.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué hace el pangolín ante el peligro?",
+       "a": "Se enrolla en una bola",
+       "w": [
+        "Escupe veneno",
+        "Se hace pasar por piedra en el agua",
+        "Vuela a un árbol"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué come el pangolín?",
+       "a": "Hormigas y termitas",
+       "w": [
+        "Corteza",
+        "Lagartos",
+        "Frutas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿De qué están hechas las escamas del pangolín?",
+      "a": "De queratina, como nuestras uñas",
+      "w": [
+       "De hueso",
+       "De quitina, como los escarabajos",
+       "De cal"
+      ],
+      "lv": 3,
+      "x": "La queratina es la proteína de las uñas, el pelo y los cuernos del rinoceronte. Los furtivos exterminan pangolines por unos poderes curativos inventados."
+     }
+    },
+    {
+     "id": "okapi",
+     "e": "🦓",
+     "name": "Okapi",
+     "fact": "El okapi tiene patas a rayas como la cebra, pero en realidad es pariente de la jirafa. Vive solo en las selvas del Congo.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué animal es pariente cercano el okapi, el de las patas a rayas?",
+       "a": "De la jirafa",
+       "w": [
+        "De la cebra",
+        "Del caballo",
+        "Del antílope"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde viven los okapis salvajes?",
+       "a": "En las selvas del Congo",
+       "w": [
+        "En la sabana de Kenia",
+        "En las montañas de Etiopía",
+        "En Madagascar"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿En qué año describieron al okapi los científicos europeos?",
+      "a": "En 1901",
+      "w": [
+       "En 1758",
+       "En 1839",
+       "En 1956"
+      ],
+      "lv": 4,
+      "x": "Los europeos creyeron mucho tiempo que los relatos sobre el okapi eran inventados. Se describió en 1901, y al principio lo tomaron por pariente del caballo."
+     }
+    },
+    {
+     "id": "capybara",
+     "e": "🛁",
+     "name": "Capibara",
+     "fact": "El capibara o carpincho es el roedor más grande del mundo y puede pesar más de 60 kg. Nada muy bien y pasa horas en el agua.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Cuál es el roedor más grande del mundo?",
+       "a": "El capibara",
+       "w": [
+        "El castor",
+        "El coipo",
+        "El puercoespín"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué continente viven los capibaras salvajes?",
+       "a": "En América del Sur",
+       "w": [
+        "En África",
+        "En Asia",
+        "En Oceanía"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué el capibara tiene los ojos, las orejas y la nariz en lo alto de la cabeza?",
+      "a": "Para ver y respirar casi sumergido",
+      "w": [
+       "Para mirar las estrellas",
+       "Para que no le entre arena",
+       "Para alcanzar las ramas"
+      ],
+      "lv": 3,
+      "x": "El capibara se esconde en el agua del jaguar y del calor, y solo asoma lo alto de la cabeza. Así son también las cabezas del hipopótamo y del cocodrilo."
+     }
+    },
+    {
+     "id": "molerat",
+     "e": "🐀",
+     "name": "Rata topo desnuda",
+     "fact": "La rata topo desnuda es un roedor africano casi sin pelo. Vive bajo tierra en grandes familias donde solo cría una hembra, la reina.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Cómo funciona una familia de ratas topo desnudas?",
+       "a": "Una reina cría y las demás trabajan",
+       "w": [
+        "Cada pareja tiene su madriguera",
+        "Manda el macho más viejo",
+        "Todas viven solas"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuánto puede vivir una rata topo desnuda?",
+       "a": "Más de 30 años",
+       "w": [
+        "Unos 2 años",
+        "Unos 5 años",
+        "Hasta 80 años"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Cuántos minutos aguanta sin oxígeno una rata topo desnuda?",
+      "a": "Unos 18",
+      "w": [
+       "Alrededor de 1",
+       "Unos 3",
+       "Unos 90"
+      ],
+      "lv": 4,
+      "x": "En un experimento de 2017 sobrevivieron 18 minutos sin oxígeno. Sus células pasaron a usar fructosa, como hacen las plantas."
+     }
+    },
+    {
+     "id": "tasdevil",
+     "e": "😈",
+     "name": "Demonio de Tasmania",
+     "fact": "El demonio de Tasmania es el mayor marsupial carnívoro, del tamaño de un perro pequeño. Debe su nombre a sus terribles gritos nocturnos.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Por qué se llama demonio al demonio de Tasmania?",
+       "a": "Por sus gritos horribles de noche",
+       "w": [
+        "Por sus cuernos",
+        "Por su color rojo",
+        "Por su aliento de fuego"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿A qué grupo de animales pertenece el demonio de Tasmania?",
+       "a": "A los marsupiales",
+       "w": [
+        "A los perros",
+        "A los osos",
+        "A los roedores"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué ha reducido mucho el número de demonios de Tasmania desde los años noventa?",
+      "a": "Un tumor facial contagioso",
+      "w": [
+       "Una invasión de conejos",
+       "Las fuertes heladas",
+       "La falta de agua"
+      ],
+      "lv": 4,
+      "x": "El tumor se transmite por mordiscos en las peleas. Para salvar la especie se crían animales sanos en reservas y en islas."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }
