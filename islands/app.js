@@ -158,6 +158,32 @@
   }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
 
+  // ---------- memory of shown questions ----------
+  // One memory for all modes: question key -> number of the show (grows by one with every question). Modes take
+  // questions the player has not seen yet, then the ones seen longest ago. Kept apart from the save: it is big and
+  // may be lost without harm. Keys: qk of a question («space|sun|h»), 'r|', 'q|', 'y|', 'c|', 't|', 'g|' of mini-games.
+  const SEEN_KEY = KEY + '.seen';
+  const SEEN = (() => { try { const o = JSON.parse(localStorage.getItem(SEEN_KEY) || 'null'); if (o && o.m) return o; } catch (e) { /* new memory */ } return { n: 0, m: {} }; })();
+  let seenTm = null;
+  function seenSave() { clearTimeout(seenTm); seenTm = null; try { localStorage.setItem(SEEN_KEY, JSON.stringify(SEEN)); } catch (e) { /* no room: works until the app is closed */ } }
+  window.addEventListener('pagehide', () => { if (seenTm) seenSave(); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden && seenTm) seenSave(); });
+  const seenAt = (k) => SEEN.m[k] || 0; // 0: never shown
+  function seenHit(k) { if (!k) return; SEEN.m[k] = ++SEEN.n; if (!seenTm) seenTm = setTimeout(seenSave, 1500); }
+  const hash = (x) => { let h = 5381; for (const c of String(x)) h = ((h * 33) ^ c.codePointAt(0)) >>> 0; return h.toString(36); };
+  // key of a shown task; the true/false form counts as the same question
+  const taskKey = (t) => (t && (t.sk || (t.qk ? t.qk.replace(/tf$/, '') : ''))) || '';
+  function seenTask(t) { if (t && !t.retry) seenHit(taskKey(t)); }
+  // the list ordered for a new game: never shown first (at random), then shown longest ago
+  const freshFirst = (list, key) => shuffle(list).map((x) => [x, seenAt(key(x))]).sort((a, b) => a[1] - b[1]).map((x) => x[0]);
+  const freshPick = (list, n, key) => freshFirst(list, key).slice(0, n);
+  const SK = { riddle: (r) => 'r|' + hash(r.cat + r.a), quote: (q) => 'q|' + hash(q.q), year: (e) => 'y|' + hash(e.t), chrono: (e) => 'c|' + hash(e.t), truth: (f) => 't|' + hash(f.t), gallery: (p) => 'g|' + p.id };
+  // Core content: what the first released versions (up to 1.0.2) have. Games shared by several phones (duel by link,
+  // game nearby, questions of the day) build questions from a seed, so they use only core content, otherwise an old
+  // and a new version would ask different questions. Everything added later carries n: 1.
+  let CORE = false;
+  function withCore(fn) { const old = CORE; CORE = true; try { return fn(); } finally { CORE = old; } }
+
   function level(xp) { let l = 1, need = 100; while (xp >= need) { xp -= need; l++; need = 100 + (l - 1) * 50; } return { l, cur: xp, need }; }
   const today = () => { const d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); };
   function dayKey(offset) { const d = new Date(Date.now() - offset * DAY); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
@@ -260,6 +286,8 @@
       icon: (id) => '<img alt="" src="' + flag(id) + '">',
       q1: (id) => choice('flags:' + id, _t('<div class="q-text">Чей это флаг?</div>') + flagImg(id), nm(id), flagDistractors(id, 3).map(nm)),
       q2: (id) => { const opts = shuffle([id].concat(flagDistractors(id, 3))); return { kind: 'grid', item: 'flags:' + id, q: _t('<div class="q-text">Найди флаг:<br>') + esc(nm(id)) + '</div>', opts, ok: opts.indexOf(id), right: nm(id) }; },
+      has3: (id) => !!cap(id),
+      q3: (id) => choice('flags:' + id, _t('<div class="q-text">Назови столицу страны с этим флагом</div>') + flagImg(id), cap(id), capWrong(id)),
       tf: (id) => { const truth = Math.random() < 0.5; const other = truth ? id : flagDistractors(id, 1)[0]; return { kind: 'tf', item: 'flags:' + id, q: flagImg(id) + _t('<div class="q-text">Это флаг страны <b>') + esc(nm(other)) + '</b></div>', truth, right: _t('это флаг страны ') + nm(id) }; },
       pairs: (ids) => { const u = ids.filter((id, i) => !ids.slice(0, i).some((x) => sameFlag(x, id))); return u.length >= 3 ? { kind: 'pairs', title: _t('Соедини пары'), sub: _t('флаг — страна'), pairs: u.map((id) => ({ l: '<img alt="" src="' + flag(id) + '">', r: esc(nm(id)) })) } : null; },
     },
@@ -268,6 +296,8 @@
       icon: (id) => '<img alt="" src="' + flag(id) + '">',
       q1: (id) => choice('capitals:' + id, flagImg(id, 'q-flag small') + _t('<div class="q-text">Столица страны<br>') + esc(nm(id)) + '?</div>', cap(id), capWrong(id)),
       q2: (id) => choice('capitals:' + id, '<div class="q-text">' + esc(cap(id)) + _t(' — столица какой страны?</div>'), nm(id), distractors(id, 3, (x) => !!x.capital[LANG]).map(nm)),
+      has3: (id) => !!cap(id),
+      q3: (id) => choice('capitals:' + id, _t('<div class="q-text">В какой части света находится столица<br>') + esc(cap(id)) + '?</div>', C(id).continent, distinctVals(CONTINENTS, C(id).continent, 3)),
       tf: (id) => { const truth = Math.random() < 0.5; const trap = !truth && CAP_TRAP[id] && Math.random() < 0.6; const other = truth ? id : distractors(id, 1, (x) => !!x.capital[LANG])[0]; return { kind: 'tf', item: 'capitals:' + id, q: flagImg(id) + _t('<div class="q-text">Столица страны ') + esc(nm(id)) + ' — <b>' + esc(trap ? CAP_TRAP[id] : cap(other)) + '</b></div>', truth, right: _t('столица — ') + cap(id) }; },
       pairs: (ids) => ({ kind: 'pairs', title: _t('Соедини пары'), sub: _t('страна — столица'), pairs: ids.map((id) => ({ l: esc(nm(id)), r: esc(cap(id)) })) }),
     },
@@ -289,6 +319,13 @@
         const wrong = distractors(id, 12, (x) => !c.borders.includes(x.id)).slice(0, 3);
         return choice('geo:' + id, flagImg(id, 'q-flag small') + _t('<div class="q-text">С какой страной граничит ') + esc(nm(id)) + '?</div>', nm(nb), wrong.map(nm));
       },
+      // which country is not a neighbour: three real neighbours and a country of the same region that has no border with it
+      has3: (id) => C(id).borders.filter((x) => COUNTRIES[x]).length >= 3,
+      q3: (id) => {
+        const nb = pick(C(id).borders.filter((x) => COUNTRIES[x]), 3);
+        const far = distractors(id, 1, (x) => !C(id).borders.includes(x.id))[0];
+        return choice('geo:' + id, flagImg(id, 'q-flag small') + _t('<div class="q-text">Какая страна НЕ граничит со страной ') + esc(nm(id)) + '?</div>', nm(far), nb.map(nm));
+      },
       tf: (id) => ({ kind: 'tf', item: 'geo:' + id, q: flagImg(id) + _t('<div class="q-text">У страны ') + esc(nm(id)) + _t(' есть выход к морю</div>'), truth: !C(id).landlocked, right: C(id).landlocked ? _t('выхода к морю нет') : _t('выход к морю есть') }),
       pairs: null,
     },
@@ -300,6 +337,12 @@
         const w = curw(id), base = curBase(w);
         const wrong = distractors(id, 30, (x) => x.currency && curw(x.id) && curBase(curw(x.id)) !== base).slice(0, 3);
         return choice('money:' + id, _t('<div class="q-text">В какой стране платят<br>«') + esc(w) + '»?</div>', nm(id), wrong.map(nm));
+      },
+      has3: (id) => !!cap(id),
+      q3: (id) => {
+        const w = curw(id), base = curBase(w);
+        const wrong = distractors(id, 30, (x) => !!x.capital[LANG] && x.currency && curw(x.id) && curBase(curw(x.id)) !== base).slice(0, 3);
+        return choice('money:' + id, _t('<div class="q-text">В какой столице платят<br>«') + esc(w) + '»?</div>', cap(id), wrong.map(cap));
       },
       tf: (id) => {
         const truth = Math.random() < 0.5;
@@ -327,6 +370,14 @@
         if (opts.length < 4) return T.bigger.q1(id);
         const big = opts.reduce((m, x) => (C(x).area > C(m).area ? x : m), opts[0]);
         return { kind: 'grid', item: 'bigger:' + big, q: _t('<div class="q-text">Какая из этих стран самая большая?</div>'), opts, ok: opts.indexOf(big), right: nm(big), labels: true };
+      },
+      // enough smaller (q2) or bigger (q3) countries in the same region to choose from; otherwise q1 is asked instead
+      has2: (id) => LIST.filter((x) => x.region === C(id).region && x.area < C(id).area / 1.3).length >= 3,
+      has3: (id) => LIST.filter((x) => x.region === C(id).region && x.area > C(id).area * 1.3).length >= 3,
+      q3: (id) => {
+        const opts = shuffle([id].concat(pick(LIST.filter((x) => x.id !== id && x.region === C(id).region && x.area > C(id).area * 1.3), 3).map((x) => x.id)));
+        if (opts.length < 4) return T.bigger.q1(id);
+        return { kind: 'grid', item: 'bigger:' + id, q: _t('<div class="q-text">Какая из этих стран самая маленькая?</div>'), opts, ok: opts.indexOf(id), right: nm(id), labels: true };
       },
       tf: (id) => {
         const o = one(LIST.filter((x) => x.id !== id && (x.area > C(id).area * 1.5 || x.area < C(id).area / 1.5)));
@@ -391,12 +442,13 @@
       // every question carries its level lv (1–4, see LEVELS.md) and a stable key qk for answer stats
       ask: (id, qi) => { const it = F(id), q = qi === 'h' ? it.qh : it.qs[qi]; const w = qWhy(deck, id, q); return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + it.e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w), Object.assign({ why: w, lv: q.lv || (qi === 'h' ? 3 : 2), qk: deck + '|' + id + '|' + qi }, qi === 'h' ? { deep: w !== it.fact } : {})); },
       q1: (id) => T[deck].ask(id, 0),
-      q2: (id) => T[deck].ask(id, F(id).qs[1] ? 1 : 0),
+      // q2: the second question or, when it was shown more recently, the one added later (qs[2])
+      q2: (id) => { const n = F(id).qs.length; if (n < 2) return T[deck].ask(id, 0); return T[deck].ask(id, CORE || n < 3 ? 1 : +freshPick([1, 2], 1, (i) => deck + '|' + id + '|' + i)[0]); },
       q3: (id) => T[deck].ask(id, F(id).qh ? 'h' : F(id).qs[1] ? 1 : 0),
       hasHard: (id) => !!F(id).qh,
-      vars: (id) => F(id).qs.map((q, i) => ({ lv: q.lv || 2, make: () => T[deck].ask(id, i) })).concat(F(id).qh ? [{ lv: F(id).qh.lv || 3, make: () => T[deck].ask(id, 'h') }] : []),
+      vars: (id) => F(id).qs.map((q, i) => ({ lv: q.lv || 2, n: q.n, k: deck + '|' + id + '|' + i, make: () => T[deck].ask(id, i) })).concat(F(id).qh ? [{ lv: F(id).qh.lv || 3, k: deck + '|' + id + '|h', make: () => T[deck].ask(id, 'h') }] : []).filter((v) => !CORE || !v.n),
       tf: (id) => {
-        const i = Math.floor(Math.random() * F(id).qs.length), q = F(id).qs[i]; const truth = Math.random() < 0.5; const ans = truth ? q.a : one(q.w);
+        const i = freshPick(F(id).qs.map((_, j) => j), 1, (j) => deck + '|' + id + '|' + j)[0], q = F(id).qs[i]; const truth = Math.random() < 0.5; const ans = truth ? q.a : one(q.w);
         return { kind: 'tf', item: deck + ':' + id, lv: q.lv || 2, qk: deck + '|' + id + '|' + i + 'tf', why: qWhy(deck, id, q), q: P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text" style="font-size:18px">' + esc(q.q) + '</div><div class="q-text">— ' + esc(ans) + '</div>', truth, right: q.a };
       },
       // pairs check knowledge, not symbols: a card and a short fact about it (year, number, person, name), one kind
@@ -550,6 +602,7 @@
     const [deck, id] = splitKey(key);
     if (keyLv(key)) return taskLv(key, keyLv(key), keyLv(key)) || T[deck].q1(id);
     const D = T[deck];
+    if (!CORE && D.vars) { const v = freshPick(D.vars(id), 1, (x) => x.k)[0]; if (v) return v.make(); }
     if (D.hasHard && D.hasHard(id) && Math.random() < 0.5) return D.q3(id);
     return one([D.q1, D.q2, D.q1])(id);
   }
@@ -566,6 +619,7 @@
     if (deck === 'math') return MATH_LV[id] || 2;
     const c = COUNTRIES[id]; if (!c) return 2;
     const lv = c.lv || 3;
+    if (v === 'q3') return deck === 'flags' ? up(Math.max(lv, c.clv || lv)) : deck === 'capitals' ? c.clv || lv : deck === 'bigger' ? lv : up(lv);
     if (deck === 'capitals') return c.clv || lv;
     if (deck === 'geo') return v === 'q1' ? Math.max(1, lv - 1) : v === 'q2' ? up(lv) : lv;
     if (deck === 'money') return id === 'us' || id === 'ru' || id === 'ua' ? 1 : EURO(id) ? lv : up(lv);
@@ -574,31 +628,37 @@
   // wrap q1/q2/tf of generated decks: every task gets lv and qk
   function stampLevels(deck) {
     const D = T[deck];
-    ['q1', 'q2', 'tf'].forEach((v) => {
+    ['q1', 'q2', 'q3', 'tf'].forEach((v) => {
       const f = D[v]; if (!f || f.stamped) return;
       D[v] = (id) => { const t = f(id); if (t && t.lv == null) { t.lv = genLv(deck, id, v); t.qk = deck + '|' + id + '|' + v; } return t; };
       D[v].stamped = true;
     });
-    // variants a mode can ask at a chosen level (geo q2 needs land neighbours, otherwise it falls back to q1)
-    if (!D.vars) D.vars = (id) => (deck === 'math' || (deck === 'geo' && !(COUNTRIES[id] && COUNTRIES[id].borders.length)) ? ['q1'] : ['q1', 'q2']).map((v) => ({ lv: genLv(deck, id, v), make: () => D[v](id) }));
+    // variants a mode can ask at a chosen level (geo q2 needs land neighbours, otherwise it falls back to q1);
+    // q3 came after the first release (n: 1) and is asked only where the country suits it (D.has3)
+    if (!D.vars) D.vars = (id) => (deck === 'math' || (deck === 'geo' && !(COUNTRIES[id] && COUNTRIES[id].borders.length)) || (!CORE && D.has2 && !D.has2(id)) ? ['q1'] : ['q1', 'q2']).concat(!CORE && D.q3 && D.has3(id) ? ['q3'] : []).map((v) => ({ lv: genLv(deck, id, v), n: v === 'q3' ? 1 : 0, k: deck + '|' + id + '|' + v, make: () => D[v](id) }));
   }
   function splitKey(k) { const [d, rest] = String(k).split(':'); return [d, String(rest || '').split('@')[0]]; }
   const keyLv = (k) => { const m = String(k).match(/@(\d)$/); return m ? +m[1] : 0; };
   const baseKey = (k) => String(k).split('@')[0];
   // levels available for a card
   function cardLvs(key) { const [d, id] = splitKey(key); const D = T[d]; return D && D.vars ? [...new Set(D.vars(id).map((x) => x.lv))].sort() : []; }
-  // a choice/grid task of level lo..hi for this card, or null
+  // when the least recent question of level lo..hi of this card was shown (0: there is one never shown)
+  function keySeen(key, lo, hi) { const [d, id] = splitKey(key); const a = T[d].vars(id).filter((x) => x.lv >= lo && x.lv <= hi).map((x) => seenAt(x.k)); return a.length ? Math.min(...a) : 0; }
+  // keys of cards, the ones with a question the player has not seen (or saw longest ago) first
+  function freshKeys(keys, lo, hi) { return shuffle(keys).map((k) => [k, keySeen(k, lo, hi)]).sort((a, b) => a[1] - b[1]).map((x) => x[0]); }
+  // a choice/grid task of level lo..hi for this card, or null; the question shown longest ago comes first
   function taskLv(key, lo, hi) {
     const [d, id] = splitKey(key); const D = T[d];
     if (!D || !D.vars) return null;
-    const vs = D.vars(id).filter((x) => x.lv >= lo && x.lv <= hi);
-    for (let g = 0; g < 4 && vs.length; g++) { const t = one(vs).make(); if (t && (t.kind === 'choice' || t.kind === 'grid') && t.lv >= lo && t.lv <= hi) return t; }
+    let vs = D.vars(id).filter((x) => x.lv >= lo && x.lv <= hi);
+    if (!CORE) vs = freshFirst(vs, (x) => x.k);
+    for (let g = 0; g < 4 && vs.length; g++) { const t = (CORE ? one(vs) : vs[g % vs.length]).make(); if (t && (t.kind === 'choice' || t.kind === 'grid') && t.lv >= lo && t.lv <= hi) return t; }
     return null;
   }
   // all keys of the given decks that have a question of level lo..hi
   function keysLv(decks, lo, hi) {
     const out = [];
-    decks.forEach((d) => { if (!LESSONS[d] || !T[d]) return; new Set([].concat(...LESSONS[d].map((l) => l.items))).forEach((id) => { const k = d + ':' + id; if (validKey(k) && cardLvs(k).some((x) => x >= lo && x <= hi)) out.push(k); }); });
+    decks.forEach((d) => { if (!LESSONS[d] || !T[d]) return; new Set([].concat(...LESSONS[d].map((l) => l.items))).forEach((id) => { const k = d + ':' + id; if (validKey(k) && !(CORE && FACTS[k] && FACTS[k].n) && cardLvs(k).some((x) => x >= lo && x <= hi)) out.push(k); }); });
     return out;
   }
   // stable sort of tasks by level, easy first (tasks without a level count as easy)
@@ -613,7 +673,7 @@
       for (let x = lv - 1; x >= (floor || lv); x--) order.push(x);
       // first new cards only; if the decks ran out of them (math has few topics), a card may come again
       for (const fresh of [true, false]) for (const want of order) {
-        const ks = shuffle(keysLv(decks, want, want)).filter((k) => !fresh || !used.has(k));
+        const ks = freshKeys(keysLv(decks, want, want).filter((k) => !fresh || !used.has(k)), want, want);
         for (const k of ks.slice(0, 8)) { const t = taskLv(k, want, want); if (t) { used.add(k); return t; } }
       }
       return null;
@@ -861,11 +921,13 @@
   function masterTasks(deck, ids, tasks) {
     const D = T[deck];
     if (D.hasHard && ids.some(D.hasHard)) {
-      // fact deck: cards asked with their hard (adult) question
-      const hardDone = new Set(), idOf = (t) => t.item && t.item.split(':')[1];
-      tasks = tasks.map((t) => { const id = idOf(t); if (t.kind === 'choice' && id && D.hasHard(id) && !hardDone.has(id) && Math.random() < 0.7) { hardDone.add(id); return D.q3(id); } return t; });
-      shuffle(ids.filter((id) => D.hasHard(id) && !hardDone.has(id))).slice(0, 2).forEach((id) => tasks.push(D.q3(id)));
-    } else if (D.q2) pick(ids, 2).forEach((id) => tasks.push(D.q2(id)));
+      // fact deck: every card is asked first with a question not seen yet (the hardest of them), otherwise with the
+      // one seen longest ago; then a few more questions the same way
+      const next = [];
+      ids.forEach((id) => D.vars(id).slice().sort((a, b) => seenAt(a.k) - seenAt(b.k) || b.lv - a.lv).forEach((v, i) => next.push([i, seenAt(v.k), -v.lv, v])));
+      const list = next.filter((x) => !x[0]).concat(shuffle(next.filter((x) => x[0] === 1)).sort((a, b) => a[1] - b[1] || a[2] - b[2]).slice(0, 5));
+      tasks = list.map((x) => x[3].make()).concat(tasks.filter((t) => t.kind === 'pairs' || t.kind === 'tf'));
+    } else if (D.q2) freshPick(ids.flatMap((id) => D.vars(id)), 3, (v) => v.k).forEach((v) => tasks.push(v.make()));
     return spreadTasks(byLevel(uniqTasks(tasks).map(harden)));
   }
   // ---------- progression: master replays, island trials, ranks ----------
@@ -984,6 +1046,7 @@
     if (run.arena) { if (run.done) return; arenaPrepare(run); arenaQStart(run); }
     if (run.pos >= run.tasks.length) return run.ladder ? ladderWin(run) : run.trial ? trialEnd(run, true) : run.tourn ? tournEnd(run) : finish(run);
     const t = run.tasks[run.pos];
+    seenTask(t);
     qref({ item: t.item || '', kind: t.kind, ans: t.right, opts: t.kind === 'choice' ? t.opts.map((o) => o.text) : null, why: whyOf(t) });
     ({ choice: tChoice, grid: tGrid, tf: tTrueFalse, pairs: tPairs })[t.kind](run, t);
     if (run.trial) trialTimer(run, t);
@@ -1965,13 +2028,14 @@
 
   // mini-games: a round goes from easy to hard by the lv of the item
   const easyFirst = (list) => list.slice().sort((a, b) => (a.lv || 2) - (b.lv || 2));
-  function startRiddles() { renderRiddle({ pos: 0, score: 0, list: easyFirst(pick(RIDDLES, 8)) }); }
+  function startRiddles() { renderRiddle({ pos: 0, score: 0, list: easyFirst(freshPick(RIDDLES, 8, SK.riddle)) }); }
   function renderRiddle(run) {
     if (run.pos >= run.list.length) return modeEnd('riddle', run);
     const r = run.list[run.pos];
     let shown = 1, locked = false;
     const others = pick(RIDDLES.filter((x) => x.cat === r.cat && x.a !== r.a), 3).map((x) => x.a);
     const opts = shuffle([r.a].concat(others));
+    seenHit(SK.riddle(r));
     qref({ item: 'riddle:' + r.a, kind: 'riddle', ans: r.a, opts, why: r.clues.join(' / ') });
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.list.length) + _t('</div><div class="task"><div class="card q-card riddle"><div class="sub">Загадка · ') + esc(r.cat.toLowerCase()) + _t('</div><div class="clues"></div><button class="btn c3 more">Ещё подсказка (−10)</button></div><div class="answers"></div><div class="feedback"></div></div></div>')));
     scr.querySelector('.iconbtn').onclick = renderMap;
@@ -2003,10 +2067,11 @@
   function chronoSet(run) {
     const L = CHRONO_LV[run.lv || 0];
     for (let g = 0; g < 300; g++) {
-      const a = one(EVENTS);
-      const win = EVENTS.filter((e) => e.y >= a.y && e.y <= a.y + L.span && !run.used.has(e.t));
-      if (win.length < 4) continue;
-      const set = pick(win, 4).sort((x, y) => x.y - y.y);
+      // start from an event not shown for the longest time, then take its neighbours in time the same way
+      const a = one(freshPick(EVENTS.filter((e) => !run.used.has(e.t)), 12, SK.chrono));
+      const win = EVENTS.filter((e) => e !== a && e.y >= a.y - L.span / 2 && e.y <= a.y + L.span / 2 && !run.used.has(e.t));
+      if (win.length < 3) continue;
+      const set = [a].concat(pick(freshPick(win, 10, SK.chrono), 3)).sort((x, y) => x.y - y.y);
       if (set.every((e, i) => !i || e.y - set[i - 1].y >= L.gap)) { set.forEach((e) => run.used.add(e.t)); return set; }
     }
     return pick(EVENTS, 4);
@@ -2015,6 +2080,7 @@
     if (run.pos >= run.n) return modeEnd('chrono', run);
     const set = chronoSet(run), order = set.slice().sort((a, b) => a.y - b.y), cards = shuffle(set);
     const picked = [];
+    set.forEach((e) => seenHit(SK.chrono(e)));
     qref({ item: 'chrono', kind: 'chrono', ans: order.map((e) => e.t + ' — ' + yearStr(e.y)).join('; ') });
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.n) + _t('</div><div class="task"><div class="card q-card"><div class="q-text" style="font-size:20px">Нажимай по порядку:<br>от самого древнего к новому</div></div><div class="chrono"></div><div class="feedback"></div></div></div>')));
     scr.querySelector('.iconbtn').onclick = renderMap;
@@ -2080,11 +2146,12 @@
 
   // ---------- «Угадай год»: slider estimate ----------
   const YEAR_ERA = (y) => (y >= 1800 ? { lo: 1750, hi: 2025, tol: 40 } : y >= 1400 ? { lo: 1350, hi: 1850, tol: 120 } : y >= 0 ? { lo: 0, hi: 1500, tol: 300 } : { lo: -3500, hi: 500, tol: 1000 });
-  function startYear() { renderYear({ pos: 0, score: 0, n: 8, exact: 0, list: easyFirst(pick(EVENTS, 8)) }); }
+  function startYear() { renderYear({ pos: 0, score: 0, n: 8, exact: 0, list: easyFirst(freshPick(EVENTS, 8, SK.year)) }); }
   function renderYear(run) {
     if (run.pos >= run.n) return yearEnd(run);
     const ev = run.list[run.pos], E = YEAR_ERA(ev.y);
     let v = Math.round((E.lo + E.hi) / 2);
+    seenHit(SK.year(ev));
     qref({ item: 'timeline:' + ev.t, kind: 'year', ans: yearStr(ev.y) });
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.n) + _t('</div><div class="task"><div class="card q-card"><div class="sub">В каком году?</div><div class="q-text" style="font-size:20px">') + ev.e + ' ' + esc(ev.t) + '</div></div><div class="card yg"><div class="yg-val"></div><input type="range" min="' + E.lo + '" max="' + E.hi + '" step="1" value="' + v + '"' + (TEST ? ' data-y="' + ev.y + '"' : '') + '><div class="yg-ends"><span>' + yearStr(E.lo) + '</span><span>' + yearStr(E.hi) + _t('</span></div><div class="yg-steps"><button class="btn c3" data-d="-10">−10</button><button class="btn c3" data-d="-1">−1</button><button class="btn c3" data-d="1">+1</button><button class="btn c3" data-d="10">+10</button></div></div><button class="btn primary yg-go">Ответить</button><div class="feedback"></div></div></div>')));
     scr.querySelector('.iconbtn').onclick = () => renderModeIntro('chrono');
@@ -2128,7 +2195,7 @@
 
 
   // ---------- «Кто сказал?»: famous quotes ----------
-  function startQuotes() { renderQuote({ pos: 0, score: 0, streak: 0, right: 0, list: easyFirst(pick(QUOTES, 10)) }); }
+  function startQuotes() { renderQuote({ pos: 0, score: 0, streak: 0, right: 0, list: easyFirst(freshPick(QUOTES, 10, SK.quote)) }); }
   function renderQuote(run) {
     if (run.pos >= run.list.length) return quoteEnd(run);
     const q = run.list[run.pos];
@@ -2136,6 +2203,7 @@
     let pool = [...new Set(QUOTES.filter((x) => fam(x.g) === fam(q.g) && x.a !== q.a).map((x) => x.a))];
     if (pool.length < 3) pool = [...new Set(QUOTES.filter((x) => x.a !== q.a).map((x) => x.a))];
     const opts = shuffle([q.a].concat(pick(pool, 3)));
+    seenHit(SK.quote(q));
     qref({ item: 'quotes:' + q.a, kind: 'quote', ans: q.a, opts, why: q.s });
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.list.length) + _t('</div><div class="task"><div class="card q-card tf-card"><div class="sub">Кто сказал или написал?</div><div class="q-text">«') + esc(q.q.replace(/[.]$/, '')) + '»</div></div><div class="answers"></div><div class="tf-out"></div></div></div>'));
     scr.querySelector('.iconbtn').onclick = () => renderModeIntro('quote');
@@ -2187,14 +2255,13 @@
     show(scr);
   }
   function startTruth() {
-    const seen = state.truthSeen || {};
-    const fresh = shuffle(TRUTH.filter((f) => !seen[f.t])), old = shuffle(TRUTH.filter((f) => seen[f.t]));
-    renderTruth({ pos: 0, score: 0, streak: 0, lives: 3, right: 0, list: fresh.concat(old) });
+    renderTruth({ pos: 0, score: 0, streak: 0, lives: 3, right: 0, list: freshFirst(TRUTH, SK.truth) });
   }
   function renderTruth(run) {
     if (run.lives <= 0 || run.pos >= run.list.length) return truthEnd(run);
     const f = run.list[run.pos];
     const mult = run.streak >= 6 ? 3 : run.streak >= 3 ? 2 : 1;
+    seenHit(SK.truth(f));
     qref({ item: 'truth:' + f.t.slice(0, 60), kind: 'truth', ans: f.ok ? _t('правда') : _t('выдумка'), why: f.w });
     const hearts = '❤️'.repeat(run.lives) + '🤍'.repeat(3 - run.lives);
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button><div class="ladder-top"><span class="pill lives">' + hearts + '</span><span>' + (mult > 1 ? '🔥 ×' + mult : '№ ' + (run.pos + 1)) + '</span><b>⭐ ' + run.score + '</b></div></div><div class="task"><div class="card q-card tf-card"><div class="sub">' + esc(f.c) + '</div><div class="q-text">' + esc(f.t) + '</div></div><div class="tf-btns"><button class="btn c2"' + (TEST && f.ok ? ' data-ok' : '') + _t('>✅ Правда</button><button class="btn c0"') + (TEST && !f.ok ? ' data-ok' : '') + _t('>🎭 Выдумка</button></div><div class="tf-out"></div></div></div>')));
@@ -2284,7 +2351,7 @@
     for (let g = 0; g < 400 && list.length < 10; g++) {
       const t = one(L.tiers), cand = GALLERY.map((x, i) => i).filter((i) => GALLERY[i].tier === t && !used.has(i));
       if (!cand.length) continue;
-      const i = one(cand); used.add(i); list.push(i);
+      const i = freshPick(cand, 1, (x) => SK.gallery(GALLERY[x]))[0]; used.add(i); list.push(i);
     }
     renderGallery({ lv, pos: 0, score: 0, streak: 0, right: 0, list });
   }
@@ -2292,6 +2359,7 @@
     if (run.pos >= run.list.length) return galleryEnd(run);
     const L = GAL_LV[run.lv], i = run.list[run.pos], p = GALLERY[i], Q = galQuestion(i, L);
     const opts = shuffle(Q.opts);
+    seenHit(SK.gallery(p));
     qref({ item: 'gallery:' + (p.id || p.t), kind: 'gallery', ans: Q.right, opts: Q.opts, why: p.f });
     const scr = sky($('<div class="screen"><div class="topbar"><button class="iconbtn">✕</button>' + modeTop(run, run.list.length) + '</div><div class="task gal-task"><div class="card q-card">' + galPic(i) + '<div class="q-text">' + esc(Q.q) + '</div></div><div class="answers"></div><div class="gal-fact"></div></div></div>'));
     scr.querySelector('.iconbtn').onclick = renderGalleryIntro;
@@ -2626,6 +2694,7 @@
     Object.keys(state.srs).forEach((k) => { if (!k.includes(':')) { state.srs['flags:' + k] = state.srs[k]; delete state.srs[k]; } });
     if (/reset/.test(location.hash)) { state = fresh(); save(); }
     keepOpened();
+    if (!SEEN.n && state.truthSeen) TRUTH.forEach((f) => { if (state.truthSeen[f.t]) seenHit(SK.truth(f)); });
     const m = location.hash.match(/lvl(\d+)/);
     if (m) { let xp = 0; for (let i = 1; i < +m[1]; i++) xp += 100 + (i - 1) * 50; state.xp = Math.max(state.xp, xp); save(); }
     Object.keys(ART).forEach((k) => { if (k.startsWith('arch_')) ARCH_ART[k.slice(5)] = ART[k]; });
@@ -2638,6 +2707,7 @@
   window.ISL = {
     get state() { return state; }, save, addXp, level, checkAchievements, levelUp, toast, $, esc, shuffle, pick, one, show, sky, navbar,
     renderMap, renderLeague, leagueMini, leagueNews, leagueTier, avatar, TIERS, anyTask, harden, choice, validKey, srsHit, questEvent, plural, stopArena, seeded, today, dayKey,
+    seenAt, seenHit, seenTask, resetSeen: () => { SEEN.n = 0; SEEN.m = {}; }, taskKey, freshFirst, freshPick, freshKeys, keySeen, SK, withCore, get CORE() { return CORE; },
     taskLv, keysLv, tasksAt, byLevel, cardLvs, keyLv, baseKey, splitKey, statHit, genLv, LV_NAMES, TOURN_LEVELS, TRIAL_LVS, DAILY_LVS, LADDER_LVS, buildTasks, masterTasks, qBase, cleanTasks, openDecks,
     FLAG_SAME, get COUNTRIES() { return COUNTRIES; }, weekStartDate, dkey, maybeInterstitial, whyOf, renderTourn, tournRow, rewarded, flag, nm, TEST, LESSONS, DECKS, ISL, T, FACTS, RIVALS, ACH, MT,
     isOpen, unlockLv, HUB_UNLOCK, yearStr,

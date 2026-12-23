@@ -23,7 +23,7 @@
     const mine = scr.querySelector('.vs img'); if (mine) mine.outerHTML = I.avatar('vsa');
     const re = scr.querySelector('.vs .re'); if (re && them != null) re.outerHTML = I.avatar('vsa', them);
   }
-  function withSeed(seed, fn) { const orig = Math.random; Math.random = I.seeded(String(seed)); try { return fn(); } finally { Math.random = orig; } }
+  function withSeed(seed, fn) { const orig = Math.random; Math.random = I.seeded(String(seed)); try { return I.withCore(fn); } finally { Math.random = orig; } }
   const randSeed = () => Math.floor(Math.random() * 2176782336).toString(36);
   function allDecks() { return I.DECKS.filter((d) => I.LESSONS[d] && I.T[d]); }
   function deckKeys(d, maxDiff, minDiff) {
@@ -40,17 +40,30 @@
   fetch('data/shared.json').then((r) => r.json()).then((j) => (SHARED = j)).catch(() => null);
   const COMMON_DECKS = ['flags', 'capitals', 'geo', 'money', 'bigger', 'math'];
   function isShared(k) { const [d, id] = I.splitKey(I.baseKey ? I.baseKey(k) : k); return COMMON_DECKS.includes(d) || !!(SHARED && SHARED[d] && SHARED[d].includes(id)); }
+  // usePast: choose by what this player has already seen; off where every phone must get the same set
+  let usePast = true;
+  function samePick(fn) { usePast = false; try { return fn(); } finally { usePast = true; } }
   function pickKeys(lvs, decks, used, shared) {
+    return shared ? I.withCore(() => pickKeys1(lvs, decks, used, shared)) : pickKeys1(lvs, decks, used);
+  }
+  function pickKeys1(lvs, decks, used, shared) {
     if (!SHARED) shared = false; // список общих карточек ещё не загрузился: как раньше
     used = used || new Set();
     decks = decks || allDecks();
     if (shared) decks = decks.filter((d) => COMMON_DECKS.includes(d) || (SHARED && SHARED[d]));
+    // a theme at random among those with a question the player has not seen; when there are none, the theme and
+    // the card seen longest ago (memory of shown questions: app.js)
     const from = (want) => {
+      let best = null, at = Infinity;
       for (const d of shuffle(decks.slice())) {
         const ks = I.keysLv([d], want, want).filter((k) => !used.has(k) && (!shared || isShared(k)));
-        if (ks.length) { const k = one(ks); used.add(k); return k + '@' + want; }
+        if (!ks.length) continue;
+        const k = usePast ? I.freshKeys(ks, want, want)[0] : one(ks), s = usePast ? I.keySeen(k, want, want) : 0;
+        if (s < at) { best = k; at = s; }
+        if (!s) break;
       }
-      return null;
+      if (best) used.add(best);
+      return best && best + '@' + want;
     };
     return lvs.map((lv) => {
       for (let w = lv; w <= 4; w++) { const k = from(w); if (k) return k; }
@@ -95,6 +108,7 @@
   function ask(o, cb) {
     stopAll();
     const t = o.t;
+    if (I.seenTask) I.seenTask(t);
     window.ISL_Q = { item: t.item || '', kind: t.kind, ans: t.right, opts: t.kind === 'choice' ? t.opts.map((x) => x.text) : null, why: I.whyOf ? I.whyOf(t) : '' };
     const scr = sky($('<div class="screen cmp-q">' + topbar('x', o.top) + (o.time ? '<div class="tclock"><i style="animation-duration:' + o.time + 's"></i></div>' : '') + (o.under || '') + '<div class="task"><div class="card q-card">' + t.q + '</div>' + (o.pre || '') + '<div class="' + (t.kind === 'grid' ? 'flaggrid' + (t.opts.length === 2 ? ' two' : '') : 'answers') + '"></div><div class="feedback"></div></div></div>'));
     const box = scr.querySelector('.answers,.flaggrid');
@@ -316,7 +330,34 @@
 
   // ---------- 1. Вопросы дня для всех ----------
   const QOTD_DIFFS = [1, 1, 2, 2, 2, 3, 3, 3, 4, 4];
-  function qotdSet(day) { return withSeed('qotd:' + day, () => ({ keys: pickKeys(QOTD_DIFFS), seed: 'qd' + day })); }
+  // The same set for every player, and no card comes back within 30 days. Days go in blocks of 30: a block uses one
+  // half of all cards (even and odd blocks take different halves) and inside a block no card is taken twice.
+  const QOTD_BLOCK = 30;
+  let qotdMemo = {};
+  function qotdBlock(b) {
+    if (qotdMemo[b]) return qotdMemo[b];
+    return (qotdMemo[b] = withSeed('qotdb:' + b, () => samePick(() => {
+      const half = (k) => { let h = 0; for (const c of k) h = (h * 31 + c.charCodeAt(0)) >>> 0; return (h >>> 3) % 2; };
+      const decks = allDecks(), at = {}, used = new Set();
+      [1, 2, 3, 4].forEach((lv) => decks.forEach((d) => (at[d + lv] = shuffle(I.keysLv([d], lv, lv).filter((k) => d === 'math' || half(k) === ((b % 2) + 2) % 2)))));
+      return Array.from({ length: QOTD_BLOCK }, () => {
+        const today = new Set();
+        return QOTD_DIFFS.map((lv) => {
+          for (const again of [false, true]) for (const d of shuffle(decks)) {
+            if (today.has(d)) continue;
+            const L = at[d + lv], i = L.findIndex((k) => again || !used.has(k));
+            if (i < 0) continue;
+            const k = L.splice(i, 1)[0]; used.add(k); today.add(d); return k + '@' + lv;
+          }
+          return 'flags:fr@1';
+        });
+      });
+    })));
+  }
+  function qotdSet(day) {
+    const [y, m, d] = day.split('-').map(Number), n = Math.floor(Date.UTC(y, m - 1, d) / 86400000);
+    return { keys: qotdBlock(Math.floor(n / QOTD_BLOCK))[n % QOTD_BLOCK], seed: 'qd' + day };
+  }
   const qotd = () => S().qotd || (S().qotd = {});
   function qotdStreak() { let s = 0; for (let i = 0; i < 400; i++) { if (qotd()[I.dayKey(i)]) s++; else if (i > 0) break; } return s; }
   const ruDate = (day) => { const [y, m, d] = day.split('-'); return d.padStart(2, '0') + '.' + m.padStart(2, '0'); };
@@ -975,13 +1016,21 @@
   const MX_LENS = [4, 6, 8];
   const mixTotal = (r) => r.reduce((s, x) => s + x, 0) + (r.length ? r[r.length - 1] : 0); // вся игра: финал ×2
   const mixPart = (r, N) => (r.length >= N ? mixTotal(r.slice(0, N)) : r.reduce((s, x) => s + x, 0)); // счёт по ходу игры
-  const mixData = () => I.MIXDATA || { RIDDLES: [], EVENTS: [], TRUTH: [], QUOTES: [] };
+  // friends may have an older version: rounds use only the content every version has (entries without n: 1 stand first)
+  let mixCore = null, mixFrom = null;
+  const mixData = () => {
+    const M = I.MIXDATA; if (!M) return { RIDDLES: [], EVENTS: [], TRUTH: [], QUOTES: [] };
+    if (mixFrom !== M.TRUTH) { mixFrom = M.TRUTH; mixCore = {}; Object.keys(M).forEach((k) => (mixCore[k] = M[k].filter((x) => !x.n))); }
+    return mixCore;
+  };
+  const MX_SEEN = { t: 'truth', q: 'quote', r: 'riddle', y: 'year', c: 'chrono' };
   const MX_PAIR_DECKS = { f: 'flags', c: 'capitals', m: 'money' };
 
   // ---- план игры ----
   function idxPick(list, n, used, tag, filt) {
     const all = list.map((x, i) => i).filter((i) => !used.has(tag + i) && (!filt || filt(list[i])));
-    const got = I.pick(all.length >= n ? all : list.map((x, i) => i), n);
+    const src = all.length >= n ? all : list.map((x, i) => i);
+    const got = usePast ? I.freshPick(src, n, (i) => I.SK[MX_SEEN[tag]](list[i])) : I.pick(src, n);
     got.forEach((i) => used.add(tag + i));
     return got.sort((a, b) => (list[a].lv || 2) - (list[b].lv || 2));
   }
@@ -991,7 +1040,7 @@
       const a = one(E);
       const win = E.map((e, i) => i).filter((i) => E[i].y >= a.y && !used.has('c' + i));
       if (win.length < 4) continue;
-      const set = I.pick(win, 4).sort((x, y) => E[x].y - E[y].y);
+      const set = (usePast && g < 100 ? I.freshPick(win, 4, (i) => I.SK.chrono(E[i])) : I.pick(win, 4)).sort((x, y) => E[x].y - E[y].y);
       if (set.every((e, i) => !i || E[e].y - E[set[i - 1]].y >= 80)) { set.forEach((i) => used.add('c' + i)); return set; }
     }
     return I.pick(E.map((e, i) => i), 4);
@@ -1065,7 +1114,7 @@
     const D = mixData(), list = { truth: D.TRUTH, quote: D.QUOTES, riddle: D.RIDDLES, year: D.EVENTS, chrono: D.EVENTS }[R.g];
     const same = R.g === 'truth' || lang === LANG;
     if (same && R.x.length && R.x.every((i) => i < list.length)) return R.x;
-    return withSeed(seed + ':loc:' + ri, () => { const used = new Set(); return makeRound(R.g, used).x; });
+    return withSeed(seed + ':loc:' + ri, () => samePick(() => makeRound(R.g, new Set()).x));
   }
 
   // ---- экран выбора формата ----
@@ -1167,7 +1216,7 @@
         const q = Q[i];
         let pool = [...new Set(Q.filter((x) => fam(x.g) === fam(q.g) && x.a !== q.a).map((x) => x.a))];
         if (pool.length < 3) pool = [...new Set(Q.filter((x) => x.a !== q.a).map((x) => x.a))];
-        return I.choice('quotes:' + q.a, _t('<div class="sub">Кто сказал или написал?</div>') + '<div class="q-text">' + window.L10N.q[0] + esc(q.q.replace(/[.]$/, '')) + window.L10N.q[1] + '</div>', q.a, I.pick(pool, 3), { why: q.s });
+        return I.choice('quotes:' + q.a, _t('<div class="sub">Кто сказал или написал?</div>') + '<div class="q-text">' + window.L10N.q[0] + esc(q.q.replace(/[.]$/, '')) + window.L10N.q[1] + '</div>', q.a, I.pick(pool, 3), { why: q.s, sk: I.SK.quote(q) });
       }));
       askSeries(ctx, tasks, QSEC, (ok) => (ok ? 25 : 0), done, { after: (i) => '<br><small>' + esc(Q[idx[i]].s || '') + '</small>' });
     },
@@ -1178,6 +1227,7 @@
         stopAll();
         if (i >= idx.length) return done(rs);
         const f = T[idx[i]];
+        I.seenHit(I.SK.truth(f));
         window.ISL_Q = { item: 'truth:' + f.t.slice(0, 60), kind: 'truth', ans: f.ok ? _t('правда') : _t('выдумка'), why: f.w };
         const scr = mxScreen(ctx, rs, (i + 1) + '/' + idx.length, SEC, '<div class="card q-card tf-card"><div class="sub">' + esc(f.c) + '</div><div class="q-text">' + esc(f.t) + '</div></div><div class="tf-btns"><button class="btn c2"' + (I.TEST && f.ok ? ' data-ok' : '') + _t('>✅ Правда</button><button class="btn c0"') + (I.TEST && !f.ok ? ' data-ok' : '') + _t('>🎭 Выдумка</button></div><div class="tf-out"></div>'));
         scr.querySelector('.iconbtn').onclick = () => ctx.quit();
@@ -1209,6 +1259,7 @@
         if (i >= idx.length) return done(rs);
         const r = RD[idx[i]];
         const opts = withSeed(ctx.seed + ':' + i, () => shuffle([r.a].concat(I.pick(RD.filter((x) => x.cat === r.cat && x.a !== r.a).map((x) => x.a), 3))));
+        I.seenHit(I.SK.riddle(r));
         window.ISL_Q = { item: 'riddle:' + r.a, kind: 'riddle', ans: r.a, opts, why: r.clues.join(' / ') };
         let shown = 1, locked = false;
         const scr = mxScreen(ctx, rs, (i + 1) + '/' + idx.length, SEC, _t('<div class="card q-card riddle"><div class="sub">Загадка · ') + esc(String(r.cat).toLowerCase()) + _t('</div><div class="clues"></div><button class="btn c3 more">Ещё подсказка</button></div><div class="answers"></div>'));
@@ -1241,6 +1292,7 @@
         if (i >= sets.length) return done(rs);
         const set = sets[i].map((k) => E[k]), order = set.slice().sort((a, b) => a.y - b.y);
         const cards = withSeed(ctx.seed + ':' + i, () => shuffle(set.slice()));
+        set.forEach((e) => I.seenHit(I.SK.chrono(e)));
         window.ISL_Q = { item: 'chrono', kind: 'chrono', ans: order.map((e) => e.t + ' — ' + I.yearStr(e.y)).join('; ') };
         const picked = [];
         const scr = mxScreen(ctx, rs, (i + 1) + '/' + sets.length, SEC, _t('<div class="card q-card"><div class="q-text" style="font-size:19px">Нажимай по порядку:<br>от самого древнего к новому</div></div><div class="chrono"></div>'));
@@ -1290,6 +1342,7 @@
         if (i >= idx.length) return done(rs);
         const ev = E[idx[i]], Er = ERA(ev.y);
         let v = Math.round((Er.lo + Er.hi) / 2);
+        I.seenHit(I.SK.year(ev));
         window.ISL_Q = { item: 'timeline:' + ev.t, kind: 'year', ans: I.yearStr(ev.y) };
         const scr = mxScreen(ctx, rs, (i + 1) + '/' + idx.length, SEC, _t('<div class="card q-card"><div class="sub">В каком году?</div><div class="q-text" style="font-size:20px">') + ev.e + ' ' + esc(ev.t) + '</div></div><div class="card yg"><div class="yg-val"></div><input type="range" min="' + Er.lo + '" max="' + Er.hi + '" step="1" value="' + v + '"' + (I.TEST ? ' data-y="' + ev.y + '"' : '') + '><div class="yg-ends"><span>' + I.yearStr(Er.lo) + '</span><span>' + I.yearStr(Er.hi) + _t('</span></div><div class="yg-steps"><button class="btn c3" data-d="-10">−10</button><button class="btn c3" data-d="-1">−1</button><button class="btn c3" data-d="1">+1</button><button class="btn c3" data-d="10">+10</button></div></div><button class="btn primary yg-go">Ответить</button>'));
         scr.querySelector('.iconbtn').onclick = () => ctx.quit();
@@ -1486,5 +1539,5 @@
       if (!ok) toast(_t('Ссылка на вызов повреждена'));
     }
   }
-  window.Compete = { hub, boot, openLink, kit: { ask, pickKeys, taskFor, feedback, topbar, titleBar, reward, stopAll, later, confirmQuit, modal }, _test: { pickKeys, taskFor, withSeed, b64e, b64d, parseLink, qotdSet, rScore, QOTD_DIFFS, DUEL_DIFFS, BET_DIFFS, MG, buildPlan, packPlan, unpackPlan, packDuel, unpackDuel, playMix, mixTotal, renderFormat, openDuel, duelUrl } };
+  window.Compete = { hub, boot, openLink, kit: { ask, pickKeys, taskFor, feedback, topbar, titleBar, reward, stopAll, later, confirmQuit, modal }, _test: { mixData, pickKeys, taskFor, withSeed, b64e, b64d, parseLink, qotdSet, rScore, QOTD_DIFFS, DUEL_DIFFS, BET_DIFFS, MG, buildPlan, packPlan, unpackPlan, packDuel, unpackDuel, playMix, mixTotal, renderFormat, openDuel, duelUrl } };
 })();
