@@ -28,6 +28,17 @@
         "Troia"
        ],
        "lv": 2
+      },
+      {
+       "q": "O que ganhavam os vencedores na antiga Olímpia?",
+       "a": "Uma coroa de oliveira",
+       "w": [
+        "Uma medalha de ouro",
+        "Um saco de prata",
+        "Uma taça"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -68,6 +79,17 @@
         "Estocolmo"
        ],
        "lv": 3
+      },
+      {
+       "q": "Quantos anéis tem a bandeira olímpica?",
+       "a": "Cinco",
+       "w": [
+        "Três",
+        "Quatro",
+        "Sete"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -108,6 +130,18 @@
         "Ela não é levada"
        ],
        "lv": 2
+      },
+      {
+       "q": "Em que Jogos houve pela primeira vez o revezamento da tocha?",
+       "a": "Em Berlim 1936",
+       "w": [
+        "Em Atenas 1896",
+        "Em Paris 1924",
+        "Em Moscou 1980"
+       ],
+       "x": "O fogo ardia no estádio desde 1928, mas trazê-lo de Olímpia foi ideia do alemão Carl Diem.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 2,
@@ -148,6 +182,18 @@
         "Mais forte ainda"
        ],
        "lv": 2
+      },
+      {
+       "q": "Em que língua está o lema olímpico «Citius, Altius, Fortius»?",
+       "a": "Em latim",
+       "w": [
+        "Em francês",
+        "Em grego",
+        "Em italiano"
+       ],
+       "x": "Coubertin o propôs, e ele era de seu amigo, o padre Henri Didon.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 3,
@@ -188,6 +234,17 @@
         "Lake Placid"
        ],
        "lv": 3
+      },
+      {
+       "q": "Que cidade russa recebeu os Jogos de Inverno de 2014?",
+       "a": "Sochi",
+       "w": [
+        "Kazan",
+        "Moscou",
+        "Murmansk"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -228,6 +285,17 @@
         "De ferro"
        ],
        "lv": 2
+      },
+      {
+       "q": "Que medalha recebe o vencedor?",
+       "a": "A de ouro",
+       "w": [
+        "A de prata",
+        "A de bronze",
+        "A de platina"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 5,
@@ -273,6 +341,17 @@
         "Ninguém"
        ],
        "lv": 1
+      },
+      {
+       "q": "Quanto dura um jogo de futebol sem os acréscimos?",
+       "a": "90 minutos",
+       "w": [
+        "40 minutos",
+        "60 minutos",
+        "120 minutos"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -313,6 +392,18 @@
         "Um reitor de universidade"
        ],
        "lv": 2
+      },
+      {
+       "q": "A que altura fica a cesta de basquete?",
+       "a": "A 3,05 m",
+       "w": [
+        "A 2,50 m",
+        "A 4 m",
+        "A 3,50 m"
+       ],
+       "x": "São dez pés. Nessa altura James Naismith pregou cestos na galeria do ginásio, e nada mudou desde então.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -353,6 +444,17 @@
         "9"
        ],
        "lv": 2
+      },
+      {
+       "q": "De que é o disco do hóquei no gelo?",
+       "a": "De borracha",
+       "w": [
+        "De ferro",
+        "De madeira",
+        "De gelo"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -393,6 +495,17 @@
         "8"
        ],
        "lv": 2
+      },
+      {
+       "q": "Quantos toques um time de vôlei pode dar antes de passar a bola?",
+       "a": "Três",
+       "w": [
+        "Um",
+        "Dois",
+        "Cinco"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -432,7 +545,20 @@
         "11",
         "3"
        ],
-       "lv": 3
+       "lv": 3,
+       "o": 1
+      },
+      {
+       "q": "Quantos passos se pode dar com a bola na mão no handebol?",
+       "a": "Três",
+       "w": [
+        "Um",
+        "Cinco",
+        "Quantos quiser"
+       ],
+       "x": "Mais de três é falta, por isso os jogadores quicam ou passam depressa.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 10,
@@ -473,6 +599,18 @@
         "Apagão"
        ],
        "lv": 2
+      },
+      {
+       "q": "Qual é o nome oficial do Maracanã?",
+       "a": "Estádio Jornalista Mário Filho",
+       "w": [
+        "Estádio Nacional Mané Garrincha",
+        "Estádio Rei Pelé",
+        "Estádio Getúlio Vargas"
+       ],
+       "lv": 4,
+       "x": "O jornalista fez campanha para construir o estádio naquele lugar. Ele era irmão do escritor Nelson Rodrigues.",
+       "n": 1
       }
      ],
      "qh": {
@@ -517,6 +655,18 @@
         "Qualquer cor"
        ],
        "lv": 1
+      },
+      {
+       "q": "Como se chama no tênis o empate em 40 a 40?",
+       "a": "Iguais",
+       "w": [
+        "Tablas",
+        "Afogado",
+        "Match point"
+       ],
+       "x": "Depois é preciso ganhar dois pontos seguidos para levar o game.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -557,6 +707,17 @@
         "O cavalo"
        ],
        "lv": 1
+      },
+      {
+       "q": "Que peça de xadrez anda em forma de L?",
+       "a": "O cavalo",
+       "w": [
+        "O bispo",
+        "A torre",
+        "O peão"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -597,6 +758,17 @@
         "Golfinho"
        ],
        "lv": 1
+      },
+      {
+       "q": "Quanto mede de comprimento uma piscina olímpica?",
+       "a": "50 metros",
+       "w": [
+        "25 metros",
+        "100 metros",
+        "33 metros"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -637,6 +809,18 @@
         "Flautas"
        ],
        "lv": 2
+      },
+      {
+       "q": "Quantas ginastas se apresentam numa série de conjunto da rítmica?",
+       "a": "Cinco",
+       "w": [
+        "Duas",
+        "Oito",
+        "Doze"
+       ],
+       "x": "As cinco lançam e pegam os aparelhos juntas, então um erro aparece na hora.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 15,
@@ -677,6 +861,17 @@
         "Com tambores"
        ],
        "lv": 1
+      },
+      {
+       "q": "Que tipo de patinação se parece com a dança de salão?",
+       "a": "A dança no gelo",
+       "w": [
+        "A patinação de velocidade",
+        "O curling em dupla",
+        "O short track"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 16,
@@ -717,6 +912,18 @@
         "De Olímpia a Esparta"
        ],
        "lv": 2
+      },
+      {
+       "q": "Quem correu primeiro a distância da maratona em menos de duas horas, num evento especial de 2019?",
+       "a": "Eliud Kipchoge",
+       "w": [
+        "Usain Bolt",
+        "Mo Farah",
+        "Kenenisa Bekele"
+       ],
+       "x": "Em Viena equipes de corredores se revezavam para ajudá-lo, por isso 1:59:40 não valeu como recorde.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -762,6 +969,17 @@
         "Brasil"
        ],
        "lv": 1
+      },
+      {
+       "q": "Que apelido os jornalistas deram a Usain Bolt?",
+       "a": "Raio",
+       "w": [
+        "Pantera",
+        "Foguete",
+        "Furacão"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -802,6 +1020,18 @@
         "50"
        ],
        "lv": 3
+      },
+      {
+       "q": "Quantos ouros Michael Phelps ganhou nos Jogos de Pequim 2008?",
+       "a": "Oito",
+       "w": [
+        "Cinco",
+        "Seis",
+        "Doze"
+       ],
+       "x": "Ele superou Mark Spitz, que ganhou sete ouros em Munique em 1972.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -842,6 +1072,18 @@
         "Itália"
        ],
        "lv": 2
+      },
+      {
+       "q": "Em que clube brasileiro Pelé jogou por 18 anos?",
+       "a": "No Santos",
+       "w": [
+        "No Flamengo",
+        "No Corinthians",
+        "No Cruzeiro"
+       ],
+       "x": "Ele chegou à Vila Belmiro com 15 anos, em 1956. No fim da carreira jogou no Cosmos, de Nova York.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 20,
@@ -882,6 +1124,17 @@
         "No escuro"
        ],
        "lv": 2
+      },
+      {
+       "q": "De que cor era o capacete de Ayrton Senna?",
+       "a": "Amarelo, com faixas verde e azul",
+       "w": [
+        "Vermelho, com faixas pretas e brancas",
+        "Todo preto",
+        "Branco, com bolinhas"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -921,6 +1174,18 @@
         "Mais de 1 metro"
        ],
        "lv": 2
+      },
+      {
+       "q": "Em que cidade nasceu a saltadora com vara Yelena Isinbayeva?",
+       "a": "Em Volgogrado",
+       "w": [
+        "Em Sochi",
+        "Em Omsk",
+        "Em Kazan"
+       ],
+       "x": "Quando menina fazia ginástica, mas cresceu demais, e o treinador a levou para o salto com vara.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -961,6 +1226,17 @@
         "O Mont Blanc"
        ],
        "lv": 1
+      },
+      {
+       "q": "Como se chama o povo que vive perto do Everest e guia os alpinistas?",
+       "a": "Xerpas",
+       "w": [
+        "Gaúchos",
+        "Berberes",
+        "Samurais"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1006,6 +1282,17 @@
         "Um disco"
        ],
        "lv": 1
+      },
+      {
+       "q": "O que se passa nos esquis para deslizarem?",
+       "a": "Cera",
+       "w": [
+        "Sabão",
+        "Manteiga",
+        "Cola"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1046,6 +1333,17 @@
         "Leva cartão amarelo"
        ],
        "lv": 1
+      },
+      {
+       "q": "Em que duas posições os biatletas atiram?",
+       "a": "Deitados e em pé",
+       "w": [
+        "Sentados e em pé",
+        "Deitados e de joelhos",
+        "Correndo e deitados"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 25,
@@ -1086,6 +1384,18 @@
         "Com as mãos"
        ],
        "lv": 1
+      },
+      {
+       "q": "Quanto pesa mais ou menos uma pedra de curling?",
+       "a": "19 quilos",
+       "w": [
+        "3 quilos",
+        "8 quilos",
+        "50 quilos"
+       ],
+       "x": "No máximo 19,96 quilos. Ela é empurrada no gelo pela alça.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 26,
@@ -1126,6 +1436,18 @@
         "Numa estrada"
        ],
        "lv": 1
+      },
+      {
+       "q": "Com que o piloto dirige o bobsled?",
+       "a": "Com duas cordas",
+       "w": [
+        "Com volante de carro",
+        "Com o freio",
+        "Com a voz"
+       ],
+       "x": "Ele puxa argolas presas a duas cordas, e as lâminas da frente viram. Quem freia é o último da equipe.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 27,
@@ -1166,6 +1488,18 @@
         "Numa pista de patinação"
        ],
        "lv": 1
+      },
+      {
+       "q": "Como se chama a canaleta em forma de U para manobras de snowboard?",
+       "a": "Halfpipe",
+       "w": [
+        "Slalom",
+        "Big air",
+        "Rink"
+       ],
+       "x": "Em inglês quer dizer «meio tubo». Os atletas voam vários metros acima das bordas.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1206,6 +1540,17 @@
         "Meio metro"
        ],
        "lv": 2
+      },
+      {
+       "q": "Onde o saltador de esqui leva os braços durante o voo?",
+       "a": "Junto ao corpo",
+       "w": [
+        "Para a frente",
+        "Abertos como asas",
+        "Acima da cabeça"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1251,6 +1596,17 @@
         "Só depois de um jogo"
        ],
        "lv": 1
+      },
+      {
+       "q": "Que exercício serve de aquecimento?",
+       "a": "Círculos com os braços",
+       "w": [
+        "Levantar uma barra pesada",
+        "Um salto de paraquedas",
+        "Uma maratona"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1291,6 +1647,17 @@
         "Nada"
        ],
        "lv": 1
+      },
+      {
+       "q": "O que o corpo perde no suor além de água?",
+       "a": "Sal",
+       "w": [
+        "Açúcar",
+        "Vitamina A",
+        "Osso"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1331,6 +1698,17 @@
         "Maculelê"
        ],
        "lv": 2
+      },
+      {
+       "q": "Que instrumento de uma corda só comanda a roda de capoeira?",
+       "a": "O berimbau",
+       "w": [
+        "O cavaquinho",
+        "A viola",
+        "A cuíca"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1370,6 +1748,18 @@
         "Salto alto"
        ],
        "lv": 2
+      },
+      {
+       "q": "Quem criou o judô em 1882?",
+       "a": "Jigoro Kano",
+       "w": [
+        "Masutatsu Oyama",
+        "Gichin Funakoshi",
+        "Morihei Ueshiba"
+       ],
+       "x": "Kano tirou os golpes perigosos da luta antiga e abriu a escola Kodokan. Funakoshi divulgou o caratê e Ueshiba, o aikidô.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 33,
@@ -1410,6 +1800,18 @@
         "A verde"
        ],
        "lv": 1
+      },
+      {
+       "q": "Em que ilha japonesa o caratê se formou?",
+       "a": "Em Okinawa",
+       "w": [
+        "Em Hokkaido",
+        "Em Shikoku",
+        "Em Sado"
+       ],
+       "x": "Em Okinawa se juntaram técnicas locais e artes marciais chinesas.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 34,
@@ -1450,6 +1852,17 @@
         "Levar a bola para casa"
        ],
        "lv": 1
+      },
+      {
+       "q": "O que o juiz mostra a um jogador por jogada violenta?",
+       "a": "Um cartão",
+       "w": [
+        "Uma bandeira",
+        "Um apito",
+        "Um livro"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 35,
@@ -1495,6 +1908,17 @@
         "A cada cinco anos"
        ],
        "lv": 1
+      },
+      {
+       "q": "Que país recebeu a Copa do Mundo masculina de 2018?",
+       "a": "Rússia",
+       "w": [
+        "Brasil",
+        "Catar",
+        "Alemanha"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1535,6 +1959,17 @@
         "Mais finais apitadas"
        ],
        "lv": 2
+      },
+      {
+       "q": "Que número Marta usava na Seleção Brasileira?",
+       "a": "10",
+       "w": [
+        "1",
+        "7",
+        "9"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1574,6 +2009,18 @@
         "«O milagre do México»"
        ],
        "lv": 2
+      },
+      {
+       "q": "Em que clube italiano jogou Diego Maradona?",
+       "a": "No Napoli",
+       "w": [
+        "Na Juventus",
+        "No Milan",
+        "Na Roma"
+       ],
+       "x": "Com ele o clube ganhou seu primeiro campeonato italiano. Hoje o estádio de Nápoles tem o nome dele.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1614,6 +2061,17 @@
         "12"
        ],
        "lv": 1
+      },
+      {
+       "q": "Em que metade do campo pode haver impedimento?",
+       "a": "Na do adversário",
+       "w": [
+        "Na própria",
+        "Em qualquer uma",
+        "Só no centro"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1654,6 +2112,17 @@
         "Catar 2022"
        ],
        "lv": 3
+      },
+      {
+       "q": "Que gesto o juiz faz antes de ver o replay?",
+       "a": "Desenha um retângulo",
+       "w": [
+        "Levanta dois dedos",
+        "Toca a orelha duas vezes",
+        "Agita uma bandeira"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 40,
@@ -1694,6 +2163,17 @@
         "Ganha o time da casa"
        ],
        "lv": 2
+      },
+      {
+       "q": "Quantos jogadores podem defender o gol num pênalti?",
+       "a": "Só o goleiro",
+       "w": [
+        "O goleiro e um zagueiro",
+        "O time inteiro",
+        "Nenhum"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1739,6 +2219,17 @@
         "Floyd Mayweather"
        ],
        "lv": 2
+      },
+      {
+       "q": "Quanto dura um round no boxe masculino?",
+       "a": "Três minutos",
+       "w": [
+        "Um minuto",
+        "Cinco minutos",
+        "Dez minutos"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1779,6 +2270,17 @@
         "Pelo grito do atleta"
        ],
        "lv": 2
+      },
+      {
+       "q": "O que protege o rosto do esgrimista?",
+       "a": "Uma máscara de tela",
+       "w": [
+        "Um capacete com viseira",
+        "Uns óculos",
+        "Um cachecol"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1819,6 +2321,17 @@
         "Dois meses"
        ],
        "lv": 2
+      },
+      {
+       "q": "Em que avenida famosa de Paris costuma terminar o Tour de France?",
+       "a": "Na Champs-Élysées",
+       "w": [
+        "Na Avenida Paulista",
+        "Em Montmartre",
+        "Na Quinta Avenida"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1859,6 +2372,17 @@
         "Peso de arremesso"
        ],
        "lv": 1
+      },
+      {
+       "q": "O que os levantadores de peso passam nas mãos?",
+       "a": "Magnésio em pó",
+       "w": [
+        "Óleo",
+        "Sabão",
+        "Cera"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1899,6 +2423,18 @@
         "10 quilômetros"
        ],
        "lv": 4
+      },
+      {
+       "q": "Quem fica de frente para os remadores e dá as ordens num barco de oito?",
+       "a": "O timoneiro",
+       "w": [
+        "O primeiro remador",
+        "O treinador",
+        "O presidente do clube"
+       ],
+       "x": "Ele cuida do rumo e marca o ritmo. Os outros seguem a cadência do primeiro remador.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1939,6 +2475,17 @@
         "A esgrima"
        ],
        "lv": 4
+      },
+      {
+       "q": "Quantas provas tem o pentatlo moderno?",
+       "a": "Cinco",
+       "w": [
+        "Três",
+        "Sete",
+        "Dez"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1984,6 +2531,17 @@
         "Conversível"
        ],
        "lv": 1
+      },
+      {
+       "q": "Como se chama na Fórmula 1 a parada para trocar pneus?",
+       "a": "Pit stop",
+       "w": [
+        "Tempo técnico",
+        "Entreato",
+        "Intervalo"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -2024,6 +2582,18 @@
         "Sem atacar por um minuto"
        ],
        "lv": 2
+      },
+      {
+       "q": "O que os lutadores de sumô jogam no ringue antes da luta?",
+       "a": "Sal",
+       "w": [
+        "Arroz",
+        "Areia",
+        "Flores"
+       ],
+       "x": "Por um velho costume, o sal limpa o lugar dos maus espíritos.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -2064,6 +2634,18 @@
         "Num avião"
        ],
        "lv": 3
+      },
+      {
+       "q": "Quantos buracos tem um campo de golfe completo?",
+       "a": "18",
+       "w": [
+        "9",
+        "12",
+        "24"
+       ],
+       "x": "Assim era o velho campo de St Andrews, na Escócia, e desde o século XVIII o número virou regra.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -2104,6 +2686,18 @@
         "Do escocês «bola»"
        ],
        "lv": 2
+      },
+      {
+       "q": "Que dança a seleção de rúgbi da Nova Zelândia faz antes do jogo?",
+       "a": "O haka",
+       "w": [
+        "O samba",
+        "O frevo",
+        "O tango"
+       ],
+       "x": "É uma dança maori com batidas de pé e gritos. Com ela se recebiam convidados e inimigos.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -2144,6 +2738,17 @@
         "Estados Unidos"
        ],
        "lv": 3
+      },
+      {
+       "q": "Com que se bate na bola no críquete?",
+       "a": "Com um taco achatado",
+       "w": [
+        "Com uma raquete",
+        "Com um taco de sinuca",
+        "Com um taco de hóquei"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -2184,6 +2789,17 @@
         "Sony"
        ],
        "lv": 3
+      },
+      {
+       "q": "Em que os profissionais jogam Dota 2?",
+       "a": "No computador",
+       "w": [
+        "No fliperama",
+        "Na TV com controle remoto",
+        "Na calculadora"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -2200,6 +2816,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Paralimpíadas e esportes novos",
+   "n": 1,
+   "items": [
+    {
+     "id": "paralympics",
+     "e": "🦽",
+     "name": "Jogos Paralímpicos",
+     "fact": "Os Jogos Paralímpicos acontecem logo depois dos Olímpicos, na mesma cidade. Quem os criou foi o médico Ludwig Guttmann, que tratava soldados feridos.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Quem compete nos Jogos Paralímpicos?",
+       "a": "Atletas com deficiência",
+       "w": [
+        "Só maiores de 50 anos",
+        "Só estudantes",
+        "Só treinadores"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quando acontecem os Jogos Paralímpicos?",
+       "a": "Depois dos Olímpicos",
+       "w": [
+        "Antes dos Olímpicos",
+        "A cada cem anos",
+        "Todo mês"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Como se chamavam os jogos de 1948 que deram origem aos Paralímpicos?",
+      "a": "Jogos de Stoke Mandeville",
+      "w": [
+       "Jogos da Boa Vontade",
+       "Jogos das Highlands",
+       "Universíade"
+      ],
+      "lv": 4,
+      "x": "Foram no hospital inglês de Stoke Mandeville no dia da abertura dos Jogos de Londres."
+     }
+    },
+    {
+     "id": "climbing",
+     "e": "🧗",
+     "name": "Escalada esportiva",
+     "fact": "A escalada virou olímpica em Tóquio. Os mais rápidos sobem uma parede de 15 metros em menos de cinco segundos.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Por onde os escaladores sobem nas competições?",
+       "a": "Por uma parede com agarras",
+       "w": [
+        "Por uma corda",
+        "Por uma escada",
+        "Por uma rede"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que os escaladores passam nas mãos?",
+       "a": "Magnésio em pó",
+       "w": [
+        "Farinha",
+        "Areia",
+        "Açúcar"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Como se chama a escalada de rochas baixas sem corda?",
+      "a": "Boulder",
+      "w": [
+       "Mergulho",
+       "Curling",
+       "Slackline"
+      ],
+      "lv": 4,
+      "x": "Vem do inglês, rocha grande. Cair não dá medo: embaixo há colchões grossos."
+     }
+    },
+    {
+     "id": "skateboard",
+     "e": "🛹",
+     "name": "Skate",
+     "fact": "Surfistas da Califórnia criaram o skate para deslizar quando não havia ondas. É esporte olímpico desde 2021, e o Brasil já ganhou várias medalhas.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Em cima de que anda um skatista?",
+       "a": "De uma prancha com rodas",
+       "w": [
+        "De um só patim comprido",
+        "De um esqui",
+        "De um bambolê"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Para que os surfistas inventaram o skate?",
+       "a": "Para deslizar sem ondas",
+       "w": [
+        "Para ir ao trabalho",
+        "Para puxar um barco",
+        "Para levar cargas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que apelido ganhou a skatista brasileira Rayssa Leal, medalhista aos 13 anos?",
+      "a": "Fadinha",
+      "w": [
+       "Formiguinha",
+       "Pequena Notável",
+       "Foguetinho"
+      ],
+      "lv": 4,
+      "x": "Ainda criança ela apareceu num vídeo andando de skate vestida de fada. Em Tóquio ganhou a prata."
+     }
+    },
+    {
+     "id": "surfing",
+     "e": "🏄",
+     "name": "Surfe",
+     "fact": "O surfe nasceu na Polinésia, e no Havaí até os reis pegavam ondas. As maiores ondas já surfadas passam de 25 metros.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Em cima de que desliza um surfista?",
+       "a": "De uma prancha",
+       "w": [
+        "De um colchão",
+        "De um barril",
+        "De um barco"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Em que ilhas o surfe era coisa de reis?",
+       "a": "No Havaí",
+       "w": [
+        "Nas Canárias",
+        "Nos Açores",
+        "Em Malta"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Na costa de que país foram surfadas as ondas mais altas do mundo?",
+      "a": "De Portugal",
+      "w": [
+       "Da Noruega",
+       "Da Grécia",
+       "Do Japão"
+      ],
+      "lv": 4,
+      "x": "Perto de Nazaré um cânion no fundo do mar reforça as ondas. Ali a brasileira Maya Gabeira bateu o recorde feminino."
+     }
+    },
+    {
+     "id": "badminton",
+     "e": "🏸",
+     "name": "Badminton",
+     "fact": "A peteca do badminton pode voar a mais de 400 quilômetros por hora. É a mais rápida dos esportes de raquete.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "O que se joga por cima da rede no badminton?",
+       "a": "Uma peteca",
+       "w": [
+        "Um disco",
+        "Uma bola de tênis",
+        "Um anel"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De que são as melhores petecas de torneio?",
+       "a": "De penas de ganso",
+       "w": [
+        "De borracha",
+        "De pano",
+        "De madeira"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "De onde vem o nome do badminton?",
+      "a": "De uma propriedade inglesa",
+      "w": [
+       "De uma cidade da Índia",
+       "De seu inventor",
+       "De um tipo de ave"
+      ],
+      "lv": 4,
+      "x": "Na década de 1870, em Badminton, casa do duque de Beaufort, mostraram aos convidados um jogo trazido da Índia."
+     }
+    },
+    {
+     "id": "breaking",
+     "e": "🕺",
+     "name": "Breaking",
+     "fact": "O breakdance nasceu nas ruas de Nova York nos anos 70. Em 2024, em Paris, os dançarinos disputaram medalhas olímpicas pela primeira vez.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "O que fazem os competidores de breaking?",
+       "a": "Dançam",
+       "w": [
+        "Correm",
+        "Nadam",
+        "Atiram"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Em que cidade nasceu o breakdance?",
+       "a": "Em Nova York",
+       "w": [
+        "Em Paris",
+        "Em Tóquio",
+        "No Rio de Janeiro"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Como se chamam os dançarinos de breaking?",
+      "a": "B-boys e b-girls",
+      "w": [
+       "Roqueiros",
+       "Escoteiros",
+       "Patinadores"
+      ],
+      "lv": 3,
+      "x": "O «b» vem de «break»: eles dançavam no trecho só de bateria, que o DJ repetia várias vezes."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Histórias do esporte",
+   "n": 1,
+   "items": [
+    {
+     "id": "owens",
+     "e": "🏃",
+     "name": "Jesse Owens",
+     "fact": "Nos Jogos de Berlim de 1936 o corredor negro americano Jesse Owens ganhou quatro ouros diante de Hitler.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Quantas medalhas de ouro Jesse Owens ganhou em 1936?",
+       "a": "Quatro",
+       "w": [
+        "Uma",
+        "Duas",
+        "Oito"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Em que cidade foram os Jogos Olímpicos de 1936?",
+       "a": "Em Berlim",
+       "w": [
+        "Em Londres",
+        "Em Roma",
+        "Em Moscou"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que rival alemão foi o primeiro a dar os parabéns a Jesse Owens no salto em distância?",
+      "a": "Luz Long",
+      "w": [
+       "Max Schmeling",
+       "Armin Hary",
+       "Carl Kaufmann"
+      ],
+      "lv": 4,
+      "x": "Long o abraçou depois do último salto, e os dois saíram de braços dados. Ele morreu na Segunda Guerra Mundial."
+     }
+    },
+    {
+     "id": "nadia",
+     "e": "🤸",
+     "name": "Nadia Comaneci",
+     "fact": "Aos 14 anos a romena Nadia Comaneci foi a primeira ginasta a tirar um 10 perfeito nos Jogos Olímpicos.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Em que esporte Nadia Comaneci tirou um 10 perfeito?",
+       "a": "Na ginástica",
+       "w": [
+        "Na natação",
+        "Nos saltos ornamentais",
+        "Na patinação artística"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De que país era a ginasta Nadia Comaneci?",
+       "a": "Da Romênia",
+       "w": [
+        "Da Bulgária",
+        "Da Hungria",
+        "Da Polônia"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "O que o placar mostrou em vez do primeiro 10 de Nadia Comaneci em 1976?",
+      "a": "1,00",
+      "w": [
+       "0,00",
+       "9,99",
+       "100"
+      ],
+      "lv": 4,
+      "x": "O placar não mostrava quatro algarismos: ninguém pensou que um 10,00 seria preciso."
+     }
+    },
+    {
+     "id": "bikila",
+     "e": "🦶",
+     "name": "Abebe Bikila",
+     "fact": "O etíope Abebe Bikila venceu a maratona olímpica de Roma em 1960 correndo descalço. Quatro anos depois venceu de novo, já de tênis.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "O que Abebe Bikila não usava na maratona de Roma?",
+       "a": "Tênis",
+       "w": [
+        "Camiseta",
+        "Número",
+        "Calção"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De que país era o maratonista Abebe Bikila?",
+       "a": "Da Etiópia",
+       "w": [
+        "Do Quênia",
+        "Do Egito",
+        "Do Marrocos"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "De que Abebe Bikila foi operado umas seis semanas antes de vencer em 1964?",
+      "a": "De apendicite",
+      "w": [
+       "De um dente",
+       "Do joelho",
+       "Das amígdalas"
+      ],
+      "lv": 4,
+      "x": "Em Tóquio ele venceu mesmo assim, com recorde mundial, e na chegada começou a fazer ginástica."
+     }
+    },
+    {
+     "id": "miracle80",
+     "e": "🏒",
+     "name": "Milagre no gelo",
+     "fact": "Em 1980 um time de universitários americanos venceu por 4 a 3 a temida seleção da URSS. Nos Estados Unidos isso é o «Milagre no gelo».",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Em que esporte aconteceu o «Milagre no gelo»?",
+       "a": "No hóquei",
+       "w": [
+        "No curling",
+        "No bobsled",
+        "No biatlo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quem os universitários americanos venceram no «Milagre no gelo»?",
+       "a": "A URSS",
+       "w": [
+        "O Canadá",
+        "A Suécia",
+        "A Tchecoslováquia"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Em que cidadezinha foram os Jogos de Inverno de 1980?",
+      "a": "Em Lake Placid",
+      "w": [
+       "Em Calgary",
+       "Em Innsbruck",
+       "Em Squaw Valley"
+      ],
+      "lv": 4,
+      "x": "Fica no estado de Nova York e tinha menos de três mil moradores. Foi sede duas vezes: em 1932 e em 1980."
+     }
+    },
+    {
+     "id": "karelin",
+     "e": "🤼",
+     "name": "Aleksandr Karelin",
+     "fact": "O lutador russo Aleksandr Karelin venceu três vezes os Jogos Olímpicos e ficou 13 anos sem perder uma luta.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Que esporte Aleksandr Karelin praticava?",
+       "a": "Luta greco-romana",
+       "w": [
+        "Boxe",
+        "Levantamento de peso",
+        "Hóquei"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quantos ouros olímpicos tem Aleksandr Karelin?",
+       "a": "Três",
+       "w": [
+        "Um",
+        "Cinco",
+        "Dez"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "O que Aleksandr Karelin levou sozinho até seu apartamento, como contam?",
+      "a": "Uma geladeira",
+      "w": [
+       "Um piano",
+       "Um carro",
+       "Uma barra de pesos"
+      ],
+      "lv": 4,
+      "x": "Dizem que ele subiu oito andares de escada com ela. Seu golpe famoso se chama «levantada de Karelin»."
+     }
+    },
+    {
+     "id": "christmastruce",
+     "e": "⚽",
+     "name": "Futebol na guerra",
+     "fact": "No Natal de 1914 soldados britânicos e alemães saíram das trincheiras, trocaram presentes e, como contam, jogaram bola.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "O que os soldados jogaram, como contam, na trégua de 1914?",
+       "a": "Futebol",
+       "w": [
+        "Tênis",
+        "Xadrez",
+        "Golfe"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Em que festa soldados inimigos da Primeira Guerra Mundial saíram das trincheiras?",
+       "a": "No Natal",
+       "w": [
+        "Na Páscoa",
+        "No Carnaval",
+        "No Ano-Novo"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "O que soldados alemães cantaram nas trincheiras na véspera da trégua de 1914?",
+      "a": "Noite Feliz",
+      "w": [
+       "A Marselhesa",
+       "Jingle Bells",
+       "A Ode à Alegria"
+      ],
+      "lv": 3,
+      "x": "Os alemães começaram «Stille Nacht», e os britânicos responderam com suas canções de Natal. Depois os comandantes proibiram esses encontros."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

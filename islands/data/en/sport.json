@@ -28,6 +28,17 @@
         "Troy"
        ],
        "lv": 2
+      },
+      {
+       "q": "What did winners get in ancient Olympia?",
+       "a": "An olive wreath",
+       "w": [
+        "A gold medal",
+        "A bag of silver",
+        "A cup"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -68,6 +79,17 @@
         "Stockholm"
        ],
        "lv": 3
+      },
+      {
+       "q": "How many rings are on the Olympic flag?",
+       "a": "Five",
+       "w": [
+        "Three",
+        "Four",
+        "Seven"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -108,6 +130,18 @@
         "It isn't brought"
        ],
        "lv": 2
+      },
+      {
+       "q": "At which Games was the first Olympic torch relay held?",
+       "a": "Berlin 1936",
+       "w": [
+        "Athens 1896",
+        "Paris 1924",
+        "Moscow 1980"
+       ],
+       "x": "A flame had burned at the stadium since 1928, but carrying it from Olympia was the idea of the German Carl Diem.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 2,
@@ -148,6 +182,18 @@
         "Louder"
        ],
        "lv": 2
+      },
+      {
+       "q": "What language is the Olympic motto \"Citius, Altius, Fortius\" in?",
+       "a": "Latin",
+       "w": [
+        "French",
+        "Greek",
+        "Italian"
+       ],
+       "x": "Pierre de Coubertin proposed the motto, and it came from his friend, the priest Henri Didon.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 3,
@@ -188,6 +234,17 @@
         "Lake Placid"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which Russian city hosted the 2014 Winter Olympics?",
+       "a": "Sochi",
+       "w": [
+        "Kazan",
+        "Moscow",
+        "Murmansk"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -228,6 +285,17 @@
         "Iron"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which medal does the winner get?",
+       "a": "Gold",
+       "w": [
+        "Silver",
+        "Bronze",
+        "Platinum"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 5,
@@ -273,6 +341,17 @@
         "No one"
        ],
        "lv": 1
+      },
+      {
+       "q": "How long is a soccer match without added time?",
+       "a": "90 minutes",
+       "w": [
+        "40 minutes",
+        "60 minutes",
+        "120 minutes"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -313,6 +392,18 @@
         "A college president"
        ],
        "lv": 2
+      },
+      {
+       "q": "How high is a basketball hoop?",
+       "a": "10 feet",
+       "w": [
+        "8 feet",
+        "12 feet",
+        "15 feet"
+       ],
+       "x": "At that height James Naismith nailed peach baskets to the gym balcony, and it has not changed since.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -353,6 +444,17 @@
         "9"
        ],
        "lv": 2
+      },
+      {
+       "q": "What is a hockey puck made of?",
+       "a": "Rubber",
+       "w": [
+        "Iron",
+        "Wood",
+        "Ice"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -393,6 +495,17 @@
         "8"
        ],
        "lv": 2
+      },
+      {
+       "q": "How many times may a volleyball team touch the ball before sending it over the net?",
+       "a": "Three",
+       "w": [
+        "One",
+        "Two",
+        "Five"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -432,7 +545,20 @@
         "11",
         "3"
        ],
-       "lv": 3
+       "lv": 3,
+       "o": 1
+      },
+      {
+       "q": "How many steps may a handball player take while holding the ball?",
+       "a": "Three",
+       "w": [
+        "One",
+        "Five",
+        "Any number"
+       ],
+       "x": "More than three steps is a foul, so players dribble or pass quickly.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 10,
@@ -473,6 +599,17 @@
         "The Final Four"
        ],
        "lv": 1
+      },
+      {
+       "q": "How many yards must a football team gain for a first down?",
+       "a": "10",
+       "w": [
+        "5",
+        "20",
+        "50"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -517,6 +654,18 @@
         "Any color"
        ],
        "lv": 1
+      },
+      {
+       "q": "What is a score of 40-40 in tennis called?",
+       "a": "Deuce",
+       "w": [
+        "Draw",
+        "Stalemate",
+        "Match point"
+       ],
+       "x": "After deuce you must win two points in a row to take the game.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -557,6 +706,17 @@
         "The knight"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which chess piece moves in an L shape?",
+       "a": "Knight",
+       "w": [
+        "Bishop",
+        "Rook",
+        "Pawn"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -597,6 +757,17 @@
         "Dolphin kick"
        ],
        "lv": 1
+      },
+      {
+       "q": "How long is an Olympic pool?",
+       "a": "50 meters",
+       "w": [
+        "25 meters",
+        "100 meters",
+        "33 meters"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -637,6 +808,18 @@
         "Flutes"
        ],
        "lv": 2
+      },
+      {
+       "q": "How many gymnasts perform in a rhythmic group routine?",
+       "a": "Five",
+       "w": [
+        "Two",
+        "Eight",
+        "Twelve"
+       ],
+       "x": "All five throw and catch ropes, hoops or balls together, so one mistake shows at once.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 15,
@@ -677,6 +860,17 @@
         "Drumbeats"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which kind of figure skating is like ballroom dancing?",
+       "a": "Ice dance",
+       "w": [
+        "Speed skating",
+        "Pair curling",
+        "Short track"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 16,
@@ -717,6 +911,18 @@
         "From Olympia to Sparta"
        ],
        "lv": 2
+      },
+      {
+       "q": "Who was the first to run the marathon distance in under two hours, at a special event in 2019?",
+       "a": "Eliud Kipchoge",
+       "w": [
+        "Usain Bolt",
+        "Mo Farah",
+        "Kenenisa Bekele"
+       ],
+       "x": "In Vienna teams of pacers took turns helping him, so his 1:59:40 was not counted as a record.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -762,6 +968,17 @@
         "Brazil"
        ],
        "lv": 1
+      },
+      {
+       "q": "What nickname did reporters give Usain Bolt?",
+       "a": "Lightning",
+       "w": [
+        "Panther",
+        "Rocket",
+        "Hurricane"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -802,6 +1019,18 @@
         "50"
        ],
        "lv": 3
+      },
+      {
+       "q": "How many gold medals did Michael Phelps win at the 2008 Beijing Olympics?",
+       "a": "Eight",
+       "w": [
+        "Five",
+        "Six",
+        "Twelve"
+       ],
+       "x": "He beat the record of Mark Spitz, who won seven golds in Munich in 1972.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -842,6 +1071,18 @@
         "Italy"
        ],
        "lv": 2
+      },
+      {
+       "q": "What was Pelé's real name?",
+       "a": "Edson Arantes",
+       "w": [
+        "Diego Armando",
+        "Ronaldo Luís",
+        "Manuel Francisco"
+       ],
+       "x": "His full name was Edson Arantes do Nascimento. His parents named him after Thomas Edison.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 20,
@@ -882,6 +1123,18 @@
         "Calgary"
        ],
        "lv": 3
+      },
+      {
+       "q": "What question did announcer Al Michaels shout at the end of the Miracle on Ice?",
+       "a": "\"Do you believe in miracles?\"",
+       "w": [
+        "\"Can you hear America sing?\"",
+        "\"Who's laughing now, Moscow?\"",
+        "\"Is this the end of hockey?\""
+       ],
+       "lv": 3,
+       "x": "The U.S. team of college players was leading 4-3 with seconds to go. Two days later it beat Finland and won the gold.",
+       "n": 1
       }
      ],
      "qh": {
@@ -921,6 +1174,18 @@
         "Over 1 meter"
        ],
        "lv": 2
+      },
+      {
+       "q": "In which city was pole vaulter Yelena Isinbayeva born?",
+       "a": "Volgograd",
+       "w": [
+        "Sochi",
+        "Omsk",
+        "Kazan"
+       ],
+       "x": "As a girl she did gymnastics but grew too tall, and her coach took her to the pole vaulters.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -961,6 +1226,17 @@
         "Mont Blanc"
        ],
        "lv": 1
+      },
+      {
+       "q": "What are the people who live near Everest and work as mountain guides called?",
+       "a": "Sherpas",
+       "w": [
+        "Gauchos",
+        "Berbers",
+        "Samurai"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1006,6 +1282,17 @@
         "A puck"
        ],
        "lv": 1
+      },
+      {
+       "q": "What is put on skis to make them glide?",
+       "a": "Wax",
+       "w": [
+        "Soap",
+        "Butter",
+        "Glue"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1046,6 +1333,17 @@
         "They get a yellow card"
        ],
        "lv": 1
+      },
+      {
+       "q": "In which two positions do biathletes shoot?",
+       "a": "Lying and standing",
+       "w": [
+        "Sitting and standing",
+        "Lying and kneeling",
+        "Running and lying"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 25,
@@ -1086,6 +1384,18 @@
         "Their hands"
        ],
        "lv": 1
+      },
+      {
+       "q": "About how much does a curling stone weigh?",
+       "a": "42 pounds",
+       "w": [
+        "7 pounds",
+        "18 pounds",
+        "110 pounds"
+       ],
+       "x": "The rules allow no more than 44 pounds. It is pushed across the ice by its handle.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 26,
@@ -1126,6 +1436,18 @@
         "On a road"
        ],
        "lv": 1
+      },
+      {
+       "q": "How does the driver steer a bobsled?",
+       "a": "With two ropes",
+       "w": [
+        "With a car wheel",
+        "With a brake lever",
+        "By voice"
+       ],
+       "x": "The driver pulls rings on two ropes, and the front runners turn. The last crew member brakes.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 27,
@@ -1166,6 +1488,18 @@
         "On a skating rink"
        ],
        "lv": 1
+      },
+      {
+       "q": "What is the U-shaped channel where snowboarders do tricks called?",
+       "a": "Halfpipe",
+       "w": [
+        "Slalom",
+        "Big air",
+        "Rink"
+       ],
+       "x": "It looks like half of a pipe. Riders fly many feet above its edges.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1206,6 +1540,17 @@
         "2 feet"
        ],
        "lv": 2
+      },
+      {
+       "q": "Where does a ski jumper hold their arms in flight?",
+       "a": "Along the body",
+       "w": [
+        "Straight ahead",
+        "Out like wings",
+        "Over the head"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1251,6 +1596,17 @@
         "Only after a game"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which exercise is good for a warm-up?",
+       "a": "Arm circles",
+       "w": [
+        "Lifting a heavy barbell",
+        "A parachute jump",
+        "A marathon"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1291,6 +1647,17 @@
         "Nothing"
        ],
        "lv": 1
+      },
+      {
+       "q": "What does the body lose with sweat besides water?",
+       "a": "Salt",
+       "w": [
+        "Sugar",
+        "Vitamin A",
+        "Bone"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1331,6 +1698,17 @@
         "The Grand Slam"
        ],
        "lv": 1
+      },
+      {
+       "q": "How many players does a baseball team have in the field?",
+       "a": "9",
+       "w": [
+        "7",
+        "11",
+        "15"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1370,6 +1748,18 @@
         "High jump"
        ],
        "lv": 2
+      },
+      {
+       "q": "Who created judo in 1882?",
+       "a": "Jigoro Kano",
+       "w": [
+        "Masutatsu Oyama",
+        "Gichin Funakoshi",
+        "Morihei Ueshiba"
+       ],
+       "x": "Kano, a teacher, took dangerous moves out of old wrestling and opened the Kodokan school. Funakoshi spread karate and Ueshiba created aikido.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 33,
@@ -1410,6 +1800,18 @@
         "Green"
        ],
        "lv": 1
+      },
+      {
+       "q": "On which Japanese island did karate take shape?",
+       "a": "Okinawa",
+       "w": [
+        "Hokkaido",
+        "Shikoku",
+        "Sado"
+       ],
+       "x": "Local fighting skills and Chinese martial arts came together on Okinawa.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 34,
@@ -1450,6 +1852,17 @@
         "Take the ball home"
        ],
        "lv": 1
+      },
+      {
+       "q": "What does a referee show a soccer player for rough play?",
+       "a": "A card",
+       "w": [
+        "A flag",
+        "A whistle",
+        "A book"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 35,
@@ -1495,6 +1908,17 @@
         "Every five years"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which country hosted the 2018 men's World Cup?",
+       "a": "Russia",
+       "w": [
+        "Brazil",
+        "Qatar",
+        "Germany"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1535,6 +1959,18 @@
         "2019"
        ],
        "lv": 4
+      },
+      {
+       "q": "Which player with pink hair was the star of the U.S. win at the 2019 Women's World Cup?",
+       "a": "Megan Rapinoe",
+       "w": [
+        "Mia Hamm",
+        "Brandi Chastain",
+        "Hope Solo"
+       ],
+       "lv": 3,
+       "x": "She was the tournament's best player and one of its top scorers. Hamm and Chastain won in 1999.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1574,6 +2010,18 @@
         "\"The Miracle of Mexico City\""
        ],
        "lv": 2
+      },
+      {
+       "q": "Which Italian club did Diego Maradona play for?",
+       "a": "Napoli",
+       "w": [
+        "Juventus",
+        "Milan",
+        "Roma"
+       ],
+       "x": "With him Napoli won the Italian title for the first time. Today the stadium in Naples carries his name.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1614,6 +2062,17 @@
         "12"
        ],
        "lv": 1
+      },
+      {
+       "q": "In which half of the field can a player be offside?",
+       "a": "The opponent's half",
+       "w": [
+        "Their own half",
+        "Either half",
+        "Only the center"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1654,6 +2113,17 @@
         "2022 in Qatar"
        ],
        "lv": 3
+      },
+      {
+       "q": "What sign does a soccer referee make before checking the video replay?",
+       "a": "Draws a rectangle",
+       "w": [
+        "Raises two fingers",
+        "Taps an ear twice",
+        "Waves a flag"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 40,
@@ -1694,6 +2164,17 @@
         "The home team wins"
        ],
        "lv": 2
+      },
+      {
+       "q": "How many players may guard the goal during a penalty kick?",
+       "a": "Only the goalkeeper",
+       "w": [
+        "The goalkeeper and a defender",
+        "The whole team",
+        "Nobody"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1739,6 +2220,17 @@
         "Floyd Mayweather"
        ],
        "lv": 2
+      },
+      {
+       "q": "How long is a round in men's boxing?",
+       "a": "Three minutes",
+       "w": [
+        "One minute",
+        "Five minutes",
+        "Ten minutes"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1779,6 +2271,17 @@
         "By the fencer's shout"
        ],
        "lv": 2
+      },
+      {
+       "q": "What protects a fencer's face?",
+       "a": "A mesh mask",
+       "w": [
+        "A helmet with a visor",
+        "Goggles",
+        "A scarf"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1819,6 +2322,17 @@
         "Two months"
        ],
        "lv": 2
+      },
+      {
+       "q": "On which famous Paris street does the Tour de France usually finish?",
+       "a": "The Champs-Élysées",
+       "w": [
+        "Montmartre Hill",
+        "Abbey Road",
+        "The banks of the Seine"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1859,6 +2373,17 @@
         "A shot put"
        ],
        "lv": 1
+      },
+      {
+       "q": "What do weightlifters rub on their hands?",
+       "a": "Chalk",
+       "w": [
+        "Oil",
+        "Soap",
+        "Wax"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1899,6 +2424,18 @@
         "10 kilometers"
        ],
        "lv": 4
+      },
+      {
+       "q": "Who faces the rowers and gives the commands in an eight?",
+       "a": "The coxswain",
+       "w": [
+        "The stroke",
+        "The coach",
+        "The captain"
+       ],
+       "x": "The coxswain steers and sets the rhythm. The stroke is the rower everyone else follows.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1939,6 +2476,17 @@
         "Fencing"
        ],
        "lv": 4
+      },
+      {
+       "q": "How many events are in the modern pentathlon?",
+       "a": "Five",
+       "w": [
+        "Three",
+        "Seven",
+        "Ten"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1984,6 +2532,17 @@
         "A roadster"
        ],
        "lv": 1
+      },
+      {
+       "q": "What is a stop to change tires during a race called?",
+       "a": "A pit stop",
+       "w": [
+        "A time-out",
+        "An intermission",
+        "A rest area"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -2024,6 +2583,18 @@
         "Fail to attack for a minute"
        ],
        "lv": 2
+      },
+      {
+       "q": "What do sumo wrestlers throw into the ring before a match?",
+       "a": "Salt",
+       "w": [
+        "Rice",
+        "Sand",
+        "Flowers"
+       ],
+       "x": "By an old custom, salt cleans the ring of evil spirits.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -2064,6 +2635,18 @@
         "On a plane"
        ],
        "lv": 3
+      },
+      {
+       "q": "How many holes are on a full golf course?",
+       "a": "18",
+       "w": [
+        "9",
+        "12",
+        "24"
+       ],
+       "x": "That is how the Old Course at St Andrews in Scotland was laid out, and since the 18th century the number has become the rule.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -2104,6 +2687,18 @@
         "Scottish for \"ball\""
        ],
        "lv": 2
+      },
+      {
+       "q": "Which dance does New Zealand's rugby team perform before a match?",
+       "a": "The haka",
+       "w": [
+        "The samba",
+        "The hula",
+        "The polka"
+       ],
+       "x": "The haka is a Māori dance with stamping and shouting. It greeted both guests and enemies.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -2144,6 +2739,17 @@
         "The USA"
        ],
        "lv": 3
+      },
+      {
+       "q": "What is the ball hit with in cricket?",
+       "a": "A flat bat",
+       "w": [
+        "A racket",
+        "A hockey stick",
+        "A cue"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -2184,6 +2790,17 @@
         "Sony"
        ],
        "lv": 3
+      },
+      {
+       "q": "What do professional gamers play Dota 2 on?",
+       "a": "A computer",
+       "w": [
+        "An arcade machine",
+        "A TV with a remote",
+        "A calculator"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -2200,6 +2817,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "The Paralympics and New Sports",
+   "n": 1,
+   "items": [
+    {
+     "id": "paralympics",
+     "e": "🦽",
+     "name": "Paralympic Games",
+     "fact": "The Paralympic Games are held right after the Olympics in the same city. They were started by doctor Ludwig Guttmann, who treated wounded soldiers.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Who competes in the Paralympic Games?",
+       "a": "Athletes with disabilities",
+       "w": [
+        "Athletes over the age of 50",
+        "Only students",
+        "Only coaches"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "When are the Paralympic Games held?",
+       "a": "After the Olympics",
+       "w": [
+        "Before the Olympics",
+        "Every hundred years",
+        "Every month"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What were the 1948 games that grew into the Paralympics called?",
+      "a": "The Stoke Mandeville Games",
+      "w": [
+       "The Goodwill Games",
+       "The Highland Games",
+       "The Commonwealth Games"
+      ],
+      "lv": 4,
+      "x": "They were held at Stoke Mandeville Hospital in England on the opening day of the London Olympics."
+     }
+    },
+    {
+     "id": "climbing",
+     "e": "🧗",
+     "name": "Sport Climbing",
+     "fact": "Climbing became an Olympic sport in Tokyo. The fastest athletes race up a 49-foot wall in less than five seconds.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What do climbers go up in competitions?",
+       "a": "A wall with holds",
+       "w": [
+        "A rope",
+        "A ladder",
+        "A net"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What do climbers put on their hands?",
+       "a": "Chalk",
+       "w": [
+        "Flour",
+        "Sand",
+        "Sugar"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What is climbing low rocks without a rope called?",
+      "a": "Bouldering",
+      "w": [
+       "Diving",
+       "Curling",
+       "Slacklining"
+      ],
+      "lv": 4,
+      "x": "It comes from \"boulder.\" Falling is not scary, because thick mats lie below."
+     }
+    },
+    {
+     "id": "skateboard",
+     "e": "🛹",
+     "name": "Skateboarding",
+     "fact": "California surfers came up with the skateboard to ride when there were no waves. It has been an Olympic sport since 2021.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What does a skateboarder ride?",
+       "a": "A board with wheels",
+       "w": [
+        "A single skate",
+        "A ski",
+        "A hoop"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why did surfers invent the skateboard?",
+       "a": "To ride when there were no waves",
+       "w": [
+        "To carry groceries home",
+        "To tow a boat",
+        "To get to work faster"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What is a jump with the board without using your hands called?",
+      "a": "An ollie",
+      "w": [
+       "An axel",
+       "A dribble",
+       "A slalom"
+      ],
+      "lv": 4,
+      "x": "The trick is named after the nickname of Alan Gelfand, who invented it in the late 1970s."
+     }
+    },
+    {
+     "id": "surfing",
+     "e": "🏄",
+     "name": "Surfing",
+     "fact": "Surfing was born in Polynesia, and in Hawaii even kings rode the waves. The biggest waves ever ridden were over 80 feet high.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What does a surfer stand on?",
+       "a": "A board",
+       "w": [
+        "A mattress",
+        "A barrel",
+        "A boat"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "On which islands was surfing a sport of kings?",
+       "a": "Hawaii",
+       "w": [
+        "The Canary Islands",
+        "The Bahamas",
+        "Malta"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Off the coast of which country were the highest waves in the world ridden?",
+      "a": "Portugal",
+      "w": [
+       "Norway",
+       "Greece",
+       "Japan"
+      ],
+      "lv": 4,
+      "x": "Near the town of Nazaré an underwater canyon makes waves stronger, and in winter they rise higher than an eight-story building."
+     }
+    },
+    {
+     "id": "badminton",
+     "e": "🏸",
+     "name": "Badminton",
+     "fact": "A badminton shuttlecock can fly faster than 250 miles per hour. It is the fastest object in any racket sport.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What is hit over the net in badminton?",
+       "a": "A shuttlecock",
+       "w": [
+        "A puck",
+        "A tennis ball",
+        "A ring"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What are the best tournament shuttlecocks made of?",
+       "a": "Goose feathers",
+       "w": [
+        "Rubber",
+        "Cloth",
+        "Wood"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What is badminton named after?",
+      "a": "An English estate",
+      "w": [
+       "An Indian city",
+       "Its inventor",
+       "A kind of bird"
+      ],
+      "lv": 4,
+      "x": "In the 1870s guests at Badminton House, the home of the Duke of Beaufort, were shown a game brought from India."
+     }
+    },
+    {
+     "id": "breaking",
+     "e": "🕺",
+     "name": "Breaking",
+     "fact": "Breakdancing was born on the streets of New York in the 1970s. In 2024 in Paris dancers competed for Olympic medals for the first time.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What do competitors in breaking do?",
+       "a": "Dance",
+       "w": [
+        "Run",
+        "Swim",
+        "Shoot"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which city did breakdancing begin?",
+       "a": "New York",
+       "w": [
+        "Paris",
+        "Tokyo",
+        "Rio de Janeiro"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What are breakdancers called?",
+      "a": "B-boys and b-girls",
+      "w": [
+       "Rockers",
+       "Scouts",
+       "Figure skaters"
+      ],
+      "lv": 3,
+      "x": "The \"b\" comes from \"break\": dancers came out during the drum break, which the DJ played over and over."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Sports Stories",
+   "n": 1,
+   "items": [
+    {
+     "id": "owens",
+     "e": "🏃",
+     "name": "Jesse Owens",
+     "fact": "At the 1936 Olympics in Berlin the Black American runner Jesse Owens won four gold medals in front of Hitler.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "How many gold medals did Jesse Owens win in 1936?",
+       "a": "Four",
+       "w": [
+        "One",
+        "Two",
+        "Eight"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In which city were the 1936 Summer Olympics held?",
+       "a": "Berlin",
+       "w": [
+        "London",
+        "Rome",
+        "Moscow"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which German rival was the first to congratulate Jesse Owens in the long jump?",
+      "a": "Luz Long",
+      "w": [
+       "Max Schmeling",
+       "Armin Hary",
+       "Carl Kaufmann"
+      ],
+      "lv": 4,
+      "x": "Long hugged him after the final jump, and they walked off arm in arm. Long was killed in World War II."
+     }
+    },
+    {
+     "id": "nadia",
+     "e": "🤸",
+     "name": "Nadia Comăneci",
+     "fact": "At 14 the Romanian Nadia Comăneci became the first gymnast to earn a perfect 10 at the Olympics.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In which sport did Nadia Comăneci earn a perfect 10?",
+       "a": "Gymnastics",
+       "w": [
+        "Swimming",
+        "Diving",
+        "Figure skating"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which country was gymnast Nadia Comăneci from?",
+       "a": "Romania",
+       "w": [
+        "Bulgaria",
+        "Hungary",
+        "Poland"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What did the scoreboard show instead of Nadia Comăneci's first perfect 10 in 1976?",
+      "a": "1.00",
+      "w": [
+       "0.00",
+       "9.99",
+       "100"
+      ],
+      "lv": 4,
+      "x": "The board could not show four digits: nobody had thought a 10.00 would be needed."
+     }
+    },
+    {
+     "id": "bikila",
+     "e": "🦶",
+     "name": "Abebe Bikila",
+     "fact": "The Ethiopian Abebe Bikila won the 1960 Olympic marathon in Rome running barefoot. Four years later he won again, this time in shoes.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What was Abebe Bikila not wearing during the marathon in Rome?",
+       "a": "Shoes",
+       "w": [
+        "A shirt",
+        "A number",
+        "Shorts"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which country was marathon runner Abebe Bikila from?",
+       "a": "Ethiopia",
+       "w": [
+        "Kenya",
+        "Egypt",
+        "Morocco"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What operation did Abebe Bikila have about six weeks before his win in 1964?",
+      "a": "His appendix was removed",
+      "w": [
+       "A tooth was pulled",
+       "His knee was fixed",
+       "His tonsils were removed"
+      ],
+      "lv": 4,
+      "x": "In Tokyo he still won in world-record time and began doing exercises right after the finish."
+     }
+    },
+    {
+     "id": "jackierobinson",
+     "e": "⚾",
+     "name": "Jackie Robinson",
+     "fact": "In 1947 Jackie Robinson became the first Black player in modern Major League Baseball. He faced insults with calm and became a star of the Brooklyn Dodgers.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which sport did Jackie Robinson change in 1947?",
+       "a": "Baseball",
+       "w": [
+        "Football",
+        "Boxing",
+        "Tennis"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which team did Jackie Robinson play for?",
+       "a": "The Brooklyn Dodgers",
+       "w": [
+        "The New York Yankees",
+        "The Boston Red Sox",
+        "The Chicago Cubs"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which number do all major league players wear on Jackie Robinson Day?",
+      "a": "42",
+      "w": [
+       "7",
+       "23",
+       "99"
+      ],
+      "lv": 3,
+      "x": "Every April 15 the whole league wears Robinson's number. On other days it is retired on every team."
+     }
+    },
+    {
+     "id": "karelin",
+     "e": "🤼",
+     "name": "Aleksandr Karelin",
+     "fact": "Russian wrestler Aleksandr Karelin won the Olympics three times and did not lose a match for 13 years.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which sport did Aleksandr Karelin compete in?",
+       "a": "Wrestling",
+       "w": [
+        "Boxing",
+        "Weightlifting",
+        "Hockey"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many Olympic gold medals does Aleksandr Karelin have?",
+       "a": "Three",
+       "w": [
+        "One",
+        "Five",
+        "Ten"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What did Aleksandr Karelin carry up to his apartment by himself, as the story goes?",
+      "a": "A refrigerator",
+      "w": [
+       "A piano",
+       "A car",
+       "A barbell"
+      ],
+      "lv": 4,
+      "x": "He is said to have hauled it up eight flights of stairs. His famous throw was called the \"Karelin lift.\""
+     }
+    },
+    {
+     "id": "christmastruce",
+     "e": "⚽",
+     "name": "Soccer in Wartime",
+     "fact": "At Christmas 1914 British and German soldiers climbed out of their trenches, traded gifts and, by some accounts, kicked a ball around.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What did soldiers play during the truce of 1914, as the story goes?",
+       "a": "Soccer",
+       "w": [
+        "Tennis",
+        "Chess",
+        "Golf"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "On which holiday did soldiers of World War I leave the trenches to meet the enemy?",
+       "a": "Christmas",
+       "w": [
+        "Easter",
+        "Halloween",
+        "New Year's Day"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What did German soldiers sing from their trenches the night before the truce of 1914?",
+      "a": "Silent Night",
+      "w": [
+       "La Marseillaise",
+       "Jingle Bells",
+       "Ode to Joy"
+      ],
+      "lv": 3,
+      "x": "The Germans began \"Stille Nacht,\" and the British answered with carols of their own. Commanders later banned such meetings."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

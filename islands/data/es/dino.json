@@ -28,6 +28,18 @@
         "Un ave"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cuánto medían los dientes del tiranosaurio, con la raíz?",
+       "a": "Hasta 30 centímetros",
+       "w": [
+        "Hasta 3 centímetros",
+        "Hasta 1 metro",
+        "Hasta 5 centímetros"
+       ],
+       "x": "Son más largos que un plátano, pero la mayor parte iba dentro de la mandíbula. Con ellos trituraba huesos.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -68,6 +80,18 @@
         "Insectos"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cuándo vivió el triceratops?",
+       "a": "Al final del Cretácico",
+       "w": [
+        "En el Triásico",
+        "En el Jurásico",
+        "En la Edad de Hielo"
+       ],
+       "x": "Vivió junto al tiranosaurio, en los últimos millones de años antes del asteroide.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -108,6 +132,18 @@
         "Para adornarse"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué tamaño tenía el cerebro del estegosaurio?",
+       "a": "El de un limón",
+       "w": [
+        "El de un balón",
+        "El de una sandía",
+        "El de un grano de arroz"
+       ],
+       "x": "El animal pesaba varias toneladas y su cerebro, menos de cien gramos.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 2,
@@ -148,6 +184,17 @@
         "No tenía patas"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué comía el braquiosaurio?",
+       "a": "Hojas de árboles altos",
+       "w": [
+        "Peces",
+        "Lagartos pequeños",
+        "Corteza de troncos caídos"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 3,
@@ -187,7 +234,20 @@
         "Un caparazón",
         "Pelo"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "¿En qué país se halló el primer velocirraptor?",
+       "a": "En Mongolia",
+       "w": [
+        "En Estados Unidos",
+        "En Argentina",
+        "En Inglaterra"
+       ],
+       "x": "Se halló en 1923 en el desierto de Gobi. Los velocirraptores grandes del cine se parecen más al deinonicus.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -228,6 +288,17 @@
         "Corredor veloz"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿De qué estaba cubierto el cuerpo del anquilosaurio?",
+       "a": "De placas de hueso",
+       "w": [
+        "De pelo espeso",
+        "De plumas largas",
+        "De piel lisa"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 5,
@@ -273,6 +344,18 @@
         "No, es un ave"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué dedo sostenía el ala del pterodáctilo?",
+       "a": "El cuarto, muy largo",
+       "w": [
+        "El pulgar",
+        "El segundo",
+        "Los cinco a la vez"
+       ],
+       "x": "No tenía meñique, y el cuarto dedo era más largo que el brazo. De él colgaba la piel del ala.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -313,6 +396,18 @@
         "Trepar a los árboles"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué altura tenía el quetzalcoatlus de pie en el suelo?",
+       "a": "La de una jirafa",
+       "w": [
+        "La de un perro",
+        "La de una persona",
+        "La de una gallina"
+       ],
+       "x": "Aun así pesaba solo unos 200 o 250 kilos, porque sus huesos eran huecos.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -353,6 +448,17 @@
         "Los cuernos"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿A qué monstruo legendario se lo imagina como un plesiosaurio?",
+       "a": "Al del lago Ness",
+       "w": [
+        "Al Minotauro",
+        "Al Kraken",
+        "A la Esfinge"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -393,6 +499,18 @@
         "Un insecto"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cuánto medían los mosasaurios más grandes?",
+       "a": "Más de 12 metros",
+       "w": [
+        "Unos 2 metros",
+        "Unos 5 metros",
+        "Más de 40 metros"
+       ],
+       "x": "Como un autobús, más o menos. Cazaban peces, tortugas y hasta otros mosasaurios.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -433,6 +551,18 @@
         "De huevas en un río"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Por qué son famosos los ojos de los ictiosaurios?",
+       "a": "Eran enormes",
+       "w": [
+        "Eran cuatro",
+        "Brillaban",
+        "Estaban en la cola"
+       ],
+       "x": "El ojo del temnodontosaurio medía hasta 25 centímetros. Así veía en la profundidad oscura.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 10,
@@ -473,6 +603,18 @@
         "De los pterosaurios y los lagartos"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué país se encontró el arqueópterix?",
+       "a": "En Alemania",
+       "w": [
+        "En Rusia",
+        "En Brasil",
+        "En Canadá"
+       ],
+       "x": "En la caliza de Solnhofen, en Baviera, quedaron marcadas hasta las plumas.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 11,
@@ -518,6 +660,17 @@
         "El Arenoso"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cuál fue el último periodo de la era de los dinosaurios?",
+       "a": "El Cretácico",
+       "w": [
+        "El Jurásico",
+        "El Triásico",
+        "El Pérmico"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -558,6 +711,18 @@
         "Unos 1000 millones de años"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué tamaño tenía el asteroide que acabó con los dinosaurios?",
+       "a": "Unos 10 kilómetros",
+       "w": [
+        "Unos 10 metros",
+        "Unos 100 metros",
+        "Unos 1000 kilómetros"
+       ],
+       "x": "Dejó en México el cráter de Chicxulub, de más de 150 kilómetros de ancho.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -598,6 +763,18 @@
         "Del gecko"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué hueso compartían con las aves los dinosaurios carnívoros?",
+       "a": "La fúrcula",
+       "w": [
+        "El coxis",
+        "El pico",
+        "El colmillo"
+       ],
+       "x": "Es el «hueso de la suerte», formado por dos clavículas unidas. Lo tienen la gallina y el tiranosaurio.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -638,6 +815,17 @@
         "Cristales"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué partes de los animales se fosilizan más a menudo?",
+       "a": "Huesos y dientes",
+       "w": [
+        "Corazón y cerebro",
+        "Ojos y orejas",
+        "Bigotes y pelo"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 15,
@@ -678,6 +866,18 @@
         "Lagarto volador"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo cuidaban sus huevos los ovirraptores, según los fósiles?",
+       "a": "Se sentaban en el nido",
+       "w": [
+        "Los enterraban en nieve",
+        "Los llevaban en la boca",
+        "Los llevaban al mar"
+       ],
+       "x": "Se hallaron esqueletos sobre los nidos, con los brazos alrededor de los huevos. Y su nombre significa «ladrón de huevos», por error.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 16,
@@ -718,6 +918,17 @@
         "Dinosaurios enteros"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿De qué se formó el ámbar?",
+       "a": "De resina de árboles",
+       "w": [
+        "De sal marina",
+        "De lava",
+        "De miel"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -763,6 +974,17 @@
         "Un reptil marino"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cómo sostenía tanto peso el argentinosaurio?",
+       "a": "Con patas como columnas",
+       "w": [
+        "Con la cola",
+        "Metido en el agua",
+        "Con las alas"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -803,6 +1025,17 @@
         "Nueces"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿En qué continente vivió el espinosaurio?",
+       "a": "En África",
+       "w": [
+        "En Australia",
+        "En la Antártida",
+        "En América del Norte"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -843,6 +1076,17 @@
         "Pterodáctilos"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se movía el compsognato?",
+       "a": "Sobre dos patas",
+       "w": [
+        "A cuatro patas",
+        "A saltos, como un canguro",
+        "Arrastrándose"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 20,
@@ -883,6 +1127,18 @@
         "Marino"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Con qué arrancaba las hojas el diplodocus?",
+       "a": "Con dientes como clavijas",
+       "w": [
+        "Con la lengua larga",
+        "Con el pico",
+        "Con las garras"
+       ],
+       "x": "Los dientes finos solo crecían delante y servían de peine. Los gastados se cambiaban pronto por otros nuevos.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 21,
@@ -923,6 +1179,17 @@
         "A un paraguas"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué tamaño tenía un paquicefalosaurio adulto?",
+       "a": "El de un coche",
+       "w": [
+        "El de un gato",
+        "El de un autobús",
+        "El de un avión"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -963,6 +1230,17 @@
         "Con un cocodrilo"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué comía el giganotosaurio?",
+       "a": "Grandes herbívoros",
+       "w": [
+        "Helechos",
+        "Moluscos",
+        "Insectos"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1009,6 +1287,17 @@
        ],
        "x": "La encontró un pastor de renos en la península de Yamal. Había pasado unos 42 000 años en el permafrost y es el mamut mejor conservado que se conoce. Dima es otra cría de mamut, hallada en 1977.",
        "lv": 4
+      },
+      {
+       "q": "¿Por qué se hallan tantos colmillos de mamut en Siberia?",
+       "a": "Los conservó el suelo helado",
+       "w": [
+        "Los escondieron cazadores",
+        "Los trajo el mar",
+        "Había fábricas"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1049,6 +1338,18 @@
         "Ave"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿En qué pozos de alquitrán de Los Ángeles se hallaron miles de dientes de sable?",
+       "a": "En La Brea",
+       "w": [
+        "En Tahoe",
+        "En el valle de la Muerte",
+        "En Salton"
+       ],
+       "x": "Los animales quedaban pegados al asfalto, y los depredadores venían por comida fácil y se quedaban también.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 25,
@@ -1089,6 +1390,17 @@
         "Aún viven en los ríos"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿A qué animal actual se parece un trilobites?",
+       "a": "A una cochinilla",
+       "w": [
+        "A un caracol",
+        "A una medusa",
+        "A un lagarto"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 26,
@@ -1129,6 +1441,17 @@
         "Los humanos"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué tenía en el lomo el dimetrodon?",
+       "a": "Una vela alta",
+       "w": [
+        "Placas de hueso",
+        "Dos jorobas",
+        "Púas de erizo"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 27,
@@ -1169,6 +1492,17 @@
         "Como un balón"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué comía el megalodón?",
+       "a": "Ballenas",
+       "w": [
+        "Plancton",
+        "Algas",
+        "Medusas"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1209,6 +1543,17 @@
         "Para hacer nidos"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Quién pintó rinocerontes lanudos en las cuevas?",
+       "a": "Gente de la Edad de Piedra",
+       "w": [
+        "Unos marineros perdidos",
+        "Los vikingos",
+        "Los egipcios"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1254,6 +1599,18 @@
         "Con una manguera"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿En qué se envuelve un hueso frágil para sacarlo de la excavación?",
+       "a": "En yeso",
+       "w": [
+        "En arena mojada",
+        "En seda",
+        "En paja"
+       ],
+       "x": "Hueso y roca se cubren con tela y yeso, como un brazo roto, y se llevan al laboratorio.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1294,6 +1651,18 @@
         "Julio Verne"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué tres animales ayudaron a Richard Owen a inventar la palabra «dinosaurio»?",
+       "a": "Megalosaurio, iguanodonte, hileosaurio",
+       "w": [
+        "Tiranosaurio, estegosaurio, triceratops",
+        "Diplodocus, alosaurio, compsognato",
+        "Espinosaurio, carnotauro, anquilosaurio"
+       ],
+       "x": "En 1842 apenas se conocían otros. Al tiranosaurio no le pusieron nombre hasta 1905.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1334,6 +1703,17 @@
         "Montaña"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿En qué países está el desierto de Gobi?",
+       "a": "En Mongolia y China",
+       "w": [
+        "En India y Nepal",
+        "En Irán e Irak",
+        "En Chile y Perú"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 32,
@@ -1374,6 +1754,18 @@
         "Tokio"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De quién lleva el nombre el esqueleto Sue?",
+       "a": "De Sue Hendrickson, que lo halló",
+       "w": [
+        "De una actriz de Hollywood",
+        "De una reina inglesa",
+        "De la perra de un museo"
+       ],
+       "x": "Vio los huesos en un barranco en 1990. El esqueleto se vendió en una subasta por más de 8 millones de dólares.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 33,
@@ -1414,6 +1806,18 @@
         "Valencia"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De qué país actual llegó a Madrid el megaterio en 1788?",
+       "a": "De Argentina",
+       "w": [
+        "De México",
+        "De Perú",
+        "De Cuba"
+       ],
+       "lv": 4,
+       "x": "Lo halló el fraile Manuel de Torres junto al río Luján. Fue el primer esqueleto de un animal extinguido montado en un museo.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1453,6 +1857,18 @@
         "Cuántos años tenían"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué había dentro de un famoso coprolito de tiranosaurio?",
+       "a": "Trozos de hueso",
+       "w": [
+        "Escamas de pez",
+        "Semillas de manzana",
+        "Trocitos de ámbar"
+       ],
+       "x": "Medía casi medio metro, se halló en Canadá y estaba lleno de huesos triturados de un dinosaurio herbívoro.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 35,
@@ -1498,6 +1914,18 @@
         "Se cazaban entre sí"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿En qué estado de Estados Unidos hay una cantera con decenas de alosaurios?",
+       "a": "En Utah",
+       "w": [
+        "En Florida",
+        "En Nueva York",
+        "En Alaska"
+       ],
+       "x": "En Cleveland-Lloyd se hallaron restos de al menos 46. Aún se discute por qué hay tantos.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1538,6 +1966,17 @@
         "Una trompa"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo eran los brazos del carnotauro?",
+       "a": "Diminutos",
+       "w": [
+        "Más largos que las patas",
+        "Con garras enormes",
+        "Como alas"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1578,6 +2017,17 @@
         "«Cuello largo»"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Al hocico de qué animal se parece el del barionix?",
+       "a": "Al del cocodrilo",
+       "w": [
+        "Al del loro",
+        "Al del perro",
+        "Al del caballo"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1618,6 +2068,18 @@
         "Que eran mamíferos"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Quién descubrió el deinonicus en 1964?",
+       "a": "John Ostrom",
+       "w": [
+        "Richard Owen",
+        "Roy Chapman Andrews",
+        "Barnum Brown"
+       ],
+       "x": "Ostrom vio que se parecía mucho a un ave y recuperó la idea del parentesco entre aves y dinosaurios.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1658,6 +2120,18 @@
         "En Australia"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué significa el nombre «tarbosaurio»?",
+       "a": "Lagarto que da terror",
+       "w": [
+        "Ladrón veloz",
+        "Cara con cuernos",
+        "Lagarto del Gobi"
+       ],
+       "x": "Viene del griego. Se lo puso el paleontólogo soviético Yevgueni Maléyev en 1955.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 40,
@@ -1698,6 +2172,18 @@
         "De un río de China"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué tamaño tenía el utahraptor?",
+       "a": "El de un oso polar",
+       "w": [
+        "El de un pavo",
+        "El de un elefante",
+        "El de una ballena"
+       ],
+       "x": "Medía unos seis metros y pesaba cientos de kilos. Su garra pasaba de 20 centímetros.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1743,6 +2229,17 @@
         "Para respirar bajo el agua"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué comía el parasaurolofo?",
+       "a": "Plantas",
+       "w": [
+        "Peces",
+        "Carne",
+        "Huevos"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1783,6 +2280,17 @@
         "En la rodilla"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Por qué el iguanodonte se llama «diente de iguana»?",
+       "a": "Sus dientes se parecen a los de iguana",
+       "w": [
+        "Lo hallaron en la isla de las Iguanas",
+        "Solo comía iguanas",
+        "Vivía en los árboles"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1823,6 +2331,18 @@
         "Animales muertos"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿A qué grupo pertenece el terizinosaurio, aunque comía plantas?",
+       "a": "Al de los dinosaurios carnívoros",
+       "w": [
+        "Al de las antiguas tortugas",
+        "Al de los reptiles voladores",
+        "Al de los cocodrilos"
+       ],
+       "x": "Era un terópodo, como el tiranosaurio y las aves, pero se pasó a las hojas.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1863,6 +2383,17 @@
         "Como un caballo"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De qué dinosaurio era pariente el protoceratops?",
+       "a": "Del triceratops",
+       "w": [
+        "Del diplodocus",
+        "Del estegosaurio",
+        "Del pterodáctilo"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1903,6 +2434,17 @@
         "Por sus células vivas"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿A qué se parece el hocico del edmontosaurio?",
+       "a": "A un pico de pato",
+       "w": [
+        "A una trompa",
+        "A un morro de jabalí",
+        "A una boca de tiburón"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1943,6 +2485,18 @@
         "En Japón"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué tenía en la nariz el paquirrinosaurio en vez de cuerno?",
+       "a": "Un bulto de hueso",
+       "w": [
+        "Una trompa",
+        "Una vela",
+        "Un penacho de plumas"
+       ],
+       "x": "Era un bulto áspero y macizo. Seguramente servía para empujar a los rivales.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1988,6 +2542,18 @@
         "Es casualidad"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llamaban las dos partes en que se rompió Pangea?",
+       "a": "Laurasia y Gondwana",
+       "w": [
+        "Asia y Europa",
+        "Atlántida y Lemuria",
+        "América y África"
+       ],
+       "x": "Laurasia fue al norte y Gondwana, al sur. Luego se partieron en los continentes de hoy.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -2028,6 +2594,18 @@
         "Todas sin excepción"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Hace cuántos años más o menos fue la Gran Extinción del Pérmico?",
+       "a": "252 millones",
+       "w": [
+        "66 millones",
+        "10 millones",
+        "2000 millones"
+       ],
+       "x": "Los dinosaurios aparecieron unos 20 millones de años después. Hace 66 millones desaparecieron.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -2068,6 +2646,17 @@
         "Menos gravedad"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿A qué insecto actual se parece la meganeura?",
+       "a": "A la libélula",
+       "w": [
+        "A la abeja",
+        "Al escarabajo",
+        "A la mariposa"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -2108,6 +2697,17 @@
         "Solo piel"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Por qué es famosa la mordida del dunkleosteus?",
+       "a": "Fue de las más fuertes",
+       "w": [
+        "Era venenosa",
+        "Daba calambre",
+        "No hacía ruido"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -2148,6 +2748,17 @@
         "En Siberia"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué altura tenía el megaterio de pie sobre las patas traseras?",
+       "a": "La de un elefante",
+       "w": [
+        "La de un perro",
+        "La de una persona",
+        "La de una oveja"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -2188,6 +2799,17 @@
         "La gente lo pintaba en las cuevas"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Quién más vivía en las cuevas de la Edad de Hielo, además del oso?",
+       "a": "El león de las cavernas",
+       "w": [
+        "El dinosaurio",
+        "El cocodrilo marino",
+        "El pingüino"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -2204,6 +2826,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Fósiles asombrosos",
+   "n": 1,
+   "items": [
+    {
+     "id": "anomalocaris",
+     "e": "🦐",
+     "name": "Anomalocaris",
+     "fact": "El anomalocaris nadaba en el mar hace más de 500 millones de años y fue uno de los primeros grandes depredadores. Sus ojos tenían miles de lentes.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Dónde vivía el anomalocaris?",
+       "a": "En el mar",
+       "w": [
+        "En el desierto",
+        "En el bosque",
+        "En cuevas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuándo vivió el anomalocaris?",
+       "a": "Mucho antes que los dinosaurios",
+       "w": [
+        "Con los mamuts",
+        "Con los dinosaurios",
+        "Hace cien años"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué tomaron al principio los científicos las patas sueltas del anomalocaris?",
+      "a": "Por gambas",
+      "w": [
+       "Por serpientes",
+       "Por plumas",
+       "Por dientes de tiburón"
+      ],
+      "lv": 4,
+      "x": "Las patas, la boca y el cuerpo se hallaron por separado y se creyó que eran animales distintos. El nombre significa «gamba rara»."
+     }
+    },
+    {
+     "id": "tiktaalik",
+     "e": "🐟",
+     "name": "Tiktaalik",
+     "fact": "El tiktaalik se parece a un pez y a un animal de tierra. Vivió hace unos 375 millones de años y se apoyaba en las aletas como si fueran patas.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué era el tiktaalik?",
+       "a": "Un pez de aletas fuertes",
+       "w": [
+        "Un ave sin alas",
+        "Un dinosaurio con cuernos",
+        "Un insecto"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Adónde empezaron a salir los parientes del tiktaalik?",
+       "a": "A tierra firme",
+       "w": [
+        "Al cielo",
+        "A los volcanes",
+        "Bajo el hielo"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En qué se diferenciaba el tiktaalik de los peces corrientes?",
+      "a": "Tenía cuello",
+      "w": [
+       "Tenía pico",
+       "Tenía plumas",
+       "Tenía cuernos"
+      ],
+      "lv": 4,
+      "x": "Su cabeza se movía aparte de los hombros. En aguas poco profundas viene bien girar la cabeza sin girar todo el cuerpo."
+     }
+    },
+    {
+     "id": "titanoboa",
+     "e": "🐍",
+     "name": "Titanoboa",
+     "fact": "La titanoboa es una de las serpientes más grandes que han existido. Medía hasta 13 metros y vivió unos millones de años después de los dinosaurios.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué era la titanoboa?",
+       "a": "Una serpiente gigante",
+       "w": [
+        "Una tortuga grande",
+        "Un reptil volador",
+        "Un tiburón antiguo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué país se encontró la titanoboa?",
+       "a": "En Colombia",
+       "w": [
+        "En China",
+        "En Noruega",
+        "En Egipto"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué reveló el enorme tamaño de la titanoboa sobre su hogar?",
+      "a": "Que hacía mucho calor",
+      "w": [
+       "Que había poca comida",
+       "Que nevaba",
+       "Que no había agua"
+      ],
+      "lv": 4,
+      "x": "Las serpientes no producen su propio calor. Para que se moviera semejante gigante, la temperatura media debía pasar de 30 grados."
+     }
+    },
+    {
+     "id": "paraceratherium",
+     "e": "🦏",
+     "name": "Paraceraterio",
+     "fact": "El paraceraterio era un pariente sin cuernos del rinoceronte, tan alto como una jirafa. Pesaba más que dos elefantes y vivía en Asia.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué animal era pariente el gigantesco paraceraterio?",
+       "a": "Del rinoceronte",
+       "w": [
+        "De la jirafa",
+        "Del elefante",
+        "Del camello"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué comía el paraceraterio?",
+       "a": "Hojas de árboles",
+       "w": [
+        "Peces",
+        "Carne",
+        "Hormigas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué máquina de La guerra de las galaxias se inspiró, según cuentan, en el paraceraterio?",
+      "a": "El caminante AT-AT",
+      "w": [
+       "El Ala-X",
+       "La Estrella de la Muerte",
+       "El Halcón Milenario"
+      ],
+      "lv": 4,
+      "x": "Los caminantes de cuatro patas de El Imperio contraataca tomaron su figura de este gigante. Para moverlos, los animadores estudiaron elefantes."
+     }
+    },
+    {
+     "id": "terrorbird",
+     "e": "🪶",
+     "name": "Aves del terror",
+     "fact": "Después de los dinosaurios, en Sudamérica mandaban las aves del terror. No volaban, eran más altas que una persona y cazaban corriendo.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué no podían hacer las enormes aves del terror?",
+       "a": "Volar",
+       "w": [
+        "Correr",
+        "Ver",
+        "Picar"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué continente cazaban sobre todo las aves del terror?",
+       "a": "En Sudamérica",
+       "w": [
+        "En Europa",
+        "En la Antártida",
+        "En África"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué ave actual se considera pariente cercana de las aves del terror?",
+      "a": "La cariama",
+      "w": [
+       "El avestruz",
+       "El pingüino",
+       "La gallina"
+      ],
+      "lv": 4,
+      "x": "La cariama, de patas largas, vive en las praderas de Brasil y Argentina. Atrapa lagartos y los golpea contra el suelo."
+     }
+    },
+    {
+     "id": "dodo",
+     "e": "🦤",
+     "name": "Dodo",
+     "fact": "El dodo vivía en la isla Mauricio y no sabía volar. Los marineros y los animales que llevaron acabaron con él en menos de cien años.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿En qué isla vivía el dodo?",
+       "a": "En Mauricio",
+       "w": [
+        "En Madagascar",
+        "En Cuba",
+        "En Groenlandia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Por qué el dodo no temía a las personas?",
+       "a": "En la isla no había depredadores",
+       "w": [
+        "Casi no veía nada",
+        "Era un ave venenosa",
+        "Corría muy deprisa"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué ave actual es el pariente más cercano del dodo?",
+      "a": "La paloma de Nicobar",
+      "w": [
+       "El pavo",
+       "El pingüino emperador",
+       "El avestruz africano"
+      ],
+      "lv": 4,
+      "x": "El ADN mostró que el dodo era una paloma gigante que no volaba."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Cómo se estudian los dinosaurios",
+   "n": 1,
+   "items": [
+    {
+     "id": "footprints",
+     "e": "🐾",
+     "name": "Huellas de dinosaurio",
+     "fact": "Las huellas cuentan lo que los huesos callan: a qué velocidad iba el dinosaurio y si andaba solo o en manada. Se endurecieron en barro antiguo.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué se puede saber por un rastro de huellas de dinosaurio?",
+       "a": "A qué velocidad iba",
+       "w": [
+        "De qué color era",
+        "Cómo gritaba",
+        "Cómo se llamaba"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde se marcaron las huellas de dinosaurio antes de volverse piedra?",
+       "a": "En barro húmedo",
+       "w": [
+        "En roca dura",
+        "En hielo",
+        "En árboles"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué en Bolivia se ven huellas de dinosaurio en una pared vertical?",
+      "a": "Las montañas levantaron una antigua orilla",
+      "w": [
+       "Los dinosaurios trepaban por las rocas",
+       "La tallaron personas",
+       "Las hizo un meteorito"
+      ],
+      "lv": 4,
+      "x": "En la pared de Cal Orck'o hay más de cinco mil huellas. Fue la orilla llana de un lago, y luego la corteza terrestre se inclinó."
+     }
+    },
+    {
+     "id": "colors",
+     "e": "🎨",
+     "name": "El color de los dinosaurios",
+     "fact": "De algunos dinosaurios se conoce el color con certeza. En plumas fósiles hallaron granitos de pigmento y los compararon con los de las aves.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Dónde hallaron los científicos restos del color de los dinosaurios?",
+       "a": "En plumas fósiles",
+       "w": [
+        "En pinturas rupestres",
+        "En libros",
+        "En la arena"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué dinosaurio tenía la cola rojiza a rayas?",
+       "a": "El sinosaurópterix",
+       "w": [
+        "El estegosaurio",
+        "El diplodocus",
+        "El iguanodonte"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llaman los granitos de pigmento que revelaron el color de los dinosaurios?",
+      "a": "Melanosomas",
+      "w": [
+       "Cromosomas",
+       "Ribosomas",
+       "Neuronas"
+      ],
+      "lv": 4,
+      "x": "Los redondos dan un color rojizo y los alargados, negro. También los hay en las plumas de las aves y en el pelo humano."
+     }
+    },
+    {
+     "id": "bonewars",
+     "e": "🥊",
+     "name": "La guerra de los huesos",
+     "fact": "En el siglo XIX los estadounidenses Othniel Marsh y Edward Cope compitieron por hallar más dinosaurios. Sobornaban a obreros y se estropeaban las excavaciones.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Por qué se peleaban Othniel Marsh y Edward Cope?",
+       "a": "Por huesos de dinosaurio",
+       "w": [
+        "Por minas de oro",
+        "Por tierras junto a un río",
+        "Por un puesto en el Senado"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué país ocurrió la «guerra de los huesos»?",
+       "a": "En Estados Unidos",
+       "w": [
+        "En Inglaterra",
+        "En China",
+        "En Argentina"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué error cometió Edward Cope con el esqueleto del elasmosaurio?",
+      "a": "Puso el cráneo en la cola",
+      "w": [
+       "Olvidó las costillas",
+       "Le añadió alas",
+       "Cambió las patas de sitio"
+      ],
+      "lv": 4,
+      "x": "Creyó que el largo cuello era la cola. Dicen que Marsh se lo recordó toda la vida."
+     }
+    },
+    {
+     "id": "ctscan",
+     "e": "🩻",
+     "name": "Escáner de huesos",
+     "fact": "El cráneo de un dinosaurio se examina con un escáner, como un paciente del hospital. Se ve el hueco del cerebro y de los oídos sin romper la piedra.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Con qué aparato se mira dentro del cráneo de un dinosaurio?",
+       "a": "Con un escáner médico",
+       "w": [
+        "Con un telescopio",
+        "Con un termómetro",
+        "Con una brújula"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué ayuda a saber la forma del cerebro de un dinosaurio?",
+       "a": "Qué sentidos eran más agudos",
+       "w": [
+        "Cuántos años tenía el animal",
+        "Si era macho",
+        "Qué soñaba"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué sentido parece que era muy fuerte en el tiranosaurio, a juzgar por su cerebro?",
+      "a": "El olfato",
+      "w": [
+       "El tacto",
+       "El gusto",
+       "El sentido del ritmo"
+      ],
+      "lv": 4,
+      "x": "La parte del cerebro dedicada a los olores era muy grande. Podía oler la comida desde lejos."
+     }
+    },
+    {
+     "id": "feathers",
+     "e": "🪶",
+     "name": "Dinosaurios con plumas",
+     "fact": "En China se han hallado decenas de dinosaurios con marcas de plumas. Al principio daban calor y adornaban, y el vuelo llegó después.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿En qué país se han hallado más dinosaurios con plumas?",
+       "a": "En China",
+       "w": [
+        "En Egipto",
+        "En España",
+        "En India"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Para qué querían plumas los dinosaurios que no volaban?",
+       "a": "Para el calor y el adorno",
+       "w": [
+        "Para nadar",
+        "Para cavar madrigueras",
+        "Para protegerse de piedras"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Cuántas alas tenía el pequeño dinosaurio microrraptor?",
+      "a": "Cuatro",
+      "w": [
+       "Dos",
+       "Seis",
+       "Ninguna"
+      ],
+      "lv": 4,
+      "x": "Tenía plumas largas en los brazos y en las patas. Planeaba de árbol en árbol."
+     }
+    },
+    {
+     "id": "growthrings",
+     "e": "🦴",
+     "name": "La edad de un dinosaurio",
+     "fact": "Si se corta un hueso de dinosaurio, se ven anillos como los de un árbol. Con ellos se calcula cuántos años vivió.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Cómo se sabe la edad de un dinosaurio por un hueso?",
+       "a": "Contando los anillos",
+       "w": [
+        "Pesando el hueso",
+        "Midiendo su largo",
+        "Dándole golpecitos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿A qué se parecen los anillos del hueso de un dinosaurio?",
+       "a": "A los de un árbol",
+       "w": [
+        "A una telaraña",
+        "A huellas de neumático",
+        "A la concha de un caracol"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Hasta qué edad más o menos vivieron los tiranosaurios más viejos que conocemos?",
+      "a": "Unos 30 años",
+      "w": [
+       "Unos 5 años",
+       "Unos 100 años",
+       "Unos 300 años"
+      ],
+      "lv": 4,
+      "x": "La famosa Sue tenía unos 28. De adolescente, un tiranosaurio engordaba hasta dos kilos al día."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

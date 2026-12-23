@@ -28,6 +28,17 @@
         "Troja"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was bekamen die Sieger im antiken Olympia?",
+       "a": "Einen Kranz aus Ölzweigen",
+       "w": [
+        "Eine Goldmedaille",
+        "Einen Sack Silber",
+        "Einen Pokal"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -68,6 +79,17 @@
         "Stockholm"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie viele Ringe hat die olympische Flagge?",
+       "a": "Fünf",
+       "w": [
+        "Drei",
+        "Vier",
+        "Sieben"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -108,6 +130,18 @@
         "Gar nicht"
        ],
        "lv": 2
+      },
+      {
+       "q": "Bei welchen Spielen gab es den ersten Fackellauf?",
+       "a": "Berlin 1936",
+       "w": [
+        "Athen 1896",
+        "Paris 1924",
+        "Moskau 1980"
+       ],
+       "x": "Das Feuer brannte schon seit 1928 im Stadion, aber die Idee, es aus Olympia zu bringen, hatte Carl Diem.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 2,
@@ -148,6 +182,18 @@
         "Noch stärker"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welcher Sprache ist das olympische Motto „Citius, Altius, Fortius“?",
+       "a": "Latein",
+       "w": [
+        "Französisch",
+        "Griechisch",
+        "Italienisch"
+       ],
+       "x": "Coubertin schlug es vor, es stammte von seinem Freund, dem Priester Henri Didon.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 3,
@@ -188,6 +234,17 @@
         "Lake Placid"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche russische Stadt richtete die Winterspiele 2014 aus?",
+       "a": "Sotschi",
+       "w": [
+        "Kasan",
+        "Moskau",
+        "Murmansk"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -228,6 +285,17 @@
         "Aus Eisen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Medaille bekommt der Sieger?",
+       "a": "Gold",
+       "w": [
+        "Silber",
+        "Bronze",
+        "Platin"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 5,
@@ -273,6 +341,17 @@
         "Niemand"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie lange dauert ein Fußballspiel ohne Nachspielzeit?",
+       "a": "90 Minuten",
+       "w": [
+        "40 Minuten",
+        "60 Minuten",
+        "120 Minuten"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -313,6 +392,18 @@
         "Ein Universitätsrektor"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie hoch hängt ein Basketballkorb?",
+       "a": "3,05 m",
+       "w": [
+        "2,50 m",
+        "4 m",
+        "3,50 m"
+       ],
+       "x": "Das sind zehn Fuß. In dieser Höhe nagelte James Naismith Körbe an die Galerie der Turnhalle, und dabei blieb es.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -353,6 +444,17 @@
         "9"
        ],
        "lv": 2
+      },
+      {
+       "q": "Woraus ist ein Eishockeypuck?",
+       "a": "Aus Gummi",
+       "w": [
+        "Aus Eisen",
+        "Aus Holz",
+        "Aus Eis"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -393,6 +495,17 @@
         "8"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie oft darf ein Volleyballteam den Ball berühren, bevor er übers Netz muss?",
+       "a": "Dreimal",
+       "w": [
+        "Einmal",
+        "Zweimal",
+        "Fünfmal"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -433,6 +546,18 @@
         "3"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie viele Schritte darf man im Handball mit dem Ball in der Hand machen?",
+       "a": "Drei",
+       "w": [
+        "Einen",
+        "Fünf",
+        "Beliebig viele"
+       ],
+       "x": "Mehr als drei sind ein Fehler, also prellen die Spieler oder passen schnell.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 10,
@@ -473,6 +598,18 @@
         "Rom"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer war beim Wunder von Bern 1954 der Trainer der deutschen Elf?",
+       "a": "Sepp Herberger",
+       "w": [
+        "Helmut Schön",
+        "Franz Beckenbauer",
+        "Otto Rehhagel"
+       ],
+       "lv": 3,
+       "x": "Von ihm stammen Sprüche wie „Der Ball ist rund“ und „Das Spiel dauert 90 Minuten“.",
+       "n": 1
       }
      ],
      "qh": {
@@ -517,6 +654,18 @@
         "Jede Farbe"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie heißt beim Tennis der Stand 40 zu 40?",
+       "a": "Einstand",
+       "w": [
+        "Remis",
+        "Patt",
+        "Matchball"
+       ],
+       "x": "Danach muss man zwei Punkte in Folge gewinnen, um das Spiel zu holen.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -557,6 +706,17 @@
         "Der Springer"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welche Schachfigur zieht in Form eines L?",
+       "a": "Der Springer",
+       "w": [
+        "Der Läufer",
+        "Der Turm",
+        "Der Bauer"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -586,7 +746,8 @@
         "Rücken",
         "Hundepaddeln"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
       },
       {
        "q": "Welche Schwimmart ist nach einem Insekt benannt?",
@@ -597,6 +758,17 @@
         "Delfin"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie lang ist ein olympisches Schwimmbecken?",
+       "a": "50 Meter",
+       "w": [
+        "25 Meter",
+        "100 Meter",
+        "33 Meter"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -637,6 +809,18 @@
         "Flöten"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie viele Turnerinnen treten bei einer Gruppenübung der Rhythmischen Sportgymnastik auf?",
+       "a": "Fünf",
+       "w": [
+        "Zwei",
+        "Acht",
+        "Zwölf"
+       ],
+       "x": "Alle fünf werfen und fangen die Geräte gemeinsam, darum fällt jeder Fehler sofort auf.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 15,
@@ -677,6 +861,17 @@
         "Mit Trommeln"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welche Art von Eiskunstlauf ähnelt dem Gesellschaftstanz?",
+       "a": "Eistanz",
+       "w": [
+        "Eisschnelllauf",
+        "Paar-Curling",
+        "Shorttrack"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 16,
@@ -717,6 +912,18 @@
         "Von Olympia nach Sparta"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer lief 2019 bei einem besonderen Lauf als Erster die Marathonstrecke unter zwei Stunden?",
+       "a": "Eliud Kipchoge",
+       "w": [
+        "Usain Bolt",
+        "Mo Farah",
+        "Kenenisa Bekele"
+       ],
+       "x": "In Wien halfen ihm wechselnde Tempomacher, darum zählten die 1:59:40 nicht als Weltrekord.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -762,6 +969,17 @@
         "Deutschland"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welchen Spitznamen gaben Reporter Usain Bolt?",
+       "a": "Blitz",
+       "w": [
+        "Panther",
+        "Rakete",
+        "Hurrikan"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -802,6 +1020,18 @@
         "50"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie viele Goldmedaillen gewann Michael Phelps 2008 in Peking?",
+       "a": "Acht",
+       "w": [
+        "Fünf",
+        "Sechs",
+        "Zwölf"
+       ],
+       "x": "Er übertraf Mark Spitz, der 1972 in München sieben Goldmedaillen gewonnen hatte.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -842,6 +1072,18 @@
         "Italien"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie hieß Pelé wirklich?",
+       "a": "Edson Arantes",
+       "w": [
+        "Diego Armando",
+        "Ronaldo Luís",
+        "Manuel Francisco"
+       ],
+       "x": "Sein voller Name war Edson Arantes do Nascimento. Die Eltern nannten ihn nach Thomas Edison.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 20,
@@ -882,6 +1124,17 @@
         "Stuttgart"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie oft wurde Michael Schumacher insgesamt Weltmeister?",
+       "a": "Siebenmal",
+       "w": [
+        "Dreimal",
+        "Viermal",
+        "Neunmal"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -921,6 +1174,18 @@
         "Mehr als 1 Meter"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welcher Stadt wurde die Stabhochspringerin Jelena Issinbajewa geboren?",
+       "a": "In Wolgograd",
+       "w": [
+        "In Sotschi",
+        "In Omsk",
+        "In Kasan"
+       ],
+       "x": "Als Kind turnte sie, wurde aber zu groß, und ihr Trainer brachte sie zu den Stabhochspringern.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -961,6 +1226,17 @@
         "Die Zugspitze"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie heißt das Volk am Mount Everest, aus dem viele Bergführer kommen?",
+       "a": "Sherpa",
+       "w": [
+        "Gauchos",
+        "Berber",
+        "Samurai"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1006,6 +1282,17 @@
         "Einen Puck"
        ],
        "lv": 1
+      },
+      {
+       "q": "Womit reibt man Skier ein, damit sie gleiten?",
+       "a": "Mit Wachs",
+       "w": [
+        "Mit Seife",
+        "Mit Butter",
+        "Mit Kleber"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1046,6 +1333,17 @@
         "Er bekommt eine Gelbe Karte"
        ],
        "lv": 1
+      },
+      {
+       "q": "In welchen zwei Haltungen schießen Biathleten?",
+       "a": "Liegend und stehend",
+       "w": [
+        "Sitzend und stehend",
+        "Liegend und kniend",
+        "Laufend und liegend"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 25,
@@ -1086,6 +1384,18 @@
         "Mit den Händen"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie schwer ist ein Curlingstein ungefähr?",
+       "a": "19 Kilo",
+       "w": [
+        "3 Kilo",
+        "8 Kilo",
+        "50 Kilo"
+       ],
+       "x": "Erlaubt sind höchstens 19,96 Kilo. Man schiebt ihn am Griff übers Eis.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 26,
@@ -1126,6 +1436,18 @@
         "Auf einer Straße"
        ],
        "lv": 1
+      },
+      {
+       "q": "Womit lenkt der Pilot einen Bob?",
+       "a": "Mit zwei Seilen",
+       "w": [
+        "Mit einem Autolenkrad",
+        "Mit der Bremse",
+        "Mit der Stimme"
+       ],
+       "x": "Er zieht an Griffen an zwei Seilen, und die vorderen Kufen drehen sich. Gebremst wird vom Letzten im Team.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 27,
@@ -1166,6 +1488,18 @@
         "Auf einer Eisbahn"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie heißt die Rinne in U-Form für Snowboardtricks?",
+       "a": "Halfpipe",
+       "w": [
+        "Slalom",
+        "Big Air",
+        "Rink"
+       ],
+       "x": "Das heißt „halbes Rohr“. Die Fahrer fliegen mehrere Meter über die Kanten hinaus.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1206,6 +1540,17 @@
         "Einen halben Meter"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wo hat ein Skispringer im Flug die Arme?",
+       "a": "Am Körper",
+       "w": [
+        "Nach vorn gestreckt",
+        "Ausgebreitet wie Flügel",
+        "Über dem Kopf"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1251,6 +1596,17 @@
         "Nur nach einem Spiel"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welche Übung passt zum Aufwärmen?",
+       "a": "Armkreisen",
+       "w": [
+        "Eine schwere Hantel reißen",
+        "Ein Fallschirmsprung",
+        "Ein Marathon"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1291,6 +1647,17 @@
         "Gar nichts"
        ],
        "lv": 1
+      },
+      {
+       "q": "Was verliert der Körper beim Schwitzen außer Wasser?",
+       "a": "Salz",
+       "w": [
+        "Zucker",
+        "Vitamin A",
+        "Knochen"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1331,6 +1698,18 @@
         "Fußballgott"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie lautet der Wahlspruch der Turner mit den vier F?",
+       "a": "Frisch, fromm, fröhlich, frei",
+       "w": [
+        "Fleißig, flink, fair, fit",
+        "Furchtlos, fest, flott, fein",
+        "Früh, froh, frech, friedlich"
+       ],
+       "lv": 4,
+       "x": "Die vier F stehen im Turnerkreuz bis heute auf vielen Vereinsfahnen.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1370,6 +1749,18 @@
         "Hoher Sprung"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer schuf 1882 das Judo?",
+       "a": "Jigoro Kano",
+       "w": [
+        "Masutatsu Oyama",
+        "Gichin Funakoshi",
+        "Morihei Ueshiba"
+       ],
+       "x": "Der Lehrer Kano nahm gefährliche Griffe aus dem alten Ringkampf und gründete die Schule Kodokan. Funakoshi verbreitete Karate, Ueshiba schuf Aikido.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 33,
@@ -1410,6 +1801,18 @@
         "Der grüne"
        ],
        "lv": 1
+      },
+      {
+       "q": "Auf welcher japanischen Insel entstand Karate?",
+       "a": "Auf Okinawa",
+       "w": [
+        "Auf Hokkaido",
+        "Auf Shikoku",
+        "Auf Sado"
+       ],
+       "x": "Auf Okinawa verbanden sich einheimische Techniken und chinesische Kampfkunst.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 34,
@@ -1450,6 +1853,17 @@
         "Den Ball mit nach Hause nehmen"
        ],
        "lv": 1
+      },
+      {
+       "q": "Was zeigt der Schiedsrichter einem Fußballer bei grobem Spiel?",
+       "a": "Eine Karte",
+       "w": [
+        "Eine Fahne",
+        "Eine Pfeife",
+        "Ein Buch"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 35,
@@ -1495,6 +1909,17 @@
         "Alle fünf Jahre"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welches Land richtete die Männer-WM 2018 aus?",
+       "a": "Russland",
+       "w": [
+        "Brasilien",
+        "Katar",
+        "Deutschland"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1535,6 +1960,18 @@
         "„Das Wunder von Mexiko“"
        ],
        "lv": 2
+      },
+      {
+       "q": "Für welchen italienischen Verein spielte Diego Maradona?",
+       "a": "Für Neapel",
+       "w": [
+        "Für Juventus",
+        "Für Mailand",
+        "Für Rom"
+       ],
+       "x": "Mit ihm wurde Neapel zum ersten Mal italienischer Meister. Heute heißt das Stadion dort nach ihm.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1575,6 +2012,17 @@
         "Die Blaue Karte"
        ],
        "lv": 1
+      },
+      {
+       "q": "In welcher Spielfeldhälfte kann man im Abseits stehen?",
+       "a": "In der gegnerischen",
+       "w": [
+        "In der eigenen",
+        "In beiden",
+        "Nur in der Mitte"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1615,6 +2063,17 @@
         "Katar 2022"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welches Zeichen macht der Schiedsrichter, bevor er sich das Video ansieht?",
+       "a": "Er malt ein Rechteck",
+       "w": [
+        "Er hebt zwei Finger",
+        "Er zupft sich am Ohr",
+        "Er schwenkt eine Fahne"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 40,
@@ -1655,6 +2114,17 @@
         "Die Heimmannschaft gewinnt"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie viele Spieler dürfen beim Elfmeter das Tor hüten?",
+       "a": "Nur der Torwart",
+       "w": [
+        "Torwart und Verteidiger",
+        "Die ganze Mannschaft",
+        "Niemand"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1695,6 +2165,18 @@
         "Nie"
        ],
        "lv": 2
+      },
+      {
+       "q": "Mit welchem Verein gewann Birgit Prinz dreimal den UEFA-Frauenpokal?",
+       "a": "Mit dem 1. FFC Frankfurt",
+       "w": [
+        "Mit dem VfL Wolfsburg",
+        "Mit Bayern München",
+        "Mit Turbine Potsdam"
+       ],
+       "lv": 4,
+       "x": "Der Frankfurter Verein siegte 2002, 2006 und 2008. Heute spielt dort Eintracht Frankfurt.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1739,6 +2221,17 @@
         "Floyd Mayweather"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie lange dauert eine Runde beim Boxen der Männer?",
+       "a": "Drei Minuten",
+       "w": [
+        "Eine Minute",
+        "Fünf Minuten",
+        "Zehn Minuten"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1779,6 +2272,17 @@
         "Am Schrei des Fechters"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was schützt beim Fechten das Gesicht?",
+       "a": "Eine Maske aus Drahtgeflecht",
+       "w": [
+        "Ein Ritterhelm mit Visier",
+        "Eine Brille",
+        "Ein Schal"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1819,6 +2323,17 @@
         "Zwei Monate"
        ],
        "lv": 2
+      },
+      {
+       "q": "Auf welcher berühmten Straße in Paris endet die Tour de France meistens?",
+       "a": "Auf den Champs-Élysées",
+       "w": [
+        "Auf dem Kurfürstendamm",
+        "Auf dem Montmartre",
+        "Auf der Fifth Avenue"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1859,6 +2374,17 @@
         "Kugel"
        ],
        "lv": 1
+      },
+      {
+       "q": "Was reiben sich Gewichtheber auf die Hände?",
+       "a": "Magnesia",
+       "w": [
+        "Öl",
+        "Seife",
+        "Wachs"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1899,6 +2425,18 @@
         "10 Kilometer"
        ],
        "lv": 4
+      },
+      {
+       "q": "Wer sitzt beim Achter mit dem Gesicht zu den Ruderern und gibt Kommandos?",
+       "a": "Der Steuermann",
+       "w": [
+        "Der Schlagmann",
+        "Der Trainer",
+        "Der Bootsbauer"
+       ],
+       "x": "Er hält den Kurs und treibt das Team an. Der Schlagmann ist der Ruderer, nach dem sich die anderen richten.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1939,6 +2477,17 @@
         "Das Fechten"
        ],
        "lv": 4
+      },
+      {
+       "q": "Wie viele Disziplinen hat der Moderne Fünfkampf?",
+       "a": "Fünf",
+       "w": [
+        "Drei",
+        "Sieben",
+        "Zehn"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1984,6 +2533,17 @@
         "Cabrio"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie nennt man in der Formel 1 den Halt zum Reifenwechsel?",
+       "a": "Boxenstopp",
+       "w": [
+        "Auszeit",
+        "Halbzeit",
+        "Raststätte"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -2024,6 +2584,18 @@
         "Wenn man eine Minute nicht angreift"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was werfen Sumoringer vor dem Kampf in den Ring?",
+       "a": "Salz",
+       "w": [
+        "Reis",
+        "Sand",
+        "Blumen"
+       ],
+       "x": "Nach altem Brauch vertreibt Salz böse Geister vom Kampfplatz.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -2064,6 +2636,18 @@
         "In einem Flugzeug"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie viele Löcher hat ein voller Golfplatz?",
+       "a": "18",
+       "w": [
+        "9",
+        "12",
+        "24"
+       ],
+       "x": "So war der alte Platz von St Andrews in Schottland angelegt, und seit dem 18. Jahrhundert wurde die Zahl zur Regel.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -2104,6 +2688,18 @@
         "Vom schottischen Wort für „Ball“"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welchen Tanz zeigt Neuseelands Rugbyteam vor dem Spiel?",
+       "a": "Den Haka",
+       "w": [
+        "Die Samba",
+        "Die Polka",
+        "Den Schuhplattler"
+       ],
+       "x": "Das ist ein Tanz der Maori mit Stampfen und Rufen. So begrüßte man Gäste und auch Feinde.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -2144,6 +2740,17 @@
         "USA"
        ],
        "lv": 3
+      },
+      {
+       "q": "Womit schlägt man beim Cricket den Ball?",
+       "a": "Mit einem flachen Schlagholz",
+       "w": [
+        "Mit einem Tennisschläger",
+        "Mit einem Hockeyschläger",
+        "Mit einem Queue"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -2184,6 +2791,17 @@
         "Sony"
        ],
        "lv": 3
+      },
+      {
+       "q": "Worauf spielen Profis Dota 2?",
+       "a": "Am Computer",
+       "w": [
+        "Am Spielautomaten",
+        "Am Fernseher mit Fernbedienung",
+        "Am Taschenrechner"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -2200,6 +2818,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Paralympics und neue Sportarten",
+   "n": 1,
+   "items": [
+    {
+     "id": "paralympics",
+     "e": "🦽",
+     "name": "Paralympische Spiele",
+     "fact": "Die Paralympics finden gleich nach den Olympischen Spielen in derselben Stadt statt. Der Arzt Ludwig Guttmann, der verwundete Soldaten behandelte, hatte die Idee.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wer tritt bei den Paralympics an?",
+       "a": "Sportler mit Behinderung",
+       "w": [
+        "Nur Leute über fünfzig",
+        "Nur Schulkinder",
+        "Nur Trainer"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wann finden die Paralympics statt?",
+       "a": "Nach den Olympischen Spielen",
+       "w": [
+        "Vor den Olympischen Spielen",
+        "Alle hundert Jahre",
+        "Jeden Monat"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie hießen die Wettkämpfe von 1948, aus denen die Paralympics entstanden?",
+      "a": "Stoke Mandeville Games",
+      "w": [
+       "Goodwill Games",
+       "Highland Games",
+       "Universiade"
+      ],
+      "lv": 4,
+      "x": "Sie fanden im englischen Krankenhaus Stoke Mandeville statt, am Eröffnungstag der Spiele von London. Guttmann war als Jude aus Breslau geflohen."
+     }
+    },
+    {
+     "id": "climbing",
+     "e": "🧗",
+     "name": "Sportklettern",
+     "fact": "Klettern wurde in Tokio olympisch. Die Schnellsten erklimmen eine 15 Meter hohe Wand in weniger als fünf Sekunden.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Woran klettern Sportler bei Wettkämpfen hoch?",
+       "a": "An einer Wand mit Griffen",
+       "w": [
+        "An einem Seil",
+        "An einer Leiter",
+        "An einem Netz"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was reiben sich Kletterer auf die Hände?",
+       "a": "Magnesia",
+       "w": [
+        "Mehl",
+        "Sand",
+        "Zucker"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie heißt das Klettern an niedrigen Felsen ohne Seil?",
+      "a": "Bouldern",
+      "w": [
+       "Tauchen",
+       "Curling",
+       "Slacklinen"
+      ],
+      "lv": 4,
+      "x": "Es kommt vom englischen „boulder“, Felsblock. Stürzen ist nicht schlimm, unten liegen dicke Matten."
+     }
+    },
+    {
+     "id": "skateboard",
+     "e": "🛹",
+     "name": "Skateboarden",
+     "fact": "Surfer in Kalifornien erfanden das Skateboard, um auch ohne Wellen zu fahren. Seit 2021 ist es olympisch.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Worauf fährt ein Skater?",
+       "a": "Auf einem Brett mit Rollen",
+       "w": [
+        "Auf einem Schlittschuh",
+        "Auf einem Ski",
+        "Auf einem Reifen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wozu erfanden Surfer das Skateboard?",
+       "a": "Um ohne Wellen zu fahren",
+       "w": [
+        "Um zur Arbeit zu kommen",
+        "Um Boote zu ziehen",
+        "Um Lasten zu rollen"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie heißt der Sprung mit dem Skateboard ohne Hilfe der Hände?",
+      "a": "Ollie",
+      "w": [
+       "Axel",
+       "Dribbling",
+       "Slalom"
+      ],
+      "lv": 4,
+      "x": "Der Trick trägt den Spitznamen von Alan Gelfand, der ihn Ende der 1970er erfand."
+     }
+    },
+    {
+     "id": "surfing",
+     "e": "🏄",
+     "name": "Surfen",
+     "fact": "Surfen entstand in Polynesien, und auf Hawaii ritten sogar Könige auf den Wellen. Die größten gesurften Wellen sind über 25 Meter hoch.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Worauf gleitet ein Surfer?",
+       "a": "Auf einem Brett",
+       "w": [
+        "Auf einer Matratze",
+        "Auf einem Fass",
+        "Auf einem Boot"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Auf welchen Inseln war Surfen ein Sport der Könige?",
+       "a": "Auf Hawaii",
+       "w": [
+        "Auf den Kanaren",
+        "Auf den Balearen",
+        "Auf Malta"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Vor der Küste welches Landes wurden die höchsten Wellen der Welt gesurft?",
+      "a": "Vor Portugal",
+      "w": [
+       "Vor Norwegen",
+       "Vor Griechenland",
+       "Vor Japan"
+      ],
+      "lv": 4,
+      "x": "Bei Nazaré verstärkt eine Schlucht im Meer die Wellen. Dort stellte der Nürnberger Sebastian Steudtner einen Weltrekord auf."
+     }
+    },
+    {
+     "id": "badminton",
+     "e": "🏸",
+     "name": "Badminton",
+     "fact": "Ein Federball kann beim Badminton schneller als 400 Kilometer pro Stunde fliegen. Kein Ball in einem Schlägersport ist schneller.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was schlägt man beim Badminton übers Netz?",
+       "a": "Einen Federball",
+       "w": [
+        "Einen Puck",
+        "Einen Tennisball",
+        "Einen Ring"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Woraus sind die besten Federbälle für Turniere?",
+       "a": "Aus Gänsefedern",
+       "w": [
+        "Aus Gummi",
+        "Aus Stoff",
+        "Aus Holz"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wonach ist Badminton benannt?",
+      "a": "Nach einem englischen Landsitz",
+      "w": [
+       "Nach einer indischen Stadt",
+       "Nach seinem Erfinder",
+       "Nach einer Vogelart"
+      ],
+      "lv": 4,
+      "x": "In den 1870ern zeigte man Gästen in Badminton House, dem Sitz des Herzogs von Beaufort, ein Spiel aus Indien."
+     }
+    },
+    {
+     "id": "breaking",
+     "e": "🕺",
+     "name": "Breaking",
+     "fact": "Breakdance entstand in den 1970ern auf den Straßen von New York. 2024 kämpften die Tänzer in Paris erstmals um olympische Medaillen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was machen die Teilnehmer beim Breaking?",
+       "a": "Tanzen",
+       "w": [
+        "Laufen",
+        "Schwimmen",
+        "Schießen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher Stadt entstand der Breakdance?",
+       "a": "In New York",
+       "w": [
+        "In Paris",
+        "In Tokio",
+        "In Rio de Janeiro"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie nennt man Breakdancer?",
+      "a": "B-Boys und B-Girls",
+      "w": [
+       "Rocker",
+       "Pfadfinder",
+       "Eiskunstläufer"
+      ],
+      "lv": 3,
+      "x": "Das „B“ kommt von „Break“: Getanzt wurde zum Schlagzeugteil, den der DJ immer wieder abspielte."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Sportgeschichten",
+   "n": 1,
+   "items": [
+    {
+     "id": "owens",
+     "e": "🏃",
+     "name": "Jesse Owens",
+     "fact": "Bei den Spielen 1936 in Berlin gewann der schwarze US-Läufer Jesse Owens vor Hitlers Augen vier Goldmedaillen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wie viele Goldmedaillen gewann Jesse Owens 1936?",
+       "a": "Vier",
+       "w": [
+        "Eine",
+        "Zwei",
+        "Acht"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In welcher Stadt fanden die Olympischen Sommerspiele 1936 statt?",
+       "a": "In Berlin",
+       "w": [
+        "In London",
+        "In Rom",
+        "In Moskau"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welcher deutsche Weitspringer gratulierte Jesse Owens als Erster?",
+      "a": "Luz Long",
+      "w": [
+       "Max Schmeling",
+       "Armin Hary",
+       "Carl Kaufmann"
+      ],
+      "lv": 4,
+      "x": "Long umarmte ihn nach dem letzten Sprung, und sie gingen Arm in Arm davon. Der Leipziger fiel im Zweiten Weltkrieg."
+     }
+    },
+    {
+     "id": "nadia",
+     "e": "🤸",
+     "name": "Nadia Comăneci",
+     "fact": "Mit 14 Jahren bekam die Rumänin Nadia Comăneci als erste Turnerin bei Olympia die Traumnote 10.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welcher Sportart bekam Nadia Comăneci die Note 10?",
+       "a": "Im Turnen",
+       "w": [
+        "Im Schwimmen",
+        "Im Turmspringen",
+        "Im Eiskunstlauf"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Aus welchem Land kam die Turnerin Nadia Comăneci?",
+       "a": "Aus Rumänien",
+       "w": [
+        "Aus Bulgarien",
+        "Aus Ungarn",
+        "Aus Polen"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Was zeigte die Anzeigetafel 1976 statt der ersten 10 für Nadia Comăneci?",
+      "a": "1,00",
+      "w": [
+       "0,00",
+       "9,99",
+       "100"
+      ],
+      "lv": 4,
+      "x": "Die Tafel konnte keine vier Ziffern zeigen: Niemand hatte mit einer 10,00 gerechnet."
+     }
+    },
+    {
+     "id": "bikila",
+     "e": "🦶",
+     "name": "Abebe Bikila",
+     "fact": "Der Äthiopier Abebe Bikila gewann 1960 in Rom den olympischen Marathon barfuß. Vier Jahre später siegte er wieder, diesmal mit Schuhen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was trug Abebe Bikila beim Marathon in Rom nicht?",
+       "a": "Schuhe",
+       "w": [
+        "Ein Trikot",
+        "Eine Nummer",
+        "Eine Hose"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Aus welchem Land kam der Marathonläufer Abebe Bikila?",
+       "a": "Aus Äthiopien",
+       "w": [
+        "Aus Kenia",
+        "Aus Ägypten",
+        "Aus Marokko"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Woran wurde Abebe Bikila rund sechs Wochen vor seinem Sieg 1964 operiert?",
+      "a": "Am Blinddarm",
+      "w": [
+       "An einem Zahn",
+       "Am Knie",
+       "An den Mandeln"
+      ],
+      "lv": 4,
+      "x": "In Tokio gewann er trotzdem mit Weltbestzeit und machte im Ziel gleich Gymnastik."
+     }
+    },
+    {
+     "id": "miracle80",
+     "e": "🏒",
+     "name": "Wunder auf dem Eis",
+     "fact": "1980 schlug eine Mannschaft aus US-Studenten die gefürchtete Auswahl der Sowjetunion mit 4:3. In den USA heißt das „Miracle on Ice“.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welcher Sportart geschah das „Miracle on Ice“?",
+       "a": "Im Eishockey",
+       "w": [
+        "Im Curling",
+        "Im Bobfahren",
+        "Im Biathlon"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wen schlugen die US-Studenten beim „Miracle on Ice“?",
+       "a": "Die Sowjetunion",
+       "w": [
+        "Kanada",
+        "Schweden",
+        "Die Tschechoslowakei"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In welchem Ort fanden die Winterspiele 1980 statt?",
+      "a": "In Lake Placid",
+      "w": [
+       "In Calgary",
+       "In Innsbruck",
+       "In Squaw Valley"
+      ],
+      "lv": 4,
+      "x": "Er liegt im Staat New York und hatte weniger als dreitausend Einwohner. Er war zweimal Gastgeber: 1932 und 1980."
+     }
+    },
+    {
+     "id": "karelin",
+     "e": "🤼",
+     "name": "Alexander Karelin",
+     "fact": "Der russische Ringer Alexander Karelin gewann dreimal bei Olympia und verlor 13 Jahre lang keinen Kampf.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welche Sportart betrieb Alexander Karelin?",
+       "a": "Ringen",
+       "w": [
+        "Boxen",
+        "Gewichtheben",
+        "Eishockey"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele olympische Goldmedaillen hat Alexander Karelin?",
+       "a": "Drei",
+       "w": [
+        "Eine",
+        "Fünf",
+        "Zehn"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Was trug Alexander Karelin, wie man erzählt, allein in seine Wohnung hinauf?",
+      "a": "Einen Kühlschrank",
+      "w": [
+       "Ein Klavier",
+       "Ein Auto",
+       "Eine Hantel"
+      ],
+      "lv": 4,
+      "x": "Acht Stockwerke soll er ihn hochgeschleppt haben. Sein berühmter Wurf heißt „Karelin-Heber“."
+     }
+    },
+    {
+     "id": "christmastruce",
+     "e": "⚽",
+     "name": "Fußball im Krieg",
+     "fact": "Weihnachten 1914 kamen deutsche und britische Soldaten aus den Schützengräben, tauschten Geschenke und kickten, wie man erzählt, mit einem Ball.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was spielten die Soldaten 1914 beim Weihnachtsfrieden, wie man erzählt?",
+       "a": "Fußball",
+       "w": [
+        "Tennis",
+        "Schach",
+        "Golf"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "An welchem Fest kamen im Ersten Weltkrieg Gegner aus den Schützengräben?",
+       "a": "An Weihnachten",
+       "w": [
+        "An Ostern",
+        "An Karneval",
+        "An Silvester"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was sangen deutsche Soldaten am Abend vor dem Weihnachtsfrieden 1914 im Graben?",
+      "a": "Stille Nacht",
+      "w": [
+       "Die Marseillaise",
+       "Jingle Bells",
+       "Freude, schöner Götterfunken"
+      ],
+      "lv": 3,
+      "x": "Die Briten antworteten mit eigenen Weihnachtsliedern. Später verboten die Befehlshaber solche Treffen."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }
