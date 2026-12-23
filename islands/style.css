@@ -436,3 +436,4 @@ button.quest:active{transform:scale(.98)}
 .next-un{flex:0 0 100%;order:1;text-align:left;font:700 12px/1.3 inherit;font-family:inherit;color:var(--ink2);background:rgba(255,250,245,.86);border:1.5px solid var(--edge);border-radius:12px;padding:4px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .next-un span{color:#5a3b14;margin-right:6px}
 .hud .ev-banner{order:2}
+.ev-door{flex-basis:auto;width:100%}

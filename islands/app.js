@@ -40,6 +40,8 @@
     map8: REMOTE + '8e799b72-214b-47cb-9c1b-c462e75f9b32.webp',
     ev_newyear: REMOTE + 'b8b26cef-a2df-4a93-af5c-30bc005fa7ee.webp',
     arch_frost: REMOTE + '640ef44e-5284-4f82-aab8-d5951472191c.webp',
+    ev_spaceweek: REMOTE + '9bbddb2d-141e-4988-a20a-3f57297c0224.webp',
+    arch_cosmo: REMOTE + 'c8174b35-a6b9-4fd8-aac9-acc9c43c3946.webp',
     map_sky: REMOTE + '0aa2e4e0-fd92-4b5d-81da-105e56995966.webp',
     map_isl: REMOTE + 'd97a3f33-e622-47b3-86a8-3d856413708c.webp',
     map_isl2: REMOTE + 'eb8f1184-0d5d-4c06-a730-7a35f2668952.webp',
@@ -127,7 +129,7 @@
   const ISL_PLACE = {"space":[38.8,18.6,41.1],"capitals":[66.0,34.4,38.5],"flags":[34.4,51.2,38.9],"animals":[67.8,67.0,37.1],"review":[42.0,85.3,43.9],"ladder":[34.9,17,34.1],"bigger":[68.4,38,43.5],"money":[31.9,58,45.9],"geo":[66.2,78,49.5],"hist":[66.6,22,46.8],"lit":[31.8,47,46.2],"math":[66.5,73,48.0],"duel":[34.0,24,51.0],"blitz":[67.6,50.5,48.6],"surv":[31.4,78,46.8],"art":[69,21,52],"science":[32,49,50],"dino":[32,22,44],"sport":[68,50,46],"riddle":[68,77,40],"chrono":[32,79,45],"gallery":[31.9,24,45.0],"ocean":[70.6,35.7,41.6],"body":[31.8,51.9,46.0],"truth":[73.0,62.6,38.9],"inv":[60,81,44.5],"cinema":[32.1,26.6,45.5],"music":[70.2,45.5,42.6],"cook":[31.7,63.2,46.2],"myth":[67.5,82,46.6],"quote":[27,72,36],"plants":[33,82,46],"earth":[67,62,46],"words":[32,42,46],"travel":[66,22,46]};
   const DECKS = ['flags', 'capitals', 'animals', 'geo', 'space', 'bigger', 'money', 'math', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth', 'plants', 'earth', 'words', 'travel'];
   // fact decks loaded from data/<deck>.json (cook and myth: when their files appear)
-  const FACT_FILES = ['space', 'animals', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth', 'plants', 'earth', 'words', 'travel', 'newyear'];
+  const FACT_FILES = ['space', 'animals', 'lit', 'hist', 'art', 'science', 'dino', 'sport', 'ocean', 'body', 'inv', 'cinema', 'music', 'cook', 'myth', 'plants', 'earth', 'words', 'travel', 'newyear', 'spaceweek'];
 
   const XP_CORRECT = 10, XP_COMBO = 5, XP_LESSON = 20, XP_DAILY = 50;
   const SRS_DAYS = [1, 3, 7, 14, 30];
@@ -799,7 +801,7 @@
   function nextTip() {
     const lv = level(state.xp).l;
     if (!state.lessonsDone) return _t('Привет! Я Филя. Начнём с острова «Флаги»: нажми на него!');
-    const ev = eventNow(); if (ev && !state.stars[ev.id + ':0']) return _t('Открылся ') + ev.name + _t('! Он будет до ') + ev.until + _t('. Пройди его и получи образ «') + ev.rewardName + '».';
+    const ev = eventNow(); if (ev && !state.stars[ev.id + ':0']) return ev.tip || _t('Открылся ') + ev.name + _t('! Он будет до ') + ev.until + _t('. Пройди его и получи образ «') + ev.rewardName + '».';
     if (dueReview().length >= 3) return _t('На острове «Повторение» ждут ') + dueReview().length + _t(' карточек. Повторять полезно!');
     if (!state.daily[today()] && state.lessonsDone >= 2) return _t('Загляни в «Задание дня»: 10 вопросов и бонус опыта!');
     if (lv < 2) return _t('Ещё немного, и откроются «Столицы» и «Животные».');
@@ -824,7 +826,14 @@
     const list = scr.querySelector('.lessons');
     if (isl.event) {
       const ev = isl.event, got = (state.ach || {})[ev.ach], doneN = lessons.filter((_, i) => (state.stars[isl.id + ':' + i] || 0) > 0).length;
-      list.appendChild($('<div class="card ev-head">' + (ART[ev.art] ? '<img alt="" src="' + ART[ev.art] + '">' : '<div class="big-emoji">' + ev.e + '</div>') + '<div class="sub">' + (eventNow() ? _t('Событие до ') + esc(ev.until) + '. ' : _t('Событие закончилось, но уроки остались. ')) + (got ? _t('Образ «') + esc(ev.rewardName) + _t('» уже в твоей коллекции ✓') : _t('Пройди все ') + lessons.length + (lessons.length < 5 ? _t(' урока') : _t(' уроков')) + _t(' и получи образ «') + esc(ev.rewardName) + _t('» в коллекцию. Пройдено: ') + doneN + _t(' из ') + lessons.length + '.') + '</div>' + (ARCH_ART[ev.reward] ? '<img class="ev-reward' + (got ? ' on' : '') + '" alt="" src="' + ARCH_ART[ev.reward] + '">' : '') + '</div>'));
+      list.appendChild($('<div class="card ev-head">' + (ART[ev.art] ? '<img alt="" src="' + ART[ev.art] + '">' : '<div class="big-emoji">' + ev.e + '</div>') + '<div class="sub">' + (eventNow() === ev ? _t('Событие до ') + esc(ev.until) + '. ' : _t('Событие закончилось, но уроки остались. ')) + (got ? _t('Образ «') + esc(ev.rewardName) + _t('» уже в твоей коллекции ✓') : _t('Пройди все ') + lessons.length + (lessons.length < 5 ? _t(' урока') : _t(' уроков')) + _t(' и получи образ «') + esc(ev.rewardName) + _t('» в коллекцию. Пройдено: ') + doneN + _t(' из ') + lessons.length + '.') + '</div>' + (ARCH_ART[ev.reward] ? '<img class="ev-reward' + (got ? ' on' : '') + '" alt="" src="' + ARCH_ART[ev.reward] + '">' : '') + '</div>'));
+    }
+    // a door to the event of this island: while the event is on, and later for those who started it
+    const guest = SEASON_EVENTS.find((e) => e.host === isl.id && LESSONS[e.id] && (eventNow() === e || islandStars(e.id) > 0));
+    if (guest) {
+      const door = $('<button class="ev-banner ev-door"><span class="ev-e">' + guest.e + '</span><span><b>' + esc(guest.name) + '</b><small>' + _t('Особые уроки') + ' · ★ ' + islandStars(guest.id) + '/' + LESSONS[guest.id].length * 3 + '</small></span><i>›</i></button>');
+      door.onclick = () => renderIsland(EVENT_ISL(guest));
+      list.appendChild(door);
     }
     let firstOpen = null;
     lessons.forEach((les, i) => {
@@ -1763,8 +1772,12 @@
   // ---------- seasonal events (by calendar, every year) ----------
   const SEASON_EVENTS = [
     { id: 'newyear', name: _t('Новогодний остров'), e: '🎄', from: XL ? [12, 1] : [12, 15], to: XL ? [1, 6] : [1, 14], until: L10N.until, art: 'ev_newyear', reward: 'frost', rewardName: _t('Дед Мороз'), ach: 'nyAll' },
+    // Space Week: around April 12, the day of the first human space flight. host: the island that also shows a door to it
+    { id: 'spaceweek', name: _t('Неделя космоса'), e: '🚀', from: [4, 6], to: [4, 12], until: L10N.untilSpace, art: 'ev_spaceweek', reward: 'cosmo', rewardName: _t('Филя-космонавт'), ach: 'swAll', host: 'space',
+      tip: _t('Началась Неделя космоса! Пройди 7 уроков до 12 апреля и получи образ «Филя-космонавт».'), won: _t('Неделя космоса пройдена! Образ «Филя-космонавт» уже в Коллекции образов в профиле.') },
   ];
-  const FORCE_EVENT = /event/.test(location.hash);
+  const FORCE_EVENT = /event/.test(location.hash); // #event or #event=spaceweek: show an event out of season
+  const FORCE_ID = (location.hash.match(/event=([a-z]+)/) || [])[1];
   function eventAt(d) {
     const v = (d.getMonth() + 1) * 100 + d.getDate();
     return SEASON_EVENTS.find((ev) => {
@@ -1773,7 +1786,7 @@
       return a <= b ? v >= a && v <= b : v >= a || v <= b;
     }) || null;
   }
-  const eventNow = () => eventAt(new Date()) || (FORCE_EVENT ? SEASON_EVENTS.find((ev) => LESSONS[ev.id]) || null : null);
+  const eventNow = () => (FORCE_ID ? null : eventAt(new Date())) || (FORCE_EVENT ? SEASON_EVENTS.find((ev) => LESSONS[ev.id] && (!FORCE_ID || ev.id === FORCE_ID)) || null : null);
   function eventDaysLeft(ev) {
     const now = new Date(); let end = new Date(now.getFullYear(), ev.to[0] - 1, ev.to[1], 23, 59, 59);
     if (end < now) end = new Date(now.getFullYear() + 1, ev.to[0] - 1, ev.to[1], 23, 59, 59);
@@ -2467,6 +2480,7 @@
     { id: 'wordsAll', e: '🗣️', name: _t('Полиглот'), d: _t('Пройди весь остров «Языки мира»'), ok: () => islandDone('words') },
     { id: 'travelAll', e: '🧭', name: _t('Первопроходец'), d: _t('Пройди весь остров «Путешественники»'), ok: () => islandDone('travel') },
     { id: 'nyAll', e: '🎄', name: _t('Новогоднее чудо'), d: _t('Пройди все уроки Новогоднего острова'), ok: () => islandDone('newyear') },
+    { id: 'swAll', e: '🌌', name: _t('Выше облаков'), d: _t('Пройди все уроки Недели космоса'), ok: () => islandDone('spaceweek') },
     { id: 'tourn3', e: '🥉', name: _t('Призёр турнира'), d: _t('Займи место в тройке Турнира недели'), ok: () => tournCups().some((c) => c > 0) },
     { id: 'tourn1', e: '🏆', name: _t('Чемпион недели'), d: _t('Выиграй Турнир недели'), ok: () => tournCups()[0] > 0 },
     { id: 'gal3', e: '🏛️', name: _t('Искусствовед'), d: _t('Набери 100 очков на уровне «Эксперт» в Галерее'), ok: () => galBest()[2] >= 100 },
@@ -2480,7 +2494,7 @@
     return got;
   }
   function eventRewardModal(ev) {
-    const m = $(_t('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:22px">🎁 Новый образ!</div>') + (ARCH_ART[ev.reward] ? '<img class="ev-reward on big" alt="" src="' + ARCH_ART[ev.reward] + '">' : '<div class="big-emoji">' + ev.e + '</div>') + _t('<div class="sub">Ты прошёл ') + esc(ev.name) + _t(' и получил образ «') + esc(ev.rewardName) + _t('». Он уже в Коллекции образов в профиле.</div><button class="btn primary">Ура!</button></div></div>'));
+    const m = $(_t('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:22px">🎁 Новый образ!</div>') + (ARCH_ART[ev.reward] ? '<img class="ev-reward on big" alt="" src="' + ARCH_ART[ev.reward] + '">' : '<div class="big-emoji">' + ev.e + '</div>') + (ev.won ? '<div class="sub">' + esc(ev.won) + '</div><button class="btn primary">' + _t('Ура!') + '</button></div></div>' : _t('<div class="sub">Ты прошёл ') + esc(ev.name) + _t(' и получил образ «') + esc(ev.rewardName) + _t('». Он уже в Коллекции образов в профиле.</div><button class="btn primary">Ура!</button></div></div>')));
     m.querySelector('.btn').onclick = () => m.remove();
     app.appendChild(m);
   }

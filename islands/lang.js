@@ -42,11 +42,11 @@
   // мелочи оформления по языку: кавычки, разделитель тысяч, где в названии валюты основное слово,
   // знак деления, конец праздничного события
   window.L10N = {
-    ru: { q: ['«', '»'], sep: ' ', curLast: false, div: ' : ', until: '14 января', title: 'Острова знаний' },
-    en: { q: ['“', '”'], sep: ',', curLast: true, div: ' ÷ ', until: 'January 6', title: 'Knowledge Islands' },
-    es: { q: ['«', '»'], sep: '.', curLast: false, div: ' : ', until: '6 de enero', title: 'Islas del saber' },
-    pt: { q: ['“', '”'], sep: '.', curLast: false, div: ' ÷ ', until: '6 de janeiro', title: 'Ilhas do saber' },
-    de: { q: ['„', '“'], sep: '.', curLast: false, div: ' : ', until: '6. Januar', title: 'Wissensinseln' },
+    ru: { q: ['«', '»'], sep: ' ', curLast: false, div: ' : ', until: '14 января', untilSpace: '12 апреля', title: 'Острова знаний' },
+    en: { q: ['“', '”'], sep: ',', curLast: true, div: ' ÷ ', until: 'January 6', untilSpace: 'April 12', title: 'Knowledge Islands' },
+    es: { q: ['«', '»'], sep: '.', curLast: false, div: ' : ', until: '6 de enero', untilSpace: '12 de abril', title: 'Islas del saber' },
+    pt: { q: ['“', '”'], sep: '.', curLast: false, div: ' ÷ ', until: '6 de janeiro', untilSpace: '12 de abril', title: 'Ilhas do saber' },
+    de: { q: ['„', '“'], sep: '.', curLast: false, div: ' : ', until: '6. Januar', untilSpace: '12. April', title: 'Wissensinseln' },
   }[LANG];
   document.documentElement.lang = LANG === 'pt' ? 'pt-BR' : LANG;
   window._t = function (s) {
@@ -63,5 +63,5 @@
   };
   document.title = window.L10N.title;
   // строки интерфейса нужного языка: обычный <script>, чтобы они были готовы до app.js
-  if (LANG !== 'ru') document.write('<script src="i18n/' + LANG + '.js?v=5"><\/script>');
+  if (LANG !== 'ru') document.write('<script src="i18n/' + LANG + '.js?v=6"><\/script>');
 })();

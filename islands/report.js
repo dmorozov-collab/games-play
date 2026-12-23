@@ -51,7 +51,7 @@
     const d = String(item || '').split(':')[0];
     const isl = I && I.ISL && I.ISL[d];
     if (isl) return isl.name;
-    const names = { riddle: _t('Загадки Фили'), truth: _t('Правда или выдумка'), quotes: _t('Кто сказал?'), gallery: _t('Галерея'), timeline: _t('Угадай год'), chrono: _t('Машина времени'), newyear: _t('Новогодний остров') };
+    const names = { riddle: _t('Загадки Фили'), truth: _t('Правда или выдумка'), quotes: _t('Кто сказал?'), gallery: _t('Галерея'), timeline: _t('Угадай год'), chrono: _t('Машина времени'), newyear: _t('Новогодний остров'), spaceweek: _t('Неделя космоса') };
     return names[d] || d;
   }
   function enqueue(r) {
