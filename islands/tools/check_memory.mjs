@@ -79,3 +79,4 @@ if (process.argv[2]) {
 await browser.close(); cur.s.close();
 if (out.bad.length) { console.log('Нарушения:'); out.bad.forEach((x) => console.log(' - ' + x)); process.exit(1); }
 console.log('Повторы в норме.');
+process.exit(0);
