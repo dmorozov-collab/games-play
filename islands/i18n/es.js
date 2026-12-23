@@ -1148,8 +1148,8 @@ window.I18N_ES = {
 "</span></div><div class=\"yg-steps\"><button class=\"btn c3\" data-d=\"-10\">−10</button><button class=\"btn c3\" data-d=\"-1\">−1</button><button class=\"btn c3\" data-d=\"1\">+1</button><button class=\"btn c3\" data-d=\"10\">+10</button></div></div><button class=\"btn primary yg-go\">Ответить</button>": "</span></div><div class=\"yg-steps\"><button class=\"btn c3\" data-d=\"-10\">−10</button><button class=\"btn c3\" data-d=\"-1\">−1</button><button class=\"btn c3\" data-d=\"1\">+1</button><button class=\"btn c3\" data-d=\"10\">+10</button></div></div><button class=\"btn primary yg-go\">Responder</button>",
 "</div></div><div class=\"sub\">Сколько ставишь?</div><div class=\"answers\"><button class=\"btn c3\" data-b=\"10\">Сомневаюсь · 10</button><button class=\"btn c0\" data-b=\"20\">Скорее знаю · 20</button><button class=\"btn c1\" data-b=\"30\">Точно знаю · 30</button></div>": "</div></div><div class=\"sub\">¿Cuánto apuestas?</div><div class=\"answers\"><button class=\"btn c3\" data-b=\"10\">Lo dudo · 10</button><button class=\"btn c0\" data-b=\"20\">Creo que lo sé · 20</button><button class=\"btn c1\" data-b=\"30\">Lo sé seguro · 30</button></div>",
 "<div class=\"q-text\">Назови столицу страны с этим флагом</div>": "<div class=\"q-text\">¿Cuál es la capital del país con esta bandera?</div>",
-"<div class=\"q-text\">В какой части света находится столица<br>": "<div class=\"q-text\">¿En qué parte del mundo está esta capital?<br>",
-"<div class=\"q-text\">Какая страна НЕ граничит со страной ": "<div class=\"q-text\">¿Qué país NO limita con este? ",
+"<div class=\"q-text\">В какой части света находится столица<br>": "<div class=\"q-text\">¿En qué parte del mundo está<br>",
+"<div class=\"q-text\">Какая страна НЕ граничит со страной ": "<div class=\"q-text\">¿Qué país NO limita con ",
 "<div class=\"q-text\">В какой столице платят<br>«": "<div class=\"q-text\">¿En qué capital se paga con<br>«",
 "<div class=\"q-text\">Какая из этих стран самая маленькая?</div>": "<div class=\"q-text\">¿Cuál de estos países es el más pequeño?</div>",
 };

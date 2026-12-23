@@ -1148,8 +1148,8 @@ window.I18N_DE = {
 "</span></div><div class=\"yg-steps\"><button class=\"btn c3\" data-d=\"-10\">−10</button><button class=\"btn c3\" data-d=\"-1\">−1</button><button class=\"btn c3\" data-d=\"1\">+1</button><button class=\"btn c3\" data-d=\"10\">+10</button></div></div><button class=\"btn primary yg-go\">Ответить</button>": "</span></div><div class=\"yg-steps\"><button class=\"btn c3\" data-d=\"-10\">−10</button><button class=\"btn c3\" data-d=\"-1\">−1</button><button class=\"btn c3\" data-d=\"1\">+1</button><button class=\"btn c3\" data-d=\"10\">+10</button></div></div><button class=\"btn primary yg-go\">Antworten</button>",
 "</div></div><div class=\"sub\">Сколько ставишь?</div><div class=\"answers\"><button class=\"btn c3\" data-b=\"10\">Сомневаюсь · 10</button><button class=\"btn c0\" data-b=\"20\">Скорее знаю · 20</button><button class=\"btn c1\" data-b=\"30\">Точно знаю · 30</button></div>": "</div></div><div class=\"sub\">Wie viel setzt du?</div><div class=\"answers\"><button class=\"btn c3\" data-b=\"10\">Unsicher · 10</button><button class=\"btn c0\" data-b=\"20\">Weiß es wohl · 20</button><button class=\"btn c1\" data-b=\"30\">Ganz sicher · 30</button></div>",
 "<div class=\"q-text\">Назови столицу страны с этим флагом</div>": "<div class=\"q-text\">Wie heißt die Hauptstadt des Landes mit dieser Flagge?</div>",
-"<div class=\"q-text\">В какой части света находится столица<br>": "<div class=\"q-text\">In welchem Erdteil liegt diese Hauptstadt?<br>",
-"<div class=\"q-text\">Какая страна НЕ граничит со страной ": "<div class=\"q-text\">Welches Land grenzt NICHT an dieses? ",
-"<div class=\"q-text\">В какой столице платят<br>«": "<div class=\"q-text\">In welcher Hauptstadt bezahlt man mit<br>„",
+"<div class=\"q-text\">В какой части света находится столица<br>": "<div class=\"q-text\">In welchem Erdteil liegt<br>",
+"<div class=\"q-text\">Какая страна НЕ граничит со страной ": "<div class=\"q-text\">Welches Land grenzt NICHT an ",
+"<div class=\"q-text\">В какой столице платят<br>«": "<div class=\"q-text\">In welcher Hauptstadt bezahlt man mit<br>«",
 "<div class=\"q-text\">Какая из этих стран самая маленькая?</div>": "<div class=\"q-text\">Welches dieser Länder ist das kleinste?</div>",
 };

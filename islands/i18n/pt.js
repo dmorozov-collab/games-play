@@ -1148,8 +1148,8 @@ window.I18N_PT = {
 "</span></div><div class=\"yg-steps\"><button class=\"btn c3\" data-d=\"-10\">−10</button><button class=\"btn c3\" data-d=\"-1\">−1</button><button class=\"btn c3\" data-d=\"1\">+1</button><button class=\"btn c3\" data-d=\"10\">+10</button></div></div><button class=\"btn primary yg-go\">Ответить</button>": "</span></div><div class=\"yg-steps\"><button class=\"btn c3\" data-d=\"-10\">−10</button><button class=\"btn c3\" data-d=\"-1\">−1</button><button class=\"btn c3\" data-d=\"1\">+1</button><button class=\"btn c3\" data-d=\"10\">+10</button></div></div><button class=\"btn primary yg-go\">Responder</button>",
 "</div></div><div class=\"sub\">Сколько ставишь?</div><div class=\"answers\"><button class=\"btn c3\" data-b=\"10\">Сомневаюсь · 10</button><button class=\"btn c0\" data-b=\"20\">Скорее знаю · 20</button><button class=\"btn c1\" data-b=\"30\">Точно знаю · 30</button></div>": "</div></div><div class=\"sub\">Quanto você aposta?</div><div class=\"answers\"><button class=\"btn c3\" data-b=\"10\">Tenho dúvida · 10</button><button class=\"btn c0\" data-b=\"20\">Acho que sei · 20</button><button class=\"btn c1\" data-b=\"30\">Tenho certeza · 30</button></div>",
 "<div class=\"q-text\">Назови столицу страны с этим флагом</div>": "<div class=\"q-text\">Qual é a capital do país com esta bandeira?</div>",
-"<div class=\"q-text\">В какой части света находится столица<br>": "<div class=\"q-text\">Em que parte do mundo fica esta capital?<br>",
-"<div class=\"q-text\">Какая страна НЕ граничит со страной ": "<div class=\"q-text\">Qual país NÃO faz fronteira com este? ",
-"<div class=\"q-text\">В какой столице платят<br>«": "<div class=\"q-text\">Em qual capital se paga com<br>“",
+"<div class=\"q-text\">В какой части света находится столица<br>": "<div class=\"q-text\">Em que parte do mundo fica<br>",
+"<div class=\"q-text\">Какая страна НЕ граничит со страной ": "<div class=\"q-text\">Que país NÃO faz fronteira com ",
+"<div class=\"q-text\">В какой столице платят<br>«": "<div class=\"q-text\">Em qual capital se paga com<br>«",
 "<div class=\"q-text\">Какая из этих стран самая маленькая?</div>": "<div class=\"q-text\">Qual destes países é o menor?</div>",
 };
