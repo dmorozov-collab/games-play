@@ -28,6 +28,17 @@
         "Unos seis meses"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué casi no se ve en la cara de la Mona Lisa?",
+       "a": "Las cejas",
+       "w": [
+        "Los labios",
+        "La nariz",
+        "Los ojos"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -68,6 +79,18 @@
         "Flores en un jarrón"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿De qué árbol es la silueta oscura de La noche estrellada de Van Gogh?",
+       "a": "De un ciprés",
+       "w": [
+        "De un roble",
+        "De un abedul",
+        "De una palmera"
+       ],
+       "x": "Van Gogh escribió a su hermano que el ciprés es bello como un obelisco egipcio.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -108,6 +131,17 @@
         "Un perro del palacio"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué animal descansa en primer plano en Las Meninas?",
+       "a": "Un perro",
+       "w": [
+        "Un gato",
+        "Un mono",
+        "Un loro"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -147,6 +181,17 @@
         "Una fiesta en la pradera"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De qué color es la camisa del hombre de brazos en alto en El 3 de mayo de Goya?",
+       "a": "Blanca",
+       "w": [
+        "Roja",
+        "Negra",
+        "Azul"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -186,6 +231,18 @@
         "Un arrecife submarino"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué ciudad junto al mar vivía y trabajaba Iván Aivazovski?",
+       "a": "En Feodosia",
+       "w": [
+        "En Nápoles",
+        "En Odesa",
+        "En Málaga"
+       ],
+       "x": "Nació allí, se hizo una casa en la orilla y regaló a la ciudad su galería de cuadros.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -226,6 +283,18 @@
         "Barcelona"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llamaba en realidad El Greco?",
+       "a": "Doménikos Theotokópoulos",
+       "w": [
+        "Nikos Kazantzakis",
+        "Konstantinos Kavafis",
+        "Teófanes el Griego"
+       ],
+       "lv": 4,
+       "x": "Nació en Creta y firmaba sus cuadros con su nombre en letras griegas.",
+       "n": 1
       }
      ],
      "qh": {
@@ -270,6 +339,17 @@
         "El nacimiento de Venus"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué dibujo de Leonardo muestra a un hombre en un círculo y un cuadrado?",
+       "a": "El hombre de Vitruvio",
+       "w": [
+        "El Adán renacido",
+        "El guerrero ideal",
+        "El atleta celestial"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -310,6 +390,18 @@
         "De granito"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cuántos años pintó Miguel Ángel el techo de la Capilla Sixtina?",
+       "a": "Unos cuatro",
+       "w": [
+        "Uno",
+        "Unos doce",
+        "Unos treinta"
+       ],
+       "x": "Trabajó de 1508 a 1512, de pie en un andamio con la cabeza hacia atrás, y no tumbado, como se suele creer.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -322,7 +414,8 @@
        "De varios bloques de piedra caliza"
       ],
       "x": "Antes que él, dos escultores habían estropeado el bloque de mármol de Carrara y lo abandonaron 25 años. Con 26 años, Miguel Ángel talló en él una figura de 5 m.",
-      "lv": 3
+      "lv": 3,
+      "o": 1
      }
     },
     {
@@ -350,6 +443,17 @@
         "La Gioconda"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué género cultivó Rembrandt unas 80 veces consigo mismo?",
+       "a": "El autorretrato",
+       "w": [
+        "El bodegón",
+        "El paisaje",
+        "La marina"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -390,6 +494,18 @@
         "Un cielo estrellado sobre cipreses"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué enfermedad de los ojos hizo que Monet viera otros colores?",
+       "a": "Cataratas",
+       "w": [
+        "Daltonismo",
+        "Estrabismo",
+        "Miopía"
+       ],
+       "x": "Sus últimos cuadros se volvieron rojizos. Tras una operación en 1923 volvió a ver el azul.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -430,6 +546,17 @@
         "Una cigüeña"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De qué color fue la primera época triste de Picasso?",
+       "a": "Azul",
+       "w": [
+        "Verde",
+        "Negra",
+        "Amarilla"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 10,
@@ -470,6 +597,18 @@
         "Blanco"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿En qué exposición de 1915 se vio por primera vez el Cuadrado negro?",
+       "a": "«0,10»",
+       "w": [
+        "«El Armory Show»",
+        "«La sota de diamantes»",
+        "«El rabo del burro»"
+       ],
+       "x": "Lo colgaron en un rincón alto, donde los rusos ponen los iconos.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 11,
@@ -515,6 +654,17 @@
         "Aida"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué país actual nació Mozart?",
+       "a": "En Austria",
+       "w": [
+        "En Alemania",
+        "En Italia",
+        "En Chequia"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -555,6 +705,18 @@
         "«Las cuatro estaciones»"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué sinfonía de Beethoven tiene un coro al final?",
+       "a": "La Novena",
+       "w": [
+        "La Quinta",
+        "La Tercera",
+        "La Primera"
+       ],
+       "x": "Fue la última que terminó. En el estreno, ya sordo, no oía los aplausos.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -595,6 +757,17 @@
         "Prokófiev"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿En qué convirtió el brujo a Odette en el ballet de Chaikovski?",
+       "a": "En cisne",
+       "w": [
+        "En rosa",
+        "En muñeca",
+        "En ardilla"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -635,6 +808,18 @@
         "Dejó de hablar"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo escribía Joaquín Rodrigo su música?",
+       "a": "En braille",
+       "w": [
+        "Con una grabadora",
+        "Con tinta invisible",
+        "En código morse"
+       ],
+       "lv": 3,
+       "x": "Usaba una máquina de puntos en relieve y luego dictaba las notas a un copista.",
+       "n": 1
       }
      ],
      "qh": {
@@ -674,6 +859,17 @@
         "Una campana"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué instrumentos son los más numerosos en una orquesta sinfónica?",
+       "a": "Los de cuerda",
+       "w": [
+        "Los de viento",
+        "Los de percusión",
+        "Los de teclado"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 16,
@@ -714,6 +910,17 @@
         "Siete"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué signo va al principio de un pentagrama?",
+       "a": "Una clave",
+       "w": [
+        "Un sostenido",
+        "Una exclamación",
+        "Un punto"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -759,6 +966,18 @@
         "Con un martillo"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Con qué se frota el arco del violín?",
+       "a": "Con resina, o colofonia",
+       "w": [
+        "Con tiza de pizarra",
+        "Con cera de vela",
+        "Con aceite"
+       ],
+       "x": "Viene de la resina del pino y vuelve pegajosas las crines. Sin ella el arco resbala en silencio.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -799,6 +1018,17 @@
         "Caja de madera"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De qué color son las teclas del piano?",
+       "a": "Blancas y negras",
+       "w": [
+        "Rojas y blancas",
+        "Azules y negras",
+        "Todas blancas"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -839,6 +1069,17 @@
         "El reguetón"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama el agujero redondo de la guitarra?",
+       "a": "Boca",
+       "w": [
+        "Ojo",
+        "Oído",
+        "Puente"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -878,6 +1119,18 @@
         "A los teclados eléctricos"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cuántas cuerdas tiene más o menos un arpa de concierto?",
+       "a": "47",
+       "w": [
+        "7",
+        "24",
+        "88"
+       ],
+       "x": "Algunas son rojas y negras para que el arpista no se pierda. 88 son las teclas del piano.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 21,
@@ -918,6 +1171,17 @@
         "Con nada más"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cuántos tubos puede tener un órgano grande?",
+       "a": "Varios miles",
+       "w": [
+        "Unos diez",
+        "Cien exactos",
+        "No más de 30"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -958,6 +1222,18 @@
         "Se pisa un pedal"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama la flauta pequeña de sonido más agudo de la orquesta?",
+       "a": "Flautín",
+       "w": [
+        "Fagot",
+        "Clarinete",
+        "Oboe"
+       ],
+       "x": "También se llama píccolo. Mide la mitad que una flauta y suena una octava más arriba.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1003,6 +1279,17 @@
         "En Atenas"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿A qué diosa griega representa la Venus de Milo?",
+       "a": "A Afrodita",
+       "w": [
+        "A Hera",
+        "A Atenea",
+        "A Artemisa"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1043,6 +1330,18 @@
         "Está bailando"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Quién iba a ser al principio El pensador de Rodin?",
+       "a": "El poeta Dante",
+       "w": [
+        "El rey Salomón",
+        "El filósofo Platón",
+        "El propio Rodin"
+       ],
+       "x": "Estaba sentado sobre La puerta del infierno, inspirada en el poema de Dante, y se llamó primero «El poeta».",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 25,
@@ -1083,6 +1382,18 @@
         "«La del agua»"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué dinastía levantó los palacios de la Alhambra?",
+       "a": "La nazarí",
+       "w": [
+        "La omeya",
+        "La almohade",
+        "La de los Austrias"
+       ],
+       "lv": 3,
+       "x": "Los reyes nazaríes gobernaron Granada hasta 1492. Los omeyas hicieron la mezquita de Córdoba.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1122,6 +1433,18 @@
         "Cuerdas de esparto"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Quién hizo el acueducto de Segovia, según la leyenda, en una noche?",
+       "a": "El diablo",
+       "w": [
+        "Un dragón",
+        "Una bruja buena",
+        "Hércules"
+       ],
+       "lv": 3,
+       "x": "Una chica cansada de cargar agua le prometió su alma si terminaba antes del amanecer. Le faltó una piedra.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1161,6 +1484,17 @@
         "Nicolás II"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿A qué hortaliza se parecen las cúpulas de San Basilio?",
+       "a": "A una cebolla",
+       "w": [
+        "A una calabaza",
+        "A una zanahoria",
+        "A un pepino"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1201,6 +1535,18 @@
         "De cristal"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué ciudad está el Taj Mahal?",
+       "a": "En Agra",
+       "w": [
+        "En Delhi",
+        "En Bombay",
+        "En Calcuta"
+       ],
+       "x": "Agra fue capital del Imperio mogol. El mausoleo está a orillas del río Yamuna.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1246,6 +1592,17 @@
         "Búhos"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué palacio está el edificio principal del Hermitage?",
+       "a": "En el de Invierno",
+       "w": [
+        "En el de Verano",
+        "En el de Buckingham",
+        "En el de Versalles"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1286,6 +1643,18 @@
         "Madrid"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Quién diseñó la pirámide de cristal del Louvre?",
+       "a": "I. M. Pei",
+       "w": [
+        "Gustave Eiffel",
+        "Zaha Hadid",
+        "Le Corbusier"
+       ],
+       "x": "El arquitecto estadounidense de origen chino la inauguró en 1989. Primero hubo críticas y luego cariño.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1326,6 +1695,17 @@
         "El grito"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué cuadro del Bosco, lleno de criaturas raras, está en el Prado?",
+       "a": "El jardín de las delicias",
+       "w": [
+        "El nacimiento de Venus",
+        "La ronda de noche",
+        "La Gioconda"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1365,6 +1745,17 @@
         "Por no tener techo"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En honor de quién se llama así el Teatro Colón?",
+       "a": "De Cristóbal Colón",
+       "w": [
+        "De un cantante de ópera",
+        "De un barrio de Italia",
+        "De un presidente argentino"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1404,6 +1795,17 @@
         "Con trucos de magia"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama la falda rígida y redonda de las bailarinas?",
+       "a": "Tutú",
+       "w": [
+        "Túnica",
+        "Miriñaque",
+        "Mantón"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 34,
@@ -1444,6 +1846,17 @@
         "De canciones"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama el artista que da vida a los dibujos?",
+       "a": "Animador",
+       "w": [
+        "Decorador",
+        "Calígrafo",
+        "Restaurador"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 35,
@@ -1489,6 +1902,17 @@
         "Zaragoza"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué lugar pintaba más a gusto Sorolla?",
+       "a": "La playa",
+       "w": [
+        "La selva",
+        "El desierto",
+        "Las minas"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1528,6 +1952,17 @@
         "La Casa Blanca"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué animales tenía Frida Kahlo en casa y pintaba a su lado?",
+       "a": "Monos y loros",
+       "w": [
+        "Osos y lobos",
+        "Camellos",
+        "Pingüinos"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1567,6 +2002,18 @@
         "María Izquierdo"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué edificio de la capital de México pintó Diego Rivera la historia del país?",
+       "a": "En el Palacio Nacional",
+       "w": [
+        "En la catedral",
+        "En el Castillo de Chapultepec",
+        "En la Torre Latinoamericana"
+       ],
+       "lv": 3,
+       "x": "El gran mural cubre la escalera principal y va de los pueblos antiguos al siglo XX.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1606,6 +2053,18 @@
         "Al barroco"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De qué caramelo dibujó Dalí el logotipo en 1969?",
+       "a": "De Chupa Chups",
+       "w": [
+        "De Sugus",
+        "De Pez",
+        "De Mentos"
+       ],
+       "lv": 3,
+       "x": "Hizo el boceto en una hora y propuso poner la margarita arriba para que se viera entera.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1645,6 +2104,17 @@
         "Madrid"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama la escultura de Miró Dona i Ocell en español?",
+       "a": "Mujer y pájaro",
+       "w": [
+        "Luna y estrella",
+        "Sol y mar",
+        "Niña y perro"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1684,6 +2154,17 @@
         "Perú"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué obra famosa pintó Botero a su manera, con cara redonda?",
+       "a": "La Mona Lisa",
+       "w": [
+        "El grito",
+        "El Guernica",
+        "La noche estrellada"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1728,6 +2209,17 @@
         "La Virgen silenciosa"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿De qué color es el turbante de La joven de la perla?",
+       "a": "Azul y amarillo",
+       "w": [
+        "Blanco",
+        "Rojo y verde",
+        "Negro"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1768,6 +2260,17 @@
         "Un mosaico"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Quiénes van en las barcas bajo La gran ola de Hokusai?",
+       "a": "Pescadores",
+       "w": [
+        "Samuráis",
+        "Niños",
+        "Monjes"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1808,6 +2311,18 @@
         "De los Países Bajos"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué año se recuperó El grito robado en Oslo en 2004?",
+       "a": "En 2006",
+       "w": [
+        "En 2005",
+        "En 2010",
+        "En 2020"
+       ],
+       "x": "Lo robaron de día y a punta de pistola. La policía lo halló dos años después, húmedo pero entero.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1848,6 +2363,17 @@
         "París"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Quiénes miran hacia arriba al pie de la Madonna Sixtina de Rafael?",
+       "a": "Dos angelitos",
+       "w": [
+        "Dos perros",
+        "Dos reyes",
+        "Dos palomas"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1888,6 +2414,17 @@
         "Hilo de plata"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué país vivía Gustav Klimt?",
+       "a": "En Austria",
+       "w": [
+        "En Alemania",
+        "En Hungría",
+        "En Suiza"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1928,6 +2465,17 @@
         "Giotto"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué cuadro con nombre de estación pintó Botticelli?",
+       "a": "La primavera",
+       "w": [
+        "El verano",
+        "El otoño",
+        "La noche de invierno"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1973,6 +2521,17 @@
         "Unos 1000"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿En qué ciudad está el Coliseo?",
+       "a": "En Roma",
+       "w": [
+        "En Atenas",
+        "En Nápoles",
+        "En Milán"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -2013,6 +2572,18 @@
         "En el Capitolio"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Adónde llevaron en el siglo XIX muchas esculturas del Partenón?",
+       "a": "A Londres",
+       "w": [
+        "A Berlín",
+        "A Viena",
+        "A Madrid"
+       ],
+       "x": "Se las llevó lord Elgin y hoy están en el Museo Británico. Grecia pide desde hace años que se las devuelvan.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -2053,6 +2624,18 @@
         "Zaha Hadid"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué imitan las columnas del interior de la Sagrada Familia?",
+       "a": "Árboles",
+       "w": [
+        "Olas",
+        "Velas",
+        "Personas"
+       ],
+       "x": "Gaudí aprendía de la naturaleza: las columnas se ramifican arriba y parece que uno camina por un bosque.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -2093,6 +2676,17 @@
         "La empujó una tormenta"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Para qué se construyó la Torre de Pisa?",
+       "a": "Como campanario",
+       "w": [
+        "Como faro",
+        "Como cárcel",
+        "Como fortaleza"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -2133,6 +2727,18 @@
         "El río Ebro"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué título tiene desde 2006 el Puente de Vizcaya?",
+       "a": "Patrimonio de la Humanidad",
+       "w": [
+        "Puente más largo de Europa",
+        "Séptima maravilla del mundo",
+        "Monumento más antiguo de España"
+       ],
+       "lv": 3,
+       "x": "Se inauguró en 1893 y fue el primer puente transbordador de su clase en el mundo. Une Portugalete y Getxo.",
+       "n": 1
       }
      ],
      "qh": {
@@ -2172,6 +2778,17 @@
         "Mánchester"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Junto a qué río está el Big Ben?",
+       "a": "Junto al Támesis",
+       "w": [
+        "Junto al Sena",
+        "Junto al Rin",
+        "Junto al Danubio"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -2188,6 +2805,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Tesoros de la Antigüedad",
+   "n": 1,
+   "items": [
+    {
+     "id": "lascaux",
+     "e": "🐂",
+     "name": "Cueva de Lascaux",
+     "fact": "En Lascaux unos artistas antiguos pintaron toros, caballos y ciervos hace unos 17 000 o 20 000 años. La hallaron unos adolescentes en 1940.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué pintaron en las paredes de la cueva de Lascaux?",
+       "a": "Animales",
+       "w": [
+        "Casas",
+        "Barcos",
+        "Reyes"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué país está la cueva de Lascaux?",
+       "a": "En Francia",
+       "w": [
+        "En Grecia",
+        "En Rusia",
+        "En México"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué se cerró a los turistas la cueva de Lascaux en 1963?",
+      "a": "El aliento dañaba las pinturas",
+      "w": [
+       "Se cayó el techo",
+       "La inundó un río",
+       "Entraron osos"
+      ],
+      "lv": 4,
+      "x": "El calor y la humedad hicieron crecer algas y moho. Al lado se construyó una copia exacta. En Altamira pasó algo parecido."
+     }
+    },
+    {
+     "id": "nefertiti",
+     "e": "👸",
+     "name": "Busto de Nefertiti",
+     "fact": "El busto de la reina Nefertiti apareció en 1912 en el taller del escultor Tutmose. Sus colores han durado más de tres mil años.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué país era reina Nefertiti?",
+       "a": "De Egipto",
+       "w": [
+        "De Grecia",
+        "De Persia",
+        "De la India"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué ciudad se guarda el busto de Nefertiti?",
+       "a": "En Berlín",
+       "w": [
+        "En El Cairo",
+        "En Londres",
+        "En París"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué le falta al busto de Nefertiti?",
+      "a": "Un ojo",
+      "w": [
+       "La nariz",
+       "La corona",
+       "Los labios"
+      ],
+      "lv": 4,
+      "x": "No hay incrustación en el ojo izquierdo. Quizá era un modelo para aprendices y nunca se la pusieron."
+     }
+    },
+    {
+     "id": "terracotta",
+     "e": "🏺",
+     "name": "Los guerreros de terracota",
+     "fact": "Unos ocho mil soldados de barro guardan la tumba del primer emperador de China. Los hallaron unos campesinos al cavar un pozo en 1974.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué están hechos los guerreros de terracota?",
+       "a": "De barro",
+       "w": [
+        "De bronce",
+        "De madera",
+        "De jade"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Quién encontró a los guerreros de terracota?",
+       "a": "Campesinos que cavaban un pozo",
+       "w": [
+        "Arqueólogos con un mapa",
+        "Unos turistas",
+        "Unos soldados"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo eran los guerreros de terracota recién hechos?",
+      "a": "De colores vivos",
+      "w": [
+       "Blancos",
+       "Dorados",
+       "Negros"
+      ],
+      "lv": 4,
+      "x": "La pintura iba sobre laca y se desprendió minutos después de excavarlos, al secarse la laca con el aire."
+     }
+    },
+    {
+     "id": "hagiasophia",
+     "e": "🕌",
+     "name": "Santa Sofía",
+     "fact": "Santa Sofía de Constantinopla se terminó en el año 537, en menos de seis años. Durante casi mil años fue la catedral más grande del mundo.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿En qué ciudad actual está Santa Sofía, la de la enorme cúpula?",
+       "a": "En Estambul",
+       "w": [
+        "En Atenas",
+        "En Roma",
+        "En El Cairo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Con qué emperador se construyó Santa Sofía de Constantinopla?",
+       "a": "Con Justiniano",
+       "w": [
+        "Con Nerón",
+        "Con Augusto",
+        "Con Constantino XI"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "¿Qué añadieron los otomanos a Santa Sofía después de 1453?",
+      "a": "Minaretes",
+      "w": [
+       "Un campanario",
+       "Una pirámide",
+       "Un foso"
+      ],
+      "lv": 3,
+      "x": "El templo pasó a ser mezquita y se alzaron cuatro minaretes. En el siglo XX fue museo, y desde 2020 vuelve a ser mezquita."
+     }
+    },
+    {
+     "id": "mosaic",
+     "e": "🟦",
+     "name": "Mosaico",
+     "fact": "Un mosaico se compone con trocitos de piedra o vidrio. Los romanos adornaban con ellos los suelos y los bizantinos, las paredes de las iglesias.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué se compone un mosaico?",
+       "a": "De piezas pequeñas",
+       "w": [
+        "De hilos largos",
+        "De barro húmedo",
+        "De hojas de papel"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llaman las piezas de un mosaico?",
+       "a": "Teselas",
+       "w": [
+        "Frescos",
+        "Esmaltes",
+        "Pasteles"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué dice el mosaico del perro a la entrada de una casa de Pompeya?",
+      "a": "«Cuidado con el perro»",
+      "w": [
+       "«Bienvenidos»",
+       "«Aquí vive un poeta»",
+       "«Silencio, dormimos»"
+      ],
+      "lv": 4,
+      "x": "En latín, «Cave canem». Todos los visitantes de Pompeya ven a ese perro negro con cadena."
+     }
+    },
+    {
+     "id": "faberge",
+     "e": "🥚",
+     "name": "Huevos de Fabergé",
+     "fact": "La casa de Carl Fabergé hacía para la familia imperial rusa huevos de Pascua con una sorpresa dentro. El primero, el de la gallina, se regaló a la emperatriz en 1885.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Para qué fiesta se regalaban los huevos de Fabergé?",
+       "a": "Para Pascua",
+       "w": [
+        "Para Año Nuevo",
+        "Para Carnaval",
+        "Para Navidad"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué se escondía dentro de los huevos de Fabergé?",
+       "a": "Una sorpresa",
+       "w": [
+        "Un perfume",
+        "La llave del palacio",
+        "Una carta"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cuántos huevos de Pascua de Fabergé recibió la familia imperial rusa?",
+      "a": "50",
+      "w": [
+       "5",
+       "15",
+       "500"
+      ],
+      "lv": 4,
+      "x": "De los 50 entregados se conservan más de 40. Diez están en la Armería del Kremlin."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Artistas del siglo XX y artes nuevas",
+   "n": 1,
+   "items": [
+    {
+     "id": "varo",
+     "e": "🦉",
+     "name": "Remedios Varo",
+     "fact": "Remedios Varo nació en Cataluña, huyó de la guerra y se hizo famosa en México. Pintó torres, ruedas, gatos y viajeros de sueño.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿En qué país se hizo famosa Remedios Varo tras huir de Europa?",
+       "a": "En México",
+       "w": [
+        "En Suecia",
+        "En Japón",
+        "En Brasil"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿A qué movimiento se unió la pintora Remedios Varo?",
+       "a": "Al surrealismo",
+       "w": [
+        "Al impresionismo",
+        "Al realismo",
+        "Al barroco"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué hace la mujer búho en Creación de las aves, de Remedios Varo?",
+      "a": "Pinta pájaros que echan a volar",
+      "w": [
+       "Cuida huevos en un nido",
+       "Enseña a leer a los pájaros",
+       "Toca el piano de noche"
+      ],
+      "lv": 4,
+      "x": "La artista búho usa la luz de una estrella, y su dibujo cobra vida en el papel y sale por la ventana. El cuadro es de 1957."
+     }
+    },
+    {
+     "id": "matisse",
+     "e": "✂️",
+     "name": "Henri Matisse",
+     "fact": "Henri Matisse amaba los colores puros y vivos. De mayor, cuando ya le costaba pintar de pie, recortaba cuadros en papel pintado con unas tijeras.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué país era Henri Matisse?",
+       "a": "De Francia",
+       "w": [
+        "De España",
+        "De Italia",
+        "De Austria"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Con qué «dibujaba» Matisse en su vejez?",
+       "a": "Con tijeras",
+       "w": [
+        "Con un cuchillo",
+        "Con una esponja",
+        "Con un clavo"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué le pasó a El barco, de Matisse, en un museo de Nueva York en 1961?",
+      "a": "Estuvo colgado al revés",
+      "w": [
+       "Se perdió en el almacén",
+       "Lo pintaron encima",
+       "Se vendió por error"
+      ],
+      "lv": 4,
+      "x": "Durante 47 días nadie lo notó. Al final vio el fallo una visitante, Genevieve Habert."
+     }
+    },
+    {
+     "id": "mondrian",
+     "e": "🟥",
+     "name": "Piet Mondrian",
+     "fact": "El holandés Piet Mondrian pintaba líneas negras y rectángulos rojos, azules y amarillos. Quería hallar la belleza más sencilla.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué figuras forman los cuadros famosos de Mondrian?",
+       "a": "Rectángulos",
+       "w": [
+        "Círculos",
+        "Estrellas",
+        "Espirales"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué país era Piet Mondrian?",
+       "a": "De los Países Bajos",
+       "w": [
+        "De Suiza",
+        "De Grecia",
+        "De Suecia"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué modisto hizo en 1965 vestidos inspirados en Mondrian?",
+      "a": "Yves Saint Laurent",
+      "w": [
+       "Cristóbal Balenciaga",
+       "Christian Dior",
+       "Giorgio Armani"
+      ],
+      "lv": 4,
+      "x": "Esos vestidos rectos con bloques de color fueron un símbolo de la moda de los 60."
+     }
+    },
+    {
+     "id": "banksy",
+     "e": "🎈",
+     "name": "Banksy",
+     "fact": "Nadie sabe con certeza quién se esconde tras el nombre de Banksy. Pinta en las paredes con plantillas, y sus obras valen millones.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Dónde suele pintar Banksy?",
+       "a": "En las paredes de las calles",
+       "w": [
+        "En platos de porcelana",
+        "En velas de barco",
+        "En la arena"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué se le escapa a la niña en la obra más famosa de Banksy?",
+       "a": "Un globo rojo",
+       "w": [
+        "Una paloma blanca",
+        "Un sombrero azul",
+        "Una cometa"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué le pasó a Niña con globo, de Banksy, nada más venderse en 2018?",
+      "a": "Una trituradora del marco la cortó",
+      "w": [
+       "La robaron de la sala de subastas",
+       "Resultó ser una copia",
+       "La taparon con pintura"
+      ],
+      "lv": 4,
+      "x": "El artista había escondido la trituradora en el marco. Se paró a la mitad, y luego la obra se vendió mucho más cara."
+     }
+    },
+    {
+     "id": "origami",
+     "e": "🦢",
+     "name": "Origami",
+     "fact": "El origami, o papiroflexia, es el arte de doblar figuras de papel sin tijeras ni pegamento. La figura más famosa es la grulla.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué país viene la palabra «origami»?",
+       "a": "De Japón",
+       "w": [
+        "De la India",
+        "De Francia",
+        "De Egipto"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuántas grullas de papel hay que doblar para que se cumpla un deseo, según la tradición japonesa?",
+       "a": "Mil",
+       "w": [
+        "Diez",
+        "Cien",
+        "Siete"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Dónde usan los ingenieros los pliegues del origami?",
+      "a": "En paneles solares de satélites",
+      "w": [
+       "En los raíles del tren",
+       "En paredes de ladrillo",
+       "En anclas de barco"
+      ],
+      "lv": 3,
+      "x": "Un panel grande se pliega para caber en el cohete, y en el espacio se abre de un solo movimiento."
+     }
+    },
+    {
+     "id": "chillida",
+     "e": "🌬️",
+     "name": "Eduardo Chillida",
+     "fact": "El escultor vasco Eduardo Chillida trabajaba con hierro, piedra y hormigón. Sus grandes piezas de acero se agarran a las rocas de San Sebastián.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿En qué ciudad está el Peine del Viento de Chillida?",
+       "a": "En San Sebastián",
+       "w": [
+        "En Sevilla",
+        "En Zaragoza",
+        "En Alicante"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué hacía Eduardo Chillida, además de dibujar?",
+       "a": "Esculturas",
+       "w": [
+        "Zapatos",
+        "Películas",
+        "Guitarras"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿De qué jugaba al fútbol Eduardo Chillida en la Real Sociedad?",
+      "a": "De portero",
+      "w": [
+       "De delantero",
+       "De defensa",
+       "De árbitro"
+      ],
+      "lv": 4,
+      "x": "Una lesión de rodilla acabó con su carrera. Decía que el portero y el escultor trabajan los dos con el espacio y el tiempo."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

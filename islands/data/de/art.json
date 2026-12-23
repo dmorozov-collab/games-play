@@ -28,6 +28,17 @@
         "Etwa ein halbes Jahr"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was sieht man im Gesicht der Mona Lisa kaum?",
+       "a": "Augenbrauen",
+       "w": [
+        "Lippen",
+        "Eine Nase",
+        "Augen"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -68,6 +79,18 @@
         "Blumen in einer Vase"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welcher Baum steht dunkel auf van Goghs Sternennacht?",
+       "a": "Eine Zypresse",
+       "w": [
+        "Eine Eiche",
+        "Eine Birke",
+        "Eine Palme"
+       ],
+       "x": "Van Gogh schrieb seinem Bruder, die Zypresse sei schön wie ein ägyptischer Obelisk.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -108,6 +131,17 @@
         "Auf einem Pferd"
        ],
        "lv": 1
+      },
+      {
+       "q": "Was hält der Wanderer über dem Nebelmeer in der Hand?",
+       "a": "Einen Stock",
+       "w": [
+        "Ein Fernrohr",
+        "Eine Laterne",
+        "Einen Hut"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -147,6 +181,18 @@
         "Albrecht Dürer"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welcher Stadt lebte Carl Spitzweg, der Maler des armen Poeten?",
+       "a": "In München",
+       "w": [
+        "In Hamburg",
+        "In Köln",
+        "In Leipzig"
+       ],
+       "lv": 3,
+       "x": "Er kam dort zur Welt und blieb sein Leben lang. Für den armen Poeten gab es 1839 zuerst nur Spott.",
+       "n": 1
       }
      ],
      "qh": {
@@ -186,6 +232,18 @@
         "Ein Riff unter Wasser"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welcher Stadt am Meer lebte und malte Iwan Aiwasowski?",
+       "a": "In Feodossija",
+       "w": [
+        "In Neapel",
+        "In Odessa",
+        "In Lübeck"
+       ],
+       "x": "Er wurde dort geboren, baute sich ein Haus am Ufer und schenkte der Stadt seine Galerie.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -226,6 +284,18 @@
         "Eine Uhr"
        ],
        "lv": 2
+      },
+      {
+       "q": "Hofmaler welches Königs war Hans Holbein der Jüngere?",
+       "a": "Heinrichs VIII.",
+       "w": [
+        "Ludwigs XIV.",
+        "Karls V.",
+        "Friedrichs des Großen"
+       ],
+       "lv": 3,
+       "x": "Holbein kam aus Augsburg nach London und malte Heinrich VIII. so, wie wir ihn uns bis heute vorstellen.",
+       "n": 1
       }
      ],
      "qh": {
@@ -270,6 +340,17 @@
         "Die Geburt der Venus"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Zeichnung von Leonardo zeigt einen Mann in Kreis und Quadrat?",
+       "a": "Der vitruvianische Mensch",
+       "w": [
+        "Der wiedergeborene Adam",
+        "Der ideale Krieger",
+        "Der himmlische Athlet"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -310,6 +391,18 @@
         "Aus Granit"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie lange malte Michelangelo an der Decke der Sixtinischen Kapelle?",
+       "a": "Rund vier Jahre",
+       "w": [
+        "Ein Jahr",
+        "Rund zwölf Jahre",
+        "Rund dreißig Jahre"
+       ],
+       "x": "Er arbeitete von 1508 bis 1512, stehend auf einem Gerüst mit dem Kopf im Nacken, nicht im Liegen, wie viele glauben.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -322,7 +415,8 @@
        "Aus mehreren Kalksteinblöcken"
       ],
       "x": "Zwei Bildhauer hatten den Block aus Carrara-Marmor vor ihm verdorben und ihn 25 Jahre liegen lassen. Mit 26 Jahren schlug Michelangelo daraus eine 5 m hohe Figur.",
-      "lv": 3
+      "lv": 3,
+      "o": 1
      }
     },
     {
@@ -350,6 +444,17 @@
         "Die Mona Lisa"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was für Bilder machte Rembrandt rund 80-mal von sich?",
+       "a": "Selbstbildnisse",
+       "w": [
+        "Stillleben",
+        "Landschaften",
+        "Seestücke"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -390,6 +495,18 @@
         "Einen Sternenhimmel über Zypressen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Augenkrankheit ließ Monet im Alter Farben anders sehen?",
+       "a": "Grauer Star",
+       "w": [
+        "Farbenblindheit",
+        "Schielen",
+        "Kurzsichtigkeit"
+       ],
+       "x": "Seine späten Bilder wurden rotbraun. Nach einer Operation 1923 sah er wieder Blau.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -430,6 +547,17 @@
         "Einen Storch"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Farbe hatte Picassos frühe traurige Periode?",
+       "a": "Blau",
+       "w": [
+        "Grün",
+        "Schwarz",
+        "Gelb"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 10,
@@ -470,6 +598,18 @@
         "Weiß"
        ],
        "lv": 1
+      },
+      {
+       "q": "Auf welcher Ausstellung zeigte man 1915 das Schwarze Quadrat?",
+       "a": "„0,10“",
+       "w": [
+        "„Documenta“",
+        "„Karo-Bube“",
+        "„Eselsschwanz“"
+       ],
+       "x": "Es hing hoch in einer Ecke, dort, wo Russen ihre Ikonen aufhängen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 11,
@@ -515,6 +655,17 @@
         "Aida"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchem heutigen Land wurde Mozart geboren?",
+       "a": "In Österreich",
+       "w": [
+        "In Deutschland",
+        "In Italien",
+        "In Tschechien"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -555,6 +706,18 @@
         "„Die vier Jahreszeiten“"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Beethoven-Sinfonie hat am Ende einen Chor?",
+       "a": "Die neunte",
+       "w": [
+        "Die fünfte",
+        "Die dritte",
+        "Die erste"
+       ],
+       "x": "Es war seine letzte vollendete Sinfonie. Bei der Uraufführung hörte der taube Beethoven den Applaus nicht.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -595,6 +758,17 @@
         "Prokofjew"
        ],
        "lv": 1
+      },
+      {
+       "q": "In was verwandelte der Zauberer Odette in Tschaikowskys Ballett?",
+       "a": "In einen Schwan",
+       "w": [
+        "In eine Rose",
+        "In eine Puppe",
+        "In ein Eichhörnchen"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -635,6 +809,17 @@
         "Über Raumfahrt"
        ],
        "lv": 2
+      },
+      {
+       "q": "An welchem Fluss liegt Bingen, der Ort im Namen der Hildegard?",
+       "a": "Am Rhein",
+       "w": [
+        "An der Elbe",
+        "An der Donau",
+        "An der Weser"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -674,6 +859,17 @@
         "Mit einer Glocke"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welche Instrumente gibt es im Sinfonieorchester am meisten?",
+       "a": "Streicher",
+       "w": [
+        "Bläser",
+        "Schlagzeug",
+        "Tasteninstrumente"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 16,
@@ -714,6 +910,17 @@
         "Sieben"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welches Zeichen steht am Anfang einer Notenzeile?",
+       "a": "Ein Notenschlüssel",
+       "w": [
+        "Ein Kreuz",
+        "Ein Ausrufezeichen",
+        "Ein Punkt"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -759,6 +966,18 @@
         "Mit einem Hammer"
        ],
        "lv": 1
+      },
+      {
+       "q": "Womit reibt man einen Geigenbogen ein?",
+       "a": "Mit Kolophonium",
+       "w": [
+        "Mit Kreide",
+        "Mit Kerzenwachs",
+        "Mit Öl"
+       ],
+       "x": "Es kommt aus Kiefernharz und macht das Rosshaar griffig. Ohne es gleitet der Bogen stumm über die Saite.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -799,6 +1018,17 @@
         "Holzkasten"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Farben haben Klaviertasten?",
+       "a": "Weiß und Schwarz",
+       "w": [
+        "Rot und Weiß",
+        "Blau und Schwarz",
+        "Nur Weiß"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -839,6 +1069,18 @@
         "Dresden"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie nennt man ein kleines Akkordeon mit Knöpfen, wie man es in den Alpen spielt?",
+       "a": "Steirische Harmonika",
+       "w": [
+        "Schrammelgeige",
+        "Hackbrett",
+        "Maultrommel"
+       ],
+       "lv": 3,
+       "x": "Beim Drücken und Ziehen klingen verschiedene Töne. Man hört sie in der Volksmusik in Bayern und Österreich.",
+       "n": 1
       }
      ],
      "qh": {
@@ -878,6 +1120,18 @@
         "Zu den E-Pianos"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie viele Saiten hat eine Konzertharfe etwa?",
+       "a": "47",
+       "w": [
+        "7",
+        "24",
+        "88"
+       ],
+       "x": "Einige sind rot und schwarz, damit man sich nicht vergreift. 88 ist die Zahl der Klaviertasten.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 21,
@@ -918,6 +1172,17 @@
         "Mit nichts sonst"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie viele Pfeifen kann eine große Orgel haben?",
+       "a": "Mehrere tausend",
+       "w": [
+        "Ungefähr zehn",
+        "Genau hundert",
+        "Höchstens 30"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -958,6 +1223,18 @@
         "Man tritt auf ein Pedal"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie heißt die kleine Flöte mit dem höchsten Ton im Orchester?",
+       "a": "Piccolo",
+       "w": [
+        "Fagott",
+        "Klarinette",
+        "Oboe"
+       ],
+       "x": "Sie ist halb so lang wie die normale Querflöte und klingt eine Oktave höher.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1003,6 +1280,17 @@
         "In Athen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche griechische Göttin zeigt die Venus von Milo?",
+       "a": "Aphrodite",
+       "w": [
+        "Hera",
+        "Athene",
+        "Artemis"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1043,6 +1331,18 @@
         "Er tanzt"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wen sollte Rodins Denker zuerst darstellen?",
+       "a": "Den Dichter Dante",
+       "w": [
+        "König Salomo",
+        "Den Philosophen Platon",
+        "Rodin selbst"
+       ],
+       "x": "Er saß über dem „Höllentor“ nach Dantes Gedicht und hieß zuerst „Der Dichter“.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 25,
@@ -1083,6 +1383,17 @@
         "Im Erzgebirge"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was hält Hermann auf dem Denkmal hoch?",
+       "a": "Ein Schwert",
+       "w": [
+        "Eine Fackel",
+        "Eine Fahne",
+        "Einen Adler"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1122,6 +1433,17 @@
         "Hamburg"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welches Land teilte das Brandenburger Tor bis 1989 mit einer Mauer ab?",
+       "a": "Die DDR",
+       "w": [
+        "Polen",
+        "Frankreich",
+        "Die Schweiz"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1161,6 +1483,17 @@
         "Nikolaus II."
        ],
        "lv": 1
+      },
+      {
+       "q": "Welchem Gemüse ähneln die Kuppeln der Basilius-Kathedrale?",
+       "a": "Einer Zwiebel",
+       "w": [
+        "Einem Kürbis",
+        "Einer Möhre",
+        "Einer Gurke"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1201,6 +1534,18 @@
         "Aus Glas"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welcher Stadt steht das Taj Mahal?",
+       "a": "In Agra",
+       "w": [
+        "In Delhi",
+        "In Mumbai",
+        "In Kalkutta"
+       ],
+       "x": "Agra war eine Hauptstadt des Mogulreichs. Das Grabmal steht am Fluss Yamuna.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1246,6 +1591,17 @@
         "Eulen"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchem Palast liegt das Hauptgebäude der Eremitage?",
+       "a": "Im Winterpalast",
+       "w": [
+        "Im Sommerpalast",
+        "Im Buckingham-Palast",
+        "Im Schloss Versailles"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1286,6 +1642,18 @@
         "Madrid"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wer entwarf die Glaspyramide am Louvre?",
+       "a": "I. M. Pei",
+       "w": [
+        "Gustave Eiffel",
+        "Zaha Hadid",
+        "Le Corbusier"
+       ],
+       "x": "Der Amerikaner chinesischer Herkunft eröffnete sie 1989. Er baute auch den Glasbau am Deutschen Historischen Museum in Berlin.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1326,6 +1694,18 @@
         "Nefertari"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welches babylonische Tor steht im Pergamonmuseum auf der Museumsinsel?",
+       "a": "Das Ischtar-Tor",
+       "w": [
+        "Das Löwentor",
+        "Das Hadrianstor",
+        "Das Goldene Tor"
+       ],
+       "lv": 3,
+       "x": "Die blauen Ziegel mit Stieren und Drachen wurden aus unzähligen Scherben zusammengesetzt.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1365,6 +1745,18 @@
         "Nach einem Komponisten"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Oper wurde an der Semperoper uraufgeführt?",
+       "a": "Der Rosenkavalier",
+       "w": [
+        "Die Zauberflöte",
+        "Carmen",
+        "Aida"
+       ],
+       "lv": 4,
+       "x": "Richard Strauss brachte dort 1911 den Rosenkavalier auf die Bühne. Die Zauberflöte erklang zuerst in Wien.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1404,6 +1796,17 @@
         "Mit Zauberei"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie heißt der steife, runde Rock einer Ballerina?",
+       "a": "Tutu",
+       "w": [
+        "Tunika",
+        "Reifrock",
+        "Dirndl"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 34,
@@ -1444,6 +1847,17 @@
         "Aus Liedern"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie heißt ein Künstler, der Zeichnungen zum Leben erweckt?",
+       "a": "Animator",
+       "w": [
+        "Dekorateur",
+        "Kalligraf",
+        "Restaurator"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 35,
@@ -1489,6 +1903,17 @@
         "Ein Eichhörnchen"
        ],
        "lv": 1
+      },
+      {
+       "q": "Mit welchen Buchstaben signierte Albrecht Dürer seine Werke?",
+       "a": "AD",
+       "w": [
+        "ALD",
+        "DÜ",
+        "HD"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1528,6 +1953,18 @@
         "Mit einem Stern"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was machte Lucas Cranach in Wittenberg neben der Malerei?",
+       "a": "Er führte eine Apotheke",
+       "w": [
+        "Er baute Schiffe",
+        "Er lehrte Fechten",
+        "Er schmiedete Glocken"
+       ],
+       "lv": 4,
+       "x": "Er hatte auch eine Druckerei und war Bürgermeister. Die Apotheke gibt es dort noch heute.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1567,6 +2004,18 @@
         "Köln"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welchen Dichter porträtierte Paula Modersohn-Becker?",
+       "a": "Rainer Maria Rilke",
+       "w": [
+        "Heinrich Heine",
+        "Hermann Hesse",
+        "Bertolt Brecht"
+       ],
+       "lv": 4,
+       "x": "Rilke war mit ihr befreundet und schrieb nach ihrem frühen Tod das „Requiem für eine Freundin“.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1606,6 +2055,18 @@
         "Bremen"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welcher Stadt steht Riemenschneiders berühmter Heiligblutaltar?",
+       "a": "In Rothenburg ob der Tauber",
+       "w": [
+        "In Heidelberg am Neckar",
+        "In Trier",
+        "In Rostock"
+       ],
+       "lv": 4,
+       "x": "Er steht in der Kirche St. Jakob. Die Lindenholzfiguren blieben unbemalt, das war damals neu.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1645,6 +2106,17 @@
         "Weinberg"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welcher Stadt steht Schloss Sanssouci?",
+       "a": "In Potsdam",
+       "w": [
+        "In Schwerin",
+        "In Weimar",
+        "In Dresden"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1684,6 +2156,18 @@
         "Hamburg"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welche Stadt zog das Bauhaus 1925 um?",
+       "a": "Nach Dessau",
+       "w": [
+        "Nach Leipzig",
+        "Nach Frankfurt",
+        "Nach Wien"
+       ],
+       "lv": 3,
+       "x": "Dort baute Gropius das berühmte Gebäude aus Glas und Beton. 1932 kam noch ein Umzug nach Berlin.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1728,6 +2212,17 @@
         "Die stille Jungfrau"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche Farbe hat der Turban des Mädchens mit dem Perlenohrgehänge?",
+       "a": "Blau und gelb",
+       "w": [
+        "Weiß",
+        "Rot und grün",
+        "Schwarz"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1768,6 +2263,17 @@
         "Mosaik"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wer sitzt in den Booten unter Hokusais großer Welle?",
+       "a": "Fischer",
+       "w": [
+        "Samurai",
+        "Kinder",
+        "Mönche"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1808,6 +2314,18 @@
         "Aus den Niederlanden"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchem Jahr fand man den 2004 in Oslo geraubten „Schrei“ wieder?",
+       "a": "2006",
+       "w": [
+        "2005",
+        "2010",
+        "2020"
+       ],
+       "x": "Räuber holten ihn am helllichten Tag mit Waffengewalt. Die Polizei fand ihn zwei Jahre später, feucht, aber ganz.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1848,6 +2366,17 @@
         "Paris"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wer schaut unten auf Raffaels Sixtinischer Madonna nach oben?",
+       "a": "Zwei Engelchen",
+       "w": [
+        "Zwei Hunde",
+        "Zwei Könige",
+        "Zwei Tauben"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1888,6 +2417,17 @@
         "Silberdraht"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchem Land lebte Gustav Klimt?",
+       "a": "In Österreich",
+       "w": [
+        "In Deutschland",
+        "In Ungarn",
+        "In der Schweiz"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1928,6 +2468,17 @@
         "Giotto"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welches Bild mit dem Namen einer Jahreszeit malte Botticelli?",
+       "a": "Der Frühling",
+       "w": [
+        "Der Sommer",
+        "Der Herbst",
+        "Der Winterabend"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1973,6 +2524,17 @@
         "Etwa 1.000"
        ],
        "lv": 3
+      },
+      {
+       "q": "In welcher Stadt steht das Kolosseum?",
+       "a": "In Rom",
+       "w": [
+        "In Athen",
+        "In Neapel",
+        "In Mailand"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -2013,6 +2575,18 @@
         "Auf dem Kapitol"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wohin kamen im 19. Jahrhundert viele Skulpturen des Parthenons?",
+       "a": "Nach London",
+       "w": [
+        "Nach Berlin",
+        "Nach Wien",
+        "Nach Moskau"
+       ],
+       "x": "Lord Elgin nahm sie mit, heute sind sie im Britischen Museum. Griechenland bittet seit Jahren um die Rückgabe.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -2053,6 +2627,18 @@
         "Zaha Hadid"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was ahmen die Säulen in der Sagrada Família nach?",
+       "a": "Bäume",
+       "w": [
+        "Wellen",
+        "Kerzen",
+        "Menschen"
+       ],
+       "x": "Gaudí lernte von der Natur: Oben verzweigen sich die Säulen, und man geht wie durch einen Wald.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -2093,6 +2679,17 @@
         "Ein Sturm drückte ihn schief"
        ],
        "lv": 2
+      },
+      {
+       "q": "Als was wurde der Schiefe Turm von Pisa gebaut?",
+       "a": "Als Glockenturm",
+       "w": [
+        "Als Leuchtturm",
+        "Als Gefängnis",
+        "Als Festung"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -2133,6 +2730,17 @@
         "Niedersachsen"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welches Filmschloss hat Neuschwanstein zum Vorbild?",
+       "a": "Das Dornröschenschloss von Disney",
+       "w": [
+        "Das Schloss von Graf Dracula",
+        "Hogwarts",
+        "Die Burg aus Shrek"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -2172,6 +2780,17 @@
         "Manchester"
        ],
        "lv": 1
+      },
+      {
+       "q": "An welchem Fluss steht Big Ben?",
+       "a": "An der Themse",
+       "w": [
+        "An der Seine",
+        "Am Rhein",
+        "An der Donau"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -2188,6 +2807,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Schätze der Vorzeit",
+   "n": 1,
+   "items": [
+    {
+     "id": "lascaux",
+     "e": "🐂",
+     "name": "Höhle von Lascaux",
+     "fact": "In Lascaux malten Künstler vor etwa 17.000 bis 20.000 Jahren Stiere, Pferde und Hirsche. Jugendliche entdeckten die Höhle 1940.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was malten die Menschen an die Wände der Höhle von Lascaux?",
+       "a": "Tiere",
+       "w": [
+        "Häuser",
+        "Schiffe",
+        "Könige"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Land liegt die Höhle von Lascaux?",
+       "a": "In Frankreich",
+       "w": [
+        "In Griechenland",
+        "In Russland",
+        "In Mexiko"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Warum schloss man die Höhle von Lascaux 1963 für Besucher?",
+      "a": "Der Atem schadete den Bildern",
+      "w": [
+       "Die Decke stürzte ein",
+       "Ein Fluss überflutete sie",
+       "Bären zogen ein"
+      ],
+      "lv": 4,
+      "x": "Wärme und Feuchtigkeit ließen Algen und Schimmel wachsen. Daneben entstand eine genaue Kopie."
+     }
+    },
+    {
+     "id": "nefertiti",
+     "e": "👸",
+     "name": "Büste der Nofretete",
+     "fact": "Die Büste der Königin Nofretete fand man 1912 in der Werkstatt des Bildhauers Thutmosis. Ihre Farben halten seit über dreitausend Jahren.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Königin welches Landes war Nofretete?",
+       "a": "Von Ägypten",
+       "w": [
+        "Von Griechenland",
+        "Von Persien",
+        "Von Indien"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher Stadt steht die Büste der Nofretete?",
+       "a": "In Berlin",
+       "w": [
+        "In Kairo",
+        "In London",
+        "In Paris"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Was fehlt der Büste der Nofretete?",
+      "a": "Ein Auge",
+      "w": [
+       "Die Nase",
+       "Die Krone",
+       "Die Lippen"
+      ],
+      "lv": 4,
+      "x": "Links fehlt die Einlage. Vielleicht war die Büste ein Vorbild für Lehrlinge, und das Auge wurde nie eingesetzt."
+     }
+    },
+    {
+     "id": "terracotta",
+     "e": "🏺",
+     "name": "Die Terrakotta-Armee",
+     "fact": "Rund achttausend Krieger aus Ton bewachen das Grab des ersten Kaisers von China. Bauern fanden sie 1974 beim Graben eines Brunnens.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Woraus sind die Krieger der Terrakotta-Armee?",
+       "a": "Aus Ton",
+       "w": [
+        "Aus Bronze",
+        "Aus Holz",
+        "Aus Jade"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer fand die Terrakotta-Armee?",
+       "a": "Bauern beim Brunnengraben",
+       "w": [
+        "Archäologen mit einer Karte",
+        "Touristen",
+        "Soldaten"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie sahen die Krieger der Terrakotta-Armee anfangs aus?",
+      "a": "Bunt bemalt",
+      "w": [
+       "Weiß",
+       "Vergoldet",
+       "Schwarz"
+      ],
+      "lv": 4,
+      "x": "Die Farbe saß auf Lack und fiel nach dem Ausgraben in Minuten ab, als der Lack an der Luft trocknete."
+     }
+    },
+    {
+     "id": "hagiasophia",
+     "e": "🕌",
+     "name": "Hagia Sophia",
+     "fact": "Die Hagia Sophia in Konstantinopel war 537 nach nicht einmal sechs Jahren fertig. Fast tausend Jahre lang war sie die größte Kathedrale der Welt.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welcher heutigen Stadt steht die Hagia Sophia mit ihrer riesigen Kuppel?",
+       "a": "In Istanbul",
+       "w": [
+        "In Athen",
+        "In Rom",
+        "In Kairo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Unter welchem Kaiser wurde die Hagia Sophia gebaut?",
+       "a": "Unter Justinian",
+       "w": [
+        "Unter Nero",
+        "Unter Augustus",
+        "Unter Konstantin XI."
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "Was bauten die Osmanen nach 1453 an die Hagia Sophia an?",
+      "a": "Minarette",
+      "w": [
+       "Einen Glockenturm",
+       "Eine Pyramide",
+       "Einen Burggraben"
+      ],
+      "lv": 3,
+      "x": "Die Kirche wurde zur Moschee, und vier Minarette entstanden. Im 20. Jahrhundert war sie Museum, seit 2020 ist sie wieder Moschee."
+     }
+    },
+    {
+     "id": "mosaic",
+     "e": "🟦",
+     "name": "Mosaik",
+     "fact": "Ein Mosaik legt man aus kleinen Stücken Stein oder Glas. Die Römer schmückten damit Böden, die Byzantiner Kirchenwände.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Woraus legt man ein Mosaik?",
+       "a": "Aus kleinen Stückchen",
+       "w": [
+        "Aus langen Fäden",
+        "Aus nassem Lehm",
+        "Aus Papierbögen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher deutschen Stadt liegt das berühmte römische Dionysosmosaik?",
+       "a": "In Köln",
+       "w": [
+        "In Hamburg",
+        "In Dresden",
+        "In Kiel"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Was steht auf dem Mosaik mit dem Hund am Eingang eines Hauses in Pompeji?",
+      "a": "„Vorsicht, Hund“",
+      "w": [
+       "„Willkommen“",
+       "„Hier wohnt ein Dichter“",
+       "„Leise, wir schlafen“"
+      ],
+      "lv": 4,
+      "x": "Auf Latein heißt es „Cave canem“. Den schwarzen Hund an der Kette sieht jeder Besucher von Pompeji."
+     }
+    },
+    {
+     "id": "faberge",
+     "e": "🥚",
+     "name": "Fabergé-Eier",
+     "fact": "Die Firma von Carl Fabergé fertigte für die russische Zarenfamilie Ostereier mit einer Überraschung darin. Das erste, das Hennen-Ei, bekam die Zarin 1885.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Zu welchem Fest schenkte man Fabergé-Eier?",
+       "a": "Zu Ostern",
+       "w": [
+        "Zu Neujahr",
+        "Zu Karneval",
+        "Zu Weihnachten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was steckte in den Fabergé-Eiern?",
+       "a": "Eine Überraschung",
+       "w": [
+        "Ein Parfüm",
+        "Ein Palastschlüssel",
+        "Ein Brief"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie viele Ostereier von Fabergé bekam die Zarenfamilie?",
+      "a": "50",
+      "w": [
+       "5",
+       "15",
+       "500"
+      ],
+      "lv": 4,
+      "x": "Von den 50 sind über 40 erhalten. Neun davon zeigt das Fabergé-Museum in Sankt Petersburg."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Künstler des 20. Jahrhunderts und neue Künste",
+   "n": 1,
+   "items": [
+    {
+     "id": "dali2",
+     "e": "⏰",
+     "name": "Salvador Dalí",
+     "fact": "Der Spanier Salvador Dalí malte Träume. Auf dem Bild „Die Beständigkeit der Erinnerung“ zerfließen Uhren wie weicher Käse.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was zerfließt auf Salvador Dalís berühmtem Bild?",
+       "a": "Uhren",
+       "w": [
+        "Kerzen",
+        "Spiegel",
+        "Häuser"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Zu welcher Kunstrichtung gehören Salvador Dalís Bilder?",
+       "a": "Zum Surrealismus",
+       "w": [
+        "Zum Impressionismus",
+        "Zum Kubismus",
+        "Zum Realismus"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Für welche Süßigkeit zeichnete Salvador Dalí 1969 das Logo?",
+      "a": "Für Chupa Chups",
+      "w": [
+       "Für Haribo",
+       "Für Mentos",
+       "Für Milka"
+      ],
+      "lv": 4,
+      "x": "Er brauchte für den Entwurf rund eine Stunde und setzte die Blume nach oben, damit man sie immer ganz sieht."
+     }
+    },
+    {
+     "id": "matisse",
+     "e": "✂️",
+     "name": "Henri Matisse",
+     "fact": "Henri Matisse liebte reine, leuchtende Farben. Im Alter fiel ihm das Malen im Stehen schwer, und er schnitt Bilder mit der Schere aus bemaltem Papier.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchem Land kam Henri Matisse?",
+       "a": "Aus Frankreich",
+       "w": [
+        "Aus Spanien",
+        "Aus Italien",
+        "Aus Österreich"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Womit „zeichnete“ Matisse im Alter?",
+       "a": "Mit der Schere",
+       "w": [
+        "Mit einem Messer",
+        "Mit einem Schwamm",
+        "Mit einem Nagel"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Was geschah 1961 mit dem Bild „Das Boot“ von Matisse in einem New Yorker Museum?",
+      "a": "Es hing verkehrt herum",
+      "w": [
+       "Es ging im Lager verloren",
+       "Es wurde übermalt",
+       "Es wurde versehentlich verkauft"
+      ],
+      "lv": 4,
+      "x": "47 Tage lang merkte es niemand. Dann entdeckte die Besucherin Genevieve Habert den Fehler."
+     }
+    },
+    {
+     "id": "mondrian",
+     "e": "🟥",
+     "name": "Piet Mondrian",
+     "fact": "Der Niederländer Piet Mondrian malte schwarze Linien und rote, blaue und gelbe Rechtecke. Er suchte die einfachste Schönheit.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchen Formen bestehen Mondrians berühmte Bilder?",
+       "a": "Aus Rechtecken",
+       "w": [
+        "Aus Kreisen",
+        "Aus Sternen",
+        "Aus Spiralen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Aus welchem Land kam Piet Mondrian?",
+       "a": "Aus den Niederlanden",
+       "w": [
+        "Aus der Schweiz",
+        "Aus Griechenland",
+        "Aus Schweden"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welcher Modeschöpfer entwarf 1965 Kleider nach Bildern von Mondrian?",
+      "a": "Yves Saint Laurent",
+      "w": [
+       "Karl Lagerfeld",
+       "Christian Dior",
+       "Giorgio Armani"
+      ],
+      "lv": 4,
+      "x": "Die geraden Kleider mit Farbblöcken wurden zu einem Zeichen der Mode der 1960er."
+     }
+    },
+    {
+     "id": "banksy",
+     "e": "🎈",
+     "name": "Banksy",
+     "fact": "Niemand weiß genau, wer hinter dem Namen Banksy steckt. Er malt mit Schablonen auf Wände, und seine Werke kosten Millionen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wo malt Banksy meistens?",
+       "a": "Auf Hauswände",
+       "w": [
+        "Auf Porzellan",
+        "Auf Segel",
+        "Auf Sand"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was fliegt dem Mädchen auf Banksys bekanntestem Werk davon?",
+       "a": "Ein roter Ballon",
+       "w": [
+        "Eine weiße Taube",
+        "Ein blauer Hut",
+        "Ein Drachen"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was geschah 2018 mit Banksys „Mädchen mit Ballon“ gleich nach dem Verkauf?",
+      "a": "Ein Schredder im Rahmen zerschnitt es",
+      "w": [
+       "Diebe trugen es aus dem Saal",
+       "Es war nur eine Kopie",
+       "Es wurde übermalt"
+      ],
+      "lv": 4,
+      "x": "Der Künstler hatte den Schredder im Rahmen versteckt. Er blieb auf halbem Weg stehen. Das Werk hing danach auch in Stuttgart und wurde viel teurer verkauft."
+     }
+    },
+    {
+     "id": "origami",
+     "e": "🦢",
+     "name": "Origami",
+     "fact": "Origami ist die Kunst, Figuren aus Papier zu falten, ohne Schere und Kleber. Die bekannteste Figur ist der Kranich.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchem Land kommt das Wort „Origami“?",
+       "a": "Aus Japan",
+       "w": [
+        "Aus Indien",
+        "Aus Frankreich",
+        "Aus Ägypten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Papierkraniche muss man nach japanischer Tradition falten, damit ein Wunsch in Erfüllung geht?",
+       "a": "Tausend",
+       "w": [
+        "Zehn",
+        "Hundert",
+        "Sieben"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wo nutzen Ingenieure Falttechniken aus dem Origami?",
+      "a": "Bei Solarsegeln von Satelliten",
+      "w": [
+       "Bei Eisenbahnschienen",
+       "Bei Ziegelmauern",
+       "Bei Schiffsankern"
+      ],
+      "lv": 3,
+      "x": "Eine große Fläche wird gefaltet, damit sie in die Rakete passt, und im All öffnet sie sich in einem Zug."
+     }
+    },
+    {
+     "id": "frida2",
+     "e": "🌺",
+     "name": "Frida Kahlo",
+     "fact": "Nach einem schweren Unfall lag die Mexikanerin Frida Kahlo lange im Bett. Sie begann, sich selbst zu malen, und sah dabei in einen Spiegel.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchem Land kam die Malerin Frida Kahlo?",
+       "a": "Aus Mexiko",
+       "w": [
+        "Aus Spanien",
+        "Aus Brasilien",
+        "Aus Kuba"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wen malte Frida Kahlo am häufigsten?",
+       "a": "Sich selbst",
+       "w": [
+        "Könige",
+        "Matrosen",
+        "Pferde"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Aus welcher deutschen Stadt wanderte Frida Kahlos Vater nach Mexiko aus?",
+      "a": "Aus Pforzheim",
+      "w": [
+       "Aus Lübeck",
+       "Aus Leipzig",
+       "Aus Aachen"
+      ],
+      "lv": 4,
+      "x": "Guillermo Kahlo kam 1891 nach Mexiko und wurde ein bekannter Fotograf. Das Blaue Haus der Familie ist heute Fridas Museum."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

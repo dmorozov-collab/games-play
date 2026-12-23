@@ -28,6 +28,17 @@
         "About six months"
        ],
        "lv": 3
+      },
+      {
+       "q": "What can you hardly see on the Mona Lisa's face?",
+       "a": "Eyebrows",
+       "w": [
+        "Lips",
+        "A nose",
+        "Eyes"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -68,6 +79,18 @@
         "Flowers in a vase"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which tree makes the dark shape in van Gogh's The Starry Night?",
+       "a": "Cypress",
+       "w": [
+        "Oak",
+        "Birch",
+        "Palm"
+       ],
+       "x": "Van Gogh wrote to his brother that a cypress is as beautiful as an Egyptian obelisk.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -108,6 +131,18 @@
         "Winslow Homer"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which state's house style inspired American Gothic?",
+       "a": "Iowa",
+       "w": [
+        "Texas",
+        "Maine",
+        "Georgia"
+       ],
+       "lv": 3,
+       "x": "The little white house with a pointed window still stands in the town of Eldon.",
+       "n": 1
       }
      ],
      "qh": {
@@ -147,6 +182,17 @@
         "Barrels"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which holiday was it when Washington crossed the Delaware?",
+       "a": "Christmas",
+       "w": [
+        "Thanksgiving",
+        "Independence Day",
+        "Easter"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -186,6 +232,18 @@
         "An underwater reef"
        ],
        "lv": 2
+      },
+      {
+       "q": "In which seaside town did Ivan Aivazovsky live and work?",
+       "a": "Feodosia",
+       "w": [
+        "Naples",
+        "Odesa",
+        "Brighton"
+       ],
+       "x": "He was born there, built a house by the shore and left the town his own picture gallery.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -226,6 +284,17 @@
         "Green and brown"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which side of his mother did Whistler show?",
+       "a": "Her left side, in profile",
+       "w": [
+        "Her face, looking at us",
+        "Her back",
+        "Only her hands"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -270,6 +339,17 @@
         "The Birth of Venus"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which Leonardo drawing shows a man inside a circle and a square?",
+       "a": "Vitruvian Man",
+       "w": [
+        "The Reborn Adam",
+        "The Ideal Warrior",
+        "The Heavenly Athlete"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -310,6 +390,18 @@
         "Granite"
        ],
        "lv": 2
+      },
+      {
+       "q": "About how many years did Michelangelo spend painting the Sistine Chapel ceiling?",
+       "a": "Four",
+       "w": [
+        "One",
+        "Twelve",
+        "Thirty"
+       ],
+       "x": "He worked from 1508 to 1512, standing on scaffolding with his head tipped back, not lying down as many think.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -322,7 +414,8 @@
        "Several blocks of limestone"
       ],
       "x": "Two sculptors before him had ruined the block of Carrara marble and abandoned it for 25 years. At 26, Michelangelo carved a 17-foot (5 m) figure from it.",
-      "lv": 3
+      "lv": 3,
+      "o": 1
      }
     },
     {
@@ -350,6 +443,17 @@
         "The Mona Lisa"
        ],
        "lv": 2
+      },
+      {
+       "q": "What kind of picture of himself did Rembrandt make about 80 times?",
+       "a": "A self-portrait",
+       "w": [
+        "A still life",
+        "A landscape",
+        "A cartoon"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -390,6 +494,18 @@
         "A starry sky over cypresses"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which eye disease made the elderly Monet see colors differently?",
+       "a": "Cataracts",
+       "w": [
+        "Color blindness",
+        "Crossed eyes",
+        "Nearsightedness"
+       ],
+       "x": "His late pictures turned reddish brown. After an operation in 1923 he could see blue again.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -430,6 +546,17 @@
         "A stork"
        ],
        "lv": 2
+      },
+      {
+       "q": "What color was Picasso's early sad period?",
+       "a": "Blue",
+       "w": [
+        "Green",
+        "Black",
+        "Yellow"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 10,
@@ -470,6 +597,18 @@
         "White"
        ],
        "lv": 1
+      },
+      {
+       "q": "At which 1915 exhibition was Black Square first shown?",
+       "a": "\"0,10\"",
+       "w": [
+        "\"The Armory Show\"",
+        "\"Jack of Diamonds\"",
+        "\"Donkey's Tail\""
+       ],
+       "x": "The painting hung high in a corner, where Russians place icons.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 11,
@@ -515,6 +654,17 @@
         "Aida"
        ],
        "lv": 2
+      },
+      {
+       "q": "In which modern country was Mozart born?",
+       "a": "Austria",
+       "w": [
+        "Germany",
+        "Italy",
+        "The Czech Republic"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -555,6 +705,18 @@
         "\"The Four Seasons\""
        ],
        "lv": 2
+      },
+      {
+       "q": "Which Beethoven symphony has a choir in its finale?",
+       "a": "The Ninth",
+       "w": [
+        "The Fifth",
+        "The Third",
+        "The First"
+       ],
+       "x": "It was his last finished symphony. At the premiere the deaf composer could not hear the applause.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -595,6 +757,17 @@
         "Prokofiev"
        ],
        "lv": 1
+      },
+      {
+       "q": "What did the evil sorcerer turn Odette into in Tchaikovsky's ballet?",
+       "a": "A swan",
+       "w": [
+        "A rose",
+        "A doll",
+        "A squirrel"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -635,6 +808,18 @@
         "The Father of the Blues"
        ],
        "lv": 2
+      },
+      {
+       "q": "Of which military branch's band was Sousa the leader?",
+       "a": "The Marine Corps",
+       "w": [
+        "The Navy",
+        "The Army",
+        "The Coast Guard"
+       ],
+       "lv": 4,
+       "x": "He led the \"President's Own\" Marine Band for 12 years, under five presidents.",
+       "n": 1
       }
      ],
      "qh": {
@@ -674,6 +859,17 @@
         "A bell"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which instruments does a symphony orchestra have the most of?",
+       "a": "Strings",
+       "w": [
+        "Woodwinds",
+        "Percussion",
+        "Keyboards"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 16,
@@ -714,6 +910,17 @@
         "Seven"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which sign stands at the start of a line of music?",
+       "a": "A clef",
+       "w": [
+        "A sharp",
+        "An exclamation point",
+        "A dot"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -759,6 +966,18 @@
         "A hammer"
        ],
        "lv": 1
+      },
+      {
+       "q": "What is a violin bow rubbed with?",
+       "a": "Rosin",
+       "w": [
+        "Chalk",
+        "Candle wax",
+        "Oil"
+       ],
+       "x": "Rosin comes from pine sap and makes the hair sticky so it grips the string. Without it the bow slides in silence.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -799,6 +1018,17 @@
         "Wooden box"
        ],
        "lv": 2
+      },
+      {
+       "q": "What color are piano keys?",
+       "a": "White and black",
+       "w": [
+        "Red and white",
+        "Blue and black",
+        "All white"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -839,6 +1069,17 @@
         "Two"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which music is hard to imagine without a banjo?",
+       "a": "Bluegrass",
+       "w": [
+        "Opera",
+        "Techno",
+        "Gregorian chant"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -878,6 +1119,18 @@
         "Electric keyboards"
        ],
        "lv": 1
+      },
+      {
+       "q": "About how many strings does a concert harp have?",
+       "a": "47",
+       "w": [
+        "7",
+        "24",
+        "88"
+       ],
+       "x": "Some strings are red and black so the harpist won't get lost. 88 is the number of piano keys.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 21,
@@ -918,6 +1171,17 @@
         "Nothing"
        ],
        "lv": 1
+      },
+      {
+       "q": "How many pipes can a big organ have?",
+       "a": "Several thousand",
+       "w": [
+        "About ten",
+        "Exactly one hundred",
+        "No more than 30"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -958,6 +1222,18 @@
         "A pedal is pressed"
        ],
        "lv": 1
+      },
+      {
+       "q": "What is the small flute with the highest sound in the orchestra called?",
+       "a": "Piccolo",
+       "w": [
+        "Bassoon",
+        "Clarinet",
+        "Oboe"
+       ],
+       "x": "It is half as long as a regular flute and sounds an octave higher.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1003,6 +1279,17 @@
         "In Athens"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which Greek goddess does the Venus de Milo show?",
+       "a": "Aphrodite",
+       "w": [
+        "Hera",
+        "Athena",
+        "Artemis"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1043,6 +1330,18 @@
         "He's dancing"
        ],
        "lv": 1
+      },
+      {
+       "q": "Who was Rodin's Thinker first meant to be?",
+       "a": "The poet Dante",
+       "w": [
+        "King Solomon",
+        "The philosopher Plato",
+        "Rodin himself"
+       ],
+       "x": "The figure sat above The Gates of Hell, based on Dante's poem, and was first called \"The Poet.\"",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 25,
@@ -1083,6 +1382,18 @@
         "Wyoming"
        ],
        "lv": 2
+      },
+      {
+       "q": "What was used to remove most of the rock on Mount Rushmore?",
+       "a": "Dynamite",
+       "w": [
+        "Acid",
+        "Water jets",
+        "Ice"
+       ],
+       "lv": 3,
+       "x": "About 90 percent of the rock was blasted away. The work took 14 years, from 1927 to 1941.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1122,6 +1433,17 @@
         "A Chinese pagoda"
        ],
        "lv": 2
+      },
+      {
+       "q": "On the back of which U.S. coin was the Lincoln Memorial shown for 50 years?",
+       "a": "The penny",
+       "w": [
+        "The nickel",
+        "The dime",
+        "The quarter"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1161,6 +1483,17 @@
         "Nicholas II"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which vegetable do the domes of St. Basil's Cathedral look like?",
+       "a": "An onion",
+       "w": [
+        "A pumpkin",
+        "A carrot",
+        "A cucumber"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1201,6 +1534,18 @@
         "Glass"
        ],
        "lv": 2
+      },
+      {
+       "q": "In which city is the Taj Mahal?",
+       "a": "Agra",
+       "w": [
+        "Delhi",
+        "Mumbai",
+        "Kolkata"
+       ],
+       "x": "Agra was a capital of the Mughal Empire. The tomb stands on the bank of the Yamuna River.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1246,6 +1591,17 @@
         "Owls"
        ],
        "lv": 2
+      },
+      {
+       "q": "In which palace is the main building of the Hermitage?",
+       "a": "The Winter Palace",
+       "w": [
+        "The Summer Palace",
+        "Buckingham Palace",
+        "Versailles"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1286,6 +1642,18 @@
         "Madrid"
        ],
        "lv": 1
+      },
+      {
+       "q": "Who designed the glass pyramid at the Louvre?",
+       "a": "I. M. Pei",
+       "w": [
+        "Gustave Eiffel",
+        "Zaha Hadid",
+        "Frank Lloyd Wright"
+       ],
+       "x": "The Chinese American architect's pyramid opened in 1989. Parisians argued about it at first and then came to love it.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1326,6 +1694,17 @@
         "The Guggenheim"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which park does the Metropolitan Museum of Art stand next to?",
+       "a": "Central Park",
+       "w": [
+        "Bryant Park",
+        "Golden Gate Park",
+        "Millennium Park"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1365,6 +1744,18 @@
         "Ice shows"
        ],
        "lv": 1
+      },
+      {
+       "q": "What nickname did Broadway get from its bright electric signs?",
+       "a": "The Great White Way",
+       "w": [
+        "The Golden Mile",
+        "The Rainbow Road",
+        "The Big Candle"
+       ],
+       "lv": 3,
+       "x": "In the 1890s it was one of the first streets in the country to be lit with electric lights.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1404,6 +1795,17 @@
         "Through magic tricks"
        ],
        "lv": 1
+      },
+      {
+       "q": "What is a ballerina's stiff, saucer-shaped skirt called?",
+       "a": "A tutu",
+       "w": [
+        "A tunic",
+        "A hoop skirt",
+        "A kilt"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 34,
@@ -1444,6 +1846,17 @@
         "Songs"
        ],
        "lv": 1
+      },
+      {
+       "q": "What is an artist who brings drawings to life called?",
+       "a": "Animator",
+       "w": [
+        "Decorator",
+        "Calligrapher",
+        "Restorer"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 35,
@@ -1489,6 +1902,18 @@
         "Texas"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which paint did Winslow Homer master for his sea and fishing scenes, besides oil?",
+       "a": "Watercolor",
+       "w": [
+        "Spray paint",
+        "Pastel chalk",
+        "Egg tempera"
+       ],
+       "lv": 3,
+       "x": "He is thought to be one of the greatest American watercolor painters.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1528,6 +1953,18 @@
         "Girl with a Pearl Earring"
        ],
        "lv": 3
+      },
+      {
+       "q": "In which country was the American artist John Singer Sargent born?",
+       "a": "Italy",
+       "w": [
+        "England",
+        "The U.S.",
+        "Russia"
+       ],
+       "lv": 4,
+       "x": "He was born in Florence in 1856 to American parents who traveled around Europe. He first saw the U.S. at 20.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1567,6 +2004,17 @@
         "The Pop artists"
        ],
        "lv": 2
+      },
+      {
+       "q": "In which city did Mary Cassatt spend most of her life as an artist?",
+       "a": "Paris",
+       "w": [
+        "London",
+        "New York",
+        "Rome"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1606,6 +2054,18 @@
         "Arizona"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which city's skyscrapers did Georgia O'Keeffe paint in the 1920s?",
+       "a": "New York",
+       "w": [
+        "Chicago",
+        "Boston",
+        "Detroit"
+       ],
+       "lv": 3,
+       "x": "She lived on the 30th floor of a hotel and painted the views, though some men told her to leave the city to them.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1645,6 +2105,18 @@
         "Sea battles"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which four rights did Rockwell paint in a famous 1943 series?",
+       "a": "The Four Freedoms",
+       "w": [
+        "The Four Seasons",
+        "The Four Corners",
+        "The Four Winds"
+       ],
+       "lv": 3,
+       "x": "They show freedom of speech, freedom of worship, freedom from want and freedom from fear, from a speech by President Roosevelt.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1684,6 +2156,18 @@
         "Surrealism"
        ],
        "lv": 2
+      },
+      {
+       "q": "What did Andy Warhol call his New York studio?",
+       "a": "The Factory",
+       "w": [
+        "The Farm",
+        "The Kitchen",
+        "The Garage"
+       ],
+       "lv": 3,
+       "x": "The walls were covered in silver foil, and artists, musicians and actors gathered there.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1728,6 +2212,17 @@
         "The Quiet Madonna"
        ],
        "lv": 3
+      },
+      {
+       "q": "What color is the turban of the Girl with a Pearl Earring?",
+       "a": "Blue and yellow",
+       "w": [
+        "White",
+        "Red and green",
+        "Black"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1768,6 +2263,17 @@
         "A mosaic"
        ],
        "lv": 3
+      },
+      {
+       "q": "Who is in the boats under Hokusai's Great Wave?",
+       "a": "Fishermen",
+       "w": [
+        "Samurai",
+        "Children",
+        "Monks"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1808,6 +2314,18 @@
         "The Netherlands"
        ],
        "lv": 2
+      },
+      {
+       "q": "In which year was The Scream, stolen in Oslo in 2004, recovered?",
+       "a": "2006",
+       "w": [
+        "2005",
+        "2010",
+        "2020"
+       ],
+       "x": "Robbers took it in broad daylight at gunpoint. Police found it two years later, damp but in one piece.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1848,6 +2366,17 @@
         "Paris"
        ],
        "lv": 3
+      },
+      {
+       "q": "Who looks up at the bottom of Raphael's Sistine Madonna?",
+       "a": "Two little angels",
+       "w": [
+        "Two dogs",
+        "Two kings",
+        "Two doves"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1888,6 +2417,17 @@
         "Silver wire"
        ],
        "lv": 2
+      },
+      {
+       "q": "In which country did Gustav Klimt live?",
+       "a": "Austria",
+       "w": [
+        "Germany",
+        "Hungary",
+        "Switzerland"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1928,6 +2468,17 @@
         "Giotto"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which painting named after a season did Botticelli make?",
+       "a": "Primavera (Spring)",
+       "w": [
+        "Summer",
+        "Autumn",
+        "Winter Evening"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1973,6 +2524,17 @@
         "About 1,000"
        ],
        "lv": 3
+      },
+      {
+       "q": "In which city is the Colosseum?",
+       "a": "Rome",
+       "w": [
+        "Athens",
+        "Naples",
+        "Milan"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -2013,6 +2575,18 @@
         "The Capitoline"
        ],
        "lv": 2
+      },
+      {
+       "q": "Where were many of the Parthenon's sculptures taken in the 1800s?",
+       "a": "To London",
+       "w": [
+        "To Berlin",
+        "To Vienna",
+        "To New York"
+       ],
+       "x": "Lord Elgin took them, and now they are in the British Museum. Greece has asked for them back for many years.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -2053,6 +2627,18 @@
         "Zaha Hadid"
        ],
        "lv": 2
+      },
+      {
+       "q": "What do the columns inside the Sagrada Família imitate?",
+       "a": "Trees",
+       "w": [
+        "Waves",
+        "Candles",
+        "People"
+       ],
+       "x": "Gaudí learned from nature: the columns branch at the top, and visitors seem to walk through a forest.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -2093,6 +2679,17 @@
         "A storm pushed it"
        ],
        "lv": 2
+      },
+      {
+       "q": "What was the Tower of Pisa built to be?",
+       "a": "A bell tower",
+       "w": [
+        "A lighthouse",
+        "A prison",
+        "A fortress"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -2133,6 +2730,17 @@
         "White"
        ],
        "lv": 1
+      },
+      {
+       "q": "What often hides the Golden Gate Bridge?",
+       "a": "Fog",
+       "w": [
+        "Snow",
+        "Smoke",
+        "Sandstorms"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -2172,6 +2780,17 @@
         "Manchester"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which river does Big Ben stand by?",
+       "a": "The Thames",
+       "w": [
+        "The Seine",
+        "The Rhine",
+        "The Danube"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -2188,6 +2807,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Treasures of the Ancient World",
+   "n": 1,
+   "items": [
+    {
+     "id": "lascaux",
+     "e": "🐂",
+     "name": "Lascaux Cave",
+     "fact": "In Lascaux Cave ancient artists painted bulls, horses and deer about 17,000 to 20,000 years ago. Teenagers found it in 1940.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What did ancient people paint on the walls of Lascaux Cave?",
+       "a": "Animals",
+       "w": [
+        "Houses",
+        "Ships",
+        "Kings"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which country is Lascaux Cave?",
+       "a": "France",
+       "w": [
+        "Greece",
+        "Russia",
+        "Mexico"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Why was Lascaux Cave closed to tourists in 1963?",
+      "a": "Visitors' breath damaged the art",
+      "w": [
+       "The ceiling fell in",
+       "A river flooded it",
+       "Bears moved in"
+      ],
+      "lv": 4,
+      "x": "Warmth and moisture let algae and mold grow on the walls. An exact copy was built nearby."
+     }
+    },
+    {
+     "id": "nefertiti",
+     "e": "👸",
+     "name": "Bust of Nefertiti",
+     "fact": "The bust of Queen Nefertiti was found in 1912 in the workshop of the sculptor Thutmose. Its paint has lasted more than 3,000 years.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Of which country was Nefertiti queen?",
+       "a": "Egypt",
+       "w": [
+        "Greece",
+        "Persia",
+        "India"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which city is the bust of Nefertiti kept?",
+       "a": "Berlin",
+       "w": [
+        "Cairo",
+        "London",
+        "Paris"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What is missing from the bust of Nefertiti?",
+      "a": "One eye",
+      "w": [
+       "The nose",
+       "The crown",
+       "The lips"
+      ],
+      "lv": 4,
+      "x": "There is no inlay in the left eye socket. The bust may have been a model for students, so the eye was never put in."
+     }
+    },
+    {
+     "id": "terracotta",
+     "e": "🏺",
+     "name": "The Terracotta Army",
+     "fact": "About 8,000 clay soldiers guard the tomb of China's first emperor. Farmers found them while digging a well in 1974.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What are the soldiers of the Terracotta Army made of?",
+       "a": "Clay",
+       "w": [
+        "Bronze",
+        "Wood",
+        "Jade"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who found the Terracotta Army?",
+       "a": "Farmers digging a well",
+       "w": [
+        "Archaeologists with a map",
+        "Tourists",
+        "Soldiers"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What did the soldiers of the Terracotta Army look like when they were new?",
+      "a": "Brightly painted",
+      "w": [
+       "White",
+       "Covered in gold",
+       "Black"
+      ],
+      "lv": 4,
+      "x": "The paint sat on lacquer and flaked off within minutes of digging, when the lacquer dried in the air."
+     }
+    },
+    {
+     "id": "hagiasophia",
+     "e": "🕌",
+     "name": "Hagia Sophia",
+     "fact": "The church of Hagia Sophia in Constantinople was finished in 537 after less than six years. For almost a thousand years it was the largest cathedral in the world.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In which modern city does Hagia Sophia with its huge dome stand?",
+       "a": "Istanbul",
+       "w": [
+        "Athens",
+        "Rome",
+        "Cairo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Under which emperor was Hagia Sophia built?",
+       "a": "Justinian",
+       "w": [
+        "Nero",
+        "Augustus",
+        "Constantine XI"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "What did the Ottomans add to Hagia Sophia after 1453?",
+      "a": "Minarets",
+      "w": [
+       "A bell tower",
+       "A pyramid",
+       "A moat"
+      ],
+      "lv": 3,
+      "x": "The church became a mosque, and four minarets rose around it. In the 20th century it was a museum, and since 2020 it has been a mosque again."
+     }
+    },
+    {
+     "id": "mosaic",
+     "e": "🟦",
+     "name": "Mosaics",
+     "fact": "A mosaic is put together from bits of stone or glass. The Romans decorated floors with them, and the Byzantines decorated church walls.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What is a mosaic made from?",
+       "a": "Small pieces",
+       "w": [
+        "Long threads",
+        "Wet clay",
+        "Thin sheets of paper"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What are the small pieces of a mosaic called?",
+       "a": "Tesserae",
+       "w": [
+        "Frescoes",
+        "Enamels",
+        "Pastels"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What does the mosaic with a dog at the door of a house in Pompeii say?",
+      "a": "\"Beware of the dog\"",
+      "w": [
+       "\"Welcome\"",
+       "\"A poet lives here\"",
+       "\"Quiet, we're asleep\""
+      ],
+      "lv": 4,
+      "x": "In Latin it is \"Cave canem.\" Every visitor to Pompeii sees the black dog on its chain."
+     }
+    },
+    {
+     "id": "faberge",
+     "e": "🥚",
+     "name": "Fabergé Eggs",
+     "fact": "Carl Fabergé's company made Easter eggs with a surprise inside for the Russian royal family. The first, the Hen Egg, was given to the empress in 1885.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "For which holiday were Fabergé eggs given?",
+       "a": "Easter",
+       "w": [
+        "New Year",
+        "Valentine's Day",
+        "Christmas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What was hidden inside Fabergé eggs?",
+       "a": "A surprise",
+       "w": [
+        "Perfume",
+        "A palace key",
+        "A letter"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "How many Fabergé Easter eggs did the Russian royal family receive?",
+      "a": "50",
+      "w": [
+       "5",
+       "15",
+       "500"
+      ],
+      "lv": 4,
+      "x": "Of the 50 delivered to the family, more than 40 survive. Several are in the U.S., with five at the Virginia Museum of Fine Arts."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Artists of the 20th Century and New Arts",
+   "n": 1,
+   "items": [
+    {
+     "id": "dali2",
+     "e": "⏰",
+     "name": "Salvador Dalí",
+     "fact": "The Spaniard Salvador Dalí painted dreams. In The Persistence of Memory, watches droop like melting cheese.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What droops and melts in Salvador Dalí's famous painting?",
+       "a": "Watches",
+       "w": [
+        "Candles",
+        "Mirrors",
+        "Houses"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which art movement do Salvador Dalí's paintings belong to?",
+       "a": "Surrealism",
+       "w": [
+        "Impressionism",
+        "Cubism",
+        "Realism"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "For which candy did Salvador Dalí draw a logo in 1969?",
+      "a": "Chupa Chups",
+      "w": [
+       "Snickers",
+       "M&M's",
+       "Life Savers"
+      ],
+      "lv": 4,
+      "x": "He made the sketch in about an hour and suggested putting the daisy on top so it could always be seen whole."
+     }
+    },
+    {
+     "id": "matisse",
+     "e": "✂️",
+     "name": "Henri Matisse",
+     "fact": "Henri Matisse loved pure bright colors. In old age, when it was hard to stand and paint, he cut pictures out of painted paper with scissors.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which country was the artist Henri Matisse from?",
+       "a": "France",
+       "w": [
+        "Spain",
+        "Italy",
+        "Austria"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What did Matisse use to \"draw\" in his old age?",
+       "a": "Scissors",
+       "w": [
+        "A knife",
+        "A sponge",
+        "A nail"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What happened to Matisse's paper cutout The Boat at a New York museum in 1961?",
+      "a": "It hung upside down",
+      "w": [
+       "It was lost",
+       "It was painted over",
+       "It was sold by mistake"
+      ],
+      "lv": 4,
+      "x": "For 47 days nobody noticed. At last a visitor, Genevieve Habert, spotted the mistake."
+     }
+    },
+    {
+     "id": "mondrian",
+     "e": "🟥",
+     "name": "Piet Mondrian",
+     "fact": "The Dutchman Piet Mondrian painted black lines and rectangles of red, blue and yellow. He wanted to find the simplest beauty.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What shapes make up Mondrian's famous paintings?",
+       "a": "Rectangles",
+       "w": [
+        "Circles",
+        "Stars",
+        "Spirals"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which country was the artist Piet Mondrian from?",
+       "a": "The Netherlands",
+       "w": [
+        "Switzerland",
+        "Greece",
+        "Sweden"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which designer made dresses based on Mondrian's paintings in 1965?",
+      "a": "Yves Saint Laurent",
+      "w": [
+       "Coco Chanel",
+       "Christian Dior",
+       "Giorgio Armani"
+      ],
+      "lv": 4,
+      "x": "The straight dresses with blocks of color became a symbol of 1960s fashion."
+     }
+    },
+    {
+     "id": "banksy",
+     "e": "🎈",
+     "name": "Banksy",
+     "fact": "Nobody knows for sure who is behind the name Banksy. He paints on walls through stencils, and his works sell for millions.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Where does Banksy usually paint?",
+       "a": "On the walls of buildings",
+       "w": [
+        "On porcelain plates",
+        "On sails",
+        "On sand"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What floats away from the girl in Banksy's best-known work?",
+       "a": "A red balloon",
+       "w": [
+        "A white dove",
+        "A blue hat",
+        "A kite"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What happened to Banksy's Girl with Balloon right after it was sold in 2018?",
+      "a": "A shredder in the frame cut it",
+      "w": [
+       "Thieves took it from the room",
+       "It proved to be a copy",
+       "It was painted over"
+      ],
+      "lv": 4,
+      "x": "The artist had hidden a shredder in the frame. It stopped halfway, and later the work sold for far more."
+     }
+    },
+    {
+     "id": "origami",
+     "e": "🦢",
+     "name": "Origami",
+     "fact": "Origami is the art of folding figures out of paper without scissors or glue. The best-known figure is a crane.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which country does the word \"origami\" come from?",
+       "a": "Japan",
+       "w": [
+        "India",
+        "France",
+        "Egypt"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many paper cranes must you fold for a wish to come true, by Japanese tradition?",
+       "a": "A thousand",
+       "w": [
+        "Ten",
+        "A hundred",
+        "Seven"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Where do engineers use origami folds?",
+      "a": "In satellite solar panels",
+      "w": [
+       "In railroad tracks",
+       "In brick walls",
+       "In ship anchors"
+      ],
+      "lv": 3,
+      "x": "A big panel is folded to fit inside a rocket, and in space it opens in one smooth move."
+     }
+    },
+    {
+     "id": "frida2",
+     "e": "🌺",
+     "name": "Frida Kahlo",
+     "fact": "After a terrible accident the Mexican artist Frida Kahlo spent months in bed and began to paint herself, looking in a mirror above her.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which country was the artist Frida Kahlo from?",
+       "a": "Mexico",
+       "w": [
+        "Spain",
+        "Brazil",
+        "Cuba"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Whom did Frida Kahlo paint most often?",
+       "a": "Herself",
+       "w": [
+        "Kings",
+        "Sailors",
+        "Horses"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What is Frida Kahlo's house museum in Mexico City called?",
+      "a": "The Blue House",
+      "w": [
+       "The Red Mill",
+       "The White Villa",
+       "The Golden Court"
+      ],
+      "lv": 4,
+      "x": "Frida was born, lived with Diego Rivera and died in the bright blue Casa Azul."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }
