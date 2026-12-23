@@ -17,6 +17,8 @@
     cards_sport: REMOTE + '02656c8e-fc24-4875-9397-66ba3c79c36b.webp',
     gal_a: REMOTE + 'a993f17f-218c-45ec-b6af-0727ab69d94c.webp',
     gal_b: REMOTE + '9c55981a-ac69-4ec9-874b-087e39423319.webp',
+    gal_c: 'img/gal_c.webp', // paintings with "n":1, built by tools/build_gallery.py
+    gal_d: 'img/gal_d.webp',
     map7: REMOTE + 'bd1d5a22-545f-4306-ba81-74d54e4f41fa.webp',
     cards_body: REMOTE + 'eb63c6f7-dede-4696-882e-bb15bca3c91f.webp',
     cards_ocean: REMOTE + '7f3b185f-a80f-44db-a1dd-30ec82c99108.webp',
@@ -228,8 +230,8 @@
 
   function preload(url) { return new Promise((res) => { const i = new Image(); i.onload = () => res(true); i.onerror = () => res(false); i.src = url; }); }
   async function resolveArt() {
-    for (const k of Object.keys(ART_REMOTE)) ART[k] = LOCAL_ART ? 'art/' + k + '.webp' : ART_REMOTE[k];
-    await Promise.all(Object.keys(ART).filter((k) => !k.startsWith('cards_')).map((k) => preload(ART[k])));
+    for (const k of Object.keys(ART_REMOTE)) ART[k] = LOCAL_ART && !ART_REMOTE[k].startsWith('img/') ? 'art/' + k + '.webp' : ART_REMOTE[k];
+    await Promise.all(Object.keys(ART).filter((k) => !k.startsWith('cards_')).map((k) => preload(ART[k]).then((ok) => { if (!ok && ART_REMOTE[k].startsWith('img/')) delete ART[k]; })));
     Object.keys(ART).filter((k) => k.startsWith('cards_')).forEach((k) => preload(ART[k])); // warm up, don't block
     app.style.backgroundImage = 'url(' + ART.sky + ')';
   }
@@ -402,7 +404,7 @@
     const u = REAL_EN && REAL_EN.items && REAL_EN.items[key];
     if (u != null && REAL_EN.sheet) { const c = REAL_EN.cols || 12; return '<span class="pic real ' + cls + '" style="background-image:url(' + REAL_EN.sheet + ');background-size:' + c * 100 + '% ' + c * 100 + '%;background-position:' + (u % c) / (c - 1) * 100 + '% ' + Math.floor(u / c) / (c - 1) * 100 + '%"></span>'; }
     const r = REAL[key];
-    if (r) { const p = GALLERY.find((x) => x.id === r); if (!p || !ART.gal_a) return null; const k = p.idx % 36; return '<span class="pic real ' + cls + '" style="background-image:url(' + (p.idx < 36 ? ART.gal_a : ART.gal_b) + ');background-size:600% 600%;background-position:' + (k % 6) / 5 * 100 + '% ' + Math.floor(k / 6) / 5 * 100 + '%"></span>'; }
+    if (r) { const p = GALLERY.find((x) => x.id === r); if (!p || !ART.gal_a) return null; const [sheet, k] = galCell(p); return '<span class="pic real ' + cls + '" style="background-image:url(' + sheet + ');background-size:600% 600%;background-position:' + (k % 6) / 5 * 100 + '% ' + Math.floor(k / 6) / 5 * 100 + '%"></span>'; }
     const i = REAL_PHOTO[key];
     if (i === undefined || !ART.cards_real) return null;
     return '<span class="pic real ' + cls + '" style="background-image:url(' + ART.cards_real + ');background-size:600% 600%;background-position:' + (i % 6) / 5 * 100 + '% ' + Math.floor(i / 6) / 5 * 100 + '%"></span>';
@@ -436,19 +438,22 @@
   function factDeck(deck) {
     const F = (id) => FACTS[deck + ':' + id];
     const P = (id, cls, emo) => pic(deck, id, cls, emo);
+    // numbers of the questions in use: "o":1 marks an old question that repeats another card, it stays only for duels and questions of the day (CORE)
+    const live = (id) => { const a = F(id).qs.map((_, i) => i), b = CORE ? a : a.filter((i) => !F(id).qs[i].o); return b.length ? b : a; };
+    const hard = (id) => { const h = F(id).qh; return h && (CORE || !h.o) ? h : null; };
     return {
       learn: (id) => ({ img: P(id, 'lg', '<div class="big-emoji">' + F(id).e + '</div>'), title: F(id).name, lines: [esc(F(id).fact)] }),
       icon: (id) => P(id, 'xs', '<span class="emo">' + F(id).e + '</span>'),
       // every question carries its level lv (1–4, see LEVELS.md) and a stable key qk for answer stats
       ask: (id, qi) => { const it = F(id), q = qi === 'h' ? it.qh : it.qs[qi]; const w = qWhy(deck, id, q); return choice(deck + ':' + id, P(id, 'md', '<div class="big-emoji sm">' + it.e + '</div>') + '<div class="q-text">' + esc(q.q) + '</div>', q.a, shuffle(q.w), Object.assign({ why: w, lv: q.lv || (qi === 'h' ? 3 : 2), qk: deck + '|' + id + '|' + qi }, qi === 'h' ? { deep: w !== it.fact } : {})); },
-      q1: (id) => T[deck].ask(id, 0),
-      // q2: the second question or, when it was shown more recently, the one added later (qs[2])
-      q2: (id) => { const n = F(id).qs.length; if (n < 2) return T[deck].ask(id, 0); return T[deck].ask(id, CORE || n < 3 ? 1 : +freshPick([1, 2], 1, (i) => deck + '|' + id + '|' + i)[0]); },
-      q3: (id) => T[deck].ask(id, F(id).qh ? 'h' : F(id).qs[1] ? 1 : 0),
-      hasHard: (id) => !!F(id).qh,
-      vars: (id) => F(id).qs.map((q, i) => ({ lv: q.lv || 2, n: q.n, k: deck + '|' + id + '|' + i, make: () => T[deck].ask(id, i) })).concat(F(id).qh ? [{ lv: F(id).qh.lv || 3, k: deck + '|' + id + '|h', make: () => T[deck].ask(id, 'h') }] : []).filter((v) => !CORE || !v.n),
+      q1: (id) => T[deck].ask(id, live(id)[0]),
+      // q2: the second question or, when it was shown more recently, one of those added later (qs[2] and on)
+      q2: (id) => { const a = live(id); return T[deck].ask(id, a.length < 2 ? a[0] : CORE ? 1 : freshPick(a.slice(1), 1, (i) => deck + '|' + id + '|' + i)[0]); },
+      q3: (id) => T[deck].ask(id, hard(id) ? 'h' : live(id)[1] || live(id)[0]),
+      hasHard: (id) => !!hard(id),
+      vars: (id) => live(id).map((i) => ({ lv: F(id).qs[i].lv || 2, n: F(id).qs[i].n, k: deck + '|' + id + '|' + i, make: () => T[deck].ask(id, i) })).concat(hard(id) ? [{ lv: F(id).qh.lv || 3, k: deck + '|' + id + '|h', make: () => T[deck].ask(id, 'h') }] : []).filter((v) => !CORE || !v.n),
       tf: (id) => {
-        const i = freshPick(F(id).qs.map((_, j) => j), 1, (j) => deck + '|' + id + '|' + j)[0], q = F(id).qs[i]; const truth = Math.random() < 0.5; const ans = truth ? q.a : one(q.w);
+        const i = freshPick(live(id), 1, (j) => deck + '|' + id + '|' + j)[0], q = F(id).qs[i]; const truth = Math.random() < 0.5; const ans = truth ? q.a : one(q.w);
         return { kind: 'tf', item: deck + ':' + id, lv: q.lv || 2, qk: deck + '|' + id + '|' + i + 'tf', why: qWhy(deck, id, q), q: P(id, 'md', '<div class="big-emoji sm">' + F(id).e + '</div>') + '<div class="q-text" style="font-size:18px">' + esc(q.q) + '</div><div class="q-text">— ' + esc(ans) + '</div>', truth, right: q.a };
       },
       // pairs check knowledge, not symbols: a card and a short fact about it (year, number, person, name), one kind
@@ -2300,6 +2305,7 @@
   }
 
   // ---------- «Галерея»: real public-domain paintings ----------
+  const GAL_OLD = 68; // paintings on the first two sheets
   let GALLERY = [];
   const GAL_LV = [
     { name: _t('Знакомые картины'), e: '🖼️', tiers: [1], types: { author: 6, title: 4 } },
@@ -2308,8 +2314,10 @@
   ];
   const GAL_NEED = 70;
   const galBest = () => state.galBest || (state.galBest = [0, 0, 0]);
+  // sheet and cell (6 x 6) of a painting: the first ones are on gal_a and gal_b, those with "n":1 on gal_c and gal_d
+  function galCell(p) { const j = p.n ? p.idx - GAL_OLD + 72 : p.idx; return [ART['gal_' + 'abcd'[Math.floor(j / 36)]], j % 36]; }
   function galPic(i) {
-    const p = GALLERY[i], sheet = p.idx < 36 ? ART.gal_a : ART.gal_b, k = p.idx % 36;
+    const p = GALLERY[i], [sheet, k] = galCell(p);
     const x = (k % 6) / 5 * 100, y = Math.floor(k / 6) / 5 * 100;
     return '<div class="gpic" style="background-image:url(' + sheet + ');background-position:' + x + '% ' + y + '%"></div>';
   }
@@ -2676,7 +2684,7 @@
     app.innerHTML = _t('<div class="screen" style="justify-content:center;align-items:center"><div class="title">Острова знаний</div><div class="sub">загрузка…</div></div>');
     const get = (u) => fetch(u).then((r) => r.json());
     const [c, l, sp, an, li, hi, ar, sc, dn, spo, rd, tl, gl, oc, bo, iv, tr, qu] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get(dataPath('space')).catch(() => null), get(dataPath('animals')).catch(() => null), get(dataPath('lit')).catch(() => null), get(dataPath('hist')).catch(() => null), get(dataPath('art')).catch(() => null), get(dataPath('science')).catch(() => null), get(dataPath('dino')).catch(() => null), get(dataPath('sport')).catch(() => null), get(dataPath('riddles')).catch(() => ({ riddles: [] })), get(dataPath('timeline')).catch(() => ({ events: [] })), get(dataPath('gallery')).catch(() => ({ paintings: [] })), get(dataPath('ocean')).catch(() => null), get(dataPath('body')).catch(() => null), get(dataPath('inv')).catch(() => null), get(dataPath('truth')).catch(() => ({ facts: [] })), get(dataPath('quotes')).catch(() => ({ quotes: [] })), get(dataPath('why')).then((w) => (WHY = w.why || {})).catch(() => null), (window.XL ? get(dataPath('real')).then((r) => (REAL_EN = r)).catch(() => null) : null), resolveArt()]);
-    RIDDLES = rd.riddles; TRUTH = tr.facts; QUOTES = qu.quotes; EVENTS = tl.events; GALLERY = gl.paintings.map((x, i) => Object.assign(x, { idx: i }));
+    RIDDLES = rd.riddles; TRUTH = tr.facts; QUOTES = qu.quotes; EVENTS = tl.events; GALLERY = gl.paintings.map((x, i) => Object.assign(x, { idx: i })).filter((x) => !x.n || galCell(x)[0]);
     LIST = c.countries; LIST.forEach((x) => (COUNTRIES[x.id] = x));
     // English set: same countries, same questions; disputed capitals stay out as in the Russian set
     if (XL) LIST.forEach((x) => { x.continent = _t(x.continent); x.sub = _t(x.sub); if (!x.capital.ru) x.capital[LANG] = null; });

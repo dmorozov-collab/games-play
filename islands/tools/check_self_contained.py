@@ -10,8 +10,9 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 POINT = re.compile(r'(?<![А-Яа-яЁё])(этот|эта|это|этого|этой|этим|этих|эту|этом|эти|он|она|оно|они|его|её|ее|их|ему|ей|им|ими|нему|неё|нее|него|здесь|тут|там|тот|та|той|того|тем|такой|такая|такое)(?![А-Яа-яЁё])', re.I)
 # a work named only by its kind («фильм», «картина», «песня»…) is as unclear as «этот фильм»
 GENERIC = re.compile(r'(?<![А-Яа-яЁё])(фильм|фильма|фильме|картин[аеуы]|мультфильм[аеу]?|песн[яиюе]|книг[аеуи]|роман[аеу]?|пьес[аеуы]|памятник[аеу]?|битв[аеуы]|стихотворени[еяю]|сказк[аеуи]|опер[аеуы]|балет[аеу]?)(?![А-Яа-яЁё])', re.I)
-# questions about films, books, songs in general, checked by hand
-GENERAL = {'cinema:foley:1', 'cinema:color:h', 'hist:printing:h', 'music:kino:h', 'cinema:train:0', 'music:longest:0', 'music:longest:1', 'music:longest:h', 'ocean:diving:1'}
+# checked by hand: films, books, songs in general, or the pointing word refers to something named in the same question
+GENERAL = {'cinema:foley:1', 'cinema:color:h', 'hist:printing:h', 'music:kino:h', 'cinema:train:0', 'music:longest:0', 'music:longest:1', 'music:longest:h', 'ocean:diving:1',
+           'art:repin:2', 'art:botticelli:2', 'body:thyroid:h', 'cinema:bollywood:1', 'cinema:stopmotion:0', 'cinema:stopmotion:h', 'cook:kasha:2', 'earth:lava:2', 'hist:war1812:2', 'music:orchestra:2', 'sport:volleyball:2', 'travel:gjoa:2', 'words:sandwich:h'}
 # set phrases where the pointing word refers to nothing outside the question
 OK = re.compile(r'кто так(ой|ая|ое)|что так(ой|ая|ое)|— это|до того,? как|тем,? что|за это|и ныне там|так, что|хотя (он|она|оно)|чтобы (он|она|оно)', re.I)
 
@@ -96,7 +97,9 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'data', '*.json'))):
             qs = [(str(i), q) for i, q in enumerate(it['qs'])] + ([('h', it['qh'])] if it.get('qh') else [])
             for k, q in qs:
                 text = OK.sub(' ', q['q'])
-                if not POINT.search(text) and not (GENERIC.search(q['q']) and '«' not in q['q'] and f'{deck}:{it["id"]}:{k}' not in GENERAL):
+                if not POINT.search(text) and not (GENERIC.search(q['q']) and '«' not in q['q']):
+                    continue
+                if f'{deck}:{it["id"]}:{k}' in GENERAL:
                     continue
                 low = ' ' + re.sub(r'[^\w\s]', ' ', q['q'].lower()) + ' '
                 if any(s in low for s in stems(it['name'])):
