@@ -270,12 +270,15 @@
     if (m) { const p = unpackDuel(m[1]); if (p && p.v === 1 && Array.isArray(p.k)) return { kind: 'duel', p }; }
     const r = String(text).match(/nearby\?room=(\d{4})/);
     if (r) return { kind: 'nearby', room: r[1] };
+    const e = String(text).match(/^knowledgeislands:\/\/event\/([a-z0-9]+)/i);
+    if (e) return { kind: 'event', id: e[1].toLowerCase() };
     return null;
   }
   function openLink(text) {
     const L = parseLink(text);
     if (!L) return false;
     if (L.kind === 'duel') openDuel(L.p);
+    else if (L.kind === 'event') I.openEvent(L.id);
     else nearbyJoin(L.room);
     return true;
   }

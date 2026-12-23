@@ -1792,6 +1792,8 @@
     if (end < now) end = new Date(now.getFullYear() + 1, ev.to[0] - 1, ev.to[1], 23, 59, 59);
     return Math.max(1, Math.ceil((end - now) / DAY));
   }
+  // App Store event link (knowledgeislands://event/<id>): the event while it is on, otherwise the map
+  const openEvent = (id) => { const ev = eventNow(); stopArena(); if (ev && ev.id === id) renderIsland(EVENT_ISL(ev)); else renderMap(); };
   const EVENT_ISL = (ev) => ({ id: ev.id, name: ev.name, unlock: 1, event: ev });
 
   // ---------- weekly tournament (bots, offline) ----------
@@ -2654,7 +2656,7 @@
     renderMap, renderLeague, leagueMini, leagueNews, leagueTier, avatar, TIERS, anyTask, harden, choice, validKey, srsHit, questEvent, plural, stopArena, seeded, today, dayKey,
     taskLv, keysLv, tasksAt, byLevel, cardLvs, keyLv, baseKey, splitKey, statHit, genLv, LV_NAMES, TOURN_LEVELS, TRIAL_LVS, DAILY_LVS, LADDER_LVS, buildTasks, masterTasks, qBase, cleanTasks, openDecks,
     FLAG_SAME, get COUNTRIES() { return COUNTRIES; }, weekStartDate, dkey, maybeInterstitial, whyOf, renderTourn, tournRow, rewarded, flag, nm, TEST, LESSONS, DECKS, ISL, T, FACTS, RIVALS, ACH, MT,
-    isOpen, unlockLv, HUB_UNLOCK, yearStr,
+    isOpen, unlockLv, HUB_UNLOCK, yearStr, openEvent,
     // content of the mini-game islands, for mixed games with friends (compete.js)
     get MIXDATA() { return { RIDDLES, EVENTS, TRUTH, QUOTES }; },
     get ART() { return ART; },
