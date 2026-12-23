@@ -39,6 +39,17 @@
        ],
        "x": "Die Pyramide entstand um 2560 v. Chr. Erst der Turm der Kathedrale von Lincoln in England, fertig um 1311, war höher.",
        "lv": 4
+      },
+      {
+       "q": "Wie viele große Pyramiden stehen in Gizeh nebeneinander?",
+       "a": "Drei",
+       "w": [
+        "Eine",
+        "Sieben",
+        "Zwölf"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -79,6 +90,17 @@
         "Das von Cheops"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welches Wesen mit Löwenkörper liegt neben den Pyramiden?",
+       "a": "Die Sphinx",
+       "w": [
+        "Ein Greif",
+        "Der Minotaurus",
+        "Ein Zentaur"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -119,6 +141,17 @@
         "Troja"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer durfte bei den antiken Olympischen Spielen nicht antreten?",
+       "a": "Frauen",
+       "w": [
+        "Junge Männer",
+        "Soldaten",
+        "Dichter"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 2,
@@ -159,6 +192,17 @@
         "Das Pantheon"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welche Sprache sprachen die alten Römer?",
+       "a": "Latein",
+       "w": [
+        "Griechisch",
+        "Italienisch",
+        "Spanisch"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 3,
@@ -199,6 +243,17 @@
         "50 Jahre"
        ],
        "lv": 2
+      },
+      {
+       "q": "Kann man die Chinesische Mauer vom Mond aus sehen?",
+       "a": "Nein, das ist ein Märchen",
+       "w": [
+        "Ja, ganz",
+        "Ja, aber nur im Winter",
+        "Nur bei Vollmond"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -239,6 +294,18 @@
         "Platon"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchem heutigen Land liegen die Ruinen von Troja?",
+       "a": "In der Türkei",
+       "w": [
+        "In Griechenland",
+        "In Italien",
+        "In Ägypten"
+       ],
+       "lv": 3,
+       "x": "Der Hügel Hisarlık liegt nahe den Dardanellen. Dort fand man mehrere Städte übereinander.",
+       "n": 1
       }
      ],
      "pi": 5,
@@ -284,6 +351,17 @@
         "Toga"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie nannte man den jungen Mann, der einem Ritter diente und selbst einer werden wollte?",
+       "a": "Knappe",
+       "w": [
+        "Herold",
+        "Hofnarr",
+        "Minnesänger"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -324,6 +402,17 @@
         "Ragnar"
        ],
        "lv": 3
+      },
+      {
+       "q": "Hatten Wikingerhelme Hörner?",
+       "a": "Nein, das ist erfunden",
+       "w": [
+        "Ja, alle",
+        "Nur die der Häuptlinge",
+        "Nur im Winter"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -364,6 +453,18 @@
         "Köln"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welches exotische Tier bekam Karl der Große vom Kalifen aus Bagdad?",
+       "a": "Einen Elefanten",
+       "w": [
+        "Ein Krokodil",
+        "Eine Giraffe",
+        "Einen Tiger"
+       ],
+       "lv": 3,
+       "x": "Er hieß Abul Abbas und kam 802 nach Aachen.",
+       "n": 1
       }
      ],
      "qh": {
@@ -403,6 +504,17 @@
         "Zum Sultan"
        ],
        "lv": 1
+      },
+      {
+       "q": "In welchem Land liegt die Burg Canossa?",
+       "a": "In Italien",
+       "w": [
+        "In Frankreich",
+        "In Spanien",
+        "In Österreich"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -442,6 +554,17 @@
         "Alle"
        ],
        "lv": 2
+      },
+      {
+       "q": "Aus welchem Erdteil kam die Pest im 14. Jahrhundert nach Europa?",
+       "a": "Aus Asien",
+       "w": [
+        "Aus Amerika",
+        "Aus Australien",
+        "Aus der Antarktis"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -481,6 +604,18 @@
         "Australien"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welchem Mongolenherrscher diente Marco Polo?",
+       "a": "Kublai Khan",
+       "w": [
+        "Dschingis Khan",
+        "Tamerlan",
+        "Attila"
+       ],
+       "lv": 3,
+       "x": "Der junge Venezianer war rund 17 Jahre als Gesandter des Khans unterwegs.",
+       "n": 1
       }
      ],
      "qh": {
@@ -525,6 +660,17 @@
         "In der Antarktis"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie viele Schiffe hatte Kolumbus auf der ersten Reise?",
+       "a": "Drei",
+       "w": [
+        "Eins",
+        "Fünf",
+        "Zehn"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -565,6 +711,18 @@
         "1 Monat"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welches Schiff Magellans schaffte als einziges die Weltumsegelung?",
+       "a": "Victoria",
+       "w": [
+        "Trinidad",
+        "Santa María",
+        "Concepción"
+       ],
+       "lv": 4,
+       "x": "Von fünf Schiffen und rund 240 Mann kehrten 18 Seeleute unter Elcano auf der Victoria heim.",
+       "n": 1
       }
      ],
      "pi": 13,
@@ -605,6 +763,18 @@
         "Paris"
        ],
        "lv": 2
+      },
+      {
+       "q": "Woraus waren die Lettern in Gutenbergs Druckerei?",
+       "a": "Aus Metall",
+       "w": [
+        "Aus Ton",
+        "Aus Glas",
+        "Aus Wachs"
+       ],
+       "lv": 3,
+       "x": "Eine Mischung aus Blei, Zinn und Antimon schmolz leicht und wurde schnell fest. So konnte man viele Buchstaben gießen.",
+       "n": 1
       }
      ],
      "pi": 14,
@@ -645,6 +815,18 @@
         "Aus Russland"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Tiere zogen Amundsens Schlitten zum Südpol?",
+       "a": "Hunde",
+       "w": [
+        "Ponys",
+        "Rentiere",
+        "Ochsen"
+       ],
+       "lv": 3,
+       "x": "Sie vertrugen die Kälte besser als Scotts Ponys. Amundsen kam am 14. Dezember 1911 an.",
+       "n": 1
       }
      ],
      "pi": 16,
@@ -685,6 +867,18 @@
         "1890"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche Frau stand 1975 als erste auf dem Everest?",
+       "a": "Junko Tabei",
+       "w": [
+        "Wanda Rutkiewicz",
+        "Gerlinde Kaltenbrunner",
+        "Lydia Bradey"
+       ],
+       "lv": 4,
+       "x": "Zwölf Tage vor dem Gipfel verschüttete eine Lawine die Japanerin, aber sie machte weiter.",
+       "n": 1
       }
      ],
      "pi": 17,
@@ -725,6 +919,17 @@
         "Ein Ozean"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie hieß Alexander von Humboldts Bruder, der die Berliner Universität gründete?",
+       "a": "Wilhelm",
+       "w": [
+        "Friedrich",
+        "Otto",
+        "Johann"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -769,6 +974,18 @@
         "Auf Schloss Neuschwanstein"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie hieß Luthers Frau, eine frühere Nonne?",
+       "a": "Katharina von Bora",
+       "w": [
+        "Hildegard von Bingen",
+        "Elisabeth von Thüringen",
+        "Lucrezia Borgia"
+       ],
+       "lv": 3,
+       "x": "Sie führte in Wittenberg einen großen Haushalt, braute Bier und kümmerte sich um das Geld.",
+       "n": 1
       }
      ],
      "qh": {
@@ -808,6 +1025,17 @@
         "Die Dschunke"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welches Gewürz aus Lüneburg handelte die Hanse in großen Mengen?",
+       "a": "Salz",
+       "w": [
+        "Pfeffer",
+        "Safran",
+        "Zimt"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -847,6 +1075,18 @@
         "Köln und Bonn"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welcher schwedische König fiel 1632 bei Lützen?",
+       "a": "Gustav II. Adolf",
+       "w": [
+        "Karl XII.",
+        "Erik der Rote",
+        "Harald Blauzahn"
+       ],
+       "lv": 4,
+       "x": "Die Schweden gewannen die Schlacht trotzdem. Sein Pferd Streiff ist ausgestopft in Stockholm zu sehen.",
+       "n": 1
       }
      ],
      "qh": {
@@ -886,6 +1126,17 @@
         "Die von Martin Luther"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie lange dauerte es vom Baubeginn bis zur Vollendung des Kölner Doms?",
+       "a": "Über 600 Jahre",
+       "w": [
+        "Rund 10 Jahre",
+        "Rund 50 Jahre",
+        "Rund 100 Jahre"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -925,6 +1176,17 @@
         "Die Harfe"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie heißt das Schloss Friedrichs des Großen in Potsdam?",
+       "a": "Sanssouci",
+       "w": [
+        "Neuschwanstein",
+        "Schönbrunn",
+        "Nymphenburg"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -964,6 +1226,18 @@
         "8.800 Euro"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welcher berühmte Urgroßvater eines Komponisten wohnte in der Fuggerei?",
+       "a": "Der von Mozart",
+       "w": [
+        "Der von Beethoven",
+        "Der von Bach",
+        "Der von Wagner"
+       ],
+       "lv": 4,
+       "x": "Der Maurermeister Franz Mozart lebte dort bis zu seinem Tod 1694.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1008,6 +1282,18 @@
         "Falke"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchem Jahr fuhr die erste deutsche Eisenbahn?",
+       "a": "1835",
+       "w": [
+        "1750",
+        "1871",
+        "1900"
+       ],
+       "lv": 3,
+       "x": "Am 7. Dezember 1835 brauchte der Zug für die sechs Kilometer rund neun Minuten.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1047,6 +1333,17 @@
         "Grün-Weiß-Rot"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wozu wurde die Frankfurter Paulskirche eigentlich gebaut?",
+       "a": "Für Gottesdienste",
+       "w": [
+        "Für Konzerte",
+        "Für die Börse",
+        "Für Turniere"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1086,6 +1383,17 @@
         "Im Kölner Dom"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welcher Fisch ist nach Bismarck benannt?",
+       "a": "Ein eingelegter Hering",
+       "w": [
+        "Ein geräucherter Aal",
+        "Ein gebratener Karpfen",
+        "Ein Goldfisch"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1125,6 +1433,18 @@
         "Frankfurt"
        ],
        "lv": 2
+      },
+      {
+       "q": "Auf welcher Insel vor New York kamen ab 1892 die Einwanderer an?",
+       "a": "Auf Ellis Island",
+       "w": [
+        "Auf Helgoland",
+        "Auf Long Beach",
+        "Auf Alcatraz"
+       ],
+       "lv": 3,
+       "x": "Dort prüften Ärzte und Beamte die Ankommenden. Heute ist dort ein Museum.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1164,6 +1484,18 @@
         "Nursery Garden"
        ],
        "lv": 1
+      },
+      {
+       "q": "In welchem Bundesland eröffnete Fröbel seinen ersten Kindergarten?",
+       "a": "In Thüringen",
+       "w": [
+        "In Bayern",
+        "In Hessen",
+        "Im Saarland"
+       ],
+       "lv": 4,
+       "x": "Es war in Bad Blankenburg. Den Namen „Kindergarten“ fand Fröbel 1840.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1203,6 +1535,18 @@
         "Sie entstand in einem Hotel „Weimar“"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer war der erste Reichspräsident der Weimarer Republik?",
+       "a": "Friedrich Ebert",
+       "w": [
+        "Paul von Hindenburg",
+        "Gustav Stresemann",
+        "Otto von Bismarck"
+       ],
+       "lv": 3,
+       "x": "Ebert war gelernter Sattler. Hindenburg folgte ihm 1925.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1247,6 +1591,18 @@
         "Etwa 50.000 Jahre"
        ],
        "lv": 3
+      },
+      {
+       "q": "Worauf zogen die Ägypter die Blöcke für die Pyramiden, ohne Räder?",
+       "a": "Auf Schlitten",
+       "w": [
+        "Auf Karren",
+        "Auf Eseln",
+        "Auf Drachen"
+       ],
+       "lv": 3,
+       "x": "Ein Bild zeigt, wie Wasser vor den Schlitten gegossen wird: Auf feuchtem Sand zieht es sich halb so schwer.",
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1287,6 +1643,18 @@
         "Seide"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welche Schlacht im Jahr 751 brachte den Arabern der Legende nach das Geheimnis des Papiers?",
+       "a": "Die am Talas",
+       "w": [
+        "Die im Teutoburger Wald",
+        "Die bei Cannae",
+        "Die bei Waterloo"
+       ],
+       "lv": 4,
+       "x": "Man erzählt, chinesische Papiermacher seien gefangen worden. Bald gab es Papier aus Samarkand.",
+       "n": 1
       }
      ],
      "pi": 25,
@@ -1327,6 +1695,17 @@
         "Cape Canaveral"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was beleuchtete die Straßen großer Städte vor dem elektrischen Licht?",
+       "a": "Gaslaternen",
+       "w": [
+        "Laser",
+        "Leuchttürme",
+        "Feuer auf Dächern"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 26,
@@ -1367,6 +1746,17 @@
         "Das Nordpolarmeer"
        ],
        "lv": 3
+      },
+      {
+       "q": "Von welchem Schiff kam 1912 ein SOS, das Hunderte Menschen rettete?",
+       "a": "Von der Titanic",
+       "w": [
+        "Von der Santa María",
+        "Von der Lusitania",
+        "Von der Bismarck"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 27,
@@ -1407,6 +1797,17 @@
         "Gottlieb Daimler"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welcher deutsche Flugpionier flog in den 1890er-Jahren mit Gleitern?",
+       "a": "Otto Lilienthal",
+       "w": [
+        "Carl Benz",
+        "Werner von Siemens",
+        "Hugo Junkers"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1446,7 +1847,20 @@
         "Über Satelliten",
         "Mit der Post"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "Was geschah mit den Telefonen bei der Beerdigung von Alexander Graham Bell 1922?",
+       "a": "Sie schwiegen eine Minute",
+       "w": [
+        "Man malte sie schwarz an",
+        "Man verschenkte sie",
+        "Man brachte sie ins Museum"
+       ],
+       "lv": 4,
+       "x": "Millionen Telefone in Nordamerika blieben zur Erinnerung an den Erfinder still.",
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1492,6 +1906,18 @@
         "Die Länder"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welcher Forscher stellte unabhängig ein ähnliches Periodensystem auf?",
+       "a": "Lothar Meyer",
+       "w": [
+        "Antoine Lavoisier",
+        "John Dalton",
+        "Louis Pasteur"
+       ],
+       "lv": 4,
+       "x": "Meyer aus Varel kam fast gleichzeitig darauf. Aber Mendelejew wagte es, neue Elemente vorherzusagen.",
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1532,6 +1958,18 @@
         "1980"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer gewann 1896 den Marathon und wurde Griechenlands Held?",
+       "a": "Spyridon Louis",
+       "w": [
+        "Pierre de Coubertin",
+        "Dimitrios Vikelas",
+        "Paavo Nurmi"
+       ],
+       "lv": 4,
+       "x": "Er trug Wasser in einem Dorf bei Athen aus. Zwei griechische Prinzen liefen die letzte Runde mit.",
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1583,6 +2021,18 @@
        ],
        "x": "Die Carpathia fuhr mit voller Kraft durchs Eis und nahm etwa 700 Menschen aus den Rettungsbooten auf. Die Californian war näher, aber ihr Funker schlief.",
        "lv": 4
+      },
+      {
+       "q": "Aus welchem Hafen lief die Titanic zur ersten Fahrt aus?",
+       "a": "Aus Southampton",
+       "w": [
+        "Aus New York",
+        "Aus Hamburg",
+        "Aus Marseille"
+       ],
+       "lv": 3,
+       "x": "Sie fuhr am 10. April 1912 los, hielt in Frankreich und Irland und nahm Kurs auf New York.",
+       "n": 1
       }
      ],
      "pi": 32,
@@ -1623,6 +2073,17 @@
         "Berlin"
        ],
        "lv": 1
+      },
+      {
+       "q": "Warum baute man den Eiffelturm nach 20 Jahren nicht ab, wie geplant?",
+       "a": "Er diente als Funkantenne",
+       "w": [
+        "Es fehlten Arbeiter",
+        "Ein König kaufte ihn",
+        "Das Eisen klebte fest"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 33,
@@ -1663,6 +2124,17 @@
         "Chicago"
        ],
        "lv": 1
+      },
+      {
+       "q": "Was hält die Freiheitsstatue in der erhobenen Hand?",
+       "a": "Eine Fackel",
+       "w": [
+        "Ein Schwert",
+        "Eine Fahne",
+        "Einen Kranz"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 34,
@@ -1703,6 +2175,18 @@
         "Türkei"
        ],
        "lv": 1
+      },
+      {
+       "q": "In welchem Jahr verschüttete der Vesuv Pompeji?",
+       "a": "Im Jahr 79",
+       "w": [
+        "Im Jahr 476",
+        "Im Jahr 1066",
+        "Im Jahr 1631"
+       ],
+       "lv": 3,
+       "x": "Auch Herculaneum ging unter. In Pompeji begann man 1748 zu graben.",
+       "n": 1
       }
      ],
      "pi": 35,
@@ -1748,6 +2232,17 @@
         "Bis nach Sibirien"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie heißt die Stadt in Ägypten, die Alexander der Große gründete?",
+       "a": "Alexandria",
+       "w": [
+        "Kairo",
+        "Memphis",
+        "Theben"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1788,6 +2283,18 @@
         "Von Hannibal"
        ],
        "lv": 2
+      },
+      {
+       "q": "An welchem Tag im März, den „Iden des März“, wurde Caesar ermordet?",
+       "a": "Am 15.",
+       "w": [
+        "Am 1.",
+        "Am 8.",
+        "Am 31."
+       ],
+       "lv": 3,
+       "x": "Ein Wahrsager soll ihn gewarnt haben: „Hüte dich vor den Iden des März!“ Iden nannte man die Monatsmitte.",
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1828,6 +2335,17 @@
         "Attila"
        ],
        "lv": 3
+      },
+      {
+       "q": "Auf welchen Tieren kämpfte das Heer von Dschingis Khan?",
+       "a": "Auf Pferden",
+       "w": [
+        "Auf Elefanten",
+        "Auf Kamelen",
+        "Auf Rentieren"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1868,6 +2386,17 @@
         "Das Britische Weltreich"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was wurde Napoleon im Jahr 1804?",
+       "a": "Kaiser",
+       "w": [
+        "Präsident",
+        "Papst",
+        "Admiral"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1908,6 +2437,18 @@
         "Nero"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was liegt zeitlich am nächsten an Kleopatra?",
+       "a": "Die Mondlandung",
+       "w": [
+        "Der Bau der Großen Pyramide",
+        "König Hammurabi",
+        "Der Trojanische Krieg"
+       ],
+       "lv": 4,
+       "x": "Sie lebte im 1. Jahrhundert v. Chr. Bis zur Mondlandung waren es rund 2.000 Jahre, die Große Pyramide war aber rund 2.500 Jahre älter als sie.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1947,6 +2488,17 @@
         "Hamburg"
        ],
        "lv": 2
+      },
+      {
+       "q": "Für welche Blumen in seinem Garten war Konrad Adenauer bekannt?",
+       "a": "Für Rosen",
+       "w": [
+        "Für Tulpen",
+        "Für Orchideen",
+        "Für Sonnenblumen"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1991,6 +2543,17 @@
         "Die von Präsident Wilson"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie hießen die langen Gräben, in denen Soldaten im Ersten Weltkrieg Schutz suchten?",
+       "a": "Schützengräben",
+       "w": [
+        "Kanäle",
+        "Burggräben",
+        "Aquädukte"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -2031,6 +2594,18 @@
         "4. Juli 1944"
        ],
        "lv": 3
+      },
+      {
+       "q": "An wie vielen Stränden landeten die Alliierten am D-Day?",
+       "a": "An fünf",
+       "w": [
+        "An einem",
+        "An zwei",
+        "An zwölf"
+       ],
+       "lv": 4,
+       "x": "Ihre Decknamen waren Utah, Omaha, Gold, Juno und Sword.",
+       "n": 1
       }
      ],
      "qh": {
@@ -2070,6 +2645,17 @@
         "Mit Streiks"
        ],
        "lv": 1
+      },
+      {
+       "q": "Was waren die meisten Mitglieder der Weißen Rose von Beruf?",
+       "a": "Studenten",
+       "w": [
+        "Soldaten im Ruhestand",
+        "Bauern",
+        "Seeleute"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -2109,6 +2695,17 @@
         "Großbritannien"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welcher Berliner Flughafen wurde durch die Luftbrücke berühmt?",
+       "a": "Tempelhof",
+       "w": [
+        "Schönefeld",
+        "Rhein-Main",
+        "Staaken"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -2148,6 +2745,18 @@
         "1961"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie viele Jahre stand die Berliner Mauer?",
+       "a": "28",
+       "w": [
+        "5",
+        "12",
+        "50"
+       ],
+       "lv": 3,
+       "x": "Der Bau begann am 13. August 1961, geöffnet wurde sie am 9. November 1989.",
+       "n": 1
       }
      ],
      "pi": 46,
@@ -2188,6 +2797,17 @@
         "Sechzehn"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Stadt wurde 1990 Hauptstadt des vereinten Deutschlands?",
+       "a": "Berlin",
+       "w": [
+        "Bonn",
+        "Leipzig",
+        "Frankfurt am Main"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -2232,6 +2852,18 @@
         "Gelber Fluss und Jangtse"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie hießen die Stufentürme Mesopotamiens mit einem Tempel obenauf?",
+       "a": "Zikkurate",
+       "w": [
+        "Obelisken",
+        "Pagoden",
+        "Minarette"
+       ],
+       "lv": 3,
+       "x": "Die Zikkurat von Babylon war wohl das Vorbild für den Turm von Babel.",
+       "n": 1
       }
      ],
      "pi": 48,
@@ -2272,6 +2904,18 @@
         "Im Metropolitan Museum"
        ],
        "lv": 3
+      },
+      {
+       "q": "In wie vielen Schriften steht der Text auf dem Stein von Rosette?",
+       "a": "In drei",
+       "w": [
+        "In einer",
+        "In zwei",
+        "In zehn"
+       ],
+       "lv": 3,
+       "x": "Hieroglyphen, Demotisch und Altgriechisch. Griechisch konnten die Gelehrten lesen, das war der Schlüssel.",
+       "n": 1
       }
      ],
      "pi": 49,
@@ -2312,6 +2956,17 @@
         "Die negativen Zahlen"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was spielten die Maya auf Steinplätzen mit Ringen?",
+       "a": "Ein Ballspiel",
+       "w": [
+        "Schach",
+        "Kegeln",
+        "Polo"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -2341,7 +2996,8 @@
         "Chile",
         "Bolivien"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
       },
       {
        "q": "Wie hielten die Inka Zahlen fest?",
@@ -2352,6 +3008,17 @@
         "Mit Perlen auf einem Abakus"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welches Tier trug die Lasten der Inka?",
+       "a": "Das Lama",
+       "w": [
+        "Der Esel",
+        "Das Kamel",
+        "Der Büffel"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -2392,6 +3059,18 @@
         "Die Dardanellen"
        ],
        "lv": 3
+      },
+      {
+       "q": "In welchem Alter kamen die Jungen in Sparta ins Militärlager?",
+       "a": "Mit sieben",
+       "w": [
+        "Mit drei",
+        "Mit vierzehn",
+        "Mit zwanzig"
+       ],
+       "lv": 4,
+       "x": "Sie wurden abgehärtet, bekamen wenig zu essen und lernten auszuhalten. Diese Erziehung hieß Agoge.",
+       "n": 1
       }
      ],
      "pi": 52,
@@ -2432,6 +3111,18 @@
         "Aus Sparta"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie nennt man die Kriege zwischen Rom und Karthago?",
+       "a": "Punische Kriege",
+       "w": [
+        "Gallische Kriege",
+        "Perserkriege",
+        "Rosenkriege"
+       ],
+       "lv": 3,
+       "x": "Die Römer nannten die Karthager Punier. Es gab drei Kriege, nach dem letzten wurde Karthago zerstört.",
+       "n": 1
       }
      ],
      "pi": 53,
@@ -2448,6 +3139,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "So lebte man früher",
+   "n": 1,
+   "items": [
+    {
+     "id": "coins",
+     "e": "🪙",
+     "name": "Die ersten Münzen",
+     "fact": "Die ersten Münzen prägte man um 600 v. Chr. in Lydien, in der heutigen Türkei. Sie waren aus Elektrum, einer Mischung aus Gold und Silber.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Womit bezahlte man, bevor es Münzen gab?",
+       "a": "Man tauschte Waren",
+       "w": [
+        "Mit Schecks",
+        "Mit Papiergeld",
+        "Mit Karten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem alten Land prägte man die ersten Münzen?",
+       "a": "In Lydien",
+       "w": [
+        "In Ägypten",
+        "In Indien",
+        "In Rom"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welcher König von Lydien steht bis heute für großen Reichtum?",
+      "a": "Krösus",
+      "w": [
+       "Midas",
+       "Kyros",
+       "Xerxes"
+      ],
+      "lv": 4,
+      "x": "Einen sehr reichen Menschen nennt man „Krösus“. Midas war König im benachbarten Phrygien."
+     }
+    },
+    {
+     "id": "calendar",
+     "e": "📆",
+     "name": "Zwei Kalender",
+     "fact": "1582 verbesserte Papst Gregor XIII. den Kalender: Auf den 4. Oktober folgte gleich der 15. Die evangelischen Länder Deutschlands zogen erst 1700 nach.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wer führte den julianischen Kalender ein?",
+       "a": "Julius Caesar",
+       "w": [
+        "Papst Julius II.",
+        "Augustus",
+        "Nero"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wann übernahmen die evangelischen Länder Deutschlands den neuen Kalender?",
+       "a": "1700",
+       "w": [
+        "1517",
+        "1871",
+        "1918"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welcher Tag folgte dort im Jahr 1700 auf den 18. Februar?",
+      "a": "Der 1. März",
+      "w": [
+       "Der 19. Februar",
+       "Der 8. Februar",
+       "Der 1. April"
+      ],
+      "lv": 4,
+      "x": "Mehr als hundert Jahre lang hatten Nachbarorte verschiedene Daten: War es im katholischen Ort schon der 11., war es im evangelischen erst der 1."
+     }
+    },
+    {
+     "id": "samurai",
+     "e": "🏯",
+     "name": "Samurai",
+     "fact": "Samurai waren die Krieger des alten Japan. Jahrhundertelang dienten sie ihren Herren und sollten Gedichte so gut kennen wie das Schwert.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welchem Land lebten die Samurai?",
+       "a": "In Japan",
+       "w": [
+        "In China",
+        "In Korea",
+        "In der Mongolei"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was war die berühmteste Waffe der Samurai?",
+       "a": "Das gebogene Schwert",
+       "w": [
+        "Die Axt",
+        "Die Steinschleuder",
+        "Der Dreizack"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Was verbot ein Gesetz von 1876 den meisten Samurai?",
+      "a": "In der Öffentlichkeit Schwerter zu tragen",
+      "w": [
+       "Auf Pferden zu reiten",
+       "Lange Gedichte zu schreiben",
+       "Grünen Tee zu trinken"
+      ],
+      "lv": 4,
+      "x": "Japan baute ein modernes Heer auf, und der alte Kriegerstand verlor seine Vorrechte. Ein Jahr später gab es einen Aufstand."
+     }
+    },
+    {
+     "id": "thermae",
+     "e": "♨️",
+     "name": "Römische Thermen",
+     "fact": "Die Römer gingen nicht nur zum Waschen in die Thermen. Es gab Becken, Sportplätze, Gärten und Bibliotheken, und der Eintritt kostete fast nichts.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wie hießen die großen öffentlichen Bäder im alten Rom?",
+       "a": "Thermen",
+       "w": [
+        "Foren",
+        "Villen",
+        "Katakomben"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie kam das Wasser aus den Bergen nach Rom?",
+       "a": "Über Aquädukte",
+       "w": [
+        "Durch Seidenschläuche",
+        "In Holzkarren",
+        "Durch Burggräben"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Womit säuberten sich die Römer, obwohl sie kaum Seife benutzten?",
+      "a": "Mit Öl und Schaber",
+      "w": [
+       "Mit Honig und Bimsstein",
+       "Mit Wein und Sand",
+       "Mit Milch und Schwamm"
+      ],
+      "lv": 4,
+      "x": "Sie rieben sich mit Olivenöl ein und schabten es samt Schmutz mit einem gebogenen Gerät ab, dem Strigilis."
+     }
+    },
+    {
+     "id": "onfim",
+     "e": "✏️",
+     "name": "Onfim, ein Schüler im Mittelalter",
+     "fact": "In der russischen Stadt Nowgorod übte der Junge Onfim um 1240–1260 das Schreiben auf Birkenrinde. Neben die Buchstaben malte er Reiter und Tiere.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Worauf schrieb der Schüler Onfim im Mittelalter?",
+       "a": "Auf Birkenrinde",
+       "w": [
+        "Auf Papier",
+        "Auf Stein",
+        "Auf Seide"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was hinterließ Onfim außer Buchstaben auf der Rinde?",
+       "a": "Zeichnungen",
+       "w": [
+        "Einen Handabdruck",
+        "Noten",
+        "Eine Schatzkarte"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Als wen malte Onfim sich selbst, mit seinem Namen daneben?",
+      "a": "Als Reiter mit Lanze",
+      "w": [
+       "Als Fürst auf dem Thron",
+       "Als Fischer im Boot",
+       "Als Schmied"
+      ],
+      "lv": 4,
+      "x": "Der Reiter besiegt einen Feind mit der Lanze, und daneben steht der Name. Die Zeichnung wurde 1956 gefunden."
+     }
+    },
+    {
+     "id": "gladiator",
+     "e": "🗡️",
+     "name": "Gladiatoren",
+     "fact": "Gladiatoren waren die Stars von Rom: Man malte ihre Bilder an die Wände. Viele waren Sklaven, aber manche kämpften freiwillig.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wo kämpften Gladiatoren?",
+       "a": "In der Arena",
+       "w": [
+        "Auf einem Schiff",
+        "Im Tempel",
+        "Auf dem Markt"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer führte 73 v. Chr. den Aufstand der Gladiatoren an?",
+       "a": "Spartacus",
+       "w": [
+        "Hannibal",
+        "Brutus",
+        "Romulus"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welche Waffen trug der Gladiator, den man Retiarius nannte?",
+      "a": "Netz und Dreizack",
+      "w": [
+       "Pfeil und Bogen",
+       "Zwei Dolche",
+       "Keule und Schild"
+      ],
+      "lv": 4,
+      "x": "Er sah aus wie ein Fischer: Er warf das Netz und stach mit dem Dreizack zu. Sein Gegner trug einen glatten Helm."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Menschen, die Geschichte machten",
+   "n": 1,
+   "items": [
+    {
+     "id": "joan",
+     "e": "⚔️",
+     "name": "Jeanne d'Arc",
+     "fact": "Das Bauernmädchen Jeanne d'Arc führte mit 17 Jahren die französischen Truppen an und befreite Orléans. Man nennt sie die Jungfrau von Orléans.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welches Land verteidigte Jeanne d'Arc?",
+       "a": "Frankreich",
+       "w": [
+        "England",
+        "Spanien",
+        "Italien"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Krieg wurde Jeanne d'Arc berühmt?",
+       "a": "Im Hundertjährigen",
+       "w": [
+        "Im Dreißigjährigen",
+        "Im Siebenjährigen",
+        "In den Rosenkriegen"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welcher König wurde dank Jeanne d'Arc gekrönt?",
+      "a": "Karl VII.",
+      "w": [
+       "Ludwig XIV.",
+       "Heinrich V.",
+       "Philipp der Schöne"
+      ],
+      "lv": 4,
+      "x": "1429 brachte sie Karl nach Reims, wo Frankreichs Könige traditionell gekrönt wurden."
+     }
+    },
+    {
+     "id": "elizabeth1",
+     "e": "🌹",
+     "name": "Elisabeth I. von England",
+     "fact": "Elisabeth I. regierte England fast 45 Jahre. Zu ihrer Zeit umsegelte Drake die Welt, und Shakespeare schrieb Theaterstücke.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welches Land regierte Elisabeth I., die Tochter von Anne Boleyn?",
+       "a": "England",
+       "w": [
+        "Schweden",
+        "Spanien",
+        "Österreich"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Die Flotte welches Landes schlugen die Engländer 1588 unter Elisabeth I.?",
+       "a": "Die von Spanien",
+       "w": [
+        "Die von Frankreich",
+        "Die von Schweden",
+        "Die der Türkei"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wer war der Vater von Elisabeth I.?",
+      "a": "Heinrich VIII.",
+      "w": [
+       "Richard III.",
+       "Karl I.",
+       "Wilhelm der Eroberer"
+      ],
+      "lv": 3,
+      "x": "Heinrich VIII. war sechsmal verheiratet. Elisabeths Mutter ließ er hinrichten, als das Mädchen noch keine drei Jahre alt war."
+     }
+    },
+    {
+     "id": "lincoln",
+     "e": "🎩",
+     "name": "Abraham Lincoln",
+     "fact": "Abraham Lincoln war Präsident der USA im Bürgerkrieg. Er befreite die Sklaven und hielt das Land zusammen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wovon befreite Abraham Lincoln Menschen in den USA?",
+       "a": "Von der Sklaverei",
+       "w": [
+        "Von Steuern",
+        "Vom Militär",
+        "Von der Schule"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was trug Abraham Lincoln auf dem Kopf?",
+       "a": "Einen Zylinder",
+       "w": [
+        "Einen Dreispitz",
+        "Eine Krone",
+        "Eine Baskenmütze"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Wo war Abraham Lincoln, als John Booth auf ihn schoss?",
+      "a": "Im Theater",
+      "w": [
+       "Auf einem Schiff",
+       "Im Zug",
+       "In einer Kirche"
+      ],
+      "lv": 4,
+      "x": "Das geschah am 14. April 1865 im Ford-Theater in Washington, fünf Tage nachdem sich das wichtigste Heer des Südens ergeben hatte."
+     }
+    },
+    {
+     "id": "gandhi",
+     "e": "🕊️",
+     "name": "Mahatma Gandhi",
+     "fact": "Mahatma Gandhi erkämpfte Indiens Freiheit ohne Waffen: mit friedlichen Märschen, Fasten und dem Verzicht auf britische Waren.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wie kämpfte Mahatma Gandhi für Indiens Freiheit?",
+       "a": "Ohne Gewalt",
+       "w": [
+        "Mit einer Flotte",
+        "Mit Elefanten",
+        "Mit Verschwörungen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Von wessen Herrschaft wurde Indien 1947 frei?",
+       "a": "Großbritanniens",
+       "w": [
+        "Frankreichs",
+        "Chinas",
+        "Portugals"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wozu lief Gandhi 1930 fast 400 Kilometer zum Meer?",
+      "a": "Um Salz zu gewinnen",
+      "w": [
+       "Um ein Schiff zu treffen",
+       "Um einen Hafen zu bauen",
+       "Um Fische zu fangen"
+      ],
+      "lv": 4,
+      "x": "Die Briten verboten den Indern, selbst Salz zu machen. Gandhi hob am Strand eine Handvoll auf und brach das Gesetz vor aller Augen."
+     }
+    },
+    {
+     "id": "mandela",
+     "e": "✊",
+     "name": "Nelson Mandela",
+     "fact": "Nelson Mandela saß 27 Jahre im Gefängnis, weil er gegen die Apartheid kämpfte. Danach wurde er der erste schwarze Präsident Südafrikas.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Von welchem Land wurde Nelson Mandela Präsident?",
+       "a": "Südafrika",
+       "w": [
+        "Kenia",
+        "Ägypten",
+        "Brasilien"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie viele Jahre saß Nelson Mandela im Gefängnis?",
+       "a": "27",
+       "w": [
+        "2",
+        "7",
+        "50"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "In welcher Sportart half 1995 ein Endspiel Mandela, sein Land zu einen?",
+      "a": "Im Rugby",
+      "w": [
+       "Im Boxen",
+       "Im Cricket",
+       "Im Tennis"
+      ],
+      "lv": 4,
+      "x": "Mandela kam im grünen Trikot der Mannschaft, die vorher fast nur Weiße angefeuert hatten. Davon erzählt der Film Invictus."
+     }
+    },
+    {
+     "id": "sisi",
+     "e": "👸",
+     "name": "Kaiserin Elisabeth, genannt Sisi",
+     "fact": "Sisi kam aus Bayern und heiratete mit 16 Jahren Kaiser Franz Joseph von Österreich. Sie ritt, turnte, schrieb Gedichte und reiste viel.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welches Kaisers Frau war Sisi?",
+       "a": "Franz Josephs von Österreich",
+       "w": [
+        "Wilhelms von Preußen",
+        "Napoleons von Frankreich",
+        "Peters von Russland"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie lang waren Sisis berühmte Haare?",
+       "a": "Fast bis zu den Fersen",
+       "w": [
+        "Bis zum Kinn",
+        "Bis zu den Schultern",
+        "Sie trug eine Glatze"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wo starb Kaiserin Elisabeth 1898 nach einem Attentat?",
+      "a": "In Genf",
+      "w": [
+       "In Wien",
+       "In München",
+       "In Venedig"
+      ],
+      "lv": 4,
+      "x": "Ein Anarchist stach am Genfer See mit einer Feile zu. Sie ging noch auf das Schiff, bevor man die Wunde bemerkte."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }
