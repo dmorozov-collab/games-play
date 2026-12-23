@@ -21,8 +21,11 @@ def pick(search):
     if search.startswith('File:'):
         c = B.info([search])
     else:
-        found = B.api(action='query', list='search', srsearch=search + ' filetype:bitmap', srnamespace=6, srlimit=15)['query']['search']
-        c = B.info([x['title'] for x in found])
+        try:
+            found = B.api(action='query', list='search', srsearch=search + ' filetype:bitmap', srnamespace=6, srlimit=15)['query']['search']
+            c = B.info([x['title'] for x in found])
+        except Exception:  # Commons search busy: the lead image of the painting's English Wikipedia article
+            c = B.info(B.wiki_images(search))
     return next((x for x in c if FREE.search(x['lic'])), None)
 
 
