@@ -28,6 +28,18 @@
         "France"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which of Bach's works is about a drink?",
+       "a": "The Coffee Cantata",
+       "w": [
+        "The Tea Mass",
+        "The Wine Fugue",
+        "The Milk Chorale"
+       ],
+       "x": "In this comic piece a father scolds his daughter for loving coffee, and she would give up anything but her three cups a day.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -68,6 +80,18 @@
         "Munich"
        ],
        "lv": 2
+      },
+      {
+       "q": "What was the name of Mozart's sister, also a child star?",
+       "a": "Nannerl",
+       "w": [
+        "Constanze",
+        "Clara",
+        "Elise"
+       ],
+       "x": "Maria Anna, nicknamed Nannerl, performed with her brother for kings. Constanze was Mozart's wife.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -108,6 +132,17 @@
         "41"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which piece by Beethoven does almost every piano student learn?",
+       "a": "\"Für Elise\"",
+       "w": [
+        "\"Turkish March\"",
+        "\"Flight of the Bumblebee\"",
+        "\"Clair de Lune\""
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 2,
@@ -148,6 +183,18 @@
         "Children's Corner"
        ],
        "lv": 2
+      },
+      {
+       "q": "In which year was The Nutcracker first performed?",
+       "a": "1892",
+       "w": [
+        "1812",
+        "1853",
+        "1917"
+       ],
+       "x": "It opened at the Mariinsky Theatre in St. Petersburg. At first it was received coolly, and now it returns every winter all over the world.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 3,
@@ -188,6 +235,17 @@
         "The harpsichord"
        ],
        "lv": 2
+      },
+      {
+       "q": "In which city did Vivaldi live and teach?",
+       "a": "Venice",
+       "w": [
+        "Rome",
+        "Milan",
+        "Naples"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -228,6 +286,18 @@
         "A German Baroque sound"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which Copland piece honors ordinary people?",
+       "a": "Fanfare for the Common Man",
+       "w": [
+        "Symphony of the Farmers",
+        "Ode to the Working Day",
+        "March of the Miners"
+       ],
+       "lv": 3,
+       "x": "He wrote it in 1942, during World War II, for brass and drums.",
+       "n": 1
       }
      ],
      "qh": {
@@ -272,6 +342,17 @@
         "Wooden box"
        ],
        "lv": 2
+      },
+      {
+       "q": "What strikes the strings inside a piano?",
+       "a": "Hammers",
+       "w": [
+        "Fingers",
+        "A bow",
+        "Feathers"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -312,6 +393,17 @@
         "Human hair"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which instrument looks like a violin but is a little bigger and lower?",
+       "a": "Viola",
+       "w": [
+        "Clarinet",
+        "Harp",
+        "Lute"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -352,6 +444,17 @@
         "Strings"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which music is hard to imagine without the saxophone?",
+       "a": "Jazz",
+       "w": [
+        "Anthems",
+        "Hymns",
+        "Lullabies"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -392,6 +495,18 @@
         "On ships"
        ],
        "lv": 1
+      },
+      {
+       "q": "In which U.S. city is the world's largest pipe organ?",
+       "a": "Atlantic City",
+       "w": [
+        "Las Vegas",
+        "Chicago",
+        "New Orleans"
+       ],
+       "x": "The organ in Boardwalk Hall has more than 33,000 pipes, but not all of them work today.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -432,6 +547,17 @@
         "The bridge"
        ],
        "lv": 3
+      },
+      {
+       "q": "How many strings does a standard electric guitar have?",
+       "a": "Six",
+       "w": [
+        "Four",
+        "Eight",
+        "Ten"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -471,6 +597,17 @@
         "Robert Moog"
        ],
        "lv": 3
+      },
+      {
+       "q": "What controls the volume and pitch of a theremin?",
+       "a": "How far your hands are",
+       "w": [
+        "Pressing a pedal",
+        "How loud you sing",
+        "Tilting the case"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 11,
@@ -516,6 +653,17 @@
         "6"
        ],
        "lv": 1
+      },
+      {
+       "q": "What was the name of the Beatles' drummer?",
+       "a": "Ringo Starr",
+       "w": [
+        "George Harrison",
+        "Paul McCartney",
+        "Mick Jagger"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -556,6 +704,18 @@
         "Glenwood"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which Elvis song is about a dance in prison?",
+       "a": "\"Jailhouse Rock\"",
+       "w": [
+        "\"Love Me Tender\"",
+        "\"Hound Dog\"",
+        "\"Yesterday\""
+       ],
+       "x": "It came out in 1957 along with the movie. \"Yesterday\" was written by the Beatles.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -596,6 +756,17 @@
         "Country"
        ],
        "lv": 2
+      },
+      {
+       "q": "Who was the lead singer of Queen?",
+       "a": "Freddie Mercury",
+       "w": [
+        "Elton John",
+        "David Bowie",
+        "Sting"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -636,6 +807,17 @@
         "\"Money, Money, Money\""
        ],
        "lv": 2
+      },
+      {
+       "q": "What is the musical with ABBA songs called?",
+       "a": "Mamma Mia!",
+       "w": [
+        "Cats",
+        "Chicago",
+        "Grease"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 15,
@@ -676,6 +858,17 @@
         "\"Yesterday\""
        ],
        "lv": 3
+      },
+      {
+       "q": "Which small instrument did Bob Dylan play along with his guitar?",
+       "a": "Harmonica",
+       "w": [
+        "Flute",
+        "Trumpet",
+        "Triangle"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -715,6 +908,17 @@
         "A concert without an audience"
        ],
        "lv": 2
+      },
+      {
+       "q": "What reads the sound from a vinyl record?",
+       "a": "A needle",
+       "w": [
+        "A laser",
+        "A magnet",
+        "A brush"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -760,6 +964,17 @@
         "G"
        ],
        "lv": 3
+      },
+      {
+       "q": "How many lines are in a musical staff?",
+       "a": "Five",
+       "w": [
+        "Three",
+        "Four",
+        "Seven"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -800,6 +1015,17 @@
         "10"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which note comes right after B in the C major scale?",
+       "a": "C",
+       "w": [
+        "A",
+        "D",
+        "F"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -840,6 +1066,17 @@
         "Exactly 40"
        ],
        "lv": 2
+      },
+      {
+       "q": "Who sits closest to the conductor, on the left?",
+       "a": "First violins",
+       "w": [
+        "Drummers",
+        "Trumpet players",
+        "Harpists"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 20,
@@ -880,6 +1117,18 @@
         "A chronometer"
        ],
        "lv": 3
+      },
+      {
+       "q": "What does \"presto\" mean in sheet music?",
+       "a": "Very fast",
+       "w": [
+        "Very slow",
+        "Very quiet",
+        "Very loud"
+       ],
+       "x": "Tempo words are Italian: largo is broad and slow, allegro is fast, and presto is even faster.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 21,
@@ -920,6 +1169,17 @@
         "B"
        ],
        "lv": 3
+      },
+      {
+       "q": "How many prongs does a tuning fork have?",
+       "a": "Two",
+       "w": [
+        "One",
+        "Three",
+        "Four"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -960,6 +1220,18 @@
         "Fort Ticonderoga"
        ],
        "lv": 3
+      },
+      {
+       "q": "During which war was the poem that became the U.S. national anthem written?",
+       "a": "The War of 1812",
+       "w": [
+        "The Revolutionary War",
+        "The Civil War",
+        "World War I"
+       ],
+       "x": "Francis Scott Key saw the flag still flying over Fort McHenry in Baltimore after a night of shelling in 1814.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1005,6 +1277,18 @@
         "Irving Berlin"
        ],
        "lv": 3
+      },
+      {
+       "q": "In which country was the tune of \"Happy Birthday to You\" written?",
+       "a": "The United States",
+       "w": [
+        "England",
+        "Australia",
+        "Canada"
+       ],
+       "x": "The Hill sisters worked in Louisville, Kentucky. At first the song was a morning greeting for kindergarten children.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1045,6 +1329,17 @@
         "A coin"
        ],
        "lv": 2
+      },
+      {
+       "q": "What did Yankee Doodle ride to town on?",
+       "a": "A pony",
+       "w": [
+        "A cow",
+        "A wagon",
+        "A train"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1084,6 +1379,18 @@
         "The United Kingdom"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which band in monster costumes won Eurovision for Finland?",
+       "a": "Lordi",
+       "w": [
+        "Rammstein",
+        "Kiss",
+        "Nightwish"
+       ],
+       "x": "In 2006 their song \"Hard Rock Hallelujah\" scored 292 points, a record at the time.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 26,
@@ -1124,6 +1431,17 @@
         "Beethoven's publisher"
        ],
        "lv": 4
+      },
+      {
+       "q": "What is the tempo of the first part of the \"Moonlight Sonata\"?",
+       "a": "Slow",
+       "w": [
+        "Fast",
+        "Like a march",
+        "Like a waltz"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 27,
@@ -1164,6 +1482,18 @@
         "33 seconds"
        ],
        "lv": 2
+      },
+      {
+       "q": "What does the pianist do at the start of the piece \"4′33″\"?",
+       "a": "Closes the lid",
+       "w": [
+        "Tears up the music",
+        "Sings",
+        "Leaves the stage"
+       ],
+       "x": "At the 1952 premiere David Tudor closed and opened the keyboard lid to mark three parts of silence.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1204,6 +1534,18 @@
         "In Notre-Dame Cathedral"
        ],
        "lv": 3
+      },
+      {
+       "q": "Who plays the organ in the world's longest concert in Halberstadt?",
+       "a": "Weights hold the keys",
+       "w": [
+        "Monks take turns",
+        "A robot pianist",
+        "Schoolchildren"
+       ],
+       "x": "The sound changes only once in months or years, and crowds come to see it happen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1249,6 +1591,17 @@
         "Illustrations of Pushkin's fairy tales"
        ],
        "lv": 3
+      },
+      {
+       "q": "Whose hut is in Mussorgsky's \"Pictures at an Exhibition\"?",
+       "a": "Baba Yaga the witch's",
+       "w": [
+        "A gnome king's",
+        "A princess's",
+        "A fisherman's"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1289,6 +1642,17 @@
         "A math teacher"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which fairy-tale storyteller did Rimsky-Korsakov write a suite about?",
+       "a": "Scheherazade",
+       "w": [
+        "Cinderella",
+        "Gretel",
+        "Snow White"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1329,6 +1693,17 @@
         "Tsar Nicholas II"
        ],
        "lv": 4
+      },
+      {
+       "q": "Which country did Sergei Rachmaninoff move to in 1918?",
+       "a": "The United States",
+       "w": [
+        "England",
+        "Japan",
+        "Argentina"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 32,
@@ -1369,6 +1744,18 @@
         "The \"Unfinished\""
        ],
        "lv": 2
+      },
+      {
+       "q": "What did Dmitri Shostakovich love so much that he kept score tables?",
+       "a": "Soccer",
+       "w": [
+        "Boxing",
+        "Cycling",
+        "Swimming"
+       ],
+       "x": "The composer was a fan of the Leningrad team Zenit. He went to games and wrote down the results in a notebook.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 33,
@@ -1409,6 +1796,18 @@
         "Spartacus"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which instrument plays the grandfather in \"Peter and the Wolf\"?",
+       "a": "Bassoon",
+       "w": [
+        "Violin",
+        "Oboe",
+        "Drum"
+       ],
+       "x": "Each character has its own voice: the duck is an oboe, the cat a clarinet, and the grumpy grandfather a bassoon.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 34,
@@ -1449,6 +1848,18 @@
         "The show was canceled"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which puppet did Igor Stravinsky write a ballet about?",
+       "a": "Petrushka",
+       "w": [
+        "Pinocchio",
+        "The Nutcracker",
+        "Punch"
+       ],
+       "x": "The ballet opened in 1911. It takes place at a winter fair in St. Petersburg.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 35,
@@ -1494,6 +1905,18 @@
         "Czechia"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which city did Frédéric Chopin move to at 21?",
+       "a": "Paris",
+       "w": [
+        "Vienna",
+        "London",
+        "Rome"
+       ],
+       "x": "He lived there almost all his life, teaching and playing in salons. Only his heart returned to his native Warsaw.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1534,6 +1957,18 @@
         "Rome"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which Verdi opera is about a duke's jester?",
+       "a": "Rigoletto",
+       "w": [
+        "La Traviata",
+        "Aida",
+        "Otello"
+       ],
+       "x": "It has the song \"La donna è mobile.\" Verdi kept the tune secret before the premiere so people wouldn't sing it in the streets.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1574,6 +2009,18 @@
         "\"Ode to Joy\""
        ],
        "lv": 4
+      },
+      {
+       "q": "In which German town did Wagner build his own theater?",
+       "a": "Bayreuth",
+       "w": [
+        "Berlin",
+        "Dresden",
+        "Munich"
+       ],
+       "x": "A festival there every summer plays only his operas. People used to wait years for tickets.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1614,6 +2061,17 @@
         "\"Masquerade\""
        ],
        "lv": 3
+      },
+      {
+       "q": "Which operetta by Johann Strauss is named after a flying animal?",
+       "a": "Die Fledermaus",
+       "w": [
+        "The Merry Widow",
+        "The Gypsy Baron",
+        "A Night in Venice"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1654,6 +2112,17 @@
         "That he played in his sleep"
        ],
        "lv": 2
+      },
+      {
+       "q": "How many strings, as the legend goes, were enough for Paganini when the others broke?",
+       "a": "One",
+       "w": [
+        "Two",
+        "Three",
+        "None"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 40,
@@ -1694,6 +2163,18 @@
         "The launch of a flagship"
        ],
        "lv": 3
+      },
+      {
+       "q": "What lit up the sky over London in 1749 along with Handel's music?",
+       "a": "Fireworks",
+       "w": [
+        "Burning ships",
+        "The northern lights",
+        "A comet"
+       ],
+       "x": "\"Music for the Royal Fireworks\" celebrated a peace treaty. One of the pavilions caught fire during the show.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1739,6 +2220,17 @@
         "Recitative"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which Louis Armstrong song does the whole world know?",
+       "a": "\"What a Wonderful World\"",
+       "w": [
+        "\"Strangers in the Night\"",
+        "\"Singin' in the Rain\"",
+        "\"Bohemian Rhapsody\""
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1779,6 +2271,17 @@
         "The Phantom of the Opera"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which country was George Gershwin from?",
+       "a": "The United States",
+       "w": [
+        "England",
+        "Austria",
+        "France"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1819,6 +2322,18 @@
         "Breakdance"
        ],
        "lv": 1
+      },
+      {
+       "q": "What was the group of Michael Jackson and his brothers called?",
+       "a": "The Jackson 5",
+       "w": [
+        "The Beach Boys",
+        "The Bee Gees",
+        "The Temptations"
+       ],
+       "x": "Michael was only five or six when he began performing with his four older brothers.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1859,6 +2374,17 @@
         "\"Yesterday\""
        ],
        "lv": 2
+      },
+      {
+       "q": "Which city does Frank Sinatra sing about with the words \"Start spreading the news\"?",
+       "a": "New York",
+       "w": [
+        "Chicago",
+        "Las Vegas",
+        "Los Angeles"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1898,6 +2424,18 @@
         "Barbados"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which Bob Marley song tells a woman not to cry?",
+       "a": "\"No Woman, No Cry\"",
+       "w": [
+        "\"One Love\"",
+        "\"Jamming\"",
+        "\"Hello\""
+       ],
+       "x": "Marley's friend Vincent Ford is credited as the author, and money from the song kept his soup kitchen going.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1938,6 +2476,18 @@
         "The Mouse"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which Édith Piaf song is about seeing life in pink?",
+       "a": "\"La Vie en rose\"",
+       "w": [
+        "\"Milord\"",
+        "\"Padam, padam\"",
+        "\"Non, je ne regrette rien\""
+       ],
+       "x": "Piaf wrote the words herself in 1945. The title means \"Life in Pink.\"",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1954,6 +2504,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Dances and Songs of the World",
+   "n": 1,
+   "items": [
+    {
+     "id": "tango",
+     "e": "💃",
+     "name": "Tango",
+     "fact": "Tango was born in the port neighborhoods of Buenos Aires and Montevideo in the late 1800s. Sailors, workers and immigrants danced it.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which country besides Uruguay gave the world tango?",
+       "a": "Argentina",
+       "w": [
+        "Spain",
+        "Cuba",
+        "Italy"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many people dance a tango together?",
+       "a": "Two",
+       "w": [
+        "One",
+        "Three",
+        "Eight"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Which squeezebox became the voice of tango?",
+      "a": "The bandoneon",
+      "w": [
+       "The harmonica",
+       "The bagpipes",
+       "The barrel organ"
+      ],
+      "lv": 4,
+      "x": "The bandoneon was invented in Germany for church music, but it became famous in Argentina."
+     }
+    },
+    {
+     "id": "flamenco",
+     "e": "👏",
+     "name": "Flamenco",
+     "fact": "Flamenco is singing, guitar, dance and hand claps. It was born in Andalusia in southern Spain, largely thanks to the Roma people.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which country gave the world flamenco?",
+       "a": "Spain",
+       "w": [
+        "Portugal",
+        "Greece",
+        "Mexico"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which instrument is played in flamenco?",
+       "a": "Guitar",
+       "w": [
+        "Violin",
+        "Harp",
+        "Trumpet"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "What do people shout to cheer on flamenco performers?",
+      "a": "\"¡Olé!\"",
+      "w": [
+       "\"Encore!\"",
+       "\"Bravissimo!\"",
+       "\"Hurrah!\""
+      ],
+      "lv": 3,
+      "x": "The shout rings out right during the dance, and hand claps called \"palmas\" keep the beat in place of a drum."
+     }
+    },
+    {
+     "id": "samba",
+     "e": "🥁",
+     "name": "Samba",
+     "fact": "Samba fills the Carnival in Rio de Janeiro. Samba schools spend a whole year making costumes and floats for a single show.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In which country do people dance samba at Carnival?",
+       "a": "Brazil",
+       "w": [
+        "Chile",
+        "Peru",
+        "Mexico"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is the arena where samba schools parade in Rio called?",
+       "a": "The Sambadrome",
+       "w": [
+        "The Hippodrome",
+        "The Velodrome",
+        "The Coliseum"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "The roots of samba lie in the music of people brought from which continent?",
+      "a": "Africa",
+      "w": [
+       "Asia",
+       "Europe",
+       "Australia"
+      ],
+      "lv": 3,
+      "x": "The rhythms were kept alive by descendants of Africans who had been taken to Brazil as slaves."
+     }
+    },
+    {
+     "id": "waltz",
+     "e": "🩰",
+     "name": "Waltz",
+     "fact": "The waltz spins to a count of three: one-two-three. At first it was thought shocking, because partners danced so close.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What count is the waltz danced to?",
+       "a": "Three",
+       "w": [
+        "Two",
+        "Four",
+        "Five"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which city is famous for its waltzes?",
+       "a": "Vienna",
+       "w": [
+        "Madrid",
+        "Moscow",
+        "London"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What did the German word behind \"waltz\" mean?",
+      "a": "To turn",
+      "w": [
+       "To jump",
+       "To bow",
+       "To glide"
+      ],
+      "lv": 4,
+      "x": "The verb walzen meant \"to roll, to turn.\" The waltz grew out of country dances in Austria and Bavaria."
+     }
+    },
+    {
+     "id": "polonaise",
+     "e": "🎩",
+     "name": "Polonaise",
+     "fact": "Balls opened with a polonaise, as couples walked solemnly through the hall. The dance came from Poland, and its French name means \"Polish.\"",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which country does the polonaise come from?",
+       "a": "Poland",
+       "w": [
+        "Spain",
+        "Austria",
+        "Hungary"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "When was the polonaise danced at a ball?",
+       "a": "At the very start",
+       "w": [
+        "At midnight",
+        "At the very end",
+        "After supper"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which polonaise by Chopin has a nickname that means \"heroic\"?",
+      "a": "The A-flat major",
+      "w": [
+       "The C minor",
+       "The G minor",
+       "The D major"
+      ],
+      "lv": 4,
+      "x": "Its nickname is the \"Heroic.\" Chopin left Poland at 20, and his polonaises sounded like memories of home."
+     }
+    },
+    {
+     "id": "hiphop",
+     "e": "🎤",
+     "name": "Hip-Hop",
+     "fact": "Hip-hop was born in the Bronx in New York. Its birthday is said to be a party on August 11, 1973, where DJ Kool Herc played.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In which city was hip-hop born?",
+       "a": "New York",
+       "w": [
+        "London",
+        "Miami",
+        "Paris"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does a rapper do?",
+       "a": "Speaks rhymes to a beat",
+       "w": [
+        "Blows a horn",
+        "Conducts a band",
+        "Sings in an opera"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "What did DJ Kool Herc repeat using two copies of the same record?",
+      "a": "The drum break",
+      "w": [
+       "The singer's chorus",
+       "The silence",
+       "The applause"
+      ],
+      "lv": 4,
+      "x": "He put the same record on two turntables, so the part best for dancing could last as long as he liked."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Instruments from Around the World",
+   "n": 1,
+   "items": [
+    {
+     "id": "bagpipes",
+     "e": "🎼",
+     "name": "Bagpipes",
+     "fact": "Bagpipes are not only Scottish: dozens of peoples have something similar. Air is stored in a bag, so the sound never stops.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which people are especially famous for bagpipes?",
+       "a": "Scots",
+       "w": [
+        "The Japanese",
+        "Finns",
+        "Brazilians"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where do bagpipes keep their supply of air?",
+       "a": "In a bag",
+       "w": [
+        "In a tube",
+        "In a box",
+        "In a balloon"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Which English queen woke up to bagpipes every morning?",
+      "a": "Elizabeth II",
+      "w": [
+       "Elizabeth I",
+       "Mary Tudor",
+       "Anne"
+      ],
+      "lv": 3,
+      "x": "The royal piper played under her window for about 15 minutes. Queen Victoria started the custom."
+     }
+    },
+    {
+     "id": "didgeridoo",
+     "e": "🪵",
+     "name": "Didgeridoo",
+     "fact": "The didgeridoo is a long pipe made from a eucalyptus trunk. Termites eat out the middle, and the player only has to clean and tune it.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Who invented the didgeridoo?",
+       "a": "Aboriginal Australians",
+       "w": [
+        "Native Americans",
+        "The Inuit",
+        "Vikings"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who hollows out the trunk for a didgeridoo?",
+       "a": "Termites",
+       "w": [
+        "Koalas",
+        "Woodpeckers",
+        "Mice"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "How does a player keep a didgeridoo sounding without a pause?",
+      "a": "Breathes in while blowing out",
+      "w": [
+       "Takes turns with a friend",
+       "Pumps a small bag",
+       "Pulls a string"
+      ],
+      "lv": 4,
+      "x": "This is circular breathing: air held in the cheeks is pushed out while the nose breathes in. Doctors noticed that such playing reduces snoring."
+     }
+    },
+    {
+     "id": "sitar",
+     "e": "🪕",
+     "name": "Sitar",
+     "fact": "A sitar has twenty or so strings: some are played, and others ring by themselves. Ravi Shankar introduced it to the whole world.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which country is the sitar from?",
+       "a": "India",
+       "w": [
+        "Greece",
+        "China",
+        "Spain"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who made the whole world love the sitar?",
+       "a": "Ravi Shankar",
+       "w": [
+        "Bob Marley",
+        "Louis Armstrong",
+        "Elvis Presley"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which of the Beatles learned to play the sitar?",
+      "a": "George Harrison",
+      "w": [
+       "Paul McCartney",
+       "Ringo Starr",
+       "John Lennon"
+      ],
+      "lv": 4,
+      "x": "Harrison took lessons from Ravi Shankar. The band first used a sitar in \"Norwegian Wood.\""
+     }
+    },
+    {
+     "id": "accordion",
+     "e": "🪗",
+     "name": "Accordion",
+     "fact": "An accordion has piano-like keys or buttons on the right. The sound comes from metal reeds that shake in the moving air.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What are the keys on the right side of a piano accordion like?",
+       "a": "Piano keys",
+       "w": [
+        "Guitar strings",
+        "Organ pedals",
+        "Trumpet valves"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does an accordion player stretch and squeeze?",
+       "a": "Bellows",
+       "w": [
+        "Strings",
+        "Drum skin",
+        "A pipe"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Which music of Texas and Mexico is built around a button accordion?",
+      "a": "Tejano",
+      "w": [
+       "Bluegrass",
+       "Ragtime",
+       "Gospel"
+      ],
+      "lv": 4,
+      "x": "German and Czech settlers brought the accordion to Texas in the 1800s, and Mexican American musicians made it their own."
+     }
+    },
+    {
+     "id": "steelpan",
+     "e": "🛢️",
+     "name": "Steel Drum",
+     "fact": "On the island of Trinidad people made a musical instrument out of oil barrels. The bottom is hammered into shape, and each bump sings its own note.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What were the first steel drums made from?",
+       "a": "Barrels",
+       "w": [
+        "Royal cooking pots",
+        "Train rails",
+        "Anchors"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where was the steel drum invented?",
+       "a": "In Trinidad",
+       "w": [
+        "In Madagascar",
+        "In Japan",
+        "In Cuba"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Why did people in Trinidad start playing on metal cans and barrels?",
+      "a": "Their drums were banned",
+      "w": [
+       "Wood cost too much",
+       "Barrels looked nicer",
+       "The governor ordered it"
+      ],
+      "lv": 4,
+      "x": "The British rulers feared drum signals and banned them. People switched to bamboo sticks and then to metal."
+     }
+    },
+    {
+     "id": "synthesizer",
+     "e": "🎛️",
+     "name": "Synthesizer",
+     "fact": "A synthesizer makes sound from electrical vibrations. In 1964 Robert Moog built the model that made electronic music popular.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What does a synthesizer make sound from?",
+       "a": "Electrical vibrations",
+       "w": [
+        "Stretched strings",
+        "A stream of air",
+        "Small hammers"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who built the famous synthesizer of the 1960s?",
+       "a": "Robert Moog",
+       "w": [
+        "Leon Theremin",
+        "Leo Fender",
+        "Adolphe Sax"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Whose music was on the 1968 album that made the synthesizer famous?",
+      "a": "Bach's",
+      "w": [
+       "Wagner's",
+       "Tchaikovsky's",
+       "Verdi's"
+      ],
+      "lv": 4,
+      "x": "\"Switched-On Bach\" by Wendy Carlos won three Grammys and proved that the synthesizer was a serious instrument."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

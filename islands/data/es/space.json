@@ -28,6 +28,17 @@
         "Unos 8 días"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llaman las zonas oscuras del Sol, algo más frías?",
+       "a": "Manchas solares",
+       "w": [
+        "Cráteres",
+        "Mares",
+        "Islas"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -68,6 +79,18 @@
         "Neptuno"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cuánto dura un año en Mercurio?",
+       "a": "88 días terrestres",
+       "w": [
+        "365 días terrestres",
+        "12 días terrestres",
+        "687 días terrestres"
+       ],
+       "x": "Mercurio es el más cercano al Sol y el más rápido de los planetas. El año de 687 días es el de Marte.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -108,6 +131,18 @@
         "Está hecho de lava"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De qué son las nubes de Venus?",
+       "a": "De ácido sulfúrico",
+       "w": [
+        "De vapor de agua",
+        "De polvo y arena",
+        "De metano"
+       ],
+       "x": "Las gotas de ácido tapan todo el planeta, así que la superficie solo la han visto radares y sondas.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 2,
@@ -148,6 +183,18 @@
         "Alrededor del 95 %"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué capa de la atmósfera está más cerca del suelo?",
+       "a": "La troposfera",
+       "w": [
+        "La estratosfera",
+        "La mesosfera",
+        "La termosfera"
+       ],
+       "x": "En la troposfera nace todo el tiempo atmosférico. Encima está la estratosfera, con la capa de ozono.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 3,
@@ -188,6 +235,17 @@
         "Doce"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llaman las zonas blancas de los polos de Marte?",
+       "a": "Casquetes polares",
+       "w": [
+        "Campos de nieve",
+        "Lagos de sal",
+        "Montes de nubes"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -228,6 +286,17 @@
         "La cara oculta de día"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué cubre la superficie de la Luna?",
+       "a": "Cráteres y polvo",
+       "w": [
+        "Hierba",
+        "Agua",
+        "Nubes"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 5,
@@ -272,7 +341,20 @@
         "Un océano",
         "La sombra de una luna"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "¿De qué está hecho sobre todo Júpiter?",
+       "a": "De hidrógeno y helio",
+       "w": [
+        "De hierro y roca",
+        "De hielo",
+        "De oxígeno y nitrógeno"
+       ],
+       "x": "Casi como el Sol, pero le falta masa para encenderse. Júpiter no tiene superficie sólida.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -313,6 +395,18 @@
         "Mercurio"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Por qué se dice que Saturno flotaría en el agua?",
+       "a": "Es menos denso que el agua",
+       "w": [
+        "Está hecho de madera",
+        "Lo sujetan sus anillos",
+        "Está hueco por dentro"
+       ],
+       "x": "Su densidad media es de unos 0,7 gramos por centímetro cúbico, menos que la del agua.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -353,6 +447,18 @@
         "Estrella"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Quién descubrió Urano en 1781?",
+       "a": "William Herschel",
+       "w": [
+        "Galileo Galilei",
+        "Isaac Newton",
+        "Nicolás Copérnico"
+       ],
+       "x": "Herschel creyó al principio que veía un cometa. Fue el primer planeta descubierto con telescopio.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -365,7 +471,8 @@
        "Está inclinado como la Tierra, 23°"
       ],
       "x": "Urano está inclinado casi 98°, así que rueda por su órbita como un barril. Cada polo tiene 42 años de luz solar y luego 42 años de oscuridad.",
-      "lv": 3
+      "lv": 3,
+      "o": 1
      }
     },
     {
@@ -393,6 +500,17 @@
         "Lo descubrieron unos astronautas"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿De qué color es Neptuno?",
+       "a": "Azul",
+       "w": [
+        "Rojo",
+        "Amarillo",
+        "Negro"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -405,7 +523,8 @@
        "Por una señal de radio"
       ],
       "x": "Urano no se movía como debía. Le Verrier calculó dónde tenía que estar un planeta oculto que tiraba de él, y en 1846 Galle encontró Neptuno casi exactamente allí.",
-      "lv": 3
+      "lv": 3,
+      "o": 1
      }
     },
     {
@@ -433,6 +552,18 @@
         "Diez"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama la mayor luna de Plutón?",
+       "a": "Caronte",
+       "w": [
+        "Titán",
+        "Fobos",
+        "Europa"
+       ],
+       "x": "Caronte mide la mitad que Plutón. Los dos se muestran siempre la misma cara.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 10,
@@ -473,6 +604,17 @@
         "Plutón"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De qué son los cuerpos del cinturón de asteroides?",
+       "a": "De roca y metal",
+       "w": [
+        "De gas",
+        "De fuego",
+        "De nubes"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 11,
@@ -518,6 +660,17 @@
         "Exactamente ocho"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué forma tiene nuestra galaxia?",
+       "a": "De espiral",
+       "w": [
+        "De bola",
+        "De cubo",
+        "De anillo"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -558,6 +711,18 @@
         "El Cisne"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cuántas estrellas se esconden en realidad tras el nombre de Estrella Polar?",
+       "a": "Tres",
+       "w": [
+        "Una",
+        "Siete",
+        "Cien"
+       ],
+       "x": "Una gran estrella amarilla y dos compañeras. Una de ellas se ve hasta con un telescopio pequeño.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -598,6 +763,18 @@
         "Escorpio"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué acompaña a Sirio por el espacio?",
+       "a": "Una enana blanca",
+       "w": [
+        "Un agujero negro",
+        "Un planeta con anillos",
+        "Un púlsar"
+       ],
+       "x": "Sirio B es del tamaño de la Tierra, pero su masa es casi la del Sol. Se vio por primera vez en 1862.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -638,6 +815,18 @@
         "Solo desde la Luna"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cuánto tarda más o menos en llegar la luz de la galaxia de Andrómeda?",
+       "a": "2,5 millones de años",
+       "w": [
+        "8 minutos",
+        "100 años",
+        "10 000 años"
+       ],
+       "x": "La vemos como era cuando en la Tierra vivían los antepasados de los humanos.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 15,
@@ -678,6 +867,17 @@
         "Todavía no hay ninguna"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿De qué nacen casi siempre los agujeros negros?",
+       "a": "De estrellas masivas",
+       "w": [
+        "De cometas",
+        "De planetas",
+        "De polvo lunar"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 16,
@@ -719,6 +919,17 @@
         "Cada 1000 años"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De qué es el núcleo de un cometa?",
+       "a": "De hielo y polvo",
+       "w": [
+        "De hierro",
+        "De vidrio",
+        "De lava fundida"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -764,6 +975,17 @@
         "Francia"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿A qué se parecía el Sputnik 1?",
+       "a": "A una bola con antenas",
+       "w": [
+        "A una pirámide",
+        "A un avión",
+        "A un paraguas"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -815,6 +1037,17 @@
        ],
        "x": "Gagarin se eyectó y bajó en paracaídas cerca de la aldea de Smélovka, junto a Engels, en la región de Sarátov. Los primeros en recibirlo fueron una mujer del lugar y su nieta.",
        "lv": 4
+      },
+      {
+       "q": "¿En qué mes voló Yuri Gagarin al espacio?",
+       "a": "En abril",
+       "w": [
+        "En mayo",
+        "En octubre",
+        "En enero"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -855,6 +1088,18 @@
         "«Estrella»"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Cuántos días casi completos pasó en el espacio Valentina Tereshkova?",
+       "a": "Tres",
+       "w": [
+        "Uno",
+        "Siete",
+        "Treinta"
+       ],
+       "x": "En junio de 1963 dio 48 vueltas a la Tierra. Sigue siendo la única mujer que ha volado sola en una misión.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 20,
@@ -895,6 +1140,17 @@
         "Unos 12 días"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué le gustaba pintar al cosmonauta Alekséi Leónov?",
+       "a": "El espacio y la Tierra",
+       "w": [
+        "Gatos",
+        "Retratos de reyes",
+        "Barcos en el puerto"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 21,
@@ -935,6 +1191,18 @@
         "Voyager 1"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Quién esperó a Armstrong y Aldrin en la órbita de la Luna?",
+       "a": "Michael Collins",
+       "w": [
+        "John Glenn",
+        "Alan Shepard",
+        "Jim Lovell"
+       ],
+       "x": "Collins se quedó en el Columbia y rodeó la Luna solo mientras sus compañeros paseaban por ella.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -975,6 +1243,18 @@
         "A unos 400 000 km"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama el primer módulo de la Estación Espacial Internacional?",
+       "a": "Zaryá",
+       "w": [
+        "Mir",
+        "Columbus",
+        "Vostok"
+       ],
+       "x": "En ruso significa «amanecer». Se lanzó en noviembre de 1998, y con él empezó el montaje. Columbus es el laboratorio europeo.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1020,6 +1300,18 @@
         "Solo los primeros minutos"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama el brillo que rodea al Sol en un eclipse total?",
+       "a": "Corona",
+       "w": [
+        "Halo",
+        "Arcoíris",
+        "Aureola de Saturno"
+       ],
+       "x": "Es cientos de veces más caliente que la superficie del Sol, pero tan tenue que normalmente no se ve.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1060,6 +1352,18 @@
         "Morada"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué fase de la Luna puede haber un eclipse lunar?",
+       "a": "En luna llena",
+       "w": [
+        "En luna nueva",
+        "En cuarto creciente",
+        "En cualquiera"
+       ],
+       "x": "La Tierra tiene que quedar entre el Sol y la Luna, y justo entonces hay luna llena.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 25,
@@ -1100,6 +1404,17 @@
         "Cuásar"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Sobre qué ciudad rusa explotó un meteoro en febrero de 2013?",
+       "a": "Cheliábinsk",
+       "w": [
+        "Moscú",
+        "Vladivostok",
+        "Sochi"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 26,
@@ -1140,6 +1455,18 @@
         "La Luna"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿En qué otro planeta, además de la Tierra, se han visto auroras?",
+       "a": "En Júpiter",
+       "w": [
+        "En Mercurio",
+        "En ninguno",
+        "En la luna Fobos"
+       ],
+       "x": "Júpiter tiene un campo magnético enorme, y sus auroras brillan siempre y más que las nuestras.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 27,
@@ -1180,6 +1507,17 @@
         "Un día"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama la fase en que se ve toda la cara de la Luna?",
+       "a": "Luna llena",
+       "w": [
+        "Luna nueva",
+        "Eclipse",
+        "Cuarto"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1219,6 +1557,17 @@
         "La Tierra se aleja del Sol"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Por qué hay estaciones en la Tierra?",
+       "a": "Por la inclinación del eje",
+       "w": [
+        "Por la fuerza del viento",
+        "Por la Luna",
+        "Por las nubes"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1264,6 +1613,17 @@
         "Es más barato"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Por quién se llama así el telescopio Hubble?",
+       "a": "Por el astrónomo Edwin Hubble",
+       "w": [
+        "Por un presidente de EE. UU.",
+        "Por el primer astronauta",
+        "Por una ciudad"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1304,6 +1664,18 @@
         "Es transparente"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué protege al telescopio James Webb del calor del Sol?",
+       "a": "Un escudo de cinco capas",
+       "w": [
+        "Una capa de hielo",
+        "La sombra de la Luna",
+        "Una cúpula de hierro"
+       ],
+       "x": "Es del tamaño de una pista de tenis. Por un lado hace calor y por el otro hay más de 200 grados bajo cero.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1344,6 +1716,18 @@
         "Un cohete"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cuántas ruedas tenía el vehículo lunar soviético Lunojod 1?",
+       "a": "Ocho",
+       "w": [
+        "Cuatro",
+        "Seis",
+        "Tres"
+       ],
+       "x": "Cada rueda tenía su motor, y por eso no se atascó en diez meses de trabajo.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 32,
@@ -1384,6 +1768,18 @@
         "El de un avión"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Con qué vaporiza rocas a distancia el róver Curiosity?",
+       "a": "Con un láser",
+       "w": [
+        "Con un martillo",
+        "Con una lupa",
+        "Con una linterna"
+       ],
+       "x": "El aparato ChemCam dispara a la roca y por el destello sabe de qué está hecha.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 33,
@@ -1424,6 +1820,18 @@
         "Una carta de Gagarin"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué año se lanzó la Voyager 1?",
+       "a": "En 1977",
+       "w": [
+        "En 1957",
+        "En 1997",
+        "En 2007"
+       ],
+       "x": "Vuela a 17 kilómetros por segundo, y su señal tarda casi un día en llegar.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 34,
@@ -1436,7 +1844,8 @@
        "Un mapa de la Tierra con las capitales"
       ],
       "x": "El disco chapado en oro guarda saludos en 55 idiomas, música, sonidos de la naturaleza e imágenes. Su tapa muestra cómo reproducirlo y dónde está la Tierra.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -1465,6 +1874,17 @@
        ],
        "x": "Los cohetes despegan en Florida, pero las misiones se dirigen desde el Control de Misión de Houston. Por eso los astronautas decían «Houston» por radio.",
        "lv": 2
+      },
+      {
+       "q": "¿Qué empresa de cohetes, además de la NASA, lanza desde Cabo Cañaveral y hace aterrizar allí sus propulsores?",
+       "a": "SpaceX",
+       "w": [
+        "Airbus",
+        "Boeing Air",
+        "Toyota"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 35,
@@ -1510,6 +1930,18 @@
         "Zond 5"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Por qué la cara oculta de la Luna es buena para escuchar el espacio?",
+       "a": "No llega el ruido de la Tierra",
+       "w": [
+        "Allí hay aire",
+        "Allí hace más calor",
+        "Las montañas son más altas"
+       ],
+       "x": "La Luna tapa las ondas de nuestras emisoras, y por eso se sueña con poner allí un radiotelescopio.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1550,6 +1982,18 @@
         "Una por semana"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo se llaman las mareas más fuertes, en luna nueva y llena?",
+       "a": "Mareas vivas",
+       "w": [
+        "Mareas muertas",
+        "Mareas polares",
+        "Mareas rojas"
+       ],
+       "x": "El Sol y la Luna tiran en la misma línea. Las más débiles, en los cuartos, son las mareas muertas.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1590,6 +2034,17 @@
         "Skylab"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿En qué iban por la Luna los astronautas del Apolo 15?",
+       "a": "En un coche eléctrico",
+       "w": [
+        "En bicicleta",
+        "En trineo",
+        "En un tanque"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1630,6 +2085,18 @@
         "Casi el mismo"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué pasa con la distancia entre la Tierra y la Luna?",
+       "a": "Crece 4 cm al año",
+       "w": [
+        "Baja un metro al año",
+        "No cambia",
+        "Crece un km al año"
+       ],
+       "x": "Las mareas frenan la Tierra y alejan la Luna. La distancia se mide con láser.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1670,6 +2137,18 @@
         "Rojo, como Marte"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Se puede ver de noche un arcoíris de luz de luna?",
+       "a": "Sí, pero es pálido",
+       "w": [
+        "No, nunca",
+        "Sí, más vivo que de día",
+        "Solo en la Luna"
+       ],
+       "x": "Se ve junto a cascadas en luna llena. Al ojo le parece casi blanco.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 40,
@@ -1710,6 +2189,17 @@
         "Bajo las huellas de los astronautas"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿De dónde salió el hielo de los cráteres oscuros de la Luna?",
+       "a": "En parte, de cometas",
+       "w": [
+        "De ríos lunares",
+        "De las nubes",
+        "Lo llevó la gente"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1755,6 +2245,18 @@
         "Unas 100 veces"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué profundidad alcanzan los Valles Marineris de Marte?",
+       "a": "Unos 7 kilómetros",
+       "w": [
+        "Unos 100 metros",
+        "Unos 70 kilómetros",
+        "Un kilómetro"
+       ],
+       "x": "Son casi cuatro veces más profundos que el Gran Cañón.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1795,6 +2297,18 @@
         "Caronte y Nix"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cuánto marcaría en Marte una báscula terrestre con una persona de 60 kilos?",
+       "a": "Unos 23 kilos",
+       "w": [
+        "Unos 60 kilos",
+        "Unos 100 kilos",
+        "Unos 5 kilos"
+       ],
+       "x": "La gravedad de Marte es el 38 % de la terrestre.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1835,6 +2349,18 @@
         "Júpiter"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué sondas soviéticas fueron las primeras en posarse en Venus y mandar fotos?",
+       "a": "Las Venera",
+       "w": [
+        "Las Vega",
+        "Las Luna",
+        "Las Mars"
+       ],
+       "x": "En 1970 la Venera 7 fue la primera en enviar datos desde el suelo, y en 1975 la Venera 9 mandó una imagen.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1875,6 +2401,17 @@
         "Por sus lagos de metano"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿A qué comida se parece Ío, la luna moteada de Júpiter?",
+       "a": "A una pizza",
+       "w": [
+        "A una sandía",
+        "A una tortita",
+        "A un dónut"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1915,6 +2452,18 @@
         "Marte"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué luna de Saturno se parece a la Estrella de la Muerte por su enorme cráter?",
+       "a": "Mimas",
+       "w": [
+        "Titán",
+        "Encélado",
+        "Jápeto"
+       ],
+       "x": "El cráter Herschel mide un tercio del ancho de Mimas. La foto es de 1980, después de la película.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1955,6 +2504,17 @@
         "Isaac Newton"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De qué está cubierta Europa, la luna de Júpiter?",
+       "a": "De hielo",
+       "w": [
+        "De lava",
+        "De arena",
+        "De bosque"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -2000,6 +2560,18 @@
         "46 000 millones de años"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Por qué son rojas las gigantes rojas?",
+       "a": "Su superficie es más fría",
+       "w": [
+        "Están oxidadas",
+        "Están cerca de nosotros",
+        "Son muy jóvenes"
+       ],
+       "x": "El color de una estrella depende de su temperatura: las rojas son las más frías y las azules, las más calientes.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -2040,6 +2612,18 @@
         "Un anillo de Saturno"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué metal se cree que nace al chocar estrellas de neutrones?",
+       "a": "El oro",
+       "w": [
+        "El litio",
+        "El aluminio",
+        "El sodio"
+       ],
+       "x": "En 2017 se observó un choque así y se hallaron rastros de elementos pesados.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -2080,6 +2664,18 @@
         "Betelgeuse"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿A cuántos años luz está más o menos la estrella Próxima Centauri?",
+       "a": "A algo más de cuatro",
+       "w": [
+        "A algo menos de uno",
+        "A unos cuarenta",
+        "A unos mil"
+       ],
+       "x": "Nuestras naves más rápidas tardarían decenas de miles de años en recorrerlos.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -2120,6 +2716,17 @@
         "100"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué cazador lleva un cinturón de tres estrellas?",
+       "a": "Orión",
+       "w": [
+        "Perseo",
+        "Hércules",
+        "Casiopea"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -2160,6 +2767,17 @@
         "WOW-1, «la señal Wow!»"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Con qué construcción junto al mar se compara un púlsar?",
+       "a": "Con un faro",
+       "w": [
+        "Con un muelle",
+        "Con un ancla",
+        "Con una presa"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -2200,6 +2818,17 @@
         "Ninguno"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo se suelen encontrar planetas de otras estrellas?",
+       "a": "Baja la luz de la estrella",
+       "w": [
+        "Por mensajes de radio de allí",
+        "Por el color del cielo",
+        "Por sus volcanes"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 53,

@@ -28,6 +28,17 @@
         "Piña y pollo"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿En qué horno se hace la auténtica pizza napolitana?",
+       "a": "En uno de leña",
+       "w": [
+        "En uno solar",
+        "En un microondas",
+        "En uno de vapor"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -68,6 +79,17 @@
         "De trigo sarraceno"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué pasta parece mariposas?",
+       "a": "Farfalle",
+       "w": [
+        "Penne",
+        "Espaguetis",
+        "Rigatoni"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -108,6 +130,17 @@
         "Lampante"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De qué color es una aceituna muy madura?",
+       "a": "Negra o morada",
+       "w": [
+        "Amarilla viva",
+        "Blanca",
+        "Azul"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 2,
@@ -148,6 +181,18 @@
         "El jengibre"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué significa «paella» en valenciano?",
+       "a": "Sartén",
+       "w": [
+        "Arroz",
+        "Fiesta",
+        "Fuego"
+       ],
+       "x": "Viene del latín «patella». Se hace en una sartén ancha y plana para que el arroz quede en capa fina.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 3,
@@ -188,6 +233,17 @@
         "Parmesano"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué se mojan los bizcochos del tiramisú?",
+       "a": "En café",
+       "w": [
+        "En leche",
+        "En sirope de rosas",
+        "En té con limón"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -228,6 +284,18 @@
         "Unos 200 kg"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cuánto madura como mínimo el auténtico parmesano?",
+       "a": "12 meses",
+       "w": [
+        "12 días",
+        "3 meses",
+        "10 años"
+       ],
+       "x": "Lo normal son dos o tres años. Un experto revisa cada pieza dándole golpecitos con un martillo.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 5,
@@ -273,6 +341,17 @@
         "«Mañana»"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué masa lleva un cruasán?",
+       "a": "Hojaldrada",
+       "w": [
+        "Quebrada",
+        "De tortitas",
+        "De pasta fresca"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -313,6 +392,18 @@
         "Unos 600 000 millones"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué significa en francés «baguette»?",
+       "a": "Varita",
+       "w": [
+        "Leño",
+        "Pan",
+        "Corteza"
+       ],
+       "x": "La misma palabra vale para la batuta, la varita mágica y los palillos de comer.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -353,6 +444,18 @@
         "Tortitas"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Con qué se hace la fondue, además de queso?",
+       "a": "Con vino blanco",
+       "w": [
+        "Con zumo de tomate",
+        "Con cerveza",
+        "Con caldo"
+       ],
+       "x": "El ácido del vino evita que el queso haga grumos y lo deja elástico.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -393,6 +496,17 @@
         "Aceite de oliva"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué son los «chips» del fish and chips inglés?",
+       "a": "Patatas fritas de sartén",
+       "w": [
+        "Patatas de bolsa",
+        "Picatostes",
+        "Aros de cebolla"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -433,6 +547,18 @@
         "El huevo en polvo"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Quién añadió primero leche condensada al chocolate en 1875?",
+       "a": "Daniel Peter",
+       "w": [
+        "Rodolphe Lindt",
+        "Milton Hershey",
+        "Philippe Suchard"
+       ],
+       "x": "Su vecino Henri Nestlé hacía productos de leche. De su trabajo creció una empresa famosa.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 10,
@@ -473,6 +599,17 @@
         "A una moneda"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Con qué se suelen rellenar los blinis en una mesa de fiesta?",
+       "a": "Con caviar",
+       "w": [
+        "Con fideos",
+        "Con palomitas",
+        "Con lentejas"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 11,
@@ -518,6 +655,17 @@
         "Tempura"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama la pasta verde y picante del sushi?",
+       "a": "Wasabi",
+       "w": [
+        "Miso",
+        "Curry",
+        "Guacamole"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -558,6 +706,17 @@
         "Kiichiro Toyoda"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Qué hay siempre en un cuenco de ramen?",
+       "a": "Fideos y caldo",
+       "w": [
+        "Arroz y pescado",
+        "Pan y queso",
+        "Patata y cebolla"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -598,6 +757,17 @@
         "Se secan verduras al sol"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué col se usa más para el kimchi?",
+       "a": "La col china",
+       "w": [
+        "La coliflor",
+        "La col de Bruselas",
+        "La lombarda"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -638,6 +808,17 @@
         "Desde la costa del Báltico"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama la pasta rellena italiana de forma cuadrada?",
+       "a": "Raviolis",
+       "w": [
+        "Gyozas",
+        "Empanadas",
+        "Wantán"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 15,
@@ -678,6 +859,18 @@
         "Paneer"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué país el curry con arroz se llama «kare raisu» y se come en el colegio?",
+       "a": "En Japón",
+       "w": [
+        "En Egipto",
+        "En China",
+        "En Turquía"
+       ],
+       "x": "Lo llevaron marinos británicos en el siglo XIX. Hoy es uno de los platos caseros más comunes de Japón.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 16,
@@ -718,6 +911,18 @@
         "Crece a la sombra"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Adónde tiraron los colonos cientos de cajas de té en el Motín de Boston?",
+       "a": "Al mar",
+       "w": [
+        "Al fuego",
+        "A un pozo",
+        "A la nieve"
+       ],
+       "x": "En 1773 lanzaron 342 cajas en protesta por un impuesto británico.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -763,6 +968,18 @@
         "Unas 300 000"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Quién enseñó a los franceses a comer patatas poniendo soldados a vigilar un campo?",
+       "a": "Antoine Parmentier",
+       "w": [
+        "Luis XIV",
+        "Auguste Escoffier",
+        "Napoleón"
+       ],
+       "x": "De noche quitaban la guardia. Los campesinos pensaron que allí crecía algo valioso y se llevaban las patatas.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -803,6 +1020,17 @@
         "Los prohibió la Iglesia"
        ],
        "lv": 2
+      },
+      {
+       "q": "En italiano el tomate es «pomodoro». ¿Qué significa?",
+       "a": "Manzana de oro",
+       "w": [
+        "Corazón rojo",
+        "Sol de verano",
+        "Fruta de mar"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -843,6 +1071,18 @@
         "Como comida para pájaros"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Dónde crecen los frutos del cacao?",
+       "a": "En el propio tronco",
+       "w": [
+        "Bajo tierra",
+        "En la hierba",
+        "En las lianas"
+       ],
+       "x": "Unas mazorcas grandes cuelgan del tronco y de las ramas gruesas. Cada una tiene de 20 a 60 granos.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 20,
@@ -883,6 +1123,17 @@
         "Naan"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama la papilla italiana de harina de maíz?",
+       "a": "Polenta",
+       "w": [
+        "Risotto",
+        "Ñoquis",
+        "Lasaña"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 21,
@@ -923,6 +1174,17 @@
         "La pimienta negra"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿De qué color es la vaina de vainilla ya curada?",
+       "a": "Marrón oscuro",
+       "w": [
+        "Amarilla viva",
+        "Blanca",
+        "Roja"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -963,6 +1225,17 @@
         "Vietnam"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué se añade al espresso para hacer un capuchino?",
+       "a": "Leche con espuma",
+       "w": [
+        "Zumo de limón",
+        "Agua fría",
+        "Helado"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1008,6 +1281,18 @@
         "Pimienta mezclada con sal"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué navegante llegó a la India por mar en 1498 en busca de pimienta?",
+       "a": "Vasco da Gama",
+       "w": [
+        "Cristóbal Colón",
+        "Hernán Cortés",
+        "Américo Vespucio"
+       ],
+       "x": "El viaje abrió a Portugal la ruta de las especias. Colón también las buscaba, pero dio con América.",
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1048,6 +1333,18 @@
         "La planta casi se ha extinguido"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cuántas flores hacen falta más o menos para un gramo de azafrán?",
+       "a": "Unas 150",
+       "w": [
+        "Unas 5",
+        "Unas 20",
+        "Unas 10 000"
+       ],
+       "x": "Cada flor tiene solo tres hebras rojas. Por eso el azafrán es carísimo, y el de La Mancha es muy famoso.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 25,
@@ -1088,6 +1385,17 @@
         "En Madagascar"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Con qué postre español se espolvorea canela?",
+       "a": "Arroz con leche",
+       "w": [
+        "Flan de huevo",
+        "Turrón duro",
+        "Helado de limón"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 26,
@@ -1128,6 +1436,17 @@
         "El tanino"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué calma mejor el picor del chile?",
+       "a": "La leche",
+       "w": [
+        "El agua",
+        "El té",
+        "El refresco"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 27,
@@ -1168,6 +1487,17 @@
         "Moliendo conchas"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué mar de Israel y Jordania es famoso por su sal?",
+       "a": "El mar Muerto",
+       "w": [
+        "El mar Rojo",
+        "El mar Negro",
+        "El mar Báltico"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1208,6 +1538,17 @@
         "Savia de los tallos"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cómo indica una abeja a las demás dónde están las flores?",
+       "a": "Con un baile",
+       "w": [
+        "Con olor a miel",
+        "Con una canción",
+        "Volando muy alto"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1253,6 +1594,17 @@
         "El aceite"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se da la vuelta a una tortilla de patatas?",
+       "a": "Con un plato encima",
+       "w": [
+        "Con unas pinzas",
+        "Con dos cucharas",
+        "Soplando fuerte"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1292,6 +1644,17 @@
         "Cataluña"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama la crema fría cordobesa, más espesa que el gazpacho?",
+       "a": "Salmorejo",
+       "w": [
+        "Ajoblanco",
+        "Cocido",
+        "Pisto"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1331,6 +1694,17 @@
         "En miel con limón"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿De qué se hace la masa de los churros?",
+       "a": "De harina, agua y sal",
+       "w": [
+        "De huevo, nata y miel",
+        "De patata y leche",
+        "De arroz molido"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1370,6 +1744,18 @@
         "Cancún"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De qué lengua viene la palabra «mole»?",
+       "a": "Del náhuatl",
+       "w": [
+        "Del maya",
+        "Del latín",
+        "Del quechua"
+       ],
+       "lv": 4,
+       "x": "Viene de «molli», que significa «salsa». De ahí sale también «guacamole», salsa de aguacate.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1409,6 +1795,17 @@
         "Colombia"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué verdura cruda cortada en tiras lleva casi siempre el ceviche peruano?",
+       "a": "Cebolla morada",
+       "w": [
+        "Zanahoria",
+        "Berenjena",
+        "Col lombarda"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1448,6 +1845,18 @@
         "La magdalena"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama el dulce de leche en México, hecho con leche de cabra?",
+       "a": "Cajeta",
+       "w": [
+        "Manjar",
+        "Arequipe",
+        "Natilla"
+       ],
+       "lv": 3,
+       "x": "Es típica de Celaya. «Manjar» se dice en Chile y «arequipe», en Colombia.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1492,6 +1901,18 @@
         "Carne picada"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué significa en georgiano «puri» en «jachapuri»?",
+       "a": "Pan",
+       "w": [
+        "Queso",
+        "Barca",
+        "Fuego"
+       ],
+       "x": "«Jacho» es un queso fresco y «puri», pan.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1532,6 +1953,17 @@
         "Berenjena"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo debe quedar el arroz de un buen pilaf?",
+       "a": "Suelto",
+       "w": [
+        "Pegajoso",
+        "Dulce",
+        "Crudo"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1572,6 +2004,17 @@
         "Tkemali"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo se suele comer el hummus?",
+       "a": "Mojando pan de pita",
+       "w": [
+        "Con una pajita",
+        "Cortado con cuchillo",
+        "Asado en un palo"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1612,6 +2055,18 @@
         "Semillas de amapola"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué ciudad turca, capital del pistacho, hace el baklava más famoso?",
+       "a": "Gaziantep",
+       "w": [
+        "Ankara",
+        "Antalya",
+        "Esmirna"
+       ],
+       "x": "Fue el primer producto turco con nombre protegido en la Unión Europea.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1652,6 +2107,17 @@
         "Fiesta"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿En qué se tiene la carne de las brochetas antes de asarla?",
+       "a": "En adobo",
+       "w": [
+        "En masa",
+        "En harina",
+        "En azúcar"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 40,
@@ -1692,6 +2158,17 @@
         "Turquía"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿A qué se parece la churchjela?",
+       "a": "A una vela con bultos",
+       "w": [
+        "A una tortita",
+        "A un cubito de hielo",
+        "A una estrella"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1737,6 +2214,17 @@
         "La sal y el azúcar"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué despierta antes a la levadura en agua tibia?",
+       "a": "El azúcar",
+       "w": [
+        "La sal",
+        "El vinagre",
+        "El bicarbonato"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1777,6 +2265,18 @@
         "En la India"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cuántas veces crece un grano de maíz al hacerse palomita?",
+       "a": "De 20 a 50 veces",
+       "w": [
+        "2 veces",
+        "5 veces",
+        "1000 veces"
+       ],
+       "x": "A unos 180 grados el vapor rompe la cáscara y el almidón se queda en forma de espuma.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1817,6 +2317,18 @@
         "Espuma"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué hay en la yema que une el aceite y el agua de la mayonesa?",
+       "a": "Lecitina",
+       "w": [
+        "Gluten",
+        "Cafeína",
+        "Almidón"
+       ],
+       "x": "Una punta de la molécula se agarra al agua y la otra a la grasa.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1857,6 +2369,17 @@
         "Sal para el pescado"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama el azúcar cocido hasta quedar dorado?",
+       "a": "Caramelo",
+       "w": [
+        "Mermelada",
+        "Melaza",
+        "Merengue"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1897,6 +2420,18 @@
         "El queso se seca en una rejilla"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De qué animal es la leche de la auténtica «mozzarella di bufala»?",
+       "a": "De búfala",
+       "w": [
+        "De cabra",
+        "De oveja",
+        "De camella"
+       ],
+       "x": "Se hace en Campania, cerca de Nápoles. Es más tierna y grasa que la de vaca.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1937,6 +2472,17 @@
         "Natillas"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿A qué oso de los cuentos le encanta la mermelada de naranja?",
+       "a": "A Paddington",
+       "w": [
+        "A Winnie the Pooh",
+        "A Baloo",
+        "A Yogui"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1953,6 +2499,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Sabores de cinco continentes",
+   "n": 1,
+   "items": [
+    {
+     "id": "tacos",
+     "e": "🌮",
+     "name": "Tacos",
+     "fact": "Un taco es una tortilla doblada con relleno. En México se comían mucho antes de llegar los españoles, con carne, pescado, frijoles y salsa.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué país vienen los tacos?",
+       "a": "De México",
+       "w": [
+        "De Italia",
+        "De la India",
+        "De Grecia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué harina son las tortillas tradicionales de los tacos?",
+       "a": "De maíz",
+       "w": [
+        "De centeno",
+        "De alforfón",
+        "De arroz"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué plato influyó en los tacos al pastor, con carne cortada de un asador vertical?",
+      "a": "El shawarma árabe",
+      "w": [
+       "La porchetta italiana",
+       "El pollo asado",
+       "El pato pekinés"
+      ],
+      "lv": 4,
+      "x": "La técnica la llevaron a México inmigrantes del Líbano, y allí se añadieron chile y piña."
+     }
+    },
+    {
+     "id": "arepas",
+     "e": "🫓",
+     "name": "Arepas",
+     "fact": "La arepa es un pan redondo y plano de maíz. En Venezuela y Colombia se come a cualquier hora, sola o rellena.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué se hacen las arepas?",
+       "a": "De maíz",
+       "w": [
+        "De trigo",
+        "De patata",
+        "De arroz"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué dos países tienen la arepa como plato de cada día?",
+       "a": "Venezuela y Colombia",
+       "w": [
+        "Chile y Uruguay",
+        "España y Portugal",
+        "México y Cuba"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿De qué está rellena la arepa reina pepiada?",
+      "a": "De pollo y aguacate",
+      "w": [
+       "De queso y membrillo",
+       "De atún y tomate",
+       "De carne y plátano"
+      ],
+      "lv": 4,
+      "x": "Es un clásico de Caracas. Se creó en honor de Susana Duijm, la venezolana que ganó Miss Mundo en 1955."
+     }
+    },
+    {
+     "id": "couscous",
+     "e": "🥘",
+     "name": "Cuscús",
+     "fact": "El cuscús son bolitas diminutas de sémola. En Marruecos, Argelia y Túnez se cuece al vapor desde hace unos mil años.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿En qué parte del mundo es el cuscús un plato principal?",
+       "a": "En el norte de África",
+       "w": [
+        "En el norte de Europa",
+        "En Australia",
+        "En Sudamérica"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué se hace el cuscús?",
+       "a": "De trigo",
+       "w": [
+        "De patata",
+        "De guisantes",
+        "De arroz"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llama la olla de barro con tapa alta para el guiso del cuscús?",
+      "a": "Tajín",
+      "w": [
+       "Caldero",
+       "Wok",
+       "Paellera"
+      ],
+      "lv": 3,
+      "x": "El vapor sube a la tapa en forma de cono, se enfría y baja, así que la comida queda jugosa."
+     }
+    },
+    {
+     "id": "feijoada",
+     "e": "🫘",
+     "name": "Feijoada",
+     "fact": "La feijoada es un guiso espeso de alubias negras con carne. En Brasil la comen los sábados con arroz y rodajas de naranja.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué se hace la feijoada?",
+       "a": "De alubias negras",
+       "w": [
+        "De col",
+        "De calabaza",
+        "De lentejas"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿De qué país es la feijoada el plato nacional?",
+       "a": "De Brasil",
+       "w": [
+        "De México",
+        "De Argentina",
+        "De Cuba"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué fruta acompaña la feijoada?",
+      "a": "La naranja",
+      "w": [
+       "El plátano",
+       "La piña",
+       "La manzana"
+      ],
+      "lv": 4,
+      "x": "Su zumo ácido alivia un plato tan graso, y la vitamina C ayuda a aprovechar el hierro de las alubias."
+     }
+    },
+    {
+     "id": "pavlova",
+     "e": "🍰",
+     "name": "Tarta Pávlova",
+     "fact": "Esta tarta de merengue crujiente con nata y frutas lleva el nombre de la bailarina rusa Anna Pávlova. Ella actuó en Australia y Nueva Zelanda en los años 20.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿En honor de quién se llama así la tarta Pávlova?",
+       "a": "De una bailarina",
+       "w": [
+        "De una cocinera",
+        "De una reina",
+        "De una cantante"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué es la base de la tarta Pávlova?",
+       "a": "De claras batidas",
+       "w": [
+        "De masa quebrada",
+        "De requesón",
+        "De miel"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué dos países discuten quién inventó la tarta Pávlova?",
+      "a": "Australia y Nueva Zelanda",
+      "w": [
+       "Rusia y Francia",
+       "Inglaterra y Escocia",
+       "EE. UU. y Canadá"
+      ],
+      "lv": 3,
+      "x": "Los dos la hacen por Navidad. Los autores del diccionario de Oxford hallaron una receta temprana en Nueva Zelanda."
+     }
+    },
+    {
+     "id": "maple",
+     "e": "🍁",
+     "name": "Sirope de arce",
+     "fact": "El sirope de arce se hace cociendo la savia del arce azucarero al final del invierno. De cuarenta litros de savia sale solo uno de sirope.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué país hace más sirope de arce?",
+       "a": "Canadá",
+       "w": [
+        "Rusia",
+        "Suecia",
+        "Japón"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuánta savia hace falta para un litro de sirope de arce?",
+       "a": "Unos 40 litros",
+       "w": [
+        "Unos 2 litros",
+        "Unos 5 litros",
+        "Unos 1000 litros"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué robaron de un almacén de Quebec en 2011 y 2012?",
+      "a": "3000 toneladas de sirope",
+      "w": [
+       "3000 quesos enteros",
+       "Semillas de arce",
+       "Una receta antigua"
+      ],
+      "lv": 4,
+      "x": "Quebec guarda una reserva estratégica de sirope. Durante meses los ladrones lo cambiaron por agua y se llevaron 18 millones de dólares."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "La cocina y sus secretos",
+   "n": 1,
+   "items": [
+    {
+     "id": "michelin",
+     "e": "⭐",
+     "name": "Estrellas Michelin",
+     "fact": "Las estrellas las dan inspectores secretos. Van como clientes normales, pagan la cuenta y no dicen quiénes son.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Cuántas estrellas Michelin puede tener como máximo un restaurante?",
+       "a": "Tres",
+       "w": [
+        "Una",
+        "Cinco",
+        "Diez"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo van a los restaurantes los inspectores de Michelin?",
+       "a": "En secreto, como clientes",
+       "w": [
+        "Con una banda de música",
+        "Con cocineros amigos",
+        "Solo los viernes"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué ciudad del mundo tiene más restaurantes con estrella Michelin?",
+      "a": "Tokio",
+      "w": [
+       "Londres",
+       "Roma",
+       "Nueva York"
+      ],
+      "lv": 4,
+      "x": "Lleva muchos años por delante incluso de París. Allí ganan estrellas hasta locales de ocho asientos."
+     }
+    },
+    {
+     "id": "chefhat",
+     "e": "👨‍🍳",
+     "name": "Gorro de cocinero",
+     "fact": "El gorro alto y blanco del chef se llama toque. Cubre el pelo, y antes su altura mostraba quién mandaba en la cocina.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Para qué lleva gorro el cocinero?",
+       "a": "Para que no caiga pelo en la comida",
+       "w": [
+        "Para no pasar frío en la cocina",
+        "Para que lo vean los clientes",
+        "Para guardar la cuchara"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué color es el gorro tradicional de cocinero?",
+       "a": "Blanco",
+       "w": [
+        "Negro",
+        "Rojo",
+        "Verde"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cuántas formas de cocinar huevos representan los pliegues del gorro de chef?",
+      "a": "Cien",
+      "w": [
+       "Siete",
+       "Doce",
+       "Mil"
+      ],
+      "lv": 4,
+      "x": "Según la tradición debe tener cien pliegues, uno por cada receta de huevos que sabe el chef."
+     }
+    },
+    {
+     "id": "fork_table",
+     "e": "🍴",
+     "name": "Tenedor",
+     "fact": "El tenedor llegó tarde a Europa occidental, desde Bizancio. Durante mucho tiempo pareció inútil: ¿para qué, si hay dedos y cuchillo?",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Con qué comían los europeos antes del tenedor?",
+       "a": "Con manos, cuchillo y cuchara",
+       "w": [
+        "Con palillos de madera",
+        "Con pinzas",
+        "Con pajitas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De dónde llegó el tenedor a Italia?",
+       "a": "De Bizancio",
+       "w": [
+        "De China",
+        "De México",
+        "De Inglaterra"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Para qué comida empezaron los italianos a apreciar el tenedor?",
+      "a": "Para la pasta",
+      "w": [
+       "Para la sopa",
+       "Para el queso",
+       "Para los pasteles"
+      ],
+      "lv": 3,
+      "x": "La pasta caliente y resbaladiza es difícil de comer con las manos, pero se enrolla bien en las púas."
+     }
+    },
+    {
+     "id": "chopsticks",
+     "e": "🥢",
+     "name": "Palillos chinos",
+     "fact": "Con palillos se come en China, Japón, Corea y Vietnam. En China son largos, en Japón cortos y puntiagudos y en Corea muchas veces de metal.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿En qué país se inventaron los palillos para comer?",
+       "a": "En China",
+       "w": [
+        "En Japón",
+        "En Corea",
+        "En Tailandia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué país los palillos suelen ser de metal?",
+       "a": "En Corea",
+       "w": [
+        "En Japón",
+        "En China",
+        "En Vietnam"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué en Japón no se clavan los palillos de pie en el arroz?",
+      "a": "Se hace en los funerales",
+      "w": [
+       "Estropea el arroz",
+       "Significa «más»",
+       "Así se pide la cuenta"
+      ],
+      "lv": 4,
+      "x": "Un cuenco de arroz con los palillos clavados se pone ante el altar de un difunto, así que en la mesa es mal augurio."
+     }
+    },
+    {
+     "id": "fermentation",
+     "e": "🥒",
+     "name": "Fermentación",
+     "fact": "Al fermentar, las bacterias convierten el azúcar en ácido y la comida se conserva. Así salen el yogur, el chucrut, el kéfir y muchas aceitunas.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Quién convierte la col en chucrut?",
+       "a": "Las bacterias",
+       "w": [
+        "Las levaduras",
+        "Las hormigas",
+        "Las abejas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué el chucrut no se estropea?",
+       "a": "El ácido frena la podredumbre",
+       "w": [
+        "La col se queda dormida",
+        "La sal se hace hielo",
+        "Absorbe el frío"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué bebida de los pastores del Cáucaso se hace con «granos» de bacterias y levaduras?",
+      "a": "El kéfir",
+      "w": [
+       "La horchata",
+       "La sidra",
+       "El mate"
+      ],
+      "lv": 3,
+      "x": "Los granos fueron un secreto durante mucho tiempo. A principios del siglo XX Irina Sájarova los llevó a Moscú."
+     }
+    },
+    {
+     "id": "umami",
+     "e": "🍄",
+     "name": "Umami",
+     "fact": "El umami es el quinto sabor, también llamado sabroso. Está en el queso, el tomate, las setas, el jamón y la salsa de soja.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué número tiene el umami entre los sabores básicos?",
+       "a": "El quinto",
+       "w": [
+        "El segundo",
+        "El tercero",
+        "El décimo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué tiene mucho sabor umami?",
+       "a": "Las setas y el queso",
+       "w": [
+        "El azúcar",
+        "El limón",
+        "El agua"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿De qué sacó el sabor umami el químico japonés Kikunae Ikeda en 1908?",
+      "a": "De algas",
+      "w": [
+       "De huevas",
+       "De arroz",
+       "De té verde"
+      ],
+      "lv": 4,
+      "x": "Se preguntó por qué estaba tan rico el dashi, un caldo de alga kombu. Encontró en él glutamato."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

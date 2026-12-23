@@ -28,6 +28,18 @@
         "Wien"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welches Werk von Bach handelt von einem Getränk?",
+       "a": "Die Kaffeekantate",
+       "w": [
+        "Die Teemesse",
+        "Die Weinfuge",
+        "Der Milchchoral"
+       ],
+       "x": "Darin schimpft ein Vater über die Kaffeelust seiner Tochter. Sie will auf alles verzichten, nur nicht auf ihre drei Schälchen am Tag.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -68,6 +80,18 @@
         "München"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie hieß Mozarts Schwester, auch ein Wunderkind?",
+       "a": "Nannerl",
+       "w": [
+        "Constanze",
+        "Clara",
+        "Elise"
+       ],
+       "x": "Maria Anna, genannt Nannerl, trat mit ihrem Bruder vor Königen auf. Constanze war Mozarts Frau.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -108,6 +132,17 @@
         "41"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welches Stück von Beethoven lernt fast jeder Klavierschüler?",
+       "a": "Für Elise",
+       "w": [
+        "Türkischer Marsch",
+        "Hummelflug",
+        "Clair de Lune"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 2,
@@ -148,6 +183,18 @@
         "Kinderszenen"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchem Jahr wurde Der Nussknacker uraufgeführt?",
+       "a": "1892",
+       "w": [
+        "1812",
+        "1853",
+        "1917"
+       ],
+       "x": "Das war im Mariinski-Theater in Sankt Petersburg. Erst kam er mäßig an, heute kehrt er jeden Winter auf Bühnen in aller Welt zurück.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 3,
@@ -188,6 +235,17 @@
         "Das Cembalo"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welcher Stadt lebte und lehrte Vivaldi?",
+       "a": "In Venedig",
+       "w": [
+        "In Rom",
+        "In Mailand",
+        "In Neapel"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -228,6 +286,18 @@
         "„Der Mond ist aufgegangen“"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welches Werk schrieb Brahms auf deutsche Bibeltexte?",
+       "a": "Ein deutsches Requiem",
+       "w": [
+        "Die Schöpfung",
+        "Die Winterreise",
+        "Das Weihnachtsoratorium"
+       ],
+       "lv": 3,
+       "x": "Er stellte die Texte aus der Lutherbibel selbst zusammen. Die Schöpfung ist von Haydn, die Winterreise von Schubert.",
+       "n": 1
       }
      ],
      "qh": {
@@ -272,6 +342,17 @@
         "Holzkasten"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was schlägt im Klavier auf die Saiten?",
+       "a": "Hämmerchen",
+       "w": [
+        "Die Finger",
+        "Ein Bogen",
+        "Federn"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -312,6 +393,17 @@
         "Aus Menschenhaar"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welches Instrument sieht aus wie eine Geige, ist aber etwas größer und tiefer?",
+       "a": "Die Bratsche",
+       "w": [
+        "Die Klarinette",
+        "Die Harfe",
+        "Die Laute"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -352,6 +444,17 @@
         "Streicher"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche Musik ist ohne Saxofon kaum vorstellbar?",
+       "a": "Jazz",
+       "w": [
+        "Hymnen",
+        "Choräle",
+        "Wiegenlieder"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -392,6 +495,18 @@
         "Auf Schiffen"
        ],
        "lv": 1
+      },
+      {
+       "q": "In welchem Land steht die größte Orgel der Welt, die von Atlantic City?",
+       "a": "In den USA",
+       "w": [
+        "In Deutschland",
+        "In Frankreich",
+        "In Italien"
+       ],
+       "x": "Die Orgel in der Boardwalk Hall hat über 33.000 Pfeifen, aber heute klingen nicht alle. In Deutschland steht die größte im Passauer Dom.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -432,6 +547,17 @@
         "Um Feuer anzufachen"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchem Gebirge ist das Alphorn zu Hause?",
+       "a": "In den Alpen",
+       "w": [
+        "Im Harz",
+        "In den Anden",
+        "Im Ural"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -471,6 +597,17 @@
         "Robert Moog"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was steuert Lautstärke und Tonhöhe eines Theremins?",
+       "a": "Der Abstand der Hände",
+       "w": [
+        "Der Druck aufs Pedal",
+        "Die Kraft der Stimme",
+        "Die Neigung"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 11,
@@ -516,6 +653,17 @@
         "6"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie hieß der Schlagzeuger der Beatles?",
+       "a": "Ringo Starr",
+       "w": [
+        "George Harrison",
+        "Paul McCartney",
+        "Mick Jagger"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -556,6 +704,18 @@
         "Glenwood"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welches Lied von Elvis handelt vom Tanz im Gefängnis?",
+       "a": "Jailhouse Rock",
+       "w": [
+        "Love Me Tender",
+        "Hound Dog",
+        "Yesterday"
+       ],
+       "x": "Es erschien 1957 zusammen mit dem Film. „Yesterday“ ist von den Beatles.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -596,6 +756,17 @@
         "Country"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer war der Sänger von Queen?",
+       "a": "Freddie Mercury",
+       "w": [
+        "Elton John",
+        "David Bowie",
+        "Sting"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -636,6 +807,17 @@
         "Money, Money, Money"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie heißt das Musical mit Liedern von ABBA?",
+       "a": "Mamma Mia!",
+       "w": [
+        "Cats",
+        "Chicago",
+        "Grease"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 15,
@@ -676,6 +858,17 @@
         "Einen Stromausfall"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wofür hält man die 99 Luftballons im Lied zuerst?",
+       "a": "Für Ufos aus dem All",
+       "w": [
+        "Für Vögel",
+        "Für Wetterballons",
+        "Für Sterne"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -715,6 +908,17 @@
         "Ein Konzert ohne Publikum"
        ],
        "lv": 2
+      },
+      {
+       "q": "Womit wird der Ton von einer Schallplatte abgetastet?",
+       "a": "Mit einer Nadel",
+       "w": [
+        "Mit einem Laser",
+        "Mit einem Magneten",
+        "Mit einer Bürste"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -760,6 +964,17 @@
         "Si"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie viele Linien hat ein Notensystem?",
+       "a": "Fünf",
+       "w": [
+        "Drei",
+        "Vier",
+        "Sieben"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -800,6 +1015,17 @@
         "10"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welcher Ton kommt in der C-Dur-Tonleiter direkt nach dem H?",
+       "a": "C",
+       "w": [
+        "A",
+        "D",
+        "F"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -840,6 +1066,17 @@
         "Genau 40"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer sitzt dem Dirigenten links am nächsten?",
+       "a": "Die ersten Geigen",
+       "w": [
+        "Die Trommler",
+        "Die Trompeter",
+        "Die Harfenisten"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 20,
@@ -880,6 +1117,18 @@
         "Stoppuhr"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was bedeutet „presto“ in den Noten?",
+       "a": "Sehr schnell",
+       "w": [
+        "Sehr langsam",
+        "Sehr leise",
+        "Sehr laut"
+       ],
+       "x": "Tempoangaben sind italienisch: „largo“ ist breit und langsam, „allegro“ schnell, „presto“ noch schneller.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 21,
@@ -920,6 +1169,17 @@
         "H"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie viele Zinken hat eine Stimmgabel?",
+       "a": "Zwei",
+       "w": [
+        "Eine",
+        "Drei",
+        "Vier"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -960,6 +1220,18 @@
         "Richard Wagner"
        ],
        "lv": 2
+      },
+      {
+       "q": "Auf welcher Insel schrieb Hoffmann von Fallersleben den Text der deutschen Hymne?",
+       "a": "Auf Helgoland",
+       "w": [
+        "Auf Rügen",
+        "Auf Sylt",
+        "Auf Usedom"
+       ],
+       "x": "Das war 1841, und die Insel gehörte damals den Briten. Heute singt man nur die dritte Strophe.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1005,6 +1277,18 @@
         "Irving Berlin"
        ],
        "lv": 3
+      },
+      {
+       "q": "In welchem Land entstand die Melodie von Happy Birthday to You?",
+       "a": "In den USA",
+       "w": [
+        "In England",
+        "In Australien",
+        "In Kanada"
+       ],
+       "x": "Die Schwestern Hill arbeiteten in Louisville in Kentucky. Zuerst begrüßte man damit morgens die Kindergartenkinder.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1045,6 +1329,18 @@
         "Mit Akustikgitarren"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie heißt das Kraftwerk-Album von 1978 mit den roten Hemden auf dem Cover?",
+       "a": "Die Mensch-Maschine",
+       "w": [
+        "Computerwelt",
+        "Trans Europa Express",
+        "Radio-Aktivität"
+       ],
+       "lv": 4,
+       "x": "Darauf sind „Die Roboter“ und „Das Model“. Bei Auftritten standen echte Puppen auf der Bühne.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1084,6 +1380,18 @@
         "Großbritannien"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche Band in Monsterkostümen gewann den ESC für Finnland?",
+       "a": "Lordi",
+       "w": [
+        "Rammstein",
+        "Kiss",
+        "Nightwish"
+       ],
+       "x": "2006 holte „Hard Rock Hallelujah“ 292 Punkte, damals ein Rekord.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 26,
@@ -1124,6 +1432,17 @@
         "Beethovens Verleger"
        ],
        "lv": 4
+      },
+      {
+       "q": "Wie ist der erste Satz der Mondscheinsonate?",
+       "a": "Langsam",
+       "w": [
+        "Schnell",
+        "Wie ein Marsch",
+        "Wie ein Walzer"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 27,
@@ -1164,6 +1483,18 @@
         "33 Sekunden"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was macht der Pianist zu Beginn des Stücks „4′33″“?",
+       "a": "Er schließt den Deckel",
+       "w": [
+        "Er zerreißt die Noten",
+        "Er singt",
+        "Er geht von der Bühne"
+       ],
+       "x": "David Tudor schloss und öffnete bei der Uraufführung 1952 den Deckel und zeigte so drei Teile der Stille an.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1204,6 +1535,18 @@
         "In Notre-Dame"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wer spielt beim längsten Konzert der Welt in Halberstadt die Orgel?",
+       "a": "Gewichte an den Tasten",
+       "w": [
+        "Mönche im Wechsel",
+        "Ein Roboter",
+        "Schulkinder"
+       ],
+       "x": "Der Klang wechselt nur alle paar Monate oder Jahre, und dann reisen Zuschauer an.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1249,6 +1592,17 @@
         "Illustrationen zu Puschkins Märchen"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wessen Hütte kommt in Mussorgskis Bildern einer Ausstellung vor?",
+       "a": "Die der Hexe Baba Jaga",
+       "w": [
+        "Die des Gnomenkönigs",
+        "Die der Prinzessin",
+        "Die des Fischers"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1289,6 +1643,17 @@
         "Mathematiklehrer"
        ],
        "lv": 3
+      },
+      {
+       "q": "Über welche Märchenerzählerin schrieb Rimski-Korsakow eine Suite?",
+       "a": "Über Scheherazade",
+       "w": [
+        "Über Aschenputtel",
+        "Über Gretel",
+        "Über Schneewittchen"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1329,6 +1694,17 @@
         "Zar Nikolaus II."
        ],
        "lv": 4
+      },
+      {
+       "q": "In welches Land zog Sergei Rachmaninow 1918?",
+       "a": "In die USA",
+       "w": [
+        "Nach England",
+        "Nach Japan",
+        "Nach Argentinien"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 32,
@@ -1369,6 +1745,18 @@
         "„Unvollendete“"
        ],
        "lv": 2
+      },
+      {
+       "q": "Für welchen Sport führte Dmitri Schostakowitsch sogar Tabellen?",
+       "a": "Fußball",
+       "w": [
+        "Boxen",
+        "Radsport",
+        "Schwimmen"
+       ],
+       "x": "Er war Fan von Zenit Leningrad, ging zu den Spielen und schrieb die Ergebnisse in ein Heft.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 33,
@@ -1409,6 +1797,18 @@
         "Spartacus"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welches Instrument spielt in Peter und der Wolf den Großvater?",
+       "a": "Das Fagott",
+       "w": [
+        "Die Geige",
+        "Die Oboe",
+        "Die Trommel"
+       ],
+       "x": "Jede Figur hat ihre Stimme: Die Ente ist eine Oboe, die Katze eine Klarinette, der brummige Großvater ein Fagott.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 34,
@@ -1449,6 +1849,18 @@
         "Die Vorstellung wurde abgesagt"
        ],
        "lv": 3
+      },
+      {
+       "q": "Über welche Puppe schrieb Igor Strawinsky ein Ballett?",
+       "a": "Über Petruschka",
+       "w": [
+        "Über Pinocchio",
+        "Über den Nussknacker",
+        "Über Coppélia"
+       ],
+       "x": "Es kam 1911 auf die Bühne und spielt auf einem Jahrmarkt in Sankt Petersburg.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 35,
@@ -1494,6 +1906,18 @@
         "Tschechien"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welche Stadt zog Frédéric Chopin mit 21 Jahren?",
+       "a": "Nach Paris",
+       "w": [
+        "Nach Wien",
+        "Nach London",
+        "Nach Rom"
+       ],
+       "x": "Er lebte fast bis zuletzt dort, gab Unterricht und spielte in Salons. In die Heimatstadt Warschau kam nur sein Herz zurück.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1534,6 +1958,18 @@
         "In Rom"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Oper von Verdi handelt vom Hofnarren eines Herzogs?",
+       "a": "Rigoletto",
+       "w": [
+        "La Traviata",
+        "Aida",
+        "Otello"
+       ],
+       "x": "Darin erklingt „La donna è mobile“. Verdi hielt die Melodie bis zur Premiere geheim, damit man sie nicht auf der Straße sang.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1574,6 +2010,18 @@
         "Die „Ode an die Freude“"
        ],
        "lv": 4
+      },
+      {
+       "q": "In welcher Stadt baute Wagner sein eigenes Theater?",
+       "a": "In Bayreuth",
+       "w": [
+        "In Berlin",
+        "In Dresden",
+        "In München"
+       ],
+       "x": "Dort laufen jeden Sommer Festspiele nur mit seinen Opern. Auf Karten wartete man früher jahrelang.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1614,6 +2062,17 @@
         "Maskerade"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche Operette von Johann Strauss heißt nach einem fliegenden Tier?",
+       "a": "Die Fledermaus",
+       "w": [
+        "Die lustige Witwe",
+        "Der Zigeunerbaron",
+        "Eine Nacht in Venedig"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1654,6 +2113,17 @@
         "Er spiele im Schlaf"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie viele Saiten genügten Paganini der Legende nach, wenn die anderen rissen?",
+       "a": "Eine",
+       "w": [
+        "Zwei",
+        "Drei",
+        "Keine"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 40,
@@ -1694,6 +2164,18 @@
         "Für einen Stapellauf"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was erhellte 1749 London zur Musik von Händel?",
+       "a": "Ein Feuerwerk",
+       "w": [
+        "Brennende Schiffe",
+        "Ein Polarlicht",
+        "Ein Komet"
+       ],
+       "x": "Die Feuerwerksmusik feierte einen Friedensvertrag. Beim Fest ging ein Pavillon in Flammen auf.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1739,6 +2221,17 @@
         "Rezitativ"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welches Lied von Louis Armstrong kennt die ganze Welt?",
+       "a": "What a Wonderful World",
+       "w": [
+        "Strangers in the Night",
+        "Singin' in the Rain",
+        "Bohemian Rhapsody"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1779,6 +2272,17 @@
         "Das Phantom der Oper"
        ],
        "lv": 3
+      },
+      {
+       "q": "Aus welchem Land kam George Gershwin?",
+       "a": "Aus den USA",
+       "w": [
+        "Aus England",
+        "Aus Österreich",
+        "Aus Frankreich"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1819,6 +2323,18 @@
         "Breakdance"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie hieß die Gruppe von Michael Jackson und seinen Brüdern?",
+       "a": "The Jackson 5",
+       "w": [
+        "The Beach Boys",
+        "The Bee Gees",
+        "Boney M."
+       ],
+       "x": "Michael war erst fünf oder sechs, als er mit vier älteren Brüdern auftrat.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1859,6 +2375,18 @@
         "Als Dirigentin"
        ],
        "lv": 1
+      },
+      {
+       "q": "In welcher Stadt wurde Clara Schumann geboren?",
+       "a": "In Leipzig",
+       "w": [
+        "In Hamburg",
+        "In Wien",
+        "In Köln"
+       ],
+       "lv": 3,
+       "x": "Schon als Kind trat sie im Leipziger Gewandhaus auf. Ihr Vater Friedrich Wieck unterrichtete sie.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1898,6 +2426,18 @@
         "Barbados"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchem Lied tröstet Bob Marley eine weinende Frau?",
+       "a": "No Woman, No Cry",
+       "w": [
+        "One Love",
+        "Jamming",
+        "Hello"
+       ],
+       "x": "Als Autor gilt sein Freund Vincent Ford. Mit dem Geld blieb dessen Suppenküche offen.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1938,6 +2478,18 @@
         "Das Mäuschen"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welches Lied von Édith Piaf handelt vom Leben in Rosarot?",
+       "a": "La vie en rose",
+       "w": [
+        "Milord",
+        "Padam, padam",
+        "Non, je ne regrette rien"
+       ],
+       "x": "Den Text schrieb Piaf 1945 selbst.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1954,6 +2506,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Tänze und Lieder der Welt",
+   "n": 1,
+   "items": [
+    {
+     "id": "tango",
+     "e": "💃",
+     "name": "Tango",
+     "fact": "Der Tango entstand Ende des 19. Jahrhunderts in den Hafenvierteln von Buenos Aires und Montevideo. Matrosen, Arbeiter und Einwanderer tanzten ihn.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchem Land außer Uruguay kommt der Tango?",
+       "a": "Aus Argentinien",
+       "w": [
+        "Aus Spanien",
+        "Aus Kuba",
+        "Aus Italien"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Menschen tanzen zusammen einen Tango?",
+       "a": "Zwei",
+       "w": [
+        "Einer",
+        "Drei",
+        "Acht"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Welches deutsche Instrument wurde zur Stimme des Tangos?",
+      "a": "Das Bandoneon",
+      "w": [
+       "Die Blockflöte",
+       "Die Zither",
+       "Die Drehorgel"
+      ],
+      "lv": 4,
+      "x": "Benannt ist es nach dem Krefelder Musiklehrer Heinrich Band. Berühmt wurde es in Argentinien."
+     }
+    },
+    {
+     "id": "flamenco",
+     "e": "👏",
+     "name": "Flamenco",
+     "fact": "Flamenco ist Gesang, Gitarre, Tanz und Händeklatschen. Er entstand in Andalusien im Süden Spaniens, vor allem dank der Roma.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welches Land schenkte der Welt den Flamenco?",
+       "a": "Spanien",
+       "w": [
+        "Portugal",
+        "Griechenland",
+        "Mexiko"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Instrument gehört zum Flamenco?",
+       "a": "Die Gitarre",
+       "w": [
+        "Die Geige",
+        "Die Harfe",
+        "Die Trompete"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Mit welchem Ruf feuert man Flamencokünstler an?",
+      "a": "„Olé!“",
+      "w": [
+       "„Zugabe!“",
+       "„Bravo!“",
+       "„Hurra!“"
+      ],
+      "lv": 3,
+      "x": "Man ruft ihn mitten im Tanz. Das Klatschen, die „Palmas“, ersetzt die Trommel."
+     }
+    },
+    {
+     "id": "samba",
+     "e": "🥁",
+     "name": "Samba",
+     "fact": "Samba erklingt beim Karneval in Rio de Janeiro. Die Sambaschulen basteln ein Jahr lang Kostüme und Wagen für einen einzigen Umzug.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welchem Land tanzt man im Karneval Samba?",
+       "a": "In Brasilien",
+       "w": [
+        "In Chile",
+        "In Peru",
+        "In Mexiko"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt die Arena, durch die in Rio die Sambaschulen ziehen?",
+       "a": "Sambódromo",
+       "w": [
+        "Hippodrom",
+        "Velodrom",
+        "Kolosseum"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Von welchem Kontinent stammten die Menschen, auf deren Musik der Samba zurückgeht?",
+      "a": "Aus Afrika",
+      "w": [
+       "Aus Asien",
+       "Aus Europa",
+       "Aus Australien"
+      ],
+      "lv": 3,
+      "x": "Die Rhythmen bewahrten Nachkommen der Afrikaner, die man als Sklaven nach Brasilien verschleppt hatte."
+     }
+    },
+    {
+     "id": "waltz",
+     "e": "🩰",
+     "name": "Walzer",
+     "fact": "Der Walzer dreht sich im Dreivierteltakt: eins, zwei, drei. Anfangs galt er als unanständig, weil die Paare so eng tanzten.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Bis zu welcher Zahl zählt man beim Walzer?",
+       "a": "Bis drei",
+       "w": [
+        "Bis zwei",
+        "Bis vier",
+        "Bis fünf"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Stadt ist für ihre Walzer berühmt?",
+       "a": "Wien",
+       "w": [
+        "Madrid",
+        "Moskau",
+        "London"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was bedeutete das Wort „walzen“, von dem der Tanz seinen Namen hat?",
+      "a": "Sich drehen",
+      "w": [
+       "Springen",
+       "Sich verbeugen",
+       "Gleiten"
+      ],
+      "lv": 4,
+      "x": "Der Walzer entstand aus Bauerntänzen in Österreich und Bayern, etwa dem Ländler."
+     }
+    },
+    {
+     "id": "polonaise",
+     "e": "🎩",
+     "name": "Polonaise",
+     "fact": "Mit der Polonaise begannen Bälle: Die Paare schritten feierlich durch den Saal. Sie kommt aus Polen, und ihr französischer Name heißt „die Polnische“.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchem Land kommt die Polonaise?",
+       "a": "Aus Polen",
+       "w": [
+        "Aus Spanien",
+        "Aus Österreich",
+        "Aus Ungarn"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wann tanzte man auf einem Ball die Polonaise?",
+       "a": "Ganz am Anfang",
+       "w": [
+        "Um Mitternacht",
+        "Ganz am Ende",
+        "Nach dem Essen"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welchen Beinamen trägt Chopins Polonaise in As-Dur?",
+      "a": "Die Heroische",
+      "w": [
+       "Die Pathetische",
+       "Die Phantastische",
+       "Die Pastorale"
+      ],
+      "lv": 4,
+      "x": "Chopin verließ Polen mit 20 Jahren, und seine Polonaisen klangen nach Erinnerungen an die Heimat."
+     }
+    },
+    {
+     "id": "hiphop",
+     "e": "🎤",
+     "name": "Hip-Hop",
+     "fact": "Der Hip-Hop entstand in der Bronx in New York. Als Geburtstag gilt eine Party am 11. August 1973, auf der DJ Kool Herc auflegte.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welcher Stadt entstand der Hip-Hop?",
+       "a": "In New York",
+       "w": [
+        "In London",
+        "In Miami",
+        "In Paris"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was macht ein Rapper?",
+       "a": "Er spricht Reime im Takt",
+       "w": [
+        "Er bläst Trompete",
+        "Er dirigiert",
+        "Er singt Opern"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Was wiederholte DJ Kool Herc mit zwei gleichen Platten?",
+      "a": "Den Schlagzeugteil",
+      "w": [
+       "Den Refrain",
+       "Die Stille",
+       "Den Applaus"
+      ],
+      "lv": 4,
+      "x": "Er legte dieselbe Aufnahme auf zwei Plattenspieler, und so dauerte die beste Stelle zum Tanzen beliebig lange."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Instrumente aus aller Welt",
+   "n": 1,
+   "items": [
+    {
+     "id": "bagpipes",
+     "e": "🎼",
+     "name": "Dudelsack",
+     "fact": "Den Dudelsack gibt es nicht nur in Schottland: Dutzende Völker haben etwas Ähnliches. Die Luft steckt in einem Sack, darum reißt der Ton nicht ab.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welches Volk ist besonders für den Dudelsack berühmt?",
+       "a": "Die Schotten",
+       "w": [
+        "Die Japaner",
+        "Die Finnen",
+        "Die Brasilianer"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wo speichert der Dudelsack die Luft?",
+       "a": "In einem Sack",
+       "w": [
+        "In einem Rohr",
+        "In einer Kiste",
+        "In einem Ballon"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Welche englische Königin wurde jeden Morgen vom Dudelsack geweckt?",
+      "a": "Elisabeth II.",
+      "w": [
+       "Elisabeth I.",
+       "Maria Tudor",
+       "Anne Stuart"
+      ],
+      "lv": 3,
+      "x": "Der königliche Pfeifer spielte rund 15 Minuten unter ihrem Fenster. Eingeführt hatte das Königin Victoria."
+     }
+    },
+    {
+     "id": "didgeridoo",
+     "e": "🪵",
+     "name": "Didgeridoo",
+     "fact": "Das Didgeridoo ist ein langes Rohr aus einem Eukalyptusstamm. Termiten fressen es hohl, und der Musiker muss es nur noch säubern und stimmen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wer erfand das Didgeridoo?",
+       "a": "Die Ureinwohner Australiens",
+       "w": [
+        "Die Ureinwohner Amerikas",
+        "Die Inuit",
+        "Die Wikinger"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer höhlt den Stamm für das Didgeridoo aus?",
+       "a": "Termiten",
+       "w": [
+        "Koalas",
+        "Spechte",
+        "Mäuse"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie klingt ein Didgeridoo ohne Pause weiter?",
+      "a": "Man atmet beim Blasen ein",
+      "w": [
+       "Zwei wechseln sich ab",
+       "Man pumpt einen Sack",
+       "Man zieht an einer Schnur"
+      ],
+      "lv": 4,
+      "x": "Das ist die Zirkularatmung: Luft aus den Wangen strömt hinaus, während die Nase einatmet. Ärzte bemerkten, dass man dadurch weniger schnarcht."
+     }
+    },
+    {
+     "id": "sitar",
+     "e": "🪕",
+     "name": "Sitar",
+     "fact": "Eine Sitar hat rund zwanzig Saiten: Einige zupft man, andere schwingen von selbst mit. Ravi Shankar machte sie weltbekannt.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchem Land kommt die Sitar?",
+       "a": "Aus Indien",
+       "w": [
+        "Aus Griechenland",
+        "Aus China",
+        "Aus Spanien"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer machte die Sitar auf der ganzen Welt beliebt?",
+       "a": "Ravi Shankar",
+       "w": [
+        "Bob Marley",
+        "Louis Armstrong",
+        "Elvis Presley"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welcher Beatle lernte Sitar spielen?",
+      "a": "George Harrison",
+      "w": [
+       "Paul McCartney",
+       "Ringo Starr",
+       "John Lennon"
+      ],
+      "lv": 4,
+      "x": "Harrison nahm Unterricht bei Ravi Shankar. Zum ersten Mal hört man die Sitar in „Norwegian Wood“."
+     }
+    },
+    {
+     "id": "accordion",
+     "e": "🪗",
+     "name": "Akkordeon",
+     "fact": "Ein Akkordeon hat rechts Tasten wie ein Klavier oder Knöpfe. Der Ton kommt von Metallzungen, die in der Luft schwingen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Woran erinnern die Tasten eines Akkordeons?",
+       "a": "An ein Klavier",
+       "w": [
+        "An eine Gitarre",
+        "An eine Flöte",
+        "An eine Trommel"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was zieht man beim Akkordeonspielen auseinander?",
+       "a": "Den Balg",
+       "w": [
+        "Die Saiten",
+        "Das Fell",
+        "Das Rohr"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie nennt man das Akkordeon scherzhaft wegen der Matrosen?",
+      "a": "Schifferklavier",
+      "w": [
+       "Hafenorgel",
+       "Seebärenharfe",
+       "Ankerflöte"
+      ],
+      "lv": 4,
+      "x": "Seeleute mochten es, weil es laut und handlich ist. Berühmt für den Bau ist die Firma Hohner aus Trossingen."
+     }
+    },
+    {
+     "id": "steelpan",
+     "e": "🛢️",
+     "name": "Steeldrum",
+     "fact": "Auf der Insel Trinidad baute man aus Ölfässern ein Musikinstrument. Der Boden wird mit dem Hammer geformt, und jede Beule singt ihren Ton.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Woraus machte man die ersten Steeldrums?",
+       "a": "Aus Fässern",
+       "w": [
+        "Aus Kochtöpfen des Königs",
+        "Aus Schienen",
+        "Aus Ankern"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo wurde die Steeldrum erfunden?",
+       "a": "Auf der Insel Trinidad",
+       "w": [
+        "Auf Madagaskar",
+        "In Japan",
+        "Auf Kuba"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Warum trommelten die Menschen auf Trinidad auf Dosen und Fässern?",
+      "a": "Ihre Trommeln waren verboten",
+      "w": [
+       "Holz war zu teuer",
+       "Fässer sahen besser aus",
+       "Der Gouverneur befahl es"
+      ],
+      "lv": 4,
+      "x": "Die britischen Herrscher fürchteten Trommelsignale. Die Leute wichen auf Bambusrohre aus und dann auf Metall."
+     }
+    },
+    {
+     "id": "synthesizer",
+     "e": "🎛️",
+     "name": "Synthesizer",
+     "fact": "Ein Synthesizer erzeugt Klang aus elektrischen Schwingungen. Robert Moog baute 1964 das Modell, das elektronische Musik beliebt machte.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Woraus erzeugt ein Synthesizer Klang?",
+       "a": "Aus elektrischen Schwingungen",
+       "w": [
+        "Aus gespannten Saiten",
+        "Aus einem Luftstrom",
+        "Aus Hammerschlägen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer baute den berühmten Synthesizer der 1960er?",
+       "a": "Robert Moog",
+       "w": [
+        "Leon Theremin",
+        "Leo Fender",
+        "Adolphe Sax"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Wessen Musik war auf dem Album von 1968, das den Synthesizer berühmt machte?",
+      "a": "Die von Bach",
+      "w": [
+       "Die von Wagner",
+       "Die von Tschaikowsky",
+       "Die von Verdi"
+      ],
+      "lv": 4,
+      "x": "„Switched-On Bach“ von Wendy Carlos gewann drei Grammys und bewies, dass das Instrument ernst zu nehmen ist."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

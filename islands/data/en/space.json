@@ -28,6 +28,17 @@
         "About 8 days"
        ],
        "lv": 2
+      },
+      {
+       "q": "What are the slightly cooler dark patches on the Sun called?",
+       "a": "Sunspots",
+       "w": [
+        "Craters",
+        "Seas",
+        "Islands"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -68,6 +79,18 @@
         "Neptune"
        ],
        "lv": 2
+      },
+      {
+       "q": "How long is a year on Mercury?",
+       "a": "88 Earth days",
+       "w": [
+        "365 Earth days",
+        "12 Earth days",
+        "687 Earth days"
+       ],
+       "x": "Mercury is closest to the Sun and moves faster than any other planet. A year of 687 days belongs to Mars.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -108,6 +131,18 @@
         "It's made of lava"
        ],
        "lv": 2
+      },
+      {
+       "q": "What are the clouds of Venus made of?",
+       "a": "Sulfuric acid",
+       "w": [
+        "Water vapor",
+        "Dust and sand",
+        "Methane"
+       ],
+       "x": "Drops of strong acid hide the whole planet, so only radar and probes have seen its surface.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 2,
@@ -148,6 +183,18 @@
         "About 95%"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which layer of Earth's atmosphere is closest to the ground?",
+       "a": "The troposphere",
+       "w": [
+        "The stratosphere",
+        "The mesosphere",
+        "The thermosphere"
+       ],
+       "x": "All our weather is born in the troposphere. Above it lies the stratosphere with the ozone layer.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 3,
@@ -188,6 +235,17 @@
         "Twelve"
        ],
        "lv": 2
+      },
+      {
+       "q": "What are the white areas at the poles of Mars called?",
+       "a": "Polar ice caps",
+       "w": [
+        "Snow fields",
+        "Salt lakes",
+        "Cloud mountains"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -228,6 +286,17 @@
         "The far side by day"
        ],
        "lv": 1
+      },
+      {
+       "q": "What covers the surface of the Moon?",
+       "a": "Craters and dust",
+       "w": [
+        "Grass",
+        "Water",
+        "Clouds"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 5,
@@ -272,7 +341,20 @@
         "An ocean",
         "A moon's shadow"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "What is Jupiter mostly made of?",
+       "a": "Hydrogen and helium",
+       "w": [
+        "Iron and rock",
+        "Ice",
+        "Oxygen and nitrogen"
+       ],
+       "x": "That is almost the same mix as the Sun, but Jupiter has too little mass to light up. It has no solid surface.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -313,6 +395,18 @@
         "Mercury"
        ],
        "lv": 1
+      },
+      {
+       "q": "Why do people say Saturn could float in water?",
+       "a": "It is less dense than water",
+       "w": [
+        "It is made of wood",
+        "Its rings hold it up",
+        "It is hollow inside"
+       ],
+       "x": "Saturn's average density is about 0.7 of the density of water.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -353,6 +447,18 @@
         "Star"
        ],
        "lv": 3
+      },
+      {
+       "q": "Who discovered Uranus in 1781?",
+       "a": "William Herschel",
+       "w": [
+        "Galileo Galilei",
+        "Isaac Newton",
+        "Nicolaus Copernicus"
+       ],
+       "x": "At first Herschel thought he had seen a comet. Uranus was the first planet found with a telescope.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -365,7 +471,8 @@
        "Its tilt is like Earth's, 23°"
       ],
       "x": "Uranus is tilted almost 98°, so it rolls along its orbit like a barrel. Each pole gets 42 years of sunlight, then 42 years of darkness.",
-      "lv": 3
+      "lv": 3,
+      "o": 1
      }
     },
     {
@@ -393,6 +500,17 @@
         "Astronauts discovered it"
        ],
        "lv": 3
+      },
+      {
+       "q": "What color is Neptune?",
+       "a": "Blue",
+       "w": [
+        "Red",
+        "Yellow",
+        "Black"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -405,7 +523,8 @@
        "It was found by a radio signal"
       ],
       "x": "Uranus wasn't moving the way it should. Le Verrier calculated where a hidden planet pulling on it must be, and in 1846 Galle found Neptune almost exactly there.",
-      "lv": 3
+      "lv": 3,
+      "o": 1
      }
     },
     {
@@ -433,6 +552,18 @@
         "Ten"
        ],
        "lv": 1
+      },
+      {
+       "q": "What is Pluto's largest moon called?",
+       "a": "Charon",
+       "w": [
+        "Titan",
+        "Phobos",
+        "Europa"
+       ],
+       "x": "Charon is half as wide as Pluto itself. The two always show each other the same side.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 10,
@@ -473,6 +604,17 @@
         "Pluto"
        ],
        "lv": 2
+      },
+      {
+       "q": "What are the bodies in the asteroid belt made of?",
+       "a": "Rock and metal",
+       "w": [
+        "Gas",
+        "Fire",
+        "Clouds"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 11,
@@ -518,6 +660,17 @@
         "Exactly eight"
        ],
        "lv": 2
+      },
+      {
+       "q": "What shape is our galaxy?",
+       "a": "A spiral",
+       "w": [
+        "A ball",
+        "A cube",
+        "A ring"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -558,6 +711,18 @@
         "Cygnus"
        ],
        "lv": 2
+      },
+      {
+       "q": "How many stars are really hiding behind the name Polaris?",
+       "a": "Three",
+       "w": [
+        "One",
+        "Seven",
+        "A hundred"
+       ],
+       "x": "It is one big yellow star and two companions. One of them can be seen even in a small telescope.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -598,6 +763,18 @@
         "Scorpius"
        ],
        "lv": 3
+      },
+      {
+       "q": "What travels through space together with Sirius?",
+       "a": "A white dwarf",
+       "w": [
+        "A black hole",
+        "A planet with rings",
+        "A pulsar"
+       ],
+       "x": "Sirius B is the size of Earth but has nearly the mass of the Sun. It was first seen in 1862.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -638,6 +815,18 @@
         "Only from the Moon"
        ],
        "lv": 3
+      },
+      {
+       "q": "About how long does light from the Andromeda Galaxy travel to reach us?",
+       "a": "2.5 million years",
+       "w": [
+        "8 minutes",
+        "100 years",
+        "10,000 years"
+       ],
+       "x": "We see it as it was when early relatives of humans lived on Earth.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 15,
@@ -678,6 +867,17 @@
         "There isn't one yet"
        ],
        "lv": 3
+      },
+      {
+       "q": "What do black holes most often form from?",
+       "a": "Massive stars",
+       "w": [
+        "Comets",
+        "Planets",
+        "Moon dust"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 16,
@@ -719,6 +919,17 @@
         "Every 1,000 years"
        ],
        "lv": 2
+      },
+      {
+       "q": "What is the nucleus of a comet made of?",
+       "a": "Ice and dust",
+       "w": [
+        "Iron",
+        "Glass",
+        "Melted lava"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -764,6 +975,17 @@
         "France"
        ],
        "lv": 1
+      },
+      {
+       "q": "What did Sputnik 1 look like?",
+       "a": "A ball with antennas",
+       "w": [
+        "A pyramid",
+        "An airplane",
+        "An umbrella"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -815,6 +1037,17 @@
        ],
        "x": "Gagarin ejected and came down by parachute near the village of Smelovka, close to Engels in the Saratov region. The first to meet him were a local woman and her granddaughter.",
        "lv": 4
+      },
+      {
+       "q": "In which month did Yuri Gagarin fly into space?",
+       "a": "April",
+       "w": [
+        "May",
+        "October",
+        "January"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -855,6 +1088,18 @@
         "\"Star\""
        ],
        "lv": 4
+      },
+      {
+       "q": "Almost how many days did Valentina Tereshkova spend in space?",
+       "a": "Three",
+       "w": [
+        "One",
+        "Seven",
+        "Thirty"
+       ],
+       "x": "In June 1963 she circled Earth 48 times. She is still the only woman to have flown a space mission alone.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 20,
@@ -895,6 +1140,17 @@
         "About 12 days"
        ],
        "lv": 3
+      },
+      {
+       "q": "What did cosmonaut Alexei Leonov love to paint?",
+       "a": "Space and Earth",
+       "w": [
+        "Cats",
+        "Portraits of kings",
+        "Ships in port"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 21,
@@ -935,6 +1191,18 @@
         "Voyager 1"
        ],
        "lv": 1
+      },
+      {
+       "q": "Who waited in lunar orbit for Armstrong and Aldrin?",
+       "a": "Michael Collins",
+       "w": [
+        "John Glenn",
+        "Alan Shepard",
+        "Jim Lovell"
+       ],
+       "x": "Collins stayed in Columbia and circled the Moon alone while his crewmates walked on the surface.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -975,6 +1243,18 @@
         "About 250,000 miles (400,000 km)"
        ],
        "lv": 2
+      },
+      {
+       "q": "What was the first module of the International Space Station called?",
+       "a": "Zarya",
+       "w": [
+        "Mir",
+        "Unity",
+        "Vostok"
+       ],
+       "x": "Its name is Russian for \"dawn.\" It was launched in November 1998, and the American module Unity joined it two weeks later.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1020,6 +1300,18 @@
         "Only in the first few minutes"
        ],
        "lv": 1
+      },
+      {
+       "q": "What is the glow around the Sun during a total eclipse called?",
+       "a": "The corona",
+       "w": [
+        "The halo",
+        "The rainbow",
+        "The crown of Saturn"
+       ],
+       "x": "The corona is hundreds of times hotter than the Sun's surface, but it is so thin that we usually can't see it.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1060,6 +1352,18 @@
         "Purple"
        ],
        "lv": 2
+      },
+      {
+       "q": "At which phase of the Moon can a lunar eclipse happen?",
+       "a": "Full moon",
+       "w": [
+        "New moon",
+        "First quarter",
+        "Any phase"
+       ],
+       "x": "Earth has to be right between the Sun and the Moon. That is exactly when we see a full moon.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 25,
@@ -1100,6 +1404,17 @@
         "A quasar"
        ],
        "lv": 1
+      },
+      {
+       "q": "Over which Russian city did a meteor explode in February 2013?",
+       "a": "Chelyabinsk",
+       "w": [
+        "Moscow",
+        "Vladivostok",
+        "Sochi"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 26,
@@ -1140,6 +1455,18 @@
         "The Moon"
        ],
        "lv": 1
+      },
+      {
+       "q": "On which planet besides Earth have auroras been seen?",
+       "a": "Jupiter",
+       "w": [
+        "Mercury",
+        "Phobos",
+        "None"
+       ],
+       "x": "Jupiter has a huge magnetic field, and its auroras glow all the time and are brighter than ours.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 27,
@@ -1180,6 +1507,17 @@
         "One day"
        ],
        "lv": 2
+      },
+      {
+       "q": "What is the phase called when we see the whole face of the Moon?",
+       "a": "Full moon",
+       "w": [
+        "New moon",
+        "Eclipse",
+        "Quarter"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1219,6 +1557,17 @@
         "Earth moves away from the Sun"
        ],
        "lv": 1
+      },
+      {
+       "q": "Why does Earth have seasons?",
+       "a": "Its axis is tilted",
+       "w": [
+        "The wind changes",
+        "The Moon pulls it",
+        "Clouds move"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1264,6 +1613,17 @@
         "It's cheaper"
        ],
        "lv": 1
+      },
+      {
+       "q": "Who is the Hubble telescope named after?",
+       "a": "Astronomer Edwin Hubble",
+       "w": [
+        "A U.S. president",
+        "The first astronaut",
+        "A town in Texas"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1304,6 +1664,18 @@
         "It's transparent"
        ],
        "lv": 3
+      },
+      {
+       "q": "What protects the James Webb telescope from the Sun's heat?",
+       "a": "A five-layer shield",
+       "w": [
+        "A layer of ice",
+        "The Moon's shadow",
+        "An iron dome"
+       ],
+       "x": "The shield is the size of a tennis court. One side is hot, and on the other it is colder than minus 370 °F.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1344,6 +1716,18 @@
         "A rocket"
        ],
        "lv": 3
+      },
+      {
+       "q": "How many wheels did the Soviet Moon rover Lunokhod 1 have?",
+       "a": "Eight",
+       "w": [
+        "Four",
+        "Six",
+        "Three"
+       ],
+       "x": "Each wheel had its own motor, so the rover did not get stuck in ten months of work.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 32,
@@ -1384,6 +1768,18 @@
         "The size of an airplane"
        ],
        "lv": 2
+      },
+      {
+       "q": "What does the Curiosity rover use to zap rocks from a distance?",
+       "a": "A laser",
+       "w": [
+        "A hammer",
+        "A magnifying glass",
+        "A flashlight"
+       ],
+       "x": "The ChemCam tool fires a laser at a rock and reads the flash to learn what it is made of.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 33,
@@ -1424,6 +1820,18 @@
         "A letter from Gagarin"
        ],
        "lv": 2
+      },
+      {
+       "q": "In which year was Voyager 1 launched?",
+       "a": "1977",
+       "w": [
+        "1957",
+        "1997",
+        "2007"
+       ],
+       "x": "It flies at about 38,000 miles per hour, and its signal takes almost a day to reach us.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 34,
@@ -1436,7 +1844,8 @@
        "A map of Earth with capital cities"
       ],
       "x": "The gold-plated record holds greetings in 55 languages, music, nature sounds and pictures. Its cover shows how to play it and where Earth is.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -1465,6 +1874,18 @@
        ],
        "lv": 2,
        "x": "Launches go from Florida, but the missions are run from Mission Control in Houston. That's why astronauts said \"Houston\" on the radio."
+      },
+      {
+       "q": "In which giant building at Kennedy Space Center are rockets put together?",
+       "a": "The Vehicle Assembly Building",
+       "w": [
+        "The Rocket Garden Hall",
+        "The Mission Control Tower",
+        "The Launch Pad Museum"
+       ],
+       "lv": 4,
+       "x": "It is 525 feet tall. It was built for the Saturn V Moon rockets and has some of the largest doors in the world.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1509,6 +1930,18 @@
         "Zond 5"
        ],
        "lv": 4
+      },
+      {
+       "q": "Why is the far side of the Moon a good place to listen to space?",
+       "a": "Earth's radio noise can't get there",
+       "w": [
+        "There is air there",
+        "It is warmer there",
+        "The mountains are higher"
+       ],
+       "x": "The Moon blocks radio waves from our stations, so scientists dream of a radio telescope there.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1549,6 +1982,18 @@
         "One a week"
        ],
        "lv": 3
+      },
+      {
+       "q": "What are the extra-high tides at new and full moon called?",
+       "a": "Spring tides",
+       "w": [
+        "Neap tides",
+        "Polar tides",
+        "Summer tides"
+       ],
+       "x": "The Sun and Moon pull in one line. The name has nothing to do with the season. The weakest tides, at the quarters, are neap tides.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1589,6 +2034,17 @@
         "Skylab"
        ],
        "lv": 1
+      },
+      {
+       "q": "What did the Apollo 15 astronauts drive on the Moon?",
+       "a": "An electric car",
+       "w": [
+        "A bicycle",
+        "A sled",
+        "A tank"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1629,6 +2085,18 @@
         "Almost the same"
        ],
        "lv": 3
+      },
+      {
+       "q": "What is happening to the distance between Earth and the Moon?",
+       "a": "It grows 1.5 inches a year",
+       "w": [
+        "It shrinks 3 feet a year",
+        "It never changes",
+        "It grows a mile a year"
+       ],
+       "x": "Tides slow Earth's spin and push the Moon away. The distance is measured with lasers.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1669,6 +2137,18 @@
         "Red, like Mars"
        ],
        "lv": 3
+      },
+      {
+       "q": "Can you see a rainbow made by moonlight?",
+       "a": "Yes, but it is pale",
+       "w": [
+        "No, never",
+        "Yes, brighter than by day",
+        "Only on the Moon"
+       ],
+       "x": "Moonbows appear near waterfalls at full moon. To our eyes they look almost white.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 40,
@@ -1709,6 +2189,17 @@
         "Under the astronauts' footprints"
        ],
        "lv": 3
+      },
+      {
+       "q": "Where did the ice in the Moon's dark craters come from?",
+       "a": "Partly from comets",
+       "w": [
+        "Moon rivers",
+        "Clouds",
+        "People brought it"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1754,6 +2245,18 @@
         "About 100 times"
        ],
        "lv": 3
+      },
+      {
+       "q": "How deep does Valles Marineris on Mars get?",
+       "a": "About 4 miles",
+       "w": [
+        "About 300 feet",
+        "About 40 miles",
+        "About half a mile"
+       ],
+       "x": "That is about four times deeper than the Grand Canyon.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1794,6 +2297,18 @@
         "Charon and Nix"
        ],
        "lv": 3
+      },
+      {
+       "q": "What would an Earth scale show on Mars for a person who weighs 100 pounds at home?",
+       "a": "About 38 pounds",
+       "w": [
+        "About 100 pounds",
+        "About 170 pounds",
+        "About 5 pounds"
+       ],
+       "x": "Gravity on Mars is 38 percent of Earth's.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1834,6 +2349,18 @@
         "Jupiter"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which Soviet probes were the first to land on Venus and send back photos?",
+       "a": "Venera",
+       "w": [
+        "Vega",
+        "Luna",
+        "Mars"
+       ],
+       "x": "In 1970 Venera 7 became the first to send data from the surface, and in 1975 Venera 9 sent a picture.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1874,6 +2401,17 @@
         "Methane lakes"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which food does Jupiter's spotted moon Io look like?",
+       "a": "A pizza",
+       "w": [
+        "A watermelon",
+        "A pancake",
+        "A donut"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1914,6 +2452,18 @@
         "Mars"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which moon of Saturn looks like the Death Star because of a huge crater?",
+       "a": "Mimas",
+       "w": [
+        "Titan",
+        "Enceladus",
+        "Iapetus"
+       ],
+       "x": "The crater Herschel is a third as wide as Mimas. The photo was taken in 1980, after the movie came out.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1954,6 +2504,17 @@
         "Isaac Newton"
        ],
        "lv": 2
+      },
+      {
+       "q": "What covers the surface of Jupiter's moon Europa?",
+       "a": "Ice",
+       "w": [
+        "Lava",
+        "Sand",
+        "Forest"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1999,6 +2560,18 @@
         "46 billion years"
        ],
        "lv": 2
+      },
+      {
+       "q": "Why are red giants red?",
+       "a": "Their surface is cooler",
+       "w": [
+        "They are rusty",
+        "They are close to us",
+        "They are very young"
+       ],
+       "x": "A star's color depends on its temperature: red stars are the coolest and blue ones the hottest.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -2039,6 +2612,18 @@
         "A ring of Saturn"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which metal is thought to form when neutron stars collide?",
+       "a": "Gold",
+       "w": [
+        "Lithium",
+        "Aluminum",
+        "Sodium"
+       ],
+       "x": "In 2017 scientists saw such a collision and found traces of heavy elements.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -2079,6 +2664,18 @@
         "Betelgeuse"
        ],
        "lv": 3
+      },
+      {
+       "q": "About how many light-years away is the star Proxima Centauri?",
+       "a": "A little over four",
+       "w": [
+        "A little under one",
+        "About forty",
+        "About a thousand"
+       ],
+       "x": "Our fastest spacecraft would need tens of thousands of years to cross distances like that.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -2119,6 +2716,17 @@
         "100"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which hunter's belt of three stars can be seen in winter?",
+       "a": "Orion",
+       "w": [
+        "Perseus",
+        "Hercules",
+        "Cassiopeia"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -2159,6 +2767,17 @@
         "WOW-1, \"the Wow! signal\""
        ],
        "lv": 4
+      },
+      {
+       "q": "Which seaside structure is a pulsar compared to?",
+       "a": "A lighthouse",
+       "w": [
+        "A pier",
+        "An anchor",
+        "A dam"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -2199,6 +2818,17 @@
         "None"
        ],
        "lv": 3
+      },
+      {
+       "q": "How are planets around other stars most often found?",
+       "a": "The star's light dims",
+       "w": [
+        "Radio signals from aliens",
+        "The color of the sky around",
+        "Flashes of volcanoes"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 53,

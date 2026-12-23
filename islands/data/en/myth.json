@@ -28,6 +28,17 @@
         "Ares, god of war"
        ],
        "lv": 2
+      },
+      {
+       "q": "What was the name of Zeus's wife?",
+       "a": "Hera",
+       "w": [
+        "Aphrodite",
+        "Demeter",
+        "Artemis"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -68,6 +79,18 @@
         "Mars"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which animal did Poseidon create, according to myth?",
+       "a": "The horse",
+       "w": [
+        "The dolphin",
+        "The bull",
+        "The eagle"
+       ],
+       "x": "That is why people gave him horses as offerings. Dolphins served as his messengers.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -108,6 +131,17 @@
         "The dove"
        ],
        "lv": 1
+      },
+      {
+       "q": "What did Athena give the people of Athens to win the contest?",
+       "a": "An olive tree",
+       "w": [
+        "A horse",
+        "A spring",
+        "A sword"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 2,
@@ -148,6 +182,17 @@
         "Doctors"
        ],
        "lv": 2
+      },
+      {
+       "q": "What did the Romans call Hermes?",
+       "a": "Mercury",
+       "w": [
+        "Mars",
+        "Jupiter",
+        "Vulcan"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 3,
@@ -188,6 +233,18 @@
         "The Rubicon"
        ],
        "lv": 2
+      },
+      {
+       "q": "What made Hades invisible?",
+       "a": "A helmet",
+       "w": [
+        "A cloak",
+        "A ring",
+        "A sword"
+       ],
+       "x": "The Cyclopes gave it to him. Perseus borrowed it to escape the Gorgons.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -228,6 +285,18 @@
         "He exiled him to the edge of the world"
        ],
        "lv": 2
+      },
+      {
+       "q": "Who freed Prometheus?",
+       "a": "Heracles",
+       "w": [
+        "Theseus",
+        "Hermes",
+        "Jason"
+       ],
+       "x": "He shot the eagle and broke the chains. Zeus agreed, because it would make his son even more famous.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 5,
@@ -273,6 +342,17 @@
         "The Lernaean Hydra's"
        ],
        "lv": 2
+      },
+      {
+       "q": "What did Heracles strangle while still in his cradle?",
+       "a": "Two snakes",
+       "w": [
+        "Two wolves",
+        "A scorpion",
+        "An eagle"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -313,6 +393,17 @@
         "Poisoning the city wells"
        ],
        "lv": 2
+      },
+      {
+       "q": "Of which island was Odysseus king?",
+       "a": "Ithaca",
+       "w": [
+        "Crete",
+        "Rhodes",
+        "Lesbos"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -353,6 +444,17 @@
         "His father's voice"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which sail did Theseus forget to raise on the way home?",
+       "a": "The white one",
+       "w": [
+        "The black one",
+        "The red one",
+        "The gold one"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -393,6 +495,18 @@
         "He blinded her with a torch"
        ],
        "lv": 2
+      },
+      {
+       "q": "Whom did Perseus save from a sea monster?",
+       "a": "Andromeda",
+       "w": [
+        "Ariadne",
+        "Helen",
+        "Medea"
+       ],
+       "x": "She was chained to a rock because her mother Cassiopeia had boasted. All three are constellations now.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -433,6 +547,18 @@
         "The war of gods and Titans"
        ],
        "lv": 1
+      },
+      {
+       "q": "How did Achilles' mother try to hide him from the war?",
+       "a": "She dressed him as a girl",
+       "w": [
+        "She took him to a cave",
+        "She turned him into a fish",
+        "She put him to sleep"
+       ],
+       "x": "Odysseus laid out jewelry and a sword in front of the girls. Achilles grabbed the sword and gave himself away.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 10,
@@ -473,6 +599,17 @@
         "The Odyssey"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which sorceress helped Jason?",
+       "a": "Medea",
+       "w": [
+        "Circe",
+        "Cassandra",
+        "Pythia"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 11,
@@ -518,6 +655,18 @@
         "Sköll and Hati"
        ],
        "lv": 3
+      },
+      {
+       "q": "How did Odin learn the secret of the runes?",
+       "a": "He hung on a tree for nine nights",
+       "w": [
+        "He stole them from a dragon",
+        "He read them in a giant's book",
+        "He won them at chess"
+       ],
+       "x": "He pierced himself with a spear and hung on the tree Yggdrasil without food or drink until the runes appeared.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -558,6 +707,17 @@
         "Saturday"
        ],
        "lv": 3
+      },
+      {
+       "q": "What happened to Thor's hammer after he threw it?",
+       "a": "It came back to his hand",
+       "w": [
+        "It disappeared",
+        "It melted",
+        "It blew up"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -598,6 +758,18 @@
         "His servant"
        ],
        "lv": 2
+      },
+      {
+       "q": "What did Loki turn into to give birth to an eight-legged horse?",
+       "a": "A mare",
+       "w": [
+        "A she-wolf",
+        "A salmon",
+        "A crow"
+       ],
+       "x": "He lured away the horse of a giant builder so the giant would not finish a wall on time. That is how Sleipnir was born.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -638,6 +810,18 @@
         "Twelve"
        ],
        "lv": 3
+      },
+      {
+       "q": "What kind of tree is Yggdrasil, the world tree?",
+       "a": "Ash",
+       "w": [
+        "Oak",
+        "Birch",
+        "Spruce"
+       ],
+       "x": "Under its roots are three springs, an eagle sits in the branches, and the dragon Nidhogg gnaws the roots.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 15,
@@ -678,6 +862,17 @@
         "Furs"
        ],
        "lv": 3
+      },
+      {
+       "q": "Whose hall was Valhalla?",
+       "a": "Odin's",
+       "w": [
+        "Thor's",
+        "Loki's",
+        "Freya's"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 16,
@@ -718,6 +913,18 @@
         "The dragon Níðhöggr"
        ],
        "lv": 3
+      },
+      {
+       "q": "Who will blow the horn when Ragnarok begins?",
+       "a": "Heimdall",
+       "w": [
+        "Baldur",
+        "Freyr",
+        "Tyr"
+       ],
+       "x": "Heimdall guards the rainbow bridge Bifrost and can hear the grass grow.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -763,6 +970,17 @@
         "A cloud"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which bird's head was Ra shown with?",
+       "a": "A falcon's",
+       "w": [
+        "An ibis's",
+        "An owl's",
+        "A duck's"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -803,6 +1021,17 @@
         "His memory"
        ],
        "lv": 2
+      },
+      {
+       "q": "Of which realm did Osiris become the ruler?",
+       "a": "The realm of the dead",
+       "w": [
+        "The realm of winds",
+        "The sea",
+        "The sky"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -843,6 +1072,17 @@
         "Building pyramids"
        ],
        "lv": 2
+      },
+      {
+       "q": "What color was the head of Anubis painted?",
+       "a": "Black",
+       "w": [
+        "White",
+        "Red",
+        "Blue"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 20,
@@ -883,6 +1123,18 @@
         "A warrior"
        ],
        "lv": 3
+      },
+      {
+       "q": "Who was the mother of Horus?",
+       "a": "Isis",
+       "w": [
+        "Bastet",
+        "Hathor",
+        "Nut"
+       ],
+       "x": "Isis hid little Horus from evil Set among the papyrus. Later Horus defeated him and became king.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 21,
@@ -923,6 +1175,17 @@
         "The plow"
        ],
        "lv": 2
+      },
+      {
+       "q": "Who was the god Thoth the patron of?",
+       "a": "Scribes",
+       "w": [
+        "Warriors",
+        "Fishermen",
+        "Bakers"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -963,6 +1226,18 @@
         "The sea"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which rattle does Bastet often hold?",
+       "a": "A sistrum",
+       "w": [
+        "A maraca",
+        "A tambourine",
+        "Castanets"
+       ],
+       "x": "The sistrum rang out in dances at her festival. Herodotus wrote that hundreds of thousands of people came to Bubastis.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1008,6 +1283,17 @@
         "The Aztecs only"
        ],
        "lv": 2
+      },
+      {
+       "q": "What flashes from the Thunderbird's eyes in many stories?",
+       "a": "Lightning",
+       "w": [
+        "Tears",
+        "Snow",
+        "Stars"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1047,6 +1333,18 @@
         "Salt"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which language does the word \"coyote\" come from?",
+       "a": "Nahuatl, the language of the Aztecs",
+       "w": [
+        "Cherokee, a language of the Southeast",
+        "Old Norse",
+        "French"
+       ],
+       "lv": 4,
+       "x": "The Aztecs said \"coyotl.\" Spanish speakers borrowed the word, and English took it from them.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1086,6 +1384,17 @@
         "A cloud"
        ],
        "lv": 1
+      },
+      {
+       "q": "What does Baba Yaga sweep away her tracks with?",
+       "a": "A broom",
+       "w": [
+        "Her tail",
+        "A fan",
+        "A scarf"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 26,
@@ -1126,6 +1435,18 @@
         "A lost city"
        ],
        "lv": 2
+      },
+      {
+       "q": "What was the name of Gilgamesh's best friend?",
+       "a": "Enkidu",
+       "w": [
+        "Patroclus",
+        "Humbaba",
+        "Sancho"
+       ],
+       "x": "The gods made wild Enkidu out of clay. At first he and Gilgamesh fought, and then they became inseparable.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 27,
@@ -1166,6 +1487,18 @@
         "The Vikings"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which drink did Quetzalcoatl give people, according to myth?",
+       "a": "Chocolate",
+       "w": [
+        "Tea",
+        "Coffee",
+        "Honey"
+       ],
+       "x": "The god took cacao from the sky. Scientists named the cacao tree Theobroma, \"food of the gods.\"",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1206,6 +1539,18 @@
         "Wisdom"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which heron-like Egyptian bird may be the ancestor of the phoenix?",
+       "a": "The Bennu",
+       "w": [
+        "The ibis",
+        "The hoopoe",
+        "The roc"
+       ],
+       "x": "The Bennu sat on the first hill that rose from the waters and was linked to the Sun.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1251,6 +1596,17 @@
         "Crete"
        ],
        "lv": 2
+      },
+      {
+       "q": "What was Apollo's wreath made of?",
+       "a": "Laurel",
+       "w": [
+        "Oak",
+        "Olive",
+        "Willow"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1291,6 +1647,17 @@
         "Dionysus's"
        ],
        "lv": 2
+      },
+      {
+       "q": "What weapon did Artemis carry?",
+       "a": "Bow and arrows",
+       "w": [
+        "A hammer",
+        "A trident",
+        "A shield and spear"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1331,6 +1698,18 @@
         "Pan"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which birds were said to pull Aphrodite's chariot?",
+       "a": "Doves",
+       "w": [
+        "Eagles",
+        "Peacocks",
+        "Owls"
+       ],
+       "x": "Doves were sacred to her. Peacocks belonged to Hera, and the owl to Athena.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 32,
@@ -1371,6 +1750,17 @@
         "A crown"
        ],
        "lv": 3
+      },
+      {
+       "q": "What was the god Hephaestus like after his fall from Olympus?",
+       "a": "Lame",
+       "w": [
+        "Blind",
+        "Mute",
+        "Deaf"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 33,
@@ -1411,6 +1801,17 @@
         "Ares"
        ],
        "lv": 2
+      },
+      {
+       "q": "What did Demeter teach people?",
+       "a": "Farming",
+       "w": [
+        "Sailing",
+        "Writing",
+        "Metalwork"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 34,
@@ -1451,6 +1852,18 @@
         "The Olympic Games"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which plant did the followers of Dionysus wear as wreaths?",
+       "a": "Ivy",
+       "w": [
+        "Laurel",
+        "Daisies",
+        "Oak"
+       ],
+       "x": "Ivy and grapes were his plants. The laurel belonged to Apollo and the oak to Zeus.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 35,
@@ -1496,6 +1909,18 @@
         "Artemis"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which goddess threw the apple of discord?",
+       "a": "Eris",
+       "w": [
+        "Hera",
+        "Nike",
+        "Themis"
+       ],
+       "x": "The goddess of strife was not invited to the wedding of Peleus and Thetis, so she took revenge.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1536,6 +1961,17 @@
         "Priam, king of Troy"
        ],
        "lv": 3
+      },
+      {
+       "q": "Who carried off Helen of Troy?",
+       "a": "Paris",
+       "w": [
+        "Achilles",
+        "Hector",
+        "Odysseus"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1576,6 +2012,18 @@
         "King Agamemnon"
        ],
        "lv": 3
+      },
+      {
+       "q": "What was the name of Hector's wife?",
+       "a": "Andromache",
+       "w": [
+        "Penelope",
+        "Hecuba",
+        "Briseis"
+       ],
+       "x": "Hector's farewell to Andromache and their little son is one of the most touching scenes in the Iliad.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1616,6 +2064,18 @@
         "Hermes"
        ],
        "lv": 3
+      },
+      {
+       "q": "Whose daughter was Cassandra?",
+       "a": "King Priam's",
+       "w": [
+        "King Minos's",
+        "Zeus's",
+        "Agamemnon's"
+       ],
+       "x": "She was a princess of Troy, the sister of Paris and Hector.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1656,6 +2116,17 @@
         "They sailed away from Troy"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which saying goes back to Laocoön's warning about the horse?",
+       "a": "Beware of Greeks bearing gifts",
+       "w": [
+        "Don't look a gift horse in the mouth",
+        "All that glitters is not gold",
+        "Don't put the cart before the horse"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 40,
@@ -1696,6 +2167,18 @@
         "She pretended to be sick"
        ],
        "lv": 2
+      },
+      {
+       "q": "What was the name of Penelope and Odysseus's son?",
+       "a": "Telemachus",
+       "w": [
+        "Astyanax",
+        "Orestes",
+        "Patroclus"
+       ],
+       "x": "Telemachus grew up without his father and then helped him drive out the suitors.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1741,6 +2224,18 @@
         "To heal cattle"
        ],
        "lv": 2
+      },
+      {
+       "q": "What is Ganesha missing?",
+       "a": "One tusk",
+       "w": [
+        "One ear",
+        "His trunk",
+        "His tail"
+       ],
+       "x": "In one legend he broke off a tusk to write down the Mahabharata without stopping.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1781,6 +2276,18 @@
         "Mount Fuji"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which object of Amaterasu is kept as a sacred symbol of Japan's emperors?",
+       "a": "A mirror",
+       "w": [
+        "A fan",
+        "A comb",
+        "A lamp"
+       ],
+       "x": "The mirror, a sword and a jewel are Japan's three treasures. The mirror helped lure the goddess out of a cave.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1821,6 +2328,17 @@
         "To give it to his mother"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which animated movie features the demigod Maui?",
+       "a": "Moana",
+       "w": [
+        "Lilo & Stitch",
+        "Rio",
+        "Mulan"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1861,6 +2379,17 @@
         "Gold miner"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which state is said to have 10,000 lakes made by Paul Bunyan's footprints?",
+       "a": "Minnesota",
+       "w": [
+        "Texas",
+        "Florida",
+        "Kansas"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1900,6 +2429,17 @@
         "At the Pike's Command"
        ],
        "lv": 2
+      },
+      {
+       "q": "What part of the Firebird glows?",
+       "a": "Its feathers",
+       "w": [
+        "Its beak",
+        "Its feet",
+        "Its eyes"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1940,6 +2480,18 @@
         "War with neighbors"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which animal turns into a dragon after climbing a waterfall in a Chinese legend?",
+       "a": "A carp",
+       "w": [
+        "A frog",
+        "An eel",
+        "A turtle"
+       ],
+       "x": "The fish that leaps past the Dragon Gate becomes a dragon. People say this about a student who passes a hard exam.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1956,6 +2508,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Monsters and Strange Creatures",
+   "n": 1,
+   "items": [
+    {
+     "id": "minotaur",
+     "e": "🐂",
+     "name": "The Minotaur",
+     "fact": "The Minotaur had the body of a man and the head of a bull. King Minos kept him in a maze on the island of Crete.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Whose head did the Minotaur have?",
+       "a": "A bull's",
+       "w": [
+        "A lion's",
+        "An eagle's",
+        "A horse's"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "On which island did the Minotaur live?",
+       "a": "Crete",
+       "w": [
+        "Rhodes",
+        "Cyprus",
+        "Sicily"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Who built the maze for the Minotaur?",
+      "a": "Daedalus",
+      "w": [
+       "Hephaestus",
+       "Icarus",
+       "Prometheus"
+      ],
+      "lv": 3,
+      "x": "Later the craftsman Daedalus flew away from Crete with his son Icarus on wings of feathers and wax."
+     }
+    },
+    {
+     "id": "sphinx_gr",
+     "e": "🦁",
+     "name": "The Sphinx and the Riddle",
+     "fact": "Near the city of Thebes sat a monster called the Sphinx, who asked travelers a riddle. She killed anyone who could not answer. Oedipus solved it.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What did the Sphinx demand from travelers near Thebes?",
+       "a": "To solve a riddle",
+       "w": [
+        "To pay in gold",
+        "To sing a song",
+        "To win a race"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What walks on four legs in the morning, two at noon and three in the evening?",
+       "a": "A human",
+       "w": [
+        "A dog",
+        "A turtle",
+        "A crane"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Whose face did the Greek Sphinx have?",
+      "a": "A woman's",
+      "w": [
+       "An old man's",
+       "A ram's",
+       "A falcon's"
+      ],
+      "lv": 4,
+      "x": "To the Greeks she was a winged lioness with a woman's face. The Egyptian sphinx is usually a male pharaoh with no wings."
+     }
+    },
+    {
+     "id": "centaur",
+     "e": "🏹",
+     "name": "Centaurs",
+     "fact": "Centaurs were half human and half horse. Most of them were wild, but wise Chiron raised many heroes.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What two creatures make up a centaur?",
+       "a": "A human and a horse",
+       "w": [
+        "A lion and an eagle",
+        "A fish and a goat",
+        "A bull and a snake"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What was the name of the wise centaur who taught heroes?",
+       "a": "Chiron",
+       "w": [
+        "Charon",
+        "Nestor",
+        "Proteus"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which of these heroes did the centaur Chiron raise?",
+      "a": "Achilles",
+      "w": [
+       "Odysseus",
+       "Hector",
+       "Oedipus"
+      ],
+      "lv": 4,
+      "x": "Chiron taught Achilles hunting, music and healing. Charon, who has a similar name, ferries souls across the river of the underworld."
+     }
+    },
+    {
+     "id": "sirens",
+     "e": "🎶",
+     "name": "The Sirens",
+     "fact": "The Sirens sang so beautifully that sailors forgot everything and crashed on the rocks. Odysseus had himself tied to the mast so he could listen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "How did the Sirens destroy sailors?",
+       "a": "With beautiful singing",
+       "w": [
+        "With poison smoke",
+        "With fire",
+        "With nets"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What did Odysseus put in his crew's ears so they wouldn't hear the Sirens?",
+       "a": "Wax",
+       "w": [
+        "Clay",
+        "Moss",
+        "Bread"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What did the Sirens look like to the ancient Greeks?",
+      "a": "Birds with women's heads",
+      "w": [
+       "Girls with fish tails",
+       "Giant octopuses",
+       "White swans"
+      ],
+      "lv": 4,
+      "x": "Fish tails were added only in the Middle Ages, and since then people have mixed up sirens and mermaids."
+     }
+    },
+    {
+     "id": "kraken",
+     "e": "🦑",
+     "name": "The Kraken",
+     "fact": "Norwegian fishermen told of the kraken, a monster as big as an island. They had probably seen giant squid.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In which waters did the kraken live, according to the stories?",
+       "a": "Off the coast of Norway",
+       "w": [
+        "In the Black Sea",
+        "In the Nile",
+        "In Lake Superior"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which animal probably inspired the legend of the kraken?",
+       "a": "The giant squid",
+       "w": [
+        "The blue whale",
+        "The sea turtle",
+        "The white shark"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "How was the kraken dangerous even when it went under, as the stories say?",
+      "a": "It pulled ships into a whirlpool",
+      "w": [
+       "It froze the whole sea",
+       "It set sails on fire",
+       "It sent a thick fog"
+      ],
+      "lv": 4,
+      "x": "In the 1750s Bishop Pontoppidan wrote that the whirlpool from a diving kraken was worse than its arms."
+     }
+    },
+    {
+     "id": "griffin",
+     "e": "🦅",
+     "name": "The Griffin",
+     "fact": "The griffin joined the king of birds and the king of beasts: it had an eagle's head and wings and a lion's body. In legends it guards gold.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which animals make up a griffin?",
+       "a": "An eagle and a lion",
+       "w": [
+        "A goat and a fish",
+        "A snake and a rooster",
+        "A horse and a man"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What did griffins guard in legends?",
+       "a": "Gold",
+       "w": [
+        "A forest",
+        "Eternal youth",
+        "A bridge"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "For which ancient people of the steppes was the griffin a favorite decoration?",
+      "a": "The Scythians",
+      "w": [
+       "The Vikings",
+       "The Inca",
+       "The Maya"
+      ],
+      "lv": 4,
+      "x": "On a famous Scythian gold chest ornament from the 4th century BC, griffins attack horses."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Legends from Many Lands",
+   "n": 1,
+   "items": [
+    {
+     "id": "kingarthur",
+     "e": "👑",
+     "name": "King Arthur",
+     "fact": "Arthur pulled a sword from a stone and became king of Britain. His knights sat at a round table so that no one would be above the others.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Why was the table of King Arthur's knights round?",
+       "a": "So that all were equal",
+       "w": [
+        "To save wood",
+        "To fit more food",
+        "So it could roll"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What was the name of the wizard who helped King Arthur?",
+       "a": "Merlin",
+       "w": [
+        "Gandalf",
+        "Dumbledore",
+        "Saruman"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Who gave Arthur the sword Excalibur, according to one legend?",
+      "a": "The Lady of the Lake",
+      "w": [
+       "Queen Guinevere",
+       "The Pope",
+       "Lancelot"
+      ],
+      "lv": 4,
+      "x": "A hand holding the sword rose from the water. Before he died, Arthur ordered the blade returned to the lake."
+     }
+    },
+    {
+     "id": "robinhood",
+     "e": "🏹",
+     "name": "Robin Hood",
+     "fact": "Robin Hood lived with his friends in Sherwood Forest. He took money from the rich and gave it to the poor.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In which forest did Robin Hood live?",
+       "a": "Sherwood",
+       "w": [
+        "The Black Forest",
+        "The Ardennes",
+        "Birnam Wood"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which weapon did Robin Hood use best?",
+       "a": "Bow",
+       "w": [
+        "Ax",
+        "Fencing sword",
+        "Spear"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "What was Robin Hood's friend Little John really like?",
+      "a": "Huge",
+      "w": [
+       "Tiny",
+       "A young boy",
+       "Very old"
+      ],
+      "lv": 3,
+      "x": "The nickname was a joke: Little John was a giant. He met Robin in a fight on a narrow bridge."
+     }
+    },
+    {
+     "id": "mulan",
+     "e": "🐎",
+     "name": "Mulan",
+     "fact": "In a Chinese ballad a girl named Mulan dressed as a man and joined the army in place of her old father. For 12 years her comrades had no idea.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Whose place in the army did Mulan take?",
+       "a": "Her father's",
+       "w": [
+        "Her husband's",
+        "Her uncle's",
+        "Her teacher's"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which country does the legend of Mulan come from?",
+       "a": "China",
+       "w": [
+        "Japan",
+        "Korea",
+        "Mongolia"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "What did Mulan ask the emperor for as a reward?",
+      "a": "A horse to ride home",
+      "w": [
+       "A bag of gold",
+       "A palace in the capital",
+       "The rank of general"
+      ],
+      "lv": 4,
+      "x": "She was offered a high post but wanted to go back to her parents. Some versions give her a fast camel instead of a horse."
+     }
+    },
+    {
+     "id": "anansi",
+     "e": "🕷️",
+     "name": "Anansi",
+     "fact": "Anansi the spider is a hero of West African tales. He is weak but tricks everyone, and once he bought all the world's stories from the sky god.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What animal was the trickster Anansi?",
+       "a": "A spider",
+       "w": [
+        "A fox",
+        "A raven",
+        "A rabbit"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What did Anansi buy from the sky god?",
+       "a": "All the stories",
+       "w": [
+        "The Sun",
+        "Rain",
+        "Gold"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "How did the Anansi stories reach the Caribbean islands?",
+      "a": "With enslaved Africans",
+      "w": [
+       "In books printed in England",
+       "Found in a cave",
+       "Told by Columbus"
+      ],
+      "lv": 4,
+      "x": "The tales were passed on by word of mouth, and in Jamaica Anansi became a sign that brains beat strength."
+     }
+    },
+    {
+     "id": "raven_light",
+     "e": "🐦‍⬛",
+     "name": "Raven Steals the Light",
+     "fact": "Peoples of the Pacific Northwest tell how the world was once dark. Clever Raven stole the light from an old chief and set it free in the sky.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What did Raven bring to the world in stories of the Pacific Northwest?",
+       "a": "Light",
+       "w": [
+        "Snow",
+        "Music",
+        "Fire arrows"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What was the world like before Raven stole the light?",
+       "a": "Dark",
+       "w": [
+        "Frozen",
+        "Empty of water",
+        "Upside down"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "How did Raven get into the old chief's house in this story?",
+      "a": "He was born as his grandson",
+      "w": [
+       "He dug a tunnel",
+       "He broke the roof",
+       "He put on a wolf skin"
+      ],
+      "lv": 4,
+      "x": "Raven turned into a needle in the water, the chief's daughter drank it, and a baby was born who cried until he was given the box of light."
+     }
+    },
+    {
+     "id": "johnhenry",
+     "e": "🔨",
+     "name": "John Henry",
+     "fact": "John Henry was a steel driver who hammered holes in rock to build railroad tunnels. In the legend he raced a steam drill and won, but his heart gave out.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What did John Henry race against in the legend?",
+       "a": "A steam drill",
+       "w": [
+        "A horse",
+        "A train",
+        "A bear"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What tool did John Henry use?",
+       "a": "A hammer",
+       "w": [
+        "A saw",
+        "A shovel",
+        "An ax"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "In which state is the Big Bend Tunnel, linked to the legend of John Henry?",
+      "a": "West Virginia",
+      "w": [
+       "Nevada",
+       "Ohio",
+       "Colorado"
+      ],
+      "lv": 4,
+      "x": "The tunnel was cut through the mountain near Talcott in the early 1870s. A statue of John Henry stands there today."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }
