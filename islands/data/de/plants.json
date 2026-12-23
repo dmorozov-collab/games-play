@@ -28,6 +28,17 @@
         "In Mexiko"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welches Tier mit Rüssel frisst gern Rinde vom Affenbrotbaum?",
+       "a": "Der Elefant",
+       "w": [
+        "Der Tapir",
+        "Das Wildschwein",
+        "Die Giraffe"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -67,6 +78,18 @@
         "Rinde nass vom Tau"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie heißt der Mammutbaum mit dem größten Volumen?",
+       "a": "General Sherman",
+       "w": [
+        "Hyperion",
+        "Methusalem",
+        "Old Tjikko"
+       ],
+       "x": "Er hat rund 1.500 Kubikmeter Holz. Hyperion ist höher, aber schlanker, und Methusalem ist eine uralte Kiefer.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "qh": {
@@ -106,6 +129,18 @@
         "Die Fichte"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welcher Vogel versteckt Eicheln und pflanzt so neue Eichen?",
+       "a": "Der Eichelhäher",
+       "w": [
+        "Der Buntspecht",
+        "Der Uhu",
+        "Der Kuckuck"
+       ],
+       "x": "Ein einziger Häher versteckt im Herbst Tausende Eicheln. Einige vergisst er, und daraus werden Bäume.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "qh": {
@@ -145,6 +180,17 @@
         "Stärke"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche leichten Boote bauten die Ureinwohner Nordamerikas aus Birkenrinde?",
+       "a": "Kanus",
+       "w": [
+        "U-Boote",
+        "Segelschiffe",
+        "Galeeren"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -184,6 +230,18 @@
         "Die Fichte"
        ],
        "lv": 4
+      },
+      {
+       "q": "Welche Inselstadt steht seit Jahrhunderten auf Holzpfählen, manche aus Lärche?",
+       "a": "Venedig",
+       "w": [
+        "Amsterdam",
+        "Stockholm",
+        "Stralsund"
+       ],
+       "x": "Unter Wasser ohne Luft fault Holz nicht, sondern wird fast so hart wie Stein.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "qh": {
@@ -223,6 +281,17 @@
         "Fünf Meter"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wer kaut fast den ganzen Tag Bambus?",
+       "a": "Der Große Panda",
+       "w": [
+        "Der Tiger",
+        "Der Elch",
+        "Der Brüllaffe"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -267,6 +336,17 @@
         "Aus Ägypten"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was presst man aus Sonnenblumenkernen?",
+       "a": "Öl",
+       "w": [
+        "Brotmehl",
+        "Farbe",
+        "Stärke"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -306,6 +386,18 @@
         "Aus Ägypten"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was schickt die niederländische Königsfamilie jedes Jahr nach Kanada?",
+       "a": "Tulpenzwiebeln",
+       "w": [
+        "Einen Korb Rosen",
+        "Weizensamen",
+        "Junge Eichen"
+       ],
+       "x": "Im Krieg nahm Kanada Prinzessin Juliana auf, und dort kam ihre Tochter zur Welt. Die Zwiebeln sind ein Dank.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "qh": {
@@ -345,6 +437,17 @@
         "Die Blüte schließt sich bei Regen"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wo wächst Lotus?",
+       "a": "Im Wasser",
+       "w": [
+        "In der Wüste",
+        "Auf Bäumen",
+        "Im Schnee"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -384,6 +487,18 @@
         "Die längsten Wurzeln"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchem Teil der Welt wächst die Rafflesie?",
+       "a": "In Südostasien",
+       "w": [
+        "In Zentralafrika",
+        "In Südamerika",
+        "In Nordeuropa"
+       ],
+       "x": "Sie lebt in den Wäldern von Sumatra und Borneo. Die Knospe reift Monate, die Blüte hält nur wenige Tage.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "qh": {
@@ -423,6 +538,18 @@
         "Aus Ägypten"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie lange ist eine Vanilleblüte offen?",
+       "a": "Einen Tag",
+       "w": [
+        "Einen Monat",
+        "Eine Woche",
+        "Ein Jahr"
+       ],
+       "x": "Sie öffnet sich am Morgen und welkt am Abend. Ohne Bestäubung gibt es keine Schote.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "qh": {
@@ -462,6 +589,17 @@
         "Ein Boot mit Ruderern"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wo wächst die Amazonas-Riesenseerose?",
+       "a": "Auf Flüssen und Seen",
+       "w": [
+        "An Berghängen",
+        "Auf Dünen",
+        "Auf Ästen"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -506,6 +644,17 @@
         "Auf Madagaskar"
        ],
        "lv": 2
+      },
+      {
+       "q": "Woran erinnern die Blätter der Venusfliegenfalle?",
+       "a": "An Kiefer mit Zähnen",
+       "w": [
+        "An Regenschirme",
+        "An Krüge",
+        "An Löffel"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -545,6 +694,17 @@
         "Dort gibt es kein Wasser"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wo findet man in Deutschland Sonnentau?",
+       "a": "In Hochmooren",
+       "w": [
+        "Auf trockenen Dünen",
+        "In Höhlen",
+        "Auf Dächern"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -584,6 +744,17 @@
         "In einer Woche"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Farbe haben die flauschigen Blüten der Mimose Mimosa pudica?",
+       "a": "Rosa",
+       "w": [
+        "Blau",
+        "Schwarz",
+        "Grün"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -623,6 +794,18 @@
         "Etwa 50 Jahre"
        ],
        "lv": 3
+      },
+      {
+       "q": "Woher bekommt die Welwitschie in der Namib Wasser?",
+       "a": "Aus Nebel und tiefem Boden",
+       "w": [
+        "Aus schmelzendem Schnee",
+        "Aus Kakteen",
+        "Aus dem Meer"
+       ],
+       "x": "Vom Ozean zieht Nebel heran, setzt sich auf die Blätter und tropft zu den Wurzeln.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "qh": {
@@ -662,6 +845,18 @@
         "In der Gobi"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer wohnt in Löchern des Saguaro-Kaktus?",
+       "a": "Eine winzige Eule",
+       "w": [
+        "Ein Kojote",
+        "Eine Riesenschlange",
+        "Ein Fuchs"
+       ],
+       "x": "Spechte bauen die Höhlen, danach zieht der Elfenkauz ein, eine der kleinsten Eulen der Welt.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "qh": {
@@ -701,6 +896,18 @@
         "Nur einmal im Jahrhundert"
        ],
        "lv": 3
+      },
+      {
+       "q": "Auf welcher Insel wächst die Titanwurz?",
+       "a": "Auf Sumatra",
+       "w": [
+        "Auf Madagaskar",
+        "Auf Kuba",
+        "Auf Island"
+       ],
+       "x": "Sie wächst nur in den Wäldern Sumatras. In botanischen Gärten stehen Menschen Schlange, um sie zu sehen und zu riechen.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "qh": {
@@ -745,6 +952,18 @@
         "In Skandinavien"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie heißen die leichten Hüllen der Weizenkörner?",
+       "a": "Spreu",
+       "w": [
+        "Blütenblätter",
+        "Zapfen",
+        "Schoten"
+       ],
+       "x": "Beim Dreschen weht der Wind sie davon. Daher sagt man: die Spreu vom Weizen trennen.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "qh": {
@@ -784,6 +1003,17 @@
         "Um Fische für den Reis zu züchten"
        ],
        "lv": 3
+      },
+      {
+       "q": "Auf welchem Kontinent wächst der meiste Reis?",
+       "a": "In Asien",
+       "w": [
+        "In Europa",
+        "In Afrika",
+        "In Australien"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -823,6 +1053,18 @@
         "Ein Samen"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche Königin von Frankreich trug Kartoffelblüten im Haar?",
+       "a": "Marie-Antoinette",
+       "w": [
+        "Katharina von Medici",
+        "Königin Luise",
+        "Kleopatra"
+       ],
+       "x": "Ludwig XVI. trug sie im Knopfloch. So wollten sie dem Volk das neue Essen schmackhaft machen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "qh": {
@@ -862,6 +1104,18 @@
         "In China"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was macht man aus Mais für Autos?",
+       "a": "Treibstoff",
+       "w": [
+        "Reifen",
+        "Scheiben",
+        "Lack"
+       ],
+       "x": "Aus Mais entsteht der Alkohol Ethanol. In den USA geht dafür mehr als ein Drittel der Ernte drauf.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "qh": {
@@ -901,6 +1155,18 @@
         "Muscheln"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wer bestäubt die Kakaoblüten?",
+       "a": "Winzige Mücken",
+       "w": [
+        "Kolibris",
+        "Honigbienen",
+        "Fledermäuse"
+       ],
+       "x": "Die Blüten sind so klein, dass nur ein Insekt wie ein Stecknadelkopf hineinpasst.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "qh": {
@@ -940,6 +1206,17 @@
         "Eine Wurzel"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Farbe hat eine reife Kaffeekirsche?",
+       "a": "Rot",
+       "w": [
+        "Weiß",
+        "Schwarz",
+        "Blau"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -984,6 +1261,17 @@
         "Wasserstoff"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was macht eine Pflanze aus Wasser, Luft und Licht?",
+       "a": "Zucker",
+       "w": [
+        "Salz",
+        "Eisen",
+        "Sand"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1023,6 +1311,18 @@
         "Der Wind trocknet sie"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchen winzigen Zellteilen steckt das Chlorophyll?",
+       "a": "In den Chloroplasten",
+       "w": [
+        "In den Mitochondrien",
+        "In den Zellkernen",
+        "In den Vakuolen"
+       ],
+       "x": "Chloroplasten waren einmal freie Bakterien. Eine Zelle verschluckte ihre Vorfahren und ließ sie in sich leben.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "qh": {
@@ -1062,6 +1362,17 @@
         "Die Breite ist zufällig"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wo wächst der neue Jahresring eines Baums?",
+       "a": "Unter der Rinde",
+       "w": [
+        "Ganz in der Mitte",
+        "An den Blättern",
+        "In den Wurzeln"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1101,6 +1412,17 @@
         "Eine Erbse"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welcher Baum schickt Samen los, die wie Hubschrauber kreiseln?",
+       "a": "Der Ahorn",
+       "w": [
+        "Die Eiche",
+        "Der Apfelbaum",
+        "Die Kastanie"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1140,6 +1462,18 @@
         "Die Eule"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welche Nachttiere locken weiße, duftende Blüten an?",
+       "a": "Falter und Fledermäuse",
+       "w": [
+        "Regenwürmer",
+        "Igel und Maulwürfe",
+        "Eulen"
+       ],
+       "x": "Weiß sieht man im Dunkeln, und der starke Duft führt von weit her zur Blüte.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "qh": {
@@ -1179,6 +1513,18 @@
         "Menschen pflanzen ihn"
        ],
        "lv": 3
+      },
+      {
+       "q": "Unter welchem Verwandten des Banyanbaums wurde Buddha der Überlieferung nach erleuchtet?",
+       "a": "Unter einer Pappelfeige",
+       "w": [
+        "Unter einer Zeder",
+        "Unter einem Mangobaum",
+        "Unter einer Palme"
+       ],
+       "x": "Man nennt sie auch Bodhi-Baum. Ein Nachkomme wächst noch heute im indischen Bodhgaya.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "qh": {
@@ -1223,6 +1569,18 @@
         "Die Rinde"
        ],
        "lv": 2
+      },
+      {
+       "q": "Seit wann bauen Menschen Baumwolle an?",
+       "a": "Seit über 5.000 Jahren",
+       "w": [
+        "Seit 100 Jahren",
+        "Seit 500 Jahren",
+        "Seit 100.000 Jahren"
+       ],
+       "x": "Alte Stoffe fand man im Industal und in Peru. Beide Völker lernten es unabhängig voneinander.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "qh": {
@@ -1262,6 +1620,18 @@
         "Aus der Sahara"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welcher Name für Gummi stammt von indianischen Wörtern für „weinender Baum“?",
+       "a": "Kautschuk",
+       "w": [
+        "Mango",
+        "Kakao",
+        "Mahagoni"
+       ],
+       "x": "Schneidet man die Rinde ein, laufen weiße Tropfen den Stamm hinunter.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "qh": {
@@ -1301,6 +1671,17 @@
         "Grüner Tee wird im Winter gepflückt"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Teeblätter pflückt man für die besten Sorten?",
+       "a": "Die jüngsten ganz oben",
+       "w": [
+        "Die alten ganz unten",
+        "Die abgefallenen",
+        "Die gelben"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1340,6 +1721,18 @@
         "Eistee"
        ],
        "lv": 2
+      },
+      {
+       "q": "Im Wappen welches Landes steht der Chinarindenbaum?",
+       "a": "In dem von Peru",
+       "w": [
+        "In dem von Kuba",
+        "In dem von Mexiko",
+        "In dem von Kanada"
+       ],
+       "x": "Daneben sind ein Vikunja und ein Füllhorn: Pflanzen, Tiere und Bodenschätze des Landes.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "qh": {
@@ -1379,6 +1772,17 @@
         "Auf den griechischen Inseln"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wo überdauerten Papyrusrollen Jahrtausende?",
+       "a": "In trockenem Sand",
+       "w": [
+        "In Flussschlamm",
+        "In Eis",
+        "In Meerwasser"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1418,6 +1822,17 @@
         "In Baumwolle"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie heißen die Samen des Flachses, die in vielen Broten stecken?",
+       "a": "Leinsamen",
+       "w": [
+        "Sesam",
+        "Mohn",
+        "Kümmel"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1462,6 +1877,18 @@
         "Norwegen"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welches Apfelanbaugebiet bei Hamburg ist das größte in Nordeuropa?",
+       "a": "Das Alte Land",
+       "w": [
+        "Die Lüneburger Heide",
+        "Das Wendland",
+        "Die Uckermark"
+       ],
+       "x": "Es liegt an der Elbe. Zur Blüte im Frühling kommen viele Besucher.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "qh": {
@@ -1501,6 +1928,18 @@
         "Eine Wurzel"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie schwer kann ein ganzer Bananenstand an der Pflanze werden?",
+       "a": "Bis 50 Kilo",
+       "w": [
+        "Bis 1 Kilo",
+        "Bis 5 Kilo",
+        "Bis 500 Kilo"
+       ],
+       "x": "Daran hängen hundert und mehr Bananen. Im Laden sehen wir nur kleine Teile, die „Hände“.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "qh": {
@@ -1540,6 +1979,18 @@
         "Aus einem gerollten Blatt"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was bedeutet eine Ananas am Tor in den Südstaaten der USA?",
+       "a": "Herzlich willkommen",
+       "w": [
+        "Vorsicht, Hund",
+        "Haus zu verkaufen",
+        "Arztpraxis"
+       ],
+       "x": "Kapitäne sollen nach der Heimkehr aus den Tropen eine Ananas an die Tür gehängt haben, um Gäste einzuladen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "qh": {
@@ -1579,6 +2030,17 @@
         "Sporen"
        ],
        "lv": 3
+      },
+      {
+       "q": "An welcher Pflanze wachsen die kleinen Beeren im Wald, die wie Erdbeeren aussehen?",
+       "a": "An der Walderdbeere",
+       "w": [
+        "An der Himbeere",
+        "An der Preiselbeere",
+        "An der Heidelbeere"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1618,6 +2080,17 @@
         "Unter Wasser"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welchen Brotaufstrich macht man aus Erdnüssen?",
+       "a": "Erdnussbutter",
+       "w": [
+        "Hummus",
+        "Marmelade",
+        "Senf"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1657,6 +2130,18 @@
         "Ägypten"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welches Urzeittier verbreitete wohl die Avocadokerne?",
+       "a": "Das Riesenfaultier",
+       "w": [
+        "Der Tyrannosaurus",
+        "Der Eisbär",
+        "Das Känguru"
+       ],
+       "x": "Nur ein Riese konnte so einen Kern schlucken. Die Faultiere starben aus, aber Menschen retteten die Avocado.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "qh": {
@@ -1701,6 +2186,17 @@
         "Sein Holz ist so hart wie Knochen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Farbe bekommt der Ginkgo im Herbst?",
+       "a": "Leuchtend gelb",
+       "w": [
+        "Rot",
+        "Blau",
+        "Er bleibt grün"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1740,6 +2236,17 @@
         "Das schnellste Wachstum"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wer frisst auf dem Teich gern Wasserlinsen?",
+       "a": "Enten",
+       "w": [
+        "Füchse",
+        "Igel",
+        "Spatzen"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1779,6 +2286,17 @@
         "Durch Nüsse"
        ],
        "lv": 2
+      },
+      {
+       "q": "Auf welcher Seite des Baums wächst nach einer alten Regel das Moos?",
+       "a": "Auf der Wetterseite",
+       "w": [
+        "Auf der Sonnenseite",
+        "Auf der Vogelseite",
+        "Überall gleich"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1818,6 +2336,17 @@
         "Kuba"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wozu hat die Rose Stacheln?",
+       "a": "Zum Schutz",
+       "w": [
+        "Zur Zierde",
+        "Zum Trinken",
+        "Zum Wärmen"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "qh": {
@@ -1857,6 +2386,18 @@
         "2 Euro"
        ],
        "lv": 4
+      },
+      {
+       "q": "Woher stammt das Lied „Edelweiss“ aus dem Film über die Trapp-Familie?",
+       "a": "Aus einem US-Musical",
+       "w": [
+        "Aus der Hymne Österreichs",
+        "Aus einer alten Ballade",
+        "Von Hirten aus Tirol"
+       ],
+       "x": "Viele halten es für ein altes Lied aus Österreich, aber es entstand 1959 in Amerika für „The Sound of Music“.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "qh": {
@@ -1896,6 +2437,17 @@
         "Dort wird es niemals dunkel"
        ],
        "lv": 3
+      },
+      {
+       "q": "Vor welchem Tier muss man sich am Saatguttresor auf Spitzbergen hüten?",
+       "a": "Vor dem Eisbären",
+       "w": [
+        "Vor dem Wolf",
+        "Vor dem Tiger",
+        "Vor dem Puma"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "qh": {
@@ -1911,6 +2463,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Im Gemüsegarten",
+   "n": 1,
+   "items": [
+    {
+     "id": "carrot",
+     "e": "🥕",
+     "name": "Möhre",
+     "fact": "Die ersten Möhren waren violett und gelb. Orange züchteten sie holländische Gärtner im 17. Jahrhundert.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welchen Teil der Möhre essen wir meistens?",
+       "a": "Die Wurzel",
+       "w": [
+        "Das Blatt",
+        "Die Blüte",
+        "Den Samen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Farbe hatten die alten Gartenmöhren?",
+       "a": "Violett",
+       "w": [
+        "Orange",
+        "Blau",
+        "Schwarz mit weißen Punkten"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie lange braucht eine Möhre, bis sie blüht?",
+      "a": "Zwei Jahre",
+      "w": [
+       "Einen Monat",
+       "Fünf Jahre",
+       "Zehn Jahre"
+      ],
+      "lv": 4,
+      "x": "Im ersten Jahr speichert sie Zucker in der Wurzel, im zweiten steckt sie ihn in Blüten und Samen."
+     }
+    },
+    {
+     "id": "onion_pl",
+     "e": "🧅",
+     "name": "Zwiebel und Knoblauch",
+     "fact": "Die Zwiebel bringt uns zum Weinen: Aus zerschnittenen Zellen entweicht ein beißendes Gas. So wehrt sich die Pflanze gegen Fresser.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was ist eine Zwiebelknolle?",
+       "a": "Dicke, saftige Blätter",
+       "w": [
+        "Eine dicke Wurzel",
+        "Eine unreife Frucht",
+        "Ein großer Samen"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie heißt ein einzelnes Stück einer Knoblauchknolle?",
+       "a": "Zehe",
+       "w": [
+        "Feder",
+        "Finger",
+        "Kralle"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Was holt sich die Zwiebel aus dem Boden, um scharf zu werden?",
+      "a": "Schwefel",
+      "w": [
+       "Eisen",
+       "Kalium",
+       "Jod"
+      ],
+      "lv": 4,
+      "x": "Gas und Geruch kommen von Schwefelverbindungen. Auf Böden mit wenig Schwefel wachsen milde, süße Zwiebeln."
+     }
+    },
+    {
+     "id": "cabbage",
+     "e": "🥬",
+     "name": "Kohl",
+     "fact": "Weißkohl, Blumenkohl, Brokkoli, Kohlrabi und Rosenkohl sind eine einzige Art. Jahrhundertelang wählte man Pflanzen nach Blättern, Knospen oder Blüten aus.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was essen wir beim Blumenkohl?",
+       "a": "Geschlossene Blüten",
+       "w": [
+        "Junge Wurzeln",
+        "Reife Samen",
+        "Untere Blätter"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welches Gemüse ist eine „Schwester“ des Weißkohls?",
+       "a": "Brokkoli",
+       "w": [
+        "Radieschen",
+        "Möhre",
+        "Gurke"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Welche Gemüse stammen vom Wildkohl der Meeresklippen ab?",
+      "a": "Brokkoli und Kohlrabi",
+      "w": [
+       "Kopfsalat und Spinat",
+       "Möhre und Rote Bete",
+       "Zwiebel und Knoblauch"
+      ],
+      "lv": 3,
+      "x": "Wildkohl wächst noch heute an Klippen in England und Frankreich, in Deutschland auf Helgoland."
+     }
+    },
+    {
+     "id": "pumpkin",
+     "e": "🎃",
+     "name": "Kürbis",
+     "fact": "Die größten Kürbisse wiegen über eine Tonne, so viel wie ein kleines Auto. Keine andere Frucht wird so schwer.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welche Frucht ist die schwerste der Welt?",
+       "a": "Der Kürbis",
+       "w": [
+        "Die Wassermelone",
+        "Die Honigmelone",
+        "Die Kokosnuss"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Zu welchem Fest gehören Laternen aus Kürbis?",
+       "a": "Zu Halloween",
+       "w": [
+        "Zu Ostern",
+        "Zu Karneval",
+        "Zu Neujahr"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Woraus schnitzten die Iren Laternen, bevor sie den Kürbis kannten?",
+      "a": "Aus Rüben",
+      "w": [
+       "Aus Kohlköpfen",
+       "Aus Gurken",
+       "Aus Kartoffeln"
+      ],
+      "lv": 4,
+      "x": "Den Kürbis lernten sie erst in Amerika kennen. Er war größer, weicher und leichter zu schnitzen."
+     }
+    },
+    {
+     "id": "watermelon",
+     "e": "🍉",
+     "name": "Wassermelone",
+     "fact": "Die Wassermelone kam aus Afrika, und ihre Kerne fand man im Grab des Tutanchamun. Über neun Zehntel von ihr sind Wasser.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Woraus besteht eine Wassermelone vor allem?",
+       "a": "Aus Wasser",
+       "w": [
+        "Aus Zucker",
+        "Aus Fasern",
+        "Aus Eiweiß"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Von welchem Kontinent stammt die Wassermelone?",
+       "a": "Aus Afrika",
+       "w": [
+        "Aus Amerika",
+        "Aus Europa",
+        "Aus Australien"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welche Form haben manche Schmuck-Wassermelonen aus Japan?",
+      "a": "Einen Würfel",
+      "w": [
+       "Einen Stern",
+       "Eine Scheibe",
+       "Einen Ring"
+      ],
+      "lv": 3,
+      "x": "Die junge Melone kommt in einen durchsichtigen Kasten und nimmt seine Form an. Sie ist teuer und wird kaum gegessen."
+     }
+    },
+    {
+     "id": "cucumber",
+     "e": "🥒",
+     "name": "Gurke",
+     "fact": "Die Gurke entstand aus einer wilden Ranke am Fuß des Himalaja. Innen kann sie viel kühler sein als die Luft draußen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was ist die Gurke für Botaniker?",
+       "a": "Eine Beere",
+       "w": [
+        "Eine Wurzel",
+        "Ein Blatt",
+        "Eine Knolle"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Woher stammt die Gurke?",
+       "a": "Aus Indien",
+       "w": [
+        "Aus Mexiko",
+        "Aus Ägypten",
+        "Aus Frankreich"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Warum schmecken Gurken manchmal bitter?",
+      "a": "Durch Hitze und Wassermangel",
+      "w": [
+       "Durch Regen",
+       "Durch unreifes Salz",
+       "Durch Mondlicht"
+      ],
+      "lv": 4,
+      "x": "Eine Pflanze unter Stress sammelt Bitterstoffe, die Cucurbitacine. So schreckten wilde Gurken Tiere ab."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Erstaunliches Grün",
+   "n": 1,
+   "items": [
+    {
+     "id": "ivy",
+     "e": "🌿",
+     "name": "Lianen und Efeu",
+     "fact": "Eine Liane verschwendet keine Kraft auf einen dicken Stamm, sondern klettert an einem fremden zum Licht. Efeu hält sich mit winzigen Wurzeln an Mauern.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Woran halten sich Lianen fest, um zum Licht zu kommen?",
+       "a": "An anderen Pflanzen",
+       "w": [
+        "An Wolken",
+        "An Vögeln",
+        "An gar nichts"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Womit haftet Efeu an der Wand?",
+       "a": "Mit Haftwurzeln",
+       "w": [
+        "Mit Dornen",
+        "Mit Spinnweben",
+        "Mit klebrigem Nektar"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wo hat Efeu glatte Blätter ohne Zacken?",
+      "a": "An blühenden Zweigen",
+      "w": [
+       "An den Wurzeln",
+       "In der Mauer",
+       "Nur an Keimlingen"
+      ],
+      "lv": 4,
+      "x": "Junger Efeu mit gelappten Blättern klettert, alter Efeu in der Sonne treibt andere Blätter und blüht."
+     }
+    },
+    {
+     "id": "mistletoe",
+     "e": "🎄",
+     "name": "Mistel",
+     "fact": "Die Mistel wächst direkt auf Ästen und holt sich dort Wasser. Im Winter sieht man ihre grünen Kugeln in den kahlen Bäumen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wo wächst die Mistel?",
+       "a": "Auf Ästen von Bäumen",
+       "w": [
+        "Auf dem Grund von Teichen",
+        "In Höhlen",
+        "Auf Steinen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie nennt man eine Pflanze, die auf Kosten einer anderen lebt?",
+       "a": "Schmarotzer",
+       "w": [
+        "Fleischfresser",
+        "Unkraut",
+        "Kreuzung"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie gelangen Mistelsamen von Baum zu Baum?",
+      "a": "Klebend am Vogelschnabel",
+      "w": [
+       "Mit dem Wind",
+       "Mit dem Wasser",
+       "Im Fell von Wölfen"
+      ],
+      "lv": 4,
+      "x": "Vögel wie die Misteldrossel fressen die Beeren und wischen den klebrigen Schnabel am Ast ab. Dort keimt der Samen."
+     }
+    },
+    {
+     "id": "fern",
+     "e": "🌱",
+     "name": "Farne",
+     "fact": "Farne sind älter als Dinosaurier. Sie blühen nicht, sondern vermehren sich durch Sporen auf der Blattunterseite.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Womit vermehren sich Farne?",
+       "a": "Mit Sporen",
+       "w": [
+        "Mit Nüssen",
+        "Mit Beeren",
+        "Mit Zwiebeln"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Haben Farne Blüten?",
+       "a": "Nein, nie",
+       "w": [
+        "Ja, im Frühling",
+        "Ja, alle hundert Jahre",
+        "Ja, unter der Erde"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Was wurde aus den uralten Wäldern aus Farnen und Schachtelhalmen?",
+      "a": "Steinkohle",
+      "w": [
+       "Bernstein",
+       "Marmor",
+       "Diamanten"
+      ],
+      "lv": 3,
+      "x": "Vor rund 300 Millionen Jahren sanken Stämme in Sümpfe und unter Schlamm. Ohne Luft wurden sie zu Kohle, auch im Ruhrgebiet."
+     }
+    },
+    {
+     "id": "cactus",
+     "e": "🌵",
+     "name": "Kakteen",
+     "fact": "Die Stacheln eines Kaktus sind umgewandelte Blätter. Sie verlieren kaum Wasser, spenden Schatten und schützen vor Tieren.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was sind die Stacheln eines Kaktus eigentlich?",
+       "a": "Blätter",
+       "w": [
+        "Wurzeln",
+        "Haare",
+        "Zweige"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Aus welchem Erdteil stammen Kakteen?",
+       "a": "Aus Amerika",
+       "w": [
+        "Aus Afrika",
+        "Aus Australien",
+        "Aus Asien"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Warum öffnen Kakteen ihre Poren nachts und nicht am Tag?",
+      "a": "Um Wasser zu sparen",
+      "w": [
+       "Um den Mond zu sehen",
+       "Um sich zu wärmen",
+       "Um Tau zu trinken"
+      ],
+      "lv": 4,
+      "x": "Nachts ist es kühler, und weniger Wasser verdunstet. Das Kohlendioxid wird gespeichert und am Tag bei geschlossenen Poren genutzt."
+     }
+    },
+    {
+     "id": "orchid",
+     "e": "🌸",
+     "name": "Orchideen",
+     "fact": "Es gibt über 25.000 Orchideenarten, eine der größten Blumenfamilien. Viele leben auf Bäumen und holen mit den Wurzeln Wasser aus der Luft.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wo wachsen viele tropische Orchideen?",
+       "a": "Auf Bäumen",
+       "w": [
+        "Im Meer",
+        "Unter der Erde",
+        "Auf Eis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie sehen Orchideensamen aus?",
+       "a": "Fein wie Staub",
+       "w": [
+        "Groß wie Bohnen",
+        "Rund wie Erbsen",
+        "Mit Flügeln"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Wessen Hilfe braucht ein Orchideensamen in der Natur zum Keimen?",
+      "a": "Die eines Pilzes",
+      "w": [
+       "Die einer Ameise",
+       "Die eines Vogels",
+       "Die einer Biene"
+      ],
+      "lv": 4,
+      "x": "Der winzige Samen hat keinen Vorrat. Ein Pilz in seinen Zellen ernährt den Keimling."
+     }
+    },
+    {
+     "id": "tumbleweed",
+     "e": "🌾",
+     "name": "Steppenläufer",
+     "fact": "Ein Steppenläufer vertrocknet, bricht an der Wurzel ab und rollt mit dem Wind. Unterwegs verstreut die Kugel ihre Samen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wozu rollt der Steppenläufer durch die Prärie?",
+       "a": "Um Samen zu verstreuen",
+       "w": [
+        "Um Wasser zu suchen",
+        "Um Tieren zu entkommen",
+        "Um sich zu wärmen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was treibt den Steppenläufer an?",
+       "a": "Der Wind",
+       "w": [
+        "Die Wurzeln",
+        "Tiere",
+        "Wasser"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Woher kam der Steppenläufer in den Wilden Westen?",
+      "a": "Aus Russland",
+      "w": [
+       "Aus Afrika",
+       "Aus Indien",
+       "Aus Australien"
+      ],
+      "lv": 4,
+      "x": "Die Samen kamen in den 1870ern in Säcken mit Leinsaat, die Einwanderer mitbrachten. Auf Englisch heißt er auch „Russendistel“."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }
