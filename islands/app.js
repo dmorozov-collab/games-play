@@ -1785,7 +1785,7 @@
   const SEASON_EVENTS = [
     { id: 'newyear', name: _t('Новогодний остров'), e: '🎄', from: XL ? [12, 1] : [12, 15], to: XL ? [1, 6] : [1, 14], until: L10N.until, art: 'ev_newyear', reward: 'frost', rewardName: _t('Дед Мороз'), ach: 'nyAll' },
     // Space Week: around April 12, the day of the first human space flight. host: the island that also shows a door to it
-    { id: 'spaceweek', name: _t('Неделя космоса'), e: '🚀', from: [4, 6], to: [4, 12], until: L10N.untilSpace, art: 'ev_spaceweek', reward: 'cosmo', rewardName: _t('Филя-космонавт'), ach: 'swAll', host: 'space', skin: 'space',
+    { id: 'spaceweek', name: _t('Неделя космоса'), e: '🚀', from: [4, 6], to: [4, 12], until: L10N.untilSpace, art: 'ev_spaceweek', reward: 'cosmo', rewardName: _t('Филя-космонавт'), ach: 'swAll', host: 'space', skin: 'space', msk: true,
       tip: _t('Началась Неделя космоса! Пройди 7 уроков до 12 апреля и получи образ «Филя-космонавт».'), won: _t('Неделя космоса пройдена! Образ «Филя-космонавт» уже в Коллекции образов в профиле.') },
   ];
   const FORCE_EVENT = /event/.test(location.hash); // #event or #event=spaceweek: show an event out of season
@@ -1798,9 +1798,14 @@
       return a <= b ? v >= a && v <= b : v >= a || v <= b;
     }) || null;
   }
-  const eventNow = () => (FORCE_ID ? null : eventAt(new Date())) || (FORCE_EVENT ? SEASON_EVENTS.find((ev) => LESSONS[ev.id] && (!FORCE_ID || ev.id === FORCE_ID)) || null : null);
+  // msk: the App Store shows the event by Moscow time, the same moment for the whole world,
+  // so it is open while the dates fit either on the phone or in Moscow (UTC+3)
+  const mskDay = (now) => { const m = new Date(now.getTime() + 3 * 3600e3); return new Date(m.getUTCFullYear(), m.getUTCMonth(), m.getUTCDate(), 12); };
+  function eventOpen(now) { const m = eventAt(mskDay(now)); return eventAt(now) || (m && m.msk ? m : null); }
+  const eventNow = () => (FORCE_ID ? null : eventOpen(new Date())) || (FORCE_EVENT ? SEASON_EVENTS.find((ev) => LESSONS[ev.id] && (!FORCE_ID || ev.id === FORCE_ID)) || null : null);
   function eventDaysLeft(ev) {
     const now = new Date(); let end = new Date(now.getFullYear(), ev.to[0] - 1, ev.to[1], 23, 59, 59);
+    if (ev.msk && end < now && eventAt(mskDay(now)) === ev) return 1; // the last hours: over here, still on in Moscow
     if (end < now) end = new Date(now.getFullYear() + 1, ev.to[0] - 1, ev.to[1], 23, 59, 59);
     return Math.max(1, Math.ceil((end - now) / DAY));
   }
