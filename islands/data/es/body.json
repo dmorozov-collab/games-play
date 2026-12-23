@@ -28,6 +28,17 @@
         "En la caja torácica"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué parte del esqueleto protege el cerebro?",
+       "a": "El cráneo",
+       "w": [
+        "La pelvis",
+        "Las costillas",
+        "El omóplato"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 0
@@ -57,6 +68,17 @@
         "Con la goma"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Entre qué articulaciones está el fémur?",
+       "a": "Cadera y rodilla",
+       "w": [
+        "Rodilla y tobillo",
+        "Hombro y codo",
+        "Codo y muñeca"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 1
@@ -86,6 +108,18 @@
         "Una costilla y el esternón"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cuánto mide el estribo, el hueso más pequeño?",
+       "a": "Unos 3 milímetros",
+       "w": [
+        "Unos 3 centímetros",
+        "Unos 10 milímetros",
+        "Unos 2 centímetros"
+       ],
+       "x": "Pesa menos que un grano de arroz: unos tres miligramos.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 2
@@ -115,6 +149,17 @@
         "El diafragma"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué músculo trabaja toda la vida sin descanso?",
+       "a": "El corazón",
+       "w": [
+        "El bíceps",
+        "La lengua",
+        "El gemelo"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 3
@@ -144,6 +189,17 @@
         "En el hombro"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué unen los tendones?",
+       "a": "Músculos con huesos",
+       "w": [
+        "Huesos con piel",
+        "Nervios con el cerebro",
+        "Dientes con encías"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 4
@@ -173,6 +229,18 @@
         "Dificulta la respiración"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué suena cuando crujen los dedos?",
+       "a": "Burbujas de gas en la articulación",
+       "w": [
+        "Huesos que se rozan",
+        "Fibras que se rompen",
+        "Uñas apretadas"
+       ],
+       "x": "Al estirar la articulación se forma de golpe un hueco de gas en su líquido. Los huesos ni se rompen ni se rozan.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 5
@@ -207,6 +275,17 @@
         "Unos 70 000 litros"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cuántas cavidades tiene el corazón humano?",
+       "a": "Cuatro",
+       "w": [
+        "Dos",
+        "Tres",
+        "Seis"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 6
@@ -236,6 +315,17 @@
         "Toda la vida"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué metal hace roja la sangre?",
+       "a": "El hierro",
+       "w": [
+        "El cobre",
+        "El oro",
+        "El zinc"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 7
@@ -265,6 +355,17 @@
         "Aortas"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Por qué vasos vuelve la sangre al corazón?",
+       "a": "Por las venas",
+       "w": [
+        "Por las arterias",
+        "Por los nervios",
+        "Por los bronquios"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 8
@@ -294,6 +395,18 @@
         "La del grupo B"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cuál de los cuatro grupos sanguíneos es el más raro del mundo?",
+       "a": "AB",
+       "w": [
+        "0",
+        "A",
+        "B"
+       ],
+       "x": "Lo tiene cerca del 5% de la gente. A cambio, suele poder recibir glóbulos rojos de cualquier grupo.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 9
@@ -323,6 +436,18 @@
         "Respiramos menos con él"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llaman las bolsitas del pulmón donde el oxígeno pasa a la sangre?",
+       "a": "Alvéolos",
+       "w": [
+        "Nefronas",
+        "Capilares",
+        "Cristalinos"
+       ],
+       "x": "Hay cientos de millones. Extendidos ocuparían más o menos media pista de tenis.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 10
@@ -352,6 +477,18 @@
         "Con un tronco"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿De qué parte del corazón sale la aorta?",
+       "a": "Del ventrículo izquierdo",
+       "w": [
+        "Del ventrículo derecho",
+        "De la aurícula izquierda",
+        "De la aurícula derecha"
+       ],
+       "x": "Es el más fuerte: empuja la sangre por todo el cuerpo, mientras que el derecho solo la lleva a los pulmones.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 11
@@ -386,6 +523,17 @@
         "Nada, lo vemos"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama la abertura del ojo que se encoge con luz fuerte?",
+       "a": "Pupila",
+       "w": [
+        "Iris",
+        "Párpado",
+        "Córnea"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 12
@@ -415,6 +563,17 @@
         "Dejamos de oír los graves"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué vibra primero en el oído con un sonido?",
+       "a": "El tímpano",
+       "w": [
+        "El lóbulo",
+        "El nervio auditivo",
+        "La cera"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 13
@@ -444,6 +603,17 @@
         "Se te ponen sensibles los dientes"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Para qué sirven los pelitos de la nariz?",
+       "a": "Atrapan el polvo",
+       "w": [
+        "Sienten los olores",
+        "Guardan el calor",
+        "Ayudan a hablar"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 14
@@ -473,6 +643,18 @@
         "Especiado"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué sentimos en realidad al comer picante?",
+       "a": "Dolor y calor",
+       "w": [
+        "Un quinto sabor",
+        "Amargor",
+        "Acidez"
+       ],
+       "x": "La capsaicina activa los receptores del calor y el dolor. Por eso el picante no es un sabor.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 15
@@ -502,6 +684,18 @@
         "10–12 kg"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama la capa superior de la piel?",
+       "a": "Epidermis",
+       "w": [
+        "Dermis",
+        "Queratina",
+        "Melanina"
+       ],
+       "x": "Debajo está la dermis, con vasos y nervios. La melanina y la queratina son sustancias, no capas.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 16
@@ -531,6 +725,18 @@
         "El delfín"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Cuándo se forman los dibujos de las yemas de los dedos?",
+       "a": "Antes de nacer",
+       "w": [
+        "En el primer año",
+        "Al ir a la escuela",
+        "Después de los 18"
+       ],
+       "x": "Se forman hacia el sexto mes de embarazo y duran toda la vida.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 17
@@ -565,6 +771,18 @@
         "Solo los niños"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué parte del encéfalo se ocupa del equilibrio y la precisión?",
+       "a": "El cerebelo",
+       "w": [
+        "El hipotálamo",
+        "La hipófisis",
+        "El lóbulo occipital"
+       ],
+       "x": "Está atrás y abajo. Tiene más de la mitad de todas las neuronas del encéfalo.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 18
@@ -594,6 +812,18 @@
         "A la velocidad de la luz"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama el lugar donde una neurona pasa la señal a otra?",
+       "a": "Sinapsis",
+       "w": [
+        "Articulación",
+        "Capilar",
+        "Receptor"
+       ],
+       "x": "En la sinapsis hay una rendija diminuta, y unas sustancias especiales llevan la señal al otro lado.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 19
@@ -623,6 +853,18 @@
         "Sí, una de cada dos"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué une los hemisferios izquierdo y derecho del cerebro?",
+       "a": "El cuerpo calloso",
+       "w": [
+        "La médula espinal",
+        "El cerebelo",
+        "El nervio óptico"
+       ],
+       "x": "Tiene unos 200 millones de fibras nerviosas por las que los hemisferios se comunican.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 20
@@ -652,6 +894,18 @@
         "Con nada"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué hormona le dice al cuerpo por la noche que es hora de dormir?",
+       "a": "Melatonina",
+       "w": [
+        "Adrenalina",
+        "Insulina",
+        "Melanina"
+       ],
+       "x": "Se libera en la oscuridad, y la luz de las pantallas la frena. La melanina da color a la piel.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 21
@@ -681,6 +935,18 @@
         "El café"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo es la curva del olvido en las primeras horas tras una clase?",
+       "a": "Una bajada brusca",
+       "w": [
+        "Una línea recta",
+        "Una subida fuerte",
+        "Un círculo"
+       ],
+       "x": "Olvidamos más el primer día; luego el ritmo baja. Por eso conviene repasar pronto.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 22
@@ -710,6 +976,17 @@
         "Por descubrir la penicilina"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué reflejo comprueba el médico con un martillito?",
+       "a": "El de la rodilla",
+       "w": [
+        "El de la tos",
+        "El de tragar",
+        "El de estornudar"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 23
@@ -744,6 +1021,17 @@
         "Cada 10 años"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué dientes salen los últimos?",
+       "a": "Las muelas del juicio",
+       "w": [
+        "Los colmillos",
+        "Los incisivos",
+        "Los de leche"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 24
@@ -773,6 +1061,18 @@
         "Se la comen los microbios"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué ácido hay en el estómago?",
+       "a": "Clorhídrico",
+       "w": [
+        "Cítrico",
+        "Acético",
+        "Láctico"
+       ],
+       "x": "Ayuda a digerir las proteínas y mata muchos microbios.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 25
@@ -802,6 +1102,18 @@
         "Ninguna"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿En qué parte del intestino se absorbe la mayoría de los nutrientes?",
+       "a": "En el delgado",
+       "w": [
+        "En el grueso",
+        "En el recto",
+        "En el apéndice"
+       ],
+       "x": "Sus paredes están cubiertas de vellosidades, por eso la superficie de absorción es enorme.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 26
@@ -831,6 +1143,17 @@
         "Ajo"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué vitamina fabrica la piel con el sol?",
+       "a": "La D",
+       "w": [
+        "La C",
+        "La A",
+        "La B12"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 27
@@ -860,6 +1183,17 @@
         "No la empeora"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo sale el agua del cuerpo cuando tenemos calor?",
+       "a": "Con el sudor",
+       "w": [
+        "Con el pelo",
+        "Por las uñas",
+        "Por las orejas"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 28
@@ -889,6 +1223,18 @@
         "Exactamente 50"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué líquido para digerir grasas produce el hígado?",
+       "a": "Bilis",
+       "w": [
+        "Saliva",
+        "Lágrimas",
+        "Linfa"
+       ],
+       "x": "La bilis rompe la grasa en gotitas. Se guarda en la vesícula biliar.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 29
@@ -923,6 +1269,18 @@
         "Edward Jenner"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué año notó Fleming el efecto de la penicilina?",
+       "a": "En 1928",
+       "w": [
+        "En 1828",
+        "En 1898",
+        "En 1968"
+       ],
+       "x": "Se convirtió en medicina más tarde: en los años cuarenta aprendieron a producirla Florey, Chain y Heatley.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 30
@@ -952,6 +1310,18 @@
         "La peste"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué médico usó la viruela de las vacas para la primera vacuna en 1796?",
+       "a": "Edward Jenner",
+       "w": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Joseph Lister"
+       ],
+       "x": "Jenner notó que las ordeñadoras que habían pasado la viruela bovina no cogían la humana.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 31
@@ -981,6 +1351,17 @@
         "Rayos calientes"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué se ve blanco en una radiografía?",
+       "a": "Los huesos",
+       "w": [
+        "El aire",
+        "Los músculos",
+        "La piel"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 32
@@ -1010,6 +1391,18 @@
         "Estrella"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cuántas «letras» distintas tiene el código del ADN?",
+       "a": "Cuatro",
+       "w": [
+        "Dos",
+        "Diez",
+        "Veintisiete"
+       ],
+       "x": "Son las sustancias adenina, timina, guanina y citosina: A, T, G y C.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 33
@@ -1040,6 +1433,18 @@
        ],
        "lv": 3,
        "x": "Servet nació en Villanueva de Sijena (Huesca) y describió la circulación pulmonar en un libro de teología. Ese mismo año, 1553, lo quemaron en Ginebra por sus ideas religiosas."
+      },
+      {
+       "q": "¿En qué ciudad fue quemado Miguel Servet en 1553?",
+       "a": "En Ginebra",
+       "w": [
+        "En Madrid",
+        "En París",
+        "En Roma"
+       ],
+       "lv": 4,
+       "x": "Lo condenaron por sus ideas religiosas. Había descrito el paso de la sangre por los pulmones en un libro de teología.",
+       "n": 1
       }
      ]
     },
@@ -1068,6 +1473,17 @@
         "Andrés Vesalio"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Qué escucha el médico con el estetoscopio?",
+       "a": "El corazón y los pulmones",
+       "w": [
+        "El cerebro y los nervios",
+        "Los huesos y los dientes",
+        "Los ojos y la piel"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 35
@@ -1102,6 +1518,18 @@
         "A todos los vacunan al nacer"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué parte del esqueleto nacen las células de la sangre?",
+       "a": "En la médula ósea roja",
+       "w": [
+        "En el cartílago",
+        "En el esmalte dental",
+        "En la médula espinal"
+       ],
+       "x": "Está, por ejemplo, en la cadera y el esternón. Fabrica millones de células cada segundo.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1142,6 +1570,18 @@
         "Para adelgazar"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué animal tiene una temperatura normal más alta que la humana?",
+       "a": "La gallina",
+       "w": [
+        "El elefante",
+        "El equidna",
+        "El perezoso"
+       ],
+       "x": "La gallina tiene unos 41 °C. El elefante, unos 36, y el equidna y el perezoso, aún menos.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1182,6 +1622,17 @@
         "Depende del tiempo"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Contra qué actúan los antibióticos?",
+       "a": "Contra bacterias",
+       "w": [
+        "Contra virus",
+        "Contra alergias",
+        "Contra el cansancio"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1222,6 +1673,18 @@
         "Bronquitis"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo se llaman las medicinas que quitan los estornudos de la alergia?",
+       "a": "Antihistamínicos",
+       "w": [
+        "Antibióticos",
+        "Vitaminas",
+        "Analgésicos"
+       ],
+       "x": "Bloquean la histamina, la sustancia que hace llorar los ojos y moquear la nariz.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1262,6 +1725,18 @@
         "La varicela"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llamaba la enfermera que cuidó a los niños de la expedición Balmis?",
+       "a": "Isabel Zendal",
+       "w": [
+        "Florence Nightingale",
+        "Agustina de Aragón",
+        "Clara Campoamor"
+       ],
+       "lv": 4,
+       "x": "Era rectora de la casa de huérfanos de La Coruña y viajó con los niños hasta México y Filipinas.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1301,6 +1776,17 @@
         "Los tiñe"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Cuándo hay que lavarse siempre las manos?",
+       "a": "Antes de comer",
+       "w": [
+        "Antes de dormir en el tren",
+        "Antes de leer",
+        "Antes de pasear"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1346,6 +1832,18 @@
         "Mil millones"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿En qué parte de la célula se guarda casi todo el ADN?",
+       "a": "En el núcleo",
+       "w": [
+        "En la membrana",
+        "En la vacuola",
+        "En las vellosidades"
+       ],
+       "x": "Hay un poco más de ADN en las mitocondrias, las «centrales eléctricas» de la célula.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1386,6 +1884,18 @@
         "Directamente de los abuelos"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cuántos pares de cromosomas tiene el ser humano?",
+       "a": "23",
+       "w": [
+        "12",
+        "32",
+        "46"
+       ],
+       "x": "En total son 46 cromosomas, o sea, 23 pares: en cada uno, uno de mamá y otro de papá.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1415,7 +1925,8 @@
         "Solo en los pulgares",
         "No se pueden tomar"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
       },
       {
        "q": "¿Cómo se forman los gemelos idénticos?",
@@ -1426,6 +1937,18 @@
         "Solo en los trillizos"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿En qué se parecen los mellizos a los hermanos corrientes?",
+       "a": "Comparten los mismos genes que ellos",
+       "w": [
+        "Siempre son del mismo sexo",
+        "Nunca se parecen de cara",
+        "Nacen en el mismo mes"
+       ],
+       "x": "De media comparten la mitad de los genes, como cualquier par de hermanos.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1466,6 +1989,18 @@
         "Se gasta la piel de los talones"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué glándula libera la hormona del crecimiento?",
+       "a": "La hipófisis",
+       "w": [
+        "La tiroides",
+        "El páncreas",
+        "La salival"
+       ],
+       "x": "Del tamaño de un guisante, está en la base del cerebro. La mayor parte de la hormona sale durante el sueño.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1506,6 +2041,17 @@
         "10 cm"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Por qué no duele cortarse el pelo?",
+       "a": "No tiene nervios",
+       "w": [
+        "Es demasiado fino",
+        "Las tijeras están frías",
+        "Crece rápido"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1546,6 +2092,18 @@
         "El cerebelo"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama a quien usa igual de bien las dos manos?",
+       "a": "Ambidiestro",
+       "w": [
+        "Políglota",
+        "Albino",
+        "Prodigio"
+       ],
+       "x": "Viene del latín «ambos» y «derecho»: como si tuviera dos manos derechas. Lo es cerca del uno por ciento de la gente.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1591,6 +2149,17 @@
         "Para sacudirse el agua"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cuándo se nos pone la piel de gallina?",
+       "a": "Con frío y miedo",
+       "w": [
+        "Con calor y hartura",
+        "Con sueño y cansancio",
+        "Al correr y nadar"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -1631,6 +2200,17 @@
         "Cruje la columna"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué suele causar el hipo?",
+       "a": "Comer deprisa",
+       "w": [
+        "La risa del vecino",
+        "Dormir mucho",
+        "La luz fuerte"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -1671,6 +2251,18 @@
         "Despertar el estómago"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Desde qué edad se empiezan a contagiar los bostezos?",
+       "a": "Desde los 4 años más o menos",
+       "w": [
+        "Desde el nacimiento",
+        "Desde los 14 años",
+        "Después de los 20"
+       ],
+       "x": "Los bebés bostezan incluso antes de nacer, pero contagiarse llega al aprender a entender lo que sienten otros.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -1711,6 +2303,17 @@
         "Antes nos despertamos"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Dónde hay que estornudar si no hay pañuelo?",
+       "a": "En el codo",
+       "w": [
+        "En la palma",
+        "Hacia el suelo",
+        "Hacia arriba"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -1751,6 +2354,18 @@
         "Bronquitis"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿A qué órgano está unido el apéndice?",
+       "a": "Al ciego",
+       "w": [
+        "Al estómago",
+        "Al hígado",
+        "Al riñón"
+       ],
+       "x": "El ciego es el comienzo del intestino grueso, y el apéndice parece su colita con forma de gusano.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -1791,6 +2406,17 @@
         "La hormona del crecimiento"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué más se pone rojo junto con las mejillas?",
+       "a": "Las orejas",
+       "w": [
+        "Los dientes",
+        "El pelo",
+        "Las cejas"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -1807,6 +2433,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Trabajadores discretos",
+   "n": 1,
+   "items": [
+    {
+     "id": "kidneys",
+     "e": "🫘",
+     "name": "Riñones",
+     "fact": "Dos riñones del tamaño de un puño filtran la sangre día y noche. Toda la sangre pasa por ellos decenas de veces al día, y se puede vivir con uno solo.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué hacen los riñones con la sangre?",
+       "a": "La limpian",
+       "w": [
+        "La calientan",
+        "La tiñen",
+        "La enfrían"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Puede una persona vivir con un solo riñón?",
+       "a": "Sí, hace el trabajo de los dos",
+       "w": [
+        "No, nunca",
+        "Solo de niño",
+        "Solo en el hospital"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llaman los filtros diminutos que forman el riñón?",
+      "a": "Nefronas",
+      "w": [
+       "Neuronas",
+       "Alvéolos",
+       "Capilares"
+      ],
+      "lv": 4,
+      "x": "Cada riñón tiene cerca de un millón de nefronas. Las neuronas trabajan en el cerebro y los alvéolos, en los pulmones."
+     }
+    },
+    {
+     "id": "pancreas",
+     "e": "🍬",
+     "name": "Páncreas",
+     "fact": "El páncreas se esconde detrás del estómago. Produce un jugo para digerir la comida y también insulina, que ayuda a las células a tomar azúcar de la sangre.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Dónde está el páncreas?",
+       "a": "Detrás del estómago",
+       "w": [
+        "Cerca de la garganta",
+        "Bajo la rodilla",
+        "Sobre el corazón"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿El nivel de qué controla la insulina en la sangre?",
+       "a": "Del azúcar",
+       "w": [
+        "De la sal",
+        "Del oxígeno",
+        "Del hierro"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Quién aisló la insulina en 1921 junto con Charles Best?",
+      "a": "Frederick Banting",
+      "w": [
+       "Alexander Fleming",
+       "Robert Koch",
+       "Louis Pasteur"
+      ],
+      "lv": 4,
+      "x": "Los canadienses Banting y Best la probaron en perros, y en 1922 salvó a Leonard Thompson, de 14 años."
+     }
+    },
+    {
+     "id": "spleen",
+     "e": "🩸",
+     "name": "Bazo",
+     "fact": "El bazo está a la izquierda, bajo las costillas. Retira los glóbulos rojos viejos y guarda algo de sangre, pero se puede vivir sin él.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿En qué lado del cuerpo está el bazo?",
+       "a": "A la izquierda, bajo las costillas",
+       "w": [
+        "A la derecha, bajo las costillas",
+        "En el centro del pecho",
+        "Abajo a la derecha"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué hace el bazo con los glóbulos rojos viejos?",
+       "a": "Los retira",
+       "w": [
+        "Los tiñe",
+        "Los parte en dos",
+        "Los manda al cerebro"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿En qué pueblo de buceadores se halló un bazo más grande?",
+      "a": "En los bajau",
+      "w": [
+       "En los sami",
+       "En los mayas",
+       "En los vascos"
+      ],
+      "lv": 4,
+      "x": "Los bajau del Sudeste Asiático bucean para pescar desde hace siglos. Su bazo es una vez y media el de sus vecinos y bajo el agua suelta más sangre con oxígeno."
+     }
+    },
+    {
+     "id": "saliva",
+     "e": "💧",
+     "name": "Saliva",
+     "fact": "Una persona produce cerca de un litro de saliva al día. Moja la comida, empieza a digerirla y protege los dientes.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué hace la saliva con la comida seca?",
+       "a": "La moja",
+       "w": [
+        "La congela",
+        "La seca",
+        "La tiñe"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuánta saliva produce un adulto al día?",
+       "a": "Cerca de un litro",
+       "w": [
+        "Cerca de un vaso",
+        "Una cucharadita",
+        "Unos diez litros"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué empieza a descomponer la saliva ya en la boca?",
+      "a": "El almidón",
+      "w": [
+       "El hierro",
+       "La sal",
+       "El agua"
+      ],
+      "lv": 4,
+      "x": "La enzima amilasa convierte el almidón en azúcares. Por eso el pan sabe algo dulce si se mastica mucho rato."
+     }
+    },
+    {
+     "id": "tears",
+     "e": "😢",
+     "name": "Lágrimas",
+     "fact": "Las lágrimas no son solo para la tristeza. Lavan el ojo todo el tiempo, arrastran el polvo y contienen sustancias contra los microbios.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿A qué saben las lágrimas?",
+       "a": "Son saladas",
+       "w": [
+        "Son dulces",
+        "Son ácidas",
+        "Son amargas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué lloramos al cortar cebolla?",
+       "a": "Suelta un gas irritante",
+       "w": [
+        "Brilla demasiado",
+        "Calienta el aire",
+        "Quita el oxígeno"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Adónde van las lágrimas del ojo si no caen por las mejillas?",
+      "a": "A la nariz",
+      "w": [
+       "Al oído",
+       "Al cerebro",
+       "A los pulmones"
+      ],
+      "lv": 4,
+      "x": "En la esquina interna del ojo hay un conducto que lleva a la nariz. Por eso al llorar hay que sonarse."
+     }
+    },
+    {
+     "id": "thyroid",
+     "e": "🦋",
+     "name": "Tiroides",
+     "fact": "La glándula tiroides, en el cuello, parece una mariposa. Sus hormonas marcan la velocidad del metabolismo, y para funcionar necesita yodo.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿A qué insecto se parece la glándula tiroides?",
+       "a": "A una mariposa",
+       "w": [
+        "A una hormiga",
+        "A una oruga",
+        "A una araña"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué sustancia necesita la tiroides?",
+       "a": "Yodo",
+       "w": [
+        "Oro",
+        "Helio",
+        "Plata"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿A qué se le añade yodo para que nadie enferme por su falta?",
+      "a": "A la sal",
+      "w": [
+       "Al té",
+       "A la harina",
+       "Al azúcar"
+      ],
+      "lv": 3,
+      "x": "Casi todos comemos un poco de sal, así que la sal yodada resultó la solución más sencilla y barata."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "La medicina sorprende",
+   "n": 1,
+   "items": [
+    {
+     "id": "transplant",
+     "e": "🫀",
+     "name": "Trasplantes",
+     "fact": "El primer trasplante de riñón con éxito se hizo en 1954 entre gemelos. En 1967 el cirujano Christiaan Barnard trasplantó un corazón.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿En qué país se trasplantó por primera vez un corazón humano?",
+       "a": "En Sudáfrica",
+       "w": [
+        "En China",
+        "En Italia",
+        "En Brasil"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Por qué el primer trasplante de riñón con éxito fue entre gemelos?",
+       "a": "El cuerpo no rechazó el órgano",
+       "w": [
+        "Vivían cerca",
+        "Eran médicos",
+        "Lo pidieron ellos"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué órgano se trasplanta más en el mundo?",
+      "a": "El riñón",
+      "w": [
+       "El corazón",
+       "El hígado",
+       "El pulmón"
+      ],
+      "lv": 4,
+      "x": "Tenemos dos riñones, así que puede donar uno una persona viva, muchas veces un familiar."
+     }
+    },
+    {
+     "id": "prosthesis",
+     "e": "🦾",
+     "name": "Prótesis",
+     "fact": "Una de las prótesis más antiguas, un dedo del pie de madera, se halló en Egipto. Tiene unos 3000 años, y su desgaste muestra que alguien caminó con ella.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué es una prótesis?",
+       "a": "Una parte del cuerpo artificial",
+       "w": [
+        "Un tipo de medicina",
+        "Una cama de hospital",
+        "Un aparato de rayos X"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué prótesis antigua se halló en una momia egipcia?",
+       "a": "Un dedo del pie",
+       "w": [
+        "Un ojo de cristal",
+        "Una mano de hierro",
+        "Una oreja de oro"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿De qué material son las prótesis para correr de los paralímpicos?",
+      "a": "De fibra de carbono",
+      "w": [
+       "De aluminio",
+       "De vidrio",
+       "De bambú"
+      ],
+      "lv": 4,
+      "x": "La fibra de carbono es ligera y elástica: la lámina se comprime al pisar y empuja al corredor."
+     }
+    },
+    {
+     "id": "glasses",
+     "e": "👓",
+     "name": "Gafas",
+     "fact": "Las gafas se inventaron en Italia a finales del siglo XIII. Al principio solo ayudaban a ver de cerca; las lentes para miopes llegaron después.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué ve mal sin gafas una persona miope?",
+       "a": "Lo que está lejos",
+       "w": [
+        "Lo que está cerca",
+        "Lo que es rojo",
+        "Lo que es redondo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué país aparecieron las primeras gafas?",
+       "a": "En Italia",
+       "w": [
+        "En la India",
+        "En Rusia",
+        "En Estados Unidos"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿A quién se atribuyen las gafas con dos zonas, para lejos y para leer?",
+      "a": "A Benjamin Franklin",
+      "w": [
+       "A Isaac Newton",
+       "A Galileo",
+       "A Christiaan Huygens"
+      ],
+      "lv": 4,
+      "x": "Franklin se cansó de cambiar de gafas. Unió mitades de las dos lentes y nacieron las bifocales."
+     }
+    },
+    {
+     "id": "cochlear",
+     "e": "🦻",
+     "name": "Implante coclear",
+     "fact": "El implante coclear devuelve el oído a personas a las que no ayuda un audífono. Envía las señales directamente al nervio auditivo.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿A quién ayuda un implante coclear?",
+       "a": "A personas sordas",
+       "w": [
+        "A personas ciegas",
+        "A quien no tiene olfato",
+        "A quien le duele la espalda"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Adónde envía la señal el implante coclear?",
+       "a": "Al nervio auditivo",
+       "w": [
+        "Al tímpano",
+        "Al ojo",
+        "A la mandíbula"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿A qué se parece la cóclea del oído, que da nombre al implante?",
+      "a": "A un caracol",
+      "w": [
+       "A una herradura",
+       "A una guitarra",
+       "A una llave"
+      ],
+      "lv": 3,
+      "x": "En latín «cochlea» significa caracol. Esa espiral de unos tres centímetros convierte el sonido en señales nerviosas."
+     }
+    },
+    {
+     "id": "ecg",
+     "e": "📈",
+     "name": "Electrocardiograma",
+     "fact": "En cada latido el corazón crea una débil corriente eléctrica. Se registra en un electrocardiograma o ECG.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿El trabajo de qué órgano muestra un electrocardiograma?",
+       "a": "Del corazón",
+       "w": [
+        "Del estómago",
+        "Del hígado",
+        "De los pulmones"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué registra exactamente un ECG?",
+       "a": "Señales eléctricas",
+       "w": [
+        "El sonido al respirar",
+        "El color de la sangre",
+        "La temperatura de la piel"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Dónde metían las manos y un pie los pacientes en los primeros ECG?",
+      "a": "En cubos de agua salada",
+      "w": [
+       "En arena caliente",
+       "En bolsas de hielo",
+       "En guantes de cuero"
+      ],
+      "lv": 4,
+      "x": "A principios del siglo XX Willem Einthoven usaba agua salada en vez de sensores, y su aparato pesaba unos 270 kilos."
+     }
+    },
+    {
+     "id": "ultrasound",
+     "e": "🤰",
+     "name": "Ecografía",
+     "fact": "Las personas no oyen los ultrasonidos. Un aparato los envía al cuerpo, recoge el eco y dibuja una imagen, así que no hacen falta rayos X.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué ayuda a un ecógrafo a ver los órganos?",
+       "a": "El eco del sonido",
+       "w": [
+        "Una lámpara fuerte",
+        "Un imán",
+        "Vapor caliente"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué animales se orientan de forma parecida a un ecógrafo?",
+       "a": "Los murciélagos",
+       "w": [
+        "Los gatos",
+        "Las gallinas",
+        "Las tortugas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Para qué se pone gel en la piel antes de una ecografía?",
+      "a": "Para quitar el aire bajo el sensor",
+      "w": [
+       "Para calentar la piel antes de empezar",
+       "Para matar microbios",
+       "Para dormir la zona"
+      ],
+      "lv": 4,
+      "x": "El ultrasonido rebota casi por completo en el aire. El gel llena los huecos y el sonido pasa dentro."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

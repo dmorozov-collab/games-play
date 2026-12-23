@@ -28,6 +28,17 @@
         "In the rib cage"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which part of the skeleton protects the brain?",
+       "a": "Skull",
+       "w": [
+        "Pelvis",
+        "Ribs",
+        "Shoulder blade"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 0
@@ -57,6 +68,17 @@
         "Rubber"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which joints is the thigh bone between?",
+       "a": "Hip and knee",
+       "w": [
+        "Knee and ankle",
+        "Shoulder and elbow",
+        "Elbow and wrist"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 1
@@ -86,6 +108,18 @@
         "A rib and the breastbone"
        ],
        "lv": 3
+      },
+      {
+       "q": "How big is the stirrup, the smallest bone in the body?",
+       "a": "About 1/8 inch",
+       "w": [
+        "About 1 inch",
+        "About 1/2 inch",
+        "About 3/4 inch"
+       ],
+       "x": "The stirrup is lighter than a grain of rice.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 2
@@ -115,6 +149,17 @@
         "The diaphragm"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which muscle works all your life without a rest?",
+       "a": "The heart",
+       "w": [
+        "The biceps",
+        "The tongue",
+        "The calf"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 3
@@ -144,6 +189,17 @@
         "In the shoulder"
        ],
        "lv": 2
+      },
+      {
+       "q": "What do tendons connect?",
+       "a": "Muscles to bones",
+       "w": [
+        "Bones to skin",
+        "Nerves to the brain",
+        "Teeth to gums"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 4
@@ -173,6 +229,18 @@
         "It makes breathing harder"
        ],
        "lv": 2
+      },
+      {
+       "q": "What pops when you crack your knuckles?",
+       "a": "Gas bubbles in the joint",
+       "w": [
+        "Bones rubbing",
+        "Fibers tearing",
+        "Squeezed nails"
+       ],
+       "x": "When a joint is stretched, a gas pocket suddenly forms in its fluid. The bones neither break nor rub.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 5
@@ -207,6 +275,17 @@
         "About 20,000 gallons"
        ],
        "lv": 3
+      },
+      {
+       "q": "How many chambers does the human heart have?",
+       "a": "Four",
+       "w": [
+        "Two",
+        "Three",
+        "Six"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 6
@@ -236,6 +315,17 @@
         "All your life"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which metal makes blood red?",
+       "a": "Iron",
+       "w": [
+        "Copper",
+        "Gold",
+        "Zinc"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 7
@@ -265,6 +355,17 @@
         "Aortas"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which vessels carry blood back to the heart?",
+       "a": "Veins",
+       "w": [
+        "Arteries",
+        "Nerves",
+        "Bronchi"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 8
@@ -294,6 +395,18 @@
         "Type B"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which of the four blood types is the rarest in the world?",
+       "a": "AB",
+       "w": [
+        "O",
+        "A",
+        "B"
+       ],
+       "x": "About 5% of people have type AB. The good news for them is that they can usually receive red cells of any type.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 9
@@ -323,6 +436,18 @@
         "We breathe less with it"
        ],
        "lv": 2
+      },
+      {
+       "q": "What are the tiny air sacs in the lungs where oxygen passes into the blood called?",
+       "a": "Alveoli",
+       "w": [
+        "Nephrons",
+        "Capillaries",
+        "Lenses"
+       ],
+       "x": "There are hundreds of millions of alveoli. Spread out flat, they would cover about half a tennis court.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 10
@@ -352,6 +477,18 @@
         "A log"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which part of the heart does the aorta come out of?",
+       "a": "Left ventricle",
+       "w": [
+        "Right ventricle",
+        "Left atrium",
+        "Right atrium"
+       ],
+       "x": "The left ventricle is the strongest: it pushes blood through the whole body, while the right one sends it only to the lungs.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 11
@@ -386,6 +523,17 @@
         "Nothing, we see it"
        ],
        "lv": 2
+      },
+      {
+       "q": "What is the opening in the eye that shrinks in bright light called?",
+       "a": "Pupil",
+       "w": [
+        "Iris",
+        "Eyelid",
+        "Cornea"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 12
@@ -415,6 +563,17 @@
         "We stop hearing low sounds"
        ],
        "lv": 2
+      },
+      {
+       "q": "What in the ear is the first to shake from a sound?",
+       "a": "The eardrum",
+       "w": [
+        "The earlobe",
+        "The hearing nerve",
+        "Earwax"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 13
@@ -444,6 +603,17 @@
         "Your teeth get sensitive"
        ],
        "lv": 1
+      },
+      {
+       "q": "What are the hairs in the nose for?",
+       "a": "They trap dust",
+       "w": [
+        "They sense smells",
+        "They keep the body warm",
+        "They help you talk"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 14
@@ -473,6 +643,18 @@
         "Spicy"
        ],
        "lv": 3
+      },
+      {
+       "q": "What do we really feel when we eat hot peppers?",
+       "a": "Pain and heat",
+       "w": [
+        "A fifth taste",
+        "Bitterness",
+        "Sourness"
+       ],
+       "x": "Capsaicin triggers the sensors for heat and pain. That is why spiciness is not a taste.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 15
@@ -502,6 +684,18 @@
         "22–26 pounds"
        ],
        "lv": 3
+      },
+      {
+       "q": "What is the top layer of the skin called?",
+       "a": "Epidermis",
+       "w": [
+        "Dermis",
+        "Keratin",
+        "Melanin"
+       ],
+       "x": "Under the epidermis is the dermis with blood vessels and nerves. Melanin and keratin are substances, not layers.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 16
@@ -531,6 +725,18 @@
         "The dolphin"
        ],
        "lv": 4
+      },
+      {
+       "q": "When do the patterns on a person's fingertips form?",
+       "a": "Before birth",
+       "w": [
+        "In the first year of life",
+        "By school age",
+        "After age 18"
+       ],
+       "x": "The patterns form by about the sixth month of pregnancy and last a lifetime.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 17
@@ -565,6 +771,18 @@
         "Only children do"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which part of the brain is in charge of balance and precise movement?",
+       "a": "Cerebellum",
+       "w": [
+        "Hypothalamus",
+        "Pituitary gland",
+        "Occipital lobe"
+       ],
+       "x": "The cerebellum is at the lower back of the brain. It holds more than half of all the brain's neurons.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 18
@@ -594,6 +812,18 @@
         "At the speed of light"
        ],
        "lv": 3
+      },
+      {
+       "q": "What is the place where one neuron passes a signal to another called?",
+       "a": "Synapse",
+       "w": [
+        "Joint",
+        "Capillary",
+        "Receptor"
+       ],
+       "x": "In a synapse neurons are separated by a tiny gap, and special chemicals carry the signal across it.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 19
@@ -623,6 +853,18 @@
         "Yes, every other person"
        ],
        "lv": 2
+      },
+      {
+       "q": "What connects the left and right halves of the brain?",
+       "a": "Corpus callosum",
+       "w": [
+        "Spinal cord",
+        "Cerebellum",
+        "Optic nerve"
+       ],
+       "x": "The corpus callosum has about 200 million nerve fibers, and the two halves exchange signals through them.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 20
@@ -652,6 +894,18 @@
         "Nothing"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which hormone tells the body in the evening that it is time to sleep?",
+       "a": "Melatonin",
+       "w": [
+        "Adrenaline",
+        "Insulin",
+        "Melanin"
+       ],
+       "x": "Melatonin is released in the dark, and the bright light of a screen holds it back. Melanin colors the skin.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 21
@@ -681,6 +935,18 @@
         "Coffee"
        ],
        "lv": 2
+      },
+      {
+       "q": "What does the forgetting curve look like in the first hours after a lesson?",
+       "a": "A steep drop",
+       "w": [
+        "A straight line",
+        "A steep climb",
+        "A circle"
+       ],
+       "x": "We forget the most on the first day, and then it slows down. That is why the first review should come soon.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 22
@@ -710,6 +976,17 @@
         "Discovering penicillin"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which reflex does a doctor test with a small hammer?",
+       "a": "Knee-jerk",
+       "w": [
+        "Cough",
+        "Swallowing",
+        "Sneezing"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 23
@@ -744,6 +1021,17 @@
         "Every 10 years"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which teeth come in last?",
+       "a": "Wisdom teeth",
+       "w": [
+        "Canines",
+        "Front incisors",
+        "Baby teeth"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 24
@@ -773,6 +1061,18 @@
         "Germs eat it"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which acid is in the stomach?",
+       "a": "Hydrochloric",
+       "w": [
+        "Citric",
+        "Acetic",
+        "Lactic"
+       ],
+       "x": "Hydrochloric acid helps digest proteins and kills many germs.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 25
@@ -802,6 +1102,18 @@
         "None"
        ],
        "lv": 3
+      },
+      {
+       "q": "In which part of the intestine are most nutrients absorbed?",
+       "a": "Small intestine",
+       "w": [
+        "Large intestine",
+        "Rectum",
+        "Appendix"
+       ],
+       "x": "The walls of the small intestine are covered with tiny villi, which makes the absorbing surface huge.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 26
@@ -831,6 +1143,17 @@
         "Garlic"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which vitamin does the skin make in sunlight?",
+       "a": "D",
+       "w": [
+        "C",
+        "A",
+        "B12"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 27
@@ -860,6 +1183,17 @@
         "It doesn't"
        ],
        "lv": 2
+      },
+      {
+       "q": "How does water leave the body when we are hot?",
+       "a": "As sweat",
+       "w": [
+        "With hair",
+        "Through the nails",
+        "Through the ears"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 28
@@ -889,6 +1223,18 @@
         "Exactly 50"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which liquid for digesting fats does the liver make?",
+       "a": "Bile",
+       "w": [
+        "Saliva",
+        "Tears",
+        "Lymph"
+       ],
+       "x": "Bile breaks fat into tiny drops. A supply of it is kept in the gallbladder.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 29
@@ -923,6 +1269,18 @@
         "Edward Jenner"
        ],
        "lv": 2
+      },
+      {
+       "q": "In what year did Fleming notice the effect of penicillin?",
+       "a": "1928",
+       "w": [
+        "1828",
+        "1898",
+        "1968"
+       ],
+       "x": "Penicillin became a medicine later: in the 1940s Florey, Chain and Heatley learned to produce it.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 30
@@ -952,6 +1310,18 @@
         "Plague"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which doctor used cowpox for the first smallpox vaccination in 1796?",
+       "a": "Edward Jenner",
+       "w": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Joseph Lister"
+       ],
+       "x": "Jenner noticed that milkmaids who had had cowpox did not catch smallpox.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 31
@@ -981,6 +1351,17 @@
         "Warm rays"
        ],
        "lv": 2
+      },
+      {
+       "q": "What looks white on an X-ray?",
+       "a": "Bones",
+       "w": [
+        "Air",
+        "Muscles",
+        "Skin"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 32
@@ -1010,6 +1391,18 @@
         "A star"
        ],
        "lv": 1
+      },
+      {
+       "q": "How many different \"letters\" are in the DNA code?",
+       "a": "Four",
+       "w": [
+        "Two",
+        "Ten",
+        "Twenty-six"
+       ],
+       "x": "They are the chemicals adenine, thymine, guanine and cytosine: A, T, G and C.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 33
@@ -1040,6 +1433,17 @@
        ],
        "lv": 3,
        "x": "The operation took place at Massachusetts General Hospital. The surgeon, John Collins Warren, told the audience: \"Gentlemen, this is no humbug.\""
+      },
+      {
+       "q": "Why do patients need anesthesia during an operation?",
+       "a": "So they feel no pain",
+       "w": [
+        "So their muscles grow",
+        "So the heart stops",
+        "So the blood cools"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 34
@@ -1069,6 +1473,17 @@
         "William Morton"
        ],
        "lv": 4
+      },
+      {
+       "q": "What does a doctor listen to with a stethoscope?",
+       "a": "Heart and lungs",
+       "w": [
+        "Brain and nerves",
+        "Bones and teeth",
+        "Eyes and skin"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 35
@@ -1103,6 +1518,18 @@
         "Everyone is vaccinated at birth"
        ],
        "lv": 2
+      },
+      {
+       "q": "In which part of the skeleton are blood cells born?",
+       "a": "Red bone marrow",
+       "w": [
+        "Joint cartilage",
+        "Tooth enamel",
+        "Spinal cord"
+       ],
+       "x": "Red marrow is found in the hip bones and breastbone, for example. It makes millions of cells every second.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1143,6 +1570,18 @@
         "To lose weight"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which of these animals has a normal body temperature higher than a human's?",
+       "a": "Chicken",
+       "w": [
+        "Elephant",
+        "Echidna",
+        "Sloth"
+       ],
+       "x": "A chicken's is about 106 °F. An elephant's is about 97 °F, and an echidna's and a sloth's are even lower.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1183,6 +1622,17 @@
         "It depends on the weather"
        ],
        "lv": 2
+      },
+      {
+       "q": "What do antibiotics work against?",
+       "a": "Bacteria",
+       "w": [
+        "Viruses",
+        "Allergies",
+        "Tiredness"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1223,6 +1673,18 @@
         "Bronchitis"
        ],
        "lv": 3
+      },
+      {
+       "q": "What are medicines that stop allergic sneezing called?",
+       "a": "Antihistamines",
+       "w": [
+        "Antibiotics",
+        "Vitamins",
+        "Painkillers"
+       ],
+       "x": "They block histamine, the substance that makes the nose and eyes run.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1263,6 +1725,18 @@
         "Chickenpox"
        ],
        "lv": 2
+      },
+      {
+       "q": "What did an inoculation do for a soldier in 1777?",
+       "a": "Made the disease milder and gave protection",
+       "w": [
+        "Healed old battle wounds overnight",
+        "Made him stronger",
+        "Took away fear"
+       ],
+       "lv": 3,
+       "x": "Doctors put a little material from a smallpox sore into a cut. Usually the illness was mild, and the soldier could never catch it again.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1302,6 +1776,17 @@
         "It dyes them"
        ],
        "lv": 4
+      },
+      {
+       "q": "When must you always wash your hands?",
+       "a": "Before eating",
+       "w": [
+        "Before a nap on a train",
+        "Before reading",
+        "Before a walk"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1347,6 +1832,18 @@
         "About a billion"
        ],
        "lv": 3
+      },
+      {
+       "q": "In which part of a cell is almost all the DNA kept?",
+       "a": "Nucleus",
+       "w": [
+        "Membrane",
+        "Vacuole",
+        "Villi"
+       ],
+       "x": "A little more DNA is found in the mitochondria, the cell's \"power plants.\"",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1387,6 +1884,18 @@
         "Directly from grandparents"
        ],
        "lv": 1
+      },
+      {
+       "q": "How many pairs of chromosomes do humans have?",
+       "a": "23",
+       "w": [
+        "12",
+        "32",
+        "46"
+       ],
+       "x": "There are 46 chromosomes in all, or 23 pairs: in each pair one comes from Mom and one from Dad.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1416,7 +1925,8 @@
         "Only on the thumbs",
         "They can't be taken"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
       },
       {
        "q": "How do identical twins form?",
@@ -1427,6 +1937,18 @@
         "Only in triplets"
        ],
        "lv": 3
+      },
+      {
+       "q": "How are fraternal twins like ordinary brothers and sisters?",
+       "a": "They share just as many genes",
+       "w": [
+        "They are always the same sex",
+        "They never look alike",
+        "They are born in the same month"
+       ],
+       "x": "On average fraternal twins share half of their genes, like any full siblings.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1467,6 +1989,18 @@
         "Skin on the heels wears off"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which gland releases growth hormone?",
+       "a": "Pituitary",
+       "w": [
+        "Thyroid",
+        "Pancreas",
+        "Salivary"
+       ],
+       "x": "The pea-sized pituitary gland sits at the base of the brain. Most growth hormone is released during sleep.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1507,6 +2041,17 @@
         "About 4 inches (10 cm)"
        ],
        "lv": 2
+      },
+      {
+       "q": "Why doesn't it hurt to cut hair?",
+       "a": "Hair has no nerves",
+       "w": [
+        "Hair is too thin",
+        "Scissors are cold",
+        "Hair grows fast"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1547,6 +2092,18 @@
         "The cerebellum"
        ],
        "lv": 3
+      },
+      {
+       "q": "What are people who use both hands equally well called?",
+       "a": "Ambidextrous",
+       "w": [
+        "Polyglot",
+        "Albino",
+        "Prodigy"
+       ],
+       "x": "It comes from Latin words for \"both\" and \"right\": as if they had two right hands. About one percent of people are like this.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1592,6 +2149,17 @@
         "They shook water off their fur"
        ],
        "lv": 3
+      },
+      {
+       "q": "When do people get goosebumps?",
+       "a": "From cold and fear",
+       "w": [
+        "From heat and fullness",
+        "From sleep and tiredness",
+        "From running and swimming"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -1632,6 +2200,17 @@
         "The spine cracking"
        ],
        "lv": 3
+      },
+      {
+       "q": "What most often causes hiccups?",
+       "a": "Eating too fast",
+       "w": [
+        "A neighbor's laugh",
+        "A long sleep",
+        "Bright light"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -1672,6 +2251,18 @@
         "Waking up the stomach"
        ],
        "lv": 4
+      },
+      {
+       "q": "From about what age do children start catching other people's yawns?",
+       "a": "About 4",
+       "w": [
+        "From birth",
+        "About 14",
+        "After 20"
+       ],
+       "x": "Babies yawn even before birth, but catching yawns comes along with the ability to understand other people's feelings.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -1712,6 +2303,17 @@
         "We wake up first"
        ],
        "lv": 3
+      },
+      {
+       "q": "Where should you sneeze if you have no tissue?",
+       "a": "Into your elbow",
+       "w": [
+        "Into your palm",
+        "At the floor",
+        "Upward"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -1752,6 +2354,18 @@
         "Bronchitis"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which organ is the appendix attached to?",
+       "a": "The cecum of the large intestine",
+       "w": [
+        "The stomach near its top",
+        "The liver on the right",
+        "The left kidney"
+       ],
+       "x": "The cecum is where the large intestine begins, and the appendix looks like its little worm-shaped tail.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -1792,6 +2406,17 @@
         "Growth hormone"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which other part of the head turns red along with the cheeks?",
+       "a": "Ears",
+       "w": [
+        "Teeth",
+        "Hair",
+        "Eyebrows"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -1808,6 +2433,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Unsung Workers",
+   "n": 1,
+   "items": [
+    {
+     "id": "kidneys",
+     "e": "🫘",
+     "name": "Kidneys",
+     "fact": "Two fist-sized kidneys filter blood around the clock. All your blood passes through them dozens of times a day, yet a person can live with just one.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What do kidneys do with blood?",
+       "a": "Clean it",
+       "w": [
+        "Warm it",
+        "Color it",
+        "Cool it"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Can a person live with one kidney?",
+       "a": "Yes, it does the work of both",
+       "w": [
+        "No, never",
+        "Only in childhood",
+        "Only in a hospital bed"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What are the tiny filters that make up a kidney called?",
+      "a": "Nephrons",
+      "w": [
+       "Neurons",
+       "Alveoli",
+       "Capillaries"
+      ],
+      "lv": 4,
+      "x": "Each kidney has about a million nephrons. Neurons work in the brain and alveoli in the lungs."
+     }
+    },
+    {
+     "id": "pancreas",
+     "e": "🍬",
+     "name": "Pancreas",
+     "fact": "The pancreas hides behind the stomach. It makes juice for digesting food and insulin, which helps cells take sugar from the blood.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Where is the pancreas?",
+       "a": "Behind the stomach",
+       "w": [
+        "Near the throat",
+        "Under the knee",
+        "Above the heart"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "The level of what in the blood does insulin control?",
+       "a": "Sugar",
+       "w": [
+        "Salt",
+        "Oxygen",
+        "Iron"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Who isolated insulin in 1921 together with Charles Best?",
+      "a": "Frederick Banting",
+      "w": [
+       "Alexander Fleming",
+       "Robert Koch",
+       "Louis Pasteur"
+      ],
+      "lv": 4,
+      "x": "The Canadians Banting and Best tested insulin on dogs, and in 1922 it saved 14-year-old Leonard Thompson."
+     }
+    },
+    {
+     "id": "spleen",
+     "e": "🩸",
+     "name": "Spleen",
+     "fact": "The spleen lies on the left under the ribs. It removes old red blood cells and stores some blood, but you can live without it.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "On which side of the body is the spleen?",
+       "a": "On the left, under the ribs",
+       "w": [
+        "On the right, under the ribs",
+        "In the middle of the chest",
+        "Low on the right side"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What does the spleen do with old red blood cells?",
+       "a": "Removes them",
+       "w": [
+        "Colors them",
+        "Cuts them in half",
+        "Sends them to the brain"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which people of divers were found to have a larger spleen?",
+      "a": "The Bajau",
+      "w": [
+       "The Sami",
+       "The Maya",
+       "The Basques"
+      ],
+      "lv": 4,
+      "x": "The Bajau of Southeast Asia have dived for fish for centuries. Their spleens are about one and a half times bigger than their neighbors' and release extra oxygen-rich blood underwater."
+     }
+    },
+    {
+     "id": "saliva",
+     "e": "💧",
+     "name": "Saliva",
+     "fact": "A person makes about a quart of saliva a day. It moistens food, starts to digest it and protects the teeth.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What does saliva do to dry food?",
+       "a": "Moistens it",
+       "w": [
+        "Freezes it",
+        "Dries it",
+        "Colors it"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How much saliva does an adult make in a day?",
+       "a": "About a quart",
+       "w": [
+        "About a glass",
+        "About a teaspoon",
+        "About ten quarts"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What does saliva begin to break down right in the mouth?",
+      "a": "Starch",
+      "w": [
+       "Iron",
+       "Salt",
+       "Water"
+      ],
+      "lv": 4,
+      "x": "The enzyme amylase turns starch into sugars. That is why bread tastes slightly sweet if you chew it for a long time."
+     }
+    },
+    {
+     "id": "tears",
+     "e": "😢",
+     "name": "Tears",
+     "fact": "Tears are not only for sadness. They wash the eye all the time, rinse away dust and contain substances that fight germs.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What do tears taste like?",
+       "a": "Salty",
+       "w": [
+        "Sweet",
+        "Sour",
+        "Bitter"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why do onions make you cry?",
+       "a": "They release a stinging gas",
+       "w": [
+        "They are too bright",
+        "They heat the air",
+        "They take away oxygen"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Where do tears drain from the eye if they don't roll down the cheeks?",
+      "a": "Into the nose",
+      "w": [
+       "Into the ear",
+       "Into the brain",
+       "Into the lungs"
+      ],
+      "lv": 4,
+      "x": "The inner corner of the eye has a tear duct that leads to the nose. That is why you need to blow your nose when you cry."
+     }
+    },
+    {
+     "id": "thyroid",
+     "e": "🦋",
+     "name": "Thyroid Gland",
+     "fact": "The thyroid gland in your neck looks like a butterfly. Its hormones set the speed of your metabolism, and it needs iodine to work.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which insect does the thyroid gland look like?",
+       "a": "A butterfly",
+       "w": [
+        "An ant",
+        "A caterpillar",
+        "A spider"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which substance does the thyroid gland need?",
+       "a": "Iodine",
+       "w": [
+        "Gold",
+        "Helium",
+        "Silver"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What is iodine added to so that people don't get sick without it?",
+      "a": "Salt",
+      "w": [
+       "Tea",
+       "Pancake flour",
+       "Sugar"
+      ],
+      "lv": 3,
+      "x": "Almost everyone eats salt in small amounts, so iodized salt turned out to be the simplest and cheapest solution."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Amazing Medicine",
+   "n": 1,
+   "items": [
+    {
+     "id": "transplant",
+     "e": "🫀",
+     "name": "Organ Transplants",
+     "fact": "The first successful kidney transplant was done in Boston in 1954 between twins. In 1967 the surgeon Christiaan Barnard transplanted a heart.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In which country was a human heart first transplanted?",
+       "a": "South Africa",
+       "w": [
+        "China",
+        "Italy",
+        "Brazil"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why was the first successful kidney transplant done between twins?",
+       "a": "The body did not reject the organ",
+       "w": [
+        "They lived in the same house",
+        "They were doctors",
+        "They asked for it"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which organ is transplanted most often in the world?",
+      "a": "Kidney",
+      "w": [
+       "Heart",
+       "Liver",
+       "Lung"
+      ],
+      "lv": 4,
+      "x": "People have two kidneys, so a living donor, often a relative, can give one away."
+     }
+    },
+    {
+     "id": "prosthesis",
+     "e": "🦾",
+     "name": "Artificial Limbs",
+     "fact": "One of the oldest artificial body parts, a wooden toe, was found in Egypt. It is about 3,000 years old, and wear marks show that someone walked with it.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What is a prosthesis?",
+       "a": "An artificial body part",
+       "w": [
+        "A kind of medicine",
+        "A hospital bed",
+        "An X-ray machine"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which ancient artificial body part was found on an Egyptian mummy?",
+       "a": "A toe",
+       "w": [
+        "A glass eye",
+        "An iron hand",
+        "A golden ear"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What material are Paralympic running blades made of?",
+      "a": "Carbon fiber",
+      "w": [
+       "Aluminum",
+       "Glass",
+       "Bamboo"
+      ],
+      "lv": 4,
+      "x": "Carbon fiber is light and springy: the blade bends with each step and pushes the runner forward."
+     }
+    },
+    {
+     "id": "glasses",
+     "e": "👓",
+     "name": "Eyeglasses",
+     "fact": "Eyeglasses were invented in Italy in the late 1200s. At first they helped only farsighted people; lenses for the nearsighted came later.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What does a nearsighted person see poorly without glasses?",
+       "a": "Things far away",
+       "w": [
+        "Things up close",
+        "Red things",
+        "Round things"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which country did the first eyeglasses appear?",
+       "a": "Italy",
+       "w": [
+        "India",
+        "Russia",
+        "The USA"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Who is credited with inventing glasses with two zones, for distance and for reading?",
+      "a": "Benjamin Franklin",
+      "w": [
+       "Isaac Newton",
+       "Galileo",
+       "Christiaan Huygens"
+      ],
+      "lv": 4,
+      "x": "Franklin was tired of switching between two pairs. He joined halves of the lenses and got bifocals."
+     }
+    },
+    {
+     "id": "cochlear",
+     "e": "🦻",
+     "name": "Cochlear Implant",
+     "fact": "A cochlear implant brings back hearing to people whom a hearing aid can't help. It sends signals straight to the hearing nerve.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Who does a cochlear implant help?",
+       "a": "Deaf people",
+       "w": [
+        "Blind people",
+        "People with no sense of smell",
+        "People with back pain"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where does a cochlear implant send its signal?",
+       "a": "To the hearing nerve",
+       "w": [
+        "To the eardrum",
+        "To the eye",
+        "To the jaw"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What does the cochlea of the inner ear, which gave the implant its name, look like?",
+      "a": "A snail shell",
+      "w": [
+       "A horseshoe",
+       "A guitar",
+       "A key"
+      ],
+      "lv": 3,
+      "x": "The Latin word \"cochlea\" means a snail or its shell. This spiral, a little over an inch long, turns sound into nerve signals."
+     }
+    },
+    {
+     "id": "ecg",
+     "e": "📈",
+     "name": "Electrocardiogram",
+     "fact": "With every beat the heart creates a weak electric current. It is recorded on an electrocardiogram, or EKG.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which organ's work does an electrocardiogram show?",
+       "a": "The heart's",
+       "w": [
+        "The stomach's",
+        "The liver's",
+        "The lungs'"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What exactly does an EKG record?",
+       "a": "Electrical signals",
+       "w": [
+        "The sound of breathing",
+        "The color of blood",
+        "Skin temperature"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What did patients put their hands and foot into for the first EKGs?",
+      "a": "Buckets of salt water",
+      "w": [
+       "Hot sand",
+       "Bags of ice",
+       "Leather gloves"
+      ],
+      "lv": 4,
+      "x": "In the early 1900s Willem Einthoven used salt water instead of sensors, and his machine weighed about 600 pounds."
+     }
+    },
+    {
+     "id": "ultrasound",
+     "e": "🤰",
+     "name": "Ultrasound",
+     "fact": "People can't hear ultrasound. A machine sends it into the body, catches the echo and draws a picture, so no X-rays are needed.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What helps an ultrasound machine see organs?",
+       "a": "Echoes of sound",
+       "w": [
+        "A bright lamp",
+        "A magnet",
+        "Hot steam"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which animals find their way much like an ultrasound machine works?",
+       "a": "Bats",
+       "w": [
+        "Cats",
+        "Chickens",
+        "Turtles"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Why is gel put on the skin before an ultrasound?",
+      "a": "To get rid of air under the probe",
+      "w": [
+       "To warm the skin before the exam",
+       "To kill germs on the probe",
+       "To numb the spot"
+      ],
+      "lv": 4,
+      "x": "Ultrasound bounces almost entirely off air. The gel fills the gaps so the sound can get inside."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

@@ -28,6 +28,17 @@
         "Im Brustkorb"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welcher Teil des Skeletts schützt das Gehirn?",
+       "a": "Der Schädel",
+       "w": [
+        "Das Becken",
+        "Die Rippen",
+        "Das Schulterblatt"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 0
@@ -57,6 +68,17 @@
         "Mit Gummi"
        ],
        "lv": 3
+      },
+      {
+       "q": "Zwischen welchen Gelenken liegt der Oberschenkelknochen?",
+       "a": "Hüfte und Knie",
+       "w": [
+        "Knie und Knöchel",
+        "Schulter und Ellbogen",
+        "Ellbogen und Handgelenk"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 1
@@ -86,6 +108,18 @@
         "Eine Rippe und das Brustbein"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie groß ist der Steigbügel, der kleinste Knochen?",
+       "a": "Etwa 3 Millimeter",
+       "w": [
+        "Etwa 3 Zentimeter",
+        "Etwa 10 Millimeter",
+        "Etwa 2 Zentimeter"
+       ],
+       "x": "Er ist leichter als ein Reiskorn und wiegt nur etwa drei Milligramm.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 2
@@ -115,6 +149,17 @@
         "Das Zwerchfell"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welcher Muskel arbeitet ein Leben lang ohne Pause?",
+       "a": "Das Herz",
+       "w": [
+        "Der Bizeps",
+        "Die Zunge",
+        "Die Wade"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 3
@@ -144,6 +189,17 @@
         "An der Schulter"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was verbinden Sehnen?",
+       "a": "Muskeln mit Knochen",
+       "w": [
+        "Knochen mit Haut",
+        "Nerven mit dem Gehirn",
+        "Zähne mit Zahnfleisch"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 4
@@ -173,6 +229,18 @@
         "Es stört beim Atmen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was knackt, wenn man mit den Fingern knackt?",
+       "a": "Gasblasen im Gelenk",
+       "w": [
+        "Reibende Knochen",
+        "Reißende Fasern",
+        "Gequetschte Nägel"
+       ],
+       "x": "Beim Dehnen des Gelenks entsteht in seiner Flüssigkeit schlagartig ein Gasraum. Die Knochen brechen und reiben dabei nicht.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 5
@@ -207,6 +275,17 @@
         "Etwa 70.000 Liter"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie viele Kammern und Vorhöfe hat das menschliche Herz zusammen?",
+       "a": "Vier",
+       "w": [
+        "Zwei",
+        "Drei",
+        "Sechs"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 6
@@ -236,6 +315,17 @@
         "Ein ganzes Leben"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welches Metall macht das Blut rot?",
+       "a": "Eisen",
+       "w": [
+        "Kupfer",
+        "Gold",
+        "Zink"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 7
@@ -265,6 +355,17 @@
         "Aorten"
        ],
        "lv": 2
+      },
+      {
+       "q": "Durch welche Gefäße fließt das Blut zum Herzen zurück?",
+       "a": "Durch Venen",
+       "w": [
+        "Durch Arterien",
+        "Durch Nerven",
+        "Durch Bronchien"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 8
@@ -294,6 +395,18 @@
         "Blutgruppe B"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche der vier Blutgruppen ist weltweit am seltensten?",
+       "a": "AB",
+       "w": [
+        "0",
+        "A",
+        "B"
+       ],
+       "x": "Etwa 5 % der Menschen haben sie. Dafür vertragen sie meist rote Blutkörperchen jeder Gruppe.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 9
@@ -323,6 +436,18 @@
         "Wir atmen weniger damit"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie heißen die winzigen Lungenbläschen, in denen Sauerstoff ins Blut übergeht?",
+       "a": "Alveolen",
+       "w": [
+        "Nephrone",
+        "Kapillaren",
+        "Linsen"
+       ],
+       "x": "Es gibt Hunderte Millionen davon. Ausgebreitet würden sie etwa einen halben Tennisplatz bedecken.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 10
@@ -352,6 +477,18 @@
         "Mit einem Baumstamm"
        ],
        "lv": 3
+      },
+      {
+       "q": "Aus welchem Teil des Herzens entspringt die Aorta?",
+       "a": "Aus der linken Kammer",
+       "w": [
+        "Aus der rechten Kammer",
+        "Aus dem linken Vorhof",
+        "Aus dem rechten Vorhof"
+       ],
+       "x": "Sie ist die stärkste: Sie pumpt Blut durch den ganzen Körper, die rechte nur in die Lunge.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 11
@@ -386,6 +523,17 @@
         "Nichts, wir sehen ihn"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie heißt die Öffnung im Auge, die sich bei hellem Licht verengt?",
+       "a": "Pupille",
+       "w": [
+        "Iris",
+        "Lid",
+        "Hornhaut"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 12
@@ -415,6 +563,17 @@
         "Wir hören tiefe Töne nicht mehr"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was im Ohr schwingt bei einem Ton zuerst?",
+       "a": "Das Trommelfell",
+       "w": [
+        "Das Ohrläppchen",
+        "Der Hörnerv",
+        "Das Ohrenschmalz"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 13
@@ -444,6 +603,17 @@
         "Die Zähne werden empfindlich"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wozu sind die Härchen in der Nase da?",
+       "a": "Sie halten Staub auf",
+       "w": [
+        "Sie riechen Düfte",
+        "Sie halten warm",
+        "Sie helfen beim Sprechen"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 14
@@ -473,6 +643,18 @@
         "Würzig"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was spüren wir wirklich, wenn wir scharf essen?",
+       "a": "Schmerz und Hitze",
+       "w": [
+        "Einen fünften Geschmack",
+        "Bitterkeit",
+        "Säure"
+       ],
+       "x": "Capsaicin reizt die Fühler für Hitze und Schmerz. Darum ist Schärfe kein Geschmack.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 15
@@ -502,6 +684,18 @@
         "10–12 kg"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie heißt die oberste Schicht der Haut?",
+       "a": "Epidermis",
+       "w": [
+        "Dermis",
+        "Keratin",
+        "Melanin"
+       ],
+       "x": "Darunter liegt die Dermis mit Gefäßen und Nerven. Melanin und Keratin sind Stoffe, keine Schichten.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 16
@@ -531,6 +725,18 @@
         "Der Delfin"
        ],
        "lv": 4
+      },
+      {
+       "q": "Wann entstehen die Muster der Fingerkuppen?",
+       "a": "Vor der Geburt",
+       "w": [
+        "Im ersten Lebensjahr",
+        "Zur Einschulung",
+        "Nach dem 18. Geburtstag"
+       ],
+       "x": "Sie bilden sich bis etwa zum sechsten Schwangerschaftsmonat und bleiben ein Leben lang.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 17
@@ -565,6 +771,18 @@
         "Nur Kinder"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welcher Hirnteil sorgt für Gleichgewicht und genaue Bewegungen?",
+       "a": "Das Kleinhirn",
+       "w": [
+        "Der Hypothalamus",
+        "Die Hypophyse",
+        "Der Hinterhauptslappen"
+       ],
+       "x": "Es liegt hinten unten. Dort sitzt mehr als die Hälfte aller Nervenzellen des Gehirns.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 18
@@ -594,6 +812,18 @@
         "So schnell wie Licht"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie heißt die Stelle, an der eine Nervenzelle ein Signal weitergibt?",
+       "a": "Synapse",
+       "w": [
+        "Gelenk",
+        "Kapillare",
+        "Rezeptor"
+       ],
+       "x": "Dort trennt ein winziger Spalt die Zellen, und besondere Botenstoffe tragen das Signal hinüber.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 19
@@ -623,6 +853,18 @@
         "Ja, jeder Zweite"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was verbindet die linke und rechte Gehirnhälfte?",
+       "a": "Der Balken",
+       "w": [
+        "Das Rückenmark",
+        "Das Kleinhirn",
+        "Der Sehnerv"
+       ],
+       "x": "Durch den Balken laufen etwa 200 Millionen Nervenfasern, über die beide Hälften Signale austauschen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 20
@@ -652,6 +894,18 @@
         "Mit nichts"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welches Hormon sagt dem Körper abends, dass es Schlafenszeit ist?",
+       "a": "Melatonin",
+       "w": [
+        "Adrenalin",
+        "Insulin",
+        "Melanin"
+       ],
+       "x": "Es wird im Dunkeln ausgeschüttet, helles Bildschirmlicht hemmt es. Melanin färbt die Haut.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 21
@@ -681,6 +935,18 @@
         "Kaffee"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie sieht die Vergessenskurve in den ersten Stunden nach dem Lernen aus?",
+       "a": "Wie ein steiler Abfall",
+       "w": [
+        "Wie eine gerade Linie",
+        "Wie ein steiler Anstieg",
+        "Wie ein Kreis"
+       ],
+       "x": "Am ersten Tag vergisst man am meisten, dann verlangsamt es sich. Darum sollte man bald wiederholen.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 22
@@ -710,6 +976,17 @@
         "Für die Entdeckung des Penicillins"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welchen Reflex prüft der Arzt mit einem Hämmerchen?",
+       "a": "Den Kniesehnenreflex",
+       "w": [
+        "Den Hustenreflex",
+        "Den Schluckreflex",
+        "Den Niesreflex"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 23
@@ -744,6 +1021,17 @@
         "Alle 10 Jahre"
        ],
        "lv": 1
+      },
+      {
+       "q": "Welche Zähne kommen zuletzt?",
+       "a": "Weisheitszähne",
+       "w": [
+        "Eckzähne",
+        "Schneidezähne",
+        "Milchzähne"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 24
@@ -773,6 +1061,18 @@
         "Mikroben fressen sie"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welche Säure ist im Magen?",
+       "a": "Salzsäure",
+       "w": [
+        "Zitronensäure",
+        "Essigsäure",
+        "Milchsäure"
+       ],
+       "x": "Salzsäure hilft, Eiweiß zu verdauen, und tötet viele Keime.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 25
@@ -802,6 +1102,18 @@
         "Keine"
        ],
        "lv": 3
+      },
+      {
+       "q": "In welchem Teil des Darms werden die meisten Nährstoffe aufgenommen?",
+       "a": "Im Dünndarm",
+       "w": [
+        "Im Dickdarm",
+        "Im Enddarm",
+        "Im Blinddarm"
+       ],
+       "x": "Seine Wände sind mit Zotten bedeckt, darum ist die Oberfläche riesig.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 26
@@ -831,6 +1143,17 @@
         "Knoblauch"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welches Vitamin bildet die Haut in der Sonne?",
+       "a": "D",
+       "w": [
+        "C",
+        "A",
+        "B12"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 27
@@ -860,6 +1183,17 @@
         "Sie lässt nie nach"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wie verlässt Wasser den Körper, wenn uns heiß ist?",
+       "a": "Als Schweiß",
+       "w": [
+        "Mit den Haaren",
+        "Durch die Nägel",
+        "Durch die Ohren"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 28
@@ -889,6 +1223,18 @@
         "Genau 50"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche Flüssigkeit zur Fettverdauung bildet die Leber?",
+       "a": "Galle",
+       "w": [
+        "Speichel",
+        "Tränen",
+        "Lymphe"
+       ],
+       "x": "Galle zerlegt Fett in kleine Tröpfchen. Ein Vorrat davon liegt in der Gallenblase.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 29
@@ -923,6 +1269,18 @@
         "Edward Jenner"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchem Jahr bemerkte Fleming die Wirkung des Penicillins?",
+       "a": "1928",
+       "w": [
+        "1828",
+        "1898",
+        "1968"
+       ],
+       "x": "Zum Medikament wurde es später: In den 1940er-Jahren lernten Florey, Chain und Heatley, es herzustellen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 30
@@ -952,6 +1310,18 @@
         "Gegen die Pest"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welcher Arzt impfte 1796 erstmals mit Kuhpocken gegen Pocken?",
+       "a": "Edward Jenner",
+       "w": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Joseph Lister"
+       ],
+       "x": "Jenner bemerkte, dass Melkerinnen nach Kuhpocken keine echten Pocken bekamen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 31
@@ -981,6 +1351,17 @@
         "Wärmestrahlen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Was erscheint auf einem Röntgenbild weiß?",
+       "a": "Knochen",
+       "w": [
+        "Luft",
+        "Muskeln",
+        "Haut"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 32
@@ -1010,6 +1391,18 @@
         "Stern"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie viele verschiedene „Buchstaben“ hat der DNA-Code?",
+       "a": "Vier",
+       "w": [
+        "Zwei",
+        "Zehn",
+        "Sechsundzwanzig"
+       ],
+       "x": "Es sind die Stoffe Adenin, Thymin, Guanin und Cytosin: A, T, G und C.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 33
@@ -1039,6 +1432,18 @@
         "Aus Froschblut"
        ],
        "lv": 3
+      },
+      {
+       "q": "Mit welchem Beinamen ehrte man Emil von Behring?",
+       "a": "„Retter der Kinder“",
+       "w": [
+        "„König der Ärzte“",
+        "„Vater der Chirurgie“",
+        "„Doktor Eisenbart“"
+       ],
+       "lv": 4,
+       "x": "An Diphtherie starben damals vor allem kleine Kinder. Sein Serum rettete sehr viele von ihnen.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1078,6 +1483,17 @@
         "Andreas Vesalius"
        ],
        "lv": 4
+      },
+      {
+       "q": "Was hört der Arzt mit dem Stethoskop ab?",
+       "a": "Herz und Lunge",
+       "w": [
+        "Gehirn und Nerven",
+        "Knochen und Zähne",
+        "Augen und Haut"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 35
@@ -1112,6 +1528,18 @@
         "Alle werden bei der Geburt geimpft"
        ],
        "lv": 2
+      },
+      {
+       "q": "In welchem Teil des Skeletts entstehen Blutzellen?",
+       "a": "Im roten Knochenmark",
+       "w": [
+        "Im Gelenkknorpel",
+        "Im Zahnschmelz",
+        "Im Rückenmark"
+       ],
+       "x": "Rotes Knochenmark gibt es etwa im Becken und im Brustbein. Es bildet jede Sekunde Millionen Zellen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1152,6 +1580,18 @@
         "Um abzunehmen"
        ],
        "lv": 2
+      },
+      {
+       "q": "Welches dieser Tiere hat eine höhere Normaltemperatur als der Mensch?",
+       "a": "Huhn",
+       "w": [
+        "Elefant",
+        "Schnabeligel",
+        "Faultier"
+       ],
+       "x": "Ein Huhn hat etwa 41 °C. Ein Elefant hat rund 36, Schnabeligel und Faultier noch weniger.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1192,6 +1632,17 @@
         "Das hängt vom Wetter ab"
        ],
        "lv": 2
+      },
+      {
+       "q": "Wogegen wirken Antibiotika?",
+       "a": "Gegen Bakterien",
+       "w": [
+        "Gegen Viren",
+        "Gegen Allergien",
+        "Gegen Müdigkeit"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1232,6 +1683,18 @@
         "Bronchitis"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie heißen Mittel, die bei Allergie das Niesen stoppen?",
+       "a": "Antihistaminika",
+       "w": [
+        "Antibiotika",
+        "Vitamine",
+        "Schmerzmittel"
+       ],
+       "x": "Sie blockieren Histamin, den Stoff, der Nase und Augen laufen lässt.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1272,6 +1735,18 @@
         "Insulin"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche Krankheit bekämpfte Paul Ehrlichs Mittel Salvarsan?",
+       "a": "Syphilis",
+       "w": [
+        "Grippe",
+        "Masern",
+        "Skorbut"
+       ],
+       "lv": 4,
+       "x": "Es war das erste gezielt gesuchte Mittel gegen einen Krankheitserreger. Vorher testete sein Labor Hunderte Stoffe.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1311,6 +1786,17 @@
         "Sie färbt sie"
        ],
        "lv": 4
+      },
+      {
+       "q": "Wann muss man sich immer die Hände waschen?",
+       "a": "Vor dem Essen",
+       "w": [
+        "Vor dem Schlafen im Zug",
+        "Vor dem Lesen",
+        "Vor dem Spaziergang"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1356,6 +1842,18 @@
         "Eine Milliarde"
        ],
        "lv": 3
+      },
+      {
+       "q": "In welchem Teil der Zelle liegt fast die ganze DNA?",
+       "a": "Im Zellkern",
+       "w": [
+        "In der Hülle",
+        "In der Vakuole",
+        "In den Zotten"
+       ],
+       "x": "Ein wenig DNA gibt es noch in den Mitochondrien, den „Kraftwerken“ der Zelle.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1396,6 +1894,18 @@
         "Direkt von den Großeltern"
        ],
        "lv": 1
+      },
+      {
+       "q": "Wie viele Chromosomenpaare hat der Mensch?",
+       "a": "23",
+       "w": [
+        "12",
+        "32",
+        "46"
+       ],
+       "x": "Insgesamt sind es 46 Chromosomen, also 23 Paare: je eines von Mama und eines von Papa.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1425,7 +1935,8 @@
         "Nur an den Daumen",
         "Man kann keine nehmen"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
       },
       {
        "q": "Wie entstehen eineiige Zwillinge?",
@@ -1436,6 +1947,18 @@
         "Nur bei Drillingen"
        ],
        "lv": 3
+      },
+      {
+       "q": "Worin gleichen zweieiige Zwillinge gewöhnlichen Geschwistern?",
+       "a": "Sie teilen gleich viele Gene",
+       "w": [
+        "Sie haben immer dasselbe Geschlecht",
+        "Sie sehen sich nie ähnlich",
+        "Sie sind im selben Monat geboren"
+       ],
+       "x": "Im Schnitt teilen sie die Hälfte der Gene, wie alle leiblichen Geschwister.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 44,
@@ -1476,6 +1999,18 @@
         "Die Haut an den Fersen nutzt sich ab"
        ],
        "lv": 3
+      },
+      {
+       "q": "Welche Drüse schüttet das Wachstumshormon aus?",
+       "a": "Hypophyse",
+       "w": [
+        "Schilddrüse",
+        "Bauchspeicheldrüse",
+        "Speicheldrüse"
+       ],
+       "x": "Die erbsengroße Hypophyse sitzt an der Unterseite des Gehirns. Am meisten Hormon gibt sie im Schlaf ab.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 45,
@@ -1516,6 +2051,17 @@
         "10 cm"
        ],
        "lv": 2
+      },
+      {
+       "q": "Warum tut Haareschneiden nicht weh?",
+       "a": "Haare haben keine Nerven",
+       "w": [
+        "Haare sind zu dünn",
+        "Scheren sind kalt",
+        "Haare wachsen schnell"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1556,6 +2102,18 @@
         "Das Kleinhirn"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wie nennt man Menschen, die beide Hände gleich gut benutzen?",
+       "a": "Beidhänder",
+       "w": [
+        "Polyglotte",
+        "Albinos",
+        "Wunderkinder"
+       ],
+       "x": "Man sagt auch Ambidexter, lateinisch etwa „mit zwei rechten Händen“. Das ist rund ein Prozent der Menschen.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1601,6 +2159,17 @@
         "Um Wasser abzuschütteln"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wann bekommt man Gänsehaut?",
+       "a": "Bei Kälte und Angst",
+       "w": [
+        "Bei Hitze und Sattheit",
+        "Bei Schlaf und Müdigkeit",
+        "Beim Laufen und Schwimmen"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -1641,6 +2210,17 @@
         "Die Wirbelsäule knackt"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was löst am häufigsten Schluckauf aus?",
+       "a": "Hastiges Essen",
+       "w": [
+        "Das Lachen des Nachbarn",
+        "Langer Schlaf",
+        "Helles Licht"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -1681,6 +2261,18 @@
         "Den Magen zu wecken"
        ],
        "lv": 4
+      },
+      {
+       "q": "Ab welchem Alter steckt fremdes Gähnen Kinder meist an?",
+       "a": "Ab etwa 4 Jahren",
+       "w": [
+        "Ab der Geburt",
+        "Ab etwa 14 Jahren",
+        "Nach dem 20. Lebensjahr"
+       ],
+       "x": "Babys gähnen schon vor der Geburt, doch die Ansteckung kommt mit der Fähigkeit, Gefühle anderer zu verstehen.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -1721,6 +2313,17 @@
         "Man wacht vorher auf"
        ],
        "lv": 3
+      },
+      {
+       "q": "Wohin soll man ohne Taschentuch niesen?",
+       "a": "In die Armbeuge",
+       "w": [
+        "In die Handfläche",
+        "Auf den Boden",
+        "Nach oben"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -1761,6 +2364,18 @@
         "Bronchitis"
        ],
        "lv": 1
+      },
+      {
+       "q": "An welchem Darmabschnitt hängt der Wurmfortsatz?",
+       "a": "Am Blinddarm",
+       "w": [
+        "Am Zwölffingerdarm",
+        "Am Enddarm",
+        "An der Speiseröhre"
+       ],
+       "x": "Der Blinddarm ist der Anfang des Dickdarms, und der Wurmfortsatz sieht aus wie sein kleines Schwänzchen.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -1801,6 +2416,17 @@
         "Wachstumshormon"
        ],
        "lv": 3
+      },
+      {
+       "q": "Was wird außer den Wangen am Kopf noch rot?",
+       "a": "Die Ohren",
+       "w": [
+        "Die Zähne",
+        "Die Haare",
+        "Die Augenbrauen"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -1817,6 +2443,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Stille Helfer",
+   "n": 1,
+   "items": [
+    {
+     "id": "kidneys",
+     "e": "🫘",
+     "name": "Nieren",
+     "fact": "Zwei faustgroße Nieren filtern Tag und Nacht das Blut. Das ganze Blut fließt täglich Dutzende Male hindurch, und man kann auch mit einer Niere leben.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was machen die Nieren mit dem Blut?",
+       "a": "Sie reinigen es",
+       "w": [
+        "Sie wärmen es",
+        "Sie färben es",
+        "Sie kühlen es"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Kann ein Mensch mit nur einer Niere leben?",
+       "a": "Ja, sie übernimmt die ganze Arbeit",
+       "w": [
+        "Nein, niemals",
+        "Nur als Kind",
+        "Nur im Krankenhausbett"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie heißen die winzigen Filter, aus denen die Niere besteht?",
+      "a": "Nephrone",
+      "w": [
+       "Neuronen",
+       "Alveolen",
+       "Kapillaren"
+      ],
+      "lv": 4,
+      "x": "Jede Niere hat etwa eine Million Nephrone. Neuronen arbeiten im Gehirn und Alveolen in der Lunge."
+     }
+    },
+    {
+     "id": "pancreas",
+     "e": "🍬",
+     "name": "Bauchspeicheldrüse",
+     "fact": "Die Bauchspeicheldrüse versteckt sich hinter dem Magen. Sie bildet Verdauungssaft und Insulin, das den Zellen hilft, Zucker aus dem Blut zu holen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wo liegt die Bauchspeicheldrüse?",
+       "a": "Hinter dem Magen",
+       "w": [
+        "Am Hals",
+        "Unter dem Knie",
+        "Über dem Herzen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welchen Gehalt im Blut regelt Insulin?",
+       "a": "Zucker",
+       "w": [
+        "Salz",
+        "Sauerstoff",
+        "Eisen"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wer gewann 1921 gemeinsam mit Charles Best Insulin?",
+      "a": "Frederick Banting",
+      "w": [
+       "Alexander Fleming",
+       "Robert Koch",
+       "Louis Pasteur"
+      ],
+      "lv": 4,
+      "x": "Die Kanadier Banting und Best testeten Insulin an Hunden. Schon 1922 rettete es den 14-jährigen Leonard Thompson."
+     }
+    },
+    {
+     "id": "spleen",
+     "e": "🩸",
+     "name": "Milz",
+     "fact": "Die Milz liegt links unter den Rippen. Sie sortiert alte rote Blutkörperchen aus und speichert etwas Blut, doch man kann ohne sie leben.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Auf welcher Seite des Körpers liegt die Milz?",
+       "a": "Links unter den Rippen",
+       "w": [
+        "Rechts unter den Rippen",
+        "Mitten in der Brust",
+        "Unten rechts im Bauch"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was macht die Milz mit alten roten Blutkörperchen?",
+       "a": "Sie baut sie ab",
+       "w": [
+        "Sie färbt sie",
+        "Sie halbiert sie",
+        "Sie schickt sie ins Gehirn"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Bei welchem Tauchervolk fand man eine vergrößerte Milz?",
+      "a": "Bei den Bajau",
+      "w": [
+       "Bei den Samen",
+       "Bei den Maya",
+       "Bei den Basken"
+      ],
+      "lv": 4,
+      "x": "Die Bajau in Südostasien tauchen seit Jahrhunderten nach Fischen. Ihre Milz ist etwa anderthalbmal so groß wie bei Nachbarn und gibt unter Wasser mehr sauerstoffreiches Blut ab."
+     }
+    },
+    {
+     "id": "saliva",
+     "e": "💧",
+     "name": "Speichel",
+     "fact": "Ein Mensch bildet am Tag etwa einen Liter Speichel. Er befeuchtet das Essen, beginnt es zu verdauen und schützt die Zähne.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was macht Speichel mit trockenem Essen?",
+       "a": "Er weicht es auf",
+       "w": [
+        "Er friert es ein",
+        "Er trocknet es",
+        "Er färbt es"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viel Speichel bildet ein Erwachsener am Tag?",
+       "a": "Etwa einen Liter",
+       "w": [
+        "Etwa ein Glas",
+        "Etwa einen Teelöffel",
+        "Etwa zehn Liter"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Was beginnt der Speichel schon im Mund abzubauen?",
+      "a": "Stärke",
+      "w": [
+       "Eisen",
+       "Salz",
+       "Wasser"
+      ],
+      "lv": 4,
+      "x": "Das Enzym Amylase macht aus Stärke Zucker. Darum schmeckt lange gekautes Brot leicht süß."
+     }
+    },
+    {
+     "id": "tears",
+     "e": "😢",
+     "name": "Tränen",
+     "fact": "Tränen braucht man nicht nur bei Trauer. Sie spülen ständig das Auge, waschen Staub fort und enthalten Stoffe gegen Keime.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wie schmecken Tränen?",
+       "a": "Salzig",
+       "w": [
+        "Süß",
+        "Sauer",
+        "Bitter"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Warum tränen beim Zwiebelschneiden die Augen?",
+       "a": "Die Zwiebel gibt ein reizendes Gas ab",
+       "w": [
+        "Die Zwiebel ist zu hell",
+        "Die Zwiebel erwärmt die Luft",
+        "Die Zwiebel nimmt den Sauerstoff weg"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wohin fließen Tränen, wenn sie nicht über die Wangen rollen?",
+      "a": "In die Nase",
+      "w": [
+       "Ins Ohr",
+       "Ins Gehirn",
+       "In die Lunge"
+      ],
+      "lv": 4,
+      "x": "Im inneren Augenwinkel beginnt ein Tränenkanal, der in die Nase führt. Darum muss man sich beim Weinen schnäuzen."
+     }
+    },
+    {
+     "id": "thyroid",
+     "e": "🦋",
+     "name": "Schilddrüse",
+     "fact": "Die Schilddrüse am Hals sieht aus wie ein Schmetterling. Ihre Hormone bestimmen das Tempo des Stoffwechsels, und dafür braucht sie Jod.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wie welches Tier sieht die Schilddrüse aus?",
+       "a": "Wie ein Schmetterling",
+       "w": [
+        "Wie eine Ameise",
+        "Wie eine Raupe",
+        "Wie eine Spinne"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welchen Stoff braucht die Schilddrüse?",
+       "a": "Jod",
+       "w": [
+        "Gold",
+        "Helium",
+        "Silber"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wem gibt man Jod zu, damit niemand durch Jodmangel krank wird?",
+      "a": "Dem Salz",
+      "w": [
+       "Dem Tee",
+       "Dem Mehl",
+       "Dem Zucker"
+      ],
+      "lv": 3,
+      "x": "Fast alle essen Salz in kleinen Mengen, darum war Jodsalz die einfachste und billigste Lösung."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Erstaunliche Medizin",
+   "n": 1,
+   "items": [
+    {
+     "id": "transplant",
+     "e": "🫀",
+     "name": "Organverpflanzung",
+     "fact": "Die erste erfolgreiche Nierenverpflanzung gelang 1954 zwischen Zwillingen. 1967 verpflanzte der Chirurg Christiaan Barnard ein Herz.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welchem Land wurde zum ersten Mal ein menschliches Herz verpflanzt?",
+       "a": "In Südafrika",
+       "w": [
+        "In China",
+        "In Italien",
+        "In Brasilien"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Warum gelang die erste Nierenverpflanzung zwischen Zwillingen?",
+       "a": "Der Körper stieß das Organ nicht ab",
+       "w": [
+        "Sie wohnten im selben Haus",
+        "Sie waren Ärzte",
+        "Sie baten darum"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welches Organ wird weltweit am häufigsten verpflanzt?",
+      "a": "Die Niere",
+      "w": [
+       "Das Herz",
+       "Die Leber",
+       "Die Lunge"
+      ],
+      "lv": 4,
+      "x": "Der Mensch hat zwei Nieren, darum kann auch ein lebender Spender, oft ein Verwandter, eine abgeben."
+     }
+    },
+    {
+     "id": "prosthesis",
+     "e": "🦾",
+     "name": "Prothesen",
+     "fact": "Eine der ältesten Prothesen, ein hölzerner Zeh, wurde in Ägypten gefunden. Sie ist etwa 3000 Jahre alt, und Abnutzung zeigt: Jemand ist damit gelaufen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was ist eine Prothese?",
+       "a": "Ein künstlicher Körperteil",
+       "w": [
+        "Eine Art Medizin",
+        "Ein Krankenhausbett",
+        "Ein Röntgengerät"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche uralte Prothese fand man bei einer ägyptischen Mumie?",
+       "a": "Einen Zeh",
+       "w": [
+        "Ein Glasauge",
+        "Eine eiserne Hand",
+        "Ein goldenes Ohr"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Woraus bestehen die Laufprothesen der Paralympics-Sportler?",
+      "a": "Aus Kohlefaser",
+      "w": [
+       "Aus Aluminium",
+       "Aus Glas",
+       "Aus Bambus"
+      ],
+      "lv": 4,
+      "x": "Kohlefaser ist leicht und federt: Die Schiene drückt sich beim Auftreten zusammen und stößt den Läufer nach vorn."
+     }
+    },
+    {
+     "id": "glasses",
+     "e": "👓",
+     "name": "Brille",
+     "fact": "Die Brille wurde Ende des 13. Jahrhunderts in Italien erfunden. Zuerst half sie nur Weitsichtigen, Gläser für Kurzsichtige kamen später.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was sieht ein kurzsichtiger Mensch ohne Brille schlecht?",
+       "a": "Dinge in der Ferne",
+       "w": [
+        "Dinge in der Nähe",
+        "Rote Dinge",
+        "Runde Dinge"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Land entstanden die ersten Brillen?",
+       "a": "In Italien",
+       "w": [
+        "In Indien",
+        "In Russland",
+        "In den USA"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Wem schreibt man die Brille mit zwei Zonen für Ferne und Lesen zu?",
+      "a": "Benjamin Franklin",
+      "w": [
+       "Isaac Newton",
+       "Galileo Galilei",
+       "Christiaan Huygens"
+      ],
+      "lv": 4,
+      "x": "Franklin hatte es satt, zwei Brillen zu wechseln. Er fügte Hälften der Gläser zusammen, und die Bifokalbrille war da."
+     }
+    },
+    {
+     "id": "cochlear",
+     "e": "🦻",
+     "name": "Cochlea-Implantat",
+     "fact": "Ein Cochlea-Implantat gibt Menschen das Gehör zurück, denen ein Hörgerät nicht hilft. Es schickt Signale direkt an den Hörnerv.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wem hilft ein Cochlea-Implantat?",
+       "a": "Gehörlosen",
+       "w": [
+        "Blinden",
+        "Menschen ohne Geruchssinn",
+        "Menschen mit Rückenschmerzen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wohin schickt das Cochlea-Implantat sein Signal?",
+       "a": "An den Hörnerv",
+       "w": [
+        "Ans Trommelfell",
+        "Ans Auge",
+        "An den Kiefer"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Wie sieht die Cochlea im Innenohr aus, die dem Implantat den Namen gab?",
+      "a": "Wie ein Schneckenhaus",
+      "w": [
+       "Wie ein Hufeisen",
+       "Wie eine Gitarre",
+       "Wie ein Schlüssel"
+      ],
+      "lv": 3,
+      "x": "Das lateinische Wort „cochlea“ heißt Schnecke. Diese rund drei Zentimeter lange Spirale verwandelt Schall in Nervensignale."
+     }
+    },
+    {
+     "id": "ecg",
+     "e": "📈",
+     "name": "Elektrokardiogramm",
+     "fact": "Bei jedem Schlag erzeugt das Herz einen schwachen elektrischen Strom. Man zeichnet ihn im Elektrokardiogramm auf, kurz EKG.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Die Arbeit welches Organs zeigt ein EKG?",
+       "a": "Des Herzens",
+       "w": [
+        "Des Magens",
+        "Der Leber",
+        "Der Lunge"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was genau zeichnet ein EKG auf?",
+       "a": "Elektrische Signale",
+       "w": [
+        "Atemgeräusche",
+        "Die Farbe des Blutes",
+        "Die Hauttemperatur"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Worin hielten Patienten Hände und einen Fuß bei den ersten EKGs?",
+      "a": "In Eimern mit Salzwasser",
+      "w": [
+       "In heißem Sand",
+       "In Eisbeuteln",
+       "In Lederhandschuhen"
+      ],
+      "lv": 4,
+      "x": "Anfang des 20. Jahrhunderts nutzte Willem Einthoven Salzwasser statt Elektroden. Sein Gerät wog rund 270 Kilogramm."
+     }
+    },
+    {
+     "id": "ultrasound",
+     "e": "🤰",
+     "name": "Ultraschall",
+     "fact": "Menschen hören Ultraschall nicht. Ein Gerät schickt ihn in den Körper, fängt das Echo auf und zeichnet ein Bild, ganz ohne Röntgenstrahlen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was hilft dem Ultraschallgerät, Organe zu sehen?",
+       "a": "Das Echo des Schalls",
+       "w": [
+        "Eine helle Lampe",
+        "Ein Magnet",
+        "Heißer Dampf"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Tiere orientieren sich ähnlich wie ein Ultraschallgerät?",
+       "a": "Fledermäuse",
+       "w": [
+        "Katzen",
+        "Hühner",
+        "Schildkröten"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wozu trägt man vor dem Ultraschall Gel auf die Haut auf?",
+      "a": "Um Luft unter dem Schallkopf zu entfernen",
+      "w": [
+       "Um die Haut vor der Untersuchung zu wärmen",
+       "Um Keime abzutöten",
+       "Um die Stelle zu betäuben"
+      ],
+      "lv": 4,
+      "x": "Ultraschall prallt an Luft fast vollständig ab. Das Gel füllt die Lücken, und der Schall dringt ein."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

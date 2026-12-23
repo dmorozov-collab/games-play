@@ -28,6 +28,17 @@
         "The size of a soccer ball"
        ],
        "lv": 1
+      },
+      {
+       "q": "What is a doctor who treats the heart called?",
+       "a": "Cardiologist",
+       "w": [
+        "Optician",
+        "Dentist",
+        "Orthopedist"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -68,6 +79,17 @@
         "About 22 pounds"
        ],
        "lv": 2
+      },
+      {
+       "q": "What are the brain cells that pass signals called?",
+       "a": "Neurons",
+       "w": [
+        "Red blood cells",
+        "Alveoli",
+        "Platelets"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -97,7 +119,8 @@
         "500",
         "1,000"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
       },
       {
        "q": "Who has more bones?",
@@ -108,6 +131,17 @@
         "Older people"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which mineral do bones need most?",
+       "a": "Calcium",
+       "w": [
+        "Gold",
+        "Copper",
+        "Mercury"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 2,
@@ -147,7 +181,20 @@
         "They're the same",
         "It depends on age"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "Which gas do we breathe out more of than we breathe in?",
+       "a": "Carbon dioxide",
+       "w": [
+        "Helium",
+        "Nitrogen",
+        "Oxygen"
+       ],
+       "x": "The air we breathe in has about 0.04% carbon dioxide, and the air we breathe out about 4%.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 3,
@@ -187,7 +234,19 @@
         "Fingernail",
         "Hair"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "Which human teeth bite off food?",
+       "a": "Incisors",
+       "w": [
+        "Molars",
+        "Wisdom teeth",
+        "Premolars"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -227,6 +286,17 @@
         "500"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which part of the eye can be blue, brown or green?",
+       "a": "Iris",
+       "w": [
+        "Pupil",
+        "Retina",
+        "Lens"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 5,
@@ -261,7 +331,8 @@
         "In the nose",
         "In the foot"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
       },
       {
        "q": "What is the smallest bone called?",
@@ -272,6 +343,18 @@
         "A phalanx"
        ],
        "lv": 2
+      },
+      {
+       "q": "In what units is loudness measured?",
+       "a": "Decibels",
+       "w": [
+        "Degrees",
+        "Quarts",
+        "Watts"
+       ],
+       "x": "A whisper is about 30 decibels, and a jet taking off nearby is about 140, which is painful for the ears.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -312,6 +395,17 @@
         "Hearing"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which pet has a much sharper sense of smell than people?",
+       "a": "Dog",
+       "w": [
+        "Chicken",
+        "Parrot",
+        "Goldfish"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -341,7 +435,8 @@
         "The brain",
         "The lungs"
        ],
-       "lv": 1
+       "lv": 1,
+       "o": 1
       },
       {
        "q": "What does skin protect you from?",
@@ -352,6 +447,17 @@
         "Only water"
        ],
        "lv": 1
+      },
+      {
+       "q": "What does the skin release to cool down?",
+       "a": "Sweat",
+       "w": [
+        "Saliva",
+        "Bile",
+        "Wax"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -391,6 +497,18 @@
         "One"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which blood cells help stop bleeding?",
+       "a": "Platelets",
+       "w": [
+        "Red blood cells",
+        "White blood cells",
+        "Neurons"
+       ],
+       "x": "Platelets stick together at the wound and start blood clotting.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -403,7 +521,8 @@
        "About a week"
       ],
       "x": "A red blood cell has no nucleus and can't repair itself. After four months the spleen and liver take it apart.",
-      "lv": 3
+      "lv": 3,
+      "o": 1
      }
     },
     {
@@ -431,6 +550,18 @@
         "The flu"
        ],
        "lv": 1
+      },
+      {
+       "q": "A lack of which vitamin makes it harder to see in the dark?",
+       "a": "Vitamin A",
+       "w": [
+        "Vitamin C",
+        "Vitamin K",
+        "Vitamin B12"
+       ],
+       "x": "The eye uses vitamin A to make rhodopsin, a substance that senses light. Carrots have a lot of what vitamin A is made from.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 10,
@@ -443,7 +574,8 @@
        "Vitamin B12"
       ],
       "x": "On long voyages there were no fresh fruits or vegetables. The British navy began giving sailors lemon and lime juice, which is where the nickname \"limey\" comes from.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -471,6 +603,18 @@
         "Nothing"
        ],
        "lv": 1
+      },
+      {
+       "q": "Who studies sleep?",
+       "a": "Sleep scientist, or somnologist",
+       "w": [
+        "Earthquake scientist, or seismologist",
+        "Ice scientist, or glaciologist",
+        "Language scientist, or linguist"
+       ],
+       "x": "The word comes from Latin \"somnus,\" meaning sleep.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 11,
@@ -516,6 +660,17 @@
         "Ohm's law"
        ],
        "lv": 1
+      },
+      {
+       "q": "What did Newton pass a sunbeam through to get a rainbow?",
+       "a": "A glass prism",
+       "w": [
+        "A bottle of oil",
+        "A mirror",
+        "Soap suds"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -556,6 +711,18 @@
         "In a library"
        ],
        "lv": 1
+      },
+      {
+       "q": "Whose crown, by legend, was Archimedes checking when he shouted \"Eureka\"?",
+       "a": "King Hiero's",
+       "w": [
+        "King Midas's",
+        "Alexander the Great's",
+        "Julius Caesar's"
+       ],
+       "x": "Hiero, the ruler of Syracuse, wanted to know whether the goldsmith had mixed silver into his golden crown.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -596,6 +763,18 @@
         "Italy"
        ],
        "lv": 2
+      },
+      {
+       "q": "What kind of radiation did Marie Curie study and name?",
+       "a": "Radioactivity",
+       "w": [
+        "Infrared light",
+        "X-rays",
+        "The northern lights"
+       ],
+       "x": "Marie and Pierre Curie coined the word \"radioactivity\" while studying the rays of uranium.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -636,6 +815,18 @@
         "An Oscar"
        ],
        "lv": 3
+      },
+      {
+       "q": "In which city did Ivan Pavlov do his famous experiments?",
+       "a": "St. Petersburg",
+       "w": [
+        "Moscow",
+        "Vienna",
+        "Warsaw"
+       ],
+       "x": "He worked at the Institute of Experimental Medicine, where a monument to the dog still stands.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 15,
@@ -676,6 +867,18 @@
         "Gravitation"
        ],
        "lv": 1
+      },
+      {
+       "q": "Who was the first person Louis Pasteur saved from rabies with a vaccine?",
+       "a": "A boy named Joseph",
+       "w": [
+        "The king of France",
+        "His own brother",
+        "A soldier named Henri"
+       ],
+       "x": "In 1885 a dog bit nine-year-old Joseph Meister. The shots worked and he survived.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 16,
@@ -688,7 +891,8 @@
        "Vaccination"
       ],
       "x": "Pasteur showed that wine goes sour because of microbes and suggested heating it to about 140 °F (60 °C). Later the same trick was used for milk.",
-      "lv": 1
+      "lv": 1,
+      "o": 1
      }
     },
     {
@@ -716,6 +920,18 @@
         "A river"
        ],
        "lv": 2
+      },
+      {
+       "q": "From which country did Nikola Tesla sail to work in America?",
+       "a": "France",
+       "w": [
+        "Russia",
+        "Spain",
+        "Sweden"
+       ],
+       "x": "Tesla, a Serb, worked for Edison's company in Paris and came to New York in 1884.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -728,7 +944,8 @@
        "Pulsed"
       ],
       "x": "Alternating current is easy to step up with a transformer and send far. Edison backed direct current and lost: the world's power grids run on AC.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     }
    ]
@@ -761,6 +978,17 @@
         "The wind holds it up"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which elements is water made of?",
+       "a": "Hydrogen and oxygen",
+       "w": [
+        "Nitrogen and carbon",
+        "Oxygen and iron",
+        "Hydrogen and helium"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -801,6 +1029,18 @@
         "Ten"
        ],
        "lv": 1
+      },
+      {
+       "q": "What is the fourth state of matter, the one stars are made of, called?",
+       "a": "Plasma",
+       "w": [
+        "Ether",
+        "Fog",
+        "Crystal"
+       ],
+       "x": "In plasma the gas is so hot that electrons break away from atoms. Lightning is plasma too.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -841,6 +1081,17 @@
         "The wind turns it"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which object will a magnet attract?",
+       "a": "An iron nail",
+       "w": [
+        "A copper penny",
+        "A wooden spoon",
+        "A glass marble"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 20,
@@ -881,6 +1132,18 @@
         "Wind"
        ],
        "lv": 1
+      },
+      {
+       "q": "How fast does light travel?",
+       "a": "About 186,000 miles per second",
+       "w": [
+        "About 186 miles per second",
+        "About 1,860 miles per second",
+        "About 18 million miles per second"
+       ],
+       "x": "In one second light could circle Earth more than seven times.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 21,
@@ -921,6 +1184,17 @@
         "Magnetism"
        ],
        "lv": 1
+      },
+      {
+       "q": "What does an airplane break when it goes faster than sound?",
+       "a": "The sound barrier",
+       "w": [
+        "The heat wave",
+        "The radio bridge",
+        "The sound shadow"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -961,6 +1235,17 @@
         "A storm at night"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which color of the rainbow is between orange and green?",
+       "a": "Yellow",
+       "w": [
+        "Red",
+        "Blue",
+        "Violet"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1006,6 +1291,17 @@
         "Listening to the heart"
        ],
        "lv": 1
+      },
+      {
+       "q": "What are the lenses of an ordinary microscope made of?",
+       "a": "Glass",
+       "w": [
+        "Iron",
+        "Wood",
+        "Rubber"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1046,6 +1342,18 @@
         "Russia"
        ],
        "lv": 1
+      },
+      {
+       "q": "Where on Earth does a compass needle try to point almost straight down?",
+       "a": "At the magnetic pole",
+       "w": [
+        "On the equator",
+        "On top of Mount Everest",
+        "In the Sahara"
+       ],
+       "x": "At the magnetic pole Earth's field lines go almost straight down, and an ordinary compass is useless there.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 25,
@@ -1058,7 +1366,8 @@
        "Portugal"
       ],
       "x": "The first Chinese compasses were a magnetic spoon on a smooth bronze plate. People began using them to navigate at sea around the 11th century.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -1086,6 +1395,18 @@
         "Nothing"
        ],
        "lv": 1
+      },
+      {
+       "q": "At how many degrees Celsius does water boil?",
+       "a": "100",
+       "w": [
+        "0",
+        "32",
+        "212"
+       ],
+       "lv": 3,
+       "x": "On the Celsius scale water freezes at 0 and boils at 100. On the Fahrenheit scale it is 32 and 212.",
+       "n": 1
       }
      ],
      "pi": 26,
@@ -1126,6 +1447,17 @@
         "Australia"
        ],
        "lv": 3
+      },
+      {
+       "q": "What does the word \"photography\" mean in Greek?",
+       "a": "Drawing with light",
+       "w": [
+        "Frozen time",
+        "Exact copy",
+        "Quick portrait"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 27,
@@ -1166,6 +1498,17 @@
         "In light bulbs"
        ],
        "lv": 2
+      },
+      {
+       "q": "What sound does Velcro make when you open it?",
+       "a": "Ripping",
+       "w": [
+        "Ringing",
+        "Whistling",
+        "None"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1178,7 +1521,8 @@
        "A spider's web"
       ],
       "x": "After a hunting trip, George de Mestral looked at burdock burrs under a microscope and saw tiny hooks. He patented his fastener in 1955.",
-      "lv": 3
+      "lv": 3,
+      "o": 1
      }
     },
     {
@@ -1206,6 +1550,18 @@
         "The kilogram"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which animal's leg helped scientists invent the battery?",
+       "a": "A frog's",
+       "w": [
+        "A cat's",
+        "A chick's",
+        "A rabbit's"
+       ],
+       "x": "Luigi Galvani saw a frog's leg twitch when metal touched it. Volta realized that the metals themselves made the current.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1251,6 +1607,18 @@
         "Wind"
        ],
        "lv": 1
+      },
+      {
+       "q": "What did Peter Cooper's small steam locomotive race in 1830, by a famous story?",
+       "a": "A horse",
+       "w": [
+        "A balloon",
+        "A bicycle",
+        "A steamboat"
+       ],
+       "lv": 4,
+       "x": "The Tom Thumb was ahead of the horse until a belt slipped off. The horse won, but the railroad chose steam.",
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1291,6 +1659,18 @@
         "Japan"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which assembly-line car by Henry Ford was the first for the masses?",
+       "a": "Model T",
+       "w": [
+        "Mustang",
+        "Cadillac",
+        "Corvette"
+       ],
+       "x": "From 1908 to 1927 more than 15 million Model Ts were built.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1331,6 +1711,18 @@
         "It was the size of a mouse"
        ],
        "lv": 2
+      },
+      {
+       "q": "In which decade was the first computer mouse shown?",
+       "a": "The 1960s",
+       "w": [
+        "The 1940s",
+        "The 1980s",
+        "The 1990s"
+       ],
+       "x": "Douglas Engelbart showed the mouse to the public on December 9, 1968, along with video calls and hyperlinks.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 32,
@@ -1370,6 +1762,17 @@
         "Schoolkids"
        ],
        "lv": 1
+      },
+      {
+       "q": "Which sign is used in an email address?",
+       "a": "@",
+       "w": [
+        "#",
+        "&",
+        "%"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 33,
@@ -1410,6 +1813,18 @@
         "Computer"
        ],
        "lv": 2
+      },
+      {
+       "q": "Who came up with the three laws of robotics?",
+       "a": "Isaac Asimov",
+       "w": [
+        "Ray Bradbury",
+        "Jules Verne",
+        "H. G. Wells"
+       ],
+       "x": "The writer stated them in 1942. The first law says that a robot may not injure a human being.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 34,
@@ -1422,7 +1837,8 @@
        "Japanese"
       ],
       "x": "In Karel Čapek's 1920 play, robots are artificial workers. The word itself was invented by his brother Josef.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -1450,6 +1866,18 @@
         "Lockheed"
        ],
        "lv": 2
+      },
+      {
+       "q": "Why does a helicopter need a small rotor on its tail?",
+       "a": "To keep its body from spinning",
+       "w": [
+        "To fly higher",
+        "To cool the engine",
+        "To scare birds"
+       ],
+       "x": "The main rotor pushes the body in the opposite direction, and the tail rotor cancels that spin.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 35,
@@ -1462,7 +1890,8 @@
        "Howard Hughes"
       ],
       "x": "Igor Sikorsky emigrated from Russia in 1919. His R-4 of 1942 became the first mass-produced helicopter.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     }
    ]
@@ -1495,6 +1924,18 @@
         "Gd"
        ],
        "lv": 3
+      },
+      {
+       "q": "Which liquid can dissolve gold?",
+       "a": "Aqua regia",
+       "w": [
+        "Vinegar",
+        "Lemon juice",
+        "Soapy water"
+       ],
+       "x": "Aqua regia is a mix of hydrochloric and nitric acids. In 1940 gold Nobel medals were dissolved in it to hide them from the Nazis.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1535,6 +1976,17 @@
         "Legion"
        ],
        "lv": 4
+      },
+      {
+       "q": "Where does table salt come from?",
+       "a": "From the sea and mines",
+       "w": [
+        "From tree bark",
+        "From clouds",
+        "From milk"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1575,6 +2027,17 @@
         "Mercury"
        ],
        "lv": 3
+      },
+      {
+       "q": "What color is rust?",
+       "a": "Reddish brown",
+       "w": [
+        "Blue",
+        "White",
+        "Green"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1615,6 +2078,17 @@
         "Sand"
        ],
        "lv": 3
+      },
+      {
+       "q": "What can scratch a diamond?",
+       "a": "Another diamond",
+       "w": [
+        "A steel knife",
+        "Granite",
+        "Glass"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1655,6 +2129,18 @@
         "Volcanoes"
        ],
        "lv": 3
+      },
+      {
+       "q": "What kind of chemical reaction is burning?",
+       "a": "Oxidation",
+       "w": [
+        "Evaporation",
+        "Dissolving",
+        "Melting"
+       ],
+       "x": "When something burns, it quickly combines with oxygen and gives off heat and light. Rusting is oxidation too, only slow.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 40,
@@ -1695,6 +2181,18 @@
         "Helium tickles your throat"
        ],
        "lv": 4
+      },
+      {
+       "q": "Which gas is lighter than helium?",
+       "a": "Hydrogen",
+       "w": [
+        "Nitrogen",
+        "Oxygen",
+        "Carbon dioxide"
+       ],
+       "x": "Hydrogen is the lightest gas, but it burns. That is why balloons are filled with safe helium.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1740,6 +2238,17 @@
         "Mayflower"
        ],
        "lv": 3
+      },
+      {
+       "q": "What is Charles Darwin's most important book called?",
+       "a": "On the Origin of Species",
+       "w": [
+        "The Life of Animals",
+        "The System of Nature",
+        "Cosmos"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1780,6 +2289,17 @@
         "Holland"
        ],
        "lv": 2
+      },
+      {
+       "q": "What did people think stood at the center of the world before Copernicus?",
+       "a": "Earth",
+       "w": [
+        "The Moon",
+        "Mars",
+        "The North Star"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1820,6 +2340,18 @@
         "King George IV"
        ],
        "lv": 3
+      },
+      {
+       "q": "What on a computer is named after Ada Lovelace?",
+       "a": "A programming language",
+       "w": [
+        "A kind of keyboard",
+        "A video game",
+        "A search engine"
+       ],
+       "lv": 3,
+       "x": "The language Ada appeared around 1980. It is still used where mistakes are dangerous: in aircraft and trains.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1859,6 +2391,18 @@
         "A ship at sea"
        ],
        "lv": 4
+      },
+      {
+       "q": "Which NASA institution is named after Robert Goddard?",
+       "a": "A space flight center in Maryland",
+       "w": [
+        "A launch pad in Florida",
+        "A Mars rover",
+        "A telescope"
+       ],
+       "lv": 3,
+       "x": "The Goddard Space Flight Center near Washington works on space telescopes and weather satellites.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1898,6 +2442,18 @@
         "Watchmaker"
        ],
        "lv": 4
+      },
+      {
+       "q": "What Christmas events did Michael Faraday start in London?",
+       "a": "Science lectures for young people",
+       "w": [
+        "Organ concerts",
+        "Steam engine races",
+        "Puppet shows"
+       ],
+       "x": "The Christmas Lectures began in 1825 and are still held today. Faraday's famous series was The Chemical History of a Candle.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1938,6 +2494,18 @@
         "Pan sapiens"
        ],
        "lv": 2
+      },
+      {
+       "q": "Which country did Carl Linnaeus, who gave plants and animals their two-word names, come from?",
+       "a": "Sweden",
+       "w": [
+        "Germany",
+        "Italy",
+        "England"
+       ],
+       "x": "Linnaeus's portrait was on the Swedish 100-krona bill, and his garden in Uppsala is still open.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1983,6 +2551,17 @@
         "About 30 miles"
        ],
        "lv": 3
+      },
+      {
+       "q": "What should you not do in a thunderstorm?",
+       "a": "Stand under a lone tree",
+       "w": [
+        "Sit in a car",
+        "Read at home",
+        "Close the windows"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -2023,6 +2602,18 @@
         "An anemometer"
        ],
        "lv": 2
+      },
+      {
+       "q": "What is the point on the surface right above the start of an earthquake called?",
+       "a": "Epicenter",
+       "w": [
+        "Crater",
+        "Pole",
+        "Equator"
+       ],
+       "x": "The start itself is underground and is called the hypocenter. The shaking is usually strongest near the epicenter.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -2063,6 +2654,18 @@
         "The desert"
        ],
        "lv": 1
+      },
+      {
+       "q": "On which scale is the strength of a tornado rated?",
+       "a": "Fujita",
+       "w": [
+        "Richter",
+        "Beaufort",
+        "Celsius"
+       ],
+       "x": "The scale is named after Ted Fujita and runs from zero to five. Richter measured earthquakes.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -2103,6 +2706,17 @@
         "North America"
        ],
        "lv": 1
+      },
+      {
+       "q": "Why do glaciers slowly creep downhill?",
+       "a": "Under their own weight",
+       "w": [
+        "From the wind",
+        "From the tides",
+        "From earthquakes"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -2143,6 +2757,18 @@
         "Hot mud"
        ],
        "lv": 1
+      },
+      {
+       "q": "In which U.S. park is the Old Faithful geyser?",
+       "a": "Yellowstone",
+       "w": [
+        "Grand Canyon",
+        "Yosemite",
+        "Sequoia"
+       ],
+       "x": "Old Faithful erupts about every hour and a half, so it is easy to catch.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -2183,6 +2809,18 @@
         "Europe"
        ],
        "lv": 2
+      },
+      {
+       "q": "How many oxygen atoms are in an ozone molecule?",
+       "a": "Three",
+       "w": [
+        "One",
+        "Two",
+        "Four"
+       ],
+       "x": "Ordinary oxygen has two atoms and ozone has three. The fresh smell after a thunderstorm is ozone.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -2199,6 +2837,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Kitchen Experiments",
+   "n": 1,
+   "items": [
+    {
+     "id": "volcano_soda",
+     "e": "🌋",
+     "name": "Baking Soda and Vinegar",
+     "fact": "Mix baking soda and vinegar and everything fizzes. The acid and the soda turn into water, a salt and carbon dioxide, which makes the foam.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What fizzes when you mix baking soda and vinegar?",
+       "a": "Carbon dioxide",
+       "w": [
+        "Oxygen",
+        "Steam",
+        "Helium"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which famous school experiment uses baking soda and vinegar?",
+       "a": "A volcano",
+       "w": [
+        "A rainbow",
+        "A magnet",
+        "Lightning"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Which salt is left in the water after baking soda reacts with vinegar?",
+      "a": "Sodium acetate",
+      "w": [
+       "Sodium chloride",
+       "Copper sulfate",
+       "Calcium carbonate"
+      ],
+      "lv": 4,
+      "x": "Vinegar's acetic acid gives an acetate. Sodium acetate is used in reusable hand warmers: it gives off heat as it hardens."
+     }
+    },
+    {
+     "id": "soapbubble",
+     "e": "🫧",
+     "name": "Soap Bubble",
+     "fact": "A free soap bubble is always a ball. The film pulls together so that its surface is as small as possible.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What shape is a floating soap bubble?",
+       "a": "A ball",
+       "w": [
+        "A cube",
+        "A pyramid",
+        "A ring"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why does a soap bubble shine in many colors?",
+       "a": "Light bounces off both sides of the film",
+       "w": [
+        "Dye is added to the soap",
+        "The air inside heats up",
+        "The film glows by itself"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What does a soap bubble look like just before it pops?",
+      "a": "Almost black on top",
+      "w": [
+       "Bright red at the bottom",
+       "White at the edges",
+       "Blue all over"
+      ],
+      "lv": 4,
+      "x": "Water runs down, the top of the film gets thinner, and reflected rays cancel each other out. A dark spot means the bubble will pop soon."
+     }
+    },
+    {
+     "id": "milk",
+     "e": "🥛",
+     "name": "Milk and Its Skin",
+     "fact": "Milk is white because tiny drops of fat and bits of protein scatter light. When heated, the proteins clump into a skin.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Why is milk white?",
+       "a": "Drops of fat and protein scatter light",
+       "w": [
+        "Cows eat white flowers",
+        "Chalk is dissolved in it",
+        "There is a lot of air in it"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What forms on top of hot milk?",
+       "a": "A skin",
+       "w": [
+        "Ice",
+        "Crystals",
+        "Rust"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "What is a mixture in which tiny drops of fat float in water called?",
+      "a": "Emulsion",
+      "w": [
+       "Alloy",
+       "Aerosol",
+       "Solution"
+      ],
+      "lv": 4,
+      "x": "Milk and mayonnaise are emulsions. In a solution the particles are far smaller and can't be seen even with an ordinary microscope."
+     }
+    },
+    {
+     "id": "yeast",
+     "e": "🍞",
+     "name": "Yeast",
+     "fact": "Yeast is a living one-celled fungus. It eats sugar and gives off carbon dioxide, which makes dough rise.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Why does yeast dough rise?",
+       "a": "Yeast gives off gas",
+       "w": [
+        "Flour soaks up light",
+        "Salt boils",
+        "Water freezes"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What kind of living thing is yeast?",
+       "a": "A fungus",
+       "w": [
+        "A plant",
+        "An insect",
+        "A virus"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Who proved that living yeast causes fermentation?",
+      "a": "Louis Pasteur",
+      "w": [
+       "Antoine Lavoisier",
+       "John Dalton",
+       "Alfred Nobel"
+      ],
+      "lv": 4,
+      "x": "Before Pasteur many chemists thought fermentation was simple decay. In the 1850s he showed it doesn't happen without living cells."
+     }
+    },
+    {
+     "id": "litmus",
+     "e": "🧪",
+     "name": "Acids and Bases",
+     "fact": "Red cabbage juice changes color: it turns red in an acid and green in a base. Such substances are called indicators.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What color does red cabbage juice turn in lemon juice?",
+       "a": "Red",
+       "w": [
+        "Green",
+        "Black",
+        "White"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a substance that changes color in an acid called?",
+       "a": "An indicator",
+       "w": [
+        "A catalyst",
+        "A preservative",
+        "A magnet"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What is the pH of pure water?",
+      "a": "7",
+      "w": [
+       "0",
+       "14",
+       "100"
+      ],
+      "lv": 3,
+      "x": "Below seven are acids, above seven are bases. Lemon juice has a pH of about two."
+     }
+    },
+    {
+     "id": "microwave",
+     "e": "📡",
+     "name": "Microwave Oven",
+     "fact": "Microwaves shake the water molecules in food, and it heats up. This was discovered by engineer Percy Spencer when a candy bar melted near a radar.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What do microwaves heat in food?",
+       "a": "Water",
+       "w": [
+        "Salt",
+        "The plate",
+        "Air"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What melted in Percy Spencer's pocket near a radar?",
+       "a": "A candy bar",
+       "w": [
+        "An ice cube",
+        "A wax candle",
+        "A piece of soap"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Why does the plate in a microwave turn?",
+      "a": "The waves heat unevenly",
+      "w": [
+       "It makes less noise",
+       "It keeps dishes from breaking",
+       "It lets the steam out"
+      ],
+      "lv": 4,
+      "x": "Inside the oven there are places where waves add up and places where they cancel out. Turning evens out the hot and cold spots."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "The Invisible World",
+   "n": 1,
+   "items": [
+    {
+     "id": "atom",
+     "e": "⚛️",
+     "name": "Atom",
+     "fact": "Everything around us is made of atoms. The nucleus is tiny: if an atom were a stadium, its nucleus would be a pea in the center.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What is everything around us made of?",
+       "a": "Atoms",
+       "w": [
+        "Magnets",
+        "Light",
+        "Sand"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What moves around the nucleus of an atom?",
+       "a": "Electrons",
+       "w": [
+        "Planets",
+        "Molecules",
+        "Cells"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Who discovered the atomic nucleus by firing particles at gold foil?",
+      "a": "Ernest Rutherford",
+      "w": [
+       "Niels Bohr",
+       "J. J. Thomson",
+       "Marie Curie"
+      ],
+      "lv": 4,
+      "x": "In 1911 Rutherford explained why some particles bounced back from the foil: they had hit a small, dense nucleus."
+     }
+    },
+    {
+     "id": "periodic",
+     "e": "🧾",
+     "name": "Periodic Table",
+     "fact": "In 1869 Dmitri Mendeleev put the elements in order and left empty spaces. He predicted the properties of elements nobody had seen yet.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What is arranged in the periodic table?",
+       "a": "Chemical elements",
+       "w": [
+        "Planets",
+        "Plants",
+        "Cities"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why did Mendeleev leave empty spaces in his table?",
+       "a": "For elements not yet discovered",
+       "w": [
+        "For beauty",
+        "By mistake",
+        "For his own notes"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which element was the first to confirm Mendeleev's prediction?",
+      "a": "Gallium",
+      "w": [
+       "Gold",
+       "Helium",
+       "Uranium"
+      ],
+      "lv": 4,
+      "x": "Gallium was discovered in 1875. Mendeleev had described it in advance as \"eka-aluminum\" and even corrected its measured density."
+     }
+    },
+    {
+     "id": "radio",
+     "e": "📻",
+     "name": "Radio Waves",
+     "fact": "Radio, Wi-Fi and cell phones work on radio waves. They are the same thing as light, only with a much longer wavelength.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What do Wi-Fi and cell phones work on?",
+       "a": "Radio waves",
+       "w": [
+        "Sound",
+        "Smell",
+        "Magnets"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who sent the first radio signal across the Atlantic in 1901?",
+       "a": "Guglielmo Marconi",
+       "w": [
+        "Alexander Graham Bell",
+        "Thomas Edison",
+        "Samuel Morse"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Who first proved by experiment that radio waves exist?",
+      "a": "Heinrich Hertz",
+      "w": [
+       "Guglielmo Marconi",
+       "Thomas Edison",
+       "James Watt"
+      ],
+      "lv": 4,
+      "x": "Hertz did it in the 1880s, and the unit of frequency is named after him. Later Marconi turned radio into a means of communication."
+     }
+    },
+    {
+     "id": "infrared",
+     "e": "🌡️",
+     "name": "Infrared Light",
+     "fact": "Warm objects glow with infrared light, which the eye can't see. Thermal cameras see it, and a TV remote uses it to send commands.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What does an ordinary TV remote use to control the TV?",
+       "a": "Infrared light",
+       "w": [
+        "A whistle",
+        "A magnet",
+        "The heat of your hand"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which device shows heat in different colors?",
+       "a": "A thermal camera",
+       "w": [
+        "A telescope",
+        "A barometer",
+        "A microscope"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Who discovered infrared rays by measuring the temperature of rainbow colors?",
+      "a": "William Herschel",
+      "w": [
+       "Isaac Newton",
+       "Wilhelm Röntgen",
+       "Michael Faraday"
+      ],
+      "lv": 4,
+      "x": "In 1800 Herschel put a thermometer next to the red band, where no light could be seen, and it showed the highest temperature."
+     }
+    },
+    {
+     "id": "bacteria",
+     "e": "🦠",
+     "name": "Bacteria",
+     "fact": "Bacteria live everywhere: in soil, in yogurt, on your skin and even in hot springs. Most of them are harmless.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which bacteria do you need to make yogurt?",
+       "a": "Lactic acid bacteria",
+       "w": [
+        "Swamp bacteria",
+        "Soil bacteria",
+        "Sea bacteria"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How many cells are there in one bacterium?",
+       "a": "One",
+       "w": [
+        "Two",
+        "Ten",
+        "A thousand"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "How soon can an E. coli bacterium divide in good conditions?",
+      "a": "In 20 minutes",
+      "w": [
+       "In 20 seconds",
+       "In 20 hours",
+       "In 20 days"
+      ],
+      "lv": 4,
+      "x": "If there were enough food, in seven hours one cell would turn into more than two million."
+     }
+    },
+    {
+     "id": "friction",
+     "e": "🛷",
+     "name": "Friction",
+     "fact": "Friction makes sliding harder, but without it we could not walk, write or brake. Friction also makes things warm.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What happens if you rub your palms together fast?",
+       "a": "They get warm",
+       "w": [
+        "They freeze",
+        "They glow",
+        "They get lighter"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why is it hard to walk on ice?",
+       "a": "There is little friction",
+       "w": [
+        "The ice pulls you down",
+        "The air is thicker",
+        "Your feet are heavier"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "What is the science of friction and wear called?",
+      "a": "Tribology",
+      "w": [
+       "Seismology",
+       "Acoustics",
+       "Optics"
+      ],
+      "lv": 4,
+      "x": "The name comes from the Greek for \"to rub.\" Tribologists invent lubricants and materials that make machines last longer."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }

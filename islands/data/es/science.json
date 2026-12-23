@@ -28,6 +28,17 @@
         "El de un balón de fútbol"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama el médico que cura el corazón?",
+       "a": "Cardiólogo",
+       "w": [
+        "Oculista",
+        "Dentista",
+        "Traumatólogo"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 0,
@@ -68,6 +79,17 @@
         "Unos 10 kg"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llaman las células del cerebro que transmiten señales?",
+       "a": "Neuronas",
+       "w": [
+        "Glóbulos rojos",
+        "Alvéolos",
+        "Plaquetas"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 1,
@@ -97,7 +119,8 @@
         "500",
         "1000"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
       },
       {
        "q": "¿Quién tiene más huesos?",
@@ -108,6 +131,17 @@
         "Las personas mayores"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué mineral necesitan sobre todo los huesos?",
+       "a": "Calcio",
+       "w": [
+        "Oro",
+        "Cobre",
+        "Mercurio"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 2,
@@ -147,7 +181,20 @@
         "Son iguales",
         "Depende de la edad"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "¿Qué gas echamos en mayor cantidad de la que respiramos?",
+       "a": "Dióxido de carbono",
+       "w": [
+        "Helio",
+        "Nitrógeno",
+        "Oxígeno"
+       ],
+       "x": "El aire que entra tiene cerca del 0,04 % de dióxido de carbono y el que sale, alrededor del 4 %.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 3,
@@ -187,7 +234,19 @@
         "La uña",
         "El pelo"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "¿Qué dientes muerden y cortan la comida?",
+       "a": "Los incisivos",
+       "w": [
+        "Los molares",
+        "Las muelas del juicio",
+        "Los premolares"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 4,
@@ -227,6 +286,17 @@
         "500"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué parte del ojo puede ser azul, marrón o verde?",
+       "a": "El iris",
+       "w": [
+        "La pupila",
+        "La retina",
+        "El cristalino"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 5,
@@ -261,7 +331,8 @@
         "En la nariz",
         "En el pie"
        ],
-       "lv": 2
+       "lv": 2,
+       "o": 1
       },
       {
        "q": "¿Cómo se llama el hueso más pequeño?",
@@ -272,6 +343,18 @@
         "Falange"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué unidades se mide el volumen del sonido?",
+       "a": "En decibelios",
+       "w": [
+        "En grados",
+        "En litros",
+        "En vatios"
+       ],
+       "x": "Un susurro son unos 30 decibelios y un avión que despega cerca, unos 140, que ya hacen daño.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 6,
@@ -312,6 +395,17 @@
         "El oído"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué mascota tiene mucho mejor olfato que las personas?",
+       "a": "El perro",
+       "w": [
+        "La gallina",
+        "El loro",
+        "El pez de colores"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 7,
@@ -341,7 +435,8 @@
         "El cerebro",
         "Los pulmones"
        ],
-       "lv": 1
+       "lv": 1,
+       "o": 1
       },
       {
        "q": "¿De qué te protege la piel?",
@@ -352,6 +447,17 @@
         "Solo del agua"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué suelta la piel para enfriarse?",
+       "a": "Sudor",
+       "w": [
+        "Saliva",
+        "Bilis",
+        "Cera"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 8,
@@ -391,6 +497,18 @@
         "Uno"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué células de la sangre ayudan a cortar una hemorragia?",
+       "a": "Las plaquetas",
+       "w": [
+        "Los glóbulos rojos",
+        "Los glóbulos blancos",
+        "Las neuronas"
+       ],
+       "x": "Se pegan en la herida y ponen en marcha la coagulación.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 9,
@@ -403,7 +521,8 @@
        "Una semana"
       ],
       "x": "Un glóbulo rojo no tiene núcleo y no puede repararse. Pasados cuatro meses, el bazo y el hígado lo desmontan.",
-      "lv": 3
+      "lv": 3,
+      "o": 1
      }
     },
     {
@@ -431,6 +550,18 @@
         "La gripe"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿La falta de qué vitamina empeora la vista en la oscuridad?",
+       "a": "De la A",
+       "w": [
+        "De la C",
+        "De la K",
+        "De la B12"
+       ],
+       "x": "Con ella el ojo fabrica rodopsina, una sustancia sensible a la luz. La zanahoria tiene mucho de lo que hace falta para obtenerla.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 10,
@@ -443,7 +574,8 @@
        "Vitamina B12"
       ],
       "x": "En los viajes largos no había fruta ni verdura fresca. La marina británica empezó a dar a los marineros zumo de limón y de lima, y de ahí viene su apodo inglés «limey».",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -471,6 +603,18 @@
         "Nada"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Quién estudia el sueño?",
+       "a": "El somnólogo",
+       "w": [
+        "El sismólogo",
+        "El glaciólogo",
+        "El filólogo"
+       ],
+       "x": "Viene del latín «somnus», sueño. El sismólogo estudia los terremotos y el glaciólogo, el hielo.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 11,
@@ -516,6 +660,17 @@
         "La ley de Ohm"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Por dónde hizo pasar Newton un rayo de sol para obtener un arcoíris?",
+       "a": "Por un prisma de vidrio",
+       "w": [
+        "Por una botella de aceite",
+        "Por un espejo",
+        "Por espuma de jabón"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 12,
@@ -556,6 +711,18 @@
         "En una biblioteca"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿De quién era, según la leyenda, la corona que estudiaba Arquímedes al gritar «¡Eureka!»?",
+       "a": "Del rey Hierón",
+       "w": [
+        "Del rey Midas",
+        "De Alejandro Magno",
+        "De Julio César"
+       ],
+       "x": "Hierón, gobernante de Siracusa, quería saber si el orfebre había mezclado plata en su corona de oro.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 13,
@@ -596,6 +763,18 @@
         "Italia"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué fenómeno estudió y bautizó Marie Curie?",
+       "a": "La radiactividad",
+       "w": [
+        "La luz infrarroja",
+        "Los rayos X",
+        "La aurora boreal"
+       ],
+       "x": "Marie y Pierre Curie inventaron la palabra «radiactividad» al estudiar los rayos del uranio.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 14,
@@ -636,6 +815,18 @@
         "Un Óscar"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿En qué ciudad hizo Iván Pávlov sus famosos experimentos?",
+       "a": "En San Petersburgo",
+       "w": [
+        "En Moscú",
+        "En Viena",
+        "En Varsovia"
+       ],
+       "x": "Trabajó en el Instituto de Medicina Experimental, donde aún hay un monumento al perro.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 15,
@@ -676,6 +867,18 @@
         "Gravitación"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿A quién salvó primero Louis Pasteur de la rabia con una vacuna?",
+       "a": "A un niño llamado Joseph",
+       "w": [
+        "Al rey de Francia",
+        "A su hermano",
+        "A un soldado llamado Henri"
+       ],
+       "x": "En 1885 un perro mordió a Joseph Meister, de nueve años. Las inyecciones funcionaron y vivió.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 16,
@@ -688,7 +891,8 @@
        "La vacunación"
       ],
       "x": "Pasteur demostró que el vino se agria por culpa de microbios y propuso calentarlo a unos 60 °C. Más tarde se usó el mismo truco con la leche.",
-      "lv": 1
+      "lv": 1,
+      "o": 1
      }
     },
     {
@@ -716,6 +920,18 @@
         "Un río"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Desde qué país viajó en barco Nikola Tesla para trabajar en América?",
+       "a": "Desde Francia",
+       "w": [
+        "Desde Rusia",
+        "Desde España",
+        "Desde Suecia"
+       ],
+       "x": "Tesla, serbio, trabajaba en París para la compañía de Edison y llegó a Nueva York en 1884.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 17,
@@ -728,7 +944,8 @@
        "La pulsada"
       ],
       "x": "La corriente alterna se eleva fácilmente con un transformador y se envía lejos. Edison apostó por la continua y perdió: las redes eléctricas del mundo funcionan con alterna.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     }
    ]
@@ -761,6 +978,17 @@
         "Lo sostiene el viento"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿De qué elementos está hecha el agua?",
+       "a": "Hidrógeno y oxígeno",
+       "w": [
+        "Nitrógeno y carbono",
+        "Oxígeno y hierro",
+        "Hidrógeno y helio"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 18,
@@ -801,6 +1029,18 @@
         "Diez"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama el cuarto estado de la materia, el de las estrellas?",
+       "a": "Plasma",
+       "w": [
+        "Éter",
+        "Niebla",
+        "Cristal"
+       ],
+       "x": "En el plasma el gas está tan caliente que los electrones se separan de los átomos. El rayo también es plasma.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 19,
@@ -841,6 +1081,17 @@
         "La mueve el viento"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué objeto atrae un imán?",
+       "a": "Un clavo de hierro",
+       "w": [
+        "Una moneda de cobre",
+        "Una cuchara de madera",
+        "Una canica de vidrio"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 20,
@@ -881,6 +1132,18 @@
         "El viento"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿A qué velocidad va la luz?",
+       "a": "A unos 300 000 km/s",
+       "w": [
+        "A unos 300 km/s",
+        "A unos 3000 km/s",
+        "A unos 30 millones de km/s"
+       ],
+       "x": "En un segundo la luz podría dar más de siete vueltas a la Tierra.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 21,
@@ -921,6 +1184,17 @@
         "Magnetismo"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué rompe un avión al superar la velocidad del sonido?",
+       "a": "La barrera del sonido",
+       "w": [
+        "La ola de calor",
+        "El puente de radio",
+        "La sombra del sonido"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 22,
@@ -961,6 +1235,17 @@
         "Una tormenta de noche"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué color del arcoíris está entre el naranja y el verde?",
+       "a": "El amarillo",
+       "w": [
+        "El rojo",
+        "El azul",
+        "El violeta"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 23,
@@ -1006,6 +1291,17 @@
         "Para escuchar el corazón"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿De qué son las lentes de un microscopio corriente?",
+       "a": "De vidrio",
+       "w": [
+        "De hierro",
+        "De madera",
+        "De goma"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 24,
@@ -1046,6 +1342,18 @@
         "En Rusia"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Dónde intenta la aguja de la brújula señalar casi hacia abajo?",
+       "a": "En el polo magnético",
+       "w": [
+        "En el ecuador",
+        "En la cima del Everest",
+        "En el Sáhara"
+       ],
+       "x": "Allí las líneas del campo de la Tierra bajan casi en vertical, y una brújula corriente no sirve.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 25,
@@ -1058,7 +1366,8 @@
        "En Portugal"
       ],
       "x": "Las primeras brújulas chinas eran una cuchara magnética sobre una placa de bronce lisa. Se empezaron a usar para navegar por el mar hacia el siglo XI.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -1086,6 +1395,18 @@
         "Nada"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿A cuántos grados Fahrenheit se congela el agua?",
+       "a": "A 32",
+       "w": [
+        "A 0",
+        "A 100",
+        "A 212"
+       ],
+       "x": "El agua hierve a 212 grados Fahrenheit, y la temperatura normal del cuerpo es de unos 98.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 26,
@@ -1126,6 +1447,17 @@
         "En Australia"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué significa en griego la palabra «fotografía»?",
+       "a": "Dibujar con luz",
+       "w": [
+        "Tiempo congelado",
+        "Copia exacta",
+        "Retrato rápido"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 27,
@@ -1166,6 +1498,17 @@
         "En bombillas"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué ruido hace el velcro al abrirse?",
+       "a": "Un rasgado",
+       "w": [
+        "Un timbre",
+        "Un silbido",
+        "Ninguno"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 28,
@@ -1178,7 +1521,8 @@
        "Una tela de araña"
       ],
       "x": "Tras una cacería, George de Mestral miró los frutos de bardana al microscopio y vio diminutos ganchos. Patentó su cierre en 1955.",
-      "lv": 3
+      "lv": 3,
+      "o": 1
      }
     },
     {
@@ -1206,6 +1550,18 @@
         "El kilogramo"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿La pata de qué animal ayudó a inventar la pila?",
+       "a": "La de una rana",
+       "w": [
+        "La de un gato",
+        "La de un pollito",
+        "La de un conejo"
+       ],
+       "x": "Luigi Galvani vio que la pata de una rana se movía al tocarla con metal. Volta entendió que la corriente la daban los metales.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 29,
@@ -1251,6 +1607,18 @@
         "El viento"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué ciudades unió en 1848 el primer ferrocarril de la península ibérica?",
+       "a": "Barcelona y Mataró",
+       "w": [
+        "Madrid y Aranjuez",
+        "Sevilla y Cádiz",
+        "Lisboa y Oporto"
+       ],
+       "lv": 4,
+       "x": "La línea medía unos 28 kilómetros. En Cuba, entonces española, el tren circulaba ya desde 1837.",
+       "n": 1
       }
      ],
      "pi": 30,
@@ -1291,6 +1659,18 @@
         "De Japón"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué coche de Henry Ford hecho en cadena fue el primero para las masas?",
+       "a": "El Ford T",
+       "w": [
+        "El Mustang",
+        "El Cadillac",
+        "El Escarabajo"
+       ],
+       "x": "De 1908 a 1927 se fabricaron más de 15 millones.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 31,
@@ -1331,6 +1711,18 @@
         "Era del tamaño de un ratón"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿En qué década se presentó el primer ratón de ordenador?",
+       "a": "En los años 60",
+       "w": [
+        "En los años 40",
+        "En los años 80",
+        "En los años 90"
+       ],
+       "x": "Douglas Engelbart lo mostró al público el 9 de diciembre de 1968, junto con videollamadas e hipervínculos.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 32,
@@ -1370,6 +1762,17 @@
         "Para escolares"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Qué signo lleva una dirección de correo electrónico?",
+       "a": "@",
+       "w": [
+        "#",
+        "&",
+        "%"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 33,
@@ -1410,6 +1813,18 @@
         "Ordenador"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Quién ideó las tres leyes de la robótica?",
+       "a": "Isaac Asimov",
+       "w": [
+        "Ray Bradbury",
+        "Julio Verne",
+        "H. G. Wells"
+       ],
+       "x": "El escritor las formuló en 1942. La primera dice que un robot no puede hacer daño a un ser humano.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 34,
@@ -1422,7 +1837,8 @@
        "Del japonés"
       ],
       "x": "En la obra de Karel Čapek de 1920, los robots son trabajadores artificiales. La palabra la inventó su hermano Josef.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     },
     {
@@ -1450,6 +1866,18 @@
         "Lockheed"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Para qué necesita el helicóptero una hélice pequeña en la cola?",
+       "a": "Para que el cuerpo no gire",
+       "w": [
+        "Para volar más alto",
+        "Para enfriar el motor",
+        "Para asustar a los pájaros"
+       ],
+       "x": "La hélice grande empuja el cuerpo hacia el otro lado y la de la cola anula ese giro.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 35,
@@ -1462,7 +1890,8 @@
        "Howard Hughes"
       ],
       "x": "Ígor Sikorski emigró de Rusia en 1919. Su R-4 de 1942 fue el primer helicóptero fabricado en serie.",
-      "lv": 2
+      "lv": 2,
+      "o": 1
      }
     }
    ]
@@ -1495,6 +1924,18 @@
         "Gd"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué líquido puede disolver el oro?",
+       "a": "El agua regia",
+       "w": [
+        "El vinagre",
+        "El zumo de limón",
+        "El agua con jabón"
+       ],
+       "x": "Es una mezcla de ácidos clorhídrico y nítrico. En 1940 disolvieron en ella medallas Nobel de oro para esconderlas de los nazis.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 36,
@@ -1535,6 +1976,17 @@
         "Legión"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿De dónde se saca la sal de mesa?",
+       "a": "Del mar y de minas",
+       "w": [
+        "De la corteza de árboles",
+        "De las nubes",
+        "De la leche"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 37,
@@ -1575,6 +2027,17 @@
         "Mercurio"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿De qué color es el óxido del hierro?",
+       "a": "Rojizo",
+       "w": [
+        "Azul",
+        "Blanco",
+        "Verde"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 38,
@@ -1615,6 +2078,17 @@
         "La arena"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué puede rayar un diamante?",
+       "a": "Otro diamante",
+       "w": [
+        "Un cuchillo de acero",
+        "El granito",
+        "El vidrio"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 39,
@@ -1655,6 +2129,18 @@
         "Los volcanes"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué tipo de reacción química es la combustión?",
+       "a": "Oxidación",
+       "w": [
+        "Evaporación",
+        "Disolución",
+        "Fusión"
+       ],
+       "x": "Al arder, la sustancia se une deprisa con el oxígeno y da calor y luz. El hierro se oxida igual, pero despacio.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 40,
@@ -1695,6 +2181,18 @@
         "El helio hace cosquillas en la garganta"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Qué gas es más ligero que el helio?",
+       "a": "El hidrógeno",
+       "w": [
+        "El nitrógeno",
+        "El oxígeno",
+        "El dióxido de carbono"
+       ],
+       "x": "El hidrógeno es el gas más ligero, pero arde. Por eso los globos se llenan de helio, que es seguro.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 41,
@@ -1740,6 +2238,17 @@
         "En el Mayflower"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Cómo se titula el libro más importante de Charles Darwin?",
+       "a": "El origen de las especies",
+       "w": [
+        "La vida de los animales",
+        "El sistema de la naturaleza",
+        "Cosmos"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 42,
@@ -1780,6 +2289,17 @@
         "De Holanda"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué se creía que estaba en el centro del mundo antes de Copérnico?",
+       "a": "La Tierra",
+       "w": [
+        "La Luna",
+        "Marte",
+        "La estrella Polar"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 43,
@@ -1820,6 +2340,18 @@
         "El Premio Cervantes"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Con qué técnica italiana teñía Ramón y Cajal las neuronas para verlas?",
+       "a": "Con la de Golgi",
+       "w": [
+        "Con la de Galvani",
+        "Con la de Volta",
+        "Con la de Fermi"
+       ],
+       "lv": 4,
+       "x": "Camillo Golgi tiñó células con plata. Cajal mejoró su método, y en 1906 los dos compartieron el Nobel, aunque no estaban de acuerdo.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1859,6 +2391,18 @@
         "Una vela"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Qué hazaña logró en 1928 el autogiro de Juan de la Cierva?",
+       "a": "Cruzar el canal de la Mancha",
+       "w": [
+        "Cruzar el océano Atlántico",
+        "Volar sobre el Polo Norte",
+        "Subir al Everest"
+       ],
+       "lv": 4,
+       "x": "Voló de Londres a París. Las ideas de su rotor se usaron después en los helicópteros.",
+       "n": 1
       }
      ],
      "qh": {
@@ -1898,6 +2442,18 @@
         "Relojero"
        ],
        "lv": 4
+      },
+      {
+       "q": "¿Qué actos navideños empezó Michael Faraday en Londres?",
+       "a": "Conferencias de ciencia para jóvenes",
+       "w": [
+        "Conciertos de órgano",
+        "Carreras de máquinas de vapor",
+        "Funciones de títeres"
+       ],
+       "x": "Las Conferencias de Navidad empezaron en 1825 y aún se celebran. La serie famosa de Faraday trataba de una vela.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 46,
@@ -1938,6 +2494,18 @@
         "Pan sapiens"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿De qué país era Carlos Linneo, el que puso nombre a plantas y animales?",
+       "a": "De Suecia",
+       "w": [
+        "De Alemania",
+        "De Italia",
+        "De Inglaterra"
+       ],
+       "x": "Su retrato estuvo en el billete sueco de 100 coronas, y su jardín de Upsala sigue abierto.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 47,
@@ -1983,6 +2551,17 @@
         "A unos 300 km"
        ],
        "lv": 3
+      },
+      {
+       "q": "¿Qué no hay que hacer durante una tormenta con rayos?",
+       "a": "Ponerse bajo un árbol solitario",
+       "w": [
+        "Quedarse dentro del coche",
+        "Leer en casa",
+        "Cerrar las ventanas"
+       ],
+       "lv": 1,
+       "n": 1
       }
      ],
      "pi": 48,
@@ -2023,6 +2602,18 @@
         "Anemómetro"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama el punto de la superficie justo encima del origen de un terremoto?",
+       "a": "Epicentro",
+       "w": [
+        "Cráter",
+        "Polo",
+        "Ecuador"
+       ],
+       "x": "El origen está bajo tierra y se llama hipocentro. Suele temblar más cerca del epicentro.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 49,
@@ -2063,6 +2654,18 @@
         "Del desierto"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Con qué escala se mide la fuerza de un tornado?",
+       "a": "Con la de Fujita",
+       "w": [
+        "Con la de Richter",
+        "Con la de Beaufort",
+        "Con la de Celsius"
+       ],
+       "x": "Lleva el nombre de Ted Fujita y va de cero a cinco. Richter medía terremotos.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 50,
@@ -2103,6 +2706,17 @@
         "En Norteamérica"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿Por qué los glaciares bajan poco a poco?",
+       "a": "Por su propio peso",
+       "w": [
+        "Por el viento",
+        "Por las mareas",
+        "Por los terremotos"
+       ],
+       "lv": 2,
+       "n": 1
       }
      ],
      "pi": 51,
@@ -2143,6 +2757,18 @@
         "Barro caliente"
        ],
        "lv": 1
+      },
+      {
+       "q": "¿En qué parque de Estados Unidos está el géiser Old Faithful?",
+       "a": "En Yellowstone",
+       "w": [
+        "En el Gran Cañón",
+        "En Yosemite",
+        "En Sequoia"
+       ],
+       "x": "El «Viejo Fiel» entra en erupción cada hora y media más o menos, así que es fácil verlo.",
+       "lv": 3,
+       "n": 1
       }
      ],
      "pi": 52,
@@ -2183,6 +2809,18 @@
         "Europa"
        ],
        "lv": 2
+      },
+      {
+       "q": "¿Cuántos átomos de oxígeno tiene una molécula de ozono?",
+       "a": "Tres",
+       "w": [
+        "Uno",
+        "Dos",
+        "Cuatro"
+       ],
+       "x": "El oxígeno corriente tiene dos átomos y el ozono, tres. El olor fresco tras una tormenta es ozono.",
+       "lv": 4,
+       "n": 1
       }
      ],
      "pi": 53,
@@ -2199,6 +2837,500 @@
      }
     }
    ]
+  },
+  {
+   "title": "Experimentos en la cocina",
+   "n": 1,
+   "items": [
+    {
+     "id": "volcano_soda",
+     "e": "🌋",
+     "name": "Bicarbonato y vinagre",
+     "fact": "Si mezclas bicarbonato y vinagre, todo burbujea. El ácido y el bicarbonato se convierten en agua, una sal y dióxido de carbono, que forma la espuma.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué gas burbujea al mezclar bicarbonato y vinagre?",
+       "a": "Dióxido de carbono",
+       "w": [
+        "Oxígeno",
+        "Vapor de agua",
+        "Helio"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué famoso experimento escolar se hace con bicarbonato y vinagre?",
+       "a": "Un volcán",
+       "w": [
+        "Un arcoíris",
+        "Un imán",
+        "Un rayo"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué sal queda en el agua tras la reacción del bicarbonato con vinagre?",
+      "a": "Acetato de sodio",
+      "w": [
+       "Cloruro de sodio",
+       "Sulfato de cobre",
+       "Carbonato de calcio"
+      ],
+      "lv": 4,
+      "x": "El ácido acético da un acetato. El acetato de sodio se usa en calentadores de manos reutilizables: al endurecerse suelta calor."
+     }
+    },
+    {
+     "id": "soapbubble",
+     "e": "🫧",
+     "name": "Pompa de jabón",
+     "fact": "Una pompa de jabón libre siempre es una bola. La película se encoge para que su superficie sea la menor posible.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué forma tiene una pompa de jabón en el aire?",
+       "a": "De bola",
+       "w": [
+        "De cubo",
+        "De pirámide",
+        "De anillo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué una pompa de jabón brilla con muchos colores?",
+       "a": "La luz rebota en los dos lados de la película",
+       "w": [
+        "Al jabón se le echa tinte",
+        "El aire de dentro se calienta",
+        "La película brilla sola"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se ve una pompa de jabón justo antes de estallar?",
+      "a": "Casi negra por arriba",
+      "w": [
+       "Roja por abajo",
+       "Blanca por los bordes",
+       "Azul por completo"
+      ],
+      "lv": 4,
+      "x": "El agua baja, la película se vuelve muy fina arriba y los rayos reflejados se anulan. Una mancha oscura avisa de que pronto estallará."
+     }
+    },
+    {
+     "id": "milk",
+     "e": "🥛",
+     "name": "La leche y su nata",
+     "fact": "La leche es blanca porque unas gotitas de grasa y partículas de proteína dispersan la luz. Al calentarla, las proteínas forman una telilla.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Por qué es blanca la leche?",
+       "a": "Gotas de grasa y proteína dispersan la luz",
+       "w": [
+        "Las vacas comen flores blancas",
+        "Lleva tiza disuelta",
+        "Tiene mucho aire"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué se forma encima de la leche caliente?",
+       "a": "Una telilla",
+       "w": [
+        "Hielo",
+        "Cristales",
+        "Óxido"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llama una mezcla con gotitas de grasa flotando en agua?",
+      "a": "Emulsión",
+      "w": [
+       "Aleación",
+       "Aerosol",
+       "Disolución"
+      ],
+      "lv": 4,
+      "x": "La leche y la mayonesa son emulsiones. En una disolución las partículas son mucho menores y no se ven ni con un microscopio corriente."
+     }
+    },
+    {
+     "id": "yeast",
+     "e": "🍞",
+     "name": "Levadura",
+     "fact": "La levadura es un hongo vivo de una sola célula. Come azúcar y suelta dióxido de carbono, que hace subir la masa.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Por qué sube la masa con levadura?",
+       "a": "La levadura suelta gas",
+       "w": [
+        "La harina absorbe luz",
+        "La sal hierve",
+        "El agua se congela"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué es la levadura?",
+       "a": "Un hongo",
+       "w": [
+        "Una planta",
+        "Un insecto",
+        "Un virus"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Quién demostró que la levadura viva causa la fermentación?",
+      "a": "Louis Pasteur",
+      "w": [
+       "Antoine Lavoisier",
+       "John Dalton",
+       "Alfred Nobel"
+      ],
+      "lv": 4,
+      "x": "Antes de Pasteur muchos químicos creían que era una simple descomposición. Hacia 1850 él mostró que sin células vivas no ocurre."
+     }
+    },
+    {
+     "id": "litmus",
+     "e": "🧪",
+     "name": "Ácido y básico",
+     "fact": "El jugo de col lombarda cambia de color: con un ácido se pone rojo y con una base, verde. A estas sustancias se las llama indicadores.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué color se pone el jugo de col lombarda con limón?",
+       "a": "Rojo",
+       "w": [
+        "Verde",
+        "Negro",
+        "Blanco"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama una sustancia que cambia de color con un ácido?",
+       "a": "Indicador",
+       "w": [
+        "Catalizador",
+        "Conservante",
+        "Imán"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué pH tiene el agua pura?",
+      "a": "7",
+      "w": [
+       "0",
+       "14",
+       "100"
+      ],
+      "lv": 3,
+      "x": "Por debajo de siete están los ácidos y por encima, las bases. El limón tiene un pH de alrededor de dos."
+     }
+    },
+    {
+     "id": "microwave",
+     "e": "📡",
+     "name": "Microondas",
+     "fact": "Las microondas agitan las moléculas de agua de la comida y la calientan. Lo descubrió el ingeniero Percy Spencer cuando se le derritió una chocolatina junto a un radar.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué calientan las microondas en la comida?",
+       "a": "El agua",
+       "w": [
+        "La sal",
+        "El plato",
+        "El aire"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué se derritió en el bolsillo de Percy Spencer junto a un radar?",
+       "a": "Una chocolatina",
+       "w": [
+        "Un cubito de hielo",
+        "Una vela",
+        "Un trozo de jabón"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué gira el plato del microondas?",
+      "a": "Las ondas no calientan por igual",
+      "w": [
+       "Así hace menos ruido",
+       "Así no se rompe la vajilla",
+       "Así sale el vapor"
+      ],
+      "lv": 4,
+      "x": "Dentro del horno hay puntos donde las ondas se suman y otros donde se anulan. Al girar se igualan las zonas calientes y frías."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "El mundo invisible",
+   "n": 1,
+   "items": [
+    {
+     "id": "atom",
+     "e": "⚛️",
+     "name": "Átomo",
+     "fact": "Todo lo que nos rodea está hecho de átomos. El núcleo es diminuto: si el átomo fuera un estadio, el núcleo sería un guisante en el centro.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué está hecho todo lo que nos rodea?",
+       "a": "De átomos",
+       "w": [
+        "De imanes",
+        "De luz",
+        "De arena"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué se mueve alrededor del núcleo del átomo?",
+       "a": "Electrones",
+       "w": [
+        "Planetas",
+        "Moléculas",
+        "Células"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Quién descubrió el núcleo del átomo lanzando partículas contra una lámina de oro?",
+      "a": "Ernest Rutherford",
+      "w": [
+       "Niels Bohr",
+       "J. J. Thomson",
+       "Marie Curie"
+      ],
+      "lv": 4,
+      "x": "En 1911 Rutherford explicó por qué algunas partículas rebotaban: chocaban con un núcleo pequeño y denso."
+     }
+    },
+    {
+     "id": "periodic",
+     "e": "🧾",
+     "name": "Tabla periódica",
+     "fact": "En 1869 Dmitri Mendeléyev ordenó los elementos y dejó huecos. Predijo las propiedades de elementos que nadie había visto aún.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué está ordenado en la tabla periódica?",
+       "a": "Los elementos químicos",
+       "w": [
+        "Los planetas",
+        "Las plantas",
+        "Las ciudades"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Para qué dejó huecos Mendeléyev en su tabla?",
+       "a": "Para elementos aún no descubiertos",
+       "w": [
+        "Para que fuera bonita",
+        "Por error",
+        "Para sus notas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué elemento confirmó primero la predicción de Mendeléyev?",
+      "a": "El galio",
+      "w": [
+       "El oro",
+       "El helio",
+       "El uranio"
+      ],
+      "lv": 4,
+      "x": "El galio se descubrió en 1875. Mendeléyev lo había descrito antes como «eka-aluminio» y hasta corrigió su densidad medida."
+     }
+    },
+    {
+     "id": "radio",
+     "e": "📻",
+     "name": "Ondas de radio",
+     "fact": "La radio, el wifi y los móviles funcionan con ondas de radio. Son lo mismo que la luz, pero con una longitud de onda mucho mayor.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Con qué funcionan el wifi y los móviles?",
+       "a": "Con ondas de radio",
+       "w": [
+        "Con sonido",
+        "Con olores",
+        "Con imanes"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Quién envió en 1901 la primera señal de radio a través del Atlántico?",
+       "a": "Guglielmo Marconi",
+       "w": [
+        "Alexander Graham Bell",
+        "Thomas Edison",
+        "Samuel Morse"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Quién demostró primero con un experimento que existen las ondas de radio?",
+      "a": "Heinrich Hertz",
+      "w": [
+       "Guglielmo Marconi",
+       "Thomas Edison",
+       "James Watt"
+      ],
+      "lv": 4,
+      "x": "Hertz lo hizo en la década de 1880, y la unidad de frecuencia lleva su nombre. Marconi convirtió después la radio en medio de comunicación."
+     }
+    },
+    {
+     "id": "infrared",
+     "e": "🌡️",
+     "name": "Luz infrarroja",
+     "fact": "Los objetos calientes emiten luz infrarroja, que el ojo no ve. La ven las cámaras térmicas, y el mando de la tele la usa para dar órdenes.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Con qué controla la tele un mando corriente?",
+       "a": "Con luz infrarroja",
+       "w": [
+        "Con un silbido",
+        "Con un imán",
+        "Con el calor de la mano"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué aparato muestra el calor con colores?",
+       "a": "La cámara térmica",
+       "w": [
+        "El telescopio",
+        "El barómetro",
+        "El microscopio"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Quién descubrió los rayos infrarrojos midiendo la temperatura de los colores del arcoíris?",
+      "a": "William Herschel",
+      "w": [
+       "Isaac Newton",
+       "Wilhelm Röntgen",
+       "Michael Faraday"
+      ],
+      "lv": 4,
+      "x": "En 1800 Herschel puso un termómetro junto a la franja roja, donde no se veía luz, y marcó la temperatura más alta."
+     }
+    },
+    {
+     "id": "bacteria",
+     "e": "🦠",
+     "name": "Bacterias",
+     "fact": "Las bacterias viven en todas partes: en la tierra, en el yogur, en la piel y hasta en aguas termales. La mayoría son inofensivas.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué bacterias hacen falta para hacer yogur?",
+       "a": "Las lácticas",
+       "w": [
+        "Las de los pantanos",
+        "Las del suelo",
+        "Las del mar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuántas células tiene una bacteria?",
+       "a": "Una",
+       "w": [
+        "Dos",
+        "Diez",
+        "Mil"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En cuánto tiempo puede dividirse la bacteria E. coli en buenas condiciones?",
+      "a": "En 20 minutos",
+      "w": [
+       "En 20 segundos",
+       "En 20 horas",
+       "En 20 días"
+      ],
+      "lv": 4,
+      "x": "Si hubiera comida suficiente, en siete horas una célula daría más de dos millones."
+     }
+    },
+    {
+     "id": "friction",
+     "e": "🛷",
+     "name": "Rozamiento",
+     "fact": "El rozamiento o fricción dificulta deslizarse, pero sin él no podríamos caminar, escribir ni frenar. Además, calienta los objetos.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué pasa si te frotas rápido las palmas?",
+       "a": "Se calientan",
+       "w": [
+        "Se congelan",
+        "Brillan",
+        "Pesan menos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué cuesta caminar sobre el hielo?",
+       "a": "Hay poco rozamiento",
+       "w": [
+        "El hielo atrae",
+        "El aire es más denso",
+        "Los pies pesan más"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llama la ciencia del rozamiento y el desgaste?",
+      "a": "Tribología",
+      "w": [
+       "Sismología",
+       "Acústica",
+       "Óptica"
+      ],
+      "lv": 4,
+      "x": "Viene del griego «frotar». Los tribólogos inventan lubricantes y materiales para que las máquinas duren más."
+     }
+    }
+   ],
+   "difficulty": 3
   }
  ]
 }
