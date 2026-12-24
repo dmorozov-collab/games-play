@@ -205,6 +205,21 @@
     return s;
   }
   const todayXp = () => state.days[today()] || 0;
+  // longest run of days with the goal met (last 400 days), kept as the record
+  function bestStreak() {
+    let best = 0, run = 0;
+    for (let i = 400; i >= 0; i--) { if ((state.days[dayKey(i)] || 0) >= state.goal) best = Math.max(best, ++run); else run = 0; }
+    state.bestStreak = Math.max(state.bestStreak || 0, best);
+    return state.bestStreak;
+  }
+  // what was done each day, for the profile's week card: l lessons, g games, f new facts, i islands; three weeks kept
+  function dayStat(k, isl) {
+    const st = state.st || (state.st = {}), keep = new Set([...Array(21)].map((_, i) => dayKey(i)));
+    Object.keys(st).forEach((x) => { if (!keep.has(x)) delete st[x]; });
+    const d = st[today()] || (st[today()] = { l: 0, g: 0, f: 0, i: [] });
+    if (k) d[k]++;
+    if (isl && !d.i.includes(isl)) d.i.push(isl);
+  }
 
   // ---------- helpers ----------
   const $ = (h) => { const t = document.createElement('template'); t.innerHTML = (L10N.q[0] !== '«' ? h.replace(/«/g, L10N.q[0]).replace(/»/g, L10N.q[1]) : h).trim(); return t.content.firstChild; };
@@ -1009,6 +1024,7 @@
     if (win && first) crowns()[id] = Date.now();
     const xp = win ? (first ? 150 : 50) : run.firstTry * 3;
     const lv = addXp(xp);
+    dayStat('', id);
     const newAch = checkAchievements();
     const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + (win ? (first ? _t('Корона твоя! 👑') : _t('Испытание пройдено!')) : _t('Испытание не пройдено')) + '</div>' + (win ? '<div class="crown-big">👑</div>' : '') + '<div class="card statrow"><div><b>' + run.firstTry + '/' + run.tasks.length + _t('</b>верно</div><div><b>+') + xp + _t('</b>опыта</div></div><div class="sub">') + (win ? (first ? _t('Остров «') + esc(run.isl.name) + _t('» покорён. Корона теперь горит на карте.') : _t('Ты снова доказал, что знаешь этот остров.')) : _t('Повтори уроки острова и попробуй ещё раз. У тебя получится!')) + _t('</div><button class="btn c2" data-again>Ещё раз</button><button class="btn primary">К острову</button></div></div>')));
     scr.querySelector('[data-again]').onclick = () => startTrial(run.isl);
@@ -1184,6 +1200,7 @@
     run.xp += run.daily ? XP_DAILY : XP_LESSON;
     if (run.daily) state.daily[today()] = Math.round(acc * 100);
     state.lessonsDone += run.review || run.daily ? 0 : 1;
+    if (!run.review && !run.daily) dayStat('l', run.isl && run.isl.id);
     if (!run.review && !run.daily) questEvent('lessons', 1);
     if (acc === 1 && !run.review) questEvent('perfect', 1);
     if (run.review) questEvent('review', run.tasks.filter((t) => !t.retry).length);
@@ -1196,7 +1213,7 @@
     const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + title + '</div>' + (run.review || run.daily ? '' : '<div class="big-stars">' + starsHtml(stars) + '</div>') + '<div class="card statrow"><div><b>' + Math.round(acc * 100) + _t('%</b>точность</div><div><b>+') + run.xp + _t('</b>опыта</div></div>') + goalLine + '<div class="sub">' + esc(msg) + _t('</div><button class="btn c2" data-x2>x2 опыта за рекламу <small>(AD)</small></button><button class="btn primary">Дальше</button></div></div>')));
     const x2 = scr.querySelector('[data-x2]');
     x2.onclick = () => rewarded(_t('Удваиваем опыт'), () => { const l2 = addXp(run.xp); x2.remove(); toast('+' + run.xp + _t(' опыта')); if (l2.after > l2.before) levelUp(l2.after); });
-    scr.querySelector('.btn.primary').onclick = () => maybeInterstitial(() => (run.isl && !run.review ? renderIsland(run.isl) : renderMap()));
+    scr.querySelector('.btn.primary').onclick = () => { lessonExit = true; maybeInterstitial(() => (run.isl && !run.review ? renderIsland(run.isl) : renderMap())); };
     show(scr);
     let delay = 400;
     if (lv.after > lv.before) { setTimeout(() => levelUp(lv.after), delay); delay += 2400; }
@@ -1210,7 +1227,7 @@
   }
 
   // ---------- spaced repetition ----------
-  function learned(key) { if (!state.srs[key]) state.srs[key] = { box: 0, due: Date.now() + SRS_DAYS[0] * DAY }; }
+  function learned(key) { if (!state.srs[key]) { state.srs[key] = { box: 0, due: Date.now() + SRS_DAYS[0] * DAY }; dayStat('f'); } }
   function srsHit(key, good) {
     const r = state.srs[key] || { box: 0, due: 0 };
     if (good) { r.box = Math.min(r.box + 1, SRS_DAYS.length - 1); r.due = Date.now() + SRS_DAYS[r.box] * DAY; }
@@ -2580,12 +2597,32 @@
     const r = rank(l), n = Object.keys(state.crowns || {}).length, m = Object.values(state.stars).filter((x) => x >= 3).length;
     return _t('<div class="card rank"><div class="rank-badge">🎖️</div><div><div class="sub" style="text-align:left">Звание</div><div class="arch-name">') + r.name + '</div><div class="sub" style="text-align:left;font-size:13px">' + (r.next ? _t('Следующее, «') + r.next[1] + _t('», на ') + r.next[0] + _t(' уровне.') : _t('Это высшее звание!')) + _t(' Корон: 👑 ') + n + _t('. Мастер-уроков: ') + m + '.</div></div></div>';
   }
+  // streak calendar of this week (Mon to Sun) and what was done in it
+  function weekCard() {
+    const g = state.goal, dow = (new Date().getDay() + 6) % 7, s = streak(), best = Math.max(bestStreak(), s);
+    const ru = (n) => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'день' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'дня' : 'дней'; };
+    const DN = [_t('Пн'), _t('Вт'), _t('Ср'), _t('Чт'), _t('Пт'), _t('Сб'), _t('Вс')];
+    const cal = DN.map((n, i) => {
+      const off = dow - i, x = off >= 0 ? state.days[dayKey(off)] || 0 : 0, hit = off >= 0 && x >= g;
+      const cls = hit ? 'hit' : off === 0 ? 'now' : off < 0 ? 'later' : '';
+      const fill = off === 0 && !hit ? ' style="--p:' + Math.round(100 * x / Math.max(g, 1)) + '%"' : '';
+      return '<div class="wd' + (off === 0 ? ' t' : '') + '"><div class="wc ' + cls + '"' + fill + '>' + (hit ? '🔥' : '') + '</div>' + (off === 0 ? _t('Сегодня') : n) + '</div>';
+    }).join('');
+    const tot = { l: 0, g: 0, f: 0 }, isl = new Set();
+    for (let i = 0; i <= dow; i++) { const d = (state.st || {})[dayKey(i)]; if (d) { tot.l += d.l; tot.g += d.g; tot.f += d.f; d.i.forEach((x) => isl.add(x)); } }
+    const x = todayXp();
+    const line = x >= g ? _t('Цель дня выполнена: ') + x + _t(' опыта') : _t('Сегодня ') + x + _t(' из ') + g + _t(' опыта, ещё ') + (g - x) + _t(' до огонька');
+    const head = s ? '🔥 ' + _t('Серия: ') + s + ' ' + _t(ru(s)) : _t('Начни серию сегодня');
+    const num = (n, t) => '<div><b>' + n + '</b>' + t + '</div>';
+    return '<div class="wkhead"><b>' + head + '</b>' + (best ? '<span>' + _t('рекорд ') + best + '</span>' : '') + '</div><div class="wcal">' + cal + '</div><div class="wline">' + line + '</div>' +
+      '<div class="wsum"><small>' + _t('За эту неделю') + '</small>' + num(tot.l, _t('уроки')) + num(tot.g, _t('игры')) + num(tot.f, _t('факты')) + num(isl.size, _t('острова')) + '</div>';
+  }
   function renderProfile() {
     const lv = level(state.xp);
     const goals = [30, 50, 100, 150];
     const ach = ACH.map((a) => '<div class="ach ' + (state.ach[a.id] ? 'on' : '') + '" title="' + esc(a.d) + '"><span>' + a.e + '</span><b>' + esc(a.name) + '</b><small>' + esc(a.d) + '</small></div>').join('');
-    const week = [6, 5, 4, 3, 2, 1, 0].map((i) => { const x = state.days[dayKey(i)] || 0; return '<i style="height:' + Math.max(4, Math.min(100, Math.round(100 * x / Math.max(state.goal, 1)))) + '%" class="' + (x >= state.goal ? 'hit' : '') + '"></i>'; }).join('');
-    const scr = sky($(_t('<div class="screen with-nav"><div class="title">Профиль</div><div class="profile"><div class="card statrow"><div><b>') + lv.l + _t('</b>уровень</div><div><b>') + state.xp + _t('</b>опыта</div><div><b>🔥 ') + streak() + _t('</b>серия</div><div><b>★ ') + totalStars() + _t('</b>звёзд</div></div>') + rankCard(lv.l) + leagueCard() + archCard() + _t('<div class="card"><div class="sub" style="text-align:left">Опыт за неделю (цель ') + state.goal + _t(' в день)</div><div class="week">') + week + _t('</div><div class="sub" style="text-align:left;margin-top:10px">Цель дня</div><div class="goals">') + goals.map((g) => '<button data-g="' + g + '" class="' + (g === state.goal ? 'on' : '') + '">' + g + '</button>').join('') + _t('</div></div><div class="sub" style="text-align:left;margin:4px 4px 0">Достижения: ') + Object.keys(state.ach).length + _t(' из ') + ACH.length + '</div><div class="achs">' + ach + '</div><button class="btn c3" data-noads>' + (state.noAds ? _t('Реклама отключена ✓') : _t('Убрать рекламу')) + '</button><button class="btn" data-lang>🌐 ' + _t('Язык: ') + '<u>' + LANG_NAMES[LANG] + '</u>' + _t('</button><button class="btn" data-reset>Сбросить прогресс</button><div class="sub credits">Флаги: flag-icons (MIT). Данные стран: world-countries (ODbL).</div></div></div>')));
+    const week = weekCard();
+    const scr = sky($(_t('<div class="screen with-nav"><div class="title">Профиль</div><div class="profile"><div class="card statrow"><div><b>') + lv.l + _t('</b>уровень</div><div><b>') + state.xp + _t('</b>опыта</div><div><b>🔥 ') + streak() + _t('</b>серия</div><div><b>★ ') + totalStars() + _t('</b>звёзд</div></div>') + rankCard(lv.l) + leagueCard() + archCard() + '<div class="card wk">' + week + _t('<div class="sub" style="text-align:left;margin-top:14px">Цель дня</div><div class="goals">') + goals.map((g) => '<button data-g="' + g + '" class="' + (g === state.goal ? 'on' : '') + '">' + g + '</button>').join('') + _t('</div></div><div class="sub" style="text-align:left;margin:4px 4px 0">Достижения: ') + Object.keys(state.ach).length + _t(' из ') + ACH.length + '</div><div class="achs">' + ach + '</div><button class="btn c3" data-noads>' + (state.noAds ? _t('Реклама отключена ✓') : _t('Убрать рекламу')) + '</button><button class="btn" data-lang>🌐 ' + _t('Язык: ') + '<u>' + LANG_NAMES[LANG] + '</u>' + _t('</button><button class="btn" data-reset>Сбросить прогресс</button><div class="sub credits">Флаги: flag-icons (MIT). Данные стран: world-countries (ODbL).</div></div></div>')));
     const lc = scr.querySelector('.lcard'); if (lc) lc.onclick = renderLeague;
     scr.querySelectorAll('.goals button').forEach((b) => (b.onclick = () => { state.goal = +b.dataset.g; save(); renderProfile(); }));
     scr.querySelector('[data-noads]').onclick = () => {
@@ -2657,7 +2694,9 @@
     app.appendChild(m);
   }
   function rewardedFake(cb) { showRewarded(cb); }
+  let lessonExit = false; // a lesson is counted as a lesson in the week card, not as a game
   function maybeInterstitial(next) {
+    if (!lessonExit) dayStat('g'); lessonExit = false;
     // games finished since the last full-screen ad; kept in the save, so closing the app does not reset it
     // every finished thing counts: a lesson, a test, a tournament, a game in any mode
     state.sinceAd = (state.sinceAd || 0) + 1; state.gamesDone = (state.gamesDone || 0) + 1; save();

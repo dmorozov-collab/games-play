@@ -436,3 +436,17 @@ button.quest:active{transform:scale(.98)}
 .next-un{flex:0 0 100%;order:1;text-align:left;font:700 12px/1.3 inherit;font-family:inherit;color:var(--ink2);background:rgba(255,250,245,.86);border:1.5px solid var(--edge);border-radius:12px;padding:4px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .next-un span{color:#5a3b14;margin-right:6px}
 .hud .ev-banner{order:2}
+/* profile: streak calendar and the week's totals */
+.wkhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.wkhead b{font-size:22px}.wkhead span{font-weight:800;color:var(--ink2,#9a7a62)}
+.wcal{display:flex;justify-content:space-between;margin:14px 0 6px}
+.wd{display:flex;flex-direction:column;align-items:center;gap:5px;font-weight:800;font-size:12px;opacity:.7;width:14%}
+.wd.t{opacity:1}
+.wc{width:36px;height:36px;border-radius:50%;border:3px solid var(--paper2);box-sizing:border-box;display:flex;align-items:center;justify-content:center;font-size:18px}
+.wc.hit{background:linear-gradient(#f6cf63,#e0a63a);border-color:var(--gold2)}
+.wc.now{border:0;background:conic-gradient(#e0a63a 0 var(--p),var(--paper2) var(--p) 100%);-webkit-mask:radial-gradient(circle,transparent 12px,#000 13px);mask:radial-gradient(circle,transparent 12px,#000 13px)}
+.wc.later{border-style:dashed}
+.wline{text-align:center;font-weight:800;margin-top:6px}
+.wsum{display:flex;flex-wrap:wrap;justify-content:space-around;margin-top:12px;border-top:2px solid var(--paper2);padding-top:8px}
+.wsum small{width:100%;text-align:center;font-weight:800;opacity:.7;margin-bottom:4px}
+.wsum div{text-align:center;font-weight:800;font-size:12px;opacity:.85;min-width:22%}.wsum b{display:block;font-size:20px}
