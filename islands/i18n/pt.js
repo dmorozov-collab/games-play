@@ -1176,6 +1176,6 @@ window.I18N_PT = {
 "острова": "ilhas",
 "<div class=\"sub\" style=\"text-align:left;margin-top:14px\">Цель дня</div><div class=\"goals\">": "<div class=\"sub\" style=\"text-align:left;margin-top:14px\">Meta do dia</div><div class=\"goals\">",
 "Ещё одна наша игра": "Outro jogo nosso",
-"Башня логики": "Logic Tower",
-"IQ-тест и пять минут логики в день. Бесплатно в App Store.": "Um teste de QI e cinco minutos de lógica por dia. Em inglês, grátis na App Store.",
+"Башня логики": "Torre da Lógica",
+"IQ-тест и пять минут логики в день. Бесплатно в App Store.": "Um teste de QI e cinco minutos de lógica por dia. Grátis na App Store.",
 };
