@@ -4,6 +4,8 @@
 - 1 art:miindo: Hyewon, Miindo 2.jpg, Shin Yun-bok, Public domain
 - 2 art:inwang: Inwangjesaekdo.jpg, Jeong Seon, Public domain
 - 3 art:pansori: Korea-Busan 3404-06 Pansori.JPG, Steve46814, CC BY-SA 3.0
+- 4 art:gayageum: Kayagumplayer2.jpg, Photo by PARK Hyoung-Won (Flickr user: dalcrose). Photo used by the kind permission of PARK Hyoung-Won (see below for em, CC BY 2.0
+- 5 art:seokguram: Seokguram Buddha.JPG, Richardfabi, CC BY-SA 3.0
 - 6 art:bulguksa: Dabotap Pagoda 01.jpg, Bernard Gagnon, CC0
 - 7 art:nmkorea: Korea National Museum of Korea.jpg, Ian Muttoo from Mississauga, Canada, CC BY-SA 2.0
 - 8 art:talchum: Hahoe 8732.jpg, Own work, CC BY-SA 3.0
@@ -44,6 +46,8 @@ derivative work: MrPanyGoff, CC BY 2.0
 - 44 hist:yiseonggye: King Taejo Yi 02.jpg, Jo Jung-muk(?-?), Pak Gijun(?-?), Baek Eunbae(1820-?), Yu Suk(1827-1873), Public domain
 - 45 hist:gyeongbok: Front view of the Imperial Throne Hall Geunjeongjeon at Gyeongbokgung Palace with blue sky in Seoul.jpg, Basile Morin, CC BY-SA 4.0
 - 46 hist:sejong: Statue of King Sejong.jpg, Republic of  Korea, CC BY-SA 2.0
+- 47 hist:gwageo: Gwageo Siheom Reenactment 12.jpg, korea.net, CC BY-SA 2.0
+- 48 hist:sillok: Joseon Wangjo Sillok and its case in museum.jpg, Salamander724, Public domain
 - 49 hist:danjong: Korea Gangneung Danoje Jangneung 35 (14303660556).jpg, Korea.net / Korean Culture and Information Service (Jeon Han), CC BY-SA 2.0
 - 50 hist:imjin: 동래부순절도 (東萊府殉節圖).jpg, 변박 (卞璞), Public domain
 - 51 hist:byeongja: Wall of Namhansanseong Fortress (남한산성).jpg, Noh Mun Duek, CC BY-SA 4.0
@@ -78,6 +82,7 @@ Vol. 15, East Asian Musics (1983), pp. 71-88, Public domain
 - 81 hist:seoul1988: Seoul Olympic Stadium in 1994.jpg, Scarlet Sappho, CC BY-SA 2.0
 - 82 hist:lincoln: Abraham Lincoln head on shoulders photo portrait.jpg, Alexander Gardner, Public domain
 - 83 hist:mandela: Nelson Mandela-2008 horizontal crop.jpg, https://www.flickr.com/people/34366985@N05, CC BY 2.0
+- 84 inv:geobukseon: Korea-Seoul-War Memorial 2613-06 Turtle Ship.JPG, Steve46814, CC BY-SA 3.0
 - 85 inv:jangyeongsil: Water Clock 자격루 自擊漏 (5481447728).jpg, InSapphoWeTrust from Los Angeles, California, USA, CC BY-SA 2.0
 - 86 inv:cheugugi: Jang Yeong-sil Science Garden-Rain Gauges 13-11789 Busan, South Korea 03.JPG, Steve46814, CC BY-SA 3.0
 - 87 inv:jikji: Jikji pages.jpg, Unknown authorUnknown author, Public domain
@@ -121,6 +126,7 @@ Vol. 15, East Asian Musics (1983), pp. 71-88, Public domain
 - 131 lit:samgukji: Peach garden ceremony.jpg, AnonymousUnknown author, Public domain
 - 132 lit:potter: J. K. Rowling 2010.jpg, Daniel Ogren, CC BY 2.0
 - 133 lit:hangang: Han Kang, 2024 Nobel Prize Laureate in Literature (cropped).jpg, John Sears, CC BY-SA 4.0
+- 135 lit:almond: Almond in an open shell.jpg, GeXeS, CC BY-SA 4.0
 - 136 lit:fahrenheit: Ray Douglas Bradbury.jpg, NASA, Public domain
 - 137 lit:oldman: Ernest Hemingway 1950.jpg, Not specified, owned by John F. Kennedy library, Public domain
 - 138 lit:byeonsin: Franz Kafka, 1923.jpg, Unknown photographer, Public domain

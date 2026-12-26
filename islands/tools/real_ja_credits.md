@@ -1,5 +1,6 @@
 # Real pictures of local cards (set ja), sheet img/cards_ja.webp, Wikimedia Commons
 
+- 0 art:fujin: Kennin-ji 8.jpg, unknown author, CC BY-SA 2.0
 - 1 art:mikaeri: Hishikawa Moronobu - Beauty Looking Back - Google Art Project.jpg, Hishikawa Moronobu, Public domain
 - 2 art:choju: Chouju sumou.jpg, unknown author, Public domain
 - 3 art:taki: Taki Rentaro.jpg, unknown author, Public domain
@@ -107,6 +108,7 @@
 - 107 lit:yukiguni: Yasunari Kawabata 1938.jpg, Unknown authorUnknown author, Public domain
 - 108 lit:ogai: Mori Ogai and Miki Takeji.jpg, Unknown authorUnknown author, Public domain
 - 109 lit:ichiyo: Higuchi Ichiyou.png, Unknown authorUnknown author, Public domain
+- 110 lit:sangetsuki: 'Sitting Tiger' by Maruyama Okyo, 1777, Minneapolis Institute of Art.jpg, Maruyama Ōkyo, Public domain
 - 111 lit:austen: CassandraAusten-JaneAusten(c.1810) hires.jpg, Cassandra Austen, Public domain
 - 112 lit:holmes: Portrait of Sherlock Holmes by Sidney Paget-Cropped.jpg, Sidney Paget 1860-1908, Public domain
 - 113 lit:tolkien: Tolkien in Uniform 1916.jpg, Unknown authorUnknown author, Public domain
@@ -129,6 +131,7 @@
 - 130 lit:aesop: Tortoise and hare rackham.jpg, Arthur Rackham, Public domain
 - 131 lit:pippi: ALV, Villa Villekulla och Hoppetossa.jpg, Albin Olsson, CC BY-SA 4.0
 - 132 lit:ranpo: Rampo Edogawa 02.jpg, Unknown authorUnknown author, Public domain
+- 133 lit:christie: Agatha Christie as a child No 1.jpg, The press-materials are presumed to have been distributed by Dodd, Mead Publishing House, which was the publisher of the, Public domain
 - 134 music:taki_rentaro: TakiRentaro.jpg, Fumio Asakura, Public domain
 - 135 music:koto: Japanese Koto.jpg, Original uploader and author was Smgregory at en.wikipedia, CC BY-SA 3.0
 - 136 music:sakura_song: Rail tracks and cherry trees in Ashino Park.jpg, 掬茶, CC BY-SA 4.0
