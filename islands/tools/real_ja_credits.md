@@ -1,0 +1,168 @@
+# Real pictures of local cards (set ja), sheet img/cards_ja.webp, Wikimedia Commons
+
+- 0 art:fujin: Wind-God-Fujin-and-Thunder-God-Raijin-by-Tawaraya-Sotatsu.png, 俵屋宗達 (Tawaraya Sotatsu) (1570-1643), Public domain
+- 1 art:mikaeri: Hishikawa Moronobu - Beauty Looking Back - Google Art Project.jpg, Hishikawa Moronobu, Public domain
+- 2 art:choju: Chouju sumou.jpg, unknown author, Public domain
+- 3 art:taki: Taki Rentaro.jpg, unknown author, Public domain
+- 4 art:shamisen: Toshimana playing shamisen 05.jpg, ZacharyOakes, CC BY-SA 2.0
+- 5 art:daibutsu: Great Buddha at Todaiji, Nara.jpg, Manishprabhune, CC BY-SA 4.0
+- 6 art:horyuji: Horyuji June 2019.jpg, Cun Cun, CC BY-SA 4.0
+- 7 art:tohaku: Tokyo National Museum, Honkan 2010.jpg, Wiiii, CC BY-SA 3.0
+- 8 art:kabuki: Kabuki-Play-Yoshitsune-Senbon-Zakura-1847.png, Utagawa Kuniyoshi, Public domain
+- 9 art:sesshu: Portrait of Sesshu.jpg, 不詳　unknown, Public domain
+- 10 art:hiroshige: Ando Hiroshige - Driving Rain at Shono (Station 46) from the series Fifty-Three Stations of - 1948.306 - Cleveland Museum of Art.tif, Utagawa Hiroshige, CC0
+- 11 art:jakuchu: Portrait of Itō Jakuchū by Kubota Beisen.jpg, Kubota Beisen, Public domain
+- 12 art:sharaku: Toshusai Sharaku- Otani Oniji, 1794.jpg, Sharaku, Public domain
+- 13 art:kuroda: KurodaSeiki.gif, The original uploader was Ser Amantio di Nicolao at English Wikipedia., Public domain
+- 14 art:shoen: Jo-no-mai by Uemura Shoen.jpg, Shoen Uemura, Public domain
+- 15 art:himejijo: Himeji Castle 0804 1.jpg, Gorgo, Public domain
+- 16 body:hanaoka: HanaokaSeishu.gif, unknown author, Public domain
+- 17 body:koan: Koan Ogata 1901.jpg, Painted by Goseda Yoshimatsu, Public domain
+- 18 cinema:romanholiday: Rome (IT), Bocca della Verità -- 2013 -- 3479.jpg, Dietmar Rabich, CC BY-SA 4.0
+- 19 cinema:benshi: C. 1930 Rokku Broadway.jpg, Unknown authorUnknown author, Public domain
+- 20 cinema:tsuburaya: Eiji Tsuburaya - 1960.jpg, Yoshikatsu Kanno, Public domain
+- 22 cinema:simpsons: MattGroening-byPhilipRomano.jpg, PhilipRomanoPhoto, CC BY 4.0
+- 23 cook:miso: Miso Soup 001.jpg, Ocdp, CC0
+- 24 cook:soba: Chichibu soba woinary in Nagatoro, Saitama.jpg, woinary from Soba restaurant Toraya in Nagatoro, Saitama, CC BY-SA 2.0
+- 25 cook:tempura: Tempura.JPG, Kowloonese at English Wikipedia, Public domain
+- 26 cook:natto: Natto mixed.jpg, User:Gleam, CC BY-SA 3.0
+- 27 cook:unagi: Unadon うな丼.jpg, masa from JAPAN, CC BY 2.0
+- 28 cook:wagashi: Wagashi closeup 07.jpg, Douglas Perkins, CC0
+- 29 cook:ceviche: Ceviche peruano es inscrita en la Lista Representativa de Patrimonio Cultural Inmaterial de la Humanidad - 53381967964.jpg, MINISTERIO DE LA PRODUCCIÓN - PRODUCE, Public domain
+- 30 cook:feijoada: Feijoada à brasileira -02.jpg, Bradleyzm, CC BY-SA 4.0
+- 31 dino:fukui: Fukui Prefectural Dinosaur Museum.jpg, 鷹継剣矢, CC BY-SA 3.0
+- 32 hist:jomon: Jomon Flame Style Pottery, 3000 BC.jpg, Netherzone, CC BY-SA 4.0
+- 33 hist:himiko: Dōtaku a bronze vessel from Yoshinogari site.JPG, Pekachu, CC BY-SA 4.0
+- 34 hist:kofun: Haisho of Daisen Kofun, Mozu Kofun Group, Sakai, Osaka.jpg, Sakai Yayoi, CC0
+- 35 hist:shotoku: Shōtoku Taishi Shōmankyō Kōsan.jpg, Unknown authorUnknown author, Public domain
+- 36 hist:ganjin: Priest Ganjin at Toshodaiji.jpg, Ogawa Kazumasa, Public domain
+- 37 hist:heian: Heian-jingū daigokuden.jpg, KENPEI, CC BY-SA 3.0
+- 38 hist:magnacarta: Magna Carta (British Library Cotton MS Augustus II.106).jpg, Original authors were the barons and King John of England. Uploaded by Earthsound., Public domain
+- 39 hist:blackdeath: Triumph of Death Brueghel.jpg, Pieter Bruegel the Elder, CC BY-SA 4.0
+- 40 hist:crusades: 1099 Siege of Jerusalem.jpg, Unknown authorUnknown author, Public domain
+- 41 hist:joan: Ingres coronation charles vii.jpg, Jean-Auguste-Dominique Ingres, Public domain
+- 42 hist:yoshitsune: Benkei battles Minamoto no Yoshitsune at Gojo Bridge.jpg, Unknown authorUnknown author, CC BY-SA 4.0
+- 43 hist:yoritomo: Minamoto no Yoritomo.jpg, Fujiwara no Takanobu, Public domain
+- 44 hist:genko: Mokoshuraiekotoba.jpg, Unknown authorUnknown author, Public domain
+- 45 hist:kinkaku: Golden Pavilion Kinkaku-ji water mirror 2024.jpg, Nacaru, CC BY-SA 4.0
+- 46 hist:teppo: Antique Japanese (samurai) tanegashima rack.jpg, alisdair, CC BY 2.0
+- 47 hist:xavier: Franciscus de Xabier.jpg, unknown author, Public domain
+- 48 hist:nobunaga: Oda Nobunaga Portrait Sanpoji Temple c1582-1586.jpg, Unknown artistUnknown artist, Public domain
+- 49 hist:hideyoshi: Toyotomi Hideyoshi c1598 Kodai-ji Temple.png, Kanō Mitsunobu (狩野 光信, 1565–1608), Public domain
+- 50 hist:ieyasu: Tsunyaoshi.jpg, Tosa Mitsuoki, Public domain
+- 51 hist:shingen: Uesugi Kenshin and Takeda Shingen at the Battle of Kawanakajima.jpg, Torii Kiyomasu, Public domain
+- 52 hist:masamune: Sendai statue Date Masamune.jpg, Tōru Komuro, Public domain
+- 53 hist:sekigahara: Battle of Sekigahara folding screen.jpg, Unknown authorUnknown author, Public domain
+- 54 hist:sankin: Tokugawa Seiseiroku 001.jpg, a former retainer, Public domain
+- 55 hist:dejima: Plattegrond van Deshima.jpg, Isaac Titsingh, Public domain
+- 56 hist:ino: Ino Tadataka map (daizu,, Atsumi-hanto).jpg, 伊能忠敬, CC BY-SA 3.0
+- 57 hist:chushingura: Forty-Seven Ronins Attack Lord Moronao, No. 11 from the series The Loyal League of Forty-Seven Ronin (Uki-e Chushingura), by Katsukawa Shunsen, after 1806, Hood Museum - PR.975.28.tif, Katsukawa Shunsen, Public domain
+- 58 hist:terakoya: Bungaku-Bandai no-Takara-Terakoya-School-by-Issunshi-Hanasato.png, Issunshi Hanasato, Public domain
+- 59 hist:sugita: Kaitai shinsyo01.jpg, Babi Hijau, Public domain
+- 60 hist:perry: Japanese 1854 print Commodore Perry.jpg, Unknown authorUnknown author, Public domain
+- 61 hist:ryoma: Sakamoto Ryoma.jpg, Unknown authorUnknown author, Public domain
+- 62 hist:saigo: Saigo Takamori (b).jpg, C. Nakagawa (from signature), Public domain
+- 63 hist:shinsengumi: Photo-Hijikata-Toshizo-c1869.png, Tamoto Kenzō, Public domain
+- 64 hist:fukuzawa: Fukuzawa Yukichi 1891 (cropped).jpg, Fukuzawa Research Center, Public domain
+- 65 hist:tomioka: 富岡製糸場・繰糸場.jpg, yellow bird woodstock from JAPAN, CC BY-SA 2.0
+- 66 hist:shirase: Japanese Antarctic Expedition - Mawson, Shirase, David and others.jpg, Unknown, Public domain
+- 67 hist:manjiro: Nakahama John Manjirō.jpg, unknown author, Public domain
+- 68 hist:cleopatra: Bust of Cleopatra VII - Altes Museum - Berlin - Germany 2017.jpg, José Luiz, Public domain
+- 69 hist:elizabeth1: Elizabeth I (Armada Portrait).jpg, Formerly attributed to George Gower, Public domain
+- 70 hist:kanto1923: The Great Kanto Earthquake (3767766524) (cropped).jpg, urbzoo, CC BY 2.0
+- 71 hist:hiroshima: Genbaku Dome04-r.JPG, Oilstreet, CC BY 2.5
+- 72 hist:tokyo1964: Bundesarchiv Bild 183-C1012-0001-026, Tokio, XVIII. Olympiade, Gesamtdeutsche Mannschaft.jpg, Ulrich Kohls, CC BY-SA 3.0 de
+- 73 hist:expo70: Osaka Expo'70 Korean Pavilion.jpg, takato marui, CC BY-SA 2.0
+- 74 hist:lincoln: Abraham Lincoln head on shoulders photo portrait.jpg, Alexander Gardner, Public domain
+- 75 hist:shibusawa: Portrait of Shibusawa Eiichi.jpg, Unknown photographer, Public domain
+- 76 hist:umeko: Tsuda Umeko Portrait c1900.png, Unknown authorUnknown author, Public domain
+- 77 hist:sugihara: Sugihara b.jpg, Unknown authorUnknown author, Public domain
+- 78 hist:mandela: Nelson Mandela-2008 horizontal crop.jpg, https://www.flickr.com/people/34366985@N05, CC BY 2.0
+- 79 inv:shinkansen: Line scan photo of Shinkansen N700A Series Set G13 in 2017, car 01.png, Dllu, CC BY-SA 4.0
+- 80 inv:hisashige: Myriad-Year Clock, made by Hisashige Tanaka, 1851, with western and Japanese dials, weekly, monthly, and zodiac setting, plus sun and moon - National Museum of Nature and Science, Tokyo - DSC07407.JPG, Daderot, CC0
+- 81 inv:sakichi: 1924 Non-Stop Shuttle Change Toyoda Automatic Loom, Type G 1.jpg, Morio, CC BY-SA 3.0
+- 82 inv:blueled: Blue LED light.jpg, Common Member code specialist, CC BY-SA 4.0
+- 84 inv:karaoke: Karaoke Star! (4917447111).jpg, Derek Gavey from Medicine Hat, Canada, CC BY 2.0
+- 85 inv:yagiantenna: Antenna roof Hemleben.JPG, Aschroet, CC0
+- 86 lit:ginga: Milky Way Night Sky Black Rock Desert Nevada.jpg, Steve Jurvetson, CC BY 2.0
+- 87 lit:restaurant: Miyazawa Kenji.jpg, Unknown authorUnknown author, Public domain
+- 88 lit:gon: Red Fox Portrait.png, Chuck Homler, Focus On Wildlife, CC BY-SA 4.0
+- 89 lit:soseki: Natsume Soseki photo.jpg, Ogawa Kazumasa, Public domain
+- 90 lit:neko: Ich der Kater 2.jpg, Goyō Hashiguchi, Public domain
+- 91 lit:botchan: Dogo onsen honkan long exposure.jpg, Japanexperterna.se, CC BY-SA 3.0
+- 92 lit:sanshiro: Sanshiro Pond - University of Tokyo - DSC04868.JPG, Daderot, CC0
+- 93 lit:genji: Hakubyo Genji monogatari emaki - scroll 1-5.jpg, Unknown authorUnknown author, Public domain
+- 94 lit:makura: Sei Shonagon2.jpg, 土佐光起 (Tosa Mitsuoki), Public domain
+- 95 lit:heike: Battle scenes from the Tale of Heike (Heike Monogatari) - Google Art Project.jpg, Unknown authorUnknown author, Public domain
+- 96 lit:ise: Attributed to Tawaraya Sotatsu (Calligraphy by Konoe Hisatsugu) - Scenes from the Tale of Ise - Google Art Project.jpg, Attributed to Tawara Sōtatsu, Public domain
+- 97 lit:tsurezure: Tsurezuregusa Codex Shotetsu.png, 川瀬一馬, Public domain
+- 98 lit:hojoki: Kamo no Chomei.jpg, unknown author, Public domain
+- 99 lit:basho: Basho by Morikawa Kyoriku (1656-1715).jpg, Morikawa Kyoriku (1656-1715), Public domain
+- 100 lit:buson: Yosa Buson uk.jpg, Ґосюн (1752-1811), Public domain
+- 101 lit:issa: Kobayashi Issa-Portrait.jpg, Yoshi Canopus, CC BY-SA 3.0
+- 102 lit:shiki: Masaoka Shiki.jpg, Unknown authorUnknown author, Public domain
+- 103 lit:akiko: Akiko Yosano.jpg, published by 東洋文化協會 (The Eastern Culture Association), Public domain
+- 104 lit:hyakunin: Hyakuninisshu 001.jpg, Unknown authorUnknown author, Public domain
+- 105 lit:akutagawa: Akutagawa portrait Akutagawa Sakuhinshu 6.jpg, Unknown authorUnknown author, Public domain
+- 106 lit:dazai: Osamu Dazai.jpg, Shigeru Tamura, Public domain
+- 107 lit:yukiguni: Yasunari Kawabata 1938.jpg, Unknown authorUnknown author, Public domain
+- 108 lit:ogai: Mori Ogai and Miki Takeji.jpg, Unknown authorUnknown author, Public domain
+- 109 lit:ichiyo: Higuchi Ichiyou.png, Unknown authorUnknown author, Public domain
+- 110 lit:sangetsuki: Muryoji dragon 2000px.jpg, Nagasawa Rosetsu, Public domain
+- 111 lit:austen: CassandraAusten-JaneAusten(c.1810) hires.jpg, Cassandra Austen, Public domain
+- 112 lit:holmes: Portrait of Sherlock Holmes by Sidney Paget-Cropped.jpg, Sidney Paget 1860-1908, Public domain
+- 113 lit:tolkien: Tolkien in Uniform 1916.jpg, Unknown authorUnknown author, Public domain
+- 114 lit:frankenstein: Frontispiece to Frankenstein 1831.jpg, Theodor von Holst, Public domain
+- 115 lit:crusoe: Robinson Crusoe and Man Friday Offterdinger.jpg, Carl Offterdinger (1829-89), Public domain
+- 116 lit:gulliver: Gullivers travels.jpg, unknown author, Public domain
+- 117 lit:saiyuki: Journey to the West at Long Corridor.JPG, shizhao (talk)拍摄，绘画作者不知, Public domain
+- 118 lit:sangokushi: Peach garden ceremony.jpg, AnonymousUnknown author, Public domain
+- 119 lit:potter: J. K. Rowling 2010.jpg, Daniel Ogren, CC BY 2.0
+- 120 lit:fahrenheit: Ray Bradbury (1975).jpg, Alan Light, CC BY 2.0
+- 121 lit:oldman: Ernest Hemingway 1950.jpg, Not specified, owned by John F. Kennedy library, Public domain
+- 122 lit:henshin: Head of Franz Kafka - kinetic sculpture 06.jpg, Kritzolina, CC BY-SA 4.0
+- 123 lit:anne: Green Gables House backyard.jpg, Markus Gregory, CC BY-SA 3.0
+- 124 lit:miserables: Cosette-sweeping-les-miserables-emile-bayard-1862.jpg, Émile Bayard, Public domain
+- 125 lit:warpeace: L.N.Tolstoy Prokudin-Gorsky.jpg, Sergei Prokudin-Gorskii, Public domain
+- 126 lit:crime: Dostoevsky 1879.jpg, Constantin Shapiro, Public domain
+- 127 lit:littleprince: 11exupery-inline1-500.jpg, Distributed by Agence France-Presse, Public domain
+- 128 lit:dante: Domenico-Di-Michelino-Dante-and-the-Three-Kingdoms.jpg, Domenico di Michelino / After Alesso Baldovinetti, CC0
+- 129 lit:grimm: Alte Nationalgalerie-Jerichau-Baumann-Gebrüder Grimm DSC8174.jpg, Elisabeth Baumann, Public domain
+- 130 lit:aesop: Tortoise and hare rackham.jpg, Arthur Rackham, Public domain
+- 131 lit:pippi: ALV, Villa Villekulla och Hoppetossa.jpg, Albin Olsson, CC BY-SA 4.0
+- 132 lit:ranpo: Rampo Edogawa 02.jpg, Unknown authorUnknown author, Public domain
+- 133 lit:christie: Archibald Christie 1915 (cropped).jpg, Unknown authorUnknown author, Public domain
+- 134 music:taki_rentaro: TakiRentaro.jpg, Fumio Asakura, Public domain
+- 135 music:koto: Japanese Koto.jpg, Original uploader and author was Smgregory at en.wikipedia, CC BY-SA 3.0
+- 136 music:sakura_song: Rail tracks and cherry trees in Ashino Park.jpg, 掬茶, CC BY-SA 4.0
+- 137 myth:momotaro: Momotaro2.jpg, Fg2, Public domain
+- 138 myth:kappa: Wakan-sansai-zue-bk040-v021-f17b-suiko.jpg, Author:  b. 1654, Public domain
+- 139 myth:orochi: Susanoo-no-Mikoto-slays-Yamata-no-Orochi-in-Izumo-By-Tsukioka-Yoshitoshi.png, Yoshitoshi, Public domain
+- 140 myth:kaguya: Taketori Monogatari 1.jpg, Tosa Hiromichi (土佐広通, Japanese), Tosa Hirosumi (土佐広澄, Japanese), Public domain
+- 141 myth:urashima: Urashima Taro Returning on the Turtle LACMA M.84.31.349.jpg, Tsukioka Yoshitoshi (Japan, 1839-1892), Public domain
+- 142 newyear:hatsumode: Hatsumōde in Inuyama Naritasan No - 4.jpg, KKPCW, CC BY-SA 4.0
+- 143 newyear:osechi: Japanese Osechi.jpg, unknown author, Public domain
+- 144 newyear:otoshidama: Otoshidama. (2156745461).jpg, John Nakamura Remy, CC BY-SA 2.0
+- 145 newyear:nengajo: Kadomatsu M1181.jpg, No machine-readable author provided. Fg2 assumed (based on copyright claims)., Public domain
+- 146 newyear:kagamimochi: Kagami-mochi.jpg, Flickr.com user "tanakawho", CC BY 2.0
+- 147 newyear:kadomatsu: Kadomatsu in Tokyo area - Jan 2020 various 01 16 00 281000.jpeg, Nesnad, CC BY 4.0
+- 148 newyear:takoage: Kite Flying by Suzuki Harunobu (鈴木 春信).jpg, Suzuki Harunobu, Public domain
+- 150 newyear:shichifukujin: Shichifukujin by Minzan-Ethno BHM 1995.266.49-P6141072-gradient.jpg, Rama, CC BY-SA 3.0 fr
+- 151 newyear:nanakusa: Nanakusa gayu on Nanakusa no sekku.jpg, Blue Lotus, CC BY 2.0
+- 152 newyear:eto: Japanese Snow Monkey (Macaque) Mother Grooms Her Young.jpg, Rocktendo &amp; Adam Gman, CC BY-SA 4.0
+- 153 newyear:fukuwarai: Success in life, sugoroku (board game), 1924 AD - Edo-Tokyo Museum - Sumida, Tokyo, Japan - DSC06946.jpg, Daderot, Public domain
+- 154 newyear:xmasjapan: Christmas tree illumination Yurakucho Ginza Tokyo 2021.jpg, ウィキ太郎(WikiTaro), Public domain
+- 155 newyear:timessquare: Times Square New Year's Eve 2023 Numbers Ball drop (52579475286).jpg, Anthony Quintano from Mount Laurel, United States, CC BY 2.0
+- 156 newyear:toshikoshi: Toshikosi-soba20111231.jpg, ぷいぷい, CC BY-SA 3.0
+- 158 newyear:toji: このところ何日間かずっと柚子湯.jpg, Nori Norisa, CC BY 2.0
+- 159 newyear:namahage: Namahage.jpg, kanegen, CC BY 2.0
+- 160 newyear:kasajizo: Buddhas or Jizo sitting statues in the snow of Japan (1912 by Elstner Hilton).jpg, A.Davey from Portland, Oregon, EE UU, CC BY 2.0
+- 161 newyear:yukionna: SekienYukionna.jpg, Toriyama Sekien, Public domain
+- 162 newyear:juhyo: Zao juhyo.jpg, Toto-artist (talk), CC BY-SA 3.0
+- 163 science:yukawa: Hideki Yukawa 1951.jpg, Unknown (Asahi Shinbun), Public domain
+- 164 science:kitasato: Kitasato Shibasaburo.jpg, Unknown authorUnknown author, Public domain
+- 165 space:tanegashima: Tanegashima Space Center H2ALP1.jpg, Tubame2004 at Japanese Wikipedia, CC BY-SA 3.0
+- 166 sport:yakyu: Koshien Stadium 1947.jpg, Unknown authorUnknown author, Public domain
+- 167 sport:osadaharu: Sadaharu-Oh-2.png, Unknown authorUnknown author, Public domain
+- 169 sport:nadeshiko: Homare Sawa in 2011.JPG, The original uploader was Thewomensgame at English Wikipedia., CC BY-SA 3.0
+- 170 sport:nagano98: Hakuba-jump-dai.jpg, Ans~jawiki at Japanese Wikipedia, CC BY-SA 3.0

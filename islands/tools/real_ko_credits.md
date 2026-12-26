@@ -1,0 +1,175 @@
+# Real pictures of local cards (set ko), sheet img/cards_ko.webp, Wikimedia Commons
+
+- 0 art:ssireumdo: Danwon Ssireum.jpg, Kim Hong-do, Public domain
+- 1 art:miindo: Hyewon, Miindo 2.jpg, Shin Yun-bok, Public domain
+- 2 art:inwang: Inwangjesaekdo.jpg, Jeong Seon, Public domain
+- 3 art:pansori: Korea-Busan 3404-06 Pansori.JPG, Steve46814, CC BY-SA 3.0
+- 4 art:gayageum: Japanese Koto.jpg, Original uploader and author was Smgregory at en.wikipedia, CC BY-SA 3.0
+- 5 art:seokguram: Interior view of the Buddhist temple near Seokguram Grotto in Gyeongju South Korea.jpg, Basile Morin, CC BY-SA 4.0
+- 6 art:bulguksa: Dabotap Pagoda 01.jpg, Bernard Gagnon, CC0
+- 7 art:nmkorea: Korea National Museum of Korea.jpg, Ian Muttoo from Mississauga, Canada, CC BY-SA 2.0
+- 8 art:talchum: Hahoe 8732.jpg, Own work, CC BY-SA 3.0
+- 9 art:angyeon: Dream Journey to the Peach Blossom Land.jpg, Ahn Gyeon, Public domain
+- 10 art:sinsaimdang: Shin.Saimdang-Chochungdo-01.jpg, 신사임당(申師任堂), Public domain
+- 11 art:kimjeonghui: Sehando - detail.jpg, Kim Jeong-hui, Public domain
+- 12 art:hwaseong: Hwaseong Fortress 01.jpg, Bernard Gagnon, CC0
+- 13 body:heojun: Dongui Bogam in museum.jpg, Salamander724, Public domain
+- 14 cinema:arirangfilm: 阿里郎剧组.PNG, Unknown authorUnknown author, Public domain
+- 15 cinema:romanholiday: Rome (IT), Bocca della Verità -- 2013 -- 3479.jpg, Dietmar Rabich, CC BY-SA 4.0
+- 16 cinema:biff: Busan Cinema Center BIFF 2023.jpg, 399scout, CC BY-SA 4.0
+- 18 cinema:simpsons: MattGroening-byPhilipRomano.jpg, PhilipRomanoPhoto, CC BY 4.0
+- 19 cook:jang: Jangdokdae in Naganeupseong 02.jpg, Bernard Gagnon, CC0
+- 20 cook:naengmyeon: KOCIS Mul-naengmyeon, Chilled Buckwheat Noodle Soup (4594756202).jpg, Korea.net / Korean Culture and Information Service, CC BY-SA 2.0
+- 21 cook:bibimbap: Namhae Seafood Mukbang Tour Day1 04.jpg, Republic of  Korea, CC BY-SA 2.0
+- 22 cook:tteokbokki: Korean.snacks-Tteokbokki-08.jpg, by jetalone (flickr), CC BY 2.0
+- 23 cook:samgyetang: Korean soup-Samgyetang-13.jpg, sozoooo, CC BY 2.0
+- 24 cook:hangwa: Korean pastries 02.jpg, Joe Mabel, CC BY-SA 3.0
+- 25 cook:ceviche: Ceviche peruano es inscrita en la Lista Representativa de Patrimonio Cultural Inmaterial de la Humanidad - 53381967964.jpg, MINISTERIO DE LA PRODUCCIÓN - PRODUCE, Public domain
+- 26 cook:feijoada: Feijoada à brasileira -02.jpg, Bradleyzm, CC BY-SA 4.0
+- 27 dino:goseong: GoseongJin15.jpg, Dittwjfsdgkvkdjg, CC BY-SA 3.0
+- 29 hist:goindol: Dolmen at Ganghwa Island.jpg, Taewangkorea, CC BY-SA 4.0
+- 30 hist:gwanggaeto: 20230605 Stela for Gwanggaeto.jpg, Yumeto, CC BY-SA 4.0
+- 31 hist:eulji: 초등대한역사 제2편 10.jpg, Original: Jeong Inho
+
+Transcription: History Net, National Institute of Korean History, Public domain
+- 32 hist:muryeong: MuryeongsTomb.jpg, Straitgate, CC BY-SA 3.0
+- 33 hist:gaya: 고령 지산동 고분군은 가야무덤군 (사적 제79호 ).jpg, 최옥석, CC BY-SA 4.0
+- 34 hist:magnacarta: Magna Carta (British Library Cotton MS Augustus II.106).jpg, Original authors were the barons and King John of England. Uploaded by Earthsound., Public domain
+- 35 hist:blackdeath: The Triumph of Death by Pieter Bruegel the Elder.jpg, Pieter Bruegel the Elder, Public domain
+- 36 hist:crusades: 1099 Siege of Jerusalem.jpg, Unknown authorUnknown author, Public domain
+- 37 hist:joan: Ingres coronation charles vii.jpg, Jean-Auguste-Dominique Ingres, Public domain
+- 38 hist:seondeok: Cheomseongdae Observatory under blue sky in Gyeongju South Korea.jpg, Basile Morin, CC BY-SA 4.0
+- 39 hist:jangbogo: Cheonghaejin jangdo.jpg, 완도군청, CC BY-SA 2.0 kr
+- 42 hist:ganggamchan: 강감찬 장군 흉상.jpg, 공공누리, CC BY 4.0
+- 43 hist:palman: Tripitaka Koreana.jpg, Arian Zwegers
+derivative work: MrPanyGoff, CC BY 2.0
+- 44 hist:yiseonggye: King Taejo Yi 02.jpg, Jo Jung-muk(?-?), Pak Gijun(?-?), Baek Eunbae(1820-?), Yu Suk(1827-1873), Public domain
+- 45 hist:gyeongbok: Front view of the Imperial Throne Hall Geunjeongjeon at Gyeongbokgung Palace with blue sky in Seoul.jpg, Basile Morin, CC BY-SA 4.0
+- 46 hist:sejong: Statue of King Sejong.jpg, Republic of  Korea, CC BY-SA 2.0
+- 47 hist:gwageo: Ming-Beamtenprüfungen1.jpg, Qiu Ying (仇英) (attributed), Public domain
+- 48 hist:sillok: 고종실록 표지.gif, Joseon Dynasty, CC0
+- 49 hist:danjong: Korea Gangneung Danoje Jangneung 35 (14303660556).jpg, Korea.net / Korean Culture and Information Service (Jeon Han), CC BY-SA 2.0
+- 50 hist:imjin: 동래부순절도 (東萊府殉節圖).jpg, 변박 (卞璞), Public domain
+- 51 hist:byeongja: Wall of Namhansanseong Fortress (남한산성).jpg, Noh Mun Duek, CC BY-SA 4.0
+- 52 hist:tongsin: Procession of Korean Ambassadors to Japan.jpg, Ishikawa Toyonobu, CC BY-SA 4.0
+- 53 hist:anyongbok: Dokdo Island.jpg, Morales9199, CC BY-SA 3.0
+- 54 hist:jeongjo: Hwaseong Fortress, Suwon, Gyeonggi-do, Republic of Korea (2).jpg, Lance Vanlewen, CC BY-SA 4.0
+- 55 hist:jeongyakyong: Geojunggi.png, unknown author, Public domain
+- 56 hist:seodang: Danwon Seodang.jpg, Kim Hong-do, Public domain
+- 57 hist:hopae: Hopae.JPG, Eggmoon, CC BY-SA 3.0
+- 58 hist:sangpyeong: Sangpyeong Tongbo (常平通寳) - Ch'unch'on Township Military Office (春川管理營) Mother coin - Namchongcoin 01.jpg, The Ch'unch'on Township Military Office (春川管理營)., Public domain
+- 59 hist:bongsu: 함안 파산 봉수대.jpg, 문화재청 (공공누리 제1유형), CC BY-SA 4.0
+- 62 hist:uigwe: Jinchan Uigwe about Chunaengjeon.jpg, Yearbook for Traditional Music
+
+Vol. 15, East Asian Musics (1983), pp. 71-88, Public domain
+- 63 hist:gapsin: KimOkkyun.jpg, Joseph Henry Longford, Public domain
+- 64 hist:donghak: Jeon Bong-jun.JPG, Murakami Tenshin (村上天眞), Public domain
+- 65 hist:daehan: Gojong of the Korean Empire 02.jpg, This photo was taken in 1907., Public domain
+- 66 hist:hague: Hague Secret Emissary Affair - Yi Tjoune, Sangsul Yi, Yi Wi-jong.png, AnonymousUnknown author, Public domain
+- 67 hist:ahnjunggeun: An Jung-geun.JPG, Unknown authorUnknown author, Public domain
+- 68 hist:samil: L’Indépendance de la Corée et la Paix-02.jpg, Bureau d'information coréen, Public domain
+- 69 hist:yugwansun: Ryu Gwan-sun.jpg, Unknown authorUnknown author, Public domain
+- 70 hist:kimgu: Kim Gu in 1949.jpg, Unknown authorUnknown author, Public domain
+- 71 hist:yunbonggil: 尹奉吉.jpg, Unknown authorUnknown author, Public domain
+- 72 hist:hongbeomdo: Hong Beom-do 1921.jpg, Unknown authorUnknown author, Public domain
+- 73 hist:malmoi: 말의소리 (1914) - 우리 글의 가로 쓰는 익힘.jpg, 주시경 Chu Sigyŏng Ju Si-gyeong, Public domain
+- 75 hist:munsundeuk: Korea-Heuksando Island-06.jpg, Gaël Chardon, CC BY-SA 2.0
+- 76 hist:cleopatra: Bust of Cleopatra VII - Altes Museum - Berlin - Germany 2017.jpg, José Luiz, Public domain
+- 77 hist:elizabeth1: Elizabeth I (Armada Portrait).jpg, Formerly attributed to George Gower, Public domain
+- 78 hist:gwangbok: Prison Release of Korean activists.JPG, Unknown authorUnknown author, Public domain
+- 79 hist:yukio: Max Desfor - Flight of Refugees Across Wrecked Bridge in Korea.jpg, Max Desfor, Public domain
+- 80 hist:minju: 사월 희생 혁명 기념탑 April Revolution Monument.jpg, RyuMinjoo, CC BY-SA 4.0
+- 81 hist:seoul1988: Seoul Olympic Stadium in 1994.jpg, Scarlet Sappho, CC BY-SA 2.0
+- 82 hist:lincoln: Abraham Lincoln head on shoulders photo portrait.jpg, Alexander Gardner, Public domain
+- 83 hist:mandela: Nelson Mandela-2008 horizontal crop.jpg, https://www.flickr.com/people/34366985@N05, CC BY 2.0
+- 84 inv:geobukseon: The Lisa von Lübeck, berthed.jpg, unknown author, CC BY-SA 3.0
+- 85 inv:jangyeongsil: Water Clock 자격루 自擊漏 (5481447728).jpg, InSapphoWeTrust from Los Angeles, California, USA, CC BY-SA 2.0
+- 86 inv:cheugugi: Jang Yeong-sil Science Garden-Rain Gauges 13-11789 Busan, South Korea 03.JPG, Steve46814, CC BY-SA 3.0
+- 87 inv:jikji: Jikji pages.jpg, Unknown authorUnknown author, Public domain
+- 88 inv:ondol: Ondol.png, Dzihi, CC BY 3.0
+- 89 inv:kimchifridge: Kimchi refrigerator.jpg, 국립국어원, CC BY-SA 2.0 kr
+- 90 inv:mp3: NETrax mp3 player with docking station.png, Tnoack1, CC BY-SA 4.0
+- 91 lit:gangajittong: Taraxacum officinale - Köhler–s Medizinal-Pflanzen-135.jpg, Walther Otto Müller, Public domain
+- 92 lit:madang: Gallus gallus domesticus LC0262.jpg, Jörg Hempel, CC BY-SA 3.0 de
+- 93 lit:bangjeonghwan: 2017-02-25 Bang Jeong-hwan bronze statue of Kwanyang Elementary School.jpg, 고려, CC BY 4.0
+- 94 lit:yundongju: Yun Dong-ju 3.jpg, Unknown authorUnknown author, Public domain
+- 95 lit:sowol: Rhododendron mucronulatum pink peignoir (70036).jpg, Rhododendrites, CC BY-SA 4.0
+- 96 lit:hanyongun: Han Yongun.jpg, Unknown authorUnknown author, Public domain
+- 98 lit:yuksa: Yiyuksa 264.jpg, http://www.264.or.kr, CC BY 3.0
+- 99 lit:baekseok: 백석 (1936).jpg, 함흥 영생고보에 고용된 사진가, Public domain
+- 100 lit:honggildong: Honggildongjeon.jpg, Heo Gyun (d. 1618), Public domain
+- 101 lit:chunhyang: Gwanghallu Garden (Namwon).JPG, Namwon030, CC BY-SA 3.0
+- 102 lit:simcheong: Nelumno nucifera open flower - botanic garden adelaide2.jpg, Peripitus, CC BY-SA 4.0
+- 103 lit:heungbu: Hirundo rustica Ormoz.jpg, Yerpo, CC BY-SA 4.0
+- 104 lit:tokki: Lepus coreanus.jpg, 솔바람, CC BY 2.0 kr
+- 105 lit:kongjwi: Korean traditional shoes-01.jpg, by Nicole Cho (nchoz) at Flickr, CC BY-SA 2.0
+- 106 lit:guunmong: The Cloud Dream of the Nine in museum.jpg, Salamander724, Public domain
+- 107 lit:kimsiseup: Kim Si-seup.jpg, Unknown authorUnknown author, Public domain
+- 109 lit:samgukyusa: Memorabilia of the Three Kingdoms in museum.jpg, Salamander724, Public domain
+- 111 lit:nanjung: 이순신 난중일기 및 서간첩 임진장초.jpg, Korean Cultural heritage Administration, Public domain
+- 114 lit:dansimga: Jeong Mong-ju.jpg, Yi Han-cheol, Public domain
+- 116 lit:jeongcheol: Geumgangjeondo.jpg, Jeong Seon, Public domain
+- 117 lit:seodongyo: Mireuksaji Stone Pagoda 20190505.png, Jjw, CC BY-SA 4.0
+- 118 lit:sonagi: Stepping stones across a stream at Taehwagang National Garden, Ulsan.jpg, Lin Xiangru, CC BY-SA 4.0
+- 119 lit:kimyujeong: Lindera obtusiloba flower at Chukryeongsan.jpg, Sadopaul, CC BY-SA 4.0
+- 120 lit:memil: Bongpyeong buckwheat field (봉평 메밀밭) - panoramio.jpg, Cho's, CC BY-SA 3.0
+- 121 lit:hyeonjingeon: WestGate of Seoul 1900s.jpg, Unknown authorUnknown author, Public domain
+- 122 lit:isang: Leesang.jpg, unknown author, Public domain
+- 123 lit:sangnoksu: 심훈.jpg, Unknown authorUnknown author, Public domain
+- 124 lit:austen: CassandraAusten-JaneAusten(c.1810) hires.jpg, Cassandra Austen, Public domain
+- 125 lit:holmes: Portrait of Sherlock Holmes by Sidney Paget-Cropped.jpg, Sidney Paget 1860-1908, Public domain
+- 126 lit:tolkien: Tolkien in Uniform 1916.jpg, Unknown authorUnknown author, Public domain
+- 127 lit:frankenstein: Frontispiece to Frankenstein 1831.jpg, Theodor von Holst, Public domain
+- 128 lit:crusoe: 05 Illustration by Walter Paget for fine-art Cassell edition (1891) of Robinson Crusoe - by courtesy of British Library.jpg, Walter Paget, Public domain
+- 129 lit:gulliver: Défilé des troupes de Lilliput.jpg, Martien19, CC BY-SA 4.0
+- 130 lit:seoyugi: Journey to the West at Long Corridor.JPG, shizhao (talk)拍摄，绘画作者不知, Public domain
+- 131 lit:samgukji: Peach garden ceremony.jpg, AnonymousUnknown author, Public domain
+- 132 lit:potter: J. K. Rowling 2010.jpg, Daniel Ogren, CC BY 2.0
+- 133 lit:hangang: Han Kang, 2024 Nobel Prize Laureate in Literature (cropped).jpg, John Sears, CC BY-SA 4.0
+- 135 lit:almond: Pecans, hazelnuts, walnuts, almonds, Brazil nuts on a table with logs 4.jpg, Baileynorwood, CC0
+- 136 lit:fahrenheit: Ray Douglas Bradbury.jpg, NASA, Public domain
+- 137 lit:oldman: Ernest Hemingway 1950.jpg, Not specified, owned by John F. Kennedy library, Public domain
+- 138 lit:byeonsin: Franz Kafka, 1923.jpg, Unknown photographer, Public domain
+- 139 lit:anne: Green Gables House backyard.jpg, Markus Gregory, CC BY-SA 3.0
+- 140 lit:miserables: Cosette-sweeping-les-miserables-emile-bayard-1862.jpg, Émile Bayard, Public domain
+- 141 lit:warpeace: L.N.Tolstoy Prokudin-Gorsky.jpg, Sergei Prokudin-Gorskii, Public domain
+- 142 lit:crime: Vasily Perov - Портрет Ф.М.Достоевского - Google Art Project.jpg, Vasily Perov, Public domain
+- 143 lit:littleprince: 11exupery-inline1-500.jpg, Distributed by Agence France-Presse, Public domain
+- 144 lit:dante: Domenico-Di-Michelino-Dante-and-the-Three-Kingdoms.jpg, Domenico di Michelino / After Alesso Baldovinetti, CC0
+- 145 lit:grimm: Alte Nationalgalerie-Jerichau-Baumann-Gebrüder Grimm DSC8174.jpg, Elisabeth Baumann, Public domain
+- 146 lit:isop: Tortoise and hare rackham.jpg, Arthur Rackham, Public domain
+- 147 lit:pippi: Astrid Lindgren (cropped).jpg, Unknown authorUnknown author, Public domain
+- 149 music:bandal: First Quarter Moon in Kurseong September 2026 by Paramanu Sarkar.jpg, Paramanu Sarkar, CC BY-SA 4.0
+- 150 music:samulnori: Hanbape Samulnori.JPG, Taman Renyah, CC BY 3.0
+- 151 music:gangnam: Gangnam Station Bus Stop.jpg, Minseong Kim, CC BY-SA 4.0
+- 152 music:arirang: Jeongseon Arirang Train 08 (16103609087).jpg, Republic of  Korea from Seoul, Republic of Korea, CC BY-SA 2.0
+- 153 music:bts: BTS during a White House press conference May 31, 2022 (cropped).jpg, The White House, Public domain
+- 154 myth:dangun: 참성단 소사나무.jpg, Ssnm1015, CC BY-SA 4.0
+- 155 myth:dokkaebi: Ridge-end tile with demon face design, excavated from former temple site of Gapsansa temple, Gyeongju, Korea, Unified Silla dynasty, 600s-700s AD, clay - Tokyo National Museum - Tokyo, Japan - DSC08268.jpg, Daderot, Public domain
+- 157 myth:sunmoon: Minhwa-Tiger and magpie-043.jpg, AnonymousUnknown author, Public domain
+- 158 myth:seonnyeo: Trundholm sun chariot animation.gif, National Museum of Denmark, CC BY-SA 2.5
+- 160 newyear:tteokguk: Tteokguk 1.jpg, 해능, CC BY-SA 2.0 kr
+- 161 newyear:charye: Charye-sang, table setting for ancestor worship ceremony.jpg, Korea.net / Korean Culture and Information Service, CC BY-SA 2.0
+- 162 newyear:seolbim: Korea Spring of Insadong 23 (13326968084).jpg, Korea.net / Korean Culture and Information Service (Jeon Han), CC BY-SA 2.0
+- 163 newyear:bokjori: Making Korean Bokjori (lucky ladles) 4-4 (6959546937).jpg, Ivan Bandura, CC BY 2.0
+- 164 newyear:kkachiseol: Oriental Magpie on Longevity Hill, Beijing.jpg, Daniel Case, CC BY-SA 3.0
+- 165 newyear:yut: Yut-nori.jpg, 국립국어원, CC BY-SA 2.0 kr
+- 166 newyear:yeon: Shield-shaped Kite(Bangpaeyeon) and Kite Reel, Jegi (2).jpg, 고려, CC BY 4.0
+- 167 newyear:jegi: Joie de vivre and optimism in public life.jpg, Matthias Schubert, CC BY-SA 4.0
+- 169 newyear:yagwang: Korean jipsin, partially woven soles, 1981, rice straw - Bata Shoe Museum - DSC00385.JPG, Daderot, CC0
+- 170 newyear:daeboreum: Korea-Daeboreumnal-Full Moon Festival-05.jpg, hojusaram, CC BY-SA 2.0
+- 171 newyear:xmaskorea: Christmas Festival at Cheonggyecheon.jpg, Christian Bolz, CC BY-SA 4.0
+- 172 newyear:timessquare: Times Square New Year's Eve 2023 Numbers Ball drop (52579475286).jpg, Anthony Quintano from Mount Laurel, United States, CC BY 2.0
+- 173 newyear:dongji: Patjuk (red bean porridge).jpg, 국립국어원, CC BY-SA 2.0 kr
+- 174 newyear:haedoji: Homigot Lighthouse from New Millennium Memorial Hall.jpg, Paul Bailey from Uijeongbu, Republic of Korea, CC BY-SA 2.0
+- 175 newyear:jaseon: Salvation Army red kettle at supermarket entrance Ypsilanti Michigan.JPG, Dwight Burdette, CC BY 3.0
+- 176 newyear:suse: Bosingak Bell, Joseon Dynasty, 1468 (17843788522).jpg, Gary Todd from Xinzheng, China, CC0
+- 177 newyear:patjuk: Korean traditional device-metdol.jpg, Kang Byeong Kee, CC BY-SA 3.0
+- 178 newyear:matchgirl: The Little Match Girl - Bayes 1889.jpg, A.J. Bayes;, Public domain
+- 179 newyear:silentnight: Stnikola.jpg, No machine-readable author provided. Gakuro assumed (based on copyright claims)., CC BY-SA 3.0
+- 180 newyear:sancheoneo: Hwacheon Sancheoneo Ice Festival 01 (52620586388).jpg, Republic of  Korea from Seoul, Republic of Korea, CC BY-SA 2.0
+- 182 sport:kbaseball: Jamsil Baseball Stadium Seoul.jpg, Arne Müseler, CC BY-SA 3.0 de
+- 183 sport:sonkijeong: Sohn Kee-chung 1936.jpg, Asahi Shinbun, Public domain
+- 184 sport:taekwondo: COOK (GBR) VS ZHU (CHN) BM -80KGM12.JPG, Luketkd, CC BY-SA 3.0
+- 185 sport:worldcup02: Seoul Plaza 2002 FIFA World Cup.jpg, ijs, CC0
+- 186 sport:shorttrack: 2020-01-22 Short track speed skating at the 2020 Winter Youth Olympics – Mixed NOC Team Relay – Final B (Martin Rulsch) 022.jpg, Martin Rulsch, Wikimedia Commons, CC BY-SA 4.0
