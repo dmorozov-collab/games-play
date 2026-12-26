@@ -159,8 +159,8 @@ for x in items:
     # English currency names (the English set, data/en) are kept the same way
     oc = (old.get(x['id']) or {}).get('currency') or {}
     if x.get('currency') and oc.get('en') and oc.get('code') == x['currency']['code']: x['currency']['en'] = oc['en']
-    # Spanish, Portuguese (Brazil) and German names, capitals and currencies were added by hand: keep them too
-    for L in ('es', 'pt', 'de'):
+    # Spanish, Portuguese (Brazil), German, Japanese and Korean names, capitals and currencies were added by hand: keep them too
+    for L in ('es', 'pt', 'de', 'ja', 'ko'):
         o = old.get(x['id']) or {}
         for f in ('name', 'capital', 'regionName'):
             if L in (o.get(f) or {}): x[f][L] = o[f][L]

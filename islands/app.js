@@ -222,7 +222,11 @@
   }
 
   // ---------- helpers ----------
-  const $ = (h) => { const t = document.createElement('template'); t.innerHTML = (L10N.q[0] !== '«' ? h.replace(/«/g, L10N.q[0]).replace(/»/g, L10N.q[1]) : h).trim(); return t.content.firstChild; };
+  // Japanese: the pieces glued by the code end with Latin . ? ! — after a Japanese letter they become 。？！
+  const jaDots = (h) => (LANG !== 'ja' ? h : h.replace(/([ぁ-んァ-ヶー々一-龠」）])((?:<\/b>)?)([.?!])(?=\s|<|$)/g, (m, a, b, c) => a + b + { '.': '。', '?': '？', '!': '！' }[c]).replace(/。 /g, '。'));
+  // quotes and full stops of the set's language; for every text the code puts on the page
+  const loc = (h) => { h = jaDots(h); return L10N.q[0] !== '«' ? h.replace(/«/g, L10N.q[0]).replace(/»/g, L10N.q[1]) : h; };
+  const $ = (h) => { const t = document.createElement('template'); t.innerHTML = loc(h).trim(); return t.content.firstChild; };
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const pick = (a, n) => shuffle(a).slice(0, n);
@@ -233,7 +237,9 @@
   const cap = (id) => COUNTRIES[id].capital[LANG];
   const curw = (id) => (COUNTRIES[id].currency || {})[LANG];
   // «доллар США» / «US dollar»: one family of currencies is never right and wrong in one question
-  const curBase = (w) => { const p = String(w).split(' '); return L10N.curLast ? p[p.length - 1] : p[0]; };
+  const curBase = (w) => { if (L10N.curBase) return String(w).replace(L10N.curBase, ''); const p = String(w).split(' '); return L10N.curLast ? p[p.length - 1] : p[0]; };
+  // a question about x: «prefix x?» in most languages; where x does not come last the translation says where it stands (%s)
+  const qx = (p, x) => (p.includes('%s') ? p.replace('%s', () => x) : p + x + '?') + '</div>';
   const fmt = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, L10N.sep);
   // area: km² in the Russian set, square miles in the American one
   const areaStr = (km) => fmt(EN ? Math.round(km * 0.386102) : km) + (EN ? ' sq mi' : _t(' км²'));
@@ -311,10 +317,10 @@
     capitals: {
       learn: (id) => ({ img: flagImg(id, 'big-flag'), title: cap(id), lines: [_t('Столица страны <b>') + esc(nm(id)) + '</b> — <b>' + esc(cap(id)) + '</b>.', _t('Часть света: ') + esc(C(id).continent) + '.'] }),
       icon: (id) => '<img alt="" src="' + flag(id) + '">',
-      q1: (id) => choice('capitals:' + id, flagImg(id, 'q-flag small') + _t('<div class="q-text">Столица страны<br>') + esc(nm(id)) + '?</div>', cap(id), capWrong(id)),
+      q1: (id) => choice('capitals:' + id, flagImg(id, 'q-flag small') + qx(_t('<div class="q-text">Столица страны<br>'), esc(nm(id))), cap(id), capWrong(id)),
       q2: (id) => choice('capitals:' + id, '<div class="q-text">' + esc(cap(id)) + _t(' — столица какой страны?</div>'), nm(id), distractors(id, 3, (x) => !!x.capital[LANG]).map(nm)),
       has3: (id) => !!cap(id),
-      q3: (id) => choice('capitals:' + id, _t('<div class="q-text">В какой части света находится столица<br>') + esc(cap(id)) + '?</div>', C(id).continent, distinctVals(CONTINENTS, C(id).continent, 3)),
+      q3: (id) => choice('capitals:' + id, qx(_t('<div class="q-text">В какой части света находится столица<br>'), esc(cap(id))), C(id).continent, distinctVals(CONTINENTS, C(id).continent, 3)),
       tf: (id) => { const truth = Math.random() < 0.5; const trap = !truth && CAP_TRAP[id] && Math.random() < 0.6; const other = truth ? id : distractors(id, 1, (x) => !!x.capital[LANG])[0]; return { kind: 'tf', item: 'capitals:' + id, q: flagImg(id) + _t('<div class="q-text">Столица страны ') + esc(nm(id)) + ' — <b>' + esc(trap ? CAP_TRAP[id] : cap(other)) + '</b></div>', truth, right: _t('столица — ') + cap(id) }; },
       pairs: (ids) => ({ kind: 'pairs', title: _t('Соедини пары'), sub: _t('страна — столица'), pairs: ids.map((id) => ({ l: esc(nm(id)), r: esc(cap(id)) })) }),
     },
@@ -328,20 +334,20 @@
           c.landlocked ? _t('Выхода к морю <b>нет</b>.') : _t('Выход к морю <b>есть</b>.')] };
       },
       icon: (id) => '<img alt="" src="' + flag(id) + '">',
-      q1: (id) => choice('geo:' + id, flagImg(id, 'q-flag small') + _t('<div class="q-text">В какой части света страна ') + esc(nm(id)) + '?</div>', C(id).continent, distinctVals(CONTINENTS, C(id).continent, 3)),
+      q1: (id) => choice('geo:' + id, flagImg(id, 'q-flag small') + qx(_t('<div class="q-text">В какой части света страна '), esc(nm(id))), C(id).continent, distinctVals(CONTINENTS, C(id).continent, 3)),
       q2: (id) => {
         const c = C(id);
         if (!c.borders.length) return T.geo.q1(id);
         const nb = one(c.borders);
         const wrong = distractors(id, 12, (x) => !c.borders.includes(x.id)).slice(0, 3);
-        return choice('geo:' + id, flagImg(id, 'q-flag small') + _t('<div class="q-text">С какой страной граничит ') + esc(nm(id)) + '?</div>', nm(nb), wrong.map(nm));
+        return choice('geo:' + id, flagImg(id, 'q-flag small') + qx(_t('<div class="q-text">С какой страной граничит '), esc(nm(id))), nm(nb), wrong.map(nm));
       },
       // which country is not a neighbour: three real neighbours and a country of the same region that has no border with it
       has3: (id) => C(id).borders.filter((x) => COUNTRIES[x]).length >= 3,
       q3: (id) => {
         const nb = pick(C(id).borders.filter((x) => COUNTRIES[x]), 3);
         const far = distractors(id, 1, (x) => !C(id).borders.includes(x.id))[0];
-        return choice('geo:' + id, flagImg(id, 'q-flag small') + _t('<div class="q-text">Какая страна НЕ граничит со страной ') + esc(nm(id)) + '?</div>', nm(far), nb.map(nm));
+        return choice('geo:' + id, flagImg(id, 'q-flag small') + qx(_t('<div class="q-text">Какая страна НЕ граничит со страной '), esc(nm(id))), nm(far), nb.map(nm));
       },
       tf: (id) => ({ kind: 'tf', item: 'geo:' + id, q: flagImg(id) + _t('<div class="q-text">У страны ') + esc(nm(id)) + _t(' есть выход к морю</div>'), truth: !C(id).landlocked, right: C(id).landlocked ? _t('выхода к морю нет') : _t('выход к морю есть') }),
       pairs: null,
@@ -349,7 +355,7 @@
     money: {
       learn: (id) => ({ img: flagImg(id, 'big-flag'), title: curw(id), lines: [_t('Валюта страны <b>') + esc(nm(id)) + '</b> — <b>' + esc(curw(id)) + '</b>.', _t('Часть света: ') + esc(C(id).continent) + '.'] }),
       icon: (id) => '<img alt="" src="' + flag(id) + '">',
-      q1: (id) => choice('money:' + id, flagImg(id, 'q-flag small') + _t('<div class="q-text">Какая валюта в стране ') + esc(nm(id)) + '?</div>', curw(id), distinctVals(LIST.map((x) => curw(x.id)).filter((w) => w && curBase(w) !== curBase(curw(id))), curw(id), 3)),
+      q1: (id) => choice('money:' + id, flagImg(id, 'q-flag small') + qx(_t('<div class="q-text">Какая валюта в стране '), esc(nm(id))), curw(id), distinctVals(LIST.map((x) => curw(x.id)).filter((w) => w && curBase(w) !== curBase(curw(id))), curw(id), 3)),
       q2: (id) => {
         const w = curw(id), base = curBase(w);
         const wrong = distractors(id, 30, (x) => x.currency && curw(x.id) && curBase(curw(x.id)) !== base).slice(0, 3);
@@ -447,7 +453,7 @@
   function whySheet(fb, cls, head, t, btn, next, note) {
     const w = whyOf(t);
     fb.className = 'feedback show sheet ' + cls;
-    fb.innerHTML = '<div class="fb-head">' + head + '</div>' + (w ? '<p class="why">💡 ' + esc(w) + '</p>' : '') + (note ? '<small>' + esc(note) + '</small>' : '') + '<button class="btn primary">' + btn + '</button>';
+    fb.innerHTML = loc('<div class="fb-head">' + head + '</div>' + (w ? '<p class="why">💡 ' + esc(w) + '</p>' : '') + (note ? '<small>' + esc(note) + '</small>' : '') + '<button class="btn primary">' + btn + '</button>');
     fb.querySelector('.btn').onclick = next;
   }
   function factDeck(deck) {
@@ -481,6 +487,8 @@
           es: [/\bno\b|NO|excepto|sobra|incorrect|mismo|misma|junt|rival|ayud|amig|\bmás\b|menos|llam|apodo|nombre|fund|mitad|parte/i, /^¿En qué año\b/i, /^¿(Dónde|En qué país|De qué país|En qué ciudad)\b.*\b(apareci|surgi|invent|cre[óa]|naci|está|se encuentra|viv|guarda|constru|empez|comenz)/i, /^¿Quién (escribió|dirigió|pintó|inventó|creó|compuso|descubrió|construyó|ideó|fundó|fue el primer|fue la primera)/],
           pt: [/\bnão\b|NÃO|exceto|sobra|errad|mesm|junt|rival|ajud|amig|\bmais\b|menos|cham|apelid|nome|fund|metade|parte/i, /^Em que ano\b/i, /^(Onde|Em que país|De que país|Em que cidade)\b.*\b(surgi|aparec|invent|cri|nasc|fica|está|viv|guardad|constru|começ)/i, /^Quem (escreveu|dirigiu|pintou|inventou|criou|compôs|descobriu|construiu|fundou|foi o primeiro|foi a primeira)/],
           de: [/\bnicht\b|NICHT|außer|passt nicht|falsch|gleich|zusammen|rival|half|hilf|freund|meist|wenigst|heißt|nennt|spitzname|name|gegründet|hälfte|teil/i, /^In welchem Jahr\b/i, /^(Wo|In welchem Land|Aus welchem Land|In welcher Stadt)\b.*\b(entstand|erfunden|erfand|geboren|liegt|steht|leb|aufbewahrt|gebaut|begann|beginnt)/i, /^Wer (schrieb|drehte|malte|erfand|schuf|komponierte|entdeckte|baute|gründete|war der erste|war die erste)/],
+          ja: [/ない|以外|まちがい|誤|同じ|一緒|ライバル|助け|友|もっとも|最も|いちばん|一番|呼ば|呼ぶ|名前|別名|半分/, /何年/, /(どこ|どの国|どの都市|何という国).*(生まれ|発明|誕生|ある|住|建|始ま|発祥|見られ|描か)|(生まれ|発明|誕生|ある|住|建|始ま|発祥).*(どこ|どの国|どの都市)/, /(書いた|描いた|発明した|作った|つくった|作曲した|発見した|建てた|考えた|監督した|最初に.*した)(の|人|人物|作家|画家|監督)*は(だれ|誰)/],
+          ko: [/않|아닌|없|제외|틀린|같은|함께|라이벌|도운|친구|가장|부르|불리|이름|별명|절반/, /몇 년/, /(어디|어느 나라|어느 도시).*(태어|발명|생겨|있|살|지어|시작|만들)|(태어|발명|생겨|있|사는|지어|시작|만들).*(어디|어느 나라|어느 도시)/, /(쓴|그린|발명한|만든|작곡한|발견한|세운|생각해 낸|감독한|처음.*한) (사람|작가|화가|감독|인물)[은는] 누구/],
         }[LANG];
         const kindOf = (q) => KR[0].test(q.q) ? null : KR[1].test(q.q) && /^\d{3,4}/.test(q.a) ? 'year' : KR[2].test(q.q) ? 'where' : KR[3].test(q.q) ? 'who' : null;
         const by = {};
@@ -1440,7 +1448,7 @@
     const j = right || !alive.length ? t.ok : one(alive);
     const fb = scr.querySelector('.feedback');
     fb.className = 'feedback show ok';
-    fb.innerHTML = _t('🦉 Филя: «Я думаю, это <b>') + esc(t.opts[j].text) + '</b>' + (step > 9 ? _t(', но я не уверен') : '') + '»';
+    fb.innerHTML = loc(_t('🦉 Филя: «Я думаю, это <b>') + esc(t.opts[j].text) + '</b>' + (step > 9 ? _t(', но я не уверен') : '') + '»');
   }
   function ladderAnswered(run, t, correct, scr) {
     const fb = scr.querySelector('.feedback');
@@ -1623,7 +1631,7 @@
       if (correct) {
         run.score++; run.combo++;
         if (run.combo % 5 === 0) { run.end += 3000; fb.className = 'feedback show ok'; fb.textContent = _t('Серия ') + run.combo + _t('! +3 секунды'); }
-      } else { run.combo = 0; fb.className = 'feedback show no'; fb.innerHTML = _t('Правильно: <b>') + esc(t.right) + '</b>'; }
+      } else { run.combo = 0; fb.className = 'feedback show no'; fb.innerHTML = loc(_t('Правильно: <b>') + esc(t.right) + '</b>'); }
       setTimeout(() => { if (run.done) return; run.pos++; renderTask(run); }, correct ? (run.combo % 5 === 0 ? 500 : 220) : 900);
       return;
     }
@@ -1633,7 +1641,7 @@
       if (correct) pts = 10 + Math.round(10 * Math.max(0, run.qEnd - now) / 10000);
       run.score += pts; if (correct) run.firstTry++;
       fb.className = 'feedback show ' + (correct ? 'ok' : 'no');
-      fb.innerHTML = (correct ? _t('Верно! +') + pts : timeout ? _t('Время вышло. Правильно: <b>') + esc(t.right) + '</b>' : _t('Правильно: <b>') + esc(t.right) + '</b>') + '<br><small>' + run.rival.e + ' ' + esc(run.rival.name) + ': ' + (run.botPts ? '+' + run.botPts : _t('ошибся')) + '</small>';
+      fb.innerHTML = loc((correct ? _t('Верно! +') + pts : timeout ? _t('Время вышло. Правильно: <b>') + esc(t.right) + '</b>' : _t('Правильно: <b>') + esc(t.right) + '</b>') + '<br><small>' + run.rival.e + ' ' + esc(run.rival.name) + ': ' + (run.botPts ? '+' + run.botPts : _t('ошибся')) + '</small>');
       const me = app.querySelector('.ame'); if (me) me.textContent = run.score;
       const ab = app.querySelector('.abot b'); if (ab) ab.textContent = run.bot;
       setTimeout(() => { run.pos++; if (run.pos >= run.n) { run.done = true; stopArena(); return arenaEnd(run); } renderTask(run); }, correct ? 1100 : 1700);
@@ -1644,7 +1652,7 @@
     else {
       run.lives--;
       fb.className = 'feedback show no';
-      fb.innerHTML = (timeout ? _t('Время вышло. ') : '') + _t('Правильно: <b>') + esc(t.right) + _t('</b>. Минус жизнь.');
+      fb.innerHTML = loc((timeout ? _t('Время вышло. ') : '') + _t('Правильно: <b>') + esc(t.right) + _t('</b>. Минус жизнь.'));
       const lv = app.querySelector('.alives'); if (lv) lv.innerHTML = '❤️'.repeat(Math.max(0, run.lives)) + '<span class="off">' + '🤍'.repeat(Math.max(0, 3 - run.lives)) + '</span>';
     }
     setTimeout(() => {
@@ -1850,7 +1858,7 @@
 
   // ---------- seasonal events (by calendar, every year) ----------
   const SEASON_EVENTS = [
-    { id: 'newyear', name: _t('Новогодний остров'), e: '🎄', from: XL ? [12, 1] : [12, 15], to: XL ? [1, 6] : [1, 14], until: L10N.until, art: 'ev_newyear', reward: 'frost', rewardName: _t('Дед Мороз'), ach: 'nyAll' },
+    { id: 'newyear', name: _t('Новогодний остров'), e: '🎄', from: XL ? [12, 1] : [12, 15], to: L10N.to || (XL ? [1, 6] : [1, 14]), until: L10N.until, art: 'ev_newyear', reward: 'frost', rewardName: _t('Дед Мороз'), ach: 'nyAll' },
   ];
   const FORCE_EVENT = /event/.test(location.hash);
   function eventAt(d) {
@@ -2017,7 +2025,7 @@
 
   // ---------- riddles («Загадки Фили») & chronology («Машина времени») ----------
   let RIDDLES = [], EVENTS = [], TRUTH = [], QUOTES = [];
-  const yearStr = (y) => (y < 0 ? -y + _t(' до н. э.') : y + '');
+  const yearStr = (y) => (y < 0 ? (L10N.bc ? L10N.bc + -y : -y + _t(' до н. э.')) : y + '') + (L10N.yr || '');
   const CHRONO_LV = [
     { name: _t('Новичок'), e: '🕰️', d: _t('события разных эпох'), gap: 80, span: 99999 },
     { name: _t('Знаток'), e: '🏺', d: _t('события в пределах трёх веков'), gap: 8, span: 300 },
@@ -2079,7 +2087,7 @@
         const pts = ok ? 40 - shown * 10 : 0;
         run.score += pts;
         fb.className = 'feedback show ' + (ok ? 'ok' : 'no');
-        fb.innerHTML = ok ? r.e + _t(' Верно! +') + pts : _t('Это ') + r.e + ' <b>' + esc(r.a) + '</b>';
+        fb.innerHTML = loc(ok ? r.e + _t(' Верно! +') + pts : _t('Это ') + r.e + ' <b>' + esc(r.a) + '</b>');
         setTimeout(() => { run.pos++; renderRiddle(run); }, ok ? 1000 : 1800);
       };
       ans.appendChild(b);
@@ -2135,7 +2143,7 @@
       run.score += pts;
       const fb = scr.querySelector('.feedback');
       fb.className = 'feedback show ' + (right === 4 ? 'ok' : right >= 2 ? 'ok' : 'no');
-      fb.innerHTML = (right === 4 ? _t('Идеально! ') : _t('На своём месте: ') + right + _t(' из 4. ')) + '+' + pts + _t('<br><small>Цифра на карточке — правильное место.</small>');
+      fb.innerHTML = loc((right === 4 ? _t('Идеально! ') : _t('На своём месте: ') + right + _t(' из 4. ')) + '+' + pts + _t('<br><small>Цифра на карточке — правильное место.</small>'));
       const nx = $(_t('<button class="btn primary">Дальше</button>'));
       nx.onclick = () => { run.pos++; renderChrono(run); };
       scr.querySelector('.task').appendChild(nx);
@@ -2193,7 +2201,7 @@
       run.score += pts;
       const fb = scr.querySelector('.feedback');
       fb.className = 'feedback show ' + (pts >= 50 ? 'ok' : 'no');
-      fb.innerHTML = (diff === 0 ? _t('🎯 Точно в год! ') : diff <= E.tol / 8 ? _t('Очень близко! ') : '') + _t('Правильно: <b>') + yearStr(ev.y) + '</b>' + (diff ? _t(', ты ошибся на ') + diff + ' ' + plural(diff, _t('год'), _t('года'), _t('лет')) : '') + '. +' + pts;
+      fb.innerHTML = loc((diff === 0 ? _t('🎯 Точно в год! ') : diff <= E.tol / 8 ? _t('Очень близко! ') : '') + _t('Правильно: <b>') + yearStr(ev.y) + '</b>' + (diff ? _t(', ты ошибся на ') + diff + ' ' + plural(diff, _t('год'), _t('года'), _t('лет')) : '') + '. +' + pts);
       rng.disabled = true; scr.querySelectorAll('.yg-steps .btn').forEach((b) => (b.disabled = true));
       e.target.textContent = _t('Дальше'); e.target.onclick = () => { run.pos++; renderYear(run); };
       scr.querySelector('.ladder-top b').textContent = '⭐ ' + run.score;
@@ -2243,7 +2251,7 @@
         if (!ok) btns[opts.indexOf(q.a)].classList.add('good');
         if (ok) { run.streak++; run.right++; run.score += 10 + (run.streak >= 3 ? 5 : 0); } else run.streak = 0;
         const out = scr.querySelector('.tf-out');
-        out.innerHTML = '<div class="card tf-why"><b>' + (ok ? '✓ ' : '✗ ') + esc(q.a) + '</b><p>' + esc(q.s) + _t('</p><button class="btn primary">Дальше</button></div>');
+        out.innerHTML = loc('<div class="card tf-why"><b>' + (ok ? '✓ ' : '✗ ') + esc(q.a) + '</b><p>' + esc(q.s) + _t('</p><button class="btn primary">Дальше</button></div>'));
         ans.style.display = 'none';
         out.querySelector('.btn').onclick = () => { run.pos++; renderQuote(run); };
         scr.querySelector('.ladder-top b').textContent = '⭐ ' + run.score;
@@ -2301,7 +2309,7 @@
       if (ok) { run.right++; run.score += 10 * mult; run.streak++; } else { run.lives--; run.streak = 0; }
       state.truthSeen = state.truthSeen || {}; state.truthSeen[f.t] = 1; save();
       const out = scr.querySelector('.tf-out');
-      out.innerHTML = '<div class="card tf-why"><b>' + (ok ? _t('✓ Верно! ') + (f.ok ? _t('Это правда.') : _t('Это выдумка.')) : '✗ ' + (f.ok ? _t('А это правда!') : _t('Это выдумка!'))) + '</b><p>' + esc(f.w) + '</p><button class="btn primary">' + (run.lives > 0 ? _t('Дальше') : _t('Итоги')) + '</button></div>';
+      out.innerHTML = loc('<div class="card tf-why"><b>' + (ok ? _t('✓ Верно! ') + (f.ok ? _t('Это правда.') : _t('Это выдумка.')) : '✗ ' + (f.ok ? _t('А это правда!') : _t('Это выдумка!'))) + '</b><p>' + esc(f.w) + '</p><button class="btn primary">' + (run.lives > 0 ? _t('Дальше') : _t('Итоги')) + '</button></div>');
       scr.querySelector('.tf-btns').style.display = 'none';
       out.querySelector('.btn').onclick = () => { run.pos++; renderTruth(run); };
     }));
@@ -2402,7 +2410,7 @@
         if (!ok) btns[opts.indexOf(Q.right)].classList.add('good');
         if (ok) { run.streak++; run.right++; run.score += 10 + (run.streak >= 3 ? 5 : 0); } else run.streak = 0;
         const f = scr.querySelector('.gal-fact');
-        f.innerHTML = '<div class="card"><b>' + (ok ? '✓ ' : '✗ ') + '«' + esc(p.t) + '»</b>, ' + esc(p.a) + ', ' + p.y + ' · ' + esc(p.s.toLowerCase()) + '<p>' + esc(p.f) + _t('</p><button class="btn primary">Дальше</button></div>');
+        f.innerHTML = loc('<div class="card"><b>' + (ok ? '✓ ' : '✗ ') + '«' + esc(p.t) + '»</b>, ' + esc(p.a) + ', ' + p.y + ' · ' + esc(p.s.toLowerCase()) + '<p>' + esc(p.f) + _t('</p><button class="btn primary">Дальше</button></div>'));
         ans.style.display = 'none';
         f.querySelector('.btn').onclick = () => { run.pos++; renderGallery(run); };
         scr.querySelector('.ladder-top b').textContent = '⭐ ' + run.score;
@@ -2788,7 +2796,7 @@
     seenAt, seenHit, seenTask, resetSeen: () => { SEEN.n = 0; SEEN.m = {}; }, taskKey, freshFirst, freshPick, freshKeys, keySeen, SK, withCore, get CORE() { return CORE; },
     taskLv, keysLv, tasksAt, byLevel, cardLvs, keyLv, baseKey, splitKey, statHit, genLv, LV_NAMES, TOURN_LEVELS, TRIAL_LVS, DAILY_LVS, LADDER_LVS, buildTasks, masterTasks, qBase, cleanTasks, openDecks,
     FLAG_SAME, get COUNTRIES() { return COUNTRIES; }, weekStartDate, dkey, maybeInterstitial, whyOf, renderTourn, tournRow, rewarded, flag, nm, TEST, LESSONS, DECKS, ISL, T, FACTS, RIVALS, ACH, MT,
-    isOpen, unlockLv, HUB_UNLOCK, yearStr, towerCard,
+    isOpen, unlockLv, HUB_UNLOCK, yearStr, loc, towerCard,
     // content of the mini-game islands, for mixed games with friends (compete.js)
     get MIXDATA() { return { RIDDLES, EVENTS, TRUTH, QUOTES }; },
     get ART() { return ART; },

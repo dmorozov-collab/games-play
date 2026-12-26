@@ -1,6 +1,6 @@
 /* Острова знаний — язык и набор контента.
    Одно приложение, несколько наборов: 'ru' (Россия), 'en' (США), 'es' (Испания и Латинская Америка),
-   'pt' (Бразилия), 'de' (Германия, Австрия, Швейцария). Набор выбирается по языку телефона,
+   'pt' (Бразилия), 'de' (Германия, Австрия, Швейцария), 'ja' (Япония), 'ko' (Корея). Набор выбирается по языку телефона,
    в Профиле его можно сменить вручную (localStorage 'islands.lang', затем перезагрузка).
    Тексты интерфейса в коде написаны по-русски и обёрнуты в _t('…'): в другом наборе перевод берётся
    из window.I18N_<LANG> (i18n/<lang>.js, грузится здесь же), если перевода нет — остаётся русский текст.
@@ -9,7 +9,7 @@
 (function () {
   'use strict';
   const KEY = 'islands.lang';
-  const ALL = ['ru', 'en', 'es', 'pt', 'de'];
+  const ALL = ['ru', 'en', 'es', 'pt', 'de', 'ja', 'ko'];
   const RU_LANGS = /^(ru|be|kk|ky|tg)\b/i;
   function fromLocale(s) {
     s = String(s || '').toLowerCase();
@@ -18,7 +18,7 @@
     return ALL.includes(p) ? p : null;
   }
   function detect() {
-    const h = (location.hash.match(/lang=(ru|en|es|pt|de)/) || [])[1];
+    const h = (location.hash.match(/lang=(ru|en|es|pt|de|ja|ko)/) || [])[1];
     if (h) return h;
     try { const s = localStorage.getItem(KEY); if (ALL.includes(s)) return s; } catch (e) { /* private mode */ }
     const list = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'ru']);
@@ -30,7 +30,7 @@
   window.LANG = LANG;
   window.XL = LANG !== 'ru'; // любой нерусский набор
   window.EN = LANG === 'en'; // именно американский набор (мили, ÷)
-  window.LANG_NAMES = { ru: 'Русский', en: 'English (US)', es: 'Español', pt: 'Português (Brasil)', de: 'Deutsch' };
+  window.LANG_NAMES = { ru: 'Русский', en: 'English (US)', es: 'Español', pt: 'Português (Brasil)', de: 'Deutsch', ja: '日本語', ko: '한국어' };
   // описание набора на его же языке: показывается в выборе языка в Профиле
   window.LANG_DESC = {
     ru: 'Русские острова: Пушкин, история России, Новый год и другие.',
@@ -38,15 +38,20 @@
     es: 'Islas del mundo hispano: Cervantes, la historia de España y América Latina, la Navidad y los Reyes Magos.',
     pt: 'Ilhas do Brasil: Machado de Assis, a história do Brasil, o Natal e muito mais.',
     de: 'Deutschsprachige Inseln: Goethe, deutsche Geschichte, Weihnachten und mehr.',
+    ja: '日本ならではの島：夏目漱石、日本の歴史、お正月など。',
+    ko: '한국만의 섬: 윤동주, 한국사, 설날 등.',
   };
   // мелочи оформления по языку: кавычки, разделитель тысяч, где в названии валюты основное слово,
-  // знак деления, конец праздничного события
+  // знак деления, конец праздничного события.
+  // cjk: язык без пробелов/с иероглифами (точки, переносы и форма вопросов в app.js); bc, yr — как пишется год
   window.L10N = {
     ru: { q: ['«', '»'], sep: ' ', curLast: false, div: ' : ', until: '14 января', title: 'Острова знаний' },
     en: { q: ['“', '”'], sep: ',', curLast: true, div: ' ÷ ', until: 'January 6', title: 'Knowledge Islands' },
     es: { q: ['«', '»'], sep: '.', curLast: false, div: ' : ', until: '6 de enero', title: 'Islas del saber' },
     pt: { q: ['“', '”'], sep: '.', curLast: false, div: ' ÷ ', until: '6 de janeiro', title: 'Ilhas do saber' },
     de: { q: ['„', '“'], sep: '.', curLast: false, div: ' : ', until: '6. Januar', title: 'Wissensinseln' },
+    ja: { q: ['「', '」'], sep: ',', curBase: /^(米|CFA|スイス)/, div: ' ÷ ', until: '1月14日', to: [1, 14], bc: '紀元前', yr: '年', title: '知識の島' },
+    ko: { q: ['‘', '’'], sep: ',', curLast: true, div: ' ÷ ', until: '1월 14일', to: [1, 14], bc: '기원전 ', yr: '년', title: '지식의 섬' },
   }[LANG];
   document.documentElement.lang = LANG === 'pt' ? 'pt-BR' : LANG;
   window._t = function (s) {

@@ -39,7 +39,7 @@ targets:
       properties:
         CFBundleDisplayName: "Острова знаний"
         CFBundleDevelopmentRegion: en
-        CFBundleLocalizations: [ru, en, es, pt-BR, pt-PT, de]
+        CFBundleLocalizations: [ru, en, es, pt-BR, pt-PT, de, ja, ko]
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         UILaunchScreen:

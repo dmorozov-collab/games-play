@@ -142,7 +142,7 @@
     }
     return { scr, btns, finish: (ok) => finish(ok, false), lock: () => { locked = true; } };
   }
-  function feedback(scr, ok, html) { const fb = scr.querySelector('.feedback'); fb.className = 'feedback show ' + (ok ? 'ok' : 'no'); fb.innerHTML = html; }
+  function feedback(scr, ok, html) { const fb = scr.querySelector('.feedback'); fb.className = 'feedback show ' + (ok ? 'ok' : 'no'); fb.innerHTML = I.loc(html); }
   function confirmQuit(text, yes) {
     const m = modal(_t('<div class="title" style="font-size:20px">Выйти?</div><div class="sub">') + esc(text) + _t('</div><button class="btn c1">Выйти</button><button class="btn">Продолжить</button>'));
     const [a, b] = m.querySelectorAll('.btn');
