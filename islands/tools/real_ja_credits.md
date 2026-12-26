@@ -1,6 +1,5 @@
 # Real pictures of local cards (set ja), sheet img/cards_ja.webp, Wikimedia Commons
 
-- 0 art:fujin: Wind-God-Fujin-and-Thunder-God-Raijin-by-Tawaraya-Sotatsu.png, 俵屋宗達 (Tawaraya Sotatsu) (1570-1643), Public domain
 - 1 art:mikaeri: Hishikawa Moronobu - Beauty Looking Back - Google Art Project.jpg, Hishikawa Moronobu, Public domain
 - 2 art:choju: Chouju sumou.jpg, unknown author, Public domain
 - 3 art:taki: Taki Rentaro.jpg, unknown author, Public domain
@@ -108,7 +107,6 @@
 - 107 lit:yukiguni: Yasunari Kawabata 1938.jpg, Unknown authorUnknown author, Public domain
 - 108 lit:ogai: Mori Ogai and Miki Takeji.jpg, Unknown authorUnknown author, Public domain
 - 109 lit:ichiyo: Higuchi Ichiyou.png, Unknown authorUnknown author, Public domain
-- 110 lit:sangetsuki: Muryoji dragon 2000px.jpg, Nagasawa Rosetsu, Public domain
 - 111 lit:austen: CassandraAusten-JaneAusten(c.1810) hires.jpg, Cassandra Austen, Public domain
 - 112 lit:holmes: Portrait of Sherlock Holmes by Sidney Paget-Cropped.jpg, Sidney Paget 1860-1908, Public domain
 - 113 lit:tolkien: Tolkien in Uniform 1916.jpg, Unknown authorUnknown author, Public domain
@@ -131,7 +129,6 @@
 - 130 lit:aesop: Tortoise and hare rackham.jpg, Arthur Rackham, Public domain
 - 131 lit:pippi: ALV, Villa Villekulla och Hoppetossa.jpg, Albin Olsson, CC BY-SA 4.0
 - 132 lit:ranpo: Rampo Edogawa 02.jpg, Unknown authorUnknown author, Public domain
-- 133 lit:christie: Archibald Christie 1915 (cropped).jpg, Unknown authorUnknown author, Public domain
 - 134 music:taki_rentaro: TakiRentaro.jpg, Fumio Asakura, Public domain
 - 135 music:koto: Japanese Koto.jpg, Original uploader and author was Smgregory at en.wikipedia, CC BY-SA 3.0
 - 136 music:sakura_song: Rail tracks and cherry trees in Ashino Park.jpg, 掬茶, CC BY-SA 4.0
@@ -143,7 +140,6 @@
 - 142 newyear:hatsumode: Hatsumōde in Inuyama Naritasan No - 4.jpg, KKPCW, CC BY-SA 4.0
 - 143 newyear:osechi: Japanese Osechi.jpg, unknown author, Public domain
 - 144 newyear:otoshidama: Otoshidama. (2156745461).jpg, John Nakamura Remy, CC BY-SA 2.0
-- 145 newyear:nengajo: Kadomatsu M1181.jpg, No machine-readable author provided. Fg2 assumed (based on copyright claims)., Public domain
 - 146 newyear:kagamimochi: Kagami-mochi.jpg, Flickr.com user "tanakawho", CC BY 2.0
 - 147 newyear:kadomatsu: Kadomatsu in Tokyo area - Jan 2020 various 01 16 00 281000.jpeg, Nesnad, CC BY 4.0
 - 148 newyear:takoage: Kite Flying by Suzuki Harunobu (鈴木 春信).jpg, Suzuki Harunobu, Public domain
