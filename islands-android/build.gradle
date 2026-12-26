@@ -1,6 +1,0 @@
-plugins {
-    id 'com.android.application' version '7.4.2' apply false
-}
-
-// Heavy build output lives on the external disk (owner's disk rule, 2026-12-20).
-allprojects { buildDir = "/Volumes/Builds/islands-android/gradle-build/${project.name}" }
