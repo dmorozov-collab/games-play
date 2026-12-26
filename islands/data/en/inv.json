@@ -1,0 +1,2930 @@
+{
+ "lessons": [
+  {
+   "title": "Ancient Inventions",
+   "items": [
+    {
+     "id": "wheel",
+     "e": "☸️",
+     "name": "Wheel",
+     "fact": "The wheel was invented about 5,500 years ago in Mesopotamia, and at first it was a potter's wheel. Civilizations in the Americas knew the wheel but used it mostly in toys.",
+     "qs": [
+      {
+       "q": "Where did the wheel first appear?",
+       "a": "In Mesopotamia",
+       "w": [
+        "In Egypt",
+        "In China",
+        "In Greece"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How did ancient peoples of the Americas use the wheel?",
+       "a": "Mostly in toys",
+       "w": [
+        "In carts",
+        "In mills",
+        "They didn't know it at all"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Which wheel was used by craftsmen even before carts?",
+       "a": "The potter's wheel",
+       "w": [
+        "The grindstone",
+        "The steering wheel",
+        "The water mill"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 0
+    },
+    {
+     "id": "writing",
+     "e": "✍️",
+     "name": "Cuneiform",
+     "fact": "Cuneiform is one of the first writing systems, more than 5,000 years old. The earliest tablets aren't poems but bookkeeping: how much grain and how many sheep.",
+     "qs": [
+      {
+       "q": "What was written on the first cuneiform tablets?",
+       "a": "Bookkeeping records",
+       "w": [
+        "Poems",
+        "Laws",
+        "Prayers"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What was cuneiform written on?",
+       "a": "Clay tablets",
+       "w": [
+        "Papyrus",
+        "Birch bark",
+        "Leather"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What did people write on clay tablets with?",
+       "a": "A pointed stick",
+       "w": [
+        "A goose quill",
+        "A brush",
+        "Chalk"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 1
+    },
+    {
+     "id": "paper",
+     "e": "📄",
+     "name": "Paper",
+     "fact": "Paper was invented in China around 105 AD; the official Cai Lun is considered its inventor. The secret of making it reached Europe only a thousand years later.",
+     "qs": [
+      {
+       "q": "Who is considered the inventor of paper?",
+       "a": "Cai Lun",
+       "w": [
+        "Confucius",
+        "Marco Polo",
+        "Gutenberg"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Where was paper invented?",
+       "a": "China",
+       "w": [
+        "Egypt",
+        "India",
+        "Persia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is most paper made from today?",
+       "a": "Wood",
+       "w": [
+        "Silk",
+        "Clay",
+        "Seaweed"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 2
+    },
+    {
+     "id": "compass2",
+     "e": "🧭",
+     "name": "Compass",
+     "fact": "The compass was invented in China: the first \"south-pointer\" was a spoon made of lodestone on a smooth plate.",
+     "qs": [
+      {
+       "q": "What did the first Chinese compass look like?",
+       "a": "A lodestone spoon",
+       "w": [
+        "A needle in water",
+        "A ball on a string",
+        "An iron cross"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which way did the first Chinese compass point?",
+       "a": "South",
+       "w": [
+        "North",
+        "East",
+        "At the Sun"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What did the Chinese use a magnetic spoon for before it helped sailors?",
+       "a": "Fortune-telling",
+       "w": [
+        "Hunting",
+        "Cooking",
+        "Medicine"
+       ],
+       "x": "Magnetic spoons helped people choose the right position for a house or a tomb. Chinese ships began to carry a compass around the 11th century.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 3
+    },
+    {
+     "id": "clock",
+     "e": "🕰️",
+     "name": "Clocks",
+     "fact": "Before mechanical clocks, people measured time with sundials, water clocks, hourglasses and fire clocks, which were candles with marks.",
+     "qs": [
+      {
+       "q": "What were \"fire clocks\"?",
+       "a": "Candles with marks",
+       "w": [
+        "Bonfires",
+        "Volcanoes",
+        "Lighthouse torches"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What showed the time on a sundial?",
+       "a": "A shadow",
+       "w": [
+        "A spring-loaded hand",
+        "Drops",
+        "Sand"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who invented the pendulum clock in 1656?",
+       "a": "Christiaan Huygens",
+       "w": [
+        "Galileo Galilei",
+        "Isaac Newton",
+        "Benjamin Franklin"
+       ],
+       "x": "Galileo studied the pendulum and thought about such clocks, but it was the Dutchman Huygens who built a working one.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 4
+    },
+    {
+     "id": "glass",
+     "e": "🪟",
+     "name": "Glass",
+     "fact": "People in Mesopotamia knew how to make glass about 4,500 years ago. The glassblowing pipe was invented much later, in the Roman Empire.",
+     "qs": [
+      {
+       "q": "Where was the glassblowing pipe invented?",
+       "a": "The Roman Empire",
+       "w": [
+        "15th-century Venice",
+        "China",
+        "England"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "What is glass mostly made from?",
+       "a": "Sand",
+       "w": [
+        "Ice",
+        "Salt",
+        "Clay"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "On which island near Venice were the secrets of glass kept for centuries?",
+       "a": "Murano",
+       "w": [
+        "Capri",
+        "Sicily",
+        "Malta"
+       ],
+       "x": "In 1291 the glassmakers were moved to Murano, and giving away their secrets was punished very harshly.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 5
+    }
+   ]
+  },
+  {
+   "title": "Communication and Printing",
+   "items": [
+    {
+     "id": "printing",
+     "e": "🖨️",
+     "name": "Printing Press",
+     "fact": "Around 1450 Johannes Gutenberg built a printing press with movable type. His most famous book is the Gutenberg Bible; fewer than fifty copies survive.",
+     "qs": [
+      {
+       "q": "What was Gutenberg's main innovation?",
+       "a": "Movable type",
+       "w": [
+        "Paper",
+        "Ink",
+        "Bookbinding"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How many Gutenberg Bibles survive?",
+       "a": "Fewer than fifty",
+       "w": [
+        "One",
+        "About a thousand",
+        "None"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which book was the first printed in the English colonies of North America?",
+       "a": "The Bay Psalm Book",
+       "w": [
+        "Poor Richard's Almanack",
+        "Common Sense",
+        "Robinson Crusoe"
+       ],
+       "lv": 4,
+       "x": "It was printed in Cambridge, Massachusetts, in 1640. One copy sold for more than 14 million dollars in 2013.",
+       "n": 1
+      }
+     ],
+     "pi": 6
+    },
+    {
+     "id": "telegraph",
+     "e": "📡",
+     "name": "Telegraph",
+     "fact": "Samuel Morse sent the first message on his telegraph line from Washington to Baltimore in 1844. It was a phrase from the Bible: \"What hath God wrought.\"",
+     "qs": [
+      {
+       "q": "Who sent the first telegraph message from Washington to Baltimore in 1844?",
+       "a": "Samuel Morse",
+       "w": [
+        "Alexander Graham Bell",
+        "Thomas Edison",
+        "Benjamin Franklin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How were messages sent on Morse's telegraph?",
+       "a": "With dots and dashes",
+       "w": [
+        "By voice",
+        "With pictures",
+        "With colored lights"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which Morse code signal asks for help?",
+       "a": "SOS",
+       "w": [
+        "OK",
+        "HELP",
+        "WWW"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 7
+    },
+    {
+     "id": "phone",
+     "e": "☎️",
+     "name": "Telephone",
+     "fact": "Alexander Graham Bell got his telephone patent in 1876, just hours ahead of Elisha Gray's filing. Bell himself suggested answering the phone with \"Ahoy!\"",
+     "qs": [
+      {
+       "q": "How did Alexander Graham Bell suggest answering the phone?",
+       "a": "\"Ahoy!\"",
+       "w": [
+        "\"Hello!\"",
+        "\"I'm listening!\"",
+        "\"Good day!\""
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Who filed for a telephone patent almost at the same time as Bell?",
+       "a": "Elisha Gray",
+       "w": [
+        "Thomas Edison",
+        "Nikola Tesla",
+        "Guglielmo Marconi"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Whom did Alexander Graham Bell teach before he invented the telephone?",
+       "a": "Deaf students",
+       "w": [
+        "Opera singers",
+        "Sailors",
+        "Actors"
+       ],
+       "x": "Bell's mother and wife could not hear, and he taught at schools for the deaf.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 8
+    },
+    {
+     "id": "radio",
+     "e": "📻",
+     "name": "Radio",
+     "fact": "Alexander Popov showed his radio receiver in 1895, and Guglielmo Marconi patented radio in 1896. Marconi got the Nobel Prize.",
+     "qs": [
+      {
+       "q": "Who got the Nobel Prize for radio?",
+       "a": "Marconi",
+       "w": [
+        "Popov",
+        "Tesla",
+        "Bell"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "When did Alexander Popov show his radio receiver?",
+       "a": "In 1895",
+       "w": [
+        "In 1855",
+        "In 1925",
+        "In 1905"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which distress signal did the Titanic's radio operators send along with SOS?",
+       "a": "CQD",
+       "w": [
+        "OK",
+        "QWE",
+        "WWW"
+       ],
+       "x": "CQD was an older signal of the Marconi company. Operator Jack Phillips sent both.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 9
+    },
+    {
+     "id": "tv",
+     "e": "📺",
+     "name": "Television",
+     "fact": "Electronic television owes a lot to two inventors in America: Philo Farnsworth sent the first all-electronic picture in 1927, and Vladimir Zworykin at RCA built the iconoscope camera tube.",
+     "qs": [
+      {
+       "q": "Who built the iconoscope camera tube at RCA?",
+       "a": "Vladimir Zworykin",
+       "w": [
+        "Philo Farnsworth",
+        "Thomas Edison",
+        "Igor Sikorsky"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What were the first TV sets like?",
+       "a": "Black and white",
+       "w": [
+        "Color and flat",
+        "Holographic",
+        "Touchscreen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which event of 1969 did hundreds of millions of people watch on TV?",
+       "a": "The Moon landing",
+       "w": [
+        "The opening of the Eiffel Tower",
+        "The Wright brothers' first flight",
+        "The launch of the Titanic"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 10
+    },
+    {
+     "id": "post",
+     "e": "✉️",
+     "name": "Postage Stamp",
+     "fact": "The first stamp, the Penny Black, came out in England in 1840. The most expensive stamp in the world, the British Guiana 1-cent magenta, sold for almost $10 million.",
+     "qs": [
+      {
+       "q": "What was the first postage stamp called?",
+       "a": "The Penny Black",
+       "w": [
+        "The Red Shilling",
+        "The Blue Mauritius",
+        "The Blue Cent"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Where did the first postage stamp appear?",
+       "a": "England",
+       "w": [
+        "France",
+        "The USA",
+        "Russia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is shown on the world's first postage stamp?",
+       "a": "Queen Victoria",
+       "w": [
+        "A sailing ship",
+        "London Bridge",
+        "A carrier pigeon"
+       ],
+       "x": "The Penny Black came out in 1840. It does not name the country, and British stamps still don't.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 11
+    }
+   ]
+  },
+  {
+   "title": "Transportation",
+   "items": [
+    {
+     "id": "bicycle",
+     "e": "🚲",
+     "name": "Bicycle",
+     "fact": "The first bicycle, Karl Drais's 1817 \"running machine,\" had no pedals. Pedals were attached to the front wheel only in the 1860s.",
+     "qs": [
+      {
+       "q": "What was the first bicycle like?",
+       "a": "It had no pedals",
+       "w": [
+        "It had a motor",
+        "It had three wheels",
+        "It had a chain"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Who invented the first bicycle?",
+       "a": "Karl Drais",
+       "w": [
+        "Karl Benz",
+        "Gottlieb Daimler",
+        "The Wright brothers"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "What was the old bicycle with a huge front wheel called?",
+       "a": "Penny-farthing",
+       "w": [
+        "Handcar",
+        "Tandem",
+        "Scooter"
+       ],
+       "x": "The penny and the farthing were a large and a small British coin, and the bicycle's wheels were just as different.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 12
+    },
+    {
+     "id": "goldenspike",
+     "e": "🚂",
+     "name": "Golden Spike",
+     "fact": "On May 10, 1869, at Promontory Summit, Utah, a golden spike joined the rails of the first transcontinental railroad. A trip across the US shrank from months to about a week.",
+     "qs": [
+      {
+       "q": "Where were the rails of the first US transcontinental railroad joined?",
+       "a": "Promontory Summit, Utah",
+       "w": [
+        "Chicago, Illinois",
+        "Denver, Colorado",
+        "St. Louis, Missouri"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What powered a steam locomotive?",
+       "a": "Steam",
+       "w": [
+        "Electricity",
+        "Gasoline",
+        "Compressed air"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which mountains did workers have to tunnel through to build the railroad from California?",
+       "a": "The Sierra Nevada",
+       "w": [
+        "The Appalachians",
+        "The Alps",
+        "The Ozarks"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "In what year was the first transcontinental railroad across the US completed?",
+      "a": "1869",
+      "w": [
+       "1776",
+       "1830",
+       "1912"
+      ],
+      "lv": 3,
+      "x": "The Central Pacific built east from California and the Union Pacific built west from Nebraska. Thousands of Chinese and Irish immigrant workers laid most of the track."
+     }
+    },
+    {
+     "id": "car",
+     "e": "🚗",
+     "name": "Automobile",
+     "fact": "Karl Benz built the first gasoline-powered car in 1885, and it had three wheels. The first long trip in it was made by his wife, Bertha.",
+     "qs": [
+      {
+       "q": "Who made the first long trip in Benz's car?",
+       "a": "His wife Bertha",
+       "w": [
+        "Benz himself",
+        "Henry Ford",
+        "His racing son"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How many wheels did Benz's first car have?",
+       "a": "Three",
+       "w": [
+        "Two",
+        "Four",
+        "Six"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What fuel did Karl Benz's first car run on?",
+       "a": "Gasoline",
+       "w": [
+        "Coal",
+        "Firewood",
+        "Electricity"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 14
+    },
+    {
+     "id": "plane",
+     "e": "✈️",
+     "name": "Airplane",
+     "fact": "The Wright brothers' first flight in 1903, at Kitty Hawk, North Carolina, lasted 12 seconds and covered 120 feet (37 m), less than the wingspan of a modern airliner.",
+     "qs": [
+      {
+       "q": "How long did the Wright brothers' first flight last?",
+       "a": "12 seconds",
+       "w": [
+        "12 minutes",
+        "2 hours",
+        "1 second"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In what year was the first powered airplane flight?",
+       "a": "1903",
+       "w": [
+        "1873",
+        "1913",
+        "1927"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What did the Wright brothers do before airplanes?",
+       "a": "They fixed bicycles",
+       "w": [
+        "They built steamships",
+        "They baked bread",
+        "They sold watches"
+       ],
+       "x": "Money from their bicycle shop in Dayton, Ohio, paid for the experiments, and bicycle-style chains drove the propellers.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 15
+    },
+    {
+     "id": "helicopter",
+     "e": "🚁",
+     "name": "Helicopter",
+     "fact": "The first mass-produced helicopter was built by Igor Sikorsky, an immigrant from Kyiv, in Connecticut. Leonardo da Vinci drew sketches of a helicopter back in the 15th century.",
+     "qs": [
+      {
+       "q": "Who built the first mass-produced helicopter?",
+       "a": "Igor Sikorsky",
+       "w": [
+        "Andrei Tupolev",
+        "Mikhail Mil",
+        "The Wright brothers"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who drew sketches of a helicopter in the 15th century?",
+       "a": "Leonardo da Vinci",
+       "w": [
+        "Galileo",
+        "Michelangelo",
+        "Copernicus"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a drone with four rotors called?",
+       "a": "Quadcopter",
+       "w": [
+        "Airship",
+        "Glider",
+        "Biplane"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 16
+    },
+    {
+     "id": "rocket",
+     "e": "🚀",
+     "name": "Rocket",
+     "fact": "Konstantin Tsiolkovsky worked out the rocket equation while working as a schoolteacher in Kaluga, Russia. He was also the first to propose multistage rockets.",
+     "qs": [
+      {
+       "q": "What was Tsiolkovsky's job in Kaluga?",
+       "a": "Teacher",
+       "w": [
+        "Factory engineer",
+        "Doctor",
+        "Mail carrier"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What did Tsiolkovsky propose first?",
+       "a": "Multistage rockets",
+       "w": [
+        "Gunpowder rockets",
+        "The jet plane",
+        "The parachute"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which country were gunpowder rockets first launched?",
+       "a": "China",
+       "w": [
+        "England",
+        "Egypt",
+        "Mexico"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 17
+    }
+   ]
+  },
+  {
+   "title": "Home and Everyday Life",
+   "items": [
+    {
+     "id": "bulb",
+     "e": "💡",
+     "name": "Light Bulb",
+     "fact": "Others, like Joseph Swan in England, made incandescent lamps before Edison. Edison made the bulb last long: he tried thousands of materials for the filament.",
+     "qs": [
+      {
+       "q": "Who in England made an incandescent lamp before Edison?",
+       "a": "Joseph Swan",
+       "w": [
+        "Michael Faraday",
+        "Alexander Graham Bell",
+        "Nikola Tesla"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What did Edison improve in the light bulb?",
+       "a": "How long the filament lasted",
+       "w": [
+        "The glass color",
+        "The base shape",
+        "Made it 100 times brighter"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which metal with the highest melting point became the filament of light bulbs?",
+       "a": "Tungsten",
+       "w": [
+        "Iron",
+        "Aluminum",
+        "Silver"
+       ],
+       "x": "Tungsten melts at about 6,200 °F. Before it, filaments were made of carbon.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 18
+    },
+    {
+     "id": "microwave",
+     "e": "📦",
+     "name": "Microwave Oven",
+     "fact": "Engineer Percy Spencer noticed that a radar set melted a chocolate bar in his pocket. The first microwave oven, in 1947, weighed about 750 pounds (340 kg).",
+     "qs": [
+      {
+       "q": "What melted in Percy Spencer's pocket?",
+       "a": "A chocolate bar",
+       "w": [
+        "Ice cream",
+        "Butter",
+        "A candle"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How much did the first microwave oven weigh?",
+       "a": "About 750 pounds",
+       "w": [
+        "About 7 pounds",
+        "About 75 pounds",
+        "About 7 tons"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What should you not put in a microwave?",
+       "a": "A metal spoon",
+       "w": [
+        "A glass cup",
+        "A ceramic plate",
+        "A paper towel"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 19
+    },
+    {
+     "id": "fridge",
+     "e": "🧊",
+     "name": "Refrigerator",
+     "fact": "A refrigerator doesn't make cold: it pumps heat out of the box, which is why the coils at the back feel warm. A freezer is usually kept at 0 °F.",
+     "qs": [
+      {
+       "q": "Where does a refrigerator put the heat from inside it?",
+       "a": "Out through the coils at the back",
+       "w": [
+        "It turns it into electricity",
+        "It melts it into the ice",
+        "It stores it in a battery"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What temperature is a home freezer usually kept at?",
+       "a": "0 °F",
+       "w": [
+        "32 °F",
+        "20 °F",
+        "−40 °F"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How did people keep food cold at home before refrigerators?",
+       "a": "With ice from rivers and lakes",
+       "w": [
+        "With hot sand",
+        "With wet paper",
+        "With fresh paint"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 20
+    },
+    {
+     "id": "zipper",
+     "e": "🤐",
+     "name": "Zipper",
+     "fact": "The modern zipper was invented by Gideon Sundback in 1913. The name \"zipper\" came from the B. F. Goodrich company, which put zippers on rubber boots.",
+     "qs": [
+      {
+       "q": "Who invented the modern zipper?",
+       "a": "Gideon Sundback",
+       "w": [
+        "Levi Strauss",
+        "Coco Chanel",
+        "Thomas Edison"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Where does the name \"zipper\" come from?",
+       "a": "Rubber boots",
+       "w": [
+        "A song",
+        "An inventor's wife",
+        "The sound of thunder"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "What was the pin that ancient Romans fastened their cloaks with called?",
+       "a": "Fibula",
+       "w": [
+        "Velcro",
+        "Snap",
+        "Paper clip"
+       ],
+       "x": "A fibula is a metal pin that looks like a safety pin. It fastened cloaks and tunics.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 21
+    },
+    {
+     "id": "velcro",
+     "e": "🌿",
+     "name": "Velcro",
+     "fact": "Velcro was invented by Swiss engineer George de Mestral after he looked under a microscope at burrs stuck to his dog's fur.",
+     "qs": [
+      {
+       "q": "What inspired the inventor of Velcro?",
+       "a": "Burrs",
+       "w": [
+        "A spider web",
+        "A gecko's foot",
+        "Octopus suckers"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which country was the inventor of Velcro from?",
+       "a": "Switzerland",
+       "w": [
+        "Japan",
+        "The USA",
+        "Italy"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "What two parts is Velcro made of?",
+       "a": "Hooks and loops",
+       "w": [
+        "Magnets and iron",
+        "Glue and paper",
+        "Snaps and holes"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 22
+    },
+    {
+     "id": "vacuum",
+     "e": "🧹",
+     "name": "Vacuum Cleaner",
+     "fact": "Hubert Booth's first powerful vacuum cleaner, in 1901, was as big as a horse carriage: it was parked outside the house and hoses were run in through the windows.",
+     "qs": [
+      {
+       "q": "What was the first powerful vacuum cleaner like?",
+       "a": "As big as a carriage",
+       "w": [
+        "As small as a teapot",
+        "Handheld",
+        "Built into the wall"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How did Hubert Booth clean a house with his first vacuum cleaner?",
+       "a": "Hoses ran in through the windows",
+       "w": [
+        "It was carried room to room",
+        "It drove itself",
+        "It sat on the roof"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why does a vacuum cleaner suck in dust?",
+       "a": "The pressure inside is lower",
+       "w": [
+        "There is a magnet inside",
+        "There is glue inside",
+        "It is colder inside"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 23
+    }
+   ]
+  },
+  {
+   "title": "Energy and Science",
+   "items": [
+    {
+     "id": "battery",
+     "e": "🔋",
+     "name": "Battery",
+     "fact": "Alessandro Volta made the first battery around 1800 from zinc and copper disks. His idea grew out of an argument with Galvani about the \"animal electricity\" of frogs.",
+     "qs": [
+      {
+       "q": "What was the first battery made of?",
+       "a": "Zinc and copper",
+       "w": [
+        "Lithium",
+        "Lead",
+        "Graphite"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Who did Alessandro Volta argue with?",
+       "a": "Galvani",
+       "w": [
+        "Newton",
+        "Faraday",
+        "Franklin"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What are batteries that can be used again and again called?",
+       "a": "Rechargeable",
+       "w": [
+        "Disposable",
+        "Wireless",
+        "Waterproof"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 24
+    },
+    {
+     "id": "lightningrod",
+     "e": "⚡",
+     "name": "Lightning Rod",
+     "fact": "Benjamin Franklin invented the lightning rod and, according to legend, flew a kite in a thunderstorm. He also helped write the Declaration of Independence.",
+     "qs": [
+      {
+       "q": "What did Benjamin Franklin invent?",
+       "a": "The lightning rod",
+       "w": [
+        "The electric motor",
+        "The light bulb",
+        "The dynamo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "According to legend, how did Franklin study lightning?",
+       "a": "He flew a kite in a storm",
+       "w": [
+        "He caught it in a jar",
+        "He climbed a steeple",
+        "He shot at clouds"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why does lightning go down a lightning rod and not through the house?",
+       "a": "Metal conducts electricity better",
+       "w": [
+        "Metal is colder than walls",
+        "Lightning likes shiny things",
+        "The house is too heavy"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 25
+    },
+    {
+     "id": "acdc",
+     "e": "🔌",
+     "name": "War of the Currents",
+     "fact": "In the \"war of the currents,\" Edison backed direct current, while Tesla and Westinghouse backed alternating current. Alternating current won: it still powers our outlets.",
+     "qs": [
+      {
+       "q": "Which current won the \"war of the currents\"?",
+       "a": "Alternating current",
+       "w": [
+        "Direct current",
+        "It was a tie",
+        "Pulsed current"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who backed direct current in the \"war of the currents\"?",
+       "a": "Edison",
+       "w": [
+        "Tesla",
+        "Westinghouse",
+        "Marconi"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Falls on which river sent electric power to the city of Buffalo in 1896?",
+       "a": "Niagara",
+       "w": [
+        "Mississippi",
+        "Colorado",
+        "Hudson"
+       ],
+       "x": "The plant used alternating current, the system of Tesla and Westinghouse, and that settled the argument for good.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 26
+    },
+    {
+     "id": "telescope",
+     "e": "🔭",
+     "name": "Telescope",
+     "fact": "Galileo didn't invent the telescope, but in 1609 he was the first to point it at the sky, and he discovered four moons of Jupiter.",
+     "qs": [
+      {
+       "q": "What did Galileo discover with his telescope?",
+       "a": "Moons of Jupiter",
+       "w": [
+        "Saturn's full rings",
+        "Pluto",
+        "Black holes"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Did Galileo invent the telescope?",
+       "a": "No, but he was first to point it at the sky",
+       "w": [
+        "Yes, he was first",
+        "Yes, with Newton",
+        "No, he never used one"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a telescope that gathers light with a mirror instead of a lens called?",
+       "a": "Reflector",
+       "w": [
+        "Refractor",
+        "Periscope",
+        "Barometer"
+       ],
+       "x": "Newton built the first one that worked in 1668. In a refractor a lens gathers the light.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 27
+    },
+    {
+     "id": "periodic",
+     "e": "⚗️",
+     "name": "Periodic Table",
+     "fact": "Dmitri Mendeleev left empty cells in his periodic table and predicted the properties of elements not yet discovered. The legend that he saw the table in a dream is most likely made up.",
+     "qs": [
+      {
+       "q": "What did Mendeleev do about unknown elements?",
+       "a": "Predicted their properties",
+       "w": [
+        "Threw them out of the table",
+        "Gave them Latin names",
+        "Declared them impossible"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Is it true that Mendeleev saw the periodic table in a dream?",
+       "a": "Most likely a legend",
+       "w": [
+        "Yes, it's proven",
+        "No, his student invented it",
+        "Yes, but 10 years later"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which element is named after Mendeleev?",
+       "a": "Mendelevium",
+       "w": [
+        "Curium",
+        "Dubnium",
+        "Nobelium"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 28
+    },
+    {
+     "id": "laser",
+     "e": "🔦",
+     "name": "Laser",
+     "fact": "In 1964 the Nobel Prize for the basic science behind the laser went to American Charles Townes and Soviet scientists Nikolay Basov and Alexander Prokhorov.",
+     "qs": [
+      {
+       "q": "Which American shared the 1964 Nobel Prize for the basic science behind the laser?",
+       "a": "Charles Townes",
+       "w": [
+        "Richard Feynman",
+        "Enrico Fermi",
+        "Max Planck"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Where are lasers used today?",
+       "a": "In barcode scanners",
+       "w": [
+        "In ovens",
+        "In fridges",
+        "In batteries"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "To which object in space is distance measured by bouncing a laser off it?",
+       "a": "The Moon",
+       "w": [
+        "The Sun",
+        "The North Star",
+        "Jupiter"
+       ],
+       "x": "Astronauts and Soviet rovers left reflectors on the Moon. The distance is measured to within about an inch.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 29
+    }
+   ]
+  },
+  {
+   "title": "The Digital World",
+   "items": [
+    {
+     "id": "computer",
+     "e": "💻",
+     "name": "First Computers",
+     "fact": "ENIAC, built in 1946 at the University of Pennsylvania, weighed about 30 tons and filled a whole room. A modern smartphone is billions of times more powerful.",
+     "qs": [
+      {
+       "q": "How much did ENIAC weigh?",
+       "a": "About 30 tons",
+       "w": [
+        "About 60 pounds",
+        "About 600 pounds",
+        "About 3 tons"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How many times more powerful than ENIAC is a smartphone?",
+       "a": "Billions",
+       "w": [
+        "10",
+        "1,000",
+        "It's weaker"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which two digits does a computer use inside?",
+       "a": "0 and 1",
+       "w": [
+        "1 and 2",
+        "5 and 10",
+        "7 and 9"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 30
+    },
+    {
+     "id": "bug",
+     "e": "🪲",
+     "name": "Computer \"Bug\"",
+     "fact": "The word \"bug\" in programming was made famous by a real moth that got stuck in a relay of the Harvard Mark II computer in 1947. Grace Hopper's team taped it into the logbook.",
+     "qs": [
+      {
+       "q": "Where did the computer word \"bug\" come from?",
+       "a": "A moth in a computer relay",
+       "w": [
+        "A programmer's name",
+        "The word \"baggage\"",
+        "The sound of an error"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What was done with the moth that gave us the word \"bug\"?",
+       "a": "It was taped into the logbook",
+       "w": [
+        "It was set free",
+        "A language was named after it",
+        "It became a logo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is finding and fixing errors in a program called?",
+       "a": "Debugging",
+       "w": [
+        "Rebooting",
+        "Streaming",
+        "Uploading"
+       ],
+       "x": "The word means getting rid of bugs. In 1947 a real moth was found in a computer and taped into the logbook.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 31
+    },
+    {
+     "id": "internet",
+     "e": "🌐",
+     "name": "Internet",
+     "fact": "The first message on the ARPANET network in 1969 was supposed to be LOGIN, but the system crashed after two letters: LO.",
+     "qs": [
+      {
+       "q": "What was the first message sent over ARPANET?",
+       "a": "\"LO\"",
+       "w": [
+        "\"HELLO\"",
+        "\"LOGIN\"",
+        "\"TEST\""
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Why was the first ARPANET message cut short?",
+       "a": "The system crashed",
+       "w": [
+        "Time ran out",
+        "The power went out",
+        "It was planned"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is the device that gives you Wi-Fi at home called?",
+       "a": "Router",
+       "w": [
+        "Printer",
+        "Scanner",
+        "Monitor"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 32
+    },
+    {
+     "id": "www",
+     "e": "🕸️",
+     "name": "World Wide Web",
+     "fact": "Tim Berners-Lee invented the World Wide Web in 1989 at CERN and didn't patent it, so it would be free for everyone.",
+     "qs": [
+      {
+       "q": "Where was the World Wide Web invented?",
+       "a": "At CERN",
+       "w": [
+        "In Silicon Valley",
+        "At MIT",
+        "At Microsoft"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why didn't Tim Berners-Lee patent the World Wide Web?",
+       "a": "So it would be free",
+       "w": [
+        "He ran out of time",
+        "The patent was rejected",
+        "It was forbidden"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a program for viewing websites called?",
+       "a": "Browser",
+       "w": [
+        "Antivirus",
+        "Calculator",
+        "Spreadsheet"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 33
+    },
+    {
+     "id": "tetris",
+     "e": "🧩",
+     "name": "Tetris",
+     "fact": "Tetris was created by Soviet programmer Alexey Pajitnov in 1984. It became one of the best-selling games in history.",
+     "qs": [
+      {
+       "q": "Who created Tetris?",
+       "a": "Alexey Pajitnov",
+       "w": [
+        "Shigeru Miyamoto",
+        "Steve Jobs",
+        "Bill Gates"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In what year did Tetris appear?",
+       "a": "1984",
+       "w": [
+        "1974",
+        "1994",
+        "2004"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How many squares make up each Tetris piece?",
+       "a": "Four",
+       "w": [
+        "Three",
+        "Five",
+        "Six"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 34
+    },
+    {
+     "id": "robot",
+     "e": "🤖",
+     "name": "Robots",
+     "fact": "The word \"robot\" was invented by Josef Čapek, brother of Czech writer Karel Čapek, for the 1920 play R.U.R. It comes from the Czech word \"robota,\" meaning forced labor.",
+     "qs": [
+      {
+       "q": "Who invented the word \"robot\"?",
+       "a": "Josef Čapek",
+       "w": [
+        "Isaac Asimov",
+        "Jules Verne",
+        "Karl Marx"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "What does the Czech word \"robota,\" which gave us \"robot,\" mean?",
+       "a": "Forced labor",
+       "w": [
+        "To chop",
+        "A puzzle",
+        "A rotor"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the name of the NASA rover that landed on Mars in 2021?",
+       "a": "Perseverance",
+       "w": [
+        "Apollo",
+        "Voyager",
+        "Hubble"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 35
+    }
+   ]
+  },
+  {
+   "title": "American Inventors",
+   "items": [
+    {
+     "id": "edison",
+     "e": "⚙️",
+     "name": "Thomas Edison",
+     "fact": "Thomas Edison set up an \"invention factory\" in Menlo Park, New Jersey. He invented the phonograph in 1877 and received 1,093 US patents in his life.",
+     "qs": [
+      {
+       "q": "What was the nickname of Thomas Edison, after his New Jersey lab?",
+       "a": "The Wizard of Menlo Park",
+       "w": [
+        "The Sage of Monticello",
+        "The Father of Radio",
+        "The King of Steam"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which machine for recording sound did Edison invent in 1877?",
+       "a": "The phonograph",
+       "w": [
+        "The telephone",
+        "The radio",
+        "The tape recorder"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which nursery rhyme did Edison say into his first phonograph?",
+       "a": "Mary Had a Little Lamb",
+       "w": [
+        "Humpty Dumpty",
+        "Jack and Jill",
+        "Twinkle, Twinkle, Little Star"
+       ],
+       "lv": 3,
+       "x": "In 1877 he recited it into the horn, and the machine repeated his words back from tinfoil.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "How many US patents did Thomas Edison receive?",
+      "a": "1,093",
+      "w": [
+       "93",
+       "309",
+       "10,930"
+      ],
+      "lv": 4,
+      "x": "Edison's patents covered the phonograph, light bulbs, movie cameras, batteries and much more. Many came from his team of assistants at Menlo Park and later West Orange."
+     }
+    },
+    {
+     "id": "carver",
+     "e": "🥜",
+     "name": "George Washington Carver",
+     "fact": "George Washington Carver, born into slavery, became a famous scientist at the Tuskegee Institute in Alabama. He taught farmers to rotate cotton with peanuts and found hundreds of uses for peanuts.",
+     "qs": [
+      {
+       "q": "Which plant is George Washington Carver most famous for finding hundreds of uses for?",
+       "a": "The peanut",
+       "w": [
+        "Corn",
+        "Cotton",
+        "The potato"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why did Carver tell Southern farmers to plant peanuts instead of only cotton?",
+       "a": "To restore the worn-out soil",
+       "w": [
+        "To feed horses",
+        "To make paper",
+        "To sell to Europe"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What was the Jesup Wagon that George Washington Carver designed?",
+       "a": "A traveling school for farmers",
+       "w": [
+        "A peanut harvester",
+        "A racing carriage",
+        "A mobile theater"
+       ],
+       "lv": 4,
+       "x": "From 1906 it brought tools and lessons to farmers in Alabama who could not come to the institute.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "At which school in Alabama did George Washington Carver work for almost 50 years?",
+      "a": "The Tuskegee Institute",
+      "w": [
+       "Harvard",
+       "Yale",
+       "West Point"
+      ],
+      "lv": 4,
+      "x": "Booker T. Washington invited Carver to Tuskegee in 1896. Peanuts and sweet potatoes put nitrogen back into soil that cotton had worn out."
+     }
+    },
+    {
+     "id": "ford",
+     "e": "🚗",
+     "name": "Henry Ford's Assembly Line",
+     "fact": "In 1913 Henry Ford started a moving assembly line in Michigan. Building a Model T dropped from about 12 hours to about 1.5 hours, and cars became affordable for ordinary families.",
+     "qs": [
+      {
+       "q": "What did Henry Ford introduce in 1913 to build cars faster?",
+       "a": "A moving assembly line",
+       "w": [
+        "The gasoline engine",
+        "The rubber tire",
+        "The steering wheel"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which famous Ford car was built on the assembly line?",
+       "a": "The Model T",
+       "w": [
+        "The Mustang",
+        "The Beetle",
+        "The Cadillac"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What daily pay did Henry Ford surprise America with in 1914?",
+       "a": "Five dollars",
+       "w": [
+        "Fifty cents",
+        "Fifty dollars",
+        "One hundred dollars"
+       ],
+       "lv": 3,
+       "x": "It was about twice the usual pay, and the day was cut to eight hours. Workers stopped quitting the assembly line.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "About how long did it take to build a Model T after the moving assembly line started?",
+      "a": "About 1.5 hours",
+      "w": [
+       "About 1.5 minutes",
+       "About 12 hours",
+       "About 3 days"
+      ],
+      "lv": 4,
+      "x": "Before the moving line, a Model T took about 12 hours to build. Ford famously said customers could have any color \"so long as it is black,\" because black paint dried fastest."
+     }
+    },
+    {
+     "id": "hopper",
+     "e": "💻",
+     "name": "Grace Hopper",
+     "fact": "Grace Hopper, a US Navy rear admiral, was a computer pioneer. She built the first compiler, a program that turns words into machine code, and helped create the COBOL language.",
+     "qs": [
+      {
+       "q": "What did Grace Hopper build that turns human-like words into machine code?",
+       "a": "The first compiler",
+       "w": [
+        "The first mouse",
+        "The first transistor",
+        "The first website"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In which US military service did Grace Hopper reach the rank of rear admiral?",
+       "a": "The Navy",
+       "w": [
+        "The Army",
+        "The Air Force",
+        "The Marines"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What was Grace Hopper's nickname?",
+       "a": "Amazing Grace",
+       "w": [
+        "Iron Lady",
+        "Lady Ada",
+        "Captain Code"
+       ],
+       "lv": 3,
+       "x": "The Navy named the destroyer USS Hopper after her, and the ship uses the same nickname.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which programming language did Grace Hopper help create in 1959?",
+      "a": "COBOL",
+      "w": [
+       "Python",
+       "BASIC",
+       "Java"
+      ],
+      "lv": 4,
+      "x": "COBOL was designed to read almost like English. Programs written in it still run many bank and government systems."
+     }
+    },
+    {
+     "id": "goodyear",
+     "e": "🛞",
+     "name": "Vulcanized Rubber",
+     "fact": "In 1839 Charles Goodyear found that heating rubber with sulfur made it strong and stretchy in heat and cold. This process is called vulcanization.",
+     "qs": [
+      {
+       "q": "What did Charles Goodyear add to rubber before heating it?",
+       "a": "Sulfur",
+       "w": [
+        "Salt",
+        "Sugar",
+        "Iron"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What were early rubber goods like before vulcanization?",
+       "a": "Sticky in heat and brittle in cold",
+       "w": [
+        "Bright and glowing",
+        "Hard as stone",
+        "Fireproof"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does natural rubber come from?",
+       "a": "The sap of a tree",
+       "w": [
+        "Sheep's wool",
+        "A mineral",
+        "Fish scales"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What is Charles Goodyear's process of making rubber strong called?",
+      "a": "Vulcanization",
+      "w": [
+       "Galvanization",
+       "Pasteurization",
+       "Fermentation"
+      ],
+      "lv": 3,
+      "x": "The name comes from Vulcan, the Roman god of fire. The Goodyear tire company was named after him decades later; he had nothing to do with it and died in debt."
+     }
+    },
+    {
+     "id": "x1",
+     "e": "✈️",
+     "name": "Breaking the Sound Barrier",
+     "fact": "On October 14, 1947, US Air Force pilot Chuck Yeager flew the Bell X-1 rocket plane faster than the speed of sound for the first time.",
+     "qs": [
+      {
+       "q": "Who was the first pilot to fly faster than sound?",
+       "a": "Chuck Yeager",
+       "w": [
+        "Charles Lindbergh",
+        "Amelia Earhart",
+        "Neil Armstrong"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What was the name of the rocket plane that first broke the sound barrier?",
+       "a": "Bell X-1",
+       "w": [
+        "Spirit of St. Louis",
+        "Concorde",
+        "Enola Gay"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How did the X-1 rocket plane get into the sky?",
+       "a": "It was dropped from a bomber",
+       "w": [
+        "It took off from a ship",
+        "It was shot from a cannon",
+        "It was lifted by a balloon"
+       ],
+       "lv": 3,
+       "x": "A B-29 carried it up high and let go. That way the X-1 saved its fuel for the dash itself.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What did Chuck Yeager name his X-1 after his wife?",
+      "a": "Glamorous Glennis",
+      "w": [
+       "Lucky Lady",
+       "Spirit of Victory",
+       "Sweet Sue"
+      ],
+      "lv": 4,
+      "x": "The X-1 was dropped from a B-29 bomber and then fired its rocket engine. Yeager flew with two broken ribs from a horse-riding accident a few days earlier."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Toys and Games",
+   "items": [
+    {
+     "id": "rubik",
+     "e": "🧊",
+     "name": "Rubik's Cube",
+     "fact": "The Rubik's Cube was invented by Hungarian architect Ernő Rubik in 1974 to explain space to his students. The cube has more than 43 quintillion combinations.",
+     "qs": [
+      {
+       "q": "Which country was the inventor of the Rubik's Cube from?",
+       "a": "Hungary",
+       "w": [
+        "Japan",
+        "Czechia",
+        "Sweden"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What was Ernő Rubik's job when he invented the cube?",
+       "a": "Architecture teacher",
+       "w": [
+        "Toymaker",
+        "Math and chess player",
+        "Watchmaker"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How many colors are there on an ordinary Rubik's Cube?",
+       "a": "Six",
+       "w": [
+        "Four",
+        "Eight",
+        "Nine"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "In how many moves has it been proven that a Rubik's Cube can be solved from any position?",
+      "a": "20",
+      "w": [
+       "7",
+       "50",
+       "100"
+      ],
+      "x": "In 2010, using Google's computers, researchers proved that any combination can be solved in at most 20 turns. This number is called \"God's number.\"",
+      "lv": 4
+     }
+    },
+    {
+     "id": "lego",
+     "e": "🧱",
+     "name": "LEGO",
+     "fact": "LEGO was invented in Denmark. The name comes from the Danish \"leg godt,\" meaning \"play well.\" Plastic bricks with studs have been made since 1958, and old and new pieces still fit together.",
+     "qs": [
+      {
+       "q": "In which country was LEGO invented?",
+       "a": "Denmark",
+       "w": [
+        "Germany",
+        "Sweden",
+        "The USA"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does the name LEGO mean?",
+       "a": "\"Play well\" in Danish",
+       "w": [
+        "\"Build it yourself\" in Latin",
+        "The founder's name",
+        "\"Brick\" in Swedish"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is the LEGO line with big bricks for toddlers called?",
+       "a": "DUPLO",
+       "w": [
+        "TECHNIC",
+        "ARCHITECTURE",
+        "CITY"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "What did LEGO founder Ole Kirk Christiansen make toys from before plastic?",
+      "a": "Wood",
+      "w": [
+       "Clay",
+       "Tin",
+       "Cardboard"
+      ],
+      "x": "Christiansen was a carpenter, and in the 1930s he made wooden toys: ducks, cars and yo-yos. Plastic pieces came after the war, and today's brick with tubes inside was patented in 1958.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "kaleidoscope",
+     "e": "🔮",
+     "name": "Kaleidoscope",
+     "fact": "The kaleidoscope was invented by Scottish physicist David Brewster in 1816. Inside the tube are mirrors and bits of colored glass that form patterns.",
+     "qs": [
+      {
+       "q": "What creates the patterns in a kaleidoscope?",
+       "a": "Mirrors and colored glass",
+       "w": [
+        "A bulb and lenses",
+        "Salt crystals",
+        "Water drops"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does the word \"kaleidoscope\" mean in Greek?",
+       "a": "\"Looking at beautiful shapes\"",
+       "w": [
+        "\"Turning the tube\"",
+        "\"Colored glass\"",
+        "\"Magic eye\""
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How many mirrors does a kaleidoscope usually have inside?",
+       "a": "Three",
+       "w": [
+        "One",
+        "Ten",
+        "Twenty"
+       ],
+       "x": "Three mirrors form a triangle, and the pattern repeats in every direction.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "What was David Brewster, the inventor of the kaleidoscope?",
+      "a": "A physicist who studied light",
+      "w": [
+       "A jeweler",
+       "A glassmaker",
+       "A stained-glass artist"
+      ],
+      "x": "Brewster studied the reflection and polarization of light; Brewster's law is named after him. He invented the kaleidoscope almost by accident during experiments, and hundreds of thousands were sold within months.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "monopoly",
+     "e": "🎲",
+     "name": "Monopoly",
+     "fact": "The board game Monopoly grew out of a game invented by American Elizabeth Magie in 1904 to show the harm of monopolies. Later Charles Darrow reworked it and made it famous.",
+     "qs": [
+      {
+       "q": "What do players buy in Monopoly?",
+       "a": "Streets, railroads and utilities",
+       "w": [
+        "Ships",
+        "Land on the Moon",
+        "Football teams"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why did its inventor create the game that became Monopoly?",
+       "a": "To show how monopolies ruin people",
+       "w": [
+        "To teach kids to count",
+        "To advertise a bank",
+        "To train memory"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "What do you collect for passing \"Go\" in Monopoly?",
+       "a": "$200",
+       "w": [
+        "A fine",
+        "A house",
+        "A second turn"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "What was Elizabeth Magie's game, the ancestor of Monopoly, called?",
+      "a": "The Landlord's Game",
+      "w": [
+       "Capital",
+       "The Banker",
+       "Big Business"
+      ],
+      "x": "Magie patented The Landlord's Game in 1904. In the 1930s Charles Darrow sold an improved version to Parker Brothers under the name Monopoly and got rich.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "yoyo",
+     "e": "🪀",
+     "name": "Yo-yo",
+     "fact": "The yo-yo is one of the oldest toys: disks on a string like it were painted on Greek vases 2,500 years ago. The worldwide yo-yo craze was started by Pedro Flores from the Philippines.",
+     "qs": [
+      {
+       "q": "How old is the yo-yo?",
+       "a": "At least 2,500 years",
+       "w": [
+        "About 50 years",
+        "About 100 years",
+        "About 300 years"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Where were the oldest pictures of a yo-yo found?",
+       "a": "On ancient Greek vases",
+       "w": [
+        "On pyramid walls",
+        "On Chinese silk",
+        "On Aztec stones"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "How is the string held inside a yo-yo?",
+       "a": "By a loop around the axle",
+       "w": [
+        "By a drop of glue",
+        "By a magnet",
+        "By a hook on top"
+       ],
+       "x": "The loop lets a yo-yo \"sleep,\" or spin at the bottom. A tug makes the string grip, and the toy climbs up.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Which country did the man who opened a yo-yo factory in the US in the 1920s and started a worldwide craze come from?",
+      "a": "The Philippines",
+      "w": [
+       "Japan",
+       "China",
+       "Mexico"
+      ],
+      "x": "Pedro Flores opened his factory in California in 1928. He took the name \"yo-yo\" from the Tagalog language.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chesslock",
+     "e": "♟️",
+     "name": "Chess Clock",
+     "fact": "A chess clock with two faces counts each player's time. Pressing the button stops your own clock and starts your opponent's.",
+     "qs": [
+      {
+       "q": "What does a player do by pressing the button on a chess clock?",
+       "a": "Stops their clock and starts the opponent's",
+       "w": [
+        "Restarts the game",
+        "Takes back the last move",
+        "Asks the referee for a draw"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many faces does a chess clock have?",
+       "a": "Two",
+       "w": [
+        "One",
+        "Three",
+        "Four"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is chess called when players get only a few minutes for the whole game?",
+       "a": "Blitz",
+       "w": [
+        "Gambit",
+        "Castling",
+        "Endgame"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "What do chess players call losing because time ran out?",
+      "a": "Losing on time, when \"the flag falls\"",
+      "w": [
+       "Stalemate",
+       "Gambit",
+       "Zugzwang"
+      ],
+      "x": "On a mechanical clock, a small red flag marks the time: as the minute hand nears 12 it lifts the flag, and then the flag falls. Stalemate is a draw, a gambit is an opening sacrifice, and zugzwang is a position where any move makes things worse.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Food and Clothing",
+   "items": [
+    {
+     "id": "canned",
+     "e": "🥫",
+     "name": "Canned Food",
+     "fact": "Canned food was invented by Frenchman Nicolas Appert in 1810 for Napoleon's army: food was cooked and sealed in glass jars. The tin can appeared in England a little later.",
+     "qs": [
+      {
+       "q": "For whose army was canned food invented?",
+       "a": "Napoleon's",
+       "w": [
+        "Julius Caesar's",
+        "George Washington's",
+        "Genghis Khan's"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What did Nicolas Appert keep his first canned food in?",
+       "a": "Glass bottles",
+       "w": [
+        "Tin cans",
+        "Leather bags",
+        "Clay pots"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which fish do Americans buy in cans most often?",
+       "a": "Tuna",
+       "w": [
+        "Catfish",
+        "Trout",
+        "Shark"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "What was inconvenient about the first tin cans for a long time?",
+      "a": "There was no can opener: they were opened with a hammer and chisel",
+      "w": [
+       "They exploded in the sun",
+       "The food spoiled within a week",
+       "They weighed more than the food inside"
+      ],
+      "x": "Tin cans appeared in the 1810s, but a handy can opener came about half a century later. Soldiers had to open cans with bayonets, knives and even gunshots.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "jeans",
+     "e": "👖",
+     "name": "Jeans",
+     "fact": "Jeans with metal rivets were invented by tailor Jacob Davis and fabric merchant Levi Strauss in San Francisco. They got a patent in 1873. Gold miners and workers were the first to wear them.",
+     "qs": [
+      {
+       "q": "Who were jeans first made for?",
+       "a": "Workers and gold miners",
+       "w": [
+        "Sailors",
+        "Dancers",
+        "Schoolchildren"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why do jeans have metal rivets?",
+       "a": "To strengthen pockets and seams",
+       "w": [
+        "For looks",
+        "To scare off snakes",
+        "To count workdays"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What fabric are jeans made of?",
+       "a": "Denim",
+       "w": [
+        "Silk",
+        "Velvet",
+        "Felt"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "Which city does the word \"jeans\" most likely come from?",
+      "a": "Genoa",
+      "w": [
+       "Nîmes",
+       "New York",
+       "Madras"
+      ],
+      "x": "In France, the tough cloth used for Genoese sailors' pants was called \"jean,\" after Genoa. The word \"denim\" comes from the French \"de Nîmes,\" cloth from the city of Nîmes.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "teabag",
+     "e": "🫖",
+     "name": "Tea Bag",
+     "fact": "Tea bags appeared by accident around 1908: American tea merchant Thomas Sullivan sent out tea samples in silk pouches, and customers brewed the tea right in them.",
+     "qs": [
+      {
+       "q": "How did tea bags come about?",
+       "a": "Customers brewed tea in the sample pouches",
+       "w": [
+        "They were invented for soldiers",
+        "They were used to feed horses",
+        "They were invented for tea on trains"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What fabric were Thomas Sullivan's first tea pouches made of?",
+       "a": "Silk",
+       "w": [
+        "Cotton",
+        "Linen",
+        "Wool"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Why does a tea bag brew so fast?",
+       "a": "The leaves are cut very small",
+       "w": [
+        "Sugar is added",
+        "The paper is hot",
+        "It contains dry milk"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "Which country is the homeland of tea?",
+      "a": "China",
+      "w": [
+       "India",
+       "England",
+       "Sri Lanka"
+      ],
+      "x": "According to legend, tea was discovered by the Chinese emperor Shennong around 2737 BC, when leaves fell into his boiling water. The British brought tea plantations to India and Ceylon in the 19th century.",
+      "lv": 1
+     }
+    },
+    {
+     "id": "icecream",
+     "e": "🍦",
+     "name": "Ice Cream Cone",
+     "fact": "The waffle ice cream cone became famous at the 1904 World's Fair in St. Louis: an ice cream seller ran out of dishes, and a waffle maker next door rolled waffles into cones.",
+     "qs": [
+      {
+       "q": "Where did the waffle ice cream cone become famous?",
+       "a": "At the 1904 World's Fair in St. Louis",
+       "w": [
+        "At the Paris Olympics",
+        "At a coronation in London",
+        "At a fair in Chicago in 1950"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "According to legend, how did the ice cream cone come about?",
+       "a": "A seller ran out of dishes, and waffles were rolled into cones",
+       "w": [
+        "It was invented for astronauts",
+        "The queen's pastry chef invented it",
+        "Dishes were banned"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What was sprinkled on ice to freeze ice cream without a freezer?",
+       "a": "Salt",
+       "w": [
+        "Sugar",
+        "Sand",
+        "Flour"
+       ],
+       "x": "Salt melts ice, and the mixture gets much colder than 32 °F. Ice cream was made this way for centuries.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Which frozen treat was invented by 11-year-old Frank Epperson in 1905, after he left a drink with a stirring stick out on a cold night?",
+      "a": "The Popsicle",
+      "w": [
+       "The ice cream sandwich",
+       "The snow cone",
+       "The sundae"
+      ],
+      "lv": 3,
+      "x": "Epperson, from the San Francisco Bay Area, patented the \"Epsicle\" in 1923. His kids called it \"Pop's 'sicle,\" and the name Popsicle stuck."
+     }
+    },
+    {
+     "id": "umbrella",
+     "e": "☂️",
+     "name": "Umbrella",
+     "fact": "Sunshades were known in China and Egypt thousands of years ago. In the 18th century, Englishman Jonas Hanway was the first to carry an umbrella against rain around London, and people laughed at him.",
+     "qs": [
+      {
+       "q": "What did the first umbrellas in ancient Egypt and China protect from?",
+       "a": "The sun",
+       "w": [
+        "Rain",
+        "Arrows",
+        "Snow"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a small umbrella for the sun called?",
+       "a": "A parasol",
+       "w": [
+        "A hat",
+        "A fan",
+        "An awning"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is the frame of a modern umbrella usually made of?",
+       "a": "Metal ribs",
+       "w": [
+        "Thick cardboard",
+        "Willow twigs",
+        "Glass tubes"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "Who was the first to walk around London with a rain umbrella, getting laughed at?",
+      "a": "Jonas Hanway",
+      "w": [
+       "Charles Dickens",
+       "Isaac Newton",
+       "William Shakespeare"
+      ],
+      "x": "From the 1750s Hanway carried an umbrella in rainy London for about 30 years. Cab drivers were angry, since rain brought them passengers. Soon umbrellas became fashionable and were even called \"Hanways.\"",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sewing",
+     "e": "🪡",
+     "name": "Sewing Machine",
+     "fact": "The first practical sewing machines appeared in the mid-19th century. American Isaac Singer made them a mass product and sold them on installment plans.",
+     "qs": [
+      {
+       "q": "Who made sewing machines a mass product by selling them on installments?",
+       "a": "Isaac Singer",
+       "w": [
+        "Thomas Edison",
+        "Henry Ford",
+        "Samuel Morse"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where is the eye of the needle on a sewing machine?",
+       "a": "Near the point",
+       "w": [
+        "At the base, like a hand needle",
+        "In the middle",
+        "There's no eye"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "How many threads does an ordinary sewing machine need to make a stitch?",
+       "a": "Two",
+       "w": [
+        "One",
+        "Three",
+        "Five"
+       ],
+       "x": "The top thread comes from the needle, the bottom one from the bobbin. They lock together inside the fabric.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Which American patented the lockstitch sewing machine in 1846 and later won a lawsuit against Singer?",
+      "a": "Elias Howe",
+      "w": [
+       "Eli Whitney",
+       "Samuel Morse",
+       "Thomas Edison"
+      ],
+      "lv": 4,
+      "x": "Elias Howe's patent covered the needle with the eye near the point. In 1854 the court ruled in his favor, and Singer had to pay him royalties."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Everyday Things",
+   "n": 1,
+   "items": [
+    {
+     "id": "pencil",
+     "e": "✏️",
+     "name": "Pencil",
+     "fact": "There is no lead in a pencil: its core is graphite mixed with clay. The more clay, the harder the pencil.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What is the core of an ordinary pencil made of?",
+       "a": "Graphite and clay",
+       "w": [
+        "Lead and tin",
+        "Coal and tar",
+        "Chalk and paint"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What did people use to erase pencil marks before rubber erasers?",
+       "a": "Bread",
+       "w": [
+        "A wet rag",
+        "Dry sand",
+        "A goose feather"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "In which army did Nicolas Conté, inventor of the graphite-and-clay pencil core, serve?",
+      "a": "The French army",
+      "w": [
+       "The Russian army",
+       "The Prussian army",
+       "The Spanish army"
+      ],
+      "lv": 4,
+      "x": "In the 1790s France was at war and cut off from English graphite. Conté mixed graphite dust with clay and baked it."
+     }
+    },
+    {
+     "id": "matches",
+     "e": "🔥",
+     "name": "Matches",
+     "fact": "The first matches that lit by friction were sold by English pharmacist John Walker in 1827. Safety matches were invented in Sweden.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which country did safety matches come from?",
+       "a": "Sweden",
+       "w": [
+        "Italy",
+        "China",
+        "Spain"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What do you strike a safety match on?",
+       "a": "The side of the box",
+       "w": [
+        "Glass",
+        "Paper",
+        "A wet stone"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Which substance is on the striking side of a matchbox?",
+      "a": "Red phosphorus",
+      "w": [
+       "Yellow sulfur",
+       "White chalk",
+       "Black powder"
+      ],
+      "lv": 4,
+      "x": "White phosphorus was poisonous and could catch fire by itself. Red is safer, and it was moved from the match head to the box."
+     }
+    },
+    {
+     "id": "toothbrush",
+     "e": "🪥",
+     "name": "Toothbrush",
+     "fact": "The bristle toothbrush was invented in China in the 15th century. The bristles came from pigs, and nylon took over in 1938.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What were the bristles of the first Chinese toothbrushes made of?",
+       "a": "Pig hair",
+       "w": [
+        "Horse mane",
+        "Fish bones",
+        "Bird feathers"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How many times a day should you brush your teeth?",
+       "a": "Two",
+       "w": [
+        "Zero",
+        "Five",
+        "Ten"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Which came first, nylon stockings or the nylon toothbrush?",
+      "a": "The toothbrush",
+      "w": [
+       "The stockings",
+       "Both on the same day",
+       "There are no nylon toothbrushes"
+      ],
+      "lv": 4,
+      "x": "The nylon-bristle toothbrush came out in 1938 and was the first nylon product. Stockings went on sale later."
+     }
+    },
+    {
+     "id": "toilet",
+     "e": "🚽",
+     "name": "Flush Toilet",
+     "fact": "In 1596 John Harington, a godson of Elizabeth I, described a flush toilet. It took about two hundred years to catch on.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Whose godson was John Harington, inventor of a flush toilet?",
+       "a": "Queen Elizabeth I's",
+       "w": [
+        "Shakespeare's",
+        "The king of France's",
+        "The pope's"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why does the pipe under a sink have a bend with water in it?",
+       "a": "To block smells",
+       "w": [
+        "To save water",
+        "To warm the pipe",
+        "To catch coins"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What did watchmaker Alexander Cumming add to the toilet in 1775?",
+      "a": "An S-shaped pipe",
+      "w": [
+       "Paper towels",
+       "A wooden seat",
+       "A pull chain"
+      ],
+      "lv": 4,
+      "x": "Some water always stays in the bend, and it blocks the way for smells from the sewer."
+     }
+    },
+    {
+     "id": "elevator",
+     "e": "🛗",
+     "name": "Elevator",
+     "fact": "In 1853 Elisha Otis founded his elevator company, and soon he stood on a lift and had its rope cut. The brake held, and people began to trust elevators.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What did Elisha Otis invent for the elevator?",
+       "a": "A brake in case the rope breaks",
+       "w": [
+        "A mirror in the cab",
+        "Floor buttons",
+        "Elevator music"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which buildings became practical thanks to elevators?",
+       "a": "Skyscrapers",
+       "w": [
+        "Bridges",
+        "Log cabins",
+        "Stadiums"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "In which tower have elevators run along slanted legs since 1889?",
+      "a": "The Eiffel Tower",
+      "w": [
+       "The Leaning Tower of Pisa",
+       "Big Ben",
+       "The Space Needle"
+      ],
+      "lv": 3,
+      "x": "The legs of the Eiffel Tower are curved, so an ordinary straight elevator would not work at the bottom."
+     }
+    },
+    {
+     "id": "barcode",
+     "e": "🏷️",
+     "name": "Barcode",
+     "fact": "The first item sold with a barcode was a pack of chewing gum. It was scanned at a supermarket in Troy, Ohio, on June 26, 1974.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What reads a barcode at the checkout?",
+       "a": "A scanner",
+       "w": [
+        "A magnet",
+        "A scale",
+        "A thermometer"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which item was the first to be sold with a barcode?",
+       "a": "Chewing gum",
+       "w": [
+        "Milk",
+        "A newspaper",
+        "A car"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What gave Norman Woodland the idea for the barcode?",
+      "a": "Morse code",
+      "w": [
+       "Piano keys",
+       "Zebra stripes",
+       "A garden fence"
+      ],
+      "lv": 4,
+      "x": "He drew dots and dashes in the sand, then pulled them downward and got thin and thick lines."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "City and Road",
+   "n": 1,
+   "items": [
+    {
+     "id": "trafficlight",
+     "e": "🚦",
+     "name": "Traffic Light",
+     "fact": "The first traffic light was set up in London in 1868. It burned gas, and a police officer switched it by hand.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "At which traffic light color may you go?",
+       "a": "Green",
+       "w": [
+        "Red",
+        "Yellow",
+        "Any color"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What did the first traffic light in London run on?",
+       "a": "Gas",
+       "w": [
+        "Batteries",
+        "A steam boiler",
+        "Sunlight"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What happened to London's first traffic light after a few weeks?",
+      "a": "It exploded",
+      "w": [
+       "It was stolen",
+       "A carriage knocked it down",
+       "A museum bought it"
+      ],
+      "lv": 4,
+      "x": "A gas leak caused the blast and a police officer was hurt. After that traffic lights were forgotten for almost half a century."
+     }
+    },
+    {
+     "id": "metro",
+     "e": "🚇",
+     "name": "Subway",
+     "fact": "The first subway opened in London in 1863, and steam engines pulled its trains. Boston opened the first subway in the U.S. in 1897, and New York followed in 1904.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In which city did the world's first subway open?",
+       "a": "London",
+       "w": [
+        "Paris",
+        "Moscow",
+        "New York"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What pulled the trains in London's first subway?",
+       "a": "Steam engines",
+       "w": [
+        "Horses",
+        "Electric engines",
+        "Cables with an anchor"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In which city of mainland Europe did a subway open first, in 1896?",
+      "a": "Budapest",
+      "w": [
+       "Berlin",
+       "Madrid",
+       "Rome"
+      ],
+      "lv": 4,
+      "x": "It was built for the thousandth birthday of Hungary. The line still runs and is on the UNESCO World Heritage List."
+     }
+    },
+    {
+     "id": "seatbelt",
+     "e": "🚗",
+     "name": "Seat Belt",
+     "fact": "Volvo engineer Nils Bohlin invented the three-point seat belt in 1959. The company let everyone use the patent, and that saved a huge number of lives.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which company was the first to put three-point seat belts in cars?",
+       "a": "Volvo",
+       "w": [
+        "Ford",
+        "Ferrari",
+        "Toyota"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "When should you buckle up in a car?",
+       "a": "Always",
+       "w": [
+        "Only on the highway",
+        "Only at night",
+        "Only in winter"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "What did Nils Bohlin, inventor of the car seat belt, design before that?",
+      "a": "Ejection seats for planes",
+      "w": [
+       "Submarines",
+       "Racing bicycles",
+       "Sewing machines"
+      ],
+      "lv": 4,
+      "x": "At Saab, Bohlin worked on seats that throw a pilot out of the cockpit, so he knew well what holds a body during a jolt."
+     }
+    },
+    {
+     "id": "parachute",
+     "e": "🪂",
+     "name": "Parachute",
+     "fact": "André-Jacques Garnerin made the first jump from a great height in Paris in 1797, from a balloon. In 1911 Gleb Kotelnikov created a parachute packed in a backpack.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What does a parachute do?",
+       "a": "Slows a fall",
+       "w": [
+        "Speeds up a fall",
+        "Heats the air",
+        "Steers a plane"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What did Garnerin jump from with a parachute in 1797?",
+       "a": "A balloon",
+       "w": [
+        "An airplane",
+        "A helicopter",
+        "The Eiffel Tower"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What was Gleb Kotelnikov's job when he invented the backpack parachute?",
+      "a": "Actor",
+      "w": [
+       "Pilot",
+       "Doctor",
+       "Sailor"
+      ],
+      "lv": 4,
+      "x": "Kotelnikov acted in a theater. In 1910 he saw pilot Lev Matsievich fall to his death and decided to invent a lifesaving pack."
+     }
+    },
+    {
+     "id": "gps",
+     "e": "📍",
+     "name": "Satellite Navigation",
+     "fact": "A phone finds its place from satellite signals. It compares how long the signal from each one took and works out the spot.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Where does a phone get signals from to find its location?",
+       "a": "Satellites",
+       "w": [
+        "The Moon",
+        "Clouds",
+        "Airplanes"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which country runs the GPS satellites?",
+       "a": "The United States",
+       "w": [
+        "Japan",
+        "Brazil",
+        "Australia"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Signals from how many satellites does a receiver need to find its exact place and height?",
+      "a": "Four",
+      "w": [
+       "One",
+       "Two",
+       "Twenty"
+      ],
+      "lv": 4,
+      "x": "Three satellites give the position, and the fourth is needed to correct the receiver's own clock."
+     }
+    },
+    {
+     "id": "tire",
+     "e": "🛞",
+     "name": "Air-Filled Tire",
+     "fact": "In 1888 veterinarian John Dunlop put air-filled tubes on his son's tricycle. The ride got smoother, and that is how the Dunlop company began.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What are bicycle tires pumped up with?",
+       "a": "Air",
+       "w": [
+        "Water",
+        "Sand",
+        "Oil"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What did John Dunlop first make air-filled tires for?",
+       "a": "His son's tricycle",
+       "w": [
+        "His own carriage",
+        "A train",
+        "An airplane"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Who patented an air-filled tire about 40 years before Dunlop?",
+      "a": "Robert Thomson",
+      "w": [
+       "Charles Goodyear",
+       "Henry Ford",
+       "Karl Benz"
+      ],
+      "lv": 4,
+      "x": "The Scottish inventor called them \"aerial wheels\" and tried them on carriages in the 1840s. There were no bicycles for them yet, and the idea was forgotten."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

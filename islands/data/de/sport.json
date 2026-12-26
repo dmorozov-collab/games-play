@@ -1,0 +1,3317 @@
+{
+ "lessons": [
+  {
+   "title": "Die Olympischen Spiele",
+   "items": [
+    {
+     "id": "olympia",
+     "e": "🏛️",
+     "name": "Antike Olympische Spiele",
+     "fact": "Die ersten Olympischen Spiele fanden 776 v. Chr. in Griechenland statt, im Heiligtum Olympia.",
+     "qs": [
+      {
+       "q": "In welchem Land wurden die Olympischen Spiele erfunden?",
+       "a": "Griechenland",
+       "w": [
+        "Italien",
+        "Ägypten",
+        "China"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Ort fanden die antiken Olympischen Spiele statt?",
+       "a": "Olympia",
+       "w": [
+        "Rom",
+        "Sparta",
+        "Troja"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was bekamen die Sieger im antiken Olympia?",
+       "a": "Einen Kranz aus Ölzweigen",
+       "w": [
+        "Eine Goldmedaille",
+        "Einen Sack Silber",
+        "Einen Pokal"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "Welcher war der einzige Wettkampf der ersten bekannten Spiele 776 v. Chr.?",
+      "a": "Ein Lauf über ein Stadion",
+      "w": [
+       "Der Ringkampf",
+       "Das Wagenrennen",
+       "Der Diskuswurf"
+      ],
+      "x": "Ein Stadion, etwa 192 m, entsprach der Sage nach 600 Fuß des Herakles. Der erste bekannte Sieger war ein Koch namens Koroibos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rings",
+     "e": "🌍",
+     "name": "Olympische Städte",
+     "fact": "Die Sommerspiele finden alle vier Jahre in einer anderen Stadt statt. London war als erste Stadt dreimal Gastgeber: 1908, 1948 und 2012. Paris zog 2024 gleich.",
+     "qs": [
+      {
+       "q": "Welche deutsche Stadt war 1972 Gastgeber der Olympischen Sommerspiele?",
+       "a": "München",
+       "w": [
+        "Hamburg",
+        "Köln",
+        "Frankfurt"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Stadt war als erste dreimal Gastgeber der Sommerspiele?",
+       "a": "London",
+       "w": [
+        "Athen",
+        "Los Angeles",
+        "Stockholm"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie viele Ringe hat die olympische Flagge?",
+       "a": "Fünf",
+       "w": [
+        "Drei",
+        "Vier",
+        "Sieben"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "Bei welchen Sommerspielen traten zum ersten Mal Frauen an?",
+      "a": "Paris 1900",
+      "w": [
+       "Athen 1896",
+       "London 1908",
+       "Stockholm 1912"
+      ],
+      "x": "Bei den ersten Spielen, Athen 1896, gab es keine Frauen. In Paris 1900 traten 22 Frauen an, im Tennis, Golf, Segeln und mehr. Die Tennisspielerin Charlotte Cooper wurde die erste Olympiasiegerin. Deutschland war Gastgeber in Berlin 1936 und München 1972.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "flame",
+     "e": "🔥",
+     "name": "Das olympische Feuer",
+     "fact": "Das olympische Feuer wird in Olympia mit Sonnenstrahlen und einem Spiegel entzündet und dann in einem Fackellauf zu den Spielen gebracht.",
+     "qs": [
+      {
+       "q": "Wie wird das olympische Feuer entzündet?",
+       "a": "Mit Sonne und Spiegel",
+       "w": [
+        "Mit einem Streichholz",
+        "Mit einem Feuerzeug",
+        "Durch einen Blitz"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie kommt das olympische Feuer zu den Spielen?",
+       "a": "In einem Fackellauf",
+       "w": [
+        "Mit der Post",
+        "In einer Rakete",
+        "Gar nicht"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Bei welchen Spielen gab es den ersten Fackellauf?",
+       "a": "Berlin 1936",
+       "w": [
+        "Athen 1896",
+        "Paris 1924",
+        "Moskau 1980"
+       ],
+       "x": "Das Feuer brannte schon seit 1928 im Stadion, aber die Idee, es aus Olympia zu bringen, hatte Carl Diem.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "Wie genau wird das olympische Feuer in Olympia entzündet?",
+      "a": "Mit Sonnenlicht und einem Hohlspiegel",
+      "w": [
+       "Mit einem Streichholz aus dem Museum von Olympia",
+       "In einer Lampe, die seit der Antike brennt",
+       "Mit dem Feuer der vorigen Spiele"
+      ],
+      "x": "Ein Hohlspiegel bündelt die Sonnenstrahlen, und die Fackel fängt im Brennpunkt Feuer. Ist es bewölkt, nimmt man eine vorher so entzündete Flamme. Den Fackellauf gibt es seit Berlin 1936.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "motto",
+     "e": "🏃",
+     "name": "Das olympische Motto",
+     "fact": "Das olympische Motto lautet „Schneller, höher, stärker“. Später kam das Wort „gemeinsam“ dazu.",
+     "qs": [
+      {
+       "q": "Wie lautet das olympische Motto?",
+       "a": "Schneller, höher, stärker",
+       "w": [
+        "Siegen ist alles",
+        "Einer für alle",
+        "Eile mit Weile"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Wort wurde dem olympischen Motto hinzugefügt?",
+       "a": "Gemeinsam",
+       "w": [
+        "Klüger",
+        "Schöner",
+        "Noch stärker"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Sprache ist das olympische Motto „Citius, Altius, Fortius“?",
+       "a": "Latein",
+       "w": [
+        "Französisch",
+        "Griechisch",
+        "Italienisch"
+       ],
+       "x": "Coubertin schlug es vor, es stammte von seinem Freund, dem Priester Henri Didon.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "In welchem Jahr wurde das Wort „gemeinsam“ dem olympischen Motto hinzugefügt?",
+      "a": "2021",
+      "w": [
+       "1896",
+       "1980",
+       "2000"
+      ],
+      "x": "„Schneller, höher, stärker“ bekam das „gemeinsam“, um während der Pandemie die Solidarität zu betonen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "winter",
+     "e": "⛸️",
+     "name": "Winterspiele",
+     "fact": "Olympische Winterspiele gibt es seit 1924. Die ersten fanden in Chamonix in Frankreich statt.",
+     "qs": [
+      {
+       "q": "Seit welchem Jahr gibt es Winterspiele?",
+       "a": "1924",
+       "w": [
+        "1896",
+        "1980",
+        "2000"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wo fanden die ersten Winterspiele statt?",
+       "a": "Chamonix",
+       "w": [
+        "Sotschi",
+        "Oslo",
+        "Lake Placid"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche russische Stadt richtete die Winterspiele 2014 aus?",
+       "a": "Sotschi",
+       "w": [
+        "Kasan",
+        "Moskau",
+        "Murmansk"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "Wo und wann fanden die ersten Olympischen Winterspiele statt?",
+      "a": "Chamonix, 1924",
+      "w": [
+       "Sotschi, 2014",
+       "Lake Placid, 1932",
+       "Oslo, 1952"
+      ],
+      "x": "1924 richtete Chamonix eine „Internationale Wintersportwoche“ aus. Das IOC erkannte sie später als erste Winterspiele an. Deutschland war 1936 in Garmisch-Partenkirchen Gastgeber.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "medal",
+     "e": "🥇",
+     "name": "Medaillen",
+     "fact": "Der erste Platz bekommt Gold, der zweite Silber, der dritte Bronze. Eine „Goldmedaille“ ist innen eigentlich aus Silber und nur vergoldet.",
+     "qs": [
+      {
+       "q": "Welche Medaille bekommt der dritte Platz?",
+       "a": "Bronze",
+       "w": [
+        "Silber",
+        "Gold",
+        "Holz"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Woraus besteht eine „Goldmedaille“ hauptsächlich?",
+       "a": "Aus Silber",
+       "w": [
+        "Aus reinem Gold",
+        "Aus Schokolade",
+        "Aus Eisen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Medaille bekommt der Sieger?",
+       "a": "Gold",
+       "w": [
+        "Silber",
+        "Bronze",
+        "Platin"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "Woraus besteht eine olympische „Goldmedaille“ hauptsächlich?",
+      "a": "Aus vergoldetem Silber",
+      "w": [
+       "Aus reinem Gold",
+       "Aus Bronze",
+       "Aus Platin"
+      ],
+      "x": "Nach den IOC-Regeln muss eine Goldmedaille mindestens 6 Gramm Gold enthalten. Medaillen aus massivem Gold gab es zuletzt 1912.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Mannschaftssport",
+   "items": [
+    {
+     "id": "football",
+     "e": "⚽",
+     "name": "Fußball",
+     "fact": "Eine Fußballmannschaft hat 11 Spieler auf dem Platz. Nur der Torwart darf den Ball mit den Händen berühren.",
+     "qs": [
+      {
+       "q": "Wie viele Spieler hat eine Fußballmannschaft auf dem Platz?",
+       "a": "11",
+       "w": [
+        "5",
+        "7",
+        "15"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer darf beim Fußball den Ball mit den Händen berühren?",
+       "a": "Der Torwart",
+       "w": [
+        "Der Kapitän",
+        "Der Stürmer",
+        "Niemand"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie lange dauert ein Fußballspiel ohne Nachspielzeit?",
+       "a": "90 Minuten",
+       "w": [
+        "40 Minuten",
+        "60 Minuten",
+        "120 Minuten"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "Wann und wo fand die erste Fußball-Weltmeisterschaft statt?",
+      "a": "1930 in Uruguay",
+      "w": [
+       "1904 in Frankreich",
+       "1950 in Brasilien",
+       "1924 in England"
+      ],
+      "x": "Uruguay war zweifacher Olympiasieger und feierte 100 Jahre Unabhängigkeit. Es richtete das Turnier aus und gewann es.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "basketball",
+     "e": "🏀",
+     "name": "Basketball",
+     "fact": "Basketball wurde 1891 von dem Sportlehrer James Naismith in Springfield in den USA erfunden. Anfangs benutzte man statt Körben mit Netz Pfirsichkörbe.",
+     "qs": [
+      {
+       "q": "Was benutzte man bei den ersten Basketballspielen statt der Körbe mit Netz?",
+       "a": "Pfirsichkörbe",
+       "w": [
+        "Kohleneimer",
+        "Fischernetze",
+        "Fässer ohne Boden"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer hat Basketball erfunden?",
+       "a": "Ein Sportlehrer",
+       "w": [
+        "Ein Baseballtrainer",
+        "Ein Fußballkapitän",
+        "Ein Universitätsrektor"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie hoch hängt ein Basketballkorb?",
+       "a": "3,05 m",
+       "w": [
+        "2,50 m",
+        "4 m",
+        "3,50 m"
+       ],
+       "x": "Das sind zehn Fuß. In dieser Höhe nagelte James Naismith Körbe an die Galerie der Turnhalle, und dabei blieb es.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "In welchem Jahr wurde Basketball erfunden?",
+      "a": "1891",
+      "w": [
+       "1801",
+       "1936",
+       "1921"
+      ],
+      "x": "James Naismith brauchte an einer YMCA-Schule ein Hallenspiel für den Winter. Er schrieb 13 Regeln und nagelte zwei Pfirsichkörbe an das Geländer einer Galerie. Dirk Nowitzki aus Würzburg wurde 2011 NBA-Meister.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "hockey",
+     "e": "🏒",
+     "name": "Eishockey",
+     "fact": "Beim Eishockey hat jede Mannschaft 6 Spieler auf dem Eis: 5 Feldspieler und einen Torwart. Gespielt wird mit Schlägern und einem Puck.",
+     "qs": [
+      {
+       "q": "Womit spielt man Eishockey?",
+       "a": "Mit einem Puck",
+       "w": [
+        "Mit einem Ball",
+        "Mit einem Federball",
+        "Mit einem Stein"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Spieler jeder Mannschaft stehen beim Eishockey auf dem Eis?",
+       "a": "6",
+       "w": [
+        "11",
+        "4",
+        "9"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Woraus ist ein Eishockeypuck?",
+       "a": "Aus Gummi",
+       "w": [
+        "Aus Eisen",
+        "Aus Holz",
+        "Aus Eis"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "Welche Stadt gilt als Wiege des modernen Eishockeys?",
+      "a": "Montreal",
+      "w": [
+       "Moskau",
+       "Stockholm",
+       "Chicago"
+      ],
+      "x": "Am 3. März 1875 wurde in Montreal das erste bekannte Spiel in einer Halle und nach Regeln ausgetragen. Statt eines Balls benutzte man eine flache Holzscheibe. 2018 gewann Deutschland überraschend Olympia-Silber.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "volleyball",
+     "e": "🏐",
+     "name": "Volleyball",
+     "fact": "Beim Volleyball hat jede Mannschaft 6 Spieler. Den Ball darf man nicht festhalten, nur über das Netz schlagen.",
+     "qs": [
+      {
+       "q": "Was darf man beim Volleyball mit dem Ball nicht tun?",
+       "a": "Ihn festhalten",
+       "w": [
+        "Ihn schlagen",
+        "Aufschlagen",
+        "Ihn über das Netz spielen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Spieler einer Volleyballmannschaft stehen auf dem Feld?",
+       "a": "6",
+       "w": [
+        "11",
+        "3",
+        "8"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie oft darf ein Volleyballteam den Ball berühren, bevor er übers Netz muss?",
+       "a": "Dreimal",
+       "w": [
+        "Einmal",
+        "Zweimal",
+        "Fünfmal"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "Wie hieß Volleyball am Anfang?",
+      "a": "Mintonette",
+      "w": [
+       "Passball",
+       "Skyball",
+       "Netball"
+      ],
+      "x": "William Morgan, YMCA-Lehrer in Massachusetts, erfand das Spiel 1895 für alle, denen Basketball zu hart war. Im Beachvolleyball wurden Laura Ludwig und Kira Walkenhorst 2016 Olympiasiegerinnen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "handball",
+     "e": "🤾",
+     "name": "Handball",
+     "fact": "Handball wird mit den Händen gespielt: Mannschaften aus 7 Spielern werfen den Ball ins Tor.",
+     "qs": [
+      {
+       "q": "Womit spielt man Handball?",
+       "a": "Mit den Händen",
+       "w": [
+        "Mit den Füßen",
+        "Mit einem Schläger",
+        "Mit einem Netz"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Spieler hat eine Handballmannschaft auf dem Feld?",
+       "a": "7",
+       "w": [
+        "5",
+        "11",
+        "3"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie viele Schritte darf man im Handball mit dem Ball in der Hand machen?",
+       "a": "Drei",
+       "w": [
+        "Einen",
+        "Fünf",
+        "Beliebig viele"
+       ],
+       "x": "Mehr als drei sind ein Fehler, also prellen die Spieler oder passen schnell.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "Aus welcher Entfernung zum Tor darf beim Handball nicht mehr geworfen werden, außer vom Torwart?",
+      "a": "Aus dem 6-Meter-Raum",
+      "w": [
+       "Aus dem 11-Meter-Raum",
+       "Aus der eigenen Hälfte",
+       "Es gibt keine Grenze"
+      ],
+      "x": "Sechs Feldspieler und ein Torwart. Der 6-Meter-Raum gehört dem Torwart. Deutschland wurde 2007 im eigenen Land Handball-Weltmeister.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "bern",
+     "e": "🏆",
+     "name": "Das Wunder von Bern",
+     "fact": "1954 wurde die Bundesrepublik Deutschland in Bern zum ersten Mal Fußball-Weltmeister. Im Finale schlug sie den großen Favoriten Ungarn mit 3:2.",
+     "qs": [
+      {
+       "q": "Gegen welches Land gewann Deutschland das WM-Finale von 1954?",
+       "a": "Ungarn",
+       "w": [
+        "Brasilien",
+        "Italien",
+        "Uruguay"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt wurde Deutschland 1954 zum ersten Mal Fußball-Weltmeister?",
+       "a": "Bern",
+       "w": [
+        "Zürich",
+        "Paris",
+        "Rom"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer war beim Wunder von Bern 1954 der Trainer der deutschen Elf?",
+       "a": "Sepp Herberger",
+       "w": [
+        "Helmut Schön",
+        "Franz Beckenbauer",
+        "Otto Rehhagel"
+       ],
+       "lv": 3,
+       "x": "Von ihm stammen Sprüche wie „Der Ball ist rund“ und „Das Spiel dauert 90 Minuten“.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wer schoss im WM-Finale 1954 das entscheidende Tor zum 3:2?",
+      "a": "Helmut Rahn",
+      "w": [
+       "Fritz Walter",
+       "Max Morlock",
+       "Uwe Seeler"
+      ],
+      "x": "Ungarn führte nach acht Minuten 2:0. Morlock und Rahn glichen aus, und Rahn traf kurz vor Schluss zum 3:2. Der Reporter Herbert Zimmermann rief: „Tor! Tor! Tor!“ Trainer war Sepp Herberger.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Einer gegen einen",
+   "items": [
+    {
+     "id": "tennis",
+     "e": "🎾",
+     "name": "Tennis",
+     "fact": "Das älteste Tennisturnier ist Wimbledon in England. Gespielt wird auf Rasen, und die Spieler tragen Weiß.",
+     "qs": [
+      {
+       "q": "Auf welchem Belag wird in Wimbledon gespielt?",
+       "a": "Rasen",
+       "w": [
+        "Sand",
+        "Eis",
+        "Asphalt"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Farbe müssen die Spieler in Wimbledon tragen?",
+       "a": "Weiß",
+       "w": [
+        "Rot",
+        "Schwarz",
+        "Jede Farbe"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt beim Tennis der Stand 40 zu 40?",
+       "a": "Einstand",
+       "w": [
+        "Remis",
+        "Patt",
+        "Matchball"
+       ],
+       "x": "Danach muss man zwei Punkte in Folge gewinnen, um das Spiel zu holen.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "Welches Grand-Slam-Turnier wird auf Rasen gespielt?",
+      "a": "Wimbledon",
+      "w": [
+       "Roland Garros",
+       "Die US Open",
+       "Die Australian Open"
+      ],
+      "x": "Wimbledon gibt es seit 1877, und es verlangt immer noch ganz weiße Kleidung. Boris Becker gewann es 1985 mit 17 Jahren. Steffi Graf holte 1988 alle vier Grand-Slam-Turniere und Olympia-Gold.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "chess",
+     "e": "♟️",
+     "name": "Schach",
+     "fact": "Schach ist ein Denksport. Das Brett hat 64 Felder, und die stärkste Figur ist die Dame.",
+     "qs": [
+      {
+       "q": "Wie viele Felder hat ein Schachbrett?",
+       "a": "64",
+       "w": [
+        "100",
+        "36",
+        "48"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Schachfigur ist die stärkste?",
+       "a": "Die Dame",
+       "w": [
+        "Der König",
+        "Der Bauer",
+        "Der Springer"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Schachfigur zieht in Form eines L?",
+       "a": "Der Springer",
+       "w": [
+        "Der Läufer",
+        "Der Turm",
+        "Der Bauer"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "Wer war der erste offizielle Schachweltmeister?",
+      "a": "Wilhelm Steinitz",
+      "w": [
+       "Bobby Fischer",
+       "Alexander Aljechin",
+       "Paul Morphy"
+      ],
+      "x": "Steinitz besiegte 1886 Zukertort in einem Wettkampf, der teils in New York stattfand. Er erklärte als Erster das Positionsspiel. Der Deutsche Emanuel Lasker war danach 27 Jahre lang Weltmeister.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "swim",
+     "e": "🏊",
+     "name": "Schwimmen",
+     "fact": "Die schnellste Schwimmart ist das Kraulen. Außerdem gibt es Brust, Schmetterling und Rücken.",
+     "qs": [
+      {
+       "q": "Welche Schwimmart ist die schnellste?",
+       "a": "Kraulen",
+       "w": [
+        "Brust",
+        "Rücken",
+        "Hundepaddeln"
+       ],
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "Welche Schwimmart ist nach einem Insekt benannt?",
+       "a": "Schmetterling",
+       "w": [
+        "Kraulen",
+        "Brust",
+        "Delfin"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie lang ist ein olympisches Schwimmbecken?",
+       "a": "50 Meter",
+       "w": [
+        "25 Meter",
+        "100 Meter",
+        "33 Meter"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "Welche Schwimmart ist die schnellste?",
+      "a": "Das Kraulen",
+      "w": [
+       "Brust",
+       "Rücken",
+       "Schmetterling"
+      ],
+      "x": "Im Freistil darf man schwimmen, wie man will, und fast alle kraulen. Die Arme arbeiten abwechselnd und ohne Pause. Britta Steffen gewann 2008 in Peking Gold über 50 und 100 m Freistil.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "gymnastics",
+     "e": "🎀",
+     "name": "Rhythmische Sportgymnastik",
+     "fact": "In der Rhythmischen Sportgymnastik turnen die Athletinnen mit Band, Reifen, Ball, Keulen und Seil.",
+     "qs": [
+      {
+       "q": "Welches Handgerät gehört zur Rhythmischen Sportgymnastik?",
+       "a": "Das Band",
+       "w": [
+        "Ein Hockeyschläger",
+        "Ein Tennisschläger",
+        "Ein Diskus"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißen die flaschenförmigen Handgeräte der Rhythmischen Sportgymnastik?",
+       "a": "Keulen",
+       "w": [
+        "Kegel",
+        "Rollen",
+        "Flöten"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie viele Turnerinnen treten bei einer Gruppenübung der Rhythmischen Sportgymnastik auf?",
+       "a": "Fünf",
+       "w": [
+        "Zwei",
+        "Acht",
+        "Zwölf"
+       ],
+       "x": "Alle fünf werfen und fangen die Geräte gemeinsam, darum fällt jeder Fehler sofort auf.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "Was gehört NICHT zur Rhythmischen Sportgymnastik?",
+      "a": "Der Barren",
+      "w": [
+       "Der Reifen",
+       "Das Band",
+       "Die Keulen"
+      ],
+      "x": "Die Rhythmische Sportgymnastik nutzt Ball, Reifen, Band, Keulen und Seil. Der Barren ist ein Gerät des Kunstturnens. Fabian Hambüchen wurde 2016 Olympiasieger am Reck.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "skating",
+     "e": "⛸️",
+     "name": "Eiskunstlauf",
+     "fact": "Eiskunstläufer springen und drehen sich zur Musik auf dem Eis. Sprünge heißen Axel, Lutz oder Salchow.",
+     "qs": [
+      {
+       "q": "Welcher davon ist ein Sprung im Eiskunstlauf?",
+       "a": "Axel",
+       "w": [
+        "Tor",
+        "Ass",
+        "K. o."
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Womit begleiten Eiskunstläufer ihre Kür?",
+       "a": "Mit Musik",
+       "w": [
+        "Mit einer Pfeife",
+        "In Stille",
+        "Mit Trommeln"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Art von Eiskunstlauf ähnelt dem Gesellschaftstanz?",
+       "a": "Eistanz",
+       "w": [
+        "Eisschnelllauf",
+        "Paar-Curling",
+        "Shorttrack"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "Wer sprang als erste Frau einen Vierfachsprung in einem offiziellen Wettkampf?",
+      "a": "Miki Ando",
+      "w": [
+       "Irina Rodnina",
+       "Jewgenija Medwedewa",
+       "Katarina Witt"
+      ],
+      "x": "Die Japanerin Miki Ando sprang 2002 im Junioren-Grand-Prix-Finale einen vierfachen Salchow. Sie war 14 Jahre alt. Katarina Witt aus der DDR wurde 1984 und 1988 Olympiasiegerin.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "marathon",
+     "e": "🏃‍♂️",
+     "name": "Marathon",
+     "fact": "Ein Marathon ist ein Lauf über 42,195 km. Der Sage nach lief ein Bote von der Stadt Marathon nach Athen, um einen Sieg zu melden.",
+     "qs": [
+      {
+       "q": "Wie lang ist ein Marathon?",
+       "a": "42,195 km",
+       "w": [
+        "10 km",
+        "100 m",
+        "21 km"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wo lief der Sage nach der erste Marathonläufer?",
+       "a": "Von Marathon nach Athen",
+       "w": [
+        "Von Rom nach Paris",
+        "Von Berlin nach Potsdam",
+        "Von Olympia nach Sparta"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer lief 2019 bei einem besonderen Lauf als Erster die Marathonstrecke unter zwei Stunden?",
+       "a": "Eliud Kipchoge",
+       "w": [
+        "Usain Bolt",
+        "Mo Farah",
+        "Kenenisa Bekele"
+       ],
+       "x": "In Wien halfen ihm wechselnde Tempomacher, darum zählten die 1:59:40 nicht als Weltrekord.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "Warum ist der Marathon genau 42,195 km lang?",
+      "a": "So lang war die Strecke bei den Spielen in London 1908",
+      "w": [
+       "Genau so lang war der Weg des Boten",
+       "Das wurde 1896 in Athen beschlossen",
+       "Das sind 100 Stadien"
+      ],
+      "x": "1908 war der Start am Schloss Windsor und das Ziel vor der Königsloge im Stadion. Diese Länge wurde 1921 offiziell. Auf der flachen Strecke des Berlin-Marathons wurden viele Weltrekorde gelaufen.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Rekorde und Legenden",
+   "items": [
+    {
+     "id": "bolt",
+     "e": "⚡",
+     "name": "Der schnellste Läufer",
+     "fact": "Der Jamaikaner Usain Bolt lief die 100 Meter in 9,58 Sekunden. Das ist seit 2009 Weltrekord.",
+     "qs": [
+      {
+       "q": "In wie vielen Sekunden lief Usain Bolt die 100 Meter?",
+       "a": "9,58",
+       "w": [
+        "15,2",
+        "5,01",
+        "12,7"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Aus welchem Land kommt Usain Bolt?",
+       "a": "Jamaika",
+       "w": [
+        "USA",
+        "Kenia",
+        "Deutschland"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welchen Spitznamen gaben Reporter Usain Bolt?",
+       "a": "Blitz",
+       "w": [
+        "Panther",
+        "Rakete",
+        "Hurrikan"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "Wie lautet Usain Bolts Weltrekord über 100 Meter?",
+      "a": "9,58 Sekunden",
+      "w": [
+       "9,85 Sekunden",
+       "9,69 Sekunden",
+       "10,02 Sekunden"
+      ],
+      "x": "Der Rekord fiel bei der WM 2009 in Berlin. Bolts Durchschnittstempo lag bei etwa 37,6 km/h.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "phelps",
+     "e": "🏊‍♂️",
+     "name": "Michael Phelps",
+     "fact": "Der US-Schwimmer Michael Phelps gewann 23 olympische Goldmedaillen, mehr als jeder andere Mensch.",
+     "qs": [
+      {
+       "q": "In welcher Sportart trat Michael Phelps an?",
+       "a": "Schwimmen",
+       "w": [
+        "Leichtathletik",
+        "Tennis",
+        "Boxen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele olympische Goldmedaillen hat Michael Phelps?",
+       "a": "23",
+       "w": [
+        "3",
+        "10",
+        "50"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie viele Goldmedaillen gewann Michael Phelps 2008 in Peking?",
+       "a": "Acht",
+       "w": [
+        "Fünf",
+        "Sechs",
+        "Zwölf"
+       ],
+       "x": "Er übertraf Mark Spitz, der 1972 in München sieben Goldmedaillen gewonnen hatte.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "Wie viele olympische Medaillen hat Michael Phelps insgesamt?",
+      "a": "28",
+      "w": [
+       "18",
+       "23",
+       "35"
+      ],
+      "x": "Von Phelps' 28 Medaillen sind 23 aus Gold. In Peking 2008 gewann er 8 Goldmedaillen bei denselben Spielen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pele",
+     "e": "👑",
+     "name": "Pelé",
+     "fact": "Der Brasilianer Pelé ist der einzige Fußballer, der dreimal Weltmeister wurde.",
+     "qs": [
+      {
+       "q": "Wie alt war Pelé, als er 1958 seine erste WM gewann?",
+       "a": "17",
+       "w": [
+        "21",
+        "19",
+        "23"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Aus welchem Land kam Pelé?",
+       "a": "Brasilien",
+       "w": [
+        "Argentinien",
+        "Spanien",
+        "Italien"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie hieß Pelé wirklich?",
+       "a": "Edson Arantes",
+       "w": [
+        "Diego Armando",
+        "Ronaldo Luís",
+        "Manuel Francisco"
+       ],
+       "x": "Sein voller Name war Edson Arantes do Nascimento. Die Eltern nannten ihn nach Thomas Edison.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "Wie viele Weltmeisterschaften gewann Pelé?",
+      "a": "Drei",
+      "w": [
+       "Eine",
+       "Zwei",
+       "Vier"
+      ],
+      "x": "Pelé gewann 1958, 1962 und 1970. Fast seine ganze Karriere spielte er beim FC Santos. 1975 ging er zu Cosmos New York, wo auch Franz Beckenbauer spielte, und machte Fußball in den USA bekannt.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "schumacher",
+     "e": "🏎️",
+     "name": "Michael Schumacher",
+     "fact": "Michael Schumacher aus Kerpen ist der erfolgreichste deutsche Rennfahrer. Mit Ferrari wurde er fünfmal in Folge Formel-1-Weltmeister, von 2000 bis 2004.",
+     "qs": [
+      {
+       "q": "Für welches Team wurde Michael Schumacher fünfmal in Folge Weltmeister?",
+       "a": "Ferrari",
+       "w": [
+        "McLaren",
+        "Williams",
+        "Mercedes"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Aus welcher Stadt stammt Michael Schumacher?",
+       "a": "Kerpen",
+       "w": [
+        "München",
+        "Hamburg",
+        "Stuttgart"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie oft wurde Michael Schumacher insgesamt Weltmeister?",
+       "a": "Siebenmal",
+       "w": [
+        "Dreimal",
+        "Viermal",
+        "Neunmal"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Mit welchem Team gewann Schumacher seine ersten beiden WM-Titel 1994 und 1995?",
+      "a": "Benetton",
+      "w": [
+       "Ferrari",
+       "Jordan",
+       "Mercedes"
+      ],
+      "x": "Schumacher fuhr 1991 sein erstes Rennen für Jordan und wechselte gleich zu Benetton. Er siegte in 91 Grand Prix. Angefangen hatte er auf der Kartbahn in Kerpen, die sein Vater betreute.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "isinbaeva",
+     "e": "🏅",
+     "name": "Jelena Issinbajewa",
+     "fact": "Die Russin Jelena Issinbajewa übersprang als erste Frau mehr als 5 Meter im Stabhochsprung. Man nennt sie „die Königin des Stabhochsprungs“.",
+     "qs": [
+      {
+       "q": "In welcher Disziplin trat Jelena Issinbajewa an?",
+       "a": "Stabhochsprung",
+       "w": [
+        "Weitsprung",
+        "Skispringen",
+        "Turmspringen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Höhe übersprang Jelena Issinbajewa als erste Frau?",
+       "a": "Mehr als 5 Meter",
+       "w": [
+        "Mehr als 2 Meter",
+        "Mehr als 10 Meter",
+        "Mehr als 1 Meter"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt wurde die Stabhochspringerin Jelena Issinbajewa geboren?",
+       "a": "In Wolgograd",
+       "w": [
+        "In Sotschi",
+        "In Omsk",
+        "In Kasan"
+       ],
+       "x": "Als Kind turnte sie, wurde aber zu groß, und ihr Trainer brachte sie zu den Stabhochspringern.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "Wie viele Weltrekorde stellte Jelena Issinbajewa auf?",
+      "a": "28",
+      "w": [
+       "5",
+       "12",
+       "50"
+      ],
+      "x": "Issinbajewa verbesserte den Weltrekord im Stabhochsprung 28-mal, im Freien und in der Halle. 2005 übersprang sie in London als erste Frau 5 Meter.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "everest",
+     "e": "🏔️",
+     "name": "Höhe und Kraft",
+     "fact": "Bergsteigen heißt, auf Berge zu klettern. Der höchste Berg der Welt, der Mount Everest, ist 8.849 m hoch.",
+     "qs": [
+      {
+       "q": "Wie nennt man das Klettern auf Berge?",
+       "a": "Bergsteigen",
+       "w": [
+        "Tauchen",
+        "Surfen",
+        "Höhlenforschung"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Berg ist der höchste der Welt?",
+       "a": "Der Mount Everest",
+       "w": [
+        "Der Aconcagua",
+        "Der Kilimandscharo",
+        "Die Zugspitze"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt das Volk am Mount Everest, aus dem viele Bergführer kommen?",
+       "a": "Sherpa",
+       "w": [
+        "Gauchos",
+        "Berber",
+        "Samurai"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "Warum sind Höhen über 8.000 m für Bergsteiger so gefährlich?",
+      "a": "Es ist die „Todeszone“ mit einem Drittel des Sauerstoffs",
+      "w": [
+       "Es gibt fast keine Schwerkraft",
+       "Es ist immer −100 °C",
+       "Wegen des Windes brennt kein Feuer"
+      ],
+      "x": "Dort ist der Luftdruck etwa dreimal niedriger, und jeder Atemzug bringt nur ein Drittel des Sauerstoffs. Der Körper kann sich nicht anpassen und wird immer schwächer.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Wintersport",
+   "items": [
+    {
+     "id": "ski",
+     "e": "⛷️",
+     "name": "Skilanglauf",
+     "fact": "Im Skilanglauf gibt es den klassischen Stil und den Skating-Stil, bei dem man sich wie ein Eisschnellläufer abstößt.",
+     "qs": [
+      {
+       "q": "Welcher davon ist ein Stil im Skilanglauf?",
+       "a": "Skating",
+       "w": [
+        "Wandern",
+        "Kriechen",
+        "Schwimmen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was braucht ein Langläufer außer den Skiern?",
+       "a": "Stöcke",
+       "w": [
+        "Einen Hockeyschläger",
+        "Einen Tennisschläger",
+        "Einen Puck"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Womit reibt man Skier ein, damit sie gleiten?",
+       "a": "Mit Wachs",
+       "w": [
+        "Mit Seife",
+        "Mit Butter",
+        "Mit Kleber"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "Welcher Langlaufstil entstand durch Abschauen bei den Eisschnellläufern?",
+      "a": "Der Skating-Stil",
+      "w": [
+       "Der klassische Stil",
+       "Die Schere",
+       "Der Diagonalschritt"
+      ],
+      "x": "In den 1980er Jahren merkten die Läufer, dass seitliches Abstoßen wie beim Eislaufen schneller ist. Seit 1988 haben klassisch und frei getrennte olympische Wettbewerbe.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "biathlon",
+     "e": "🎯",
+     "name": "Biathlon",
+     "fact": "Biathlon verbindet Skilanglauf mit Schießen. Jeder Fehlschuss kostet eine Strafrunde.",
+     "qs": [
+      {
+       "q": "Was verbindet der Biathlon?",
+       "a": "Skilanglauf und Schießen",
+       "w": [
+        "Schwimmen und Laufen",
+        "Eislaufen und Tanzen",
+        "Laufen und Springen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was passiert, wenn ein Biathlet eine Scheibe verfehlt?",
+       "a": "Er läuft eine Strafrunde",
+       "w": [
+        "Nichts",
+        "Er wird disqualifiziert",
+        "Er bekommt eine Gelbe Karte"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchen zwei Haltungen schießen Biathleten?",
+       "a": "Liegend und stehend",
+       "w": [
+        "Sitzend und stehend",
+        "Liegend und kniend",
+        "Laufend und liegend"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "Aus welcher Entfernung schießen Biathleten?",
+      "a": "50 Meter",
+      "w": [
+       "10 Meter",
+       "100 Meter",
+       "25 Meter"
+      ],
+      "x": "Die Scheiben sind liegend 45 mm und stehend 115 mm groß. Jeder Fehler kostet eine Strafrunde von 150 Metern oder eine Minute Zeitstrafe. Biathlon ist im deutschen Fernsehen ein Publikumsliebling, und Magdalena Neuner wurde zwölfmal Weltmeisterin.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "curling",
+     "e": "🥌",
+     "name": "Curling",
+     "fact": "Beim Curling gleitet ein schwerer Granitstein über das Eis, und die Spieler wischen das Eis mit Besen. Man nennt es „Schach auf dem Eis“.",
+     "qs": [
+      {
+       "q": "Wie nennt man Curling auch?",
+       "a": "Schach auf dem Eis",
+       "w": [
+        "Fußball auf dem Eis",
+        "Boxen auf dem Eis",
+        "Wintertennis"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Womit wischen Curlingspieler das Eis?",
+       "a": "Mit Besen",
+       "w": [
+        "Mit Hockeyschlägern",
+        "Mit Skiern",
+        "Mit den Händen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie schwer ist ein Curlingstein ungefähr?",
+       "a": "19 Kilo",
+       "w": [
+        "3 Kilo",
+        "8 Kilo",
+        "50 Kilo"
+       ],
+       "x": "Erlaubt sind höchstens 19,96 Kilo. Man schiebt ihn am Griff übers Eis.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "Woraus sind Curlingsteine gemacht?",
+      "a": "Aus schottischem Granit",
+      "w": [
+       "Aus Marmor",
+       "Aus isländischem Basalt",
+       "Aus kanadischem Kalkstein"
+      ],
+      "x": "Der Granit von der schottischen Insel Ailsa Craig nimmt fast kein Wasser auf und springt bei Stößen nicht. Ein Stein wiegt etwa 20 kg.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "bobsled",
+     "e": "🛷",
+     "name": "Bob",
+     "fact": "Im Bob rasen Athleten mit über 130 km/h in einem Schlitten durch eine Eisrinne.",
+     "qs": [
+      {
+       "q": "Worin fahren die Athleten beim Bob?",
+       "a": "In einem Schlitten",
+       "w": [
+        "Auf Skiern",
+        "Auf Schlittschuhen",
+        "Auf einem Fahrrad"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wo werden Bobrennen ausgetragen?",
+       "a": "In einer Eisrinne",
+       "w": [
+        "In einem Stadion",
+        "In einem Schwimmbad",
+        "Auf einer Straße"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Womit lenkt der Pilot einen Bob?",
+       "a": "Mit zwei Seilen",
+       "w": [
+        "Mit einem Autolenkrad",
+        "Mit der Bremse",
+        "Mit der Stimme"
+       ],
+       "x": "Er zieht an Griffen an zwei Seilen, und die vorderen Kufen drehen sich. Gebremst wird vom Letzten im Team.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "Welches Land ohne Schnee wurde 1988 im Bob berühmt?",
+      "a": "Jamaika",
+      "w": [
+       "Ägypten",
+       "Indien",
+       "Kenia"
+      ],
+      "x": "Die Jamaikaner trainierten mit einem Wagen und starteten in Calgary. Der Bob überschlug sich, doch das Team schob ihn unter Applaus ins Ziel. Der Film „Cool Runnings“ erzählt davon. Deutschland ist die erfolgreichste Bob-Nation.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "snowboard",
+     "e": "🏂",
+     "name": "Snowboard",
+     "fact": "Beim Snowboarden fährt man auf einem breiten Brett den Berg hinunter, die Füße quer festgeschnallt.",
+     "qs": [
+      {
+       "q": "Auf wie vielen Brettern fährt ein Snowboarder?",
+       "a": "Einem",
+       "w": [
+        "Zwei",
+        "Drei",
+        "Keinem"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wo fährt man Snowboard?",
+       "a": "Auf einer Schneepiste",
+       "w": [
+        "Auf dem Wasser",
+        "Auf Asphalt",
+        "Auf einer Eisbahn"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt die Rinne in U-Form für Snowboardtricks?",
+       "a": "Halfpipe",
+       "w": [
+        "Slalom",
+        "Big Air",
+        "Rink"
+       ],
+       "x": "Das heißt „halbes Rohr“. Die Fahrer fliegen mehrere Meter über die Kanten hinaus.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "Seit welchem Jahr ist Snowboard olympisch?",
+      "a": "1998",
+      "w": [
+       "1924",
+       "1980",
+       "2014"
+      ],
+      "x": "Snowboard kam 1998 in Nagano zu den Winterspielen, mit Halfpipe und Riesenslalom. Der US-Amerikaner Shaun White gewann später dreimal Olympia-Gold in der Halfpipe.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "skijump",
+     "e": "🎿",
+     "name": "Skispringen",
+     "fact": "Skispringer fliegen über 100 Meter weit, auf den größten Schanzen mehr als 250 Meter.",
+     "qs": [
+      {
+       "q": "Wovon springen Skispringer?",
+       "a": "Von einer Sprungschanze",
+       "w": [
+        "Von einem Sprungturm im Schwimmbad",
+        "Aus einem Flugzeug",
+        "Von einem Dach"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie weit fliegen Skispringer auf den größten Schanzen?",
+       "a": "Über 250 Meter",
+       "w": [
+        "10 Meter",
+        "2 Kilometer",
+        "Einen halben Meter"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo hat ein Skispringer im Flug die Arme?",
+       "a": "Am Körper",
+       "w": [
+        "Nach vorn gestreckt",
+        "Ausgebreitet wie Flügel",
+        "Über dem Kopf"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "Wie heißt der Stil mit den Skiern in V-Form?",
+      "a": "V-Stil",
+      "w": [
+       "Daniels-Stil",
+       "Parallelstil",
+       "Telemark"
+      ],
+      "x": "Der Schwede Jan Boklöv sprang ab 1985 so. Anfangs gab es Abzüge für den Stil, aber die Sprünge waren 10 % weiter, und heute springen alle so. Zum Jahreswechsel findet die Vierschanzentournee in Oberstdorf, Garmisch-Partenkirchen, Innsbruck und Bischofshofen statt.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Fitness und Kampfsport",
+   "items": [
+    {
+     "id": "warmup",
+     "e": "🤸",
+     "name": "Aufwärmen",
+     "fact": "Vor dem Training muss man sich immer aufwärmen: Das wärmt die Muskeln und hilft, Verletzungen zu vermeiden.",
+     "qs": [
+      {
+       "q": "Warum muss man sich vor dem Training aufwärmen?",
+       "a": "Um Verletzungen zu vermeiden",
+       "w": [
+        "Um müde zu werden",
+        "Um Hunger zu bekommen",
+        "Muss man nicht"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wann wärmt man sich auf?",
+       "a": "Vor dem Training",
+       "w": [
+        "Nach dem Schlafen",
+        "Abends",
+        "Nur nach einem Spiel"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Übung passt zum Aufwärmen?",
+       "a": "Armkreisen",
+       "w": [
+        "Eine schwere Hantel reißen",
+        "Ein Fallschirmsprung",
+        "Ein Marathon"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "Wozu dient das Auslaufen nach dem Training?",
+      "a": "Der Puls sinkt langsam, und die Muskeln erholen sich besser",
+      "w": [
+       "Es verbrennt mehr Fett",
+       "Die Schiedsrichter verlangen es",
+       "Es wärmt die Muskeln für morgen auf"
+      ],
+      "x": "Wer nach harter Anstrengung plötzlich stehen bleibt, dem kann schwindlig werden. Lockeres Traben oder Gehen hilft Herz und Gefäßen, zur Ruhe zu kommen.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "water",
+     "e": "🚰",
+     "name": "Wasser für Sportler",
+     "fact": "Beim Training verliert der Körper Wasser durch Schweiß. Darum müssen Sportler trinken.",
+     "qs": [
+      {
+       "q": "Warum müssen Sportler Wasser trinken?",
+       "a": "Der Körper verliert Wasser durch Schweiß",
+       "w": [
+        "Um schwerer zu werden",
+        "Der Schiedsrichter will es",
+        "Um nicht einzuschlafen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was trinkt man beim Training am besten?",
+       "a": "Wasser",
+       "w": [
+        "Limonade",
+        "Kaffee",
+        "Gar nichts"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was verliert der Körper beim Schwitzen außer Wasser?",
+       "a": "Salz",
+       "w": [
+        "Zucker",
+        "Vitamin A",
+        "Knochen"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "Wie viel Wasser kann ein Sportler in einer Stunde hartem Training in der Hitze verlieren?",
+      "a": "Bis zu 1–2 Liter",
+      "w": [
+       "Etwa 50 ml",
+       "Etwa 10 Liter",
+       "Etwa 5 Liter"
+      ],
+      "x": "Der Körper kühlt sich durch Schwitzen. Schon 2 % des Körpergewichts an Wasserverlust senken die Ausdauer, also muss man beim Training trinken.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "turnen",
+     "e": "🤸",
+     "name": "Turnvater Jahn",
+     "fact": "Friedrich Ludwig Jahn eröffnete 1811 in der Berliner Hasenheide den ersten öffentlichen Turnplatz. Er gilt als „Turnvater“ und führte Geräte wie Reck und Barren ein.",
+     "qs": [
+      {
+       "q": "Wo eröffnete Jahn 1811 den ersten öffentlichen Turnplatz?",
+       "a": "In der Berliner Hasenheide",
+       "w": [
+        "Im Englischen Garten in München",
+        "Auf der Hamburger Reeperbahn",
+        "Im Leipziger Zoo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie nennt man Friedrich Ludwig Jahn?",
+       "a": "Turnvater",
+       "w": [
+        "Sportkaiser",
+        "Laufkönig",
+        "Fußballgott"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie lautet der Wahlspruch der Turner mit den vier F?",
+       "a": "Frisch, fromm, fröhlich, frei",
+       "w": [
+        "Fleißig, flink, fair, fit",
+        "Furchtlos, fest, flott, fein",
+        "Früh, froh, frech, friedlich"
+       ],
+       "lv": 4,
+       "x": "Die vier F stehen im Turnerkreuz bis heute auf vielen Vereinsfahnen.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welche beiden Turngeräte führte Jahn ein?",
+      "a": "Reck und Barren",
+      "w": [
+       "Ringe und Trampolin",
+       "Schwebebalken und Pferdsprung",
+       "Seil und Keulen"
+      ],
+      "x": "Jahn wollte die Jugend nach der Niederlage gegen Napoleon kräftigen. Viele deutsche Sportvereine heißen bis heute „Turnverein“, kurz TV.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "judo",
+     "e": "🥋",
+     "name": "Judo",
+     "fact": "Judo kommt aus Japan. Der Name bedeutet „der sanfte Weg“: Man siegt durch Technik, nicht durch rohe Kraft.",
+     "qs": [
+      {
+       "q": "Wo wurde Judo erfunden?",
+       "a": "In Japan",
+       "w": [
+        "In Deutschland",
+        "In Indien",
+        "In Mexiko"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was bedeutet „Judo“?",
+       "a": "Der sanfte Weg",
+       "w": [
+        "Schneller Schlag",
+        "Eiserne Faust",
+        "Hoher Sprung"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer schuf 1882 das Judo?",
+       "a": "Jigoro Kano",
+       "w": [
+        "Masutatsu Oyama",
+        "Gichin Funakoshi",
+        "Morihei Ueshiba"
+       ],
+       "x": "Der Lehrer Kano nahm gefährliche Griffe aus dem alten Ringkampf und gründete die Schule Kodokan. Funakoshi verbreitete Karate, Ueshiba schuf Aikido.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "Wie übersetzt man „Judo“?",
+      "a": "„Der sanfte Weg“",
+      "w": [
+       "„Der Weg des Schwertes“",
+       "„Leere Hand“",
+       "„Die Kraft des Tigers“"
+      ],
+      "x": "Beim Judo wird die Kraft des Gegners gegen ihn selbst eingesetzt. Jigoro Kano gründete es 1882. Seit Tokio 1964 ist Judo olympisch.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "karate",
+     "e": "🥋",
+     "name": "Karate",
+     "fact": "Karate bedeutet „leere Hand“. Die Farbe des Gürtels zeigt das Können, und der höchste ist der schwarze.",
+     "qs": [
+      {
+       "q": "Was zeigt die Gürtelfarbe beim Karate?",
+       "a": "Das Können",
+       "w": [
+        "Das Alter",
+        "Die Lieblingsfarbe",
+        "Das Gewicht"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Karategürtel ist der höchste?",
+       "a": "Der schwarze",
+       "w": [
+        "Der weiße",
+        "Der gelbe",
+        "Der grüne"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Auf welcher japanischen Insel entstand Karate?",
+       "a": "Auf Okinawa",
+       "w": [
+        "Auf Hokkaido",
+        "Auf Shikoku",
+        "Auf Sado"
+       ],
+       "x": "Auf Okinawa verbanden sich einheimische Techniken und chinesische Kampfkunst.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "Wie übersetzt man „Karate“?",
+      "a": "„Leere Hand“",
+      "w": [
+       "„Der sanfte Weg“",
+       "„Blitzschlag“",
+       "„Der Weg des Kriegers“"
+      ],
+      "x": "Karate bedeutet „leere Hand“, also Kampf ohne Waffen. Anfangs bedeuteten die Schriftzeichen „chinesische Hand“; sie wurden in den 1930er Jahren geändert.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "fairplay",
+     "e": "🤝",
+     "name": "Fairplay",
+     "fact": "Fairplay heißt ehrlich spielen: den Gegner, den Schiedsrichter und die Regeln achten, auch wenn man verliert.",
+     "qs": [
+      {
+       "q": "Was ist Fairplay?",
+       "a": "Ehrlich spielen",
+       "w": [
+        "Schnell spielen",
+        "Ohne Schiedsrichter spielen",
+        "Um Geld spielen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was tut man nach einem Spiel im Sinne des Fairplay?",
+       "a": "Dem Gegner die Hand geben",
+       "w": [
+        "Wortlos gehen",
+        "Mit dem Schiedsrichter streiten",
+        "Den Ball mit nach Hause nehmen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was zeigt der Schiedsrichter einem Fußballer bei grobem Spiel?",
+       "a": "Eine Karte",
+       "w": [
+        "Eine Fahne",
+        "Eine Pfeife",
+        "Ein Buch"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "Wie heißt der internationale Preis für Sportsgeist?",
+      "a": "Fair-Play-Preis",
+      "w": [
+       "Ballon d'Or",
+       "Sport-Oscar",
+       "Davis Cup"
+      ],
+      "x": "Fair-Play-Preise bekommen Sportler, die aus Ehrlichkeit auf einen Sieg verzichten, etwa indem sie dem Gegner den Ball zurückgeben oder einem Gestürzten helfen.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Fußballstars",
+   "items": [
+    {
+     "id": "worldcup",
+     "e": "🏆",
+     "name": "Die Weltmeisterschaft",
+     "fact": "Die FIFA-Weltmeisterschaft findet seit 1930 alle vier Jahre statt. Brasilien hat sie am häufigsten gewonnen, fünfmal. 2026 wurde sie gemeinsam von den USA, Kanada und Mexiko ausgerichtet.",
+     "qs": [
+      {
+       "q": "Welche Mannschaft hat die meisten Weltmeistertitel?",
+       "a": "Brasilien",
+       "w": [
+        "Deutschland",
+        "Italien",
+        "Argentinien"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie oft findet die Fußball-WM statt?",
+       "a": "Alle vier Jahre",
+       "w": [
+        "Jedes Jahr",
+        "Alle zwei Jahre",
+        "Alle fünf Jahre"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Land richtete die Männer-WM 2018 aus?",
+       "a": "Russland",
+       "w": [
+        "Brasilien",
+        "Katar",
+        "Deutschland"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "Welches Land war Gastgeber und Sieger der ersten WM 1930?",
+      "a": "Uruguay",
+      "w": [
+       "Italien",
+       "Brasilien",
+       "England"
+      ],
+      "x": "Uruguay gewann im Finale 4:2 gegen Argentinien. Nur vier europäische Teams kamen, die Schiffsreise war zu lang. Deutschland wurde viermal Weltmeister: 1954, 1974, 1990 und 2014.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pele_maradona",
+     "e": "⚽",
+     "name": "Diego Maradona",
+     "fact": "Der Argentinier Diego Maradona führte seine Mannschaft 1986 zum WM-Titel. Gegen England erzielte er ein Tor mit der Hand und das „Tor des Jahrhunderts“.",
+     "qs": [
+      {
+       "q": "Welche Mannschaft führte Maradona 1986 zum WM-Titel?",
+       "a": "Argentinien",
+       "w": [
+        "Brasilien",
+        "Italien",
+        "Spanien"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie nannte Maradona sein Handtor gegen England 1986?",
+       "a": "„Die Hand Gottes“",
+       "w": [
+        "„Die goldene Hand“",
+        "„Der Fehler des Schiris“",
+        "„Das Wunder von Mexiko“"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Für welchen italienischen Verein spielte Diego Maradona?",
+       "a": "Für Neapel",
+       "w": [
+        "Für Juventus",
+        "Für Mailand",
+        "Für Rom"
+       ],
+       "x": "Mit ihm wurde Neapel zum ersten Mal italienischer Meister. Heute heißt das Stadion dort nach ihm.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "Welche Rückennummer trug Diego Maradona?",
+      "a": "10",
+      "w": [
+       "7",
+       "9",
+       "11"
+      ],
+      "x": "Im Finale 1986 schlug Argentinien die Bundesrepublik Deutschland 3:2. Die Nummer 10 gehört dem großen Spielmacher, getragen von Pelé, Maradona, Messi und Zidane.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "offside",
+     "e": "🚩",
+     "name": "Abseits",
+     "fact": "Abseits ist die komplizierteste Fußballregel. Man darf keinen Pass annehmen, wenn man näher am gegnerischen Tor ist als der Ball und der vorletzte Abwehrspieler.",
+     "qs": [
+      {
+       "q": "Was hebt der Schiedsrichterassistent bei Abseits?",
+       "a": "Eine Fahne",
+       "w": [
+        "Eine Gelbe Karte",
+        "Eine Pfeife",
+        "Die Hand mit dem Ball"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Karte zeigt der Schiedsrichter bei einem Platzverweis?",
+       "a": "Die Rote Karte",
+       "w": [
+        "Die Gelbe Karte",
+        "Die Grüne Karte",
+        "Die Blaue Karte"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher Spielfeldhälfte kann man im Abseits stehen?",
+       "a": "In der gegnerischen",
+       "w": [
+        "In der eigenen",
+        "In beiden",
+        "Nur in der Mitte"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "Gibt es Abseits, wenn man den Ball direkt von einem Einwurf bekommt?",
+      "a": "Nein, beim Einwurf gibt es kein Abseits",
+      "w": [
+       "Ja, wie bei jedem Pass",
+       "Nur im Strafraum",
+       "Nur in der zweiten Halbzeit"
+      ],
+      "x": "Abseits zählt nicht, wenn der Ball direkt von einem Einwurf, Abstoß oder Eckstoß kommt. Mannschaften nutzen das mit langen Einwürfen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "var",
+     "e": "📺",
+     "name": "Videobeweis",
+     "fact": "Seit 2018 hilft der Videoschiedsrichter, der VAR, den Schiedsrichtern bei der WM. Davor gab es schon die Torlinientechnik, die meldet, ob der Ball drin war.",
+     "qs": [
+      {
+       "q": "Wozu dient der VAR im Fußball?",
+       "a": "Der Schiedsrichter prüft strittige Szenen im Video",
+       "w": [
+        "Er zählt die gelaufenen Kilometer",
+        "Er zeigt dem Publikum Wiederholungen",
+        "Er stoppt die Zeit"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Seit welcher WM wird der VAR eingesetzt?",
+       "a": "Russland 2018",
+       "w": [
+        "Deutschland 2006",
+        "Südafrika 2010",
+        "Katar 2022"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welches Zeichen macht der Schiedsrichter, bevor er sich das Video ansieht?",
+       "a": "Er malt ein Rechteck",
+       "w": [
+        "Er hebt zwei Finger",
+        "Er zupft sich am Ohr",
+        "Er schwenkt eine Fahne"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "Welches umstrittene Tor aus dem WM-Finale 1966 wird bis heute diskutiert?",
+      "a": "Geoff Hursts Schuss an die Latte gegen Deutschland",
+      "w": [
+       "Pelés Tor gegen Schweden",
+       "Zidanes Kopfstoß",
+       "Ein Eigentor von Lew Jaschin"
+      ],
+      "x": "Im Finale England gegen die Bundesrepublik 1966 prallte Hursts Schuss von der Latte nach unten. Der sowjetische Linienrichter Tofiq Bahramov gab das Tor. England gewann 4:2. In Deutschland heißt es bis heute „Wembley-Tor“.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "penalty",
+     "e": "🥅",
+     "name": "Elfmeter",
+     "fact": "Ein Elfmeter wird nach einem Foul im Strafraum aus 11 Metern geschossen. Elfmeterschießen entscheidet unentschiedene Pokalspiele.",
+     "qs": [
+      {
+       "q": "Aus welcher Entfernung wird ein Elfmeter geschossen?",
+       "a": "11 Meter",
+       "w": [
+        "9 Meter",
+        "16 Meter",
+        "20 Meter"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie wird ein unentschiedenes Pokalfinale entschieden, wenn die Verlängerung nicht reicht?",
+       "a": "Durch Elfmeterschießen",
+       "w": [
+        "Durch Münzwurf",
+        "Durch ein Wiederholungsspiel",
+        "Die Heimmannschaft gewinnt"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie viele Spieler dürfen beim Elfmeter das Tor hüten?",
+       "a": "Nur der Torwart",
+       "w": [
+        "Torwart und Verteidiger",
+        "Die ganze Mannschaft",
+        "Niemand"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "Wie nennt man einen Elfmeter, der weich und hoch in die Tormitte gelupft wird?",
+      "a": "Panenka",
+      "w": [
+       "Fallrückzieher",
+       "Bananenflanke",
+       "Hackentrick"
+      ],
+      "x": "Im EM-Finale 1976 lupfte der Tscheche Antonín Panenka den Ball gegen Sepp Maier in die Mitte, während der Torwart zur Seite sprang. Die Tschechoslowakei schlug Deutschland und wurde Europameister.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "prinz",
+     "e": "⚽",
+     "name": "Birgit Prinz",
+     "fact": "Birgit Prinz aus Frankfurt wurde mit der deutschen Frauen-Nationalmannschaft 2003 und 2007 Weltmeisterin. Dreimal wurde sie Weltfußballerin.",
+     "qs": [
+      {
+       "q": "In welchen Jahren wurden die deutschen Fußballfrauen Weltmeisterinnen?",
+       "a": "2003 und 2007",
+       "w": [
+        "1990 und 2014",
+        "1954 und 1974",
+        "2011 und 2019"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie oft wurde Birgit Prinz Weltfußballerin?",
+       "a": "Dreimal",
+       "w": [
+        "Einmal",
+        "Zehnmal",
+        "Nie"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Mit welchem Verein gewann Birgit Prinz dreimal den UEFA-Frauenpokal?",
+       "a": "Mit dem 1. FFC Frankfurt",
+       "w": [
+        "Mit dem VfL Wolfsburg",
+        "Mit Bayern München",
+        "Mit Turbine Potsdam"
+       ],
+       "lv": 4,
+       "x": "Der Frankfurter Verein siegte 2002, 2006 und 2008. Heute spielt dort Eintracht Frankfurt.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was war das Besondere an Deutschlands WM-Sieg der Frauen 2007?",
+      "a": "Die Mannschaft kassierte im ganzen Turnier kein Gegentor",
+      "w": [
+       "Sie gewann jedes Spiel im Elfmeterschießen",
+       "Sie spielte nur mit zehn Spielerinnen",
+       "Das Finale fand in Berlin statt"
+      ],
+      "x": "Im Finale 2007 schlug Deutschland Brasilien 2:0, und Torhüterin Nadine Angerer hielt einen Elfmeter von Marta. 2003 entschied Nia Künzer das Finale gegen Schweden mit einem Golden Goal.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Sommersport",
+   "items": [
+    {
+     "id": "boxing",
+     "e": "🥊",
+     "name": "Boxen",
+     "fact": "Boxer kämpfen mit Handschuhen in einem Ring, in Runden von drei Minuten. Muhammad Ali beschrieb sich so: „Schwebe wie ein Schmetterling, stich wie eine Biene“.",
+     "qs": [
+      {
+       "q": "Wie heißt der Ort, an dem Boxer kämpfen?",
+       "a": "Ring",
+       "w": [
+        "Tatami",
+        "Matte",
+        "Bahn"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Boxer sagte „Schwebe wie ein Schmetterling, stich wie eine Biene“?",
+       "a": "Muhammad Ali",
+       "w": [
+        "Mike Tyson",
+        "Joe Frazier",
+        "Floyd Mayweather"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie lange dauert eine Runde beim Boxen der Männer?",
+       "a": "Drei Minuten",
+       "w": [
+        "Eine Minute",
+        "Fünf Minuten",
+        "Zehn Minuten"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Was ist ein K.-o. beim Boxen?",
+      "a": "Der Boxer kann nach dem Anzählen bis zehn nicht weiterkämpfen",
+      "w": [
+       "Ein Tiefschlag mit Disqualifikation",
+       "Ein Unentschieden nach Punkten",
+       "Ein Abbruch wegen eines Cuts"
+      ],
+      "x": "Steht ein Boxer nicht auf, bevor der Ringrichter bis zehn gezählt hat, ist er k. o. Beim technischen K.-o. wird der Kampf abgebrochen, weil ein Boxer klar unterlegen oder verletzt ist. Max Schmeling war 1930 der erste Deutsche als Schwergewichtsweltmeister.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "fencing",
+     "e": "🤺",
+     "name": "Fechten",
+     "fact": "Beim Fechten gibt es drei Waffen: Degen, Florett und Säbel. Treffer werden elektronisch angezeigt. Fechten ist seit 1896 bei allen Spielen dabei.",
+     "qs": [
+      {
+       "q": "Was ist keine Fechtwaffe?",
+       "a": "Der Dolch",
+       "w": [
+        "Der Degen",
+        "Das Florett",
+        "Der Säbel"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie werden Treffer im modernen Fechten erkannt?",
+       "a": "Elektronisch, mit Kabeln und Sensoren",
+       "w": [
+        "Mit bloßem Auge des Kampfrichters",
+        "Mit Kreidespuren",
+        "Am Schrei des Fechters"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was schützt beim Fechten das Gesicht?",
+       "a": "Eine Maske aus Drahtgeflecht",
+       "w": [
+        "Ein Ritterhelm mit Visier",
+        "Eine Brille",
+        "Ein Schal"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Mit welcher Waffe zählt ein Treffer am ganzen Körper, sogar am Fuß?",
+      "a": "Mit dem Degen",
+      "w": [
+       "Mit dem Florett",
+       "Mit dem Säbel",
+       "Mit allen dreien"
+      ],
+      "x": "Beim Degen ist der ganze Körper Trefffläche. Beim Florett zählen nur Treffer am Rumpf, beim Säbel nur oberhalb der Hüfte, und auch Hiebe zählen. Tauberbischofsheim war lange eine Hochburg des deutschen Fechtens.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "cycling",
+     "e": "🚴",
+     "name": "Tour de France",
+     "fact": "Die Tour de France ist das berühmteste Radrennen: etwa 3.500 km über Frankreichs Straßen in drei Wochen. Der Führende trägt das Gelbe Trikot.",
+     "qs": [
+      {
+       "q": "Welche Farbe hat das Trikot des Führenden der Tour de France?",
+       "a": "Gelb",
+       "w": [
+        "Rot",
+        "Grün",
+        "Rosa"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie lange dauert die Tour de France?",
+       "a": "Etwa drei Wochen",
+       "w": [
+        "Einen Tag",
+        "Eine Woche",
+        "Zwei Monate"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Auf welcher berühmten Straße in Paris endet die Tour de France meistens?",
+       "a": "Auf den Champs-Élysées",
+       "w": [
+        "Auf dem Kurfürstendamm",
+        "Auf dem Montmartre",
+        "Auf der Fifth Avenue"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Was bedeutet das gepunktete Trikot bei der Tour de France?",
+      "a": "Bester Bergfahrer",
+      "w": [
+       "Bester junger Fahrer",
+       "Bester Sprinter",
+       "Fahrer mit dem meisten Pech"
+      ],
+      "x": "Das weiße Trikot mit roten Punkten trägt der „Bergkönig“ mit den meisten Punkten an Anstiegen. Grün bekommt der beste Sprinter, Weiß der beste junge Fahrer.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "weightlifting",
+     "e": "🏋️",
+     "name": "Gewichtheben",
+     "fact": "Gewichtheber treten in zwei Disziplinen an: Reißen und Stoßen. Es gewinnt, wer mit seinen besten Versuchen die höchste Summe schafft.",
+     "qs": [
+      {
+       "q": "Aus welchen zwei Disziplinen besteht olympisches Gewichtheben?",
+       "a": "Reißen und Stoßen",
+       "w": [
+        "Bankdrücken und Kniebeuge",
+        "Werfen und Fangen",
+        "Hoch und runter"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie heißt das Sportgerät des Gewichthebers?",
+       "a": "Langhantel",
+       "w": [
+        "Kettlebell",
+        "Keule",
+        "Kugel"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was reiben sich Gewichtheber auf die Hände?",
+       "a": "Magnesia",
+       "w": [
+        "Öl",
+        "Seife",
+        "Wachs"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Welcher sowjetische Gewichtheber wurde nach den Spielen 1960 „stärkster Mann der Welt“ genannt?",
+      "a": "Juri Wlassow",
+      "w": [
+       "Wassili Alexejew",
+       "Leonid Schabotinski",
+       "David Rigert"
+      ],
+      "x": "Juri Wlassow siegte 1960 in Rom. 1964 verlor er gegen Leonid Schabotinski, und Wassili Alexejew gewann 1972 und 1976. Matthias Steiner wurde 2008 in Peking Olympiasieger im Superschwergewicht.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rowing",
+     "e": "🚣",
+     "name": "Rudern",
+     "fact": "Beim Rudern sitzen die Athleten mit dem Rücken zur Fahrtrichtung und ziehen die Riemen in langen, schmalen Booten. Die olympische Strecke ist 2.000 Meter lang.",
+     "qs": [
+      {
+       "q": "Wohin schauen Ruderer?",
+       "a": "Nach hinten, mit dem Rücken zum Ziel",
+       "w": [
+        "Zum Ziel",
+        "Sie stehen",
+        "Sie liegen auf einem Brett"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie lang ist die olympische Ruderstrecke?",
+       "a": "2.000 Meter",
+       "w": [
+        "500 Meter",
+        "1.000 Meter",
+        "10 Kilometer"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Wer sitzt beim Achter mit dem Gesicht zu den Ruderern und gibt Kommandos?",
+       "a": "Der Steuermann",
+       "w": [
+        "Der Schlagmann",
+        "Der Trainer",
+        "Der Bootsbauer"
+       ],
+       "x": "Er hält den Kurs und treibt das Team an. Der Schlagmann ist der Ruderer, nach dem sich die anderen richten.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Welche zwei Universitäten tragen jedes Frühjahr ein Achterrennen auf der Themse aus?",
+      "a": "Oxford und Cambridge",
+      "w": [
+       "Harvard und Yale",
+       "Sorbonne und Bologna",
+       "Heidelberg und Tübingen"
+      ],
+      "x": "Das Rennen Oxford gegen Cambridge gibt es fast jedes Jahr seit 1829, über etwa 6,8 km zwischen Putney und Mortlake. Der Deutschland-Achter gewann olympisches Gold 1960, 1968, 1988, 2012 und mehr.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "pentathlon",
+     "e": "🎯",
+     "name": "Moderner Fünfkampf",
+     "fact": "Der Moderne Fünfkampf wurde von Pierre de Coubertin erfunden, dem Gründer der modernen Spiele. Er verbindet Fechten, Schwimmen, Reiten, Laufen und Schießen: die Fähigkeiten eines Meldeoffiziers.",
+     "qs": [
+      {
+       "q": "Wer erfand den Modernen Fünfkampf?",
+       "a": "Pierre de Coubertin",
+       "w": [
+        "Juan Antonio Samaranch",
+        "Jacques Rogge",
+        "Avery Brundage"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche Disziplin des Modernen Fünfkampfs wird durch einen Hindernislauf ersetzt?",
+       "a": "Das Reiten",
+       "w": [
+        "Das Schwimmen",
+        "Das Schießen",
+        "Das Fechten"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Wie viele Disziplinen hat der Moderne Fünfkampf?",
+       "a": "Fünf",
+       "w": [
+        "Drei",
+        "Sieben",
+        "Zehn"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Auf welcher Idee beruht der Moderne Fünfkampf?",
+      "a": "Ein Meldeoffizier durchquert feindliches Gebiet",
+      "w": [
+       "Ein Jäger verfolgt einen Hirsch",
+       "Ein antiker griechischer Athlet",
+       "Ein Ritter im Turnier"
+      ],
+      "x": "Nach Coubertins Idee musste ein Offizier ein fremdes Pferd reiten, mit dem Degen kämpfen, schießen, einen Fluss durchschwimmen und laufen. Ab 2028 weicht das Reiten einem Hindernislauf.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Kuriose Sportarten",
+   "items": [
+    {
+     "id": "f1",
+     "e": "🏎️",
+     "name": "Formel 1",
+     "fact": "Die Formel 1 ist die schnellste Rundstreckenserie. Die Autos fahren über 350 km/h. Den Rekord von 7 Titeln halten Michael Schumacher und Lewis Hamilton.",
+     "qs": [
+      {
+       "q": "Wie viele Formel-1-Titel haben die Rekordhalter Schumacher und Hamilton jeweils?",
+       "a": "7",
+       "w": [
+        "3",
+        "5",
+        "10"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie nennt man ein Formel-1-Auto oft?",
+       "a": "Monoposto",
+       "w": [
+        "Kart",
+        "Buggy",
+        "Cabrio"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie nennt man in der Formel 1 den Halt zum Reifenwechsel?",
+       "a": "Boxenstopp",
+       "w": [
+        "Auszeit",
+        "Halbzeit",
+        "Raststätte"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "Welche Flagge wird den Fahrern im Ziel gezeigt?",
+      "a": "Die karierte Flagge",
+      "w": [
+       "Rot",
+       "Gelb",
+       "Blau"
+      ],
+      "x": "Die karierte Flagge zeigt das Ende. Rot bricht das Rennen ab, Gelb warnt vor Gefahr und verbietet Überholen, Blau fordert auf, ein schnelleres Auto vorbeizulassen. Deutsche Weltmeister sind Michael Schumacher, Sebastian Vettel und Nico Rosberg.",
+      "lv": 1
+     }
+    },
+    {
+     "id": "sumo",
+     "e": "🍙",
+     "name": "Sumo",
+     "fact": "Sumo ist der japanische Ringkampf in einem Kreis. Wer den Boden mit etwas anderem als den Fußsohlen berührt oder den Kreis verlässt, verliert. Der höchste Rang heißt Yokozuna.",
+     "qs": [
+      {
+       "q": "In welchem Land entstand Sumo?",
+       "a": "Japan",
+       "w": [
+        "China",
+        "Korea",
+        "Mongolei"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie verliert man beim Sumo?",
+       "a": "Man berührt den Boden mit etwas anderem als den Füßen oder verlässt den Kreis",
+       "w": [
+        "Nach drei Ohrfeigen",
+        "Nach zwei Stürzen",
+        "Wenn man eine Minute nicht angreift"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was werfen Sumoringer vor dem Kampf in den Ring?",
+       "a": "Salz",
+       "w": [
+        "Reis",
+        "Sand",
+        "Blumen"
+       ],
+       "x": "Nach altem Brauch vertreibt Salz böse Geister vom Kampfplatz.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "Wie heißt der höchste Rang im Sumo?",
+      "a": "Yokozuna",
+      "w": [
+       "Shogun",
+       "Samurai",
+       "Sensei"
+      ],
+      "x": "Yokozuna heißt „großer Meister“ und trägt ein dickes Seil um die Hüfte. Der Rang gilt auf Lebenszeit, doch ein Yokozuna muss zurücktreten, wenn er nicht mehr gewinnt. Viele neuere Yokozuna stammen aus der Mongolei.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "golf",
+     "e": "⛳",
+     "name": "Golf",
+     "fact": "Beim Golf muss man den Ball mit möglichst wenigen Schlägen ins Loch bringen. Golf kommt aus Schottland. 1971 schlug der Astronaut Alan Shepard einen Golfball auf dem Mond.",
+     "qs": [
+      {
+       "q": "Welches Land gilt als Heimat des Golfs?",
+       "a": "Schottland",
+       "w": [
+        "Irland",
+        "USA",
+        "Niederlande"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo schlug ein Astronaut 1971 einen Golfball?",
+       "a": "Auf dem Mond",
+       "w": [
+        "Auf der ISS",
+        "Auf dem Mars",
+        "In einem Flugzeug"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie viele Löcher hat ein voller Golfplatz?",
+       "a": "18",
+       "w": [
+        "9",
+        "12",
+        "24"
+       ],
+       "x": "So war der alte Platz von St Andrews in Schottland angelegt, und seit dem 18. Jahrhundert wurde die Zahl zur Regel.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "Wie nennt man es, wenn man das Loch mit einem einzigen Schlag trifft?",
+      "a": "Hole-in-one",
+      "w": [
+       "Birdie",
+       "Eagle",
+       "Par"
+      ],
+      "x": "Ein Birdie ist ein Schlag unter Par, ein Eagle zwei, und Par ist die vorgesehene Schlagzahl für ein Loch. Golf kehrte 2016 in Rio nach 112 Jahren zu den Olympischen Spielen zurück. Bernhard Langer gewann zweimal das Masters.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rugby",
+     "e": "🏉",
+     "name": "Rugby",
+     "fact": "Rugby entstand im 19. Jahrhundert an einer englischen Schule in der Stadt Rugby. Der Sage nach nahm der Schüler William Webb Ellis bei einem Fußballspiel den Ball in die Hände und rannte los.",
+     "qs": [
+      {
+       "q": "Welche Form hat ein Rugbyball?",
+       "a": "Oval",
+       "w": [
+        "Rund",
+        "Eckig",
+        "Flach"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Woher kommt der Name „Rugby“?",
+       "a": "Von einer englischen Schule in der Stadt Rugby",
+       "w": [
+        "Vom Namen des Erfinders",
+        "Vom Wort „brechen“",
+        "Vom schottischen Wort für „Ball“"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welchen Tanz zeigt Neuseelands Rugbyteam vor dem Spiel?",
+       "a": "Den Haka",
+       "w": [
+        "Die Samba",
+        "Die Polka",
+        "Den Schuhplattler"
+       ],
+       "x": "Das ist ein Tanz der Maori mit Stampfen und Rufen. So begrüßte man Gäste und auch Feinde.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Wohin darf man den Ball beim Rugby nicht zum Mitspieler passen?",
+      "a": "Nach vorn",
+      "w": [
+       "Nach hinten",
+       "Zur Seite",
+       "Nach oben"
+      ],
+      "x": "Beim Rugby passt man nur nach hinten oder zur Seite. Nach vorn kommt der Ball durch Laufen oder Kicken. Das ist ein großer Unterschied zum American Football, der aus dem Rugby entstand.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cricket",
+     "e": "🏏",
+     "name": "Cricket",
+     "fact": "Cricket ist ein Schlagballspiel, beliebt in England, Indien und Australien. Seine längste Form, das Test Match, dauert bis zu fünf Tage.",
+     "qs": [
+      {
+       "q": "Wie lange kann ein Test Match im Cricket dauern?",
+       "a": "Bis zu fünf Tage",
+       "w": [
+        "Anderthalb Stunden",
+        "Einen Tag",
+        "Zwei Wochen"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In welchem Land ist Cricket der beliebteste Sport?",
+       "a": "Indien",
+       "w": [
+        "China",
+        "Deutschland",
+        "USA"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Womit schlägt man beim Cricket den Ball?",
+       "a": "Mit einem flachen Schlagholz",
+       "w": [
+        "Mit einem Tennisschläger",
+        "Mit einem Hockeyschläger",
+        "Mit einem Queue"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "Wie heißt der Mittelstreifen des Cricketfelds, an dem die Schlagleute stehen?",
+      "a": "Pitch",
+      "w": [
+       "Bahn",
+       "Ring",
+       "Boxengasse"
+      ],
+      "x": "Der Pitch ist ein etwa 20 m langer Streifen mit kurzem Gras und einem Tor, dem Wicket, an jedem Ende. Der Werfer wirft den Ball auf das Wicket, und der Schlagmann versucht, ihn zu treffen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "esports",
+     "e": "🎮",
+     "name": "E-Sport",
+     "fact": "E-Sport sind Wettkämpfe in Videospielen. Turniere füllen Stadien und verteilen Millionen an Preisgeld.",
+     "qs": [
+      {
+       "q": "Was ist E-Sport?",
+       "a": "Turniere in Videospielen",
+       "w": [
+        "Roboterwettkämpfe",
+        "Drohnenrennen",
+        "Fernschach"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Firma macht das Spiel Dota 2?",
+       "a": "Valve",
+       "w": [
+        "Nintendo",
+        "Microsoft",
+        "Sony"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Worauf spielen Profis Dota 2?",
+       "a": "Am Computer",
+       "w": [
+        "Am Spielautomaten",
+        "Am Fernseher mit Fernbedienung",
+        "Am Taschenrechner"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Zu welchem Spiel gehört das Turnier The International mit zig Millionen Preisgeld?",
+      "a": "Dota 2",
+      "w": [
+       "Tetris",
+       "Online-Schach",
+       "Minecraft"
+      ],
+      "x": "The International von Dota 2 gibt es seit 2011. 2021 lag das Preisgeld über 40 Millionen Dollar, ein E-Sport-Rekord. In Köln findet jedes Jahr die Gamescom statt, eine der größten Spielemessen der Welt.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Paralympics und neue Sportarten",
+   "n": 1,
+   "items": [
+    {
+     "id": "paralympics",
+     "e": "🦽",
+     "name": "Paralympische Spiele",
+     "fact": "Die Paralympics finden gleich nach den Olympischen Spielen in derselben Stadt statt. Der Arzt Ludwig Guttmann, der verwundete Soldaten behandelte, hatte die Idee.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wer tritt bei den Paralympics an?",
+       "a": "Sportler mit Behinderung",
+       "w": [
+        "Nur Leute über fünfzig",
+        "Nur Schulkinder",
+        "Nur Trainer"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wann finden die Paralympics statt?",
+       "a": "Nach den Olympischen Spielen",
+       "w": [
+        "Vor den Olympischen Spielen",
+        "Alle hundert Jahre",
+        "Jeden Monat"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie hießen die Wettkämpfe von 1948, aus denen die Paralympics entstanden?",
+      "a": "Stoke Mandeville Games",
+      "w": [
+       "Goodwill Games",
+       "Highland Games",
+       "Universiade"
+      ],
+      "lv": 4,
+      "x": "Sie fanden im englischen Krankenhaus Stoke Mandeville statt, am Eröffnungstag der Spiele von London. Guttmann war als Jude aus Breslau geflohen."
+     }
+    },
+    {
+     "id": "climbing",
+     "e": "🧗",
+     "name": "Sportklettern",
+     "fact": "Klettern wurde in Tokio olympisch. Die Schnellsten erklimmen eine 15 Meter hohe Wand in weniger als fünf Sekunden.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Woran klettern Sportler bei Wettkämpfen hoch?",
+       "a": "An einer Wand mit Griffen",
+       "w": [
+        "An einem Seil",
+        "An einer Leiter",
+        "An einem Netz"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was reiben sich Kletterer auf die Hände?",
+       "a": "Magnesia",
+       "w": [
+        "Mehl",
+        "Sand",
+        "Zucker"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie heißt das Klettern an niedrigen Felsen ohne Seil?",
+      "a": "Bouldern",
+      "w": [
+       "Tauchen",
+       "Curling",
+       "Slacklinen"
+      ],
+      "lv": 4,
+      "x": "Es kommt vom englischen „boulder“, Felsblock. Stürzen ist nicht schlimm, unten liegen dicke Matten."
+     }
+    },
+    {
+     "id": "skateboard",
+     "e": "🛹",
+     "name": "Skateboarden",
+     "fact": "Surfer in Kalifornien erfanden das Skateboard, um auch ohne Wellen zu fahren. Seit 2021 ist es olympisch.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Worauf fährt ein Skater?",
+       "a": "Auf einem Brett mit Rollen",
+       "w": [
+        "Auf einem Schlittschuh",
+        "Auf einem Ski",
+        "Auf einem Reifen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wozu erfanden Surfer das Skateboard?",
+       "a": "Um ohne Wellen zu fahren",
+       "w": [
+        "Um zur Arbeit zu kommen",
+        "Um Boote zu ziehen",
+        "Um Lasten zu rollen"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie heißt der Sprung mit dem Skateboard ohne Hilfe der Hände?",
+      "a": "Ollie",
+      "w": [
+       "Axel",
+       "Dribbling",
+       "Slalom"
+      ],
+      "lv": 4,
+      "x": "Der Trick trägt den Spitznamen von Alan Gelfand, der ihn Ende der 1970er erfand."
+     }
+    },
+    {
+     "id": "surfing",
+     "e": "🏄",
+     "name": "Surfen",
+     "fact": "Surfen entstand in Polynesien, und auf Hawaii ritten sogar Könige auf den Wellen. Die größten gesurften Wellen sind über 25 Meter hoch.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Worauf gleitet ein Surfer?",
+       "a": "Auf einem Brett",
+       "w": [
+        "Auf einer Matratze",
+        "Auf einem Fass",
+        "Auf einem Boot"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Auf welchen Inseln war Surfen ein Sport der Könige?",
+       "a": "Auf Hawaii",
+       "w": [
+        "Auf den Kanaren",
+        "Auf den Balearen",
+        "Auf Malta"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Vor der Küste welches Landes wurden die höchsten Wellen der Welt gesurft?",
+      "a": "Vor Portugal",
+      "w": [
+       "Vor Norwegen",
+       "Vor Griechenland",
+       "Vor Japan"
+      ],
+      "lv": 4,
+      "x": "Bei Nazaré verstärkt eine Schlucht im Meer die Wellen. Dort stellte der Nürnberger Sebastian Steudtner einen Weltrekord auf."
+     }
+    },
+    {
+     "id": "badminton",
+     "e": "🏸",
+     "name": "Badminton",
+     "fact": "Ein Federball kann beim Badminton schneller als 400 Kilometer pro Stunde fliegen. Kein Ball in einem Schlägersport ist schneller.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was schlägt man beim Badminton übers Netz?",
+       "a": "Einen Federball",
+       "w": [
+        "Einen Puck",
+        "Einen Tennisball",
+        "Einen Ring"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Woraus sind die besten Federbälle für Turniere?",
+       "a": "Aus Gänsefedern",
+       "w": [
+        "Aus Gummi",
+        "Aus Stoff",
+        "Aus Holz"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wonach ist Badminton benannt?",
+      "a": "Nach einem englischen Landsitz",
+      "w": [
+       "Nach einer indischen Stadt",
+       "Nach seinem Erfinder",
+       "Nach einer Vogelart"
+      ],
+      "lv": 4,
+      "x": "In den 1870ern zeigte man Gästen in Badminton House, dem Sitz des Herzogs von Beaufort, ein Spiel aus Indien."
+     }
+    },
+    {
+     "id": "breaking",
+     "e": "🕺",
+     "name": "Breaking",
+     "fact": "Breakdance entstand in den 1970ern auf den Straßen von New York. 2024 kämpften die Tänzer in Paris erstmals um olympische Medaillen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was machen die Teilnehmer beim Breaking?",
+       "a": "Tanzen",
+       "w": [
+        "Laufen",
+        "Schwimmen",
+        "Schießen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher Stadt entstand der Breakdance?",
+       "a": "In New York",
+       "w": [
+        "In Paris",
+        "In Tokio",
+        "In Rio de Janeiro"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie nennt man Breakdancer?",
+      "a": "B-Boys und B-Girls",
+      "w": [
+       "Rocker",
+       "Pfadfinder",
+       "Eiskunstläufer"
+      ],
+      "lv": 3,
+      "x": "Das „B“ kommt von „Break“: Getanzt wurde zum Schlagzeugteil, den der DJ immer wieder abspielte."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Sportgeschichten",
+   "n": 1,
+   "items": [
+    {
+     "id": "owens",
+     "e": "🏃",
+     "name": "Jesse Owens",
+     "fact": "Bei den Spielen 1936 in Berlin gewann der schwarze US-Läufer Jesse Owens vor Hitlers Augen vier Goldmedaillen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wie viele Goldmedaillen gewann Jesse Owens 1936?",
+       "a": "Vier",
+       "w": [
+        "Eine",
+        "Zwei",
+        "Acht"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In welcher Stadt fanden die Olympischen Sommerspiele 1936 statt?",
+       "a": "In Berlin",
+       "w": [
+        "In London",
+        "In Rom",
+        "In Moskau"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welcher deutsche Weitspringer gratulierte Jesse Owens als Erster?",
+      "a": "Luz Long",
+      "w": [
+       "Max Schmeling",
+       "Armin Hary",
+       "Carl Kaufmann"
+      ],
+      "lv": 4,
+      "x": "Long umarmte ihn nach dem letzten Sprung, und sie gingen Arm in Arm davon. Der Leipziger fiel im Zweiten Weltkrieg."
+     }
+    },
+    {
+     "id": "nadia",
+     "e": "🤸",
+     "name": "Nadia Comăneci",
+     "fact": "Mit 14 Jahren bekam die Rumänin Nadia Comăneci als erste Turnerin bei Olympia die Traumnote 10.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welcher Sportart bekam Nadia Comăneci die Note 10?",
+       "a": "Im Turnen",
+       "w": [
+        "Im Schwimmen",
+        "Im Turmspringen",
+        "Im Eiskunstlauf"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Aus welchem Land kam die Turnerin Nadia Comăneci?",
+       "a": "Aus Rumänien",
+       "w": [
+        "Aus Bulgarien",
+        "Aus Ungarn",
+        "Aus Polen"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Was zeigte die Anzeigetafel 1976 statt der ersten 10 für Nadia Comăneci?",
+      "a": "1,00",
+      "w": [
+       "0,00",
+       "9,99",
+       "100"
+      ],
+      "lv": 4,
+      "x": "Die Tafel konnte keine vier Ziffern zeigen: Niemand hatte mit einer 10,00 gerechnet."
+     }
+    },
+    {
+     "id": "bikila",
+     "e": "🦶",
+     "name": "Abebe Bikila",
+     "fact": "Der Äthiopier Abebe Bikila gewann 1960 in Rom den olympischen Marathon barfuß. Vier Jahre später siegte er wieder, diesmal mit Schuhen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was trug Abebe Bikila beim Marathon in Rom nicht?",
+       "a": "Schuhe",
+       "w": [
+        "Ein Trikot",
+        "Eine Nummer",
+        "Eine Hose"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Aus welchem Land kam der Marathonläufer Abebe Bikila?",
+       "a": "Aus Äthiopien",
+       "w": [
+        "Aus Kenia",
+        "Aus Ägypten",
+        "Aus Marokko"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Woran wurde Abebe Bikila rund sechs Wochen vor seinem Sieg 1964 operiert?",
+      "a": "Am Blinddarm",
+      "w": [
+       "An einem Zahn",
+       "Am Knie",
+       "An den Mandeln"
+      ],
+      "lv": 4,
+      "x": "In Tokio gewann er trotzdem mit Weltbestzeit und machte im Ziel gleich Gymnastik."
+     }
+    },
+    {
+     "id": "miracle80",
+     "e": "🏒",
+     "name": "Wunder auf dem Eis",
+     "fact": "1980 schlug eine Mannschaft aus US-Studenten die gefürchtete Auswahl der Sowjetunion mit 4:3. In den USA heißt das „Miracle on Ice“.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welcher Sportart geschah das „Miracle on Ice“?",
+       "a": "Im Eishockey",
+       "w": [
+        "Im Curling",
+        "Im Bobfahren",
+        "Im Biathlon"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wen schlugen die US-Studenten beim „Miracle on Ice“?",
+       "a": "Die Sowjetunion",
+       "w": [
+        "Kanada",
+        "Schweden",
+        "Die Tschechoslowakei"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In welchem Ort fanden die Winterspiele 1980 statt?",
+      "a": "In Lake Placid",
+      "w": [
+       "In Calgary",
+       "In Innsbruck",
+       "In Squaw Valley"
+      ],
+      "lv": 4,
+      "x": "Er liegt im Staat New York und hatte weniger als dreitausend Einwohner. Er war zweimal Gastgeber: 1932 und 1980."
+     }
+    },
+    {
+     "id": "karelin",
+     "e": "🤼",
+     "name": "Alexander Karelin",
+     "fact": "Der russische Ringer Alexander Karelin gewann dreimal bei Olympia und verlor 13 Jahre lang keinen Kampf.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welche Sportart betrieb Alexander Karelin?",
+       "a": "Ringen",
+       "w": [
+        "Boxen",
+        "Gewichtheben",
+        "Eishockey"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele olympische Goldmedaillen hat Alexander Karelin?",
+       "a": "Drei",
+       "w": [
+        "Eine",
+        "Fünf",
+        "Zehn"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Was trug Alexander Karelin, wie man erzählt, allein in seine Wohnung hinauf?",
+      "a": "Einen Kühlschrank",
+      "w": [
+       "Ein Klavier",
+       "Ein Auto",
+       "Eine Hantel"
+      ],
+      "lv": 4,
+      "x": "Acht Stockwerke soll er ihn hochgeschleppt haben. Sein berühmter Wurf heißt „Karelin-Heber“."
+     }
+    },
+    {
+     "id": "christmastruce",
+     "e": "⚽",
+     "name": "Fußball im Krieg",
+     "fact": "Weihnachten 1914 kamen deutsche und britische Soldaten aus den Schützengräben, tauschten Geschenke und kickten, wie man erzählt, mit einem Ball.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was spielten die Soldaten 1914 beim Weihnachtsfrieden, wie man erzählt?",
+       "a": "Fußball",
+       "w": [
+        "Tennis",
+        "Schach",
+        "Golf"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "An welchem Fest kamen im Ersten Weltkrieg Gegner aus den Schützengräben?",
+       "a": "An Weihnachten",
+       "w": [
+        "An Ostern",
+        "An Karneval",
+        "An Silvester"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was sangen deutsche Soldaten am Abend vor dem Weihnachtsfrieden 1914 im Graben?",
+      "a": "Stille Nacht",
+      "w": [
+       "Die Marseillaise",
+       "Jingle Bells",
+       "Freude, schöner Götterfunken"
+      ],
+      "lv": 3,
+      "x": "Die Briten antworteten mit eigenen Weihnachtsliedern. Später verboten die Befehlshaber solche Treffen."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

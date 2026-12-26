@@ -1,0 +1,3962 @@
+{
+ "lessons": [
+  {
+   "title": "African Savanna",
+   "items": [
+    {
+     "id": "lion",
+     "e": "🦁",
+     "name": "Lion",
+     "fact": "Lions are the only big cats that live in families, called prides. A lion's roar can be heard miles away.",
+     "qs": [
+      {
+       "q": "What is a family of lions called?",
+       "a": "A pride",
+       "w": [
+        "A pack",
+        "A herd",
+        "A flock"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where do most wild lions live?",
+       "a": "In Africa",
+       "w": [
+        "In South America",
+        "In Australia",
+        "In the Arctic"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why does a male lion have a mane?",
+       "a": "It shows his strength to rivals and females",
+       "w": [
+        "It keeps him warm in the desert",
+        "It helps him hide in grass",
+        "It keeps flies off the cubs"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "Who does most of the hunting in a lion pride?",
+      "a": "The lionesses",
+      "w": [
+       "The males",
+       "The young lions",
+       "Only the leader"
+      ],
+      "x": "Lionesses are lighter and faster, and they hunt as a team. The males guard the territory but eat first.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "elephant",
+     "e": "🐘",
+     "name": "African Elephant",
+     "fact": "The African elephant is the largest land animal. With its trunk it drinks, breathes, picks up food and showers itself.",
+     "qs": [
+      {
+       "q": "Which animal is the largest on land?",
+       "a": "The African elephant",
+       "w": [
+        "The hippo",
+        "The giraffe",
+        "The rhino"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What can an elephant do with its trunk?",
+       "a": "Drink, pick up food and breathe",
+       "w": [
+        "Only breathe and trumpet",
+        "Only drink water",
+        "Only pick up food"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which animal, besides humans, recognizes itself in a mirror?",
+       "a": "The elephant",
+       "w": [
+        "The dog",
+        "The cat",
+        "The horse"
+       ],
+       "x": "In a 2006 study an elephant had a mark painted on her forehead, and she touched it with her trunk while looking in a mirror. Great apes, dolphins and magpies pass this test too.",
+       "lv": 4
+      },
+      {
+       "q": "What is the easiest way to tell an African elephant from an Asian one?",
+       "a": "The African one has bigger ears",
+       "w": [
+        "The African one has no tusks",
+        "The Asian one has no trunk",
+        "The Asian one is striped"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "About how long is an elephant pregnant?",
+      "a": "About 22 months",
+      "w": [
+       "About 9 months",
+       "About 6 months",
+       "About 3 years"
+      ],
+      "x": "It's the longest pregnancy of any land animal, almost two years. A calf is born weighing about 220 pounds (100 kg) and stands up within an hour.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "giraffe",
+     "e": "🦒",
+     "name": "Giraffe",
+     "fact": "The giraffe is the tallest animal, up to 18–20 feet (5–6 m). Its long neck has only 7 bones, like a human's.",
+     "qs": [
+      {
+       "q": "Which animal is the tallest on Earth?",
+       "a": "The giraffe",
+       "w": [
+        "The elephant",
+        "The ostrich",
+        "The camel"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many bones are in a giraffe's neck?",
+       "a": "7",
+       "w": [
+        "14",
+        "21",
+        "30"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What color is a giraffe's tongue?",
+       "a": "Dark purple",
+       "w": [
+        "Bright pink",
+        "White",
+        "Green"
+       ],
+       "x": "A giraffe's tongue is up to 20 inches (50 cm) long and dark, almost purple. The dark color is thought to protect it from sunburn, since the giraffe pulls acacia leaves all day.",
+       "lv": 4
+      },
+      {
+       "q": "About how many hours a day does an adult giraffe sleep in the wild?",
+       "a": "Less than two",
+       "w": [
+        "About six",
+        "About ten",
+        "About fourteen"
+       ],
+       "x": "A giraffe lying down is defenseless, so it naps for a few minutes at a time, often standing up.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "How many neck bones does a giraffe have?",
+      "a": "Seven, like a human",
+      "w": [
+       "Twenty-one",
+       "Fourteen",
+       "Thirty"
+      ],
+      "x": "Almost all mammals have 7 neck bones. A giraffe's are just very long, about 10 inches (25 cm) each.",
+      "lv": 2,
+      "o": 1
+     }
+    },
+    {
+     "id": "zebra",
+     "e": "🦓",
+     "name": "Zebra",
+     "fact": "Every zebra has its own stripe pattern, like a human fingerprint. No two zebras are alike.",
+     "qs": [
+      {
+       "q": "Can two zebras have the same stripes?",
+       "a": "No, every pattern is unique",
+       "w": [
+        "Yes, they're all the same",
+        "Yes, brothers and sisters",
+        "Only foals"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which animal is the zebra related to?",
+       "a": "The horse",
+       "w": [
+        "The cow",
+        "The tiger",
+        "The giraffe"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is a cross between a zebra and a horse called?",
+       "a": "Zebroid",
+       "w": [
+        "Mule",
+        "Hinny",
+        "Okapi"
+       ],
+       "x": "Mules and hinnies come from horses and donkeys. Any cross of a zebra with a horse or a donkey is a zebroid.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "According to recent research, why do zebras have stripes?",
+      "a": "They keep biting flies away",
+      "w": [
+       "To stay cool in the heat",
+       "To hide in the grass",
+       "To attract mates"
+      ],
+      "x": "Tests with horses wearing striped coats showed that horseflies and tsetse flies have trouble landing on stripes. The stripes seem to confuse the insects as they land.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "hippo",
+     "e": "🦛",
+     "name": "Hippopotamus",
+     "fact": "A hippo spends the day in water and comes out to graze at night. Its closest living relatives are whales.",
+     "qs": [
+      {
+       "q": "What is the hippo's closest relative?",
+       "a": "The whale",
+       "w": [
+        "The pig",
+        "The elephant",
+        "The rhino"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "When do hippos usually come out to graze?",
+       "a": "At night",
+       "w": [
+        "At noon",
+        "Only in winter",
+        "Never, they eat in the water"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does the Greek word \"hippopotamus\" mean?",
+       "a": "River horse",
+       "w": [
+        "Fat bull",
+        "Water pig",
+        "Big mouth"
+       ],
+       "x": "In Greek \"hippos\" is a horse and \"potamos\" is a river.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "Why does a hippo's skin seem to \"sweat blood\"?",
+      "a": "It makes a reddish fluid that protects it from the sun",
+      "w": [
+       "It often bleeds from fights",
+       "It eats red algae that stain it",
+       "Its blood vessels burst in the sun"
+      ],
+      "x": "Hippos don't sweat, but they release a reddish liquid. It works like sunscreen and may also fight germs. That's where the legend of \"blood sweat\" comes from.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Record Holders",
+   "items": [
+    {
+     "id": "cheetah",
+     "e": "🐆",
+     "name": "Cheetah",
+     "fact": "The cheetah is the fastest land animal: in a short sprint it reaches about 70 mph (110 km/h).",
+     "qs": [
+      {
+       "q": "Which land animal is the fastest?",
+       "a": "The cheetah",
+       "w": [
+        "The lion",
+        "The antelope",
+        "The ostrich"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "About how fast can a cheetah run?",
+       "a": "About 70 mph",
+       "w": [
+        "About 20 mph",
+        "About 200 mph",
+        "About 600 mph"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What sounds does a cheetah make, just like a house cat?",
+       "a": "It purrs and meows",
+       "w": [
+        "It roars like a lion",
+        "It barks",
+        "It whistles"
+       ],
+       "x": "Cheetahs cannot roar: their voice box is closer to that of small cats.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "How is the cheetah different from other big cats?",
+      "a": "Its claws barely retract",
+      "w": [
+       "It can't purr",
+       "It hunts only at night",
+       "It lives in packs"
+      ],
+      "x": "Claws that stay out work like a runner's spikes. Thanks to them a cheetah reaches 60 mph (100 km/h) in a few seconds.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "bluewhale",
+     "e": "🐋",
+     "name": "Blue Whale",
+     "fact": "The blue whale is the largest animal that has ever lived, up to 100 feet (30 m) long. Yet it eats tiny shrimp-like animals called krill.",
+     "qs": [
+      {
+       "q": "Which animal is the largest on Earth?",
+       "a": "The blue whale",
+       "w": [
+        "The African elephant",
+        "The whale shark",
+        "The sperm whale"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does a blue whale eat?",
+       "a": "Tiny shrimp-like animals",
+       "w": [
+        "Sharks",
+        "Seaweed",
+        "Penguins"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What sound does a blue whale make that can be heard hundreds of miles away?",
+       "a": "A low rumble, louder than a jet taking off",
+       "w": [
+        "A high whistle, like a dolphin",
+        "Clicks, like a sperm whale",
+        "It makes no sound at all"
+       ],
+       "x": "The low songs of a blue whale reach 188 decibels and travel hundreds of miles underwater. The human ear hears only part of these sounds.",
+       "lv": 4
+      },
+      {
+       "q": "About how much does a newborn blue whale weigh?",
+       "a": "Nearly 3 tons",
+       "w": [
+        "100 pounds",
+        "700 pounds",
+        "22 tons"
+       ],
+       "x": "A calf is born about 23 feet long and gains around 200 pounds a day on its mother's rich milk.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "What does a blue whale eat?",
+      "a": "Krill, tiny crustaceans",
+      "w": [
+       "Sharks",
+       "Giant squid",
+       "Seals"
+      ],
+      "x": "The largest animal in history eats tiny shrimp-like krill. A blue whale eats several tons a day, straining the water through its baleen.",
+      "lv": 2,
+      "o": 1
+     }
+    },
+    {
+     "id": "falcon",
+     "e": "🦅",
+     "name": "Peregrine Falcon",
+     "fact": "The peregrine falcon is the fastest bird and the fastest animal of all: in a dive it reaches more than 200 mph (300 km/h).",
+     "qs": [
+      {
+       "q": "Which bird is the fastest in a dive?",
+       "a": "The peregrine falcon",
+       "w": [
+        "The swallow",
+        "The eagle",
+        "The ostrich"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How fast does a peregrine falcon dive?",
+       "a": "Over 200 mph",
+       "w": [
+        "About 30 mph",
+        "About 60 mph",
+        "Over 600 mph"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Where do peregrine falcons nest in cities?",
+       "a": "On ledges of tall buildings",
+       "w": [
+        "In old basements",
+        "In birdhouses",
+        "On the ground in parks"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "How does a peregrine falcon reach more than 200 mph?",
+      "a": "By diving on prey from above",
+      "w": [
+       "By flying with the wind",
+       "By flapping faster than any bird",
+       "By riding rising air"
+      ],
+      "x": "In level flight the peregrine isn't a record holder. But in a dive with its wings folded, it goes faster than any animal on Earth.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "ostrich",
+     "e": "🪶",
+     "name": "Ostrich",
+     "fact": "The ostrich is the largest bird. It can't fly, but it runs at about 45 mph (70 km/h) and lays the biggest eggs.",
+     "qs": [
+      {
+       "q": "Can an ostrich fly?",
+       "a": "No, but it runs fast",
+       "w": [
+        "Yes, very high",
+        "Yes, but only downhill",
+        "Only when young"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which bird is the largest?",
+       "a": "The ostrich",
+       "w": [
+        "The eagle",
+        "The pelican",
+        "The penguin"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many toes does an ostrich have on each foot?",
+       "a": "Two",
+       "w": [
+        "Three",
+        "Four",
+        "Five"
+       ],
+       "x": "The ostrich is the only bird with two toes on each foot, which helps it run.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "Which body part of an ostrich is bigger than its brain?",
+      "a": "Its eye",
+      "w": [
+       "Its heart",
+       "Its tongue",
+       "Its ear"
+      ],
+      "x": "An ostrich eye is about 2 inches (5 cm) across, the largest of any land animal. Its brain is smaller than one eye.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "hummingbird",
+     "e": "🐦",
+     "name": "Hummingbird",
+     "fact": "Hummingbirds can hover in the air and even fly backward. The smallest bird in the world is the bee hummingbird, about 2 inches (6 cm) long.",
+     "qs": [
+      {
+       "q": "Which bird can fly backward?",
+       "a": "The hummingbird",
+       "w": [
+        "The sparrow",
+        "The pigeon",
+        "The seagull"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which bird is the smallest in the world?",
+       "a": "The bee hummingbird",
+       "w": [
+        "The sparrow",
+        "The chickadee",
+        "The kinglet"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How many times per second do most hummingbirds beat their wings?",
+       "a": "About 50",
+       "w": [
+        "About 5",
+        "About 500",
+        "About 2,000"
+       ],
+       "x": "The smallest species reach 80 beats per second, which is why a flying hummingbird hums.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "How do hummingbirds save energy at night?",
+      "a": "They go into torpor and cool their bodies",
+      "w": [
+       "They sleep while flying",
+       "They eat in the dark",
+       "They fly south for the night"
+      ],
+      "x": "By day a hummingbird's heart beats more than 1,000 times a minute. At night the bird goes into torpor, cools by almost 36 °F (20 °C) and uses almost no energy.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Australia",
+   "items": [
+    {
+     "id": "kangaroo",
+     "e": "🦘",
+     "name": "Kangaroo",
+     "fact": "A kangaroo carries its baby in a pouch on its belly. A newborn joey is the size of a bean.",
+     "qs": [
+      {
+       "q": "Where does a kangaroo carry its baby?",
+       "a": "In a pouch on its belly",
+       "w": [
+        "On its back",
+        "In its teeth",
+        "In a nest"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "On which continent do wild kangaroos live?",
+       "a": "Australia",
+       "w": [
+        "Africa",
+        "South America",
+        "Asia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does a kangaroo use its tail for when it walks slowly?",
+       "a": "As a fifth leg",
+       "w": [
+        "To chase flies",
+        "To send signals",
+        "To dig"
+       ],
+       "x": "When a kangaroo grazes, its tail pushes against the ground and moves the body forward harder than its legs do.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "How can't a kangaroo move?",
+      "a": "Backward",
+      "w": [
+       "By hopping",
+       "By swimming",
+       "By walking slowly"
+      ],
+      "x": "A strong tail and long back legs keep kangaroos from walking backward. That's partly why the kangaroo is on Australia's coat of arms, as a symbol of moving only forward.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "koala",
+     "e": "🐨",
+     "name": "Koala",
+     "fact": "A koala eats almost nothing but eucalyptus leaves and sleeps up to 20 hours a day. It's not a bear but a marsupial.",
+     "qs": [
+      {
+       "q": "What does a koala eat?",
+       "a": "Eucalyptus leaves",
+       "w": [
+        "Bamboo",
+        "Fish",
+        "Honey"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Is a koala a bear?",
+       "a": "No, it's a marsupial",
+       "w": [
+        "Yes, a small bear",
+        "Yes, a panda relative",
+        "No, it's a monkey"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which animal's fingerprints look very much like human ones?",
+       "a": "Koala",
+       "w": [
+        "Cat",
+        "Kangaroo",
+        "Squirrel"
+       ],
+       "x": "Koala fingertips have loops and whorls. Even under a microscope they are easy to mistake for human prints.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "Why does a koala sleep up to 20 hours a day?",
+      "a": "Eucalyptus leaves give little energy and are toxic",
+      "w": [
+       "It hunts at night and sleeps by day",
+       "Eucalyptus pollen makes it sleepy",
+       "It hibernates briefly every day"
+      ],
+      "x": "Eucalyptus leaves are low in nutrients and poisonous. Digesting them takes a lot of effort, so the koala saves energy by sleeping.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "crocodile",
+     "e": "🐊",
+     "name": "Saltwater Crocodile",
+     "fact": "The saltwater crocodile is the largest reptile on Earth, up to 20 feet (6 m) long. It swims in both rivers and the sea.",
+     "qs": [
+      {
+       "q": "Which reptile is the largest?",
+       "a": "The saltwater crocodile",
+       "w": [
+        "The anaconda",
+        "The Komodo dragon",
+        "The Galápagos tortoise"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where can a saltwater crocodile swim?",
+       "a": "In both rivers and the sea",
+       "w": [
+        "Only in swamps",
+        "Only in fresh water",
+        "It can't swim"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why do crocodiles swallow stones?",
+       "a": "To help grind up food",
+       "w": [
+        "To sharpen their teeth",
+        "To warm up",
+        "To roar louder"
+       ],
+       "x": "Stones in the stomach help break up the chunks of meat a crocodile swallows whole.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "How do saltwater crocodiles reach faraway islands?",
+      "a": "They ride ocean currents",
+      "w": [
+       "Birds carry them",
+       "They walk along the seafloor",
+       "Only over land"
+      ],
+      "x": "Scientists with tracking tags saw that the crocodiles don't paddle hard: they wait for a helpful current and drift with it for hundreds of miles.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cockatoo",
+     "e": "🦜",
+     "name": "Cockatoo",
+     "fact": "A cockatoo is easy to spot by the crest on its head. These parrots are very smart and can live more than 50 years.",
+     "qs": [
+      {
+       "q": "How can you easily recognize a cockatoo?",
+       "a": "By the crest on its head",
+       "w": [
+        "By its long neck",
+        "By its red throat pouch",
+        "By its stripes"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How long can a cockatoo live?",
+       "a": "More than 50 years",
+       "w": [
+        "About a year",
+        "About 5 years",
+        "About 10 days"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What can Snowball, the cockatoo famous from scientific papers, do?",
+       "a": "Dance to music",
+       "w": [
+        "Solve crosswords",
+        "Paint portraits",
+        "Play the trumpet"
+       ],
+       "x": "Snowball moved right on the beat and invented over a dozen moves of his own. He showed that humans are not the only ones with a sense of rhythm.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "What are cockatoos famous for among scientists?",
+      "a": "They make and use tools",
+      "w": [
+       "They see ultraviolet best of all birds",
+       "They find home from thousands of miles away",
+       "They see every color in the dark"
+      ],
+      "x": "In experiments, Goffin's cockatoos chewed sticks of the right shape out of wood to reach a nut. Before that, only primates and crows were known to do this.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "dingo",
+     "e": "🐕",
+     "name": "Dingo",
+     "fact": "The dingo is Australia's wild dog. It barely barks and howls like a wolf instead.",
+     "qs": [
+      {
+       "q": "What is a dingo?",
+       "a": "Australia's wild dog",
+       "w": [
+        "A marsupial rat",
+        "A kind of kangaroo",
+        "A lizard"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What sound does a dingo usually make?",
+       "a": "It howls and rarely barks",
+       "w": [
+        "It barks loudly, like a mutt",
+        "It growls and hisses, like a cat",
+        "It makes almost no sound"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why did Australia build a fence more than 3,000 miles long?",
+       "a": "To keep dingoes away from sheep",
+       "w": [
+        "To hold back kangaroos",
+        "To stop the sand",
+        "To divide the states"
+       ],
+       "x": "The Dingo Fence runs across the southeast of the country and is one of the longest structures on Earth.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "How did dingoes get to Australia?",
+      "a": "People brought them thousands of years ago",
+      "w": [
+       "They crossed on ice during the Ice Age",
+       "They lived there before humans",
+       "Captain Cook brought them in the 1700s"
+      ],
+      "x": "Dingoes descend from dogs that seafarers from Asia brought a few thousand years ago. Later the dogs went wild.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Cold Lands",
+   "items": [
+    {
+     "id": "polarbear",
+     "e": "🐻‍❄️",
+     "name": "Polar Bear",
+     "fact": "Under its white fur a polar bear has black skin, and its hairs are clear and hollow. This helps it keep warm.",
+     "qs": [
+      {
+       "q": "What color is a polar bear's skin?",
+       "a": "Black",
+       "w": [
+        "White",
+        "Pink",
+        "Blue"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where do polar bears live?",
+       "a": "In the Arctic",
+       "w": [
+        "In Antarctica",
+        "In Africa",
+        "In the rainforest"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does a polar bear mostly hunt?",
+       "a": "Seals",
+       "w": [
+        "Penguins",
+        "Deer",
+        "Whales"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "What color is a polar bear's skin under its fur?",
+      "a": "Black",
+      "w": [
+       "White",
+       "Pink",
+       "Gray"
+      ],
+      "x": "The black skin under the fur soaks up the sun's heat. The fur itself isn't white but clear; it looks white because it scatters light.",
+      "lv": 2,
+      "o": 1
+     }
+    },
+    {
+     "id": "penguin",
+     "e": "🐧",
+     "name": "Penguin",
+     "fact": "Penguins can't fly, but they're excellent swimmers. Almost all of them live in the Southern Hemisphere, and the emperor penguin is the largest.",
+     "qs": [
+      {
+       "q": "Where do almost all penguins live?",
+       "a": "In the Southern Hemisphere",
+       "w": [
+        "At the North Pole",
+        "In Siberia",
+        "In the Sahara"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which penguin is the largest?",
+       "a": "The emperor penguin",
+       "w": [
+        "The king penguin",
+        "The African penguin",
+        "The little penguin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How tall does an emperor penguin grow?",
+       "a": "A little over 3 feet",
+       "w": [
+        "About 1 foot",
+        "About 2 feet",
+        "About 6 feet"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "Who keeps the egg warm in emperor penguins?",
+      "a": "The father, holding it on his feet",
+      "w": [
+       "The mother, in a nest",
+       "Both, taking turns in a burrow",
+       "No one: the egg is buried in snow"
+      ],
+      "x": "The mother goes to sea to feed, while the father holds the egg on his feet under a fold of belly skin for about two months without eating.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "walrus",
+     "e": "🦭",
+     "name": "Walrus",
+     "fact": "A walrus's long tusks are huge canine teeth. It uses them to hook onto the ice and pull itself out of the water.",
+     "qs": [
+      {
+       "q": "What are a walrus's tusks?",
+       "a": "Very long canine teeth",
+       "w": [
+        "Horns",
+        "Whiskers",
+        "Flipper bones"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does a walrus use its tusks for?",
+       "a": "To hook onto ice and climb out",
+       "w": [
+        "To dig burrows in the sand",
+        "To spear fish",
+        "To crack clam shells"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does a walrus use to find clams on the dark sea floor?",
+       "a": "Its sensitive whiskers",
+       "w": [
+        "Its tusks",
+        "Its tail",
+        "Its ears"
+       ],
+       "x": "A walrus has several hundred stiff whiskers and feels the bottom with each of them.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "Why does a walrus need tusks?",
+      "a": "To haul out onto ice and to fight",
+      "w": [
+       "To catch fish underwater",
+       "To dig holes in snow",
+       "To break ice for breathing"
+      ],
+      "x": "A walrus jabs its tusks into the ice and pulls itself up, which is why its Latin name means \"tooth-walker.\" Males also use their tusks to show who's stronger.",
+      "lv": 2,
+      "o": 1
+     }
+    },
+    {
+     "id": "reindeer",
+     "e": "🦌",
+     "name": "Reindeer",
+     "fact": "Both male and female reindeer grow antlers. No other kind of deer does this.",
+     "qs": [
+      {
+       "q": "Which reindeer have antlers?",
+       "a": "Both males and females",
+       "w": [
+        "Only males",
+        "Only calves",
+        "None of them"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where do reindeer live?",
+       "a": "In the tundra and northern forests",
+       "w": [
+        "In mild leafy forests",
+        "In the deserts of Arizona",
+        "In tropical jungles"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What changes in a reindeer's eyes in winter?",
+       "a": "The mirror layer turns from gold to blue",
+       "w": [
+        "The pupil becomes square",
+        "A third eyelid grows",
+        "The eyes close until spring"
+       ],
+       "x": "The blue mirror layer catches more light, so the reindeer sees better in the polar night.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "How are reindeer different from other deer?",
+      "a": "The females grow antlers too",
+      "w": [
+       "They have no antlers",
+       "They never shed",
+       "They're predators"
+      ],
+      "x": "Female reindeer keep their antlers all winter and use them to push other deer away from food. So Santa's reindeer team is most likely all female.",
+      "lv": 2,
+      "o": 1
+     }
+    },
+    {
+     "id": "arcticfox",
+     "e": "🦊",
+     "name": "Arctic Fox",
+     "fact": "The Arctic fox is white in winter and brownish gray in summer. That way it's hard to see on snow or on rocks.",
+     "qs": [
+      {
+       "q": "Why does the Arctic fox change the color of its coat?",
+       "a": "To stay hidden in both winter and summer",
+       "w": [
+        "Its fur turns gray with age",
+        "The cold fades its fur",
+        "It doesn't, it just looks that way"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is another name for the Arctic fox?",
+       "a": "The polar fox",
+       "w": [
+        "The snow wolf",
+        "The white badger",
+        "The tundra cat"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which animal does the Arctic fox follow to eat its leftovers?",
+       "a": "Polar bear",
+       "w": [
+        "Walrus",
+        "Hare",
+        "Moose"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "How cold can it get before an Arctic fox starts to shiver?",
+      "a": "About −94 °F (−70 °C)",
+      "w": [
+       "About 14 °F (−10 °C)",
+       "About −22 °F (−30 °C)",
+       "About −184 °F (−120 °C)"
+      ],
+      "x": "The Arctic fox has one of the warmest coats of any animal. It starts shivering only at about −94 °F (−70 °C).",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Ocean",
+   "items": [
+    {
+     "id": "dolphin",
+     "e": "🐬",
+     "name": "Dolphin",
+     "fact": "A dolphin isn't a fish but a mammal: it breathes air. Dolphins find prey with sound, using echolocation.",
+     "qs": [
+      {
+       "q": "What is a dolphin?",
+       "a": "A mammal",
+       "w": [
+        "A fish",
+        "A reptile",
+        "An amphibian"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How do dolphins find prey in murky water?",
+       "a": "With sound (echolocation)",
+       "w": [
+        "By smell",
+        "They glow in the dark",
+        "They can't"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How do dolphins recognize each other?",
+       "a": "By a personal whistle",
+       "w": [
+        "By eye color",
+        "By tail shape",
+        "By smell"
+       ],
+       "x": "Every dolphin has its own whistle, and others \"call\" it by repeating that sound.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "How do dolphins sleep?",
+      "a": "One half of the brain rests at a time",
+      "w": [
+       "On the seafloor, holding their breath",
+       "Only on the beach",
+       "They never sleep"
+      ],
+      "x": "A dolphin has to come up for air, so one half of its brain sleeps while the other watches its breathing and danger. Then they switch.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "octopus",
+     "e": "🐙",
+     "name": "Octopus",
+     "fact": "An octopus has three hearts, blue blood and eight arms. It can change color in a split second.",
+     "qs": [
+      {
+       "q": "How many hearts does an octopus have?",
+       "a": "Three",
+       "w": [
+        "One",
+        "Two",
+        "Eight"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What color is an octopus's blood?",
+       "a": "Blue",
+       "w": [
+        "Red",
+        "Green",
+        "Black"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "About how long do most octopuses live?",
+       "a": "One to two years",
+       "w": [
+        "Ten years",
+        "Thirty years",
+        "A hundred years"
+       ],
+       "x": "Even the giant octopus lives only 3 to 5 years. The female usually dies soon after her eggs hatch.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "Where are most of an octopus's neurons?",
+      "a": "In its arms",
+      "w": [
+       "In its head",
+       "In its hearts",
+       "In the skin of its back"
+      ],
+      "x": "About two-thirds of an octopus's neurons are in its arms. An arm can decide on its own how to grab prey.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "whaleshark",
+     "e": "🦈",
+     "name": "Whale Shark",
+     "fact": "The whale shark is the biggest fish in the world, more than 40 feet (12 m) long. It's harmless to people and eats plankton.",
+     "qs": [
+      {
+       "q": "Which fish is the biggest in the world?",
+       "a": "The whale shark",
+       "w": [
+        "The blue whale",
+        "The great white shark",
+        "The catfish"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does a whale shark eat?",
+       "a": "Plankton",
+       "w": [
+        "Seals and sea lions",
+        "Baby whales",
+        "Sea turtles"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How do scientists tell whale sharks apart?",
+       "a": "By their pattern of white spots",
+       "w": [
+        "By voice",
+        "By the number of fins",
+        "By eye color"
+       ],
+       "x": "The pattern behind the gills is unique. The photos are compared by software first made for star maps.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "What does a whale shark feed on?",
+      "a": "Plankton and small fish",
+      "w": [
+       "Seals and sea lions",
+       "Baby whales",
+       "Sea turtles"
+      ],
+      "x": "The biggest fish on Earth is harmless to people. It swims with its mouth open and filters out plankton.",
+      "lv": 2,
+      "o": 1
+     }
+    },
+    {
+     "id": "seaturtle",
+     "e": "🐢",
+     "name": "Sea Turtle",
+     "fact": "Sea turtles live in the ocean but lay their eggs in sand. They often return to the very beach where they hatched.",
+     "qs": [
+      {
+       "q": "Where do sea turtles lay their eggs?",
+       "a": "In the sand on the beach",
+       "w": [
+        "On the seafloor",
+        "On a whale's back",
+        "In seaweed"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which beach do sea turtles often return to?",
+       "a": "The one where they hatched",
+       "w": [
+        "The warmest one",
+        "Any beach",
+        "The one closest to Africa"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why are plastic bags dangerous for sea turtles?",
+       "a": "Turtles swallow them, taking them for jellyfish",
+       "w": [
+        "Bags scratch their shells",
+        "Bags scare them by rustling",
+        "Bags heat up the water too much"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "What decides whether a sea turtle hatchling is male or female?",
+      "a": "The temperature of the sand in the nest",
+      "w": [
+       "The depth of the nest",
+       "The mother's age",
+       "The phase of the Moon"
+      ],
+      "x": "Warm sand produces mostly females, cool sand mostly males. Because of warming, some beaches now produce almost only females.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "jellyfish",
+     "e": "🪼",
+     "name": "Jellyfish",
+     "fact": "A jellyfish is almost all water, about 95%. It has no brain, no heart and no bones.",
+     "qs": [
+      {
+       "q": "What is a jellyfish mostly made of?",
+       "a": "Water",
+       "w": [
+        "Bone",
+        "Fat",
+        "Sand"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Does a jellyfish have a brain?",
+       "a": "No",
+       "w": [
+        "Yes, a very big one",
+        "Yes, two of them",
+        "Only adults do"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How does a jellyfish catch its prey?",
+       "a": "With stinging tentacles",
+       "w": [
+        "With teeth",
+        "With claws",
+        "With a sticky tongue"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "Which jellyfish is called biologically \"immortal\"?",
+      "a": "Turritopsis dohrnii",
+      "w": [
+       "The moon jelly",
+       "The Portuguese man o' war",
+       "The sea wasp"
+      ],
+      "x": "When in trouble, an adult Turritopsis can turn back into a polyp and start life over. It can still die from a predator or disease.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Northern Forests",
+   "items": [
+    {
+     "id": "brownbear",
+     "e": "🐻",
+     "name": "Brown Bear",
+     "fact": "In winter the brown bear, called the grizzly in North America, sleeps in a den. It eats almost everything: berries, fish and honey.",
+     "qs": [
+      {
+       "q": "How does a brown bear spend the winter?",
+       "a": "Sleeping in a den",
+       "w": [
+        "Flying south",
+        "Swimming in a river",
+        "Living in a tree hole"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does a brown bear eat?",
+       "a": "Almost everything: berries, fish, honey",
+       "w": [
+        "Only meat and fish",
+        "Only grass and roots",
+        "Only berries and honey"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How is a bear's winter sleep different from a hedgehog's hibernation?",
+       "a": "Its body temperature hardly drops",
+       "w": [
+        "It sleeps with its eyes open",
+        "It eats every day",
+        "It sleeps standing up"
+       ],
+       "x": "A hedgehog cools down almost to freezing, a bear by only a few degrees. That is why a bear can wake up quickly.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "About how much does a bear cub weigh at birth?",
+      "a": "About 1 pound (500 g)",
+      "w": [
+       "About 11 pounds (5 kg)",
+       "About 2 ounces (50 g)",
+       "About 33 pounds (15 kg)"
+      ],
+      "x": "A mother bear gives birth in her winter den to tiny blind cubs, hundreds of times lighter than she is. By spring they grow big on her rich milk.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "wolf",
+     "e": "🐺",
+     "name": "Wolf",
+     "fact": "Wolves live in families called packs and hunt together. Howling helps them talk over long distances.",
+     "qs": [
+      {
+       "q": "What is a family of wolves called?",
+       "a": "A pack",
+       "w": [
+        "A pride",
+        "A swarm",
+        "A school"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why do wolves howl?",
+       "a": "To communicate over long distances",
+       "w": [
+        "Always from hunger",
+        "To call the Moon",
+        "To keep warm"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who leads a wolf pack in the wild, according to scientists?",
+       "a": "The parents of the other wolves",
+       "w": [
+        "The fiercest strangers",
+        "The youngest males",
+        "The winners of fights"
+       ],
+       "x": "A wild pack is usually a family: two parents and their young of different ages.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "Why do wolves howl together?",
+      "a": "To announce themselves and gather the pack",
+      "w": [
+       "They need to howl at the Moon to find their way",
+       "That's how they hunt",
+       "To keep warm"
+      ],
+      "x": "A howl can be heard for miles. It helps the pack gather and tells other wolves the territory is taken.",
+      "lv": 2,
+      "o": 1
+     }
+    },
+    {
+     "id": "hedgehog",
+     "e": "🦔",
+     "name": "Hedgehog",
+     "fact": "A hedgehog of Europe and Asia has thousands of spines on its back. In winter it hibernates in a nest of leaves.",
+     "qs": [
+      {
+       "q": "What does a hedgehog do in winter?",
+       "a": "Hibernates",
+       "w": [
+        "Looks for mushrooms",
+        "Flies south",
+        "Swaps its spines for fur"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many spines does a hedgehog have?",
+       "a": "Thousands",
+       "w": [
+        "About ten",
+        "About a hundred",
+        "None"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does a hedgehog really eat in the woods?",
+       "a": "Beetles and worms",
+       "w": [
+        "Apples and pears",
+        "Dried mushrooms",
+        "Nuts and cones"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "How many spines does an adult hedgehog have?",
+      "a": "About 5,000–7,000",
+      "w": [
+       "About 500",
+       "About 50,000",
+       "About 100"
+      ],
+      "x": "The spines are changed hairs. When in danger, a hedgehog rolls into a ball, and muscles raise its spines in every direction.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "squirrel",
+     "e": "🐿️",
+     "name": "Squirrel",
+     "fact": "A squirrel stores nuts and cones for winter, and red squirrels even dry mushrooms by hanging them on branches.",
+     "qs": [
+      {
+       "q": "How do red squirrels store mushrooms?",
+       "a": "They dry them on branches",
+       "w": [
+        "They salt them in a tree hole",
+        "They bury them in snow",
+        "They don't eat mushrooms"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does a squirrel do with nuts in the fall?",
+       "a": "Hides them for winter",
+       "w": [
+        "Gives them to a hedgehog",
+        "Eats them all at once",
+        "Throws them away"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why does a squirrel need a bushy tail?",
+       "a": "For balance and warmth",
+       "w": [
+        "To sweep its nest",
+        "To catch flies",
+        "To carry nuts"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "How do squirrels help the forest?",
+      "a": "They plant trees by forgetting their stashes",
+      "w": [
+       "They pollinate flowers",
+       "They destroy bark beetles",
+       "They clean rot out of tree holes"
+      ],
+      "x": "A squirrel hides hundreds of nuts and seeds and forgets some of them. New trees grow from those.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "moose",
+     "e": "🫎",
+     "name": "Moose",
+     "fact": "The moose is the largest deer. Every winter males shed their antlers, and new ones grow in spring.",
+     "qs": [
+      {
+       "q": "Which deer is the largest?",
+       "a": "The moose",
+       "w": [
+        "The reindeer",
+        "The roe deer",
+        "The white-tailed deer"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What happens to a moose's antlers in winter?",
+       "a": "It sheds them",
+       "w": [
+        "They double in size",
+        "They change color",
+        "Nothing"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How deep can a moose dive for water plants?",
+       "a": "About 16 feet",
+       "w": [
+        "About 8 inches",
+        "About 160 feet",
+        "Moose don't dive"
+       ],
+       "x": "Moose are great swimmers and dive for juicy water plants rich in sodium.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "What does a moose shed every winter?",
+      "a": "Its antlers",
+      "w": [
+       "Its hooves",
+       "All its fur",
+       "Its teeth"
+      ],
+      "x": "After the fall mating season, a moose's antlers drop off, and in spring new ones grow, covered in skin full of blood vessels. They grow very fast.",
+      "lv": 1,
+      "o": 1
+     }
+    }
+   ]
+  },
+  {
+   "title": "Asia",
+   "items": [
+    {
+     "id": "panda",
+     "e": "🐼",
+     "name": "Giant Panda",
+     "fact": "The giant panda lives in the mountain forests of China and eats mostly bamboo, for 12–15 hours a day.",
+     "qs": [
+      {
+       "q": "What does a giant panda mostly eat?",
+       "a": "Bamboo",
+       "w": [
+        "Fish",
+        "Eucalyptus",
+        "Honey"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which country do wild giant pandas live?",
+       "a": "China",
+       "w": [
+        "Japan",
+        "India",
+        "Australia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is a giant panda's \"sixth finger\"?",
+       "a": "An enlarged wrist bone",
+       "w": [
+        "A second claw",
+        "A thick fold of skin",
+        "A tuft of stiff fur"
+       ],
+       "x": "This false thumb helps the panda hold bamboo stems.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "Which group of animals does the giant panda belong to, even though it eats bamboo?",
+      "a": "Carnivores",
+      "w": [
+       "Rodents",
+       "Hoofed animals",
+       "Primates"
+      ],
+      "x": "The panda is a bear, in the order Carnivora, and it has a meat-eater's gut. That's why it digests bamboo poorly and eats for 10–14 hours a day.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "tiger",
+     "e": "🐅",
+     "name": "Siberian (Amur) Tiger",
+     "fact": "The tiger is the largest cat in the world. The Siberian, or Amur, tiger lives in Russia's Far East and isn't afraid of snow.",
+     "qs": [
+      {
+       "q": "Which cat is the largest in the world?",
+       "a": "The tiger",
+       "w": [
+        "The lion",
+        "The jaguar",
+        "The leopard"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where does the Siberian (Amur) tiger live?",
+       "a": "In Russia's Far East",
+       "w": [
+        "In Africa",
+        "In Australia",
+        "In South America"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How is a tiger different from most cats?",
+       "a": "It loves to swim",
+       "w": [
+        "It lives in packs",
+        "It doesn't eat meat",
+        "It is afraid of the dark"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "How are a tiger's stripes like fingerprints?",
+      "a": "Every tiger's pattern is unique",
+      "w": [
+       "They glow in the dark",
+       "All tigers have the same ones",
+       "They fade with age"
+      ],
+      "x": "Stripe patterns never repeat, so scientists recognize tigers in camera-trap photos. The stripes are even on the skin under the fur.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "orangutan",
+     "e": "🦧",
+     "name": "Orangutan",
+     "fact": "\"Orangutan\" means \"person of the forest\" in Malay. Orangutans live on the islands of Borneo and Sumatra and spend almost their whole lives in trees.",
+     "qs": [
+      {
+       "q": "What does the word \"orangutan\" mean?",
+       "a": "Person of the forest",
+       "w": [
+        "Red monkey",
+        "Big hands",
+        "King of the mountain"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where do orangutans live?",
+       "a": "Borneo and Sumatra",
+       "w": [
+        "Africa",
+        "Australia",
+        "The Andes"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What do orangutans make from branches every evening?",
+       "a": "A nest to sleep in",
+       "w": [
+        "A spear",
+        "A raft",
+        "A fence"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 32,
+     "qh": {
+      "q": "What does the word \"orangutan\" mean in Malay?",
+      "a": "\"Person of the forest\"",
+      "w": [
+       "\"Red giant\"",
+       "\"Long-armed one\"",
+       "\"Tree king\""
+      ],
+      "x": "In Malay \"orang\" means person and \"hutan\" means forest. Orangutans spend almost their whole lives in trees.",
+      "lv": 2,
+      "o": 1
+     }
+    },
+    {
+     "id": "camel",
+     "e": "🐫",
+     "name": "Bactrian Camel",
+     "fact": "A camel's humps store fat, not water, as an energy reserve. The two-humped Bactrian camel lives in the steppes and deserts of Asia.",
+     "qs": [
+      {
+       "q": "What is stored in a camel's humps?",
+       "a": "Fat",
+       "w": [
+        "Water",
+        "Air",
+        "Milk"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How many humps does a Bactrian camel have?",
+       "a": "Two",
+       "w": [
+        "One",
+        "Three",
+        "None"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many rows of eyelashes protect a camel's eyes from sand?",
+       "a": "Two",
+       "w": [
+        "One",
+        "Five",
+        "None"
+       ],
+       "x": "Two rows of long lashes and nostrils that close tightly protect a camel in a sandstorm.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "How much water can a camel drink in 10–15 minutes?",
+      "a": "Up to 25 gallons (100 liters) or more",
+      "w": [
+       "Up to 1 gallon",
+       "Up to 5 gallons",
+       "It never drinks"
+      ],
+      "x": "A camel can go without water for a long time and then refill all at once. It doesn't keep water in its humps: they hold fat.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "peacock",
+     "e": "🦚",
+     "name": "Peacock",
+     "fact": "Only male peafowl, the peacocks, have the gorgeous \"tail,\" which they show off to females. The peacock is India's national bird.",
+     "qs": [
+      {
+       "q": "Which peafowl have the gorgeous tail?",
+       "a": "Only the males",
+       "w": [
+        "Only the females",
+        "All of them",
+        "Only the chicks"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "The peacock is the national bird of which country?",
+       "a": "India",
+       "w": [
+        "China",
+        "Egypt",
+        "Brazil"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why do peacock feathers look blue-green if they contain no blue pigment?",
+       "a": "Light plays on their microscopic layers",
+       "w": [
+        "The sun dyes them",
+        "Peacocks eat blue berries",
+        "They are coated with wax"
+       ],
+       "x": "The feather is dark, but its structure reflects different colors. Morpho butterfly wings use the same trick.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "Why does a peacock need its bright tail?",
+      "a": "To attract females",
+      "w": [
+       "To scare off snakes",
+       "To cool down",
+       "To hide"
+      ],
+      "x": "The long \"tail\" is actually feathers from its back. Females choose the males with the showiest display, even though it makes escaping predators harder.",
+      "lv": 1
+     }
+    }
+   ]
+  },
+  {
+   "title": "Small but Amazing",
+   "items": [
+    {
+     "id": "bee",
+     "e": "🐝",
+     "name": "Honeybee",
+     "fact": "Bees make honey from flower nectar. They tell each other where the flowers are with a special dance.",
+     "qs": [
+      {
+       "q": "What do bees make honey from?",
+       "a": "Flower nectar",
+       "w": [
+        "Leaves",
+        "Water and sugar",
+        "Tree sap"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How does a bee tell others where flowers are?",
+       "a": "It dances",
+       "w": [
+        "It sings",
+        "It draws",
+        "It can't"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How much honey does one worker bee make in her whole life?",
+       "a": "Less than a teaspoon",
+       "w": [
+        "A full glass",
+        "A quart jar",
+        "A bucket"
+       ],
+       "x": "In a few weeks of life a bee makes about one twelfth of a teaspoon of honey.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "How do bees tell each other where nectar is?",
+      "a": "With a dance",
+      "w": [
+       "With flower scent on their legs",
+       "With wing sounds",
+       "With patterns on the honeycomb"
+      ],
+      "x": "A bee does a waggle dance. Its angle from vertical shows the direction relative to the Sun, and its length shows the distance. Karl von Frisch won a Nobel Prize for this discovery.",
+      "lv": 1,
+      "o": 1
+     }
+    },
+    {
+     "id": "ant",
+     "e": "🐜",
+     "name": "Ant",
+     "fact": "An ant can lift a load dozens of times heavier than itself. Ants live in huge families in anthills.",
+     "qs": [
+      {
+       "q": "How heavy a load can an ant lift?",
+       "a": "Dozens of times its own weight",
+       "w": [
+        "Only lighter than itself",
+        "Exactly its own weight",
+        "Nothing at all"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where do ants live?",
+       "a": "In an anthill",
+       "w": [
+        "In a beehive",
+        "In a den",
+        "In a riverbank burrow"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How do ants find their way to food discovered by a nestmate?",
+       "a": "By a scent trail",
+       "w": [
+        "By the stars",
+        "By shouting",
+        "By tree shadows"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "Which ants grow \"fungus gardens\"?",
+      "a": "Leafcutter ants",
+      "w": [
+       "Red wood ants",
+       "Bullet ants",
+       "Fire ants"
+      ],
+      "x": "Leafcutter ants don't eat leaves: they chew them up and grow fungus on the mash, which they eat.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "butterfly",
+     "e": "🦋",
+     "name": "Butterfly",
+     "fact": "Butterflies taste with their feet. Before becoming a butterfly, it lives as a caterpillar and a chrysalis.",
+     "qs": [
+      {
+       "q": "What does a butterfly taste with?",
+       "a": "Its feet",
+       "w": [
+        "Its wings",
+        "Its tail",
+        "Its eyes"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a butterfly before it becomes a butterfly?",
+       "a": "A caterpillar and a chrysalis",
+       "w": [
+        "A tadpole",
+        "A fry",
+        "Nothing"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which butterfly flies from Canada to Mexico every fall?",
+       "a": "Monarch",
+       "w": [
+        "Swallowtail",
+        "Tortoiseshell",
+        "Brimstone"
+       ],
+       "x": "Monarchs travel up to 2,500 miles. In spring it is their children, grandchildren and great-grandchildren that return north.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "What do butterflies use to sense taste?",
+      "a": "Their feet",
+      "w": [
+       "Their antennae",
+       "Their wings",
+       "Their eyes"
+      ],
+      "x": "Butterflies have taste sensors on their feet. When a female lands on a leaf, she \"tastes\" it to see if it's right for her caterpillars.",
+      "lv": 2,
+      "o": 1
+     }
+    },
+    {
+     "id": "spider",
+     "e": "🕷️",
+     "name": "Spider",
+     "fact": "A spider has eight legs, so it isn't an insect (insects have six). Spiders are arachnids.",
+     "qs": [
+      {
+       "q": "How many legs does a spider have?",
+       "a": "Eight",
+       "w": [
+        "Six",
+        "Four",
+        "Ten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Is a spider an insect?",
+       "a": "No, it's an arachnid",
+       "w": [
+        "Yes",
+        "Yes, a beetle",
+        "No, a reptile"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What makes the diving bell spider unique?",
+       "a": "It lives underwater in an air bubble",
+       "w": [
+        "It can fly",
+        "It eats only leaves",
+        "It glows in the dark"
+       ],
+       "x": "This spider weaves a dome underwater and fills it with air carried down on the hairs of its belly.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "What is true about the strength of spider silk?",
+      "a": "It's stronger than steel wire of the same weight",
+      "w": [
+       "It's weaker than ordinary thread",
+       "It's strong only in wet weather",
+       "It's stronger than diamond"
+      ],
+      "x": "Spider silk is both stretchy and strong. By a popular estimate, a rope of spider silk as thick as a pencil could stop a flying airplane.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "ladybug",
+     "e": "🐞",
+     "name": "Ladybug",
+     "fact": "The ladybug is a gardener's helper: it eats aphids that harm plants.",
+     "qs": [
+      {
+       "q": "What does a ladybug eat?",
+       "a": "Aphids",
+       "w": [
+        "Leaves",
+        "Bees",
+        "Flowers"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why do gardeners love ladybugs?",
+       "a": "They destroy pests",
+       "w": [
+        "They pollinate apples",
+        "They scare birds",
+        "They make honey"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What do the spots on a ladybug's back tell you?",
+       "a": "Which species it is",
+       "w": [
+        "Its age in years",
+        "How many children it has",
+        "How many aphids it ate"
+       ],
+       "x": "The seven-spotted ladybug always has seven, the two-spotted has two. The number does not change with age.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "Why don't birds eat ladybugs?",
+      "a": "They release a bitter, bad-tasting fluid",
+      "w": [
+       "They sting like wasps",
+       "They're too small to notice",
+       "They hide under leaves by day"
+      ],
+      "x": "When in danger, a ladybug oozes a bitter yellow fluid from its leg joints. Its bright colors warn: \"I taste bad.\"",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "South America",
+   "items": [
+    {
+     "id": "sloth",
+     "e": "🦥",
+     "name": "Sloth",
+     "fact": "The sloth is one of the slowest mammals. It moves so little that algae grow in its fur.",
+     "qs": [
+      {
+       "q": "What grows in a sloth's fur?",
+       "a": "Algae",
+       "w": [
+        "Flowers",
+        "Feathers",
+        "Grass"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "A sloth is famous for being…",
+       "a": "Very slow",
+       "w": [
+        "Very fast",
+        "Very loud",
+        "Very big"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many claws can sloths have on their front feet?",
+       "a": "Two or three",
+       "w": [
+        "One or two",
+        "Four or five",
+        "Always six"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "About how often does a sloth climb down from its tree?",
+      "a": "About once a week",
+      "w": [
+       "Every hour",
+       "Every day",
+       "Once a year"
+      ],
+      "x": "A sloth comes down about once a week to go to the bathroom. On the ground it's helpless, so this is the most dangerous part of its life.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "macaw",
+     "e": "🦜",
+     "name": "Macaw",
+     "fact": "Macaws are the biggest parrots, colorful as a rainbow. They live in the jungles of South America and can live more than 50 years.",
+     "qs": [
+      {
+       "q": "Where do wild macaws live?",
+       "a": "In South and Central America",
+       "w": [
+        "In Australia and New Guinea",
+        "In Central Africa",
+        "In India and Indochina"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "A macaw is…",
+       "a": "A large parrot",
+       "w": [
+        "A bird of prey",
+        "A kind of hummingbird",
+        "A seabird"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why should you never buy wild macaws from poachers?",
+       "a": "Many species are dying out",
+       "w": [
+        "They are venomous",
+        "They can't eat in a cage",
+        "Their feathers fall out"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "Why do macaws eat clay?",
+      "a": "To neutralize toxins in seeds",
+      "w": [
+       "To build nests",
+       "To get heavier",
+       "To color their feathers"
+      ],
+      "x": "Many seeds that macaws eat are poisonous. Clay binds the toxins. The birds also get salt from it.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "llama",
+     "e": "🦙",
+     "name": "Llama",
+     "fact": "Llamas live in the Andes mountains. People have long used them to carry loads, and an angry llama may spit.",
+     "qs": [
+      {
+       "q": "In which mountains do llamas live?",
+       "a": "The Andes",
+       "w": [
+        "The Alps",
+        "The Himalayas",
+        "The Rockies"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does an angry llama do?",
+       "a": "Spits",
+       "w": [
+        "Roars",
+        "Bites its tail",
+        "Hides in a burrow"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which soft wool comes from a close relative of the llama?",
+       "a": "Alpaca",
+       "w": [
+        "Mohair",
+        "Cashmere",
+        "Angora"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "How do llamas fend off rivals?",
+      "a": "They spit stomach contents",
+      "w": [
+       "They bite with venomous teeth",
+       "They shoot quills",
+       "They play dead"
+      ],
+      "x": "Llamas mostly spit at each other to settle who's boss. They usually spit at people only if teased a lot.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "anaconda",
+     "e": "🐍",
+     "name": "Anaconda",
+     "fact": "The green anaconda is the heaviest snake in the world. It lives in the rivers and swamps of South America.",
+     "qs": [
+      {
+       "q": "Which snake is the heaviest?",
+       "a": "The green anaconda",
+       "w": [
+        "The cobra",
+        "The rattlesnake",
+        "The garter snake"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where does the anaconda live?",
+       "a": "In the rivers and swamps of South America",
+       "w": [
+        "In African deserts",
+        "In northern forests",
+        "In Antarctica"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How are green anaconda babies born?",
+       "a": "Alive, with no eggs laid",
+       "w": [
+        "From eggs in the sand",
+        "From spawn in the water",
+        "From a cocoon"
+       ],
+       "x": "The eggs develop inside the mother, and two or three dozen baby snakes about 2 feet long are born.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "How does an anaconda kill its prey?",
+      "a": "It squeezes it in its coils",
+      "w": [
+       "With venom",
+       "With a tail strike",
+       "It drowns it without coiling"
+      ],
+      "x": "The anaconda isn't venomous. It wraps around prey and squeezes tighter each time the victim breathes out, until its blood stops flowing.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "jaguar",
+     "e": "🐆",
+     "name": "Jaguar",
+     "fact": "The jaguar is the largest cat in the Americas. Unlike many cats, it loves water and swims very well.",
+     "qs": [
+      {
+       "q": "Which cat is the largest in the Americas?",
+       "a": "The jaguar",
+       "w": [
+        "The cougar",
+        "The lynx",
+        "The ocelot"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How does a jaguar feel about water?",
+       "a": "It loves it and swims well",
+       "w": [
+        "It's afraid of water",
+        "It never drinks",
+        "It lives only in deserts"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How do a jaguar's spots differ from a leopard's?",
+       "a": "There are dots inside the rosettes",
+       "w": [
+        "They are blue",
+        "They are only on the tail",
+        "They are square"
+       ],
+       "x": "A leopard's rosettes are usually empty, while a jaguar's are bigger, with one or more dots inside.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "What makes the jaguar's bite stand out among cats?",
+      "a": "It bites through turtle shells and skulls",
+      "w": [
+       "It's venomous like a snake's",
+       "It's weaker than other cats'",
+       "Its fangs grow back"
+      ],
+      "x": "For its size, the jaguar has the strongest bite of any cat. It kills prey by biting through the skull rather than the throat and can crack a turtle's shell.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Birds",
+   "items": [
+    {
+     "id": "owl",
+     "e": "🦉",
+     "name": "Owl",
+     "fact": "Owls hunt at night almost silently: the edges of their feathers are soft and fringed. An owl's eyes can't move, so it turns its head up to 270 degrees.",
+     "qs": [
+      {
+       "q": "Why can an owl fly up to prey almost silently?",
+       "a": "Its flight feathers have soft fringed edges",
+       "w": [
+        "It flaps very rarely",
+        "It flies only when there's no wind",
+        "It has no tail"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How far can an owl turn its head?",
+       "a": "About 270 degrees",
+       "w": [
+        "90 degrees",
+        "180 degrees",
+        "360 degrees"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why are the ears of barn owls and many other owls at different heights?",
+       "a": "To hear exactly where prey is",
+       "w": [
+        "To make the head lighter",
+        "To stay warmer in winter",
+        "To sleep better"
+       ],
+       "x": "Sound reaches the two ears at slightly different times, so the owl can locate it to within a degree or two.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Which owl is one of the largest in the world, with a wingspan over 6 feet?",
+      "a": "The Eurasian eagle-owl",
+      "w": [
+       "The snowy owl",
+       "The barred owl",
+       "The barn owl"
+      ],
+      "lv": 3,
+      "x": "The Eurasian eagle-owl's wings span up to 6.2 feet (1.9 m). It even hunts hares and foxes. The snowy owl is a bit smaller."
+     }
+    },
+    {
+     "id": "stork",
+     "e": "🪺",
+     "name": "White Stork",
+     "fact": "White storks nest on roofs and poles near people and fly to Africa for the winter. Their huge nests are used for decades.",
+     "qs": [
+      {
+       "q": "Where do European white storks fly for the winter?",
+       "a": "To Africa",
+       "w": [
+        "To India",
+        "To Australia",
+        "Nowhere, they stay home"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How do white storks \"talk\" to each other at the nest?",
+       "a": "They clatter their beaks loudly",
+       "w": [
+        "They call like cranes",
+        "They sing trills",
+        "They hiss like geese"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "According to an old saying, what do storks bring to a house?",
+       "a": "Babies",
+       "w": [
+        "Thieves",
+        "Rain",
+        "Guests"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "What became key evidence in 1822 in the debate about where birds go in winter?",
+      "a": "A stork that came back to Germany with an African arrow in its neck",
+      "w": [
+       "A ring on a swallow's leg",
+       "An ostrich feather in a magpie's nest",
+       "A map of seasons in an old chronicle"
+      ],
+      "x": "A stork carrying an African tribe's arrow was shot in Mecklenburg in 1822. It proved that birds fly far south for winter, rather than hiding in mud or on the Moon, as people once thought.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "flamingo",
+     "e": "🦩",
+     "name": "Flamingo",
+     "fact": "Flamingos are pink because of their food: the shrimp and algae they eat contain natural dyes. Their chicks are gray.",
+     "qs": [
+      {
+       "q": "Why are flamingos pink?",
+       "a": "Because of dyes in their food",
+       "w": [
+        "They're born with pink feathers",
+        "From a suntan",
+        "From salty water"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How do flamingos often stand while resting?",
+       "a": "On one leg",
+       "w": [
+        "Lying on the water",
+        "Upside down",
+        "Huddled in a circle"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many eggs does a flamingo usually lay per season?",
+       "a": "One",
+       "w": [
+        "Five",
+        "Ten",
+        "Twenty"
+       ],
+       "x": "The pair builds a mud tower with a hollow on top and takes turns sitting on their only egg.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "How do flamingos get their food?",
+      "a": "They filter water with their beak, holding their head upside down",
+      "w": [
+       "They dive for small fish from above",
+       "They catch insects in the air",
+       "They dig worms out of mud with their feet"
+      ],
+      "x": "Flamingos dip their heads so the beak is upside down. They pump water with their tongue, and plates along the beak trap shrimp and algae, much like a whale's baleen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "woodpecker",
+     "e": "🪵",
+     "name": "Woodpecker",
+     "fact": "A woodpecker pecks wood up to 20 times a second without getting a concussion. With its long tongue it pulls grubs out of tunnels.",
+     "qs": [
+      {
+       "q": "What is a woodpecker looking for when it pecks at bark?",
+       "a": "Insect grubs",
+       "w": [
+        "Sweet sap",
+        "Seeds",
+        "A place to spend the winter"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where does a woodpecker's very long tongue hide?",
+       "a": "It wraps around its skull under the skin",
+       "w": [
+        "It rolls up inside its beak",
+        "It goes down into its stomach",
+        "It lies in a pouch on its neck"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Why does a woodpecker drum on a dry tree in spring?",
+       "a": "To call a mate and mark its area",
+       "w": [
+        "To sharpen a dull beak",
+        "To scare beetles out of the bark",
+        "To warm up after winter"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "How many times a second can a woodpecker strike with its beak?",
+      "a": "Up to 20",
+      "w": [
+       "Up to 2",
+       "Up to 5",
+       "Up to 100"
+      ],
+      "x": "A great spotted woodpecker strikes up to 20 times a second. Spongy skull bones and a brain packed snugly in its skull protect it from concussion.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "crow",
+     "e": "🐦‍⬛",
+     "name": "Crow",
+     "fact": "Crows are among the smartest birds. They recognize human faces, use sticks as tools and put nuts under car wheels to crack them.",
+     "qs": [
+      {
+       "q": "What skill of crows did scientists test with water in a narrow jar?",
+       "a": "Dropping stones to raise the water",
+       "w": [
+        "Drinking through a straw",
+        "Tipping the jar with their beak",
+        "Calling other birds for help"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Do crows remember human faces?",
+       "a": "Yes, and they remember people who wronged them for years",
+       "w": [
+        "No, they only notice clothing color",
+        "Only children's faces",
+        "Only while the person is near"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which bird hides food and remembers thousands of hiding places?",
+       "a": "Nutcracker",
+       "w": [
+        "Sparrow",
+        "Pigeon",
+        "Swallow"
+       ],
+       "x": "Nutcrackers, cousins of crows, hide tens of thousands of pine seeds in fall. New pines grow from the forgotten ones.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "Which bird from the island of New Caledonia makes hooks from twigs to reach grubs?",
+      "a": "The New Caledonian crow",
+      "w": [
+       "The cockatoo",
+       "The kea",
+       "The macaw"
+      ],
+      "x": "New Caledonian crows break off twigs and bend them into hooks, and even cut toothed tools out of pandanus leaves. Such skills were long thought to belong only to humans and apes.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Reptiles and Amphibians",
+   "items": [
+    {
+     "id": "chameleon",
+     "e": "🦎",
+     "name": "Chameleon",
+     "fact": "A chameleon changes color less to hide than to show its mood and adjust its temperature. Its eyes move separately, and its tongue is longer than its body.",
+     "qs": [
+      {
+       "q": "How do a chameleon's eyes move?",
+       "a": "Each eye on its own",
+       "w": [
+        "Only together, up and down",
+        "They don't move",
+        "Only when it blinks"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why does a chameleon most often change color?",
+       "a": "To show its mood and to warm up or cool down",
+       "w": [
+        "Only to hide from enemies",
+        "To scare birds with bright spots",
+        "To lure insect prey"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How does a chameleon catch insects?",
+       "a": "With the sticky tip of its tongue",
+       "w": [
+        "With its tail",
+        "With its front feet",
+        "With a web"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "How does a chameleon change the color of its skin?",
+      "a": "It rearranges tiny crystals in its skin cells",
+      "w": [
+       "It releases different pigments from its blood",
+       "It swaps old scales for new ones",
+       "It drinks colored plant juice"
+      ],
+      "x": "A chameleon's skin has cells with nanocrystals. When it stretches or relaxes its skin, the spacing between crystals changes, and they reflect a different color.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "komodo",
+     "e": "🐉",
+     "name": "Komodo Dragon",
+     "fact": "The Komodo dragon is the largest lizard on Earth, up to 10 feet (3 m) long. It lives only on a few islands in Indonesia.",
+     "qs": [
+      {
+       "q": "Which lizard is the largest on Earth?",
+       "a": "The Komodo dragon",
+       "w": [
+        "The iguana",
+        "The Nile monitor",
+        "The tokay gecko"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which country do Komodo dragons live?",
+       "a": "Indonesia",
+       "w": [
+        "Australia",
+        "India",
+        "Brazil"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How can a female Komodo dragon have babies without a male?",
+       "a": "From unfertilized eggs",
+       "w": [
+        "By splitting in two",
+        "From her tail",
+        "She can't"
+       ],
+       "x": "This is called parthenogenesis. It was noticed in English zoos in 2006.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "What makes a Komodo dragon's bite especially dangerous?",
+      "a": "Its saliva has venom that stops blood from clotting",
+      "w": [
+       "It bites with electricity",
+       "It injects paralyzing acid",
+       "Its teeth break off and stay in the wound"
+      ],
+      "x": "People long thought prey died from bacteria in the dragon's mouth. In 2009 scientists found venom glands: the venom lowers blood pressure and keeps blood from clotting.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tortoise",
+     "e": "🐢",
+     "name": "Giant Tortoise",
+     "fact": "Galápagos giant tortoises weigh up to 880 pounds (400 kg) and live more than 100 years. Studying them helped Charles Darwin.",
+     "qs": [
+      {
+       "q": "How long can a giant tortoise live?",
+       "a": "More than 100 years",
+       "w": [
+        "About 10 years",
+        "About 30 years",
+        "Only 5 years"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "On which islands do the giant tortoises Darwin studied live?",
+       "a": "The Galápagos Islands",
+       "w": [
+        "The Canary Islands",
+        "The Hawaiian Islands",
+        "The Florida Keys"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the top part of a tortoise's shell called?",
+       "a": "Carapace",
+       "w": [
+        "Plastron",
+        "Equator",
+        "Hood"
+       ],
+       "x": "The carapace covers the back and the plastron covers the belly. The shell is fused to the ribs, so a tortoise can't climb out of it.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "What was the name of the famous male Galápagos tortoise, the last of his kind?",
+      "a": "Lonesome George",
+      "w": [
+       "Old Tom",
+       "Great Charles",
+       "Quiet Pablo"
+      ],
+      "x": "Lonesome George was the last tortoise from Pinta Island. Scientists searched for a mate for him for decades, but he died in 2012, and his kind vanished.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "axolotl",
+     "e": "🩷",
+     "name": "Axolotl",
+     "fact": "The axolotl is a Mexican salamander that stays a fluffy-gilled \"larva\" all its life. It can regrow its legs and even part of its heart.",
+     "qs": [
+      {
+       "q": "What can an axolotl regrow?",
+       "a": "Lost legs, its tail and even parts of its heart",
+       "w": [
+        "Only its tail",
+        "Only its teeth",
+        "Nothing, it's very fragile"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where does the axolotl live in the wild?",
+       "a": "In lakes near Mexico City",
+       "w": [
+        "In the Amazon",
+        "In the Great Lakes",
+        "In caves in Slovenia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which Aztec god's name can be heard in the word \"axolotl\"?",
+       "a": "Xolotl",
+       "w": [
+        "Quetzalcoatl",
+        "Tlaloc",
+        "Huitzilopochtli"
+       ],
+       "x": "According to legend, the god Xolotl turned into an axolotl to escape death.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "What is special about how an axolotl grows up?",
+      "a": "It becomes an adult without changing from its larval form",
+      "w": [
+       "It hatches already grown",
+       "It changes sex every spring",
+       "It can live without oxygen"
+      ],
+      "x": "This is called neoteny: the axolotl breeds while keeping its gills and larval look. Given a thyroid hormone, it can turn into a land salamander.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "poisonfrog",
+     "e": "🐸",
+     "name": "Poison Dart Frog",
+     "fact": "The tiny, brightly colored poison dart frogs of South American forests are poisonous. Their bright colors warn predators: \"Don't eat me!\"",
+     "qs": [
+      {
+       "q": "Why are poison dart frogs so brightly colored?",
+       "a": "To warn predators they're poisonous",
+       "w": [
+        "To hide among flowers",
+        "To soak up the sun",
+        "To attract insects"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What did Indigenous people of Colombia use the frogs' poison for?",
+       "a": "Coating the tips of blowgun darts",
+       "w": [
+        "Treating colds",
+        "Dyeing cloth",
+        "Seasoning food"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why are poison dart frogs raised in a terrarium not poisonous?",
+       "a": "They don't get the right insects",
+       "w": [
+        "They move too little",
+        "They have no predators",
+        "They see too little sun"
+       ],
+       "x": "The frogs don't make the poison themselves; they collect it from their food.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 54,
+     "qh": {
+      "q": "Where do poison dart frogs get their poison?",
+      "a": "From the ants and mites they eat",
+      "w": [
+       "They make it from birth",
+       "From poisonous flowers",
+       "From water in leaves"
+      ],
+      "x": "The frogs build up poison from their food. Frogs raised in captivity on fruit flies aren't poisonous. The most poisonous of all is the golden poison frog.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Living with People",
+   "items": [
+    {
+     "id": "cat",
+     "e": "🐈",
+     "name": "Cat",
+     "fact": "Cats lived alongside people 9,500 years ago: on Cyprus a cat was found buried with a human. A cat may purr from happiness but also from pain.",
+     "qs": [
+      {
+       "q": "Where was the oldest known burial of a cat with a human found?",
+       "a": "On Cyprus",
+       "w": [
+        "In Egypt",
+        "In China",
+        "In Scotland"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "In which ancient land were cats sacred animals?",
+       "a": "Egypt",
+       "w": [
+        "Greece",
+        "Rome",
+        "Persia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which taste can't cats sense?",
+       "a": "Sweet",
+       "w": [
+        "Salty",
+        "Bitter",
+        "Sour"
+       ],
+       "x": "The cats' gene for the sweet receptor doesn't work: a hunter has no need for sugar.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 55,
+     "qh": {
+      "q": "Why can a cat see in the dark better than a person?",
+      "a": "A mirror-like layer behind its retina reflects light a second time",
+      "w": [
+       "Its eyes glow on their own",
+       "Its pupils never shrink",
+       "Its lens is twice as big"
+      ],
+      "x": "The tapetum layer behind the retina bounces light back onto the light-sensing cells. That's why a cat's eyes shine in the dark when headlights or a flashlight hit them.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "dog",
+     "e": "🐕",
+     "name": "Dog",
+     "fact": "The dog was the first domesticated animal: it was tamed from the wolf more than 15,000 years ago. A dog's sense of smell is thousands of times sharper than a human's.",
+     "qs": [
+      {
+       "q": "Which animal did the pet dog come from?",
+       "a": "The wolf",
+       "w": [
+        "The jackal",
+        "The fox",
+        "The hyena"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What were the names of the dogs who in 1960 orbited Earth and came back alive?",
+       "a": "Belka and Strelka",
+       "w": [
+        "Laika and Bug",
+        "Bee and Fly",
+        "Star and Blackie"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which dog breed became famous for rescuing people in the snowy Alps?",
+       "a": "St. Bernard",
+       "w": [
+        "Dachshund",
+        "Poodle",
+        "Greyhound"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 56,
+     "qh": {
+      "q": "Which dog breed is considered the smallest in the world?",
+      "a": "The Chihuahua",
+      "w": [
+       "The toy terrier",
+       "The Yorkshire terrier",
+       "The Pomeranian"
+      ],
+      "x": "The Chihuahua, named after a Mexican state, usually weighs 3–6.5 pounds (1.5–3 kg). The smallest dog in Guinness World Records is a Chihuahua named Miracle Milly, about 4 inches (10 cm) tall.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "horse",
+     "e": "🐎",
+     "name": "Horse",
+     "fact": "A horse can sleep standing up: its legs \"lock\" at the joints. You can tell a horse's age by its teeth. Horses were first domesticated in the steppes near the Don and Volga rivers about 4,200 years ago.",
+     "qs": [
+      {
+       "q": "How does a horse usually sleep?",
+       "a": "Mostly standing, lying down only briefly",
+       "w": [
+        "Always lying on its side",
+        "It never sleeps",
+        "Only hanging in straps"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How can you tell a horse's age?",
+       "a": "By its teeth",
+       "w": [
+        "By its hooves",
+        "By its mane",
+        "By its height"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the breed of tiny horses from the Shetland Islands called?",
+       "a": "Shetland pony",
+       "w": [
+        "Arabian",
+        "Mustang",
+        "Clydesdale"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 57,
+     "qh": {
+      "q": "According to recent research, where were horses first domesticated?",
+      "a": "In the steppes near the Don and Volga rivers",
+      "w": [
+       "In Arabia",
+       "In Mongolia",
+       "In ancient Egypt"
+      ],
+      "x": "A 2021 study of ancient horse DNA showed that modern domestic horses come from the steppes of the lower Volga and Don about 4,200 years ago. From there they quickly spread across Eurasia.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "cow",
+     "e": "🐄",
+     "name": "Cow",
+     "fact": "A cow has one stomach with four compartments. It chews its cud for 8 hours a day. A good dairy cow gives more than 5 gallons (20 liters) of milk a day.",
+     "qs": [
+      {
+       "q": "How many compartments does a cow's stomach have?",
+       "a": "Four",
+       "w": [
+        "One",
+        "Two",
+        "Six"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a cow doing when it \"chews its cud\"?",
+       "a": "Rechewing grass it already swallowed",
+       "w": [
+        "Chewing tree resin",
+        "Sharpening its teeth",
+        "Playing, like a dog with a bone"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Can a bull see the red color of a bullfighter's cape?",
+       "a": "No, the movement makes it angry",
+       "w": [
+        "Yes, it hates red",
+        "Yes, but only in the sun",
+        "No, it is completely blind"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 58,
+     "qh": {
+      "q": "Which extinct wild ox did domestic cattle come from?",
+      "a": "The aurochs",
+      "w": [
+       "The wisent",
+       "The bison",
+       "The water buffalo"
+      ],
+      "x": "The aurochs was a huge wild ox of Europe and Asia. The last female died in Poland in 1627. The wisent, or European bison, is a different species that survived.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chicken",
+     "e": "🐓",
+     "name": "Chicken",
+     "fact": "The chicken is the most numerous bird on Earth: there are more than 30 billion. Its ancestor is the wild red junglefowl of Southeast Asian forests.",
+     "qs": [
+      {
+       "q": "Which bird is the most numerous on Earth?",
+       "a": "The chicken",
+       "w": [
+        "The sparrow",
+        "The pigeon",
+        "The seagull"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which wild bird did the chicken come from?",
+       "a": "The red junglefowl",
+       "w": [
+        "The common pheasant",
+        "The wild turkey",
+        "The guinea fowl"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "What decides whether an eggshell is white or brown?",
+       "a": "The breed of the hen",
+       "w": [
+        "How fresh the egg is",
+        "The season",
+        "The color of the rooster"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 59,
+     "qh": {
+      "q": "Birds, including the chicken, are the closest living relatives of which extinct predator?",
+      "a": "Tyrannosaurus",
+      "w": [
+       "The mammoth",
+       "The saber-toothed cat",
+       "The pterodactyl"
+      ],
+      "x": "Protein from a T. rex bone turned out most like the protein of chickens and ostriches. Birds descend from meat-eating dinosaurs, while pterodactyls weren't dinosaurs at all.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Night Animals",
+   "items": [
+    {
+     "id": "bat",
+     "e": "🦇",
+     "name": "Bat",
+     "fact": "Bats are the only mammals that truly fly. In the dark they find their way by echolocation: they call out and listen for the echo.",
+     "qs": [
+      {
+       "q": "Which mammals can truly fly?",
+       "a": "Bats",
+       "w": [
+        "Flying squirrels",
+        "Colugos",
+        "Sugar gliders"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How do bats find their way in total darkness?",
+       "a": "They listen to the echo of their calls",
+       "w": [
+        "By smell",
+        "They see infrared light",
+        "By the magnetic field"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What share of all mammal species are bats?",
+       "a": "About one in five",
+       "w": [
+        "About one in a hundred",
+        "About half",
+        "Just a dozen species"
+       ],
+       "x": "There are more than 1,400 species of bats. Only rodents have more.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 60,
+     "qh": {
+      "q": "What do vampire bats of the Americas feed on?",
+      "a": "The blood of large animals",
+      "w": [
+       "Flower nectar",
+       "Small fish",
+       "Ripe fruit"
+      ],
+      "x": "The common vampire bat nicks the skin of a sleeping cow or horse with sharp teeth and laps up the blood. Its saliva keeps the blood from clotting.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "firefly",
+     "e": "✨",
+     "name": "Firefly",
+     "fact": "Fireflies are beetles that glow with cold light. The light comes from a chemical reaction in their belly, with almost no heat.",
+     "qs": [
+      {
+       "q": "What are fireflies?",
+       "a": "Beetles",
+       "w": [
+        "Flies",
+        "Moths",
+        "Mosquitoes"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why do fireflies glow?",
+       "a": "To find a mate",
+       "w": [
+        "To keep warm",
+        "To scare birds",
+        "To light their way"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why is a firefly's light called cold?",
+       "a": "It gives off almost no heat",
+       "w": [
+        "It is always blue",
+        "It is seen only in winter",
+        "It reflects the moon"
+       ],
+       "x": "An ordinary old-style light bulb does the opposite: it gives more heat than light.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 61,
+     "qh": {
+      "q": "What is the substance that glows in a firefly's belly called?",
+      "a": "Luciferin",
+      "w": [
+       "Chlorophyll",
+       "Melanin",
+       "Phosphorus"
+      ],
+      "x": "Luciferin reacts with oxygen with the help of the enzyme luciferase, and the energy becomes light with almost no heat. The name comes from the Latin lucifer, \"light-bringer.\"",
+      "lv": 4
+     }
+    },
+    {
+     "id": "mole",
+     "e": "🕳️",
+     "name": "Mole",
+     "fact": "A mole lives underground and digs tunnels with its shovel-like paws. It's nearly blind but senses the slightest vibrations in the soil and every smell.",
+     "qs": [
+      {
+       "q": "What does a mole dig with?",
+       "a": "Its shovel-like front paws",
+       "w": [
+        "Its nose",
+        "Its teeth",
+        "Its back feet"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What do moles store in their pantry for winter?",
+       "a": "Earthworms paralyzed by a bite",
+       "w": [
+        "Carrots and potatoes from gardens",
+        "Acorns and nuts",
+        "Dried beetle grubs"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Do common moles have eyes?",
+       "a": "Yes, but very small ones",
+       "w": [
+        "No, they are born blind",
+        "Yes, big ones like an owl's",
+        "Only the babies do"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 62,
+     "qh": {
+      "q": "Which animal with pink tentacles on its nose is the fastest eater among mammals?",
+      "a": "The star-nosed mole",
+      "w": [
+       "The platypus",
+       "The shrew",
+       "The desman"
+      ],
+      "x": "The North American star-nosed mole feels the soil with 22 tentacles on its nose and finds and eats prey in a quarter of a second.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "ayeaye",
+     "e": "🐒",
+     "name": "Aye-aye",
+     "fact": "The aye-aye is a nighttime lemur from Madagascar. It taps on bark with its long, thin middle finger, listens for hollows and pulls out grubs.",
+     "qs": [
+      {
+       "q": "Where does the aye-aye lemur live?",
+       "a": "Madagascar",
+       "w": [
+        "India",
+        "The Amazon",
+        "Australia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why does the aye-aye have a long, thin middle finger?",
+       "a": "It taps bark with it and pulls out grubs",
+       "w": [
+        "To scratch its back",
+        "To catch fish",
+        "To hold branches while sleeping"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which group of mammals does the aye-aye of Madagascar belong to?",
+       "a": "Lemurs",
+       "w": [
+        "Rodents",
+        "Bats",
+        "Marsupials"
+       ],
+       "x": "Because its front teeth never stop growing, the aye-aye was once taken for a squirrel.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 63,
+     "qh": {
+      "q": "Why did people in Madagascar often kill aye-ayes?",
+      "a": "They believed it brought bad luck",
+      "w": [
+       "For its fur",
+       "For its meat",
+       "It attacked children"
+      ],
+      "x": "According to many Malagasy beliefs, an aye-aye brings misfortune to whoever it points its finger at. Because of this and the cutting of forests, it has become rare.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "raccoon",
+     "e": "🦝",
+     "name": "Raccoon",
+     "fact": "The raccoon is native to North America. It seems to \"wash\" its food in water, but really wet paws help it feel the food better.",
+     "qs": [
+      {
+       "q": "Where does the raccoon come from?",
+       "a": "North America",
+       "w": [
+        "Africa",
+        "Australia",
+        "India"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why does a raccoon dip its food in water?",
+       "a": "Wet paws feel food better",
+       "w": [
+        "It washes off the dirt",
+        "It makes the food saltier",
+        "It chases away wasps"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What does the black pattern on a raccoon's face look like?",
+       "a": "A mask",
+       "w": [
+        "A butterfly",
+        "A cross",
+        "A mustache"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 64,
+     "qh": {
+      "q": "Which raccoon-like animal from East Asia is actually a kind of wild dog?",
+      "a": "The raccoon dog",
+      "w": [
+       "The badger",
+       "The wolverine",
+       "The marten"
+      ],
+      "x": "The raccoon dog is a relative of wolves and foxes, not raccoons. It comes from East Asia and was spread across Europe in the 20th century. It's the only member of the dog family that hibernates.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Animal Builders",
+   "n": 1,
+   "items": [
+    {
+     "id": "beaver",
+     "e": "🦫",
+     "name": "Beaver",
+     "fact": "Beavers cut down trees with their teeth and build dams. A pond forms behind the dam, and there they put up a lodge with an underwater entrance.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What does a beaver use to cut down trees?",
+       "a": "Its teeth",
+       "w": [
+        "Its tail",
+        "Its claws",
+        "Its forehead"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why do beavers build dams?",
+       "a": "So water hides the lodge entrance",
+       "w": [
+        "To catch fish",
+        "To dry their fur on them",
+        "To sunbathe"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Why are a beaver's front teeth orange?",
+      "a": "Their enamel is rich in iron",
+      "w": [
+       "They are stained by bark",
+       "They are covered in plaque",
+       "They contain a lot of copper"
+      ],
+      "lv": 4,
+      "x": "Iron makes the enamel harder and more resistant to acid. The back of the teeth is softer and wears down faster, so they always stay sharp."
+     }
+    },
+    {
+     "id": "termite",
+     "e": "🏰",
+     "name": "Termites",
+     "fact": "Termites build towers several yards tall out of clay and saliva. Air moves through passages inside, so the nest never gets too hot.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What do termites build their towers from?",
+       "a": "Clay and saliva",
+       "w": [
+        "Leaves and honey",
+        "Wax",
+        "Spider silk"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What do termites mostly eat?",
+       "a": "Wood and dry grass",
+       "w": [
+        "Nectar",
+        "Small flies",
+        "Mushrooms on rocks"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which insects are the closest relatives of termites?",
+      "a": "Cockroaches",
+      "w": [
+       "Ants",
+       "Bees",
+       "Wasps"
+      ],
+      "lv": 4,
+      "x": "Termites are often called white ants, but they are not related to ants. Their bodies and genes show that they descend from ancient cockroaches."
+     }
+    },
+    {
+     "id": "weaver",
+     "e": "🪺",
+     "name": "Weaverbirds",
+     "fact": "Weaverbirds weave nests from blades of grass and tie real knots. Sociable weavers build one giant nest in a tree for hundreds of birds.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What does a weaverbird weave its nest from?",
+       "a": "Blades of grass",
+       "w": [
+        "Clay",
+        "Feathers",
+        "Spider silk"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which continent has the most species of weaverbirds?",
+       "a": "Africa",
+       "w": [
+        "Europe",
+        "North America",
+        "Australia"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "How does a male weaverbird usually win over a female?",
+      "a": "With a woven nest",
+      "w": [
+       "With a loud song",
+       "With a gift of fish",
+       "With a dance on water"
+      ],
+      "lv": 3,
+      "x": "The male weaves a nest and flaps his wings to invite the female to look inside. If she doesn't like it, he often takes it apart and weaves a new one."
+     }
+    },
+    {
+     "id": "wasp",
+     "e": "🐝",
+     "name": "Paper Wasps",
+     "fact": "Wasps scrape off wood, chew it with saliva and shape a nest out of real paper. The cells inside are six-sided, like a honeycomb.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What is a paper wasp's nest made of?",
+       "a": "Chewed wood",
+       "w": [
+        "Wax",
+        "Clay and sand",
+        "Leaves"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How is a wasp different from a honeybee when it stings a person?",
+       "a": "It can sting many times",
+       "w": [
+        "It dies after stinging",
+        "It loses its wings",
+        "It stings only at night"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which wasp survives the winter and starts a new nest in spring?",
+      "a": "A young queen",
+      "w": [
+       "An old male",
+       "A worker",
+       "A larva"
+      ],
+      "lv": 3,
+      "x": "In fall the workers, the males and the old queen die. Young queens hide in cracks and under bark, and in spring each one starts a nest from scratch."
+     }
+    },
+    {
+     "id": "prairiedog",
+     "e": "🐿️",
+     "name": "Prairie Dogs",
+     "fact": "Prairie dogs of North America are rodents, relatives of ground squirrels. They dig underground towns with bedrooms, storerooms and lookout mounds.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What kind of animals are prairie dogs?",
+       "a": "Rodents",
+       "w": [
+        "Wild dogs",
+        "Marsupials",
+        "Small foxes"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why are prairie dogs called dogs?",
+       "a": "Their call sounds like a bark",
+       "w": [
+        "They have floppy ears",
+        "They wag their tails",
+        "Hunters tamed them"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "How do prairie dogs greet their relatives?",
+      "a": "They touch teeth",
+      "w": [
+       "They shake paws",
+       "They wave their tails",
+       "They do somersaults"
+      ],
+      "lv": 4,
+      "x": "When they meet, they press their mouths and teeth together. That is how they recognize family members and chase strangers away."
+     }
+    },
+    {
+     "id": "bowerbird",
+     "e": "🎁",
+     "name": "Bowerbird",
+     "fact": "The male bowerbird builds a little arbor of twigs and decorates it with flowers, berries and shells. It is not a nest but a stage to impress females.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Why does the male bowerbird build a bower?",
+       "a": "To impress a female",
+       "w": [
+        "To hatch eggs",
+        "To hide from the rain",
+        "To store food"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where do bowerbirds live?",
+       "a": "Australia and New Guinea",
+       "w": [
+        "Canada and Greenland",
+        "India and Sri Lanka",
+        "Egypt and Libya"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Which color does the satin bowerbird collect most of all?",
+      "a": "Blue",
+      "w": [
+       "Red",
+       "Yellow",
+       "White"
+      ],
+      "lv": 4,
+      "x": "The satin bowerbird brings blue feathers, flowers and even plastic bottle caps to his bower. Males steal the best blue things from each other."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "The Strangest Mammals",
+   "n": 1,
+   "items": [
+    {
+     "id": "platypus",
+     "e": "🦆",
+     "name": "Platypus",
+     "fact": "The platypus is a mammal with a duck-like bill and webbed feet. It lays eggs but feeds its babies milk.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which mammal with a bill lays eggs?",
+       "a": "Platypus",
+       "w": [
+        "Otter",
+        "Beaver",
+        "Sloth"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which country do wild platypuses live?",
+       "a": "Australia",
+       "w": [
+        "Brazil",
+        "India",
+        "Canada"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Where is the male platypus's venomous weapon?",
+      "a": "A spur on its hind leg",
+      "w": [
+       "Its bill",
+       "Its saliva",
+       "Its fur"
+      ],
+      "lv": 4,
+      "x": "Male platypuses have spurs on their hind legs connected to a venom gland. The venom does not kill people, but the pain can last for weeks."
+     }
+    },
+    {
+     "id": "pangolin",
+     "e": "🌰",
+     "name": "Pangolin",
+     "fact": "A pangolin is covered with large scales, like a pine cone. In danger it rolls up into a tight ball that even a lion can hardly open.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What does a pangolin do when it is in danger?",
+       "a": "Rolls up into a ball",
+       "w": [
+        "Spits venom",
+        "Pretends to be a rock in water",
+        "Flies up into a tree"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does a pangolin eat?",
+       "a": "Ants and termites",
+       "w": [
+        "Bark",
+        "Lizards",
+        "Fruit"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What are a pangolin's scales made of?",
+      "a": "Keratin, like our nails",
+      "w": [
+       "Bone",
+       "Chitin, like beetles",
+       "Limestone"
+      ],
+      "lv": 3,
+      "x": "Keratin is the protein in nails, hair and rhino horns. Poachers wipe out pangolins because of healing powers their scales do not have."
+     }
+    },
+    {
+     "id": "okapi",
+     "e": "🦓",
+     "name": "Okapi",
+     "fact": "The okapi has striped legs like a zebra, but it is really a relative of the giraffe. It lives only in the rainforests of the Congo.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "The okapi has striped legs. Which animal is its close relative?",
+       "a": "Giraffe",
+       "w": [
+        "Zebra",
+        "Horse",
+        "Antelope"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where do okapis live in the wild?",
+       "a": "In the forests of the Congo",
+       "w": [
+        "On the plains of Kenya",
+        "In the mountains of Ethiopia",
+        "On Madagascar"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "In what year did European scientists describe the okapi?",
+      "a": "1901",
+      "w": [
+       "1758",
+       "1839",
+       "1956"
+      ],
+      "lv": 4,
+      "x": "For a long time Europeans thought stories about the okapi were made up. It was described only in 1901, and at first it was taken for a relative of the horse."
+     }
+    },
+    {
+     "id": "capybara",
+     "e": "🛁",
+     "name": "Capybara",
+     "fact": "The capybara is the largest rodent in the world and can weigh more than 130 pounds. It swims very well and sits in water for hours.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which rodent is the largest in the world?",
+       "a": "Capybara",
+       "w": [
+        "Beaver",
+        "Nutria",
+        "Porcupine"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "On which continent do wild capybaras live?",
+       "a": "South America",
+       "w": [
+        "Africa",
+        "Asia",
+        "Australia"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Why are a capybara's eyes, ears and nostrils high on its head?",
+      "a": "To see and breathe while its body is underwater",
+      "w": [
+       "To watch the stars",
+       "To keep sand out of its nose",
+       "To reach high branches"
+      ],
+      "lv": 3,
+      "x": "Capybaras hide in water from jaguars and heat, with only the top of the head above the surface. Hippos and crocodiles have heads built the same way."
+     }
+    },
+    {
+     "id": "molerat",
+     "e": "🐀",
+     "name": "Naked Mole-Rat",
+     "fact": "The naked mole-rat is an almost hairless rodent from Africa. It lives underground in big families where only one female, the queen, has babies.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "How does a naked mole-rat family work?",
+       "a": "One queen has babies and the rest work",
+       "w": [
+        "Every pair has its own burrow",
+        "The oldest male rules",
+        "They all live alone"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How long can a naked mole-rat live?",
+       "a": "More than 30 years",
+       "w": [
+        "About 2 years",
+        "About 5 years",
+        "Up to 80 years"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "About how many minutes can a naked mole-rat survive without oxygen?",
+      "a": "18",
+      "w": [
+       "1",
+       "3",
+       "90"
+      ],
+      "lv": 4,
+      "x": "In a 2017 experiment mole-rats survived 18 minutes without oxygen. Their cells switched to fructose, as plants do."
+     }
+    },
+    {
+     "id": "tasdevil",
+     "e": "😈",
+     "name": "Tasmanian Devil",
+     "fact": "The Tasmanian devil is the largest meat-eating marsupial, about the size of a small dog. It got its name from its scary night screams.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "How did the Tasmanian devil get its name?",
+       "a": "From its scary screams at night",
+       "w": [
+        "From its horns",
+        "From its red color",
+        "From its fiery breath"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which group of animals does the Tasmanian devil belong to?",
+       "a": "Marsupials",
+       "w": [
+        "Dogs",
+        "Bears",
+        "Rodents"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What has sharply cut the number of Tasmanian devils since the 1990s?",
+      "a": "A contagious face tumor",
+      "w": [
+       "An invasion of rabbits",
+       "Hard frosts",
+       "A lack of water"
+      ],
+      "lv": 4,
+      "x": "The tumor spreads through bites during fights. To save the species, scientists keep healthy animals in reserves and on islands."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

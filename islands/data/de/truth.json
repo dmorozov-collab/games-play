@@ -1,0 +1,2250 @@
+{
+ "facts": [
+  {
+   "c": "Geschichte",
+   "t": "Kleopatra lebte zeitlich näher an der Mondlandung als am Bau der Großen Pyramide.",
+   "ok": true,
+   "w": "Die Pyramide entstand um 2560 v. Chr., Kleopatra starb 30 v. Chr. Die Mondlandung kam etwa 2.000 Jahre nach ihr.",
+   "lv": 3
+  },
+  {
+   "c": "Geschichte",
+   "t": "Napoleon war sehr klein, nur 1,50 Meter.",
+   "ok": false,
+   "w": "Er war etwa 1,68 Meter groß, normal für seine Zeit. Der Mythos entstand aus der Verwechslung französischer und englischer Zoll und aus britischen Karikaturen.",
+   "lv": 2
+  },
+  {
+   "c": "Geschichte",
+   "t": "Die Wikinger trugen Helme mit Hörnern.",
+   "ok": false,
+   "w": "Ein Wikinger-Kampfhelm mit Hörnern wurde nie gefunden. Diesen Look erfanden Kostümbildner für Wagners Opern im 19. Jahrhundert.",
+   "lv": 2
+  },
+  {
+   "c": "Geschichte",
+   "t": "Die Universität Oxford ist älter als das Aztekenreich.",
+   "ok": true,
+   "w": "In Oxford wurde schon 1096 gelehrt, die Aztekenhauptstadt Tenochtitlan wurde 1325 gegründet.",
+   "lv": 3
+  },
+  {
+   "c": "Geschichte",
+   "t": "Die Chinesische Mauer kann man mit bloßem Auge vom Mond aus sehen.",
+   "ok": false,
+   "w": "Die Mauer ist schmal, etwa 6 Meter, und verschwimmt mit dem Gelände. Selbst aus einer niedrigen Umlaufbahn sieht man sie ohne Hilfsmittel nicht.",
+   "lv": 2
+  },
+  {
+   "c": "Geschichte",
+   "t": "Der kürzeste Krieg der Geschichte dauerte weniger als eine Stunde.",
+   "ok": true,
+   "w": "Der Britisch-Sansibarische Krieg von 1896 dauerte zwischen 38 und 45 Minuten.",
+   "lv": 3
+  },
+  {
+   "c": "Geschichte",
+   "t": "Im Mittelalter glaubten die Menschen, die Erde sei eine Scheibe.",
+   "ok": false,
+   "w": "Gebildete Europäer wussten seit der Antike, dass die Erde rund ist. Der Mythos von der „mittelalterlichen flachen Erde“ verbreitete sich im 19. Jahrhundert.",
+   "lv": 3
+  },
+  {
+   "c": "Geschichte",
+   "t": "Als die Pyramiden in Ägypten gebaut wurden, lebten noch Wollhaarmammuts.",
+   "ok": true,
+   "w": "Die letzten Mammuts lebten bis etwa 2000 v. Chr. auf der Wrangelinsel.",
+   "lv": 3
+  },
+  {
+   "c": "Geschichte",
+   "t": "Kolumbus starb in der Überzeugung, Asien erreicht zu haben.",
+   "ok": true,
+   "w": "Er machte vier Reisen nach Amerika und glaubte immer, es seien Länder nahe Indien und China. Darum nannte man die Bewohner „Indianer“.",
+   "lv": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Nintendo wurde im 19. Jahrhundert gegründet.",
+   "ok": true,
+   "w": "Die Firma entstand 1889 in Kyoto und stellte Hanafuda-Spielkarten her.",
+   "lv": 4
+  },
+  {
+   "c": "Geschichte",
+   "t": "Doktor Guillotin erfand die Guillotine und starb durch sie.",
+   "ok": false,
+   "w": "Guillotin schlug nur eine „humane“ Hinrichtung vor; der Chirurg Antoine Louis entwarf die Maschine. Guillotin starb 1814 eines natürlichen Todes.",
+   "lv": 3
+  },
+  {
+   "c": "Geschichte",
+   "t": "Das Brandenburger Tor ist älter als die Vereinigten Staaten.",
+   "ok": false,
+   "w": "Das Tor wurde 1791 fertig, die USA erklärten sich schon 1776 unabhängig.",
+   "lv": 2
+  },
+  {
+   "c": "Geschichte",
+   "t": "Die Universität Heidelberg ist älter als der Buchdruck.",
+   "ok": true,
+   "w": "Die älteste Universität im heutigen Deutschland wurde 1386 gegründet, Gutenberg erfand den Buchdruck um 1450.",
+   "lv": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Die alten Römer wuschen und bleichten Kleidung mit Urin.",
+   "ok": true,
+   "w": "Das Ammoniak im Urin bleichte Stoffe gut. Kaiser Vespasian erhob sogar eine Steuer auf das Sammeln.",
+   "lv": 3
+  },
+  {
+   "c": "Geschichte",
+   "t": "Kolumbus war der erste Europäer in Amerika.",
+   "ok": false,
+   "w": "Um das Jahr 1000 gründete der Wikinger Leif Eriksson eine Siedlung auf Neufundland, wie Ausgrabungen in L'Anse aux Meadows zeigen.",
+   "lv": 2
+  },
+  {
+   "c": "Geschichte",
+   "t": "Alle drei Schiffe des Kolumbus waren Karavellen.",
+   "ok": false,
+   "w": "Die Pinta und die Niña waren Karavellen, die Santa María aber eine Nao, ein größeres und schwereres Schiff.",
+   "lv": 2
+  },
+  {
+   "c": "Geschichte",
+   "t": "Frankreich benutzte die Guillotine zuletzt 1977.",
+   "ok": true,
+   "w": "Die Hinrichtung von Hamida Djandoubi war im September 1977, im Jahr des ersten „Star Wars“-Films.",
+   "lv": 4
+  },
+  {
+   "c": "Geschichte",
+   "t": "Der Eiffelturm wurde für die Ewigkeit gebaut.",
+   "ok": false,
+   "w": "Er wurde für die Weltausstellung 1889 mit einer Genehmigung für 20 Jahre gebaut. Gerettet hat ihn seine Nutzung als Funkantenne.",
+   "lv": 3
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Wir nutzen nur 10 % unseres Gehirns.",
+   "ok": false,
+   "w": "Messungen zeigen, dass alle Teile des Gehirns im Laufe des Tages arbeiten. Der 10-Prozent-Mythos hat keine wissenschaftliche Grundlage.",
+   "lv": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Ein Blitz schlägt nie zweimal an derselben Stelle ein.",
+   "ok": false,
+   "w": "Doch, und oft: Ins Empire State Building schlagen jedes Jahr etwa 20 bis 25 Blitze ein.",
+   "lv": 2
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Bananen sind ein klein wenig radioaktiv.",
+   "ok": true,
+   "w": "Bananen enthalten viel Kalium, und ein kleiner Teil des natürlichen Kaliums ist radioaktives Kalium-40. Die Dosis ist winzig.",
+   "lv": 3
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Wasser leitet Strom wegen der gelösten Salze; reines destilliertes Wasser leitet kaum.",
+   "ok": true,
+   "w": "Den Strom tragen Ionen. Sehr reines Wasser hat wenige Ionen und leitet schlecht.",
+   "lv": 3
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Glas ist eine sehr langsam fließende Flüssigkeit, darum sind alte Fenster unten dicker.",
+   "ok": false,
+   "w": "Bei Raumtemperatur würde Glas selbst in Millionen Jahren nicht sichtbar fließen. Alte Scheiben waren ungleichmäßig und wurden mit der dicken Kante nach unten eingesetzt.",
+   "lv": 3
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Sonnenlicht braucht etwa 8 Minuten bis zur Erde.",
+   "ok": true,
+   "w": "Es sind etwa 8 Minuten und 20 Sekunden: Wir sehen die Sonne so, wie sie vor acht Minuten war.",
+   "lv": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Im Sommer ist die Erde näher an der Sonne, darum ist es warm.",
+   "ok": false,
+   "w": "Am nächsten ist die Erde der Sonne Anfang Januar. Die Jahreszeiten entstehen durch die Neigung der Erdachse.",
+   "lv": 2
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Im Körper eines Erwachsenen gibt es etwa so viele Bakterien wie menschliche Zellen.",
+   "ok": true,
+   "w": "Eine Schätzung von 2016 kam auf etwa 38 Billionen Bakterien und 30 Billionen menschliche Zellen, fast 1 zu 1.",
+   "lv": 4
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Wenn man einen Schlafwandler weckt, kann er einen Herzinfarkt bekommen.",
+   "ok": false,
+   "w": "Für das Herz besteht keine Gefahr. Ein geweckter Schlafwandler kann verwirrt sein, aber es passiert ihm nichts.",
+   "lv": 2
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Chamäleons wechseln die Farbe vor allem zur Tarnung.",
+   "ok": false,
+   "w": "Die Hauptgründe sind Temperatur, Stimmung und Signale an andere Chamäleons. Tarnung ist Nebensache.",
+   "lv": 2
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Astronauten auf der Internationalen Raumstation werden ein paar Zentimeter größer.",
+   "ok": true,
+   "w": "Ohne Schwerkraft dehnen sich die Bandscheiben, und sie wachsen um bis zu etwa 5 Zentimeter. Zurück auf der Erde schrumpfen sie wieder.",
+   "lv": 3
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Haare und Nägel wachsen nach dem Tod weiter.",
+   "ok": false,
+   "w": "Das ist eine Täuschung: Die Haut trocknet und zieht sich zurück, sodass mehr Nagel und Bart zu sehen sind.",
+   "lv": 2
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Honig kann Tausende Jahre lang essbar bleiben.",
+   "ok": true,
+   "w": "Archäologen fanden essbaren Honig in ägyptischen Gräbern. Er enthält wenig Wasser und ist sauer.",
+   "lv": 2
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Die Zunge hat Zonen: süß an der Spitze, bitter hinten.",
+   "ok": false,
+   "w": "Die „Zungenkarte“ entstand aus einer falschen Übersetzung eines deutschen Artikels von 1901. Die ganze Zunge schmeckt alle Geschmäcker.",
+   "lv": 3
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Diamant und Bleistiftgraphit bestehen aus demselben Element.",
+   "ok": true,
+   "w": "Beide sind reiner Kohlenstoff. Nur die Kristallstruktur ist anders.",
+   "lv": 2
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Menschen verschlucken im Schlaf im Schnitt 8 Spinnen pro Jahr.",
+   "ok": false,
+   "w": "Das ist ein Internetmythos ohne jede Studie. Spinnen meiden die Erschütterungen von Atem und Herzschlag.",
+   "lv": 3
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Blut in den Venen ist blau und wird erst an der Luft rot.",
+   "ok": false,
+   "w": "Blut ist immer rot, in den Venen nur dunkler. Venen wirken blau, weil die Haut das Licht so streut.",
+   "lv": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Antibiotika wirken nicht gegen Viren.",
+   "ok": true,
+   "w": "Antibiotika wirken auf Bakterien. Grippe- und Schnupfenviren lassen sie unberührt.",
+   "lv": 3
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Heißes Wasser gefriert im Gefrierfach manchmal schneller als kaltes.",
+   "ok": true,
+   "w": "Das ist der Mpemba-Effekt. Er tritt nur unter bestimmten Bedingungen auf, und Forscher streiten noch über den Grund.",
+   "lv": 3
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Wir haben fünf Sinne und keinen mehr.",
+   "ok": false,
+   "w": "Neben Sehen, Hören, Schmecken, Riechen und Tasten spüren wir Gleichgewicht, Körperhaltung, Temperatur, Schmerz und mehr.",
+   "lv": 2
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Das Herz eines Blauwals kann so groß sein wie ein kleines Auto.",
+   "ok": true,
+   "w": "Es wiegt etwa 180 Kilo und ist ungefähr so groß wie ein Golfwagen.",
+   "lv": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Etwa 60 % der menschlichen Gene haben ähnliche Gene in der Banane.",
+   "ok": true,
+   "w": "Die Grundausstattung der Zellen ist allen Lebewesen gemeinsam.",
+   "lv": 3
+  },
+  {
+   "c": "Natur",
+   "t": "Der Strauß steckt bei Gefahr den Kopf in den Sand.",
+   "ok": false,
+   "w": "Der Strauß senkt den Kopf, um die Eier im Nest zu wenden oder sich zu verstecken, steckt ihn aber nicht in den Sand.",
+   "lv": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Der Oktopus hat drei Herzen und blaues Blut.",
+   "ok": true,
+   "w": "Zwei Herzen pumpen das Blut durch die Kiemen, das dritte durch den Körper. Das Blut ist wegen des Kupfers blau.",
+   "lv": 2
+  },
+  {
+   "c": "Natur",
+   "t": "Goldfische haben nur 3 Sekunden Gedächtnis.",
+   "ok": false,
+   "w": "Versuche zeigen, dass sie sich monatelang an Dinge erinnern und lernen können, auf Signale zu reagieren.",
+   "lv": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Haie gab es schon vor den Bäumen.",
+   "ok": true,
+   "w": "Haie leben seit etwa 450 Millionen Jahren auf der Erde, die ersten Bäume entstanden vor etwa 385 Millionen Jahren.",
+   "lv": 3
+  },
+  {
+   "c": "Natur",
+   "t": "Die Farbe Rot macht Stiere wütend.",
+   "ok": false,
+   "w": "Stiere unterscheiden Rot kaum. Was sie reizt, ist die Bewegung des Tuchs.",
+   "lv": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Fledermäuse sind blind.",
+   "ok": false,
+   "w": "Alle Fledermäuse können sehen, Flughunde sogar gut. Die Echoortung kommt zum Sehen dazu.",
+   "lv": 2
+  },
+  {
+   "c": "Natur",
+   "t": "Wombats machen würfelförmigen Kot.",
+   "ok": true,
+   "w": "Die Würfel entstehen im Darm, dessen Wände sich ungleichmäßig dehnen. Wombats markieren damit ihr Revier.",
+   "lv": 2
+  },
+  {
+   "c": "Natur",
+   "t": "Ein in der Mitte geteilter Regenwurm wird zu zwei Würmern.",
+   "ok": false,
+   "w": "Meist überlebt nur die vordere Hälfte mit dem Kopf, und nicht immer. Zwei Würmer entstehen nicht.",
+   "lv": 3
+  },
+  {
+   "c": "Natur",
+   "t": "Kolibris können nicht laufen.",
+   "ok": true,
+   "w": "Ihre Beine sind zu schwach zum Laufen: Sie können nur sitzen und seitlich trippeln.",
+   "lv": 2
+  },
+  {
+   "c": "Natur",
+   "t": "Mücken stechen Menschen, um sich von Blut zu ernähren.",
+   "ok": false,
+   "w": "Mücken ernähren sich von Nektar. Nur die Weibchen saugen Blut, das sie für die Eier brauchen.",
+   "lv": 4
+  },
+  {
+   "c": "Natur",
+   "t": "Bambus kann an einem Tag fast einen Meter wachsen.",
+   "ok": true,
+   "w": "Manche Bambusarten wachsen bis zu 90 Zentimeter am Tag und gehören zu den am schnellsten wachsenden Pflanzen.",
+   "lv": 3
+  },
+  {
+   "c": "Natur",
+   "t": "Das Stachelschwein kann seine Stacheln auf Feinde schießen.",
+   "ok": false,
+   "w": "Die Stacheln lösen sich leicht, wenn man sie berührt, aber werfen kann das Stachelschwein sie nicht.",
+   "lv": 2
+  },
+  {
+   "c": "Natur",
+   "t": "Schnecken haben Tausende Zähne.",
+   "ok": true,
+   "w": "Ihre zungenähnliche Raspel trägt Tausende Zähnchen. Manche Arten haben über 20.000.",
+   "lv": 4
+  },
+  {
+   "c": "Natur",
+   "t": "Eulen können ihren Kopf einmal ganz herum drehen, 360 Grad.",
+   "ok": false,
+   "w": "Eine Eule dreht den Kopf etwa 270 Grad. Trotzdem ist das ein Rekord unter den Vögeln.",
+   "lv": 2
+  },
+  {
+   "c": "Natur",
+   "t": "Flamingos sind wegen ihres Futters rosa.",
+   "ok": true,
+   "w": "Farbstoffe namens Carotinoide aus Krebsen und Algen färben die Federn. Mit anderem Futter werden sie blass.",
+   "lv": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Das Kamel speichert Wasser im Höcker.",
+   "ok": false,
+   "w": "Im Höcker ist Fett, ein Energievorrat. Das Wasser steckt im Blut und im Gewebe.",
+   "lv": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Quallen gibt es schon länger, als es Dinosaurier gab.",
+   "ok": true,
+   "w": "Quallen entstanden vor über 500 Millionen Jahren, die ersten Dinosaurier vor etwa 230 Millionen.",
+   "lv": 2
+  },
+  {
+   "c": "Natur",
+   "t": "Wenn man ein Vogeljunges berührt, verstößt es die Mutter wegen des Geruchs.",
+   "ok": false,
+   "w": "Die meisten Vögel riechen schlecht und verlassen ihre Jungen nicht, nur weil jemand sie berührt hat.",
+   "lv": 3
+  },
+  {
+   "c": "Natur",
+   "t": "Botanisch ist die Wassermelone eine Beere.",
+   "ok": true,
+   "w": "Botaniker zählen sie zu einer besonderen Beerenform, der Panzerbeere, wie die Gurke.",
+   "lv": 3
+  },
+  {
+   "c": "Natur",
+   "t": "Botanisch ist die Erdbeere eine Beere.",
+   "ok": false,
+   "w": "Der rote Teil ist der verdickte Blütenboden, die echten Früchte sind die „Kernchen“ außen.",
+   "lv": 2
+  },
+  {
+   "c": "Kultur",
+   "t": "Die Mona Lisa wurde aus dem Louvre gestohlen und war zwei Jahre verschwunden.",
+   "ok": true,
+   "w": "1911 nahm der Italiener Vincenzo Peruggia sie mit. 1913 tauchte sie in Florenz wieder auf.",
+   "lv": 2
+  },
+  {
+   "c": "Kultur",
+   "t": "Über tausend englische Wörter tauchen zum ersten Mal in Shakespeares Werken auf.",
+   "ok": true,
+   "w": "Hunderte Wörter wie „lonely“ (einsam) und „bedroom“ (Schlafzimmer) sind zuerst bei ihm belegt. Manche Schätzungen kommen auf 1.700.",
+   "lv": 3
+  },
+  {
+   "c": "Kultur",
+   "t": "Beethoven komponierte die Neunte Sinfonie, als er kaum noch hörte.",
+   "ok": true,
+   "w": "1824 war er fast völlig taub und hörte den Applaus bei der Uraufführung nicht.",
+   "lv": 2
+  },
+  {
+   "c": "Kultur",
+   "t": "In den Büchern sagt Sherlock Holmes „Elementar, mein lieber Watson“.",
+   "ok": false,
+   "w": "Conan Doyle schrieb diesen Satz nie genau so. Er stammt aus Parodien und Filmen.",
+   "lv": 3
+  },
+  {
+   "c": "Kultur",
+   "t": "Antoni Gaudí wurde von einer Straßenbahn erfasst, und zuerst erkannte ihn niemand.",
+   "ok": true,
+   "w": "1926 hielt man ihn in Barcelona wegen seiner alten Kleidung für einen Bettler und brachte ihn in ein Armenspital. Er starb drei Tage später.",
+   "lv": 2
+  },
+  {
+   "c": "Kultur",
+   "t": "Die Freiheitsstatue war ursprünglich kupferfarben.",
+   "ok": true,
+   "w": "Sie ist aus Kupfer und war rotbraun. Die grüne Patina bildete sich in 20 bis 30 Jahren.",
+   "lv": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "Salieri hat Mozart vergiftet.",
+   "ok": false,
+   "w": "Die Vergiftungsgeschichte ist eine Legende, die Puschkin und der Film „Amadeus“ bekannt machten. Historiker halten sie für falsch.",
+   "lv": 4
+  },
+  {
+   "c": "Kultur",
+   "t": "Tschaikowsky komponierte die Musik zum Ballett „Der Nussknacker“.",
+   "ok": true,
+   "w": "Die Uraufführung war 1892 im Mariinski-Theater in Sankt Petersburg.",
+   "lv": 2
+  },
+  {
+   "c": "Kultur",
+   "t": "Frankenstein ist der Name des Monsters in Mary Shelleys Roman.",
+   "ok": false,
+   "w": "Frankenstein ist der Nachname des Wissenschaftlers. Das Geschöpf hat im Roman keinen Namen.",
+   "lv": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "Mary Shelley begann „Frankenstein“ mit 18 Jahren.",
+   "ok": true,
+   "w": "Die Idee kam ihr im Sommer 1816 in einem Haus am Genfer See, der Roman erschien 1818.",
+   "lv": 4
+  },
+  {
+   "c": "Kultur",
+   "t": "Lew Tolstoi bekam den Literaturnobelpreis, lehnte ihn aber ab.",
+   "ok": false,
+   "w": "Er bekam ihn nie. 1906 bat Tolstoi selbst die Schwedische Akademie, ihm den Preis nicht zu geben.",
+   "lv": 2
+  },
+  {
+   "c": "Kultur",
+   "t": "Salvador Dalí entwarf das Logo der Chupa-Chups-Lutscher.",
+   "ok": true,
+   "w": "1969 zeichnete Dalí die Blume in etwa einer Stunde, und sie wird bis heute benutzt.",
+   "lv": 4
+  },
+  {
+   "c": "Kultur",
+   "t": "Edvard Munch schuf mehrere Fassungen des „Schreis“.",
+   "ok": true,
+   "w": "Es gibt zwei gemalte Fassungen, zwei in Pastell und Drucke.",
+   "lv": 3
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Das erste Computerprogramm schrieb eine Frau im 19. Jahrhundert.",
+   "ok": true,
+   "w": "1843 beschrieb Ada Lovelace einen Algorithmus für die Analytische Maschine von Charles Babbage.",
+   "lv": 3
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Edison erfand die Glühbirne ganz allein.",
+   "ok": false,
+   "w": "Joseph Swan und andere bauten schon vor ihm Glühlampen. Edison gelang eine langlebige Lampe und ein ganzes Stromsystem.",
+   "lv": 2
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Die Mikrowelle wurde erfunden, als einem Ingenieur ein Schokoriegel in der Tasche schmolz.",
+   "ok": true,
+   "w": "1945 bemerkte Percy Spencer das neben einem laufenden Radar und ließ den Ofen patentieren.",
+   "lv": 2
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Luftpolsterfolie wurde zuerst als Tapete erfunden.",
+   "ok": true,
+   "w": "1957 versuchten die Erfinder, sie als Strukturtapete zu verkaufen, dann als Dämmung und schließlich als Verpackung.",
+   "lv": 4
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Die erste Webseite der Welt ist noch im Internet.",
+   "ok": true,
+   "w": "Die CERN-Seite von 1991 wurde unter info.cern.ch wiederhergestellt.",
+   "lv": 3
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Thomas Edison erfand das Telefon.",
+   "ok": false,
+   "w": "Alexander Graham Bell bekam 1876 das Patent auf das Telefon. Edison verbesserte das Mikrofon. Schon 1861 hatte Philipp Reis in Friedrichsdorf ein Telefon vorgeführt.",
+   "lv": 2
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Der erste Computer-„Bug“ war ein echtes Insekt.",
+   "ok": true,
+   "w": "1947 fand man eine Motte in einem Relais des Computers Harvard Mark II und klebte sie ins Logbuch: „erster tatsächlicher Fall eines gefundenen Bugs“.",
+   "lv": 3
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Die ersten Hydranten Londons hingen an Holzrohren.",
+   "ok": true,
+   "w": "Die ersten Rohre waren ausgehöhlte Ulmenstämme, und die Feuerwehr bohrte sie an, um Wasser zu holen.",
+   "lv": 4
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Konrad Zuse baute 1941 in Berlin den ersten funktionsfähigen programmierbaren Computer.",
+   "ok": true,
+   "w": "Seine Z3 rechnete mit Relais und las ihr Programm von gelochtem Filmstreifen. Das Original wurde im Krieg zerstört; ein Nachbau steht im Deutschen Museum in München.",
+   "lv": 4
+  },
+  {
+   "c": "Erfindungen",
+   "t": "„Wi-Fi“ bedeutet „Wireless Fidelity“.",
+   "ok": false,
+   "w": "Eine Werbeagentur erfand den Namen, damit er wie „Hi-Fi“ klingt. Er bedeutet nichts.",
+   "lv": 3
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Carl Benz baute das erste praktische Auto mit Benzinmotor.",
+   "ok": true,
+   "w": "Sein Motorwagen von 1885–1886 gilt als erstes praxistaugliches Auto mit Verbrennungsmotor. Bertha Benz fuhr 1888 damit von Mannheim nach Pforzheim.",
+   "lv": 2
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Alfred Nobel erfand das Dynamit.",
+   "ok": true,
+   "w": "Nobel ließ 1867 das Dynamit patentieren und hinterließ sein Vermögen für die Nobelpreise. Einen Teil seines Sprengstoffs stellte er in Krümmel bei Hamburg her.",
+   "lv": 2
+  },
+  {
+   "c": "Geografie",
+   "t": "Der Everest ist der höchste Berg, wenn man vom Fuß bis zum Gipfel misst.",
+   "ok": false,
+   "w": "Der Mauna Kea auf Hawaii ist vom Fuß am Meeresgrund aus über 10.000 Meter hoch. Der Everest ist der höchste über dem Meeresspiegel.",
+   "lv": 3
+  },
+  {
+   "c": "Geografie",
+   "t": "Russland hat 11 Zeitzonen.",
+   "ok": true,
+   "w": "Sie reichen von Kaliningrad (UTC+2) bis Kamtschatka (UTC+12).",
+   "lv": 2
+  },
+  {
+   "c": "Geografie",
+   "t": "Die Sahara ist die größte Wüste der Erde.",
+   "ok": false,
+   "w": "Die größte ist die Antarktis. Die Sahara ist die größte heiße Wüste.",
+   "lv": 3
+  },
+  {
+   "c": "Geografie",
+   "t": "Der Baikalsee enthält etwa 20 % des nicht gefrorenen Süßwassers der Welt.",
+   "ok": true,
+   "w": "Er fasst etwa 23.600 km³ Wasser, mehr als alle Großen Seen Nordamerikas zusammen.",
+   "lv": 2
+  },
+  {
+   "c": "Geografie",
+   "t": "Canberra ist die größte Stadt Australiens.",
+   "ok": false,
+   "w": "Canberra ist die Hauptstadt, die größten Städte sind aber Sydney und Melbourne.",
+   "lv": 2
+  },
+  {
+   "c": "Geografie",
+   "t": "Frankreich ist das Land mit den meisten Zeitzonen.",
+   "ok": true,
+   "w": "Mit seinen Überseegebieten hat Frankreich 12 Zeitzonen (13 mit seinem Anspruch in der Antarktis).",
+   "lv": 3
+  },
+  {
+   "c": "Geografie",
+   "t": "Über den Amazonas führt keine einzige Brücke.",
+   "ok": true,
+   "w": "Die Ufer sind überschwemmt und nur wenige Straßen führen zum Fluss, darum gibt es über den Hauptstrom keine Brücke.",
+   "lv": 3
+  },
+  {
+   "c": "Geografie",
+   "t": "Der Vatikan ist das einzige Land, das vollständig in einem anderen Land liegt.",
+   "ok": false,
+   "w": "Auch San Marino liegt ganz in Italien und Lesotho in Südafrika.",
+   "lv": 3
+  },
+  {
+   "c": "Geografie",
+   "t": "Afrika ist größer als die USA, China und Indien zusammen.",
+   "ok": true,
+   "w": "Afrika hat etwa 30 Millionen km², die drei Länder zusammen etwa 22 Millionen.",
+   "lv": 2
+  },
+  {
+   "c": "Geografie",
+   "t": "Das Ufer des Toten Meeres ist der tiefste Punkt an Land.",
+   "ok": true,
+   "w": "Es liegt etwa 430 Meter unter dem Meeresspiegel.",
+   "lv": 2
+  },
+  {
+   "c": "Geografie",
+   "t": "Grönland ist größer als Afrika.",
+   "ok": false,
+   "w": "Afrika ist 14-mal größer. Grönland wirkt auf der Mercator-Karte wegen der Verzerrung riesig.",
+   "lv": 2
+  },
+  {
+   "c": "Kurioses",
+   "t": "Das Wort „Sputnik“ wurde 1957 international.",
+   "ok": true,
+   "w": "Nach dem Start des ersten Satelliten benutzte man das russische Wort „Sputnik“, „Weggefährte“, in aller Welt.",
+   "lv": 2
+  },
+  {
+   "c": "Kurioses",
+   "t": "Das Wort „Roboter“ tauchte zuerst in einem tschechischen Theaterstück auf.",
+   "ok": true,
+   "w": "Es stammt aus dem Stück „R.U.R.“ (1920) von Karel Čapek; erfunden hat es sein Bruder Josef.",
+   "lv": 2
+  },
+  {
+   "c": "Kurioses",
+   "t": "Der Hamburger verdankt seinen Namen der Stadt Hamburg.",
+   "ok": true,
+   "w": "Das Gericht kam mit deutschen Auswanderern als „Hamburg steak“ nach Amerika.",
+   "lv": 3
+  },
+  {
+   "c": "Kurioses",
+   "t": "Ein Butterbrot fällt aus reinem Pech immer auf die Butterseite.",
+   "ok": false,
+   "w": "Es fällt öfter auf diese Seite wegen der Tischhöhe: Es schafft im Fall etwa eine halbe Drehung.",
+   "lv": 1
+  },
+  {
+   "c": "Kurioses",
+   "t": "Ein Handy an der Tankstelle kann eine Explosion auslösen.",
+   "ok": false,
+   "w": "Es gibt keine belegten Fälle. Brände an Tankstellen entstehen durch statische Elektrizität.",
+   "lv": 2
+  },
+  {
+   "c": "Kurioses",
+   "t": "Es gibt mehr mögliche Schachpartien als Atome im beobachtbaren Universum.",
+   "ok": true,
+   "w": "Die Shannon-Zahl (10^120 Partien) ist viel größer als die geschätzte Zahl der Atome (etwa 10^80).",
+   "lv": 3
+  },
+  {
+   "c": "Kurioses",
+   "t": "Ein Glas Leitungswasser in London ist schon durch mehrere Menschen gegangen.",
+   "ok": true,
+   "w": "Themsewasser wird gereinigt und kommt oft wieder ins Netz. So funktioniert der Wasserkreislauf fast überall.",
+   "lv": 3
+  },
+  {
+   "c": "Kurioses",
+   "t": "„OK“ begann als scherzhafte Abkürzung für „oll korrect“.",
+   "ok": true,
+   "w": "1839 benutzte eine Bostoner Zeitung „O.K.“ für falsch geschriebenes „all correct“. Es wurde eines der meistbenutzten Wörter der Welt.",
+   "lv": 3
+  },
+  {
+   "c": "Kurioses",
+   "t": "Leonardo da Vinci erfand die Schere.",
+   "ok": false,
+   "w": "Die Schere kannte man schon im alten Ägypten und in Rom, lange vor Leonardo.",
+   "lv": 2
+  },
+  {
+   "c": "Kurioses",
+   "t": "In Japan verkauft man würfelförmige Wassermelonen.",
+   "ok": true,
+   "w": "Sie wachsen in durchsichtigen Kästen, vor allem als teure Geschenke.",
+   "lv": 2
+  },
+  {
+   "c": "Geschichte",
+   "t": "Bonn war von 1949 bis 1990 Hauptstadt der Bundesrepublik Deutschland.",
+   "ok": true,
+   "w": "Konrad Adenauer setzte die kleine Stadt am Rhein durch. Nach der Einheit wurde 1991 beschlossen, dass Regierung und Bundestag nach Berlin ziehen.",
+   "lv": 3
+  },
+  {
+   "c": "Geschichte",
+   "t": "Fast alle Gladiatorenkämpfe endeten mit dem Tod eines Kämpfers.",
+   "ok": false,
+   "w": "Gladiatoren waren teuer und trainierten jahrelang. Historiker meinen, Tode waren die Ausnahme, und der Verlierer wurde oft verschont.",
+   "lv": 3
+  },
+  {
+   "c": "Geschichte",
+   "t": "Wir wissen, dass der „Daumen nach unten“ im Kolosseum den Tod eines Gladiators bedeutete.",
+   "ok": false,
+   "w": "Historiker wissen nicht genau, welche Geste was bedeutete. Das bekannte Bild stammt von einem Gemälde von Jean-Léon Gérôme aus dem Jahr 1872.",
+   "lv": 3
+  },
+  {
+   "c": "Geschichte",
+   "t": "Sand im Brot schliff den alten Ägyptern die Zähne ab.",
+   "ok": true,
+   "w": "Sand und Reste der Mahlsteine gerieten ins Mehl. Selbst Mumien von Adligen haben stark abgenutzte Zähne.",
+   "lv": 3
+  },
+  {
+   "c": "Geschichte",
+   "t": "Die ersten modernen Olympischen Spiele fanden 1896 in Athen statt.",
+   "ok": true,
+   "w": "Der Franzose Pierre de Coubertin ließ sie wieder aufleben. Etwa 240 Athleten aus 14 Ländern traten an.",
+   "lv": 2
+  },
+  {
+   "c": "Geschichte",
+   "t": "Ritter in Rüstung mussten mit einem Kran aufs Pferd gehoben werden.",
+   "ok": false,
+   "w": "Eine vollständige Rüstung wog etwa 20 bis 25 Kilo, verteilt auf den ganzen Körper. Der Ritter stieg allein auf und konnte sogar laufen. Die Kranszene erfand das Kino.",
+   "lv": 3
+  },
+  {
+   "c": "Geschichte",
+   "t": "Napoleon wurde einmal von einer Horde Kaninchen angegriffen.",
+   "ok": true,
+   "w": "Laut den Erinnerungen von General Thiébault rannten 1807 Hunderte für eine Jagd ausgesetzte zahme Kaninchen auf den Kaiser zu, weil sie Futter erwarteten.",
+   "lv": 4
+  },
+  {
+   "c": "Geschichte",
+   "t": "Der Januar ist nach Janus benannt, dem römischen Gott mit zwei Gesichtern.",
+   "ok": true,
+   "w": "Janus war der Gott der Türen und Anfänge. Ein Gesicht blickte in die Vergangenheit, eines in die Zukunft, darum eröffnet sein Monat das Jahr.",
+   "lv": 2
+  },
+  {
+   "c": "Geschichte",
+   "t": "Das erste Tier, das die Erde umkreiste, war die Hündin Laika.",
+   "ok": true,
+   "w": "Sie startete am 3. November 1957 mit Sputnik 2. Vor ihr hatten Hunde nur suborbitale Flüge gemacht.",
+   "lv": 2
+  },
+  {
+   "c": "Geschichte",
+   "t": "Belka und Strelka waren die ersten Hunde im All.",
+   "ok": false,
+   "w": "Seit 1951 flogen Hunde in Raketen über 100 Kilometer hoch, und Laika umkreiste 1957 die Erde. 1960 kehrten Belka und Strelka als erste lebend aus der Umlaufbahn zurück.",
+   "lv": 3
+  },
+  {
+   "c": "Geschichte",
+   "t": "Das erste Atom-U-Boot war amerikanisch.",
+   "ok": true,
+   "w": "Die USS Nautilus stach 1955 in See und fuhr 1958 als erstes Schiff unter dem Nordpol hindurch.",
+   "lv": 3
+  },
+  {
+   "c": "Geschichte",
+   "t": "Dschingis Khan war Kaiser von China.",
+   "ok": false,
+   "w": "Dschingis Khan gründete das Mongolenreich. Seine Nachfahren eroberten China, und sein Enkel Kublai gründete die Yuan-Dynastie.",
+   "lv": 2
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Schall ist im Wasser schneller als in der Luft.",
+   "ok": true,
+   "w": "In der Luft legt er etwa 340 Meter pro Sekunde zurück, im Wasser etwa 1.500, mehr als viermal so schnell.",
+   "lv": 2
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Ein Mensch ohne Anzug im Weltall erfriert und platzt sofort.",
+   "ok": false,
+   "w": "Im Vakuum verliert der Körper nur langsam Wärme und platzt nicht. Gefährlich ist die Ohnmacht durch Sauerstoffmangel nach 10 bis 15 Sekunden.",
+   "lv": 3
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Ein Tag auf der Venus dauert länger als ihr Jahr.",
+   "ok": true,
+   "w": "Die Venus dreht sich in 243 Erdtagen einmal um sich selbst, umrundet die Sonne aber in 225.",
+   "lv": 3
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Die Kompassnadel zeigt genau zum Nordpol.",
+   "ok": false,
+   "w": "Sie zeigt zum magnetischen Nordpol, der Hunderte Kilometer vom geografischen entfernt liegt und wandert.",
+   "lv": 2
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Der menschliche Körper leuchtet ein ganz kleines bisschen im Dunkeln.",
+   "ok": true,
+   "w": "2009 filmten japanische Forscher dieses Leuchten mit einer superempfindlichen Kamera. Es ist tausendmal zu schwach für das Auge.",
+   "lv": 4
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Zucker macht Kinder hyperaktiv.",
+   "ok": false,
+   "w": "Doppelblindstudien fanden keinen Zusammenhang. Wenn man Eltern sagte, ihre Kinder hätten Zucker gegessen, hielten sie sie auch ohne Zucker für aufgedrehter.",
+   "lv": 3
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Verschluckter Kaugummi bleibt sieben Jahre im Magen.",
+   "ok": false,
+   "w": "Kaugummi wird nicht verdaut, verlässt den Körper aber in wenigen Tagen wie andere unverdauliche Nahrung.",
+   "lv": 2
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Auf dem Gipfel des Everest kocht Wasser bei 100 °C.",
+   "ok": false,
+   "w": "Dort ist der Luftdruck ein Drittel des normalen, und Wasser kocht bei etwa 70 °C. Fleisch zu garen ist deshalb sehr schwer.",
+   "lv": 2
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Eine Münze, die von einem Wolkenkratzer fällt, kann jemanden töten.",
+   "ok": false,
+   "w": "Eine leichte, flache Münze trudelt in der Luft und wird nicht schneller als etwa 40 bis 50 km/h. Es tut weh, tötet aber nicht.",
+   "lv": 3
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Eis ist leichter als Wasser, darum schwimmen Eisberge.",
+   "ok": true,
+   "w": "Wasser dehnt sich beim Gefrieren um etwa 9 % aus, und ungefähr ein Zehntel des Eisbergs ragt aus dem Wasser.",
+   "lv": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Die Tage auf der Erde werden ganz langsam länger.",
+   "ok": true,
+   "w": "Die Gezeiten des Mondes bremsen die Erddrehung. Der Tag wird pro Jahrhundert etwa 1,7 Millisekunden länger.",
+   "lv": 3
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "In der Antarktis regnet es nie.",
+   "ok": false,
+   "w": "Im Sommer regnet es auf der Antarktischen Halbinsel wirklich. Das Innere bekommt aber so wenig Niederschlag, dass es eine der trockensten Wüsten der Erde ist.",
+   "lv": 3
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Trockeneis ist gefrorenes Wasser.",
+   "ok": false,
+   "w": "Trockeneis ist festes Kohlendioxid. Bei −78 °C wird es direkt zu Gas, ohne flüssig zu werden.",
+   "lv": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Koalas schlafen bis zu 20 Stunden am Tag.",
+   "ok": true,
+   "w": "Eukalyptusblätter liefern wenig Energie und sind schwer verdaulich, darum sparen Koalas Kraft.",
+   "lv": 2
+  },
+  {
+   "c": "Natur",
+   "t": "Lemminge stürzen sich in Gruppen von Klippen.",
+   "ok": false,
+   "w": "Den Mythos verbreitete der Disney-Film „Weiße Wildnis“ (1958): Die Filmleute selbst trieben die Tiere hinunter.",
+   "lv": 3
+  },
+  {
+   "c": "Natur",
+   "t": "Garnelen haben ihr Herz im Kopf.",
+   "ok": true,
+   "w": "Genauer gesagt im Vorderteil des Körpers, wo fast alle Organe liegen.",
+   "lv": 3
+  },
+  {
+   "c": "Natur",
+   "t": "Eine Biene stirbt, nachdem sie irgendetwas gestochen hat.",
+   "ok": false,
+   "w": "Der Stachel mit Widerhaken bleibt nur in der elastischen Haut von Säugetieren stecken. Andere Insekten kann eine Biene mehrmals stechen.",
+   "lv": 3
+  },
+  {
+   "c": "Natur",
+   "t": "Eine Giraffe hat genauso viele Halswirbel wie ein Mensch.",
+   "ok": true,
+   "w": "Beide haben sieben, wie fast alle Säugetiere. Jeder Halswirbel der Giraffe ist bis zu 25 Zentimeter lang.",
+   "lv": 2
+  },
+  {
+   "c": "Natur",
+   "t": "Elefanten haben Angst vor Mäusen.",
+   "ok": false,
+   "w": "Dafür gibt es keine wissenschaftlichen Belege. Elefanten erschrecken bei jeder plötzlichen Bewegung an ihren Füßen.",
+   "lv": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Seeotter halten sich beim Schlafen an den Pfoten, um nicht abzutreiben.",
+   "ok": true,
+   "w": "Sie wickeln sich auch in Seetang, um sich zu verankern. Eine ruhende Ottergruppe nennt man „Floß“.",
+   "lv": 2
+  },
+  {
+   "c": "Natur",
+   "t": "Das Quaken einer Ente erzeugt kein Echo.",
+   "ok": false,
+   "w": "Doch, aber das Echo ist schwach und vermischt sich mit dem Quaken. Akustiker der Universität Salford bewiesen es 2003.",
+   "lv": 3
+  },
+  {
+   "c": "Natur",
+   "t": "Bärtierchen haben im Weltall überlebt.",
+   "ok": true,
+   "w": "2007 wurden sie auf einem Satelliten 10 Tage lang dem offenen Weltall ausgesetzt, und einige erwachten wieder und bekamen Nachwuchs.",
+   "lv": 3
+  },
+  {
+   "c": "Natur",
+   "t": "Die Sonnenblume folgt ihr ganzes Leben lang der Sonne.",
+   "ok": false,
+   "w": "Das tun nur junge Pflanzen. Wenn sie blüht, bleibt die Sonnenblume nach Osten gerichtet stehen.",
+   "lv": 4
+  },
+  {
+   "c": "Natur",
+   "t": "Bäume im Wald tauschen über Pilznetze Nährstoffe aus.",
+   "ok": true,
+   "w": "Pilzfäden verbinden die Wurzeln verschiedener Bäume, und durch dieses Netz fließen Zucker, Wasser und Stickstoff.",
+   "lv": 3
+  },
+  {
+   "c": "Kultur",
+   "t": "Malewitschs „Schwarzes Quadrat“ ist kein perfektes Quadrat.",
+   "ok": true,
+   "w": "Die Seiten sind leicht verschieden, und durch Risse in der schwarzen Schicht schimmern Farben eines früheren Bildes.",
+   "lv": 3
+  },
+  {
+   "c": "Kultur",
+   "t": "Van Gogh verkaufte zu Lebzeiten viele Bilder.",
+   "ok": false,
+   "w": "Sicher belegt ist nur ein Verkauf, „Der rote Weingarten“. Berühmt wurde er erst nach seinem Tod.",
+   "lv": 2
+  },
+  {
+   "c": "Kultur",
+   "t": "Schon im alten Ägypten erzählte man eine Geschichte ähnlich wie Aschenputtel.",
+   "ok": true,
+   "w": "Der griechische Geograf Strabon schrieb über ein Mädchen namens Rhodopis: Ein Adler brachte ihre Sandale zum Pharao, der die Besitzerin suchte.",
+   "lv": 4
+  },
+  {
+   "c": "Kultur",
+   "t": "Das Lied „Jingle Bells“ handelt nicht von Weihnachten.",
+   "ok": true,
+   "w": "James Lord Pierpont veröffentlichte es 1857 als „One Horse Open Sleigh“. Es geht um Schlittenrennen im Winter.",
+   "lv": 2
+  },
+  {
+   "c": "Kultur",
+   "t": "Agatha Christie ist die meistverkaufte Romanautorin aller Zeiten.",
+   "ok": true,
+   "w": "Laut Guinness wurden ihre Bücher etwa 2 Milliarden Mal verkauft.",
+   "lv": 3
+  },
+  {
+   "c": "Kultur",
+   "t": "In der ersten Fassung von Pinocchio endete die Geschichte damit, dass Pinocchio erhängt wurde.",
+   "ok": true,
+   "w": "Als die Geschichte 1881 in einer Zeitschrift erschien, ließ Carlo Collodi sie dort enden. Die Leser protestierten, und er schrieb sie bis zum bekannten guten Ende weiter.",
+   "lv": 2
+  },
+  {
+   "c": "Kultur",
+   "t": "Don Quijote gehört zu den meistübersetzten Büchern der Welt.",
+   "ok": true,
+   "w": "Es wurde in über 140 Sprachen übersetzt. Oft heißt es, nur die Bibel sei in mehr Sprachen übersetzt.",
+   "lv": 3
+  },
+  {
+   "c": "Kultur",
+   "t": "Tschaikowskys „Schwanensee“ war von Anfang an ein großer Erfolg.",
+   "ok": false,
+   "w": "Die Uraufführung 1877 am Bolschoi-Theater misslang. Berühmt wurde das Ballett mit der Fassung von Petipa und Iwanow von 1895, nach Tschaikowskys Tod.",
+   "lv": 3
+  },
+  {
+   "c": "Kultur",
+   "t": "Die Nationalhymne Griechenlands hat 158 Strophen.",
+   "ok": true,
+   "w": "Es ist das Gedicht „Hymne an die Freiheit“ von Dionysios Solomos. Offiziell werden nur die ersten beiden Strophen gespielt.",
+   "lv": 4
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Die ersten Armbanduhren trugen vor allem Frauen.",
+   "ok": true,
+   "w": "Bis ins 20. Jahrhundert trugen Männer Taschenuhren, die Armbanduhr galt als Damenschmuck. Der Erste Weltkrieg änderte das.",
+   "lv": 3
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Im 19. Jahrhundert wurde Ketchup als Medizin verkauft.",
+   "ok": true,
+   "w": "In den 1830er Jahren wurden in den USA Pillen aus Tomatenextrakt gegen Verdauungsbeschwerden beworben.",
+   "lv": 3
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Sprudelwasser wurde im 20. Jahrhundert erfunden.",
+   "ok": false,
+   "w": "Der Engländer Joseph Priestley beschrieb 1767, wie man Wasser mit Kohlendioxid versetzt. Der Deutsche Johann Jacob Schweppe gründete 1783 in Genf seine Sprudelfabrik.",
+   "lv": 2
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Das älteste erhaltene Foto brauchte Stunden Belichtung.",
+   "ok": true,
+   "w": "Nicéphore Niépce machte um 1827 den „Blick aus dem Arbeitszimmer in Le Gras“. Die Belichtung dauerte mehrere Stunden bis Tage.",
+   "lv": 3
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Internet und World Wide Web sind dasselbe.",
+   "ok": false,
+   "w": "Das Internet ist ein Computernetz, entstanden zwischen den 1960er und 1980er Jahren. Tim Berners-Lee erfand darauf 1989 das Web aus verlinkten Seiten.",
+   "lv": 3
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Der Reißverschluss wurde für Astronauten erfunden.",
+   "ok": false,
+   "w": "Ein ähnlicher Verschluss wurde 1893 in den USA patentiert, und Gideon Sundback schuf 1913 den modernen Reißverschluss.",
+   "lv": 2
+  },
+  {
+   "c": "Geografie",
+   "t": "Australien hat die größte Population wilder Kamele.",
+   "ok": true,
+   "w": "Sie wurden im 19. Jahrhundert für Wüstenexpeditionen geholt und später freigelassen. Heute leben Hunderttausende in Freiheit.",
+   "lv": 3
+  },
+  {
+   "c": "Geografie",
+   "t": "Der Amazonas mündet in den Pazifik.",
+   "ok": false,
+   "w": "Der Amazonas fließt von den Anden nach Osten und mündet in den Atlantik.",
+   "lv": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "Das Kaspische Meer ist eigentlich der größte See der Welt.",
+   "ok": true,
+   "w": "Es ist nicht mit dem Ozean verbunden und gilt darum als See, obwohl sein Wasser leicht salzig ist.",
+   "lv": 2
+  },
+  {
+   "c": "Geografie",
+   "t": "Die Antarktis ist der feuchteste Kontinent.",
+   "ok": false,
+   "w": "Sie ist der trockenste: Das Innere bekommt weniger als 50 Millimeter Niederschlag im Jahr, weniger als die Sahara.",
+   "lv": 2
+  },
+  {
+   "c": "Geografie",
+   "t": "Bis 2025 hatte man in Island nie Stechmücken in freier Natur gefunden.",
+   "ok": true,
+   "w": "Die ersten drei fand man im Oktober 2025 nördlich von Reykjavík. Nun gilt nur noch die Antarktis als stechmückenfrei.",
+   "lv": 3
+  },
+  {
+   "c": "Geografie",
+   "t": "Istanbul ist die Hauptstadt der Türkei.",
+   "ok": false,
+   "w": "Die Hauptstadt ist seit 1923 Ankara. Istanbul ist die größte Stadt.",
+   "lv": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "Russland hat eine Grenze mit Nordkorea.",
+   "ok": true,
+   "w": "Die Grenze folgt dem Fluss Tumen und ist nur etwa 17 Kilometer lang.",
+   "lv": 3
+  },
+  {
+   "c": "Kurioses",
+   "t": "Die Wörter „Kaffee“ und „Café“ kommen aus dem Türkischen.",
+   "ok": true,
+   "w": "Beide stammen vom türkischen „kahve“: zuerst das Getränk, dann der Ort, wo es serviert wird.",
+   "lv": 2
+  },
+  {
+   "c": "Kurioses",
+   "t": "Holland und die Niederlande sind dasselbe.",
+   "ok": false,
+   "w": "Holland sind nur zwei der zwölf Provinzen, Nord- und Südholland, auch wenn der Name oft für das ganze Land benutzt wird.",
+   "lv": 3
+  },
+  {
+   "c": "Kurioses",
+   "t": "„Schachmatt“ bedeutet „der König ist tot“.",
+   "ok": true,
+   "w": "„Schah mat“ kam aus dem Persischen über das Arabische und bedeutet „der König ist tot“ oder „der König ist hilflos“.",
+   "lv": 2
+  },
+  {
+   "c": "Kurioses",
+   "t": "Das At-Zeichen @ wurde für die E-Mail erfunden.",
+   "ok": false,
+   "w": "Kaufleute benutzten es schon im Mittelalter als Maßzeichen. 1971 wählte Ray Tomlinson es für E-Mail-Adressen. Im Deutschen nennt man es auch „Klammeraffe“.",
+   "lv": 2
+  },
+  {
+   "c": "Kurioses",
+   "t": "Das italienische Wort für „Tomate“ bedeutet „Goldapfel“.",
+   "ok": true,
+   "w": "„Pomodoro“ kommt von „pomo d'oro“. Die ersten Tomaten in Europa waren gelb. In Österreich sagt man bis heute „Paradeiser“.",
+   "lv": 2
+  },
+  {
+   "c": "Kurioses",
+   "t": "„Känguru“ bedeutet in einer Aborigine-Sprache „Ich verstehe nicht“.",
+   "ok": false,
+   "w": "Das ist eine Legende. In der Sprache Guugu Yimithirr ist „gangurru“ der Name des Grauen Riesenkängurus, den James Cook 1770 notierte.",
+   "lv": 3
+  },
+  {
+   "c": "Geschichte",
+   "t": "Die Marmorstatuen in Griechenland und Rom waren bunt bemalt.",
+   "ok": true,
+   "w": "Weiß wurden sie mit der Zeit: Die Farbe ging ab, doch Reste findet man bis heute.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Die Pyramiden von Gizeh wurden von Sklaven gebaut.",
+   "ok": false,
+   "w": "Forscher fanden das Dorf und die Gräber der Bauleute: Es waren Arbeiter, bezahlt mit Essen und Bier.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "In Russland musste man unter Peter dem Großen für einen Bart Steuern zahlen.",
+   "ok": true,
+   "w": "Wer zahlte, bekam eine besondere Bartmarke.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Nero spielte Geige, während Rom brannte.",
+   "ok": false,
+   "w": "Die Geige wurde erst rund 1.500 Jahre nach dem Brand von 64 erfunden.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Der Hundertjährige Krieg dauerte mehr als hundert Jahre.",
+   "ok": true,
+   "w": "Mit Pausen ging er von 1337 bis 1453, also 116 Jahre.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Die erste Briefmarke der Welt kam aus Deutschland.",
+   "ok": false,
+   "w": "Die erste war 1840 die britische Penny Black. Der bayerische Schwarze Einser folgte 1849.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Der Kapitän der Titanic ging mit seinem Schiff unter.",
+   "ok": true,
+   "w": "Edward Smith starb beim Untergang in der Nacht zum 15. April 1912.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "In den 1930ern wollte die australische Armee Emus besiegen und schaffte es nicht.",
+   "ok": true,
+   "w": "1932 zogen Soldaten mit Maschinengewehren gegen die Vögel, doch die Emus liefen auseinander.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Eiffel baute seinen Turm nur, damit man von oben auf die Stadt schauen kann.",
+   "ok": false,
+   "w": "Er war das Eingangstor der Weltausstellung 1889, später rettete ihn der Funk.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Im alten Ägypten gab es Zahnärzte.",
+   "ok": true,
+   "w": "Im Grab des Beamten Hesire heißt er Oberster derer, die Zähne behandeln.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Alle Pharaonen waren Männer.",
+   "ok": false,
+   "w": "Auch Frauen regierten: Hatschepsut tat es rund zwanzig Jahre lang.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Die Azteken benutzten Kakaobohnen als Geld.",
+   "ok": true,
+   "w": "Damit kaufte man auf dem Markt ein, und manche fälschten sogar Bohnen.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Die Berliner Mauer teilte Berlin gleich nach dem Krieg, ab 1945.",
+   "ok": false,
+   "w": "Sie wurde erst in der Nacht zum 13. August 1961 gebaut.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Am Kölner Dom wurde mit Pausen mehr als 600 Jahre lang gebaut.",
+   "ok": true,
+   "w": "Der Grundstein wurde 1248 gelegt, fertig war der Dom 1880.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Marie Curie bekam den Nobelpreis nur einmal.",
+   "ok": false,
+   "w": "Sie hat zwei: 1903 für Physik und 1911 für Chemie.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Samurai rasierten sich manchmal die Stirn, damit es unter dem Helm kühler war.",
+   "ok": true,
+   "w": "So erklärt man die Frisur mit kahler Stirn und Haarknoten.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Königin Victoria sprach nur Englisch.",
+   "ok": false,
+   "w": "Sie konnte fließend Deutsch, schrieb Französisch und lernte im Alter Urdu.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "1967 wechselte ganz Schweden in einer Nacht vom Links- zum Rechtsverkehr.",
+   "ok": true,
+   "w": "Das war am 3. September und hieß „Tag H“.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Die Pest tötete im Mittelalter mindestens ein Drittel der Europäer.",
+   "ok": true,
+   "w": "Man schätzt, dass im 14. Jahrhundert ein Drittel bis die Hälfte der Menschen starb.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Die alten Griechen kämpften in Olympia um Goldmedaillen.",
+   "ok": false,
+   "w": "Der Sieger bekam einen Kranz aus Olivenzweigen. Medaillen gibt es erst bei den modernen Spielen.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Auch Maler und Dichter bekamen einmal olympische Medaillen.",
+   "ok": true,
+   "w": "Von 1912 bis 1948 gab es bei den Spielen Kunstwettbewerbe.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Geschichte",
+   "t": "Marie Antoinette sagte wirklich: „Dann sollen sie doch Kuchen essen.“",
+   "ok": false,
+   "w": "Der Satz steht bei Rousseau, als sie noch ein Kind in Wien war.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Schall kann sich im leeren Raum nicht ausbreiten.",
+   "ok": true,
+   "w": "Er braucht einen Stoff: Luft, Wasser oder etwas Festes.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Der Mond leuchtet mit eigenem Licht.",
+   "ok": false,
+   "w": "Er wirft das Licht der Sonne zurück.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Auf dem Mond sind die Fußspuren der Astronauten noch zu sehen.",
+   "ok": true,
+   "w": "Dort gibt es weder Wind noch Regen, deshalb verschwinden sie nur sehr langsam.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Im luftleeren Raum fällt eine schwere Kugel schneller als eine leichte.",
+   "ok": false,
+   "w": "Ohne Luft fällt alles gleich schnell. Auf dem Mond zeigte man das mit Hammer und Feder.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Quecksilber ist ein Metall, das bei Zimmertemperatur flüssig ist.",
+   "ok": true,
+   "w": "Es wird erst bei etwa minus 39 Grad fest.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Gold bleibt am Magneten hängen.",
+   "ok": false,
+   "w": "Ein normaler Magnet zieht Eisen, Nickel und Kobalt an, aber kein Gold.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Helium entdeckte man zuerst auf der Sonne und dann auf der Erde.",
+   "ok": true,
+   "w": "1868 fiel es im Sonnenlicht auf, auf der Erde gewann man es 1895.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Unsere Atemluft besteht fast ganz aus Sauerstoff.",
+   "ok": false,
+   "w": "Es sind nur rund 21 %. Das meiste, 78 %, ist Stickstoff.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Der kleinste Knochen des Menschen steckt im Ohr.",
+   "ok": true,
+   "w": "Es ist der Steigbügel, etwa drei Millimeter lang.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Ein Erwachsener hat mehr Knochen als ein Baby.",
+   "ok": false,
+   "w": "Es ist umgekehrt: Ein Baby hat rund 270, einige wachsen zusammen, 206 bleiben.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Eineiige Zwillinge haben verschiedene Fingerabdrücke.",
+   "ok": true,
+   "w": "Das Muster entsteht vor der Geburt und hängt von vielen Zufällen ab.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Wer mit den Fingern knackt, bekommt bestimmt Arthrose.",
+   "ok": false,
+   "w": "Der Arzt Donald Unger knackte jahrzehntelang nur mit einer Hand und fand keinen Unterschied.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Der Magen erneuert seine innere Schicht alle paar Tage.",
+   "ok": true,
+   "w": "Sonst würde die Säure den Magen selbst angreifen.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Lesen bei schwachem Licht verdirbt die Augen für immer.",
+   "ok": false,
+   "w": "Die Augen werden müde, aber laut Ärzten bleibt kein Schaden.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Nase und Ohren werden im Alter deutlich länger.",
+   "ok": true,
+   "w": "Haut und Knorpel verlieren ihre Spannkraft und sinken langsam ab.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Saturn ist der einzige Planet mit Ringen.",
+   "ok": false,
+   "w": "Auch Jupiter, Uranus und Neptun haben welche, nur sehr blasse.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Auf dem Mars steht der höchste bekannte Vulkan des Sonnensystems.",
+   "ok": true,
+   "w": "Olympus Mons ist rund 22 Kilometer hoch.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Im Zentrum der Sonne ist es kälter als an der Oberfläche.",
+   "ok": false,
+   "w": "Innen sind es etwa 15 Millionen Grad, außen etwa 5.500.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Glühender Ruß macht die Kerzenflamme gelb.",
+   "ok": true,
+   "w": "Es leuchten winzige Teilchen aus Kohlenstoff.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Pflanzen atmen nur am Tag.",
+   "ok": false,
+   "w": "Sie atmen rund um die Uhr, und bei Licht bilden sie zusätzlich Sauerstoff.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Die Null lässt sich durch jede andere Zahl teilen.",
+   "ok": true,
+   "w": "Null geteilt durch fünf ist null. Nur durch null teilen geht nicht.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Die Zahl 1 ist eine Primzahl.",
+   "ok": false,
+   "w": "Eine Primzahl hat genau zwei Teiler, die Eins hat nur einen.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Alle Zahlen von 1 bis 100 ergeben zusammen 5.050.",
+   "ok": true,
+   "w": "Das sind 50 Paare zu 101. So soll es der kleine Gauß gerechnet haben.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Wissenschaft",
+   "t": "Bei 23 Menschen ist es wahrscheinlicher als nicht, dass zwei am selben Tag Geburtstag haben.",
+   "ok": true,
+   "w": "In so einer Runde gibt es 253 Paare, die Chance liegt bei rund 50,7 %.",
+   "lv": 4,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Seesterne können einen verlorenen Arm nachwachsen lassen.",
+   "ok": true,
+   "w": "Bei manchen Arten wächst aus einem Arm ein ganzer Stern.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Der Wal ist ein sehr großer Fisch.",
+   "ok": false,
+   "w": "Er atmet Luft und säugt seine Jungen: Er ist ein Säugetier.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Die Spinne ist ein Insekt.",
+   "ok": false,
+   "w": "Insekten haben sechs Beine, Spinnen acht. Sie bilden eine eigene Klasse.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Eisbär und Pinguin begegnen sich in der Natur nie.",
+   "ok": true,
+   "w": "Eisbären leben in der Arktis, Pinguine auf der Südhalbkugel.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Delfine schlafen immer nur mit einer Hälfte des Gehirns.",
+   "ok": true,
+   "w": "Die andere passt auf, dass der Delfin zum Atmen auftaucht.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Eine Schildkröte kann aus ihrem Panzer kriechen.",
+   "ok": false,
+   "w": "Der Panzer ist mit Rippen und Wirbelsäule verwachsen.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Die Raupe löst sich in der Puppe fast ganz auf.",
+   "ok": true,
+   "w": "Aus diesem „Brei“ und einigen besonderen Zellgruppen entsteht der Falter.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Jeder Hai erstickt, wenn er nicht mehr schwimmt.",
+   "ok": false,
+   "w": "Ammenhaie und viele andere ruhen am Grund und pumpen Wasser durch die Kiemen.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Bei Seepferdchen trägt das Männchen die Jungen aus.",
+   "ok": true,
+   "w": "Das Weibchen legt die Eier in eine Tasche an seinem Bauch.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Hyänen fressen nur, was andere erlegt haben.",
+   "ok": false,
+   "w": "Tüpfelhyänen jagen meistens selbst, im ganzen Clan.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Eisbären haben schwarze Haut.",
+   "ok": true,
+   "w": "Ihre Haare sind durchsichtig und hohl und sehen nur weiß aus.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Die alten Ägypter sahen in ihrer Wüste wilde Kakteen.",
+   "ok": false,
+   "w": "Fast alle Kakteen stammen aus Amerika, die Pharaonen kannten sie nicht.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Krähen merken sich die Gesichter von Menschen.",
+   "ok": true,
+   "w": "In Versuchen schimpften sie jahrelang über jeden mit der Maske ihres Fängers.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Igel spießen Äpfel auf und tragen sie in ihr Nest.",
+   "ok": false,
+   "w": "Sie fressen Käfer und Würmer und legen keine Vorräte an.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Der Gepard kann nicht brüllen, aber schnurren.",
+   "ok": true,
+   "w": "Löwen und Tiger brüllen, der Gepard ähnelt eher einer Katze.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Unter dem Fell ist die Haut des Zebras weiß.",
+   "ok": false,
+   "w": "Sie ist schwarz, und die weißen Streifen sind Haare ohne Farbstoff.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Der Kaiserpinguin brütet sein Ei im Stehen auf den eigenen Füßen aus.",
+   "ok": true,
+   "w": "Eine warme Hautfalte deckt das Ei von oben zu.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Die Wurzeln eines Baums reichen so tief hinab, wie der Stamm hochragt.",
+   "ok": false,
+   "w": "Die meisten Bäume haben fast alle Wurzeln im obersten Meter Boden.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Pilze sind mit Tieren näher verwandt als mit Pflanzen.",
+   "ok": true,
+   "w": "Sie leben nicht vom Licht, und ihre Zellwände enthalten Chitin wie ein Käferpanzer.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Für Botaniker ist die Gurke keine Frucht.",
+   "ok": false,
+   "w": "Doch, sie hat Samen im Innern, genau wie die Tomate.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Das flächenmäßig größte Lebewesen der Erde ist ein Pilz.",
+   "ok": true,
+   "w": "Ein Hallimasch in Oregon nimmt unter der Erde fast 10 Quadratkilometer ein.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Grün gewordene Kartoffeln sind besonders gesund.",
+   "ok": false,
+   "w": "Sie enthalten giftiges Solanin, man isst sie besser nicht.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Ein Star kann Klingeltöne und andere Vögel nachmachen.",
+   "ok": true,
+   "w": "Er baut fremde Geräusche in sein Lied ein, sogar eine knarrende Tür.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Natur",
+   "t": "Krokodile sind mit Vögeln näher verwandt als mit Eidechsen.",
+   "ok": true,
+   "w": "Beide stammen von den Archosauriern ab, alten Reptilien.",
+   "lv": 4,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "Rund zwölf Verlage lehnten „Harry Potter“ ab.",
+   "ok": true,
+   "w": "Dann nahm der kleine Verlag Bloomsbury das Buch.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "Winnie Puuh wurde von Walt Disney erfunden.",
+   "ok": false,
+   "w": "Er stammt vom Engländer A. A. Milne, Disney machte später die Trickfilme.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "„Alice im Wunderland“ schrieb ein Mathematiklehrer.",
+   "ok": true,
+   "w": "Lewis Carroll, eigentlich Charles Dodgson, unterrichtete in Oxford.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "Goethe hat Medizin studiert.",
+   "ok": false,
+   "w": "Er studierte Jura in Leipzig und Straßburg.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "Als Karl May „Winnetou“ schrieb, war er noch nie in Amerika gewesen.",
+   "ok": true,
+   "w": "Er reiste erst 1908 hin, da war er schon ein alter Mann.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "Michelangelo malte die Sixtinische Kapelle im Liegen aus.",
+   "ok": false,
+   "w": "Er arbeitete im Stehen, den Kopf im Nacken, und klagte darüber in einem Gedicht.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "Auf sehr alten Fotos lächeln die Menschen selten.",
+   "ok": true,
+   "w": "Man musste lange stillhalten, und ein Foto war eine ernste Sache.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "Eine Geige hat sechs Saiten.",
+   "ok": false,
+   "w": "Sie hat vier. Sechs hat die normale Gitarre.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "Mozarts „Requiem“ vollendete nach seinem Tod ein Schüler.",
+   "ok": true,
+   "w": "Mozart starb vor dem Ende der Arbeit, Süßmayr schrieb sie fertig.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "Der Oscar ist aus reinem Gold.",
+   "ok": false,
+   "w": "Er ist aus Bronze und nur vergoldet.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "Walt Disney selbst sprach in den ersten Tonfilmen Micky Maus.",
+   "ok": true,
+   "w": "Er lieh der Maus fast zwanzig Jahre lang seine Stimme.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "Die Matroschka ist ein Spielzeug aus dem alten Russland.",
+   "ok": false,
+   "w": "Die erste wurde um 1890 bei Moskau geschnitzt und bemalt.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "Die Geschichte von Romeo und Julia erzählte man schon vor Shakespeare.",
+   "ok": true,
+   "w": "Er nahm sie aus einem Gedicht von Arthur Brooke, das auf italienische Novellen zurückging.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "Van Gogh schnitt sich beide Ohren ab.",
+   "ok": false,
+   "w": "Er verletzte nur das linke, im Dezember 1888.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "In John Cages Stück „4′33″“ spielt der Musiker keinen Ton.",
+   "ok": true,
+   "w": "Musik werden die zufälligen Geräusche im Saal.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "John Lennon schrieb das Lied „Yesterday“ allein.",
+   "ok": false,
+   "w": "Die Melodie träumte Paul McCartney.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "In Shakespeares Theater spielten junge Männer die Frauenrollen.",
+   "ok": true,
+   "w": "Frauen durften in England damals nicht auf die Bühne.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "Tschaikowski hat sich die Geschichte vom „Nussknacker“ ausgedacht.",
+   "ok": false,
+   "w": "Er schrieb die Musik, das Märchen ist von E. T. A. Hoffmann.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Kultur",
+   "t": "„Däumelinchen“ und „Der standhafte Zinnsoldat“ sind vom selben Autor.",
+   "ok": true,
+   "w": "Beide Märchen schrieb Andersen.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Konservendosen gab es früher als Dosenöffner.",
+   "ok": true,
+   "w": "Fast fünfzig Jahre lang öffnete man sie mit Hammer und Meißel.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Glühbirne, Radio und Telefon hat ein einziger Mensch erfunden.",
+   "ok": false,
+   "w": "Daran arbeiteten verschiedene Leute: Edison, Marconi, Reis, Bell und viele andere.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Der Klettverschluss entstand dank Kletten im Fell eines Hundes.",
+   "ok": true,
+   "w": "Der Schweizer George de Mestral sah unter dem Mikroskop kleine Haken.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Die Computermaus hat Steve Jobs erfunden.",
+   "ok": false,
+   "w": "Douglas Engelbart stellte sie vor, die erste war aus Holz.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Röntgenstrahlen wurden zufällig entdeckt.",
+   "ok": true,
+   "w": "Röntgen sah im dunklen Zimmer einen Schirm leuchten.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Erfindungen",
+   "t": "In der allerersten SMS ging es um das Wetter.",
+   "ok": false,
+   "w": "Im Dezember 1992 schickte ein Ingenieur „Merry Christmas“.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Die QWERTY-Tastatur entstand schon bei Schreibmaschinen.",
+   "ok": true,
+   "w": "Sie stammt aus den 1870ern, lange vor den Computern. Bei uns heißt sie QWERTZ.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Papier wurde im alten Rom erfunden.",
+   "ok": false,
+   "w": "Es kommt aus China. Die Römer schrieben auf Papyrus und Wachstafeln.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Der Kleber für Haftnotizen galt zuerst als misslungen.",
+   "ok": true,
+   "w": "Silver suchte einen starken Kleber und bekam einen schwachen, der immer wieder haftet.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Erfindungen",
+   "t": "U-Boote gibt es erst seit dem 20. Jahrhundert.",
+   "ok": false,
+   "w": "Cornelis Drebbel fuhr schon in den 1620ern unter der Themse.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Die erste Verkehrsampel lief mit Gas und explodierte.",
+   "ok": true,
+   "w": "Sie stand 1868 in London am Parlament.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Das Heftpflaster mit Wundauflage erfand man für Soldaten im Krieg.",
+   "ok": false,
+   "w": "Earle Dickson machte es für seine Frau, die sich oft in der Küche schnitt.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Die erste Digitalkamera wog mehr als drei Kilo.",
+   "ok": true,
+   "w": "Der Kodak-Ingenieur Steven Sasson baute sie 1975.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Teflon wurde für den ersten Flug zum Mond entwickelt.",
+   "ok": false,
+   "w": "Der Chemiker Roy Plunkett bekam es schon 1938 durch Zufall.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Das Laufband war in England einmal eine Strafe im Gefängnis.",
+   "ok": true,
+   "w": "Ab 1818 stiegen Häftlinge stundenlang die Stufen eines riesigen Rades hinauf.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Erfindungen",
+   "t": "Das Eis am Stiel erfand zufällig ein elfjähriger Junge.",
+   "ok": true,
+   "w": "1905 ließ Frank Epperson ein Glas Limonade mit einem Stäbchen in der Kälte stehen.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "Russland und die USA trennen nur rund vier Kilometer Wasser.",
+   "ok": true,
+   "w": "So weit ist es zwischen den beiden Diomedes-Inseln in der Beringstraße.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "Die Hauptstadt von Brasilien ist Rio de Janeiro.",
+   "ok": false,
+   "w": "Seit 1960 ist es die Stadt Brasília.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "Istanbul liegt auf zwei Kontinenten zugleich.",
+   "ok": true,
+   "w": "Der Bosporus teilt die Stadt in eine europäische und eine asiatische Seite.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "Die Donau entspringt in Österreich.",
+   "ok": false,
+   "w": "Ihre Quellflüsse Brigach und Breg entspringen im Schwarzwald.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "In Venedig sind die Krankenwagen Boote.",
+   "ok": true,
+   "w": "Ärzte, Feuerwehr und Polizei fahren mit Motorbooten durch die Kanäle.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "In Australien ist der Dezember ein Wintermonat.",
+   "ok": false,
+   "w": "Auf der Südhalbkugel ist im Dezember Sommer.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "Der Große Tiergarten in Berlin ist größer als der Vatikan.",
+   "ok": true,
+   "w": "Der Vatikan hat rund 44 Hektar, der Park rund 210.",
+   "lv": 3,
+   "n": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "Die längste Grenze zwischen zwei Ländern haben Russland und China.",
+   "ok": false,
+   "w": "Die längste haben die USA und Kanada, fast 8.900 Kilometer.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "In Saudi-Arabien gibt es keinen einzigen ständigen Fluss.",
+   "ok": true,
+   "w": "Die Flussbetten heißen Wadis und füllen sich nur nach Regen.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "Der Äquator verläuft durch Ägypten.",
+   "ok": false,
+   "w": "Er verläuft viel weiter südlich, durch Kenia, Uganda, beide Kongos und Gabun.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "Der höchste Wasserfall der Welt ist in Venezuela.",
+   "ok": true,
+   "w": "Es ist der Salto Ángel mit 979 Metern.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "London liegt an der Seine.",
+   "ok": false,
+   "w": "London liegt an der Themse, an der Seine liegt Paris.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "Die Flagge von Nepal ist nicht rechteckig.",
+   "ok": true,
+   "w": "Sie besteht aus zwei Dreiecken übereinander.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "Boliviens Regierungsstadt liegt mehr als 3.500 Meter hoch.",
+   "ok": true,
+   "w": "In La Paz fällt Besuchern manchmal das Atmen schwer.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "Alle griechischen Inseln sind bewohnt.",
+   "ok": false,
+   "w": "Es gibt rund 6.000 Inseln und Inselchen, auf etwa zweihundert leben Menschen.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Geografie",
+   "t": "Madagaskar hing früher mit Indien zusammen.",
+   "ok": true,
+   "w": "Vor etwa 88 Millionen Jahren trennten sie sich.",
+   "lv": 4,
+   "n": 1
+  },
+  {
+   "c": "Kurioses",
+   "t": "Beim Schach dürfen die beiden Könige nie nebeneinanderstehen.",
+   "ok": true,
+   "w": "Zwischen ihnen muss mindestens ein Feld frei sein.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Kurioses",
+   "t": "Eine Woche hat mehr als 200 Stunden.",
+   "ok": false,
+   "w": "Sieben mal 24 sind 168 Stunden.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Kurioses",
+   "t": "Engländer und Amerikaner sagen „kindergarten“, wie auf Deutsch.",
+   "ok": true,
+   "w": "Auch „rucksack“ und „zeitgeist“ hat das Englische aus dem Deutschen.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Kurioses",
+   "t": "Die Dreizehn gilt auf der ganzen Welt als Unglückszahl.",
+   "ok": false,
+   "w": "In China und Japan meidet man die Vier, in Italien die Siebzehn.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Kurioses",
+   "t": "Gegenüberliegende Seiten eines Würfels ergeben zusammen sieben.",
+   "ok": true,
+   "w": "Der Sechs gegenüber ist die Eins, der Fünf die Zwei, der Vier die Drei.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Kurioses",
+   "t": "Auf der olympischen Flagge sind sechs Ringe.",
+   "ok": false,
+   "w": "Es sind fünf, für die fünf bewohnten Erdteile.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Kurioses",
+   "t": "Ein Marathon ist länger als 42 Kilometer.",
+   "ok": true,
+   "w": "Die Strecke von 42,195 Kilometern geht auf die Spiele 1908 in London zurück.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Kurioses",
+   "t": "Ein Klavier hat genauso viele schwarze wie weiße Tasten.",
+   "ok": false,
+   "w": "Es sind 52 weiße und 36 schwarze.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Kurioses",
+   "t": "Auf Französisch heißt „champignon“ einfach „Pilz“.",
+   "ok": true,
+   "w": "Für Franzosen sind auch Pfifferlinge und Steinpilze champignons.",
+   "lv": 2,
+   "n": 1
+  },
+  {
+   "c": "Kurioses",
+   "t": "Alle drei Jahre gibt es ein Schaltjahr.",
+   "ok": false,
+   "w": "Es kommt alle vier Jahre, außer in manchen runden Jahren wie 1900.",
+   "lv": 1,
+   "n": 1
+  },
+  {
+   "c": "Kurioses",
+   "t": "Weiße Schokolade enthält kein Kakaopulver.",
+   "ok": true,
+   "w": "Darin sind Kakaobutter, Milch und Zucker.",
+   "lv": 2,
+   "n": 1
+  }
+ ]
+}

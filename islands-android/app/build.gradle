@@ -1,0 +1,91 @@
+plugins { id 'com.android.application' }
+
+// Values that must not live in git come from environment variables (see build.sh):
+// ISLANDS_KEYSTORE / ISLANDS_STOREPASS / ISLANDS_ALIAS / ISLANDS_KEYPASS, MAX_SDK_KEY,
+// ISLANDS_VERSION_CODE / ISLANDS_VERSION_NAME, store ids (RUSTORE_APP_ID, HUAWEI_APP_ID, HUAWEI_IAP_KEY, XIAOMI_APP_ID),
+// ad units (MAX_REWARDED, MAX_INTER, YANDEX_REWARDED, YANDEX_INTER).
+def env = { String k, String d = '' -> System.getenv(k) ?: d }
+def code = env('ISLANDS_VERSION_CODE', '1') as int
+
+android {
+    namespace 'com.myriddle.knowledgeislands'
+    compileSdk 34
+    buildToolsVersion '34.0.0'
+
+    defaultConfig {
+        applicationId 'com.myriddle.knowledgeislands'
+        minSdk 24
+        targetSdk 36
+        versionCode code
+        versionName env('ISLANDS_VERSION_NAME', '1.0')
+        resConfigs 'en', 'ru', 'de', 'es', 'pt'
+        buildConfigField 'String', 'MAX_SDK_KEY', "\"${env('MAX_SDK_KEY')}\""
+        buildConfigField 'String', 'MAX_REWARDED', "\"${env('MAX_REWARDED')}\""
+        buildConfigField 'String', 'MAX_INTER', "\"${env('MAX_INTER')}\""
+        buildConfigField 'String', 'YANDEX_REWARDED', "\"${env('YANDEX_REWARDED')}\""
+        buildConfigField 'String', 'YANDEX_INTER', "\"${env('YANDEX_INTER')}\""
+        buildConfigField 'boolean', 'IAP', 'true'
+        buildConfigField 'String', 'XIAOMI_APP_ID', "\"${env('XIAOMI_APP_ID')}\""
+        buildConfigField 'String', 'HUAWEI_IAP_KEY', "\"${env('HUAWEI_IAP_KEY')}\""
+        manifestPlaceholders = [rustoreAppId: env('RUSTORE_APP_ID', '0'), huaweiAppId: env('HUAWEI_APP_ID', '0')]
+    }
+
+    signingConfigs {
+        release {
+            if (System.getenv('ISLANDS_KEYSTORE')) {
+                storeFile file(System.getenv('ISLANDS_KEYSTORE'))
+                storePassword System.getenv('ISLANDS_STOREPASS')
+                keyAlias System.getenv('ISLANDS_ALIAS')
+                keyPassword System.getenv('ISLANDS_KEYPASS')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig System.getenv('ISLANDS_KEYSTORE') ? signingConfigs.release : signingConfigs.debug
+        }
+    }
+
+    flavorDimensions 'store'
+    productFlavors {
+        gp { dimension 'store'; buildConfigField 'String', 'STORE', '"gp"' }
+        rustore { dimension 'store'; buildConfigField 'String', 'STORE', '"rustore"' }
+        huawei { dimension 'store'; buildConfigField 'String', 'STORE', '"huawei"' }
+        xiaomi { dimension 'store'; buildConfigField 'String', 'STORE', '"xiaomi"'; buildConfigField 'boolean', 'IAP', 'false' }  // no Mi payments profile: ships without the purchase
+    }
+    sourceSets {
+        gp.java.srcDirs += 'src/max/java'
+        huawei.java.srcDirs += ['src/max/java', 'src/unitystub/java']
+        xiaomi.java.srcDirs += 'src/max/java'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    bundle { language { enableSplit = false } }
+    // Play's 16 KB page-size check: keep native libs compressed (their ELF segments are already 16 KB aligned).
+    packagingOptions { jniLibs { useLegacyPackaging true } }
+    lint { checkReleaseBuilds false; abortOnError false }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.webkit:webkit:1.8.0'
+    // AppLovin MAX (Google Play, Huawei, Xiaomi). Networks follow ~/relaunch/ADS.md; only MAX itself for now.
+    gpImplementation 'com.applovin:applovin-sdk:13.7.1'
+    huaweiImplementation 'com.applovin:applovin-sdk:13.7.1'
+    xiaomiImplementation 'com.applovin:applovin-sdk:13.7.1'
+    gpImplementation 'com.android.billingclient:billing:8.0.0'
+    // RuStore: Yandex ads only, RuStore Pay (through RuStore's Java wrapper, see build.sh)
+    rustoreImplementation 'com.yandex.android:mobileads:8.7.0'
+    rustoreImplementation 'ru.rustore.sdk:pay:11.2.0'
+    rustoreImplementation 'ru.rustore.sdk:core:10.5.0'
+    rustoreImplementation(name: 'RuStoreUnityPayClient', ext: 'aar')
+    rustoreImplementation(name: 'RuStoreUnityCore', ext: 'aar')
+    huaweiImplementation 'com.huawei.hms:iap:6.16.6.306'
+}

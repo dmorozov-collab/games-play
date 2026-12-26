@@ -1,0 +1,3644 @@
+{
+ "lessons": [
+  {
+   "title": "El mundo antiguo",
+   "items": [
+    {
+     "id": "pyramid",
+     "e": "🏜️",
+     "name": "La Gran Pirámide de Guiza",
+     "fact": "La Gran Pirámide de Guiza se construyó en Egipto hace unos 4500 años. Es la única de las siete maravillas del mundo antiguo que sigue en pie.",
+     "qs": [
+      {
+       "q": "¿En qué país está la Gran Pirámide de Guiza?",
+       "a": "Egipto",
+       "w": [
+        "México",
+        "Grecia",
+        "Irak"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué maravilla del mundo antiguo sigue en pie hoy?",
+       "a": "La Gran Pirámide de Guiza",
+       "w": [
+        "El Coloso de Rodas",
+        "Los Jardines Colgantes",
+        "El Faro de Alejandría"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Durante cuánto tiempo fue la Gran Pirámide el edificio más alto del mundo?",
+       "a": "Unos 3800 años",
+       "w": [
+        "Unos 100 años",
+        "Unos 500 años",
+        "Unos 10 000 años"
+       ],
+       "x": "La pirámide se construyó hacia el 2560 a. C. Solo la aguja de la catedral de Lincoln, en Inglaterra, terminada hacia 1311, la superó.",
+       "lv": 4
+      },
+      {
+       "q": "¿Cuántas pirámides grandes hay juntas en Guiza?",
+       "a": "Tres",
+       "w": [
+        "Una",
+        "Siete",
+        "Doce"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "¿Para qué faraón se construyó la Gran Pirámide?",
+      "a": "Keops",
+      "w": [
+       "Tutankamón",
+       "Ramsés II",
+       "Akenatón"
+      ],
+      "x": "Keops es la forma griega del nombre egipcio Jufu. La pirámide tiene unos 4500 años.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "pharaoh",
+     "e": "👑",
+     "name": "Los faraones",
+     "fact": "Los reyes del antiguo Egipto se llamaban faraones. La tumba de Tutankamón se encontró casi intacta en 1922.",
+     "qs": [
+      {
+       "q": "¿Cómo se llamaban los reyes del antiguo Egipto?",
+       "a": "Faraones",
+       "w": [
+        "Emperadores",
+        "Sultanes",
+        "Cónsules"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De quién era la tumba que se encontró casi intacta en 1922?",
+       "a": "De Tutankamón",
+       "w": [
+        "De Ramsés",
+        "De Cleopatra",
+        "De Keops"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué criatura con cuerpo de león está junto a las pirámides?",
+       "a": "La Esfinge",
+       "w": [
+        "Un grifo",
+        "El Minotauro",
+        "Un centauro"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "¿Cómo se consiguió por fin leer los jeroglíficos egipcios?",
+      "a": "Champollion los descifró con la piedra de Rosetta",
+      "w": [
+       "Con un diccionario de la Biblioteca de Alejandría",
+       "Los tradujeron sabios árabes en la Edad Media",
+       "Todavía no se pueden leer"
+      ],
+      "x": "La piedra de Rosetta tiene el mismo decreto en jeroglíficos, en escritura demótica y en griego. Comparándolos, Champollion leyó los jeroglíficos en 1822.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "olympia",
+     "e": "🏅",
+     "name": "Los Juegos Olímpicos antiguos",
+     "fact": "Los primeros Juegos Olímpicos de los que hay registro se celebraron en la antigua Grecia en el año 776 a. C., en Olimpia.",
+     "qs": [
+      {
+       "q": "¿Dónde nacieron los Juegos Olímpicos?",
+       "a": "En la antigua Grecia",
+       "w": [
+        "En la antigua Roma",
+        "En Egipto",
+        "En China"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llamaba el lugar donde se celebraban los Juegos Olímpicos antiguos?",
+       "a": "Olimpia",
+       "w": [
+        "Atenas",
+        "Esparta",
+        "Troya"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quiénes tenían prohibido competir en los Juegos Olímpicos antiguos?",
+       "a": "Las mujeres",
+       "w": [
+        "Los jóvenes",
+        "Los soldados",
+        "Los poetas"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "¿A qué dios estaban dedicados los Juegos Olímpicos antiguos?",
+      "a": "A Zeus",
+      "w": [
+       "A Apolo",
+       "A Ares",
+       "A Poseidón"
+      ],
+      "x": "Los juegos se celebraban en el santuario de Zeus en Olimpia. Su templo guardaba la estatua de Zeus de Fidias, una de las siete maravillas.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "rome",
+     "e": "🏛️",
+     "name": "La antigua Roma",
+     "fact": "Según la leyenda, Roma la fundaron los gemelos Rómulo y Remo, criados por una loba. El Coliseo tenía sitio para unos 50 000 espectadores.",
+     "qs": [
+      {
+       "q": "Según la leyenda, ¿qué animal alimentó a Rómulo y Remo?",
+       "a": "Una loba",
+       "w": [
+        "Una osa",
+        "Una leona",
+        "Una cabra"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama el gran anfiteatro de Roma?",
+       "a": "El Coliseo",
+       "w": [
+        "El Partenón",
+        "La Acrópolis",
+        "El Panteón"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué lengua hablaban los antiguos romanos?",
+       "a": "Latín",
+       "w": [
+        "Griego",
+        "Italiano",
+        "Español"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "¿Quién fue el primer emperador romano?",
+      "a": "Augusto",
+      "w": [
+       "Julio César",
+       "Nerón",
+       "Rómulo"
+      ],
+      "x": "Octavio, el hijo adoptivo de César, venció a sus rivales y tomó el título de Augusto en el 27 a. C. César nunca fue emperador.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "wall",
+     "e": "🧱",
+     "name": "La Gran Muralla china",
+     "fact": "La Gran Muralla se construyó y reconstruyó durante más de 2000 años. Se extiende miles de kilómetros y protegía a China de los pueblos nómadas.",
+     "qs": [
+      {
+       "q": "¿De qué protegía la Gran Muralla china?",
+       "a": "De los ataques de nómadas",
+       "w": [
+        "De las inundaciones",
+        "De los piratas",
+        "De los animales salvajes"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Durante cuánto tiempo se construyó la Gran Muralla china?",
+       "a": "Más de 2000 años",
+       "w": [
+        "10 años",
+        "100 años",
+        "50 años"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Se ve la Gran Muralla china desde la Luna?",
+       "a": "No, es un mito",
+       "w": [
+        "Sí, entera",
+        "Sí, pero en invierno",
+        "Solo con luna llena"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "¿Qué se añadió a la argamasa de algunas partes de la Gran Muralla china?",
+      "a": "Arroz glutinoso",
+      "w": [
+       "Alquitrán",
+       "Ceniza volcánica",
+       "Solo paja y barro"
+      ],
+      "x": "Los constructores de la dinastía Ming mezclaban sopa de arroz glutinoso con la cal. La argamasa resultaba más fuerte y resistente al agua.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "troy",
+     "e": "🐎",
+     "name": "El caballo de Troya",
+     "fact": "Los griegos se escondieron dentro de un enorme caballo de madera para conquistar la ciudad de Troya. Homero contó la guerra de Troya.",
+     "qs": [
+      {
+       "q": "¿Qué «regalo» dejaron los griegos a los troyanos?",
+       "a": "Un caballo de madera",
+       "w": [
+        "Una estatua de oro",
+        "Un barco",
+        "Un elefante"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué poeta contó la historia de la guerra de Troya?",
+       "a": "Homero",
+       "w": [
+        "Esopo",
+        "Sócrates",
+        "Platón"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué país actual están las ruinas de Troya?",
+       "a": "En Turquía",
+       "w": [
+        "En Grecia",
+        "En Italia",
+        "En Egipto"
+       ],
+       "lv": 3,
+       "x": "La colina de Hisarlik está cerca de los Dardanelos. Allí se hallaron varias ciudades, una sobre otra.",
+       "n": 1
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "¿Quién encontró las ruinas de Troya en el siglo XIX?",
+      "a": "Heinrich Schliemann",
+      "w": [
+       "Howard Carter",
+       "Arthur Evans",
+       "Jean-François Champollion"
+      ],
+      "x": "El comerciante alemán Schliemann confió en Homero y excavó en la colina de Hisarlik, en Turquía. Encontró Troya, pero estropeó las capas superiores al cavar.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "La Edad Media",
+   "items": [
+    {
+     "id": "knights",
+     "e": "🛡️",
+     "name": "Los caballeros",
+     "fact": "Los caballeros eran guerreros con armadura que servían a un rey o a un señor. Muchos vivían en castillos rodeados de un foso.",
+     "qs": [
+      {
+       "q": "¿Qué rodeaba muchos castillos para protegerlos?",
+       "a": "Un foso lleno de agua",
+       "w": [
+        "Un jardín",
+        "Un campo",
+        "Un bosque"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llamaba la ropa de metal que protegía al caballero?",
+       "a": "Armadura",
+       "w": [
+        "Túnica",
+        "Hábito",
+        "Toga"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llamaba el joven que servía a un caballero y se preparaba para serlo?",
+       "a": "Escudero",
+       "w": [
+        "Heraldo",
+        "Bufón",
+        "Juglar"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "¿Cuánto pesaba más o menos una armadura completa de placas?",
+      "a": "20–25 kg",
+      "w": [
+       "80–100 kg",
+       "5 kg",
+       "50–60 kg"
+      ],
+      "x": "El peso se repartía por todo el cuerpo, así que el caballero podía correr y subir al caballo solo. Lo de que los subían al caballo con una grúa es un mito.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "vikings",
+     "e": "⛵",
+     "name": "Los vikingos",
+     "fact": "Los vikingos eran navegantes de Escandinavia. Hacia el año 1000, Leif Erikson llegó a América del Norte, 500 años antes que Colón.",
+     "qs": [
+      {
+       "q": "¿De dónde venían los vikingos?",
+       "a": "De Escandinavia",
+       "w": [
+        "De España",
+        "De África",
+        "De la India"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué vikingo fue el primero en llegar a América del Norte?",
+       "a": "Leif Erikson",
+       "w": [
+        "Rurik",
+        "Erik el Rojo",
+        "Ragnar"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Llevaban cuernos los cascos vikingos?",
+       "a": "No, es un invento",
+       "w": [
+        "Sí, todos",
+        "Solo los de los jefes",
+        "Solo en invierno"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "¿Cómo se llamaba la guardia vikinga de los emperadores de Constantinopla?",
+      "a": "La Guardia Varega",
+      "w": [
+       "La Guardia Pretoriana",
+       "Los jenízaros",
+       "Los mamelucos"
+      ],
+      "x": "Los emperadores bizantinos confiaban más en los varegos que en los guardias locales. Los vikingos incluso grabaron runas en el mármol de Santa Sofía.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "alandalus",
+     "e": "🕌",
+     "name": "Al-Ándalus",
+     "fact": "Desde el año 711, gran parte de la península ibérica estuvo gobernada por musulmanes y se llamó Al-Ándalus. En el siglo X, Córdoba era una de las ciudades más grandes de Europa.",
+     "qs": [
+      {
+       "q": "¿Cómo se llamaba el territorio de la península ibérica gobernado por musulmanes?",
+       "a": "Al-Ándalus",
+       "w": [
+        "Castilla",
+        "Hispania",
+        "Aragón"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué ciudad está la gran mezquita que hoy es también catedral?",
+       "a": "Córdoba",
+       "w": [
+        "Toledo",
+        "Sevilla",
+        "Zaragoza"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué palacio con patios y fuentes construyeron los reyes nazaríes en Granada?",
+       "a": "La Alhambra",
+       "w": [
+        "La Giralda",
+        "El Escorial",
+        "El Alcázar de Segovia"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué palabra del español viene del árabe?",
+      "a": "Almohada",
+      "w": [
+       "Ventana",
+       "Silla",
+       "Mesa"
+      ],
+      "lv": 3,
+      "x": "El español tiene miles de palabras de origen árabe, como aceite, azúcar, alcalde, ojalá y almohada. Muchas empiezan por «al», que era el artículo árabe."
+     }
+    },
+    {
+     "id": "reconquista",
+     "e": "🏰",
+     "name": "La Reconquista",
+     "fact": "La Reconquista fue el largo proceso por el que los reinos cristianos ocuparon Al-Ándalus. Según la tradición empezó en Covadonga, hacia el 722, y terminó en 1492 con la toma de Granada.",
+     "qs": [
+      {
+       "q": "¿En qué año terminó la Reconquista con la toma de Granada?",
+       "a": "1492",
+       "w": [
+        "1212",
+        "1588",
+        "1808"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué lugar de Asturias empezó la Reconquista, según la tradición?",
+       "a": "Covadonga",
+       "w": [
+        "Numancia",
+        "Las Navas de Tolosa",
+        "Roncesvalles"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama el lugar desde donde Boabdil miró Granada por última vez, según la leyenda?",
+       "a": "El Suspiro del Moro",
+       "w": [
+        "Despeñaperros",
+        "Somosierra",
+        "Roncesvalles"
+       ],
+       "lv": 3,
+       "x": "Es un paso de montaña al sur de la ciudad. Cuentan que allí se volvió y lloró.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Quién fue el último rey musulmán de Granada?",
+      "a": "Boabdil",
+      "w": [
+       "Almanzor",
+       "Abderramán III",
+       "Saladino"
+      ],
+      "lv": 3,
+      "x": "Boabdil entregó Granada en enero de 1492. Según la leyenda, al alejarse miró atrás y lloró; ese lugar se llama todavía «el Suspiro del Moro»."
+     }
+    },
+    {
+     "id": "alfonsox",
+     "e": "📜",
+     "name": "Alfonso X el Sabio",
+     "fact": "Alfonso X de Castilla (1221–1284) reunió a sabios cristianos, musulmanes y judíos en Toledo para traducir libros de ciencia. Escribió leyes, historia y canciones, las «Cantigas».",
+     "qs": [
+      {
+       "q": "¿Qué apodo tenía el rey Alfonso X de Castilla?",
+       "a": "El Sabio",
+       "w": [
+        "El Grande",
+        "El Batallador",
+        "El Bravo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué ciudad trabajaba la Escuela de Traductores que apoyó Alfonso X?",
+       "a": "Toledo",
+       "w": [
+        "Salamanca",
+        "Burgos",
+        "Santiago de Compostela"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llaman las canciones a la Virgen reunidas por Alfonso X el Sabio?",
+       "a": "«Cantigas de Santa María»",
+       "w": [
+        "«Cantar de los cantares»",
+        "«Romancero gitano»",
+        "«Carmina Burana»"
+       ],
+       "lv": 4,
+       "x": "Son más de 400 y están escritas en galaicoportugués, con preciosas miniaturas de músicos.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué eran las «Tablas alfonsíes», hechas por orden de Alfonso X?",
+      "a": "Tablas para calcular el movimiento de los planetas",
+      "w": [
+       "Tablas de multiplicar",
+       "Un calendario de fiestas",
+       "Una lista de reyes"
+      ],
+      "lv": 3,
+      "x": "Los astrónomos de Europa usaron las Tablas alfonsíes durante unos 300 años. Hoy un cráter de la Luna se llama Alphonsus en su honor."
+     }
+    },
+    {
+     "id": "santiago",
+     "e": "🐚",
+     "name": "El Camino de Santiago",
+     "fact": "Desde la Edad Media, miles de peregrinos caminan hasta Santiago de Compostela, en Galicia, donde según la tradición está la tumba del apóstol Santiago. Su símbolo es la concha de vieira.",
+     "qs": [
+      {
+       "q": "¿Cuál es el símbolo de los peregrinos del Camino de Santiago?",
+       "a": "La concha de vieira",
+       "w": [
+        "Una llave",
+        "Una espada",
+        "Una estrella de madera"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué comunidad autónoma termina el Camino de Santiago?",
+       "a": "Galicia",
+       "w": [
+        "Asturias",
+        "Castilla y León",
+        "Navarra"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama el enorme incensario de la catedral de Santiago?",
+       "a": "Botafumeiro",
+       "w": [
+        "Almirez",
+        "Campanario",
+        "Candelabro"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cuántos kilómetros hay que caminar como mínimo para recibir la «Compostela»?",
+      "a": "100",
+      "w": [
+       "10",
+       "500",
+       "1000"
+      ],
+      "lv": 3,
+      "x": "La «Compostela» es el certificado del peregrino. A pie hay que hacer al menos los últimos 100 km; en bicicleta o a caballo, 200 km."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Grandes exploradores",
+   "items": [
+    {
+     "id": "columbus",
+     "e": "🧭",
+     "name": "Cristóbal Colón",
+     "fact": "En 1492, Cristóbal Colón cruzó el Atlántico con apoyo de los Reyes Católicos y llegó a América, creyendo que había llegado a Asia.",
+     "qs": [
+      {
+       "q": "¿En qué año llegó Colón a América por primera vez?",
+       "a": "1492",
+       "w": [
+        "1242",
+        "1612",
+        "1812"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Adónde creía Colón que había llegado?",
+       "a": "A Asia, a «las Indias»",
+       "w": [
+        "A África",
+        "A Australia",
+        "A la Antártida"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuántos barcos llevó Colón en su primer viaje?",
+       "a": "Tres",
+       "w": [
+        "Uno",
+        "Cinco",
+        "Diez"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "¿Cómo se llamaba la nave capitana de Colón?",
+      "a": "La Santa María",
+      "w": [
+       "La Victoria",
+       "La Pinta",
+       "El Mayflower"
+      ],
+      "x": "La Santa María era el barco más grande del viaje. En la Navidad de 1492 encalló frente a la isla que hoy comparten Haití y la República Dominicana y se perdió.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "magellan",
+     "e": "🌍",
+     "name": "Magallanes y Elcano",
+     "fact": "La expedición española de Fernando de Magallanes dio la primera vuelta al mundo (1519–1522). La terminó Juan Sebastián Elcano.",
+     "qs": [
+      {
+       "q": "¿Qué expedición dio la primera vuelta al mundo?",
+       "a": "La de Magallanes",
+       "w": [
+        "La de Colón",
+        "La de Cook",
+        "La de Vasco da Gama"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuánto duró más o menos la primera vuelta al mundo?",
+       "a": "Unos 3 años",
+       "w": [
+        "3 meses",
+        "10 años",
+        "1 mes"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Quién volvió al mando de la nao Victoria tras la primera vuelta al mundo?",
+       "a": "Elcano",
+       "w": [
+        "Pizarro",
+        "Cortés",
+        "Orellana"
+       ],
+       "lv": 3,
+       "x": "Juan Sebastián Elcano, de Guetaria, llegó en 1522 con 17 compañeros, de unos 240 que habían salido.",
+       "n": 1
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "¿Qué le pasó al propio Magallanes durante el viaje?",
+      "a": "Murió en Filipinas",
+      "w": [
+       "Volvió a España como un héroe",
+       "Se quedó en Brasil",
+       "Se ahogó en el cabo de Hornos"
+      ],
+      "x": "Magallanes murió en 1521 en una batalla en la isla de Mactán. El vasco Juan Sebastián Elcano llegó a Sanlúcar de Barrameda en 1522 con solo 18 hombres en la nave Victoria.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "printing",
+     "e": "📖",
+     "name": "La imprenta",
+     "fact": "Hacia 1450, Johannes Gutenberg inventó en Alemania una imprenta con tipos móviles de metal. Los libros se volvieron lo bastante baratos para mucha gente.",
+     "qs": [
+      {
+       "q": "¿Quién inventó la imprenta en Europa?",
+       "a": "Johannes Gutenberg",
+       "w": [
+        "Isaac Newton",
+        "Thomas Edison",
+        "Galileo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué país construyó Gutenberg su imprenta?",
+       "a": "Alemania",
+       "w": [
+        "Italia",
+        "Inglaterra",
+        "Francia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué eran las letras de la imprenta de Gutenberg?",
+       "a": "De metal",
+       "w": [
+        "De barro",
+        "De vidrio",
+        "De cera"
+       ],
+       "lv": 3,
+       "x": "La mezcla de plomo, estaño y antimonio se fundía fácil y se enfriaba rápido, y así se hacían muchas letras.",
+       "n": 1
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "¿Cuál fue el primer gran libro que imprimió Gutenberg?",
+      "a": "La Biblia",
+      "w": [
+       "El Corán",
+       "La Ilíada",
+       "Un diccionario de latín"
+      ],
+      "x": "La Biblia de Gutenberg salió hacia 1455 con unos 180 ejemplares. Se conservan unos 50, y cada uno vale millones.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "southpole",
+     "e": "❄️",
+     "name": "El Polo Sur",
+     "fact": "El explorador noruego Roald Amundsen fue el primero en llegar al Polo Sur, en 1911.",
+     "qs": [
+      {
+       "q": "¿Quién llegó primero al Polo Sur?",
+       "a": "Roald Amundsen",
+       "w": [
+        "Robert Scott",
+        "Fridtjof Nansen",
+        "James Cook"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué país era Roald Amundsen?",
+       "a": "De Noruega",
+       "w": [
+        "De Inglaterra",
+        "De Suecia",
+        "De Rusia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué animales tiraban de los trineos de Amundsen hacia el Polo Sur?",
+       "a": "Perros",
+       "w": [
+        "Ponis",
+        "Renos",
+        "Bueyes"
+       ],
+       "lv": 3,
+       "x": "Aguantaban el frío mejor que los ponis de Scott. Amundsen llegó el 14 de diciembre de 1911.",
+       "n": 1
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "¿Quién llegó al Polo Sur en segundo lugar y murió en el viaje de vuelta?",
+      "a": "Robert Falcon Scott",
+      "w": [
+       "Ernest Shackleton",
+       "Fridtjof Nansen",
+       "Roald Amundsen"
+      ],
+      "x": "Scott llegó un mes después que Amundsen y encontró la bandera noruega. Los cinco hombres de su equipo murieron de frío y hambre al volver.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "everest",
+     "e": "🏔️",
+     "name": "El Everest",
+     "fact": "En 1953, Edmund Hillary y Tenzing Norgay fueron los primeros en subir al Everest, la montaña más alta de la Tierra.",
+     "qs": [
+      {
+       "q": "¿Quiénes subieron primero al Everest?",
+       "a": "Hillary y Tenzing",
+       "w": [
+        "Amundsen y Scott",
+        "Gagarin y Titov",
+        "Armstrong y Aldrin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué año se subió por primera vez al Everest?",
+       "a": "1953",
+       "w": [
+        "1911",
+        "1961",
+        "1890"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Quién fue la primera mujer en subir al Everest, en 1975?",
+       "a": "Junko Tabei",
+       "w": [
+        "Wanda Rutkiewicz",
+        "Edurne Pasaban",
+        "Lydia Bradey"
+       ],
+       "lv": 4,
+       "x": "Doce días antes de la cima la sepultó un alud, pero la japonesa siguió adelante.",
+       "n": 1
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "¿Quién subió al Everest junto con Edmund Hillary?",
+      "a": "Tenzing Norgay",
+      "w": [
+       "Reinhold Messner",
+       "George Mallory",
+       "Jim Whittaker"
+      ],
+      "x": "El 29 de mayo de 1953, el neozelandés Hillary y el sherpa Tenzing Norgay llegaron a la cima. Durante años no quisieron decir cuál de los dos pisó primero la cumbre.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "orellana",
+     "e": "🌊",
+     "name": "Orellana y el Amazonas",
+     "fact": "En 1542, el español Francisco de Orellana fue el primer europeo en recorrer el río Amazonas desde los Andes hasta el océano Atlántico.",
+     "qs": [
+      {
+       "q": "¿Qué gran río recorrió Francisco de Orellana en 1542?",
+       "a": "El Amazonas",
+       "w": [
+        "El Orinoco",
+        "El Misisipi",
+        "El Paraná"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Hasta qué océano llegó Orellana bajando por el Amazonas?",
+       "a": "El Atlántico",
+       "w": [
+        "El Pacífico",
+        "El Índico",
+        "El Ártico"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué parte del cuerpo perdida es conocido Francisco de Orellana?",
+       "a": "Un ojo",
+       "w": [
+        "Una mano",
+        "Una pierna",
+        "Una oreja"
+       ],
+       "lv": 4,
+       "x": "Lo perdió en las guerras de conquista del Perú. Lo contó el fraile Gaspar de Carvajal, cronista del viaje, que también perdió un ojo.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿De dónde viene el nombre del río Amazonas?",
+      "a": "De las guerreras de la mitología griega",
+      "w": [
+       "De una tribu llamada Amazona",
+       "Del nombre de la esposa de Orellana",
+       "De una palabra quechua que significa «río»"
+      ],
+      "lv": 3,
+      "x": "Orellana contó que su expedición había luchado contra mujeres guerreras y las comparó con las amazonas de los mitos griegos. Así se quedó el nombre del río."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Grandes momentos de España",
+   "items": [
+    {
+     "id": "atapuerca",
+     "e": "🦴",
+     "name": "Atapuerca",
+     "fact": "En la sierra de Atapuerca, en Burgos, se han encontrado algunos de los restos humanos más antiguos de Europa. Allí se descubrió una nueva especie humana, el Homo antecessor.",
+     "qs": [
+      {
+       "q": "¿En qué provincia está el yacimiento de Atapuerca?",
+       "a": "Burgos",
+       "w": [
+        "Granada",
+        "Asturias",
+        "Teruel"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué especie humana se descubrió en Atapuerca?",
+       "a": "El Homo antecessor",
+       "w": [
+        "El Homo sapiens",
+        "El Homo erectus",
+        "El Homo habilis"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo llamaron los científicos a un cráneo muy completo de Atapuerca, por un ciclista?",
+       "a": "Miguelón",
+       "w": [
+        "Perico",
+        "Lucy",
+        "Bahamontes"
+       ],
+       "lv": 3,
+       "x": "Fue en 1992, cuando Miguel Induráin ganaba el Tour. Se guarda en el Museo de la Evolución Humana, en Burgos.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llama la cueva de Atapuerca donde aparecieron miles de huesos humanos de hace unos 430 000 años?",
+      "a": "La Sima de los Huesos",
+      "w": [
+       "La Cueva de los Cráneos",
+       "El Pozo Negro",
+       "La Gruta de los Gigantes"
+      ],
+      "lv": 3,
+      "x": "En la Sima de los Huesos se han encontrado restos de al menos 28 personas. Atapuerca es Patrimonio de la Humanidad desde el año 2000."
+     }
+    },
+    {
+     "id": "altamira",
+     "e": "🦬",
+     "name": "La cueva de Altamira",
+     "fact": "La cueva de Altamira, en Cantabria, tiene pinturas prehistóricas de bisontes de hace unos 15 000 años. La llaman «la Capilla Sixtina del arte rupestre».",
+     "qs": [
+      {
+       "q": "¿Qué animales son los más famosos de las pinturas de Altamira?",
+       "a": "Bisontes",
+       "w": [
+        "Caballos",
+        "Mamuts",
+        "Leones"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué comunidad autónoma está la cueva de Altamira?",
+       "a": "Cantabria",
+       "w": [
+        "Asturias",
+        "Andalucía",
+        "Aragón"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se apoda la cueva de Altamira, comparada con una obra de Miguel Ángel?",
+       "a": "Capilla Sixtina del arte rupestre",
+       "w": [
+        "Piedad de la prehistoria",
+        "Cúpula de los bisontes",
+        "Museo del Vaticano de Cantabria"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Quién vio primero los bisontes pintados en el techo de Altamira, en 1879?",
+      "a": "María, una niña de 8 años",
+      "w": [
+       "Un pastor",
+       "Un pintor",
+       "Un soldado"
+      ],
+      "lv": 3,
+      "x": "María acompañaba a su padre, Marcelino Sanz de Sautuola, que buscaba objetos en el suelo. Al mirar hacia arriba exclamó: «¡Mira, papá, bueyes!». Al principio muchos expertos no creyeron que las pinturas fueran prehistóricas."
+     }
+    },
+    {
+     "id": "catolicos",
+     "e": "👑",
+     "name": "Los Reyes Católicos",
+     "fact": "Isabel de Castilla y Fernando de Aragón se casaron en 1469 y unieron sus reinos. En 1492 tomaron Granada y apoyaron el viaje de Colón.",
+     "qs": [
+      {
+       "q": "¿Qué reinos unieron Isabel y Fernando, los Reyes Católicos?",
+       "a": "Castilla y Aragón",
+       "w": [
+        "Castilla y Portugal",
+        "Aragón y Navarra",
+        "León y Galicia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué viaje apoyaron los Reyes Católicos en 1492?",
+       "a": "El de Cristóbal Colón",
+       "w": [
+        "El de Magallanes",
+        "El de Marco Polo",
+        "El de Vasco da Gama"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde están enterrados los Reyes Católicos?",
+       "a": "En Granada",
+       "w": [
+        "En Madrid",
+        "En Toledo",
+        "En Zaragoza"
+       ],
+       "lv": 3,
+       "x": "Descansan en la Capilla Real. Eligieron la ciudad que conquistaron en 1492.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Quién publicó en 1492 la primera gramática de la lengua castellana?",
+      "a": "Antonio de Nebrija",
+      "w": [
+       "Alfonso X el Sabio",
+       "Miguel de Cervantes",
+       "Fray Luis de León"
+      ],
+      "lv": 3,
+      "x": "Nebrija dedicó su «Gramática» a la reina Isabel. Fue la primera gramática de una lengua europea moderna."
+     }
+    },
+    {
+     "id": "armada",
+     "e": "⚓",
+     "name": "La Gran Armada",
+     "fact": "En 1588, el rey Felipe II envió una enorme flota, la Gran Armada, contra la Inglaterra de Isabel I. Los ingleses la llamaron con ironía «la Armada Invencible».",
+     "qs": [
+      {
+       "q": "¿Contra qué país envió Felipe II la Gran Armada en 1588?",
+       "a": "Inglaterra",
+       "w": [
+        "Francia",
+        "Portugal",
+        "Holanda"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué rey español envió la Gran Armada?",
+       "a": "Felipe II",
+       "w": [
+        "Carlos I",
+        "Felipe V",
+        "Fernando el Católico"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué apodo irónico se dio después a la Gran Armada de 1588?",
+       "a": "«La Invencible»",
+       "w": [
+        "«La Hundida»",
+        "«La Dormida»",
+        "«La Dorada»"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué causó la mayor parte de las pérdidas de la Gran Armada?",
+      "a": "Las tormentas en la vuelta por Escocia e Irlanda",
+      "w": [
+       "Un incendio en el puerto",
+       "Una epidemia",
+       "Una gran batalla en el Támesis"
+      ],
+      "lv": 3,
+      "x": "Tras combatir en el canal de la Mancha, la flota tuvo que volver rodeando las islas británicas. Las tormentas hundieron o estrellaron contra la costa a muchos barcos."
+     }
+    },
+    {
+     "id": "dosdemayo",
+     "e": "🔥",
+     "name": "El Dos de Mayo",
+     "fact": "El 2 de mayo de 1808, el pueblo de Madrid se levantó contra las tropas francesas de Napoleón. Así empezó la Guerra de la Independencia, que duró hasta 1814.",
+     "qs": [
+      {
+       "q": "¿Contra qué ejército se levantó Madrid el 2 de mayo de 1808?",
+       "a": "El francés",
+       "w": [
+        "El inglés",
+        "El portugués",
+        "El austriaco"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué guerra empezó tras el levantamiento del Dos de Mayo?",
+       "a": "La Guerra de la Independencia",
+       "w": [
+        "La Guerra Civil",
+        "La Guerra de Sucesión",
+        "La Guerra de los Treinta Años"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quién pintó «El tres de mayo en Madrid» y sus fusilamientos?",
+       "a": "Goya",
+       "w": [
+        "Velázquez",
+        "Picasso",
+        "Murillo"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué dos capitanes defendieron el parque de artillería de Monteleón el 2 de mayo de 1808?",
+      "a": "Daoíz y Velarde",
+      "w": [
+       "Riego y Espoz",
+       "Prim y Espartero",
+       "Palafox y Castaños"
+      ],
+      "lv": 4,
+      "x": "Luis Daoíz y Pedro Velarde murieron defendiendo el cuartel. Los dos leones de bronce de la entrada del Congreso de los Diputados se llaman, en su honor, Daoíz y Velarde."
+     }
+    },
+    {
+     "id": "pepa",
+     "e": "📜",
+     "name": "La Constitución de 1812",
+     "fact": "En 1812, en plena guerra contra Napoleón, las Cortes reunidas en Cádiz aprobaron la primera Constitución española. La llamaron «la Pepa».",
+     "qs": [
+      {
+       "q": "¿En qué ciudad se aprobó la Constitución de 1812?",
+       "a": "Cádiz",
+       "w": [
+        "Madrid",
+        "Sevilla",
+        "Barcelona"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué llamaron «la Pepa» a la Constitución de 1812?",
+       "a": "Se aprobó el día de San José",
+       "w": [
+        "Por el nombre de la reina",
+        "Por un barco",
+        "Por su autor, José Pérez"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué día de marzo, el de San José, se aprobó la Constitución de Cádiz?",
+       "a": "El 19",
+       "w": [
+        "El 1",
+        "El 8",
+        "El 31"
+       ],
+       "lv": 3,
+       "x": "Fue el 19 de marzo de 1812. El rey Fernando VII la anuló al volver en 1814.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué las Cortes se reunieron en Cádiz y no en Madrid?",
+      "a": "Era de las pocas ciudades libres de los franceses",
+      "w": [
+       "Allí vivía el rey",
+       "Era la capital entonces",
+       "Tenía el edificio más grande"
+      ],
+      "lv": 3,
+      "x": "Cádiz resistió un largo asedio de las tropas francesas protegida por el mar y la flota británica. La Constitución se aprobó el 19 de marzo de 1812, día de San José."
+     }
+    }
+   ]
+  },
+  {
+   "title": "América Latina",
+   "items": [
+    {
+     "id": "tenochtitlan",
+     "e": "🦅",
+     "name": "Tenochtitlan",
+     "fact": "Los mexicas (aztecas) fundaron Tenochtitlan en 1325 en una isla del lago de Texcoco. Hoy, sobre sus ruinas, está la Ciudad de México.",
+     "qs": [
+      {
+       "q": "¿Qué ciudad se levanta hoy sobre las ruinas de Tenochtitlan?",
+       "a": "Ciudad de México",
+       "w": [
+        "Lima",
+        "Bogotá",
+        "La Habana"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Según la leyenda, ¿qué señal indicó a los mexicas dónde fundar Tenochtitlan?",
+       "a": "Un águila sobre un nopal devorando una serpiente",
+       "w": [
+        "Un jaguar dormido",
+        "Un volcán en erupción",
+        "Un arcoíris sobre el lago"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llamaban los huertos sobre el lago de Tenochtitlan?",
+       "a": "Chinampas",
+       "w": [
+        "Cenotes",
+        "Milpas",
+        "Haciendas"
+       ],
+       "lv": 3,
+       "x": "Eran parcelas de barro y plantas acuáticas. Aún se ven en Xochimilco.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Dónde se construyó Tenochtitlan?",
+      "a": "En una isla de un lago",
+      "w": [
+       "En la cima de un volcán",
+       "En la costa del Pacífico",
+       "En medio de la selva"
+      ],
+      "lv": 3,
+      "x": "Los mexicas ampliaban la isla con chinampas, huertos flotantes. El águila sobre el nopal aparece hoy en la bandera de México."
+     }
+    },
+    {
+     "id": "hidalgo",
+     "e": "🔔",
+     "name": "El Grito de Dolores",
+     "fact": "En la madrugada del 16 de septiembre de 1810, el sacerdote Miguel Hidalgo tocó la campana de la iglesia de Dolores y llamó al pueblo a luchar por la independencia de México.",
+     "qs": [
+      {
+       "q": "¿Qué día celebra México su independencia?",
+       "a": "El 16 de septiembre",
+       "w": [
+        "El 5 de mayo",
+        "El 4 de julio",
+        "El 12 de octubre"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Con qué llamó Miguel Hidalgo al pueblo a levantarse en 1810?",
+       "a": "Con la campana de la iglesia",
+       "w": [
+        "Con un cañonazo",
+        "Con un periódico",
+        "Con una hoguera"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué ciudad da el presidente de México el Grito cada año?",
+       "a": "En Ciudad de México",
+       "w": [
+        "En Cancún",
+        "En Acapulco",
+        "En Tijuana"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿A qué se dedicaba Miguel Hidalgo, el que dio el Grito de Dolores?",
+      "a": "Era sacerdote",
+      "w": [
+       "Era general",
+       "Era rey",
+       "Era pescador"
+      ],
+      "lv": 3,
+      "x": "Cada año, la noche del 15 de septiembre, el presidente de México repite el Grito desde el Palacio Nacional y hace sonar la misma campana de Dolores."
+     }
+    },
+    {
+     "id": "bolivar",
+     "e": "⚔️",
+     "name": "Simón Bolívar",
+     "fact": "Simón Bolívar, «el Libertador», nació en Caracas en 1783. Dirigió la independencia de Venezuela, Colombia, Ecuador, Perú y Bolivia.",
+     "qs": [
+      {
+       "q": "¿Qué país lleva el nombre de Simón Bolívar?",
+       "a": "Bolivia",
+       "w": [
+        "Venezuela",
+        "Colombia",
+        "Ecuador"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué apodo tiene Simón Bolívar?",
+       "a": "El Libertador",
+       "w": [
+        "El Conquistador",
+        "El Sabio",
+        "El Navegante"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llamaba el gran país que soñó y fundó Simón Bolívar?",
+       "a": "La Gran Colombia",
+       "w": [
+        "La Nueva España",
+        "La Plata Unida",
+        "El Imperio Andino"
+       ],
+       "lv": 3,
+       "x": "Reunía las actuales Colombia, Venezuela, Ecuador y Panamá. Se deshizo hacia 1830.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En qué ciudad nació Simón Bolívar?",
+      "a": "Caracas",
+      "w": [
+       "Bogotá",
+       "Lima",
+       "Quito"
+      ],
+      "lv": 2,
+      "x": "Bolívar soñaba con una gran unión de países, la Gran Colombia, que existió entre 1819 y 1831. La moneda de Venezuela se llama bolívar en su honor."
+     }
+    },
+    {
+     "id": "sanmartin",
+     "e": "🏔️",
+     "name": "José de San Martín",
+     "fact": "El argentino José de San Martín cruzó los Andes en 1817 con el Ejército de los Andes y ayudó a liberar Argentina, Chile y Perú.",
+     "qs": [
+      {
+       "q": "¿Qué cordillera cruzó José de San Martín con su ejército en 1817?",
+       "a": "Los Andes",
+       "w": [
+        "Los Pirineos",
+        "Los Alpes",
+        "Las Rocosas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué país era José de San Martín?",
+       "a": "De Argentina",
+       "w": [
+        "De Chile",
+        "De Perú",
+        "De España"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué país ayudó a liberar San Martín tras cruzar los Andes?",
+       "a": "Chile",
+       "w": [
+        "México",
+        "Cuba",
+        "Venezuela"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En qué ciudad se reunieron San Martín y Bolívar en 1822?",
+      "a": "Guayaquil",
+      "w": [
+       "Caracas",
+       "Buenos Aires",
+       "Panamá"
+      ],
+      "lv": 4,
+      "x": "De aquella entrevista no quedó acta, así que nadie sabe con exactitud qué se dijeron. Después, San Martín se retiró y dejó a Bolívar terminar la independencia de Perú."
+     }
+    },
+    {
+     "id": "juarez",
+     "e": "⚖️",
+     "name": "Benito Juárez",
+     "fact": "Benito Juárez, de origen zapoteco, fue el primer presidente indígena de México. Defendió el país contra la invasión francesa. Su frase más famosa: «El respeto al derecho ajeno es la paz».",
+     "qs": [
+      {
+       "q": "Completa la frase de Benito Juárez: «El respeto al derecho ajeno…»",
+       "a": "«…es la paz»",
+       "w": [
+        "«…es la justicia»",
+        "«…es la libertad»",
+        "«…es el progreso»"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué pueblo indígena era Benito Juárez?",
+       "a": "Zapoteco",
+       "w": [
+        "Maya",
+        "Mexica",
+        "Inca"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué trabajo tenía de niño Benito Juárez?",
+       "a": "Pastor de ovejas",
+       "w": [
+        "Marinero",
+        "Minero",
+        "Panadero"
+       ],
+       "lv": 3,
+       "x": "Aprendió español ya con unos doce años, cuando se fue a la ciudad de Oaxaca.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Contra qué emperador impuesto por Francia luchó Benito Juárez?",
+      "a": "Maximiliano de Habsburgo",
+      "w": [
+       "Napoleón Bonaparte",
+       "Agustín de Iturbide",
+       "Carlos V"
+      ],
+      "lv": 3,
+      "x": "Juárez fue pastor de ovejas de niño y aprendió español a los 12 años. Durante la guerra, la victoria mexicana del 5 de mayo de 1862 en Puebla se recuerda todavía."
+     }
+    },
+    {
+     "id": "panama",
+     "e": "🚢",
+     "name": "El canal de Panamá",
+     "fact": "El canal de Panamá, abierto en 1914, une el océano Atlántico con el Pacífico. Panamá lo controla desde el 31 de diciembre de 1999.",
+     "qs": [
+      {
+       "q": "¿Qué océanos une el canal de Panamá?",
+       "a": "El Atlántico y el Pacífico",
+       "w": [
+        "El Atlántico y el Índico",
+        "El Pacífico y el Ártico",
+        "El Índico y el Pacífico"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué año se abrió el canal de Panamá?",
+       "a": "1914",
+       "w": [
+        "1869",
+        "1950",
+        "1999"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué insecto causó miles de muertes en las obras del canal de Panamá?",
+       "a": "El mosquito",
+       "w": [
+        "La abeja",
+        "La hormiga",
+        "La mosca"
+       ],
+       "lv": 3,
+       "x": "Transmitía la fiebre amarilla y la malaria. El médico cubano Carlos Finlay descubrió que la culpa era del mosquito.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo suben los barcos en el canal de Panamá hasta el lago Gatún?",
+      "a": "Con esclusas que se llenan de agua",
+      "w": [
+       "Con grúas gigantes",
+       "Por una rampa",
+       "Con trenes que los arrastran"
+      ],
+      "lv": 2,
+      "x": "Las esclusas son como escalones de agua: el barco entra, se cierran las puertas y el agua lo sube unos 26 metros. Las pequeñas locomotoras «mulas» solo lo guían."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Inventos",
+   "items": [
+    {
+     "id": "wheel",
+     "e": "🛞",
+     "name": "La rueda",
+     "fact": "La rueda se inventó hace unos 5500 años en Mesopotamia, entre los ríos Tigris y Éufrates.",
+     "qs": [
+      {
+       "q": "¿Dónde creen los científicos que se inventó la rueda?",
+       "a": "En Mesopotamia",
+       "w": [
+        "En América",
+        "En Australia",
+        "En Escandinavia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuántos años tiene la rueda?",
+       "a": "Unos 5500",
+       "w": [
+        "Unos 500",
+        "Unos 100",
+        "Unos 50 000"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Sobre qué arrastraban los egipcios los bloques de las pirámides, sin ruedas?",
+       "a": "Sobre trineos",
+       "w": [
+        "Sobre carros",
+        "Sobre burros",
+        "Sobre cometas"
+       ],
+       "lv": 3,
+       "x": "En una pintura se ve cómo echan agua delante del trineo: por arena húmeda cuesta la mitad.",
+       "n": 1
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "¿Dónde se encontró una de las ruedas de madera más antiguas, de unos 5100 años?",
+      "a": "En un pantano cerca de Liubliana, Eslovenia",
+      "w": [
+       "En la Gran Pirámide",
+       "En Stonehenge",
+       "En la ciudad de Ur"
+      ],
+      "x": "La rueda de Liubliana se conservó porque el pantano no dejaba pasar el aire. Su eje giraba junto con la rueda.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "paper",
+     "e": "📄",
+     "name": "El papel",
+     "fact": "El papel se inventó en la antigua China hace unos 2000 años. Antes, los egipcios escribían en papiro.",
+     "qs": [
+      {
+       "q": "¿Dónde se inventó el papel?",
+       "a": "En China",
+       "w": [
+        "En Egipto",
+        "En Grecia",
+        "En Roma"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Sobre qué escribían los antiguos egipcios?",
+       "a": "Papiro",
+       "w": [
+        "Vidrio",
+        "Corteza de abedul",
+        "Seda"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué batalla del año 751 dio a los árabes el secreto del papel, según la tradición?",
+       "a": "La de Talas",
+       "w": [
+        "La de Covadonga",
+        "La de Cannas",
+        "La de Waterloo"
+       ],
+       "lv": 4,
+       "x": "Cuentan que cayeron presos unos papeleros chinos. Pronto se hizo papel en Samarcanda.",
+       "n": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "¿A quién se atribuye la invención del papel en China?",
+      "a": "Cai Lun",
+      "w": [
+       "Confucio",
+       "Qin Shi Huang",
+       "Li Bai"
+      ],
+      "x": "Hacia el año 105, el funcionario Cai Lun describió cómo hacer papel con corteza, trapos y redes de pesca viejas. Ya existía papel antes, pero él lo hizo barato.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lamp",
+     "e": "💡",
+     "name": "La bombilla",
+     "fact": "Muchos inventores trabajaron en la bombilla eléctrica. Thomas Edison hizo una bombilla práctica y duradera en 1879, en su laboratorio de Menlo Park, en Estados Unidos.",
+     "qs": [
+      {
+       "q": "¿Qué inventor estadounidense es famoso por la bombilla?",
+       "a": "Thomas Edison",
+       "w": [
+        "Henry Ford",
+        "Wilbur Wright",
+        "Samuel Morse"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llamaba el laboratorio de Thomas Edison?",
+       "a": "Menlo Park",
+       "w": [
+        "Silicon Valley",
+        "Kitty Hawk",
+        "Cabo Cañaveral"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué alumbraba las calles de las grandes ciudades antes de la electricidad?",
+       "a": "Farolas de gas",
+       "w": [
+        "Láseres",
+        "Faros",
+        "Hogueras en los tejados"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "¿Qué problema de la bombilla resolvió Edison?",
+      "a": "Que luciera muchas horas y fuera barata",
+      "w": [
+       "Que diera luz por primera vez",
+       "Que fuera de colores",
+       "Que funcionara con pilas"
+      ],
+      "x": "Las bombillas anteriores se fundían enseguida. El equipo de Edison probó miles de materiales y vio que el bambú carbonizado podía brillar más de 1000 horas.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "radio",
+     "e": "📻",
+     "name": "La radio",
+     "fact": "En la década de 1890, Guglielmo Marconi envió señales de radio sin cables. En 1901 envió una señal a través del océano Atlántico.",
+     "qs": [
+      {
+       "q": "¿Quién es famoso por inventar la radio?",
+       "a": "Guglielmo Marconi",
+       "w": [
+        "Thomas Edison",
+        "Alexander Graham Bell",
+        "Henry Ford"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué océano cruzó la señal de radio de Marconi en 1901?",
+       "a": "El Atlántico",
+       "w": [
+        "El Pacífico",
+        "El Índico",
+        "El Ártico"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Desde qué barco se mandó un SOS en 1912 que salvó a cientos de personas?",
+       "a": "Desde el Titanic",
+       "w": [
+        "Desde la Pinta",
+        "Desde el Lusitania",
+        "Desde el Maine"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "¿Los trabajos de qué científico llevaron al Tribunal Supremo de EE. UU. a anular algunas patentes de radio de Marconi?",
+      "a": "Nikola Tesla",
+      "w": [
+       "Thomas Edison",
+       "Max Planck",
+       "Benjamin Franklin"
+      ],
+      "x": "En 1943 el Tribunal Supremo decidió que algunas ideas de las patentes de Marconi no eran nuevas, en parte por trabajos anteriores de Tesla y otros. Marconi había ganado el Premio Nobel en 1909.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "plane",
+     "e": "✈️",
+     "name": "El avión",
+     "fact": "En 1903, los hermanos Wright hicieron el primer vuelo controlado en un avión con motor, en Kitty Hawk, en Estados Unidos.",
+     "qs": [
+      {
+       "q": "¿Quiénes hicieron el primer vuelo en un avión con motor?",
+       "a": "Los hermanos Wright",
+       "w": [
+        "Los hermanos Lumière",
+        "Los hermanos Grimm",
+        "Los hermanos Montgolfier"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué año voló el primer avión con motor?",
+       "a": "1903",
+       "w": [
+        "1803",
+        "1957",
+        "1869"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo decidieron los hermanos Wright quién volaría primero?",
+       "a": "Lanzando una moneda",
+       "w": [
+        "Con una carrera",
+        "Preguntando a su madre",
+        "Echando pajitas"
+       ],
+       "lv": 3,
+       "x": "Fue el 14 de diciembre de 1903. Ganó Wilbur, pero se cayó enseguida. Tres días después voló Orville.",
+       "n": 1
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "¿Cuánto duró el primer vuelo de los hermanos Wright?",
+      "a": "12 segundos",
+      "w": [
+       "12 minutos",
+       "2 horas",
+       "1 minuto"
+      ],
+      "x": "El 17 de diciembre de 1903, Orville Wright voló 37 metros en 12 segundos. El vuelo más largo de ese día duró 59 segundos.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "phone",
+     "e": "☎️",
+     "name": "El teléfono",
+     "fact": "Alexander Graham Bell obtuvo la patente del teléfono en 1876. Los primeros teléfonos transmitían la voz por cables.",
+     "qs": [
+      {
+       "q": "¿Quién obtuvo la patente del teléfono en 1876?",
+       "a": "Alexander Graham Bell",
+       "w": [
+        "Thomas Edison",
+        "Guglielmo Marconi",
+        "Samuel Morse"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo transmitían la voz los primeros teléfonos?",
+       "a": "Por cables",
+       "w": [
+        "Por radio",
+        "Por satélite",
+        "Por correo"
+       ],
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "¿Qué se hizo con los teléfonos en el funeral de Alexander Graham Bell, en 1922?",
+       "a": "Callaron un minuto",
+       "w": [
+        "Se pintaron de negro",
+        "Se regalaron",
+        "Se llevaron a un museo"
+       ],
+       "lv": 4,
+       "x": "Millones de teléfonos de América del Norte guardaron silencio en memoria del inventor.",
+       "n": 1
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "¿Cuáles fueron las primeras palabras de Bell por teléfono?",
+      "a": "«Señor Watson, venga aquí, quiero verle»",
+      "w": [
+       "«Hola, ¿me oye, señor Watson?»",
+       "«¡Lo que ha hecho Dios!»",
+       "«María tenía un corderito»"
+      ],
+      "x": "En marzo de 1876, Bell llamó a su ayudante desde la habitación de al lado. «¡Lo que ha hecho Dios!» fue el primer mensaje de telégrafo de Morse, y «María tenía un corderito», la primera grabación del fonógrafo de Edison.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Maravillas de la historia",
+   "items": [
+    {
+     "id": "mendeleev",
+     "e": "🧪",
+     "name": "La tabla periódica",
+     "fact": "En 1869, el químico ruso Dmitri Mendeléiev ordenó los elementos químicos en la tabla periódica.",
+     "qs": [
+      {
+       "q": "¿Quién creó la tabla periódica de los elementos?",
+       "a": "Dmitri Mendeléiev",
+       "w": [
+        "Isaac Newton",
+        "Marie Curie",
+        "Niels Bohr"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué se ordena en la tabla periódica?",
+       "a": "Los elementos químicos",
+       "w": [
+        "Las estrellas",
+        "Las plantas",
+        "Los países"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué científico hizo por su cuenta una tabla de elementos parecida?",
+       "a": "Lothar Meyer",
+       "w": [
+        "Antoine Lavoisier",
+        "John Dalton",
+        "Louis Pasteur"
+       ],
+       "lv": 4,
+       "x": "El alemán Meyer llegó a ella casi a la vez. Pero Mendeléiev se atrevió a predecir elementos nuevos.",
+       "n": 1
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "¿Qué tenía de genial la tabla de Mendeléiev de 1869?",
+      "a": "Dejó huecos para elementos aún no descubiertos y predijo sus propiedades",
+      "w": [
+       "Ya tenía todos los elementos",
+       "Seguía el peso atómico sin excepciones",
+       "La vio entera en un sueño"
+      ],
+      "x": "Mendeléiev describió el «eka-aluminio» y el «eka-silicio». Cuando se descubrieron el galio y el germanio, sus propiedades coincidían con lo que él había predicho.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "athens1896",
+     "e": "🏟️",
+     "name": "Los Juegos Olímpicos modernos",
+     "fact": "Pierre de Coubertin recuperó los Juegos Olímpicos. Los primeros Juegos modernos se celebraron en Atenas en 1896.",
+     "qs": [
+      {
+       "q": "¿Dónde se celebraron los primeros Juegos Olímpicos modernos?",
+       "a": "En Atenas",
+       "w": [
+        "En París",
+        "En Londres",
+        "En San Luis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué año se celebraron los primeros Juegos Olímpicos modernos?",
+       "a": "1896",
+       "w": [
+        "1776",
+        "1924",
+        "1980"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quién ganó el maratón de 1896 y fue héroe de Grecia?",
+       "a": "Spyridon Louis",
+       "w": [
+        "Pierre de Coubertin",
+        "Dimitrios Vikelas",
+        "Paavo Nurmi"
+       ],
+       "lv": 4,
+       "x": "Repartía agua en un pueblo cerca de Atenas. Dos príncipes griegos corrieron con él la última vuelta.",
+       "n": 1
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "¿Quién recuperó los Juegos Olímpicos?",
+      "a": "Pierre de Coubertin",
+      "w": [
+       "El rey Jorge I de Grecia",
+       "Las Naciones Unidas",
+       "El barón Rothschild"
+      ],
+      "x": "El barón francés Pierre de Coubertin fundó el Comité Olímpico Internacional en 1894. El estadounidense James Connolly ganó la primera prueba de 1896, el triple salto.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "titanic",
+     "e": "🚢",
+     "name": "El Titanic",
+     "fact": "El enorme transatlántico Titanic se hundió en 1912 en su primer viaje, tras chocar con un iceberg camino de Nueva York.",
+     "qs": [
+      {
+       "q": "¿Por qué se hundió el Titanic?",
+       "a": "Chocó con un iceberg",
+       "w": [
+        "Lo atrapó un huracán",
+        "Lo atacaron piratas",
+        "Encalló"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué año se hundió el Titanic?",
+       "a": "1912",
+       "w": [
+        "1812",
+        "1945",
+        "1905"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué barco llegó primero a rescatar a los náufragos del Titanic?",
+       "a": "El Carpathia",
+       "w": [
+        "El Californian",
+        "El Olympic",
+        "El Lusitania"
+       ],
+       "x": "El Carpathia cruzó el hielo a toda velocidad y recogió a unas 700 personas de los botes salvavidas. El Californian estaba más cerca, pero su radiotelegrafista dormía.",
+       "lv": 4
+      },
+      {
+       "q": "¿De qué puerto salió el Titanic en su primer viaje?",
+       "a": "De Southampton",
+       "w": [
+        "De Nueva York",
+        "De Hamburgo",
+        "De Marsella"
+       ],
+       "lv": 3,
+       "x": "Salió el 10 de abril de 1912, paró en Francia e Irlanda y puso rumbo a Nueva York.",
+       "n": 1
+      }
+     ],
+     "pi": 32,
+     "qh": {
+      "q": "¿Cuántas personas murieron más o menos en el Titanic?",
+      "a": "Unas 1500",
+      "w": [
+       "Unas 300",
+       "Unas 3000",
+       "Unas 700"
+      ],
+      "x": "A bordo iban unas 2200 personas, y los botes salvavidas solo tenían sitio para la mitad. Sobrevivieron unas 700.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "eiffel",
+     "e": "🗼",
+     "name": "La torre Eiffel",
+     "fact": "La torre Eiffel se construyó en París para la Exposición Universal de 1889. Iban a desmontarla a los 20 años, pero se quedó.",
+     "qs": [
+      {
+       "q": "¿Para qué acontecimiento se construyó la torre Eiffel?",
+       "a": "La Exposición Universal de 1889",
+       "w": [
+        "Los Juegos Olímpicos",
+        "Una boda real",
+        "El fin de una guerra"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué ciudad está la torre Eiffel?",
+       "a": "París",
+       "w": [
+        "Londres",
+        "Roma",
+        "Berlín"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué no se desmontó la torre Eiffel a los 20 años, como estaba previsto?",
+       "a": "Servía de antena de radio",
+       "w": [
+        "No había obreros",
+        "La compró un rey",
+        "El hierro se pegó"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "¿Quién dibujó el primer boceto de la torre Eiffel?",
+      "a": "Dos ingenieros de la empresa de Eiffel, Koechlin y Nouguier",
+      "w": [
+       "El arquitecto Antoni Gaudí",
+       "El ingeniero Vladímir Shújov",
+       "El arquitecto Le Corbusier"
+      ],
+      "x": "Los ingenieros Maurice Koechlin y Émile Nouguier hicieron el primer boceto. Eiffel compró los derechos y llevó a cabo el proyecto.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "liberty",
+     "e": "🗽",
+     "name": "La Estatua de la Libertad",
+     "fact": "Francia regaló la Estatua de la Libertad a Estados Unidos en 1886. Está en la isla de la Libertad, en el puerto de Nueva York.",
+     "qs": [
+      {
+       "q": "¿Qué país regaló la Estatua de la Libertad a Estados Unidos?",
+       "a": "Francia",
+       "w": [
+        "Inglaterra",
+        "Italia",
+        "España"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En el puerto de qué ciudad está la Estatua de la Libertad?",
+       "a": "Nueva York",
+       "w": [
+        "Washington",
+        "Boston",
+        "Chicago"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué levanta en la mano la Estatua de la Libertad?",
+       "a": "Una antorcha",
+       "w": [
+        "Una espada",
+        "Una bandera",
+        "Una corona"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "¿Quién diseñó la estructura de hierro de dentro de la Estatua de la Libertad?",
+      "a": "Gustave Eiffel",
+      "w": [
+       "Auguste Rodin",
+       "El propio Frédéric Bartholdi",
+       "Thomas Edison"
+      ],
+      "x": "El escultor Bartholdi hizo la piel de cobre, y Eiffel diseñó el esqueleto de hierro. La piel cuelga de él y puede balancearse con el viento.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "pompeii",
+     "e": "🌋",
+     "name": "Pompeya",
+     "fact": "En el año 79, la erupción del Vesubio sepultó bajo la ceniza la ciudad romana de Pompeya.",
+     "qs": [
+      {
+       "q": "¿Qué volcán destruyó Pompeya?",
+       "a": "El Vesubio",
+       "w": [
+        "El Etna",
+        "El monte Fuji",
+        "El Krakatoa"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué país está hoy Pompeya?",
+       "a": "Italia",
+       "w": [
+        "Grecia",
+        "España",
+        "Turquía"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué año sepultó el Vesubio a Pompeya?",
+       "a": "En el 79",
+       "w": [
+        "En el 476",
+        "En 1066",
+        "En 1631"
+       ],
+       "lv": 3,
+       "x": "También se perdió Herculano. Las excavaciones de Pompeya empezaron en 1748 por orden del rey que luego fue Carlos III de España.",
+       "n": 1
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "¿Cómo obtienen los arqueólogos la forma de los habitantes de Pompeya?",
+      "a": "Rellenan con yeso los huecos de la ceniza",
+      "w": [
+       "Encuentran momias",
+       "Escanean estatuas de mármol",
+       "Copian pinturas de las paredes"
+      ],
+      "x": "Los cuerpos se descompusieron dentro de la ceniza y dejaron huecos. Desde 1863, los arqueólogos los rellenan con yeso y obtienen copias exactas.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Grandes gobernantes",
+   "items": [
+    {
+     "id": "alexander",
+     "e": "🗡️",
+     "name": "Alejandro Magno",
+     "fact": "A los 30 años, Alejandro Magno había creado un enorme imperio desde Grecia hasta la India. Su maestro fue el filósofo Aristóteles.",
+     "qs": [
+      {
+       "q": "¿Quién fue el maestro de Alejandro Magno?",
+       "a": "Aristóteles",
+       "w": [
+        "Sócrates",
+        "Platón",
+        "Pitágoras"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Hasta dónde llegó hacia el este el ejército de Alejandro Magno?",
+       "a": "Hasta la India",
+       "w": [
+        "Hasta China",
+        "Hasta Japón",
+        "Hasta Siberia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama la ciudad de Egipto que fundó Alejandro Magno?",
+       "a": "Alejandría",
+       "w": [
+        "El Cairo",
+        "Menfis",
+        "Tebas"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "¿Cómo se llamaba el famoso caballo de Alejandro Magno?",
+      "a": "Bucéfalo",
+      "w": [
+       "Incitato",
+       "Rocinante",
+       "Pegaso"
+      ],
+      "x": "Cuenta la leyenda que el joven Alejandro domó al caballo salvaje al darse cuenta de que le asustaba su propia sombra, y lo puso de cara al sol. Incitato era el caballo del emperador Calígula.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "caesar",
+     "e": "🏛️",
+     "name": "Julio César",
+     "fact": "Julio César fue un general y dictador romano. Lo mataron unos senadores en los idus de marzo del año 44 a. C. El mes de julio lleva su nombre.",
+     "qs": [
+      {
+       "q": "¿Qué mes lleva el nombre de Julio César?",
+       "a": "Julio",
+       "w": [
+        "Junio",
+        "Marzo",
+        "Agosto"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De quién son las famosas palabras «Llegué, vi, vencí»?",
+       "a": "De Julio César",
+       "w": [
+        "De Alejandro Magno",
+        "De Napoleón",
+        "De Aníbal"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué día de marzo, los «idus de marzo», mataron a César?",
+       "a": "El 15",
+       "w": [
+        "El 1",
+        "El 8",
+        "El 31"
+       ],
+       "lv": 3,
+       "x": "Cuentan que un adivino le avisó: «Cuídate de los idus de marzo». Los idus eran la mitad del mes.",
+       "n": 1
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "¿Qué río cruzó César en el 49 a. C. diciendo «La suerte está echada»?",
+      "a": "El Rubicón",
+      "w": [
+       "El Tíber",
+       "El Rin",
+       "El Po"
+      ],
+      "x": "La ley romana prohibía a un general cruzar el Rubicón con su ejército. Hoy «cruzar el Rubicón» significa tomar una decisión sin vuelta atrás. Agosto lleva el nombre de Augusto.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "genghis",
+     "e": "🏹",
+     "name": "Gengis Kan",
+     "fact": "Gengis Kan unió a las tribus mongolas y creó el mayor imperio terrestre de la historia.",
+     "qs": [
+      {
+       "q": "¿Qué pueblo unió Gengis Kan?",
+       "a": "Los mongoles",
+       "w": [
+        "Los turcos",
+        "Los chinos",
+        "Los persas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué nieto de Gengis Kan gobernó China y recibió a Marco Polo?",
+       "a": "Kublai Kan",
+       "w": [
+        "Batu Kan",
+        "Tamerlán",
+        "Atila"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Sobre qué animales combatía el ejército de Gengis Kan?",
+       "a": "Sobre caballos",
+       "w": [
+        "Sobre elefantes",
+        "Sobre camellos",
+        "Sobre renos"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "¿Cómo se llamaba Gengis Kan antes de ser Gran Kan?",
+      "a": "Temujin",
+      "w": [
+       "Toqtamish",
+       "Ögedei",
+       "Subotai"
+      ],
+      "x": "Temujin tomó el título de Gengis Kan en 1206. Ögedei era su hijo y heredero, y Subotai su mejor general.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "napoleon",
+     "e": "🎩",
+     "name": "Napoleón Bonaparte",
+     "fact": "Napoleón nació en Córcega, fue emperador de Francia y conquistó gran parte de Europa. En 1808 sus tropas invadieron España.",
+     "qs": [
+      {
+       "q": "¿En qué isla nació Napoleón?",
+       "a": "Córcega",
+       "w": [
+        "Sicilia",
+        "Cerdeña",
+        "Malta"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿A quién puso Napoleón como rey de España en 1808?",
+       "a": "A su hermano José",
+       "w": [
+        "A su hijo",
+        "A un general francés",
+        "A Fernando VII"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué llegó a ser Napoleón en 1804?",
+       "a": "Emperador",
+       "w": [
+        "Presidente",
+        "Papa",
+        "Almirante"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "¿En qué batalla de 1815 fue derrotado Napoleón definitivamente?",
+      "a": "Waterloo",
+      "w": [
+       "Austerlitz",
+       "Borodinó",
+       "Leipzig"
+      ],
+      "x": "En Waterloo, en Bélgica, el ejército de Wellington y los prusianos de Blücher vencieron a Napoleón. Austerlitz fue su mayor victoria.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "cleopatra",
+     "e": "🐍",
+     "name": "Cleopatra",
+     "fact": "Cleopatra VII fue la última gobernante del antiguo Egipto. Fue aliada de Julio César y después de Marco Antonio, y hablaba muchos idiomas.",
+     "qs": [
+      {
+       "q": "¿Qué país gobernó Cleopatra?",
+       "a": "Egipto",
+       "w": [
+        "Grecia",
+        "Persia",
+        "Roma"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Con qué general romano se alió Cleopatra después de Julio César?",
+       "a": "Marco Antonio",
+       "w": [
+        "Augusto",
+        "Pompeyo",
+        "Nerón"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué está más cerca en el tiempo de Cleopatra?",
+       "a": "La llegada a la Luna",
+       "w": [
+        "La Gran Pirámide",
+        "El rey Hammurabi",
+        "La guerra de Troya"
+       ],
+       "lv": 4,
+       "x": "Vivió en el siglo I a. C. Hasta la Luna pasaron unos 2000 años, pero la Gran Pirámide era unos 2500 años más vieja que ella.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿De qué pueblo venía la familia de Cleopatra, los Ptolomeos?",
+      "a": "De los griegos de Macedonia",
+      "w": [
+       "De los egipcios",
+       "De los romanos",
+       "De los persas"
+      ],
+      "x": "Los Ptolomeos descendían de uno de los generales de Alejandro Magno. Se dice que Cleopatra fue la primera de su familia que aprendió egipcio.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "carlosv",
+     "e": "☀️",
+     "name": "Carlos I de España y V de Alemania",
+     "fact": "Carlos I (1500–1558) fue rey de España y emperador del Sacro Imperio. Gobernó tierras en Europa y América, y se decía que en su imperio nunca se ponía el sol.",
+     "qs": [
+      {
+       "q": "¿Qué se decía del imperio de Carlos I de España?",
+       "a": "Que en él nunca se ponía el sol",
+       "w": [
+        "Que era el más pequeño de Europa",
+        "Que no tenía ejército",
+        "Que estaba todo en una isla"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde se retiró Carlos I de España tras dejar el trono?",
+       "a": "Al monasterio de Yuste",
+       "w": [
+        "A la Alhambra",
+        "A El Escorial",
+        "A Toledo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿A qué aparatos era muy aficionado Carlos I en su retiro de Yuste?",
+       "a": "A los relojes",
+       "w": [
+        "A los telescopios",
+        "A los molinos",
+        "A los órganos"
+       ],
+       "lv": 4,
+       "x": "Lo acompañaba el relojero Juanelo Turriano, que cuidaba su colección.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En qué ciudad nació Carlos I de España?",
+      "a": "Gante",
+      "w": [
+       "Toledo",
+       "Viena",
+       "Madrid"
+      ],
+      "lv": 3,
+      "x": "Carlos nació en Gante, en la actual Bélgica, y al llegar a España no hablaba bien castellano. En 1556 dejó sus coronas y se retiró a Yuste, en Extremadura."
+     }
+    }
+   ]
+  },
+  {
+   "title": "El siglo XX",
+   "items": [
+    {
+     "id": "ww1",
+     "e": "💣",
+     "name": "La Primera Guerra Mundial",
+     "fact": "La Primera Guerra Mundial duró de 1914 a 1918. Empezó tras el asesinato del archiduque Francisco Fernando de Austria en Sarajevo.",
+     "qs": [
+      {
+       "q": "¿En qué año empezó la Primera Guerra Mundial?",
+       "a": "1914",
+       "w": [
+        "1905",
+        "1917",
+        "1939"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿El asesinato de quién desencadenó la Primera Guerra Mundial?",
+       "a": "Del archiduque Francisco Fernando",
+       "w": [
+        "Del zar Nicolás II",
+        "Del káiser Guillermo II",
+        "Del presidente Wilson"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se llamaban las largas zanjas donde se protegían los soldados de la Primera Guerra Mundial?",
+       "a": "Trincheras",
+       "w": [
+        "Canales",
+        "Túneles",
+        "Acueductos"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "¿Qué hizo España durante la Primera Guerra Mundial?",
+      "a": "Se mantuvo neutral",
+      "w": [
+       "Luchó junto a Francia",
+       "Luchó junto a Alemania",
+       "Envió solo su flota"
+      ],
+      "lv": 3,
+      "x": "España no entró en la guerra y vendió alimentos, tejidos y metales a los dos bandos. Los combates terminaron a las 11 de la mañana del 11 de noviembre de 1918."
+     }
+    },
+    {
+     "id": "guerracivil",
+     "e": "🕊️",
+     "name": "La Guerra Civil española",
+     "fact": "La Guerra Civil española (1936–1939) enfrentó a los españoles entre sí durante casi tres años. Después, Francisco Franco gobernó como dictador hasta su muerte en 1975.",
+     "qs": [
+      {
+       "q": "¿En qué años fue la Guerra Civil española?",
+       "a": "1936–1939",
+       "w": [
+        "1914–1918",
+        "1808–1814",
+        "1939–1945"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué famoso cuadro pintó Picasso sobre el bombardeo de una villa vasca en 1937?",
+       "a": "«Guernica»",
+       "w": [
+        "«Las señoritas de Avignon»",
+        "«El grito»",
+        "«La persistencia de la memoria»"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué poeta fue asesinado cerca de Granada al empezar la Guerra Civil?",
+       "a": "Federico García Lorca",
+       "w": [
+        "Antonio Machado",
+        "Rafael Alberti",
+        "Gustavo Adolfo Bécquer"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Hasta qué año gobernó Franco como dictador?",
+      "a": "Hasta 1975",
+      "w": [
+       "Hasta 1945",
+       "Hasta 1960",
+       "Hasta 1992"
+      ],
+      "lv": 3,
+      "x": "Tras la muerte de Franco en 1975 empezó la Transición, el paso a la democracia. El «Guernica» se guarda hoy en el Museo Reina Sofía de Madrid."
+     }
+    },
+    {
+     "id": "dday",
+     "e": "🪖",
+     "name": "El Día D",
+     "fact": "El 6 de junio de 1944, las tropas aliadas desembarcaron en las playas de Normandía, en Francia. El Día D fue la mayor invasión por mar de la historia.",
+     "qs": [
+      {
+       "q": "¿Dónde desembarcaron los aliados el Día D?",
+       "a": "En Normandía, Francia",
+       "w": [
+        "En Sicilia, Italia",
+        "En Pearl Harbor",
+        "En Berlín"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué fecha fue el Día D?",
+       "a": "El 6 de junio de 1944",
+       "w": [
+        "El 7 de diciembre de 1941",
+        "El 8 de mayo de 1945",
+        "El 4 de julio de 1944"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿En cuántas playas desembarcaron los aliados el Día D?",
+       "a": "En cinco",
+       "w": [
+        "En una",
+        "En dos",
+        "En doce"
+       ],
+       "lv": 4,
+       "x": "Sus nombres en clave eran Utah, Omaha, Gold, Juno y Sword.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué general estadounidense dirigió el desembarco del Día D y luego fue presidente?",
+      "a": "Dwight D. Eisenhower",
+      "w": [
+       "George Patton",
+       "Douglas MacArthur",
+       "Omar Bradley"
+      ],
+      "x": "Eisenhower mandaba las fuerzas aliadas en Europa y fue elegido presidente de Estados Unidos en 1952.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "constitucion78",
+     "e": "🗳️",
+     "name": "La Constitución de 1978",
+     "fact": "La Constitución española actual se aprobó en referéndum el 6 de diciembre de 1978, durante la Transición, el paso de la dictadura a la democracia.",
+     "qs": [
+      {
+       "q": "¿Qué día se celebra en España el Día de la Constitución?",
+       "a": "El 6 de diciembre",
+       "w": [
+        "El 12 de octubre",
+        "El 1 de mayo",
+        "El 2 de mayo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se aprobó la Constitución española de 1978?",
+       "a": "En referéndum, votando todos los ciudadanos",
+       "w": [
+        "Por orden del rey",
+        "Por sorteo",
+        "Solo la votó el ejército"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuántos «padres» tiene la Constitución española de 1978?",
+       "a": "Siete",
+       "w": [
+        "Dos",
+        "Doce",
+        "Treinta"
+       ],
+       "lv": 4,
+       "x": "Así se llama a los siete diputados que redactaron el proyecto, de partidos muy distintos.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llama el período en que España pasó de la dictadura a la democracia?",
+      "a": "La Transición",
+      "w": [
+       "La Restauración",
+       "La Reconquista",
+       "La Ilustración"
+      ],
+      "lv": 3,
+      "x": "Los españoles votaron la Constitución con casi un 88 % de votos a favor. A sus autores se les llama «los padres de la Constitución»."
+     }
+    },
+    {
+     "id": "mandela",
+     "e": "✊",
+     "name": "Nelson Mandela",
+     "fact": "Nelson Mandela luchó contra el apartheid, la separación por razas en Sudáfrica. Pasó 27 años en prisión y en 1994 fue elegido el primer presidente negro del país.",
+     "qs": [
+      {
+       "q": "¿De qué país fue presidente Nelson Mandela?",
+       "a": "De Sudáfrica",
+       "w": [
+        "De Kenia",
+        "De Nigeria",
+        "De Egipto"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuántos años pasó Nelson Mandela en prisión?",
+       "a": "27",
+       "w": [
+        "2",
+        "7",
+        "45"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué deporte ayudó una final de 1995 a unir el país de Mandela?",
+       "a": "En el rugby",
+       "w": [
+        "En el boxeo",
+        "En el críquet",
+        "En el tenis"
+       ],
+       "lv": 3,
+       "x": "Mandela salió con la camiseta verde del equipo, al que antes animaban casi solo los blancos. Lo cuenta la película Invictus.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llamaba el sistema de separación por razas contra el que luchó Mandela?",
+      "a": "Apartheid",
+      "w": [
+       "Embargo",
+       "Feudalismo",
+       "Colonato"
+      ],
+      "lv": 3,
+      "x": "Mandela recibió el Premio Nobel de la Paz en 1993. Su cumpleaños, el 18 de julio, es el Día Internacional de Nelson Mandela."
+     }
+    },
+    {
+     "id": "berlinwall",
+     "e": "🧱",
+     "name": "El muro de Berlín",
+     "fact": "El muro de Berlín dividió la ciudad en Este y Oeste de 1961 a 1989. Su caída se convirtió en el símbolo del fin de la Guerra Fría.",
+     "qs": [
+      {
+       "q": "¿Qué ciudad estuvo dividida por un muro de 1961 a 1989?",
+       "a": "Berlín",
+       "w": [
+        "Viena",
+        "Varsovia",
+        "Praga"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué año cayó el muro de Berlín?",
+       "a": "1989",
+       "w": [
+        "1975",
+        "1991",
+        "1961"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuántos años estuvo en pie el muro de Berlín?",
+       "a": "28",
+       "w": [
+        "5",
+        "12",
+        "50"
+       ],
+       "lv": 3,
+       "x": "Empezó a levantarse el 13 de agosto de 1961 y se abrió el 9 de noviembre de 1989.",
+       "n": 1
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "¿Cuál era el paso fronterizo del muro de Berlín más famoso para los extranjeros?",
+      "a": "Checkpoint Charlie",
+      "w": [
+       "La Puerta de Brandeburgo",
+       "Checkpoint Alpha",
+       "Alexanderplatz"
+      ],
+      "x": "En 1961, tanques soviéticos y estadounidenses se enfrentaron en Checkpoint Charlie. En 1987, el presidente Reagan dijo ante la Puerta de Brandeburgo: «Señor Gorbachov, ¡derribe este muro!».",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Civilizaciones antiguas",
+   "items": [
+    {
+     "id": "cuneiform",
+     "e": "🏺",
+     "name": "Los sumerios",
+     "fact": "Los sumerios vivieron en Mesopotamia hace más de 5000 años. Construyeron las primeras ciudades, inventaron la escritura cuneiforme y dividieron la hora en 60 minutos.",
+     "qs": [
+      {
+       "q": "¿Qué pueblo inventó la escritura cuneiforme?",
+       "a": "Los sumerios",
+       "w": [
+        "Los egipcios",
+        "Los fenicios",
+        "Los hititas"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Entre qué ríos estaba Mesopotamia?",
+       "a": "El Tigris y el Éufrates",
+       "w": [
+        "El Nilo y el Jordán",
+        "El Indo y el Ganges",
+        "El Amarillo y el Yangtsé"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llamaban las torres escalonadas de Mesopotamia, con templo arriba?",
+       "a": "Zigurats",
+       "w": [
+        "Obeliscos",
+        "Pagodas",
+        "Alminares"
+       ],
+       "lv": 3,
+       "x": "El zigurat de Babilonia seguramente inspiró el relato de la torre de Babel.",
+       "n": 1
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "¿Cuál es la obra literaria más famosa de Mesopotamia?",
+      "a": "La epopeya de Gilgamesh",
+      "w": [
+       "El Libro de los Muertos",
+       "El Mahabharata",
+       "La Ilíada"
+      ],
+      "x": "El poema sobre Gilgamesh, rey de Uruk, que busca la vida eterna, es una de las historias más antiguas del mundo. Sus tablillas se encontraron en la biblioteca del rey asirio Asurbanipal.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rosetta",
+     "e": "🪨",
+     "name": "La piedra de Rosetta",
+     "fact": "La piedra de Rosetta se encontró en Egipto en 1799. Tiene un mismo texto en tres escrituras, y ayudó a leer los jeroglíficos egipcios.",
+     "qs": [
+      {
+       "q": "¿Qué ayudó a descifrar la piedra de Rosetta?",
+       "a": "Los jeroglíficos egipcios",
+       "w": [
+        "La escritura maya",
+        "La escritura cuneiforme",
+        "Las runas vikingas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué museo se guarda la piedra de Rosetta?",
+       "a": "En el Museo Británico",
+       "w": [
+        "En el Louvre",
+        "En el Museo Egipcio de El Cairo",
+        "En el Museo Metropolitano"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿En cuántas escrituras está el texto de la piedra de Rosetta?",
+       "a": "En tres",
+       "w": [
+        "En una",
+        "En dos",
+        "En diez"
+       ],
+       "lv": 3,
+       "x": "Jeroglíficos, demótico y griego antiguo. El griego se sabía leer, y esa fue la clave.",
+       "n": 1
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "¿Quién leyó por primera vez los jeroglíficos egipcios, en 1822?",
+      "a": "Jean-François Champollion",
+      "w": [
+       "Howard Carter",
+       "Heinrich Schliemann",
+       "Thomas Young"
+      ],
+      "x": "Champollion comparó el texto griego con los jeroglíficos y vio que los signos representaban tanto sonidos como palabras. Thomas Young había avanzado antes, pero Champollion descifró el sistema.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "maya",
+     "e": "🌽",
+     "name": "Los mayas",
+     "fact": "Los mayas vivieron en Mesoamérica. Construyeron pirámides escalonadas, crearon una escritura y un calendario muy preciso, y usaban el cero.",
+     "qs": [
+      {
+       "q": "¿Dónde vivían los antiguos mayas?",
+       "a": "En Mesoamérica",
+       "w": [
+        "En el sur de África",
+        "En la India",
+        "En los Andes de Perú"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué número usaban los mayas mucho antes que los europeos?",
+       "a": "El cero",
+       "w": [
+        "Las fracciones",
+        "Los logaritmos",
+        "Los números negativos"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿A qué jugaban los mayas en canchas de piedra con aros?",
+       "a": "A la pelota",
+       "w": [
+        "Al ajedrez",
+        "A los bolos",
+        "Al polo"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "¿Qué ciudad maya, con la pirámide de Kukulkán, es una de las nuevas siete maravillas del mundo?",
+      "a": "Chichén Itzá",
+      "w": [
+       "Teotihuacán",
+       "Machu Picchu",
+       "Cuzco"
+      ],
+      "x": "En los equinoccios, las sombras de las esquinas de la pirámide forman una serpiente que parece bajar por la escalera. Teotihuacán la construyó otro pueblo, no los mayas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "inca",
+     "e": "🦙",
+     "name": "Los incas",
+     "fact": "Los incas crearon un enorme imperio en los Andes. Su ciudad de Machu Picchu está en lo alto de las montañas de Perú. Anotaban los números con nudos en cuerdas llamadas quipus.",
+     "qs": [
+      {
+       "q": "¿En qué país está Machu Picchu?",
+       "a": "Perú",
+       "w": [
+        "México",
+        "Chile",
+        "Bolivia"
+       ],
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "¿Cómo anotaban los números los incas?",
+       "a": "Con nudos en cuerdas",
+       "w": [
+        "Con muescas en palos",
+        "Con marcas en arcilla",
+        "Con cuentas en un ábaco"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué animal llevaba la carga de los incas?",
+       "a": "La llama",
+       "w": [
+        "El burro",
+        "El camello",
+        "El búfalo"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "¿Qué conquistador español conquistó el Imperio inca?",
+      "a": "Francisco Pizarro",
+      "w": [
+       "Hernán Cortés",
+       "Vasco da Gama",
+       "Américo Vespucio"
+      ],
+      "x": "En 1532, Pizarro, con menos de 200 hombres, capturó al soberano inca Atahualpa. Cortés conquistó a los aztecas en México, no a los incas.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "sparta",
+     "e": "🛡️",
+     "name": "Esparta",
+     "fact": "Esparta era una ciudad-estado griega de guerreros. Los niños empezaban el entrenamiento militar a los siete años. El rey Leónidas y 300 espartanos defendieron el paso de las Termópilas contra los persas.",
+     "qs": [
+      {
+       "q": "¿Por qué eran famosos los habitantes de la antigua Esparta?",
+       "a": "Por su habilidad en la guerra",
+       "w": [
+        "Por la filosofía",
+        "Por el comercio marítimo",
+        "Por el teatro"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué paso de montaña defendieron los 300 espartanos contra los persas?",
+       "a": "Las Termópilas",
+       "w": [
+        "Maratón",
+        "Salamina",
+        "Los Dardanelos"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿A qué edad llevaban a los niños de Esparta a los campamentos militares?",
+       "a": "A los siete años",
+       "w": [
+        "A los tres",
+        "A los catorce",
+        "A los veinte"
+       ],
+       "lv": 4,
+       "x": "Los endurecían, comían poco y aprendían a aguantar. Esa educación se llamaba agogé.",
+       "n": 1
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "¿De dónde viene la palabra «lacónico», que significa «de pocas palabras»?",
+      "a": "De Laconia, la región de Esparta, donde se valoraba hablar poco",
+      "w": [
+       "Del poeta Lacón",
+       "Del latín «lago»",
+       "De una espada espartana"
+      ],
+      "x": "Cuando un rey macedonio amenazó: «Si entro en Laconia, destruiré Esparta», los espartanos contestaron con una sola palabra: «Si».",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hannibal",
+     "e": "🐘",
+     "name": "Aníbal",
+     "fact": "En el 218 a. C., el general cartaginés Aníbal cruzó los Alpes con su ejército y sus elefantes de guerra para atacar Roma. Antes había salido de Cartago Nova, la actual Cartagena.",
+     "qs": [
+      {
+       "q": "¿Qué montañas cruzó Aníbal con sus elefantes?",
+       "a": "Los Alpes",
+       "w": [
+        "Los Pirineos",
+        "El Cáucaso",
+        "El Atlas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué ciudad era Aníbal?",
+       "a": "De Cartago",
+       "w": [
+        "De Atenas",
+        "De Alejandría",
+        "De Esparta"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llamaron las guerras entre Roma y Cartago?",
+       "a": "Púnicas",
+       "w": [
+        "Galas",
+        "Médicas",
+        "Carlistas"
+       ],
+       "lv": 3,
+       "x": "Los romanos llamaban punos a los cartagineses. Hubo tres guerras, y tras la última Cartago fue destruida.",
+       "n": 1
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "¿Dónde rodeó y destruyó Aníbal a un ejército romano en el 216 a. C., una batalla que todavía se estudia en las academias militares?",
+      "a": "Cannas",
+      "w": [
+       "Zama",
+       "Las Termópilas",
+       "Actium"
+      ],
+      "x": "En Cannas, el ejército de Aníbal cerró a los romanos por los lados y rodeó a una fuerza el doble de grande. En Zama, en el 202 a. C., Escipión venció por fin a Aníbal.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Cómo se vivía antes",
+   "n": 1,
+   "items": [
+    {
+     "id": "coins",
+     "e": "🪙",
+     "name": "Las primeras monedas",
+     "fact": "Las primeras monedas se acuñaron en Lidia, en la actual Turquía, hacia el año 600 a. C. Eran de electro, una mezcla de oro y plata.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Cómo se pagaba antes de que hubiera monedas?",
+       "a": "Cambiando unas cosas por otras",
+       "w": [
+        "Con cheques bancarios",
+        "Con billetes de papel",
+        "Con tarjetas de plástico"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué antiguo país se acuñaron las primeras monedas?",
+       "a": "En Lidia",
+       "w": [
+        "En Egipto",
+        "En la India",
+        "En Roma"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué rey de Lidia sigue siendo símbolo de riqueza?",
+      "a": "Creso",
+      "w": [
+       "Midas",
+       "Ciro",
+       "Jerjes"
+      ],
+      "lv": 4,
+      "x": "De alguien muy rico se dice que «es un creso». Midas era rey de la vecina Frigia."
+     }
+    },
+    {
+     "id": "calendar",
+     "e": "📆",
+     "name": "Dos calendarios",
+     "fact": "En 1582 el papa Gregorio XIII corrigió el calendario: tras el 4 de octubre vino directamente el 15. España fue de los primeros países en cambiar.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Quién introdujo el calendario juliano?",
+       "a": "Julio César",
+       "w": [
+        "El papa Julio II",
+        "Augusto",
+        "Nerón"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué año pasó España al calendario gregoriano?",
+       "a": "En 1582",
+       "w": [
+        "En 1492",
+        "En 1812",
+        "En 1918"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué día siguió en España al 4 de octubre de 1582?",
+      "a": "El 15 de octubre",
+      "w": [
+       "El 5 de octubre",
+       "El 24 de septiembre",
+       "El 1 de noviembre"
+      ],
+      "lv": 4,
+      "x": "Santa Teresa de Jesús murió esa misma noche. El calendario viejo llevaba diez días de retraso y se saltaron."
+     }
+    },
+    {
+     "id": "plague",
+     "e": "🐀",
+     "name": "La peste negra",
+     "fact": "Entre 1347 y 1351 la peste mató entre un tercio y la mitad de los habitantes de Europa. La llevaban pulgas que vivían en las ratas.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué animales ayudaron a que la peste entrara en las ciudades?",
+       "a": "Las ratas",
+       "w": [
+        "Los gatos",
+        "Los caballos",
+        "Las palomas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué siglo golpeó Europa la peste negra?",
+       "a": "En el XIV",
+       "w": [
+        "En el X",
+        "En el XVII",
+        "En el XIX"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿De dónde viene la palabra «cuarentena», nacida por la peste?",
+      "a": "De cuarenta días",
+      "w": [
+       "De un puerto limpio",
+       "De una puerta cerrada",
+       "De una bandera blanca"
+      ],
+      "lv": 4,
+      "x": "En Venecia los barcos esperaban «quaranta giorni» antes de dejar bajar a la gente."
+     }
+    },
+    {
+     "id": "thermae",
+     "e": "♨️",
+     "name": "Las termas romanas",
+     "fact": "Los romanos iban a las termas no solo a lavarse. Había piscinas, patios de ejercicio, jardines y bibliotecas, y entrar costaba muy poco.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Cómo se llamaban los grandes baños públicos de la antigua Roma?",
+       "a": "Termas",
+       "w": [
+        "Foros",
+        "Villas",
+        "Catacumbas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por dónde llegaba el agua de los montes a Roma?",
+       "a": "Por acueductos",
+       "w": [
+        "Por mangueras de seda",
+        "En carros de madera",
+        "Por fosos de castillos"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Con qué se quitaban los romanos la suciedad, si apenas usaban jabón?",
+      "a": "Con aceite y un rascador",
+      "w": [
+       "Con miel y piedra pómez",
+       "Con vino y arena",
+       "Con leche y esponja"
+      ],
+      "lv": 4,
+      "x": "Se untaban aceite de oliva y lo quitaban con la suciedad usando una pieza curva llamada estrígil."
+     }
+    },
+    {
+     "id": "onfim",
+     "e": "✏️",
+     "name": "Onfim, un escolar medieval",
+     "fact": "En la ciudad rusa de Nóvgorod el niño Onfim aprendía a escribir en corteza de abedul hacia 1240–1260. Junto a las letras dibujaba jinetes y animales.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Sobre qué escribía el escolar medieval Onfim?",
+       "a": "Sobre corteza de abedul",
+       "w": [
+        "Sobre papel de arroz",
+        "Sobre piedra",
+        "Sobre seda"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué dejó Onfim en la corteza además de letras?",
+       "a": "Dibujos",
+       "w": [
+        "La huella de su mano",
+        "Notas musicales",
+        "El mapa de un tesoro"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se dibujó Onfim a sí mismo, con su nombre al lado?",
+      "a": "Como jinete con lanza",
+      "w": [
+       "Como príncipe en un trono",
+       "Como pescador en barca",
+       "Como herrero"
+      ],
+      "lv": 4,
+      "x": "El jinete hiere a un enemigo con la lanza y al lado está su nombre. El dibujo se halló en 1956."
+     }
+    },
+    {
+     "id": "gladiator",
+     "e": "🗡️",
+     "name": "Gladiadores",
+     "fact": "Los gladiadores eran las estrellas de Roma: sus retratos se pintaban en las paredes. Muchos eran esclavos, pero algunos luchaban por voluntad propia.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Dónde luchaban los gladiadores?",
+       "a": "En la arena",
+       "w": [
+        "En un barco",
+        "En un templo",
+        "En el mercado"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Quién encabezó la rebelión de gladiadores del año 73 a. C.?",
+       "a": "Espartaco",
+       "w": [
+        "Aníbal",
+        "Bruto",
+        "Rómulo"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué armas llevaba el gladiador llamado reciario?",
+      "a": "Red y tridente",
+      "w": [
+       "Arco y flechas",
+       "Dos puñales",
+       "Maza y escudo"
+      ],
+      "lv": 4,
+      "x": "Parecía un pescador: lanzaba la red y atacaba con el tridente. Su rival llevaba un casco liso."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Personas que cambiaron la historia",
+   "n": 1,
+   "items": [
+    {
+     "id": "joan",
+     "e": "⚔️",
+     "name": "Juana de Arco",
+     "fact": "La campesina Juana de Arco guio con 17 años a las tropas francesas y liberó Orleans. La llaman la Doncella de Orleans.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué país defendió Juana de Arco?",
+       "a": "Francia",
+       "w": [
+        "Inglaterra",
+        "España",
+        "Italia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué guerra se hizo famosa Juana de Arco?",
+       "a": "En la de los Cien Años",
+       "w": [
+        "En la de los Treinta Años",
+        "En la de los Siete Años",
+        "En la de las Rosas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué rey fue coronado gracias a Juana de Arco?",
+      "a": "Carlos VII",
+      "w": [
+       "Luis XIV",
+       "Enrique V",
+       "Felipe el Hermoso"
+      ],
+      "lv": 4,
+      "x": "En 1429 llevó a Carlos a Reims, donde por tradición se coronaba a los reyes de Francia."
+     }
+    },
+    {
+     "id": "elizabeth1",
+     "e": "🌹",
+     "name": "Isabel I de Inglaterra",
+     "fact": "Isabel I gobernó Inglaterra casi 45 años. En su época Drake dio la vuelta al mundo y Shakespeare escribía teatro.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué país gobernó Isabel I, hija de Ana Bolena?",
+       "a": "Inglaterra",
+       "w": [
+        "Suecia",
+        "España",
+        "Austria"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué rey, enemigo de Isabel I, había estado casado antes con su hermana?",
+       "a": "Felipe II",
+       "w": [
+        "Luis XIV",
+        "Carlos V",
+        "Fernando VII"
+       ],
+       "lv": 3,
+       "x": "Felipe II se casó con María Tudor. También propuso matrimonio a Isabel, y ella dijo que no."
+      }
+     ],
+     "qh": {
+      "q": "¿Quién fue el padre de Isabel I?",
+      "a": "Enrique VIII",
+      "w": [
+       "Ricardo III",
+       "Carlos I",
+       "Guillermo el Conquistador"
+      ],
+      "lv": 3,
+      "x": "Enrique VIII se casó seis veces. Hizo ejecutar a la madre de Isabel, Ana Bolena, cuando la niña no tenía tres años."
+     }
+    },
+    {
+     "id": "lincoln",
+     "e": "🎩",
+     "name": "Abraham Lincoln",
+     "fact": "Abraham Lincoln fue presidente de EE. UU. durante la guerra de Secesión. Liberó a los esclavos y mantuvo unido el país.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué liberó Abraham Lincoln a personas de EE. UU.?",
+       "a": "De la esclavitud",
+       "w": [
+        "De los impuestos",
+        "Del ejército",
+        "De la escuela"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué se ponía en la cabeza Abraham Lincoln?",
+       "a": "Una chistera",
+       "w": [
+        "Un tricornio",
+        "Una corona",
+        "Una boina"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Dónde estaba Abraham Lincoln cuando le disparó John Booth?",
+      "a": "En el teatro",
+      "w": [
+       "En un barco",
+       "En un tren",
+       "En una iglesia"
+      ],
+      "lv": 4,
+      "x": "Fue el 14 de abril de 1865 en el teatro Ford de Washington, cinco días después de rendirse el principal ejército del Sur."
+     }
+    },
+    {
+     "id": "gandhi",
+     "e": "🕊️",
+     "name": "Mahatma Gandhi",
+     "fact": "Mahatma Gandhi logró la libertad de la India sin armas: con marchas pacíficas, ayunos y sin comprar productos británicos.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Cómo luchó Mahatma Gandhi por la libertad de la India?",
+       "a": "Sin violencia",
+       "w": [
+        "Con barcos",
+        "Con elefantes",
+        "Con conspiraciones"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Del dominio de qué país se liberó la India en 1947?",
+       "a": "Del Reino Unido",
+       "w": [
+        "De Francia",
+        "De China",
+        "De Holanda"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Para qué caminó Gandhi casi 400 kilómetros hasta el mar en 1930?",
+      "a": "Para sacar sal",
+      "w": [
+       "Para esperar un barco",
+       "Para hacer un puerto",
+       "Para pescar"
+      ],
+      "lv": 4,
+      "x": "Los británicos prohibían a los indios producir su propia sal. Gandhi cogió un puñado en la playa y rompió la ley delante de todos."
+     }
+    },
+    {
+     "id": "zapata",
+     "e": "🌵",
+     "name": "Emiliano Zapata",
+     "fact": "Emiliano Zapata fue un líder campesino de la Revolución mexicana. Pedía que las tierras fueran de quienes las trabajan.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿En qué revolución luchó Emiliano Zapata?",
+       "a": "En la mexicana",
+       "w": [
+        "En la francesa",
+        "En la cubana",
+        "En la rusa"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué lema se asocia con Emiliano Zapata?",
+       "a": "«Tierra y libertad»",
+       "w": [
+        "«Orden y progreso»",
+        "«Pan y circo»",
+        "«Todos para uno»"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿En qué estado mexicano nació Emiliano Zapata?",
+      "a": "En Morelos",
+      "w": [
+       "En Chihuahua",
+       "En Yucatán",
+       "En Sonora"
+      ],
+      "lv": 4,
+      "x": "Nació en Anenecuilco. En el norte, en Chihuahua, luchaba otro líder famoso, Pancho Villa."
+     }
+    },
+    {
+     "id": "campoamor",
+     "e": "🗳️",
+     "name": "Clara Campoamor",
+     "fact": "Clara Campoamor fue abogada y diputada. En 1931 defendió en las Cortes el derecho de las mujeres a votar, y lo consiguió.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué derecho consiguió Clara Campoamor para las mujeres españolas?",
+       "a": "El de votar",
+       "w": [
+        "El de volar",
+        "El de cantar",
+        "El de pescar"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué profesión tenía Clara Campoamor?",
+       "a": "Abogada",
+       "w": [
+        "Médica",
+        "Pintora",
+        "Actriz"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿En qué año votaron por primera vez las españolas en unas elecciones generales?",
+      "a": "En 1933",
+      "w": [
+       "En 1812",
+       "En 1900",
+       "En 1975"
+      ],
+      "lv": 4,
+      "x": "El derecho se aprobó el 1 de octubre de 1931 por pocos votos de diferencia."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

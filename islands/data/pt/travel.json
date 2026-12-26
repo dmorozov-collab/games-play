@@ -1,0 +1,2965 @@
+{
+ "lessons": [
+  {
+   "title": "Andarilhos de antigos caminhos",
+   "items": [
+    {
+     "id": "marcopolo",
+     "e": "🐫",
+     "name": "Marco Polo",
+     "fact": "No século XIII, o veneziano Marco Polo viveu 17 anos na China, na corte do soberano mongol Kublai Khan. O livro de suas viagens deixou a Europa de boca aberta.",
+     "qs": [
+      {
+       "q": "De que cidade era Marco Polo?",
+       "a": "De Veneza",
+       "w": [
+        "De Roma",
+        "De Lisboa",
+        "De Paris"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Na corte de que soberano Marco Polo viveu muitos anos?",
+       "a": "De Kublai Khan",
+       "w": [
+        "De Gengis Khan",
+        "De Tamerlão",
+        "De Solimão, o Magnífico"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que combustível da China Marco Polo descreveu como «pedras pretas»?",
+       "a": "O carvão",
+       "w": [
+        "O petróleo",
+        "A turfa",
+        "O âmbar"
+       ],
+       "x": "Em Veneza queimavam lenha, e a história de pedras pretas que pegavam fogo parecia invenção.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Onde Marco Polo contou suas viagens para o livro?",
+      "a": "Numa prisão de Gênova",
+      "w": [
+       "No palácio do papa",
+       "Num navio",
+       "Num mosteiro"
+      ],
+      "x": "Preso pelos genoveses, Marco Polo contava suas aventuras a um colega de cela, o escritor Rustichello de Pisa. Ele as escreveu, e o livro correu a Europa inteira.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "ibnbattuta",
+     "e": "🕌",
+     "name": "Ibn Battuta",
+     "fact": "Em 1325, Ibn Battuta, do Marrocos, partiu em peregrinação a Meca e voltou 29 anos depois, tendo visto quase todo o mundo islâmico e a China.",
+     "qs": [
+      {
+       "q": "De que país era Ibn Battuta?",
+       "a": "Do Marrocos",
+       "w": [
+        "Do Egito",
+        "Do Irã",
+        "Da Índia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Para onde Ibn Battuta foi em sua primeira viagem?",
+       "a": "Em peregrinação a Meca",
+       "w": [
+        "Atrás de ouro",
+        "Para a guerra",
+        "Para a China buscar seda"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que Ibn Battuta trabalhou na Índia e nas Maldivas?",
+       "a": "Foi juiz",
+       "w": [
+        "Foi cozinheiro",
+        "Foi médico",
+        "Foi marinheiro"
+       ],
+       "x": "Ele conhecia bem o direito muçulmano, e os governantes lhe davam com gosto o cargo de cádi.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Quanto Ibn Battuta percorreu na vida, segundo os historiadores?",
+      "a": "Uns 120.000 km",
+      "w": [
+       "Uns 1.200 km",
+       "Uns 12.000 km",
+       "Um milhão de km"
+      ],
+      "x": "É o triplo do comprimento do equador e mais do que Marco Polo. Ele foi da Península Ibérica e do Mali à Índia, às Maldivas e à China, e depois ditou seu livro de viagens.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "zhenghe",
+     "e": "🚢",
+     "name": "Zheng He",
+     "fact": "Entre 1405 e 1433, o almirante chinês Zheng He comandou enormes frotas de \"navios do tesouro\" pelo oceano Índico.",
+     "qs": [
+      {
+       "q": "A que país o almirante Zheng He servia?",
+       "a": "À China",
+       "w": [
+        "Ao Japão",
+        "À Índia",
+        "À Mongólia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Até onde chegaram as frotas de Zheng He?",
+       "a": "Até a África Oriental",
+       "w": [
+        "Até a América",
+        "Até a Antártida",
+        "Até a Europa"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que navios eram maiores, os de Zheng He ou os de Colombo?",
+       "a": "Os de Zheng He",
+       "w": [
+        "Os de Colombo",
+        "Eram iguais",
+        "Zheng He só tinha barcos a remo"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Que animal africano chegou ao imperador chinês nos navios de Zheng He?",
+      "a": "Uma girafa",
+      "w": [
+       "Um elefante",
+       "Um leão",
+       "Um rinoceronte"
+      ],
+      "x": "Na corte, a girafa foi tomada por um qilin, um animal fabuloso que aparece quando o soberano é sábio. Os navios de Zheng He eram várias vezes maiores que as caravelas portuguesas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "leif",
+     "e": "🪓",
+     "name": "Leif Erikson",
+     "fact": "Por volta do ano 1000, o viking Leif Erikson chegou à América do Norte — quase 500 anos antes de Colombo. Ele chamou a nova terra de Vinlândia.",
+     "qs": [
+      {
+       "q": "Quem era Leif Erikson?",
+       "a": "Um viking",
+       "w": [
+        "Um cavaleiro espanhol",
+        "Um almirante chinês",
+        "Um cacique indígena"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quantos anos antes de Colombo Leif Erikson chegou à América, mais ou menos?",
+       "a": "500 anos",
+       "w": [
+        "5 anos",
+        "50 anos",
+        "2.000 anos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem era o pai de Leif Erikson?",
+       "a": "Erik, o Vermelho",
+       "w": [
+        "Harald Dente-Azul",
+        "Ivar, o Sem-Ossos",
+        "Olavo, o Santo"
+       ],
+       "x": "Erik, o Vermelho, fundou colônias na Groenlândia, e o filho navegou ainda mais para o oeste.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Onde foi encontrado um povoado viking na América?",
+      "a": "Na ilha da Terra Nova",
+      "w": [
+       "Na Flórida",
+       "No México",
+       "Na Califórnia"
+      ],
+      "x": "Em 1960 os noruegueses Helge e Anne Stine Ingstad escavaram em L'Anse aux Meadows casas, uma forja e rebites vikings de ferro. É o único povoado viking comprovado na América.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "nikitin",
+     "e": "📜",
+     "name": "Afanássi Nikítin",
+     "fact": "Entre 1468 e 1474, o mercador russo Afanássi Nikítin, de Tver, foi à Índia e a descreveu em seu livro \"Viagem além dos três mares\".",
+     "qs": [
+      {
+       "q": "A que país chegou o mercador Afanássi Nikítin?",
+       "a": "À Índia",
+       "w": [
+        "À China",
+        "Ao Japão",
+        "Ao Egito"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como se chama o livro de Afanássi Nikítin?",
+       "a": "\"Viagem além dos três mares\"",
+       "w": [
+        "\"Jornada ao Oeste\"",
+        "\"O livro das maravilhas\"",
+        "\"Crônica de Nestor\""
+       ],
+       "lv": 3
+      },
+      {
+       "q": "De que cidade russa partiu Afanássi Nikítin?",
+       "a": "De Tver",
+       "w": [
+        "De Novgorod",
+        "De Vladímir",
+        "De Kazan"
+       ],
+       "x": "Em Tver, à beira do Volga, há um monumento com Nikítin na proa de um barco.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Que três mares Afanássi Nikítin atravessou?",
+      "a": "O Cáspio, o Arábico e o Negro",
+      "w": [
+       "O Báltico, o do Norte e o Branco",
+       "O Mediterrâneo, o Vermelho e o Morto",
+       "O do Japão, o Amarelo e o de Okhotsk"
+      ],
+      "x": "Nikítin desceu o Volga, cruzou o Cáspio, atravessou a Pérsia até o mar Arábico e chegou de navio à Índia. Voltou pelo mar Negro e morreu antes de chegar a Tver.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "xuanzang",
+     "e": "📚",
+     "name": "Xuanzang",
+     "fact": "No século VII, o monge chinês Xuanzang passou 16 anos viajando até a Índia e de volta para trazer livros budistas.",
+     "qs": [
+      {
+       "q": "Para que o monge Xuanzang foi à Índia?",
+       "a": "Para trazer livros budistas",
+       "w": [
+        "Atrás de especiarias",
+        "Atrás de elefantes",
+        "Para ir à guerra"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que famoso romance chinês a viagem de Xuanzang inspirou?",
+       "a": "\"Jornada ao Oeste\"",
+       "w": [
+        "\"Romance dos Três Reinos\"",
+        "\"O Sonho da Câmara Vermelha\"",
+        "\"À Margem da Água\""
+       ],
+       "lv": 3
+      },
+      {
+       "q": "De que país era o monge Xuanzang?",
+       "a": "Da China",
+       "w": [
+        "Do Japão",
+        "Do Nepal",
+        "Da Mongólia"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Quem é o principal companheiro do monge em \"Jornada ao Oeste\"?",
+      "a": "Sun Wukong, o Rei Macaco",
+      "w": [
+       "O Dragão Branco",
+       "O Imperador de Jade",
+       "O Guerreiro Tigre"
+      ],
+      "x": "O Xuanzang real trouxe centenas de rolos e passou a vida traduzindo-os. No romance do século XVI, ele viaja com companheiros mágicos, e o favorito é o travesso Rei Macaco.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "A era dos descobrimentos",
+   "items": [
+    {
+     "id": "vasco",
+     "e": "⛵",
+     "name": "Vasco da Gama",
+     "fact": "Em 1497–1499, o português Vasco da Gama foi o primeiro europeu a chegar à Índia por mar, contornando a África.",
+     "qs": [
+      {
+       "q": "Que caminho Vasco da Gama abriu?",
+       "a": "O caminho marítimo para a Índia contornando a África",
+       "w": [
+        "O caminho para a América",
+        "A rota do Norte",
+        "O caminho para a Austrália"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De que país era Vasco da Gama?",
+       "a": "De Portugal",
+       "w": [
+        "Da Espanha",
+        "Da Itália",
+        "Da Inglaterra"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que mercadorias os portugueses queriam trazer da Índia?",
+       "a": "Especiarias",
+       "w": [
+        "Peles",
+        "Batatas",
+        "Âmbar"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "A que cidade indiana Vasco da Gama chegou em 1498?",
+      "a": "Calicute",
+      "w": [
+       "Délhi",
+       "Bombaim",
+       "Calcutá"
+      ],
+      "lv": 3,
+      "x": "Calicute, na costa do Malabar, era um centro do comércio de pimenta. A viagem foi dura — só parte da tripulação voltou —, mas as especiarias pagaram tudo muitas vezes. Camões cantou essa viagem em \"Os Lusíadas\"."
+     }
+    },
+    {
+     "id": "dias",
+     "e": "🌊",
+     "name": "Bartolomeu Dias",
+     "fact": "Em 1488, o português Bartolomeu Dias foi o primeiro a contornar a ponta sul da África e provou que se podia passar do Atlântico para o Índico.",
+     "qs": [
+      {
+       "q": "Que cabo Bartolomeu Dias contornou?",
+       "a": "O cabo da Boa Esperança",
+       "w": [
+        "O cabo Horn",
+        "O cabo Tcheliuskin",
+        "O cabo Canaveral"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que nome o próprio Bartolomeu Dias deu ao cabo no sul da África?",
+       "a": "Cabo das Tormentas",
+       "w": [
+        "Cabo da Esperança",
+        "Cabo das Lágrimas",
+        "Cabo do Rei"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Por que o cabo das Tormentas virou cabo da Boa Esperança?",
+       "a": "Prometia um caminho para a Índia",
+       "w": [
+        "As tempestades pararam",
+        "Acharam ouro ali",
+        "Um rei se salvou ali"
+       ],
+       "x": "Dizem que o nome foi dado pelo rei Dom João II: se dava para contornar a África, a Índia já não estava longe.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Como morreu Bartolomeu Dias?",
+      "a": "Afogou-se numa tempestade perto daquele mesmo cabo",
+      "w": [
+       "O rei mandou executá-lo",
+       "Um crocodilo o comeu",
+       "Perdeu-se num deserto"
+      ],
+      "x": "O rei D. João II rebatizou o cabo das Tormentas como da Boa Esperança: esperança de chegar à Índia. Em 1500, voltando da viagem de Cabral que chegou ao Brasil, o navio de Dias afundou numa tempestade justamente ali.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "vespucci",
+     "e": "🗺️",
+     "name": "Américo Vespúcio",
+     "fact": "O florentino Américo Vespúcio navegou até o Novo Mundo e foi um dos primeiros a entender que era um continente novo, e não a Ásia. A América tem o nome dele.",
+     "qs": [
+      {
+       "q": "Em homenagem a quem a América tem esse nome?",
+       "a": "A Américo Vespúcio",
+       "w": [
+        "A Colombo",
+        "À rainha Isabel",
+        "A um cacique indígena"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que Américo Vespúcio entendeu sobre as terras do outro lado do Atlântico?",
+       "a": "Que eram um continente novo, e não a Ásia",
+       "w": [
+        "Que a Terra é plana",
+        "Que havia ouro",
+        "Que viviam gigantes lá"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De que cidade era Américo Vespúcio?",
+       "a": "De Florença",
+       "w": [
+        "De Gênova",
+        "De Veneza",
+        "De Lisboa"
+       ],
+       "x": "Trabalhou para os Médici e depois navegou com bandeira espanhola e portuguesa. Em 1502 passou pela baía de Guanabara.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Quem escreveu pela primeira vez \"América\" num mapa, em 1507?",
+      "a": "O cartógrafo Martin Waldseemüller",
+      "w": [
+       "O próprio Vespúcio",
+       "Colombo",
+       "O papa"
+      ],
+      "x": "O cartógrafo alemão leu as cartas de Vespúcio — que também navegou pelo litoral do Brasil — e deu seu nome à nova parte do mundo. A única cópia do mapa que sobrou foi comprada pela Biblioteca do Congresso dos EUA em 2003.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "drake",
+     "e": "🏴‍☠️",
+     "name": "Francis Drake",
+     "fact": "Entre 1577 e 1580, o inglês Francis Drake fez a segunda volta ao mundo da história. Para os espanhóis era um pirata; para os ingleses, um herói.",
+     "qs": [
+      {
+       "q": "Entre que terras fica a passagem de Drake?",
+       "a": "Entre a América do Sul e a Antártida",
+       "w": [
+        "Entre a Inglaterra e a França",
+        "Entre a África e a Europa",
+        "Entre a Ásia e a América"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chamava o navio de Francis Drake?",
+       "a": "Golden Hind (Corça Dourada)",
+       "w": [
+        "Victoria",
+        "Santa María",
+        "Mayflower"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que Francis Drake era para os espanhóis?",
+       "a": "Um pirata",
+       "w": [
+        "Um santo",
+        "Um amigo",
+        "Um pintor"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "A que rainha inglesa Francis Drake servia?",
+      "a": "A Elizabeth I",
+      "w": [
+       "A Vitória",
+       "A Maria Stuart",
+       "A Ana"
+      ],
+      "x": "Drake trouxe tanto ouro e prata tomados dos espanhóis que a parte da rainha pagou suas dívidas. Em 1581, no convés do Golden Hind e com Elizabeth I a bordo, Drake foi sagrado cavaleiro.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "tasman",
+     "e": "🏝️",
+     "name": "Abel Tasman",
+     "fact": "Em 1642, o holandês Abel Tasman foi o primeiro europeu a chegar à ilha que depois se chamou Tasmânia, e à Nova Zelândia.",
+     "qs": [
+      {
+       "q": "Que ilha tem o nome de Abel Tasman?",
+       "a": "Tasmânia",
+       "w": [
+        "Madagascar",
+        "Taiwan",
+        "Taiti"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que país Abel Tasman viu antes de qualquer outro europeu, em 1642?",
+       "a": "A Nova Zelândia",
+       "w": [
+        "O Japão",
+        "A Indonésia",
+        "O Chile"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Para que companhia Abel Tasman trabalhava?",
+       "a": "Para a holandesa das Índias Orientais",
+       "w": [
+        "Para a da Baía de Hudson, no Canadá",
+        "Para a Russo-Americana",
+        "Para a do Levante"
+       ],
+       "x": "Os holandeses negociavam especiarias na atual Java e procuravam terras novas ao sul.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Que nome Tasman deu à ilha que hoje é a Tasmânia?",
+      "a": "Terra de Van Diemen",
+      "w": [
+       "Nova Holanda",
+       "Ilha da Esperança",
+       "Terra de Tasman"
+      ],
+      "x": "Tasman batizou a ilha em homenagem a Anthony van Diemen, governador das Índias Orientais Holandesas. Só em 1856 ela passou a se chamar Tasmânia.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "cook",
+     "e": "🧭",
+     "name": "James Cook",
+     "fact": "O inglês James Cook fez três viagens ao redor do mundo e mapeou a costa leste da Austrália e a Nova Zelândia.",
+     "qs": [
+      {
+       "q": "Em que ilhas James Cook foi morto?",
+       "a": "No Havaí",
+       "w": [
+        "Nas Canárias",
+        "Nas Maldivas",
+        "Em Fiji"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que costa da Austrália James Cook explorou em 1770?",
+       "a": "A leste",
+       "w": [
+        "A oeste",
+        "A norte",
+        "A sul"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como se chamava o navio da primeira volta ao mundo de James Cook?",
+       "a": "Endeavour",
+       "w": [
+        "Victoria",
+        "Beagle",
+        "Mayflower"
+       ],
+       "x": "Um ônibus espacial recebeu esse nome. O Victoria navegou com Magalhães, e o Beagle, com Darwin.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Que doença dos marinheiros Cook evitava, inclusive com chucrute?",
+      "a": "O escorbuto",
+      "w": [
+       "A malária",
+       "A peste",
+       "A varíola"
+      ],
+      "x": "O escorbuto, por falta de vitamina C, matava marinheiros nas viagens longas. Cook obrigava a tripulação a comer chucrute, verduras e comida fresca, e quase não perdeu ninguém para a doença.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Desbravadores da Eurásia",
+   "items": [
+    {
+     "id": "dezhnev",
+     "e": "🧭",
+     "name": "Semion Dejniov",
+     "fact": "Em 1648, o cossaco Semion Dejniov foi o primeiro a navegar pelo estreito entre a Ásia e a América. O ponto mais oriental da Eurásia continental é o cabo Dejniov.",
+     "qs": [
+      {
+       "q": "O que Semion Dejniov descobriu em 1648?",
+       "a": "O estreito entre a Ásia e a América",
+       "w": [
+        "A ilha Sacalina",
+        "O lago Baikal",
+        "O Polo Norte"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que tem o nome de Semion Dejniov?",
+       "a": "O cabo mais oriental da Eurásia",
+       "w": [
+        "O pico mais alto dos Urais",
+        "O lago mais profundo",
+        "A ilha mais ao norte"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Em que tipo de barcos Semion Dejniov navegou pela costa?",
+       "a": "Em koches",
+       "w": [
+        "Em galeras",
+        "Em caravelas",
+        "Em vapores"
+       ],
+       "x": "O koch era um veleiro do norte da Rússia. O gelo empurrava para cima o casco redondo em vez de esmagá-lo.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Quantos anos antes de Bering Dejniov passou pelo estreito entre a Ásia e a América?",
+      "a": "80 anos",
+      "w": [
+       "8 anos",
+       "300 anos",
+       "800 anos"
+      ],
+      "x": "O relatório de Dejniov ficou quase 90 anos no arquivo de Iakutsk. O estreito ganhou o nome de Bering, que passou por ele em 1728, e o mérito de Dejniov só foi reconhecido depois.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "bering",
+     "e": "🐋",
+     "name": "Vitus Bering",
+     "fact": "Vitus Bering era um dinamarquês a serviço da marinha russa. Comandou as expedições de Kamchatka e, em 1741, chegou ao Alasca.",
+     "qs": [
+      {
+       "q": "A que país servia o navegador Vitus Bering?",
+       "a": "À Rússia",
+       "w": [
+        "À Dinamarca",
+        "À Inglaterra",
+        "À Espanha"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "De onde era Vitus Bering?",
+       "a": "Da Dinamarca",
+       "w": [
+        "Da Rússia",
+        "Da Holanda",
+        "Da Suécia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que animal foi descrito por Georg Steller, companheiro de Bering?",
+       "a": "A vaca-marinha",
+       "w": [
+        "O urso-polar",
+        "O pinguim",
+        "O narval"
+       ],
+       "x": "A vaca-marinha-de-steller chegava a oito metros. Foi caçada até a extinção em 27 anos.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Onde Vitus Bering morreu, em 1741?",
+      "a": "Numa ilha deserta que depois ganhou seu nome",
+      "w": [
+       "No Alasca",
+       "Em São Petersburgo",
+       "Em Kamchatka"
+      ],
+      "x": "Na volta, seu navio, o São Pedro, naufragou perto das ilhas do Comandante. Bering morreu de escorbuto na ilha que hoje se chama ilha de Bering.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "krusenstern",
+     "e": "⚓",
+     "name": "Adam von Krusenstern",
+     "fact": "Em 1803–1806, Adam Johann von Krusenstern comandou a primeira volta ao mundo russa, nas corvetas Nadejda e Neva — e parou em Santa Catarina, no Brasil.",
+     "qs": [
+      {
+       "q": "Por que Adam von Krusenstern é famoso?",
+       "a": "Pela primeira volta ao mundo russa",
+       "w": [
+        "Por descobrir a Antártida",
+        "Por um voo de balão",
+        "Por ir ao Polo Norte"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como se chamavam os navios da primeira volta ao mundo russa?",
+       "a": "Nadejda e Neva",
+       "w": [
+        "Vostok e Mirny",
+        "Niña e Pinta",
+        "Fram e Gjøa"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "A que país asiático Krusenstern levou em 1804 um embaixador russo?",
+       "a": "Ao Japão",
+       "w": [
+        "À Índia",
+        "Ao Sião",
+        "À Coreia"
+       ],
+       "x": "O embaixador Nikolai Rezanov esperou cerca de meio ano em Nagasaki, mas o Japão não quis comércio.",
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Que navio leva hoje o nome de Krusenstern?",
+      "a": "Um veleiro-escola de quatro mastros",
+      "w": [
+       "Um quebra-gelo nuclear",
+       "Um submarino",
+       "Um porta-aviões"
+      ],
+      "x": "O veleiro Kruzenshtern foi construído na Alemanha em 1926 e passou à URSS depois da guerra. Nele treinam cadetes, e ele já deu a volta ao mundo mais de uma vez.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "przhevalsky",
+     "e": "🐎",
+     "name": "Nikolai Przhevalski",
+     "fact": "Nikolai Przhevalski percorreu dezenas de milhares de quilômetros pela Ásia Central. Um cavalo selvagem tem o nome dele.",
+     "qs": [
+      {
+       "q": "Que animal tem o nome de Nikolai Przhevalski?",
+       "a": "Um cavalo selvagem",
+       "w": [
+        "Um urso",
+        "Um camelo",
+        "Um tigre"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Por onde Nikolai Przhevalski viajou?",
+       "a": "Pela Ásia Central",
+       "w": [
+        "Pela África",
+        "Pela América do Sul",
+        "Pela Austrália"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que o cavalo-de-przewalski é diferente do doméstico?",
+       "a": "Na crina curta e em pé",
+       "w": [
+        "Nas listras do lado",
+        "No casco partido",
+        "Nos chifres"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Aonde Przhevalski sonhava chegar, mas nunca o deixaram entrar?",
+      "a": "Em Lhasa, capital do Tibete",
+      "w": [
+       "Em Pequim",
+       "Em Samarcanda",
+       "Em Ulan Bator"
+      ],
+      "x": "Em 1879 seu grupo foi barrado a uns 250 km de Lhasa. Przhevalski morreu em 1888, no começo de uma nova expedição, perto do lago Issyk-Kul, onde hoje está seu monumento.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "miklukho",
+     "e": "🌴",
+     "name": "Nikolai Miklukho-Maklai",
+     "fact": "Em 1871, Nikolai Miklukho-Maklai desembarcou na Nova Guiné e viveu mais de um ano entre os papuas.",
+     "qs": [
+      {
+       "q": "Em que ilha Miklukho-Maklai viveu entre os papuas?",
+       "a": "Na Nova Guiné",
+       "w": [
+        "Em Madagascar",
+        "No Sri Lanka",
+        "Em Sacalina"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como os papuas chamavam Miklukho-Maklai, segundo se conta?",
+       "a": "\"O homem da Lua\"",
+       "w": [
+        "\"O chefe branco\"",
+        "\"O espírito do mar\"",
+        "\"O homem-montanha\""
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Em que cidade da Austrália Miklukho-Maklai criou uma estação de biologia marinha?",
+       "a": "Em Sydney",
+       "w": [
+        "Em Perth",
+        "Em Melbourne",
+        "Em Darwin"
+       ],
+       "x": "A estação de Watsons Bay abriu em 1881 e foi a primeira da Austrália.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "O que Miklukho-Maklai tentava provar com suas pesquisas?",
+      "a": "Que todas as raças humanas são iguais",
+      "w": [
+       "Que a Terra é redonda",
+       "Que os papuas descendem de vikings",
+       "Que a ilha tinha ouro"
+      ],
+      "x": "Na época dele, muitos cientistas dividiam os povos em \"superiores\" e \"inferiores\". Miklukho-Maklai estudou os papuas como amigos e vizinhos e defendeu que as pessoas só diferem na cultura, não na natureza.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "khabarov",
+     "e": "🏞️",
+     "name": "Ierofei Khabarov",
+     "fact": "Entre 1649 e 1653, Ierofei Khabarov comandou expedições pelo rio Amur e fez seu primeiro mapa. A cidade russa de Khabarovsk tem o nome dele.",
+     "qs": [
+      {
+       "q": "Que cidade tem o nome de Ierofei Khabarov?",
+       "a": "Khabarovsk",
+       "w": [
+        "Krasnoiarsk",
+        "Vladivostok",
+        "Irkutsk"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Por que rio Ierofei Khabarov comandou expedições?",
+       "a": "Pelo Amur",
+       "w": [
+        "Pelo Volga",
+        "Pelo Neva",
+        "Pelo Don"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que Ierofei Khabarov esperava achar em terras novas, além de peles?",
+       "a": "Campos para o trigo",
+       "w": [
+        "Camelos",
+        "Jardins de chá",
+        "Vinhedos"
+       ],
+       "x": "Na Sibéria faltava pão, e o grão vinha de longe. Khabarov também era agricultor e elogiou as terras do rio Amur.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Em que século viveu Ierofei Khabarov?",
+      "a": "No XVII",
+      "w": [
+       "No XII",
+       "No XV",
+       "No XIX"
+      ],
+      "x": "Khabarov era comerciante e desbravador. Seu \"Mapa do rio Amur\" foi o primeiro da região, e uma estação de trem, Ierofei Pavlovitch, leva seu nome e patronímico.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "No meio do gelo",
+   "items": [
+    {
+     "id": "nansen",
+     "e": "🧊",
+     "name": "Fridtjof Nansen",
+     "fact": "O norueguês Fridtjof Nansen deixou de propósito seu navio, o Fram, ficar preso no gelo do Ártico para derivar rumo ao Polo Norte.",
+     "qs": [
+      {
+       "q": "De que país era Fridtjof Nansen?",
+       "a": "Da Noruega",
+       "w": [
+        "Da Suécia",
+        "Do Canadá",
+        "Da Islândia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chamava o navio de Fridtjof Nansen?",
+       "a": "Fram",
+       "w": [
+        "Titanic",
+        "Vostok",
+        "Beagle"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Por que esporte Fridtjof Nansen era famoso?",
+       "a": "Pelo esqui",
+       "w": [
+        "Pelo tênis",
+        "Pelo boxe",
+        "Pela equitação"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Por que Fridtjof Nansen ganhou o Nobel da Paz?",
+      "a": "Por ajudar refugiados e prisioneiros de guerra",
+      "w": [
+       "Por chegar ao polo",
+       "Por um livro sobre o gelo",
+       "Por um tratado de paz"
+      ],
+      "x": "Depois da Primeira Guerra Mundial, Nansen levou para casa centenas de milhares de prisioneiros e criou o \"passaporte Nansen\" para refugiados sem pátria. Ganhou o prêmio em 1922.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "shackleton",
+     "e": "🐧",
+     "name": "Ernest Shackleton",
+     "fact": "Em 1915 o gelo da Antártida esmagou o navio de Ernest Shackleton, o Endurance, mas os 28 homens da expedição sobreviveram.",
+     "qs": [
+      {
+       "q": "O que aconteceu com o Endurance, navio de Shackleton?",
+       "a": "Foi esmagado pelo gelo",
+       "w": [
+        "Pegou fogo",
+        "Piratas o tomaram",
+        "Bateu num recife"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quantos homens morreram na expedição do Endurance?",
+       "a": "Nenhum",
+       "w": [
+        "Metade",
+        "Todos menos o capitão",
+        "Dois"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que a tripulação de Shackleton comia no gelo?",
+       "a": "Focas e pinguins",
+       "w": [
+        "Renas",
+        "Cogumelos",
+        "Cocos"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Quando o Endurance afundado foi encontrado no mar de Weddell?",
+      "a": "Em 2022",
+      "w": [
+       "Em 1916",
+       "Em 1960",
+       "Nunca foi encontrado"
+      ],
+      "x": "O navio apareceu quase inteiro a 3.000 m de profundidade: a água fria, sem moluscos que comem madeira, conservou o casco. Shackleton chegou a navegar 1.300 km num bote por um oceano bravo para buscar ajuda.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chelyuskin",
+     "e": "🚢",
+     "name": "O Tcheliuskin",
+     "fact": "Em 1934 o gelo do mar de Chukchi esmagou o navio a vapor soviético Tcheliuskin. Mais de cem pessoas viveram dois meses sobre o gelo até que pilotos as resgataram.",
+     "qs": [
+      {
+       "q": "Como foram salvas as pessoas do Tcheliuskin afundado?",
+       "a": "Aviões as tiraram do gelo",
+       "w": [
+        "Um quebra-gelo as recolheu",
+        "Saíram a pé",
+        "Um submarino as salvou"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Em que mar afundou o navio Tcheliuskin?",
+       "a": "No mar de Chukchi",
+       "w": [
+        "No mar Negro",
+        "No mar Báltico",
+        "No Mediterrâneo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "De quem o navio Tcheliuskin recebeu o nome?",
+       "a": "De um navegador do Ártico",
+       "w": [
+        "De um poeta russo",
+        "De um piloto",
+        "De um czar"
+       ],
+       "x": "Em 1742 Semion Tcheliuskin chegou de trenó ao ponto mais ao norte da Ásia, hoje cabo Tcheliuskin.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Que título foi dado pela primeira vez aos pilotos que salvaram os do Tcheliuskin?",
+      "a": "Herói da União Soviética",
+      "w": [
+       "Marechal",
+       "Generalíssimo",
+       "Cosmonauta"
+      ],
+      "lv": 4,
+      "x": "Sete pilotos pousaram num \"aeródromo\" de gelo que os náufragos limpavam vez após vez. Eles foram os primeiros Heróis da União Soviética."
+     }
+    },
+    {
+     "id": "norge",
+     "e": "🎈",
+     "name": "O dirigível Norge",
+     "fact": "Em 1926 o dirigível Norge sobrevoou o Polo Norte, da Europa até o Alasca. A bordo estavam Roald Amundsen e o italiano Umberto Nobile.",
+     "qs": [
+      {
+       "q": "Em que se sobrevoou com certeza o Polo Norte pela primeira vez, em 1926?",
+       "a": "Num dirigível",
+       "w": [
+        "Num hidroavião",
+        "Num balão",
+        "Num foguete"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem projetou e pilotou o dirigível Norge?",
+       "a": "O italiano Umberto Nobile",
+       "w": [
+        "Roald Amundsen",
+        "Os irmãos Wright",
+        "O conde Zeppelin"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que famoso norueguês voou no dirigível Norge?",
+       "a": "Roald Amundsen",
+       "w": [
+        "Fridtjof Nansen",
+        "Thor Heyerdahl",
+        "Henrik Ibsen"
+       ],
+       "x": "Assim Amundsen esteve nos dois polos: no Sul em 1911 e sobre o Norte em 1926.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "De onde para onde voou o dirigível Norge em 1926?",
+      "a": "De Svalbard ao Alasca",
+      "w": [
+       "De Moscou a Nova York",
+       "De Roma a Tóquio",
+       "Do Alasca à Groenlândia"
+      ],
+      "x": "O voo levou umas 72 horas. Nobile levou sua cachorrinha Titina. Dois anos depois, Amundsen morreu ao sair em busca de Nobile, cujo novo dirigível, o Italia, caiu no gelo. Antes disso, Santos Dumont já tinha mostrado em Paris que dirigíveis podiam ser guiados.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "papanin",
+     "e": "⛺",
+     "name": "Polo Norte-1",
+     "fact": "Em 1937, quatro cientistas polares soviéticos chefiados por Ivan Papanin se instalaram num bloco de gelo perto do Polo Norte e derivaram 274 dias rumo à Groenlândia.",
+     "qs": [
+      {
+       "q": "Onde vivia e trabalhava a equipe de Papanin?",
+       "a": "Num bloco de gelo à deriva",
+       "w": [
+        "Num submarino",
+        "Numa ilha tropical",
+        "No topo de uma montanha"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quantos cientistas viviam na estação Polo Norte-1?",
+       "a": "Quatro",
+       "w": [
+        "Um",
+        "Quarenta",
+        "Cem"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que animal avisava dos ursos-polares no acampamento de Papanin?",
+       "a": "Um cachorro",
+       "w": [
+        "Um ganso",
+        "Uma coruja",
+        "Um gato"
+       ],
+       "x": "O husky se chamava Vessioli, que significa «alegre», e voltou para casa são e salvo com os homens.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Quantos dias a estação Polo Norte-1 ficou à deriva?",
+      "a": "274",
+      "w": [
+       "30",
+       "1.000",
+       "7"
+      ],
+      "x": "O gelo derivou uns 2.500 km do polo rumo à Groenlândia e, em fevereiro de 1938, se partiu. Quebra-gelos recolheram a equipe, cujos dados mostraram pela primeira vez o Ártico no inverno.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "gjoa",
+     "e": "🛶",
+     "name": "Passagem do Noroeste",
+     "fact": "A Passagem do Noroeste é uma rota marítima pelo norte do Canadá, do Atlântico ao Pacífico. Roald Amundsen foi o primeiro a percorrê-la, em 1903–1906.",
+     "qs": [
+      {
+       "q": "O que Roald Amundsen aprendeu com os inuítes enquanto passava o inverno no Ártico?",
+       "a": "A se vestir com peles e guiar trenós de cães",
+       "w": [
+        "A fazer barcos de gelo",
+        "A pegar baleias com as mãos",
+        "A voar de balão"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Ao longo de que país vai a Passagem do Noroeste?",
+       "a": "Canadá",
+       "w": [
+        "Rússia",
+        "Noruega",
+        "Argentina"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Por que o Gjøa passou onde os navios grandes ficavam presos?",
+       "a": "Era pequeno",
+       "w": [
+        "Era de ferro",
+        "Um quebra-gelo o guiava",
+        "Baleias o puxavam"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Como se chamava o pequeno barco com que Amundsen cruzou a Passagem do Noroeste?",
+      "a": "Gjøa",
+      "w": [
+       "Fram",
+       "Maud",
+       "Erebus"
+      ],
+      "x": "O Gjøa era um velho barco de pesca com seis tripulantes. Durante séculos, expedições como a de Franklin, no Erebus, morreram nesses gelos.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "No céu e ao redor do mundo",
+   "items": [
+    {
+     "id": "montgolfier",
+     "e": "🎈",
+     "name": "Irmãos Montgolfier",
+     "fact": "Na França, os irmãos Montgolfier construíram um balão de ar quente. Em 1783 as primeiras pessoas subiram nele ao céu.",
+     "qs": [
+      {
+       "q": "Com o que se enchia o balão dos irmãos Montgolfier?",
+       "a": "Com ar quente",
+       "w": [
+        "Com hidrogênio",
+        "Com hélio",
+        "Com vapor"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quem foram os primeiros passageiros de um balão, em 1783?",
+       "a": "Uma ovelha, um pato e um galo",
+       "w": [
+        "Os dois irmãos",
+        "O rei e a rainha",
+        "Um macaco"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que a família Montgolfier fazia?",
+       "a": "Papel",
+       "w": [
+        "Pão",
+        "Botas",
+        "Relógios"
+       ],
+       "x": "Os primeiros balões eram de tecido forrado de papel. A antiga empresa da família faz papel até hoje.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Diante de quem voaram os primeiros passageiros do balão?",
+      "a": "Do rei Luís XVI, em Versalhes",
+      "w": [
+       "De Napoleão",
+       "Do papa",
+       "De Catarina, a Grande"
+      ],
+      "x": "Os sábios temiam que lá em cima não desse para respirar, então mandaram animais primeiro. O balão voou uns 3 km, os três voltaram vivos e, dois meses depois, voaram pessoas. Bem antes, em 1709, o padre brasileiro Bartolomeu de Gusmão já tinha mostrado um balãozinho ao rei de Portugal.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lindbergh",
+     "e": "🛩️",
+     "name": "Charles Lindbergh",
+     "fact": "Em 1927, o americano Charles Lindbergh fez o primeiro voo solo e sem escalas sobre o Atlântico, de Nova York a Paris.",
+     "qs": [
+      {
+       "q": "O que Charles Lindbergh fez pela primeira vez em 1927?",
+       "a": "Cruzou o Atlântico sozinho e sem escalas",
+       "w": [
+        "Deu a volta na Terra",
+        "Voou até o Polo Norte",
+        "Subiu à estratosfera"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chamava o avião de Charles Lindbergh?",
+       "a": "Spirit of St. Louis",
+       "w": [
+        "Enola Gay",
+        "14-bis",
+        "Demoiselle"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que oceano Charles Lindbergh atravessou voando?",
+       "a": "O Atlântico",
+       "w": [
+        "O Pacífico",
+        "O Índico",
+        "O Ártico"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Quanto durou o voo sem escalas de Lindbergh de Nova York a Paris?",
+      "a": "Umas 33 horas",
+      "w": [
+       "Umas 3 horas",
+       "Umas 10 horas",
+       "Uns 3 dias"
+      ],
+      "x": "Para levar mais combustível, Lindbergh abriu mão do rádio e até da janela da frente: olhava para a frente por um periscópio. Lutou contra o sono a viagem inteira.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "earhart",
+     "e": "✈️",
+     "name": "Amelia Earhart",
+     "fact": "Em 1932, a americana Amelia Earhart foi a primeira mulher a cruzar o Atlântico voando sozinha. Em 1937 desapareceu tentando dar a volta ao mundo.",
+     "qs": [
+      {
+       "q": "O que Amelia Earhart fez pela primeira vez entre as mulheres, em 1932?",
+       "a": "Cruzou o Atlântico voando sozinha",
+       "w": [
+        "Foi ao espaço",
+        "Subiu o Everest",
+        "Chegou ao polo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Sobre que oceano o avião de Amelia Earhart desapareceu em 1937?",
+       "a": "O Pacífico",
+       "w": [
+        "O Atlântico",
+        "O Índico",
+        "O Ártico"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que era Amelia Earhart?",
+       "a": "Aviadora",
+       "w": [
+        "Atriz",
+        "Cantora",
+        "Alpinista"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Que ilha minúscula Earhart procurava quando desapareceu?",
+      "a": "A ilha Howland",
+      "w": [
+       "A Ilha de Páscoa",
+       "O Taiti",
+       "Midway"
+      ],
+      "x": "Faltavam uns 11.000 km de viagem. O avião, com o navegador Fred Noonan, devia reabastecer em Howland, mas o contato se perdeu. Até hoje ele é procurado. Na mesma volta ao mundo, Earhart passou por Natal, no Rio Grande do Norte.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "nellybly",
+     "e": "📰",
+     "name": "Nellie Bly",
+     "fact": "Em 1889, a jornalista americana Nellie Bly quis vencer o herói de Júlio Verne e deu a volta ao mundo em 72 dias.",
+     "qs": [
+      {
+       "q": "Que livro Nellie Bly quis \"vencer\"?",
+       "a": "\"A Volta ao Mundo em Oitenta Dias\"",
+       "w": [
+        "\"A Ilha Misteriosa\"",
+        "\"A Ilha do Tesouro\"",
+        "\"Robinson Crusoé\""
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que Nellie Bly era?",
+       "a": "Jornalista",
+       "w": [
+        "Aviadora",
+        "Capitã de navio",
+        "Princesa"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que escritor famoso Nellie Bly visitou na sua volta ao mundo?",
+       "a": "Júlio Verne",
+       "w": [
+        "Mark Twain",
+        "Leon Tolstói",
+        "Charles Dickens"
+       ],
+       "x": "Ela fez um desvio até Amiens para vê-lo. O escritor desejou que ela conseguisse em 79 dias.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Em quantos dias Nellie Bly deu a volta ao mundo?",
+      "a": "Em 72 dias",
+      "w": [
+       "Em 8 dias",
+       "Em 80 dias",
+       "Em 365 dias"
+      ],
+      "x": "Ela viajou de navio a vapor, trem, cavalo e riquixá com uma única malinha. Na França chegou a visitar o próprio Júlio Verne.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "chkalov",
+     "e": "🛫",
+     "name": "Valeri Tchkalov",
+     "fact": "Em 1937, a tripulação de Valeri Tchkalov voou sem escalas de Moscou até os Estados Unidos, passando sobre o Polo Norte.",
+     "qs": [
+      {
+       "q": "Aonde chegou a tripulação de Tchkalov depois de sobrevoar o Polo Norte em 1937?",
+       "a": "Aos Estados Unidos",
+       "w": [
+        "Ao Japão",
+        "À Austrália",
+        "Ao Brasil"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Em que ano a tripulação de Tchkalov voou sobre o Polo Norte até a América?",
+       "a": "Em 1937",
+       "w": [
+        "Em 1903",
+        "Em 1961",
+        "Em 1991"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Em que estado americano Tchkalov pousou depois de cruzar o Polo Norte?",
+       "a": "Em Washington",
+       "w": [
+        "Na Flórida",
+        "No Texas",
+        "Em Nova York"
+       ],
+       "x": "Eles desceram em Vancouver, no estado de Washington, após umas 63 horas no ar. Lá há um monumento ao voo.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Quanto durou, mais ou menos, o voo sem escalas de Tchkalov até a América?",
+      "a": "Umas 63 horas",
+      "w": [
+       "Umas 6 horas",
+       "Umas 16 horas",
+       "Uns 6 dias"
+      ],
+      "x": "O ANT-25 pousou em Vancouver, no estado de Washington. Tchkalov, Baidukov e Beliakov voaram com gelo nas asas e quase sem oxigênio, mas provaram que a rota polar era possível.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "piccard",
+     "e": "🎈",
+     "name": "Auguste Piccard",
+     "fact": "Em 1931, o físico suíço Auguste Piccard subiu de balão a quase 16 km: foi a primeira pessoa na estratosfera.",
+     "qs": [
+      {
+       "q": "Aonde Auguste Piccard chegou antes de todo mundo?",
+       "a": "À estratosfera",
+       "w": [
+        "À Lua",
+        "Ao topo do Everest",
+        "Ao fundo do oceano"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Por que Piccard sobreviveu a 16 km de altura?",
+       "a": "Voava numa cabine hermética",
+       "w": [
+        "Usava máscara de oxigênio",
+        "Usava escafandro",
+        "Lá é quente"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que Jacques, filho de Auguste Piccard, fez em 1960?",
+       "a": "Desceu à fossa das Marianas",
+       "w": [
+        "Voou até a Lua",
+        "Subiu o Everest",
+        "Chegou ao Polo Sul"
+       ],
+       "x": "Jacques Piccard e Don Walsh desceram no Trieste, uma nave projetada pelo pai.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Que personagem de quadrinhos foi inspirado em Auguste Piccard?",
+      "a": "O professor Girassol, de \"Tintim\"",
+      "w": [
+       "O doutor Watson",
+       "O capitão Nemo",
+       "O Tio Patinhas"
+      ],
+      "x": "O desenhista belga Hergé criou o distraído professor Girassol a partir de Piccard. E o filho de Auguste, Jacques Piccard, desceu ao fundo da Fossa das Marianas em 1960.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Exploradores da natureza",
+   "items": [
+    {
+     "id": "livingstone",
+     "e": "🌊",
+     "name": "David Livingstone",
+     "fact": "O escocês David Livingstone explorou a África por 30 anos. Em 1855 foi o primeiro europeu a ver a grande cachoeira do rio Zambeze.",
+     "qs": [
+      {
+       "q": "Que nome Livingstone deu à cachoeira do rio Zambeze?",
+       "a": "Vitória",
+       "w": [
+        "Niágara",
+        "Ángel",
+        "Iguaçu"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem encontrou o desaparecido Livingstone em 1871 com a frase \"Doutor Livingstone, eu presumo?\"",
+       "a": "O jornalista Henry Stanley",
+       "w": [
+        "A rainha Vitória",
+        "Júlio Verne",
+        "Charles Darwin"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Contra o que David Livingstone lutava?",
+       "a": "Contra o tráfico de escravos",
+       "w": [
+        "Contra os mapas",
+        "Contra as ferrovias",
+        "Contra a caça às baleias"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Como os moradores locais chamam as Cataratas Vitória?",
+      "a": "Mosi-oa-Tunya, \"a fumaça que troveja\"",
+      "w": [
+       "\"Água grande\"",
+       "\"Lágrimas de deus\"",
+       "\"Cavalo branco\""
+      ],
+      "x": "A névoa da cachoeira sobe centenas de metros, e a nuvem é vista a dezenas de quilômetros. Livingstone a batizou em homenagem à sua rainha.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "humboldt",
+     "e": "🌿",
+     "name": "Alexander von Humboldt",
+     "fact": "O cientista alemão Alexander von Humboldt explorou a América do Sul por cinco anos. Uma corrente, um pinguim e centenas de lugares têm o nome dele.",
+     "qs": [
+      {
+       "q": "Que continente Humboldt explorou por cinco anos?",
+       "a": "A América do Sul",
+       "w": [
+        "A Austrália",
+        "A Antártida",
+        "A África"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que tem o nome de Humboldt perto da costa do Peru?",
+       "a": "Uma corrente fria",
+       "w": [
+        "Um vulcão",
+        "Um deserto",
+        "Uma ilha"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que ave leva o nome de Humboldt?",
+       "a": "Um pinguim",
+       "w": [
+        "Uma águia",
+        "Um avestruz",
+        "Um papagaio"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Que vulcão Humboldt escalou em 1802, batendo o recorde de altura humana?",
+      "a": "O Chimborazo",
+      "w": [
+       "O Cotopaxi",
+       "O Kilimanjaro",
+       "O Etna"
+      ],
+      "x": "Sem equipamento de alpinismo, Humboldt e seus companheiros subiram a quase 5.900 m. Ele foi o primeiro a mostrar que as plantas mudam com a altitude, assim como do equador aos polos. Nos rios da Amazônia ele chegou a ser barrado pelas autoridades portuguesas, que o acharam um espião.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pfeiffer",
+     "e": "🧳",
+     "name": "Ida Pfeiffer",
+     "fact": "No século XIX, a austríaca Ida Pfeiffer deu duas voltas ao mundo — sozinha e com pouco dinheiro, numa época em que as mulheres quase não viajavam.",
+     "qs": [
+      {
+       "q": "Por que Ida Pfeiffer é famosa?",
+       "a": "Deu duas voltas ao mundo sozinha",
+       "w": [
+        "Voou no primeiro balão",
+        "Descobriu a Antártida",
+        "Subiu o Everest"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "De que país era Ida Pfeiffer?",
+       "a": "Da Áustria",
+       "w": [
+        "Da Inglaterra",
+        "Dos Estados Unidos",
+        "Da França"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que Ida Pfeiffer trazia para os museus?",
+       "a": "Insetos e plantas",
+       "w": [
+        "Armaduras",
+        "Moedas antigas",
+        "Máquinas a vapor"
+       ],
+       "x": "Os museus de Viena e Berlim compravam suas coleções, e com esse dinheiro ela pagava a viagem seguinte.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Quantos anos Ida Pfeiffer tinha ao partir para sua primeira grande viagem?",
+      "a": "44",
+      "w": [
+       "15",
+       "20",
+       "70"
+      ],
+      "x": "Depois de criar os filhos, em 1842 ela foi à Terra Santa e depois rodou o mundo — começando pelo Rio de Janeiro. Seus livros foram traduzidos para sete línguas, e com o que ganhava ela pagava novas viagens.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "speke",
+     "e": "🏞️",
+     "name": "John Speke",
+     "fact": "Em 1858, o inglês John Speke chegou a um lago enorme e o chamou de Vitória. Ele achava que era a nascente do Nilo — e estava certo.",
+     "qs": [
+      {
+       "q": "O que John Speke e Richard Burton procuravam na África?",
+       "a": "A nascente do Nilo",
+       "w": [
+        "O tesouro dos faraós",
+        "As minas do rei Salomão",
+        "O Pé-Grande"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que lago John Speke apontou como nascente do Nilo?",
+       "a": "O lago Vitória",
+       "w": [
+        "O Tanganica",
+        "O Chade",
+        "O Baikal"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Em que continente John Speke procurou a nascente do Nilo?",
+       "a": "Na África",
+       "w": [
+        "Na Ásia",
+        "Na América",
+        "Na Austrália"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Com quem John Speke discutiu sobre a nascente do Nilo?",
+      "a": "Com Richard Burton",
+      "w": [
+       "Com David Livingstone",
+       "Com Henry Stanley",
+       "Com Charles Darwin"
+      ],
+      "x": "Burton achava que a nascente era o Tanganica e acusava Speke de pressa. Os dois iam debater em público em 1864, mas na véspera Speke morreu num acidente de caça. Stanley provou depois que Speke tinha razão. Burton, aliás, viveu anos como cônsul em Santos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "bingham",
+     "e": "⛰️",
+     "name": "Hiram Bingham",
+     "fact": "Em 1911, o americano Hiram Bingham mostrou ao mundo Machu Picchu, uma cidade inca no alto dos Andes.",
+     "qs": [
+      {
+       "q": "Que cidade inca Hiram Bingham mostrou ao mundo?",
+       "a": "Machu Picchu",
+       "w": [
+        "Tenochtitlán",
+        "Chichén Itzá",
+        "Petra"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Em que país fica Machu Picchu?",
+       "a": "No Peru",
+       "w": [
+        "No México",
+        "No Chile",
+        "No Brasil"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Com que herói do cinema Hiram Bingham se parece, de chapéu?",
+       "a": "Com Indiana Jones",
+       "w": [
+        "Com James Bond",
+        "Com Harry Potter",
+        "Com Robin Hood"
+       ],
+       "x": "Um professor alto, de chapéu, procurou uma cidade perdida. Muitos acham que ele ajudou a inspirar Indiana Jones.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Quem levou Bingham até Machu Picchu?",
+      "a": "Camponeses do lugar",
+      "w": [
+       "Um monge espanhol",
+       "Ele a viu de um avião",
+       "O cachorro dele"
+      ],
+      "x": "Machu Picchu nunca esteve de fato \"perdida\": famílias de camponeses viviam e plantavam nos seus terraços. O lavrador Melchor Arteaga guiou Bingham até lá em troca de uns trocados.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "kingsley",
+     "e": "🐟",
+     "name": "Mary Kingsley",
+     "fact": "Na década de 1890, a inglesa Mary Kingsley viajou pela África Ocidental juntando peixes e insetos para o Museu Britânico.",
+     "qs": [
+      {
+       "q": "Que região Mary Kingsley explorou?",
+       "a": "A África Ocidental",
+       "w": [
+        "A Sibéria",
+        "O Alasca",
+        "A Austrália"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que Mary Kingsley juntava para o Museu Britânico?",
+       "a": "Peixes e insetos",
+       "w": [
+        "Ouro",
+        "Marfim",
+        "Ovos de aves"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Em que Mary Kingsley viajava pelos rios da África?",
+       "a": "De canoa",
+       "w": [
+        "De iate",
+        "De balsa a vapor",
+        "Numa jangada de gelo"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "O que salvou Mary Kingsley quando ela caiu numa armadilha com estacas?",
+      "a": "Sua saia longa e grossa",
+      "w": [
+       "Sua mochila",
+       "Seu capacete",
+       "Seu cachorro"
+      ],
+      "x": "Kingsley andava pela mata sempre de saia longa, como uma inglesa bem-comportada. Segundo ela, as dobras grossas da saia a livraram das estacas.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Mais alto, mais fundo, mais longe",
+   "items": [
+    {
+     "id": "messner",
+     "e": "🧗",
+     "name": "Reinhold Messner",
+     "fact": "O italiano Reinhold Messner é um dos maiores alpinistas da história. Em 1978 ele e Peter Habeler foram os primeiros a subir o Everest sem cilindros de oxigênio.",
+     "qs": [
+      {
+       "q": "O que Reinhold Messner e Peter Habeler fizeram pela primeira vez no Everest em 1978?",
+       "a": "Subiram sem cilindros de oxigênio",
+       "w": [
+        "Desceram de paraquedas",
+        "Passaram a noite no topo",
+        "Subiram com um cachorro"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quantas montanhas da Terra passam de 8.000 metros?",
+       "a": "14",
+       "w": [
+        "1",
+        "5",
+        "50"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que criatura lendária Reinhold Messner procurou e descreveu?",
+       "a": "O yeti",
+       "w": [
+        "O unicórnio",
+        "A sereia",
+        "O dragão"
+       ],
+       "x": "No livro, Messner concluiu que o que as pessoas viam era na verdade o urso-pardo-tibetano.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Que continente Reinhold Messner e Arved Fuchs cruzaram a pé entre 1989 e 1990?",
+      "a": "Antártida",
+      "w": [
+       "África",
+       "Oceania",
+       "América do Sul"
+      ],
+      "x": "Eles percorreram mais de 2.000 quilômetros de esqui, passando pelo Polo Sul, sem cachorros nem motores. Em 1980 Messner subiu o Everest de novo, dessa vez sozinho.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cousteau",
+     "e": "🤿",
+     "name": "Jacques Cousteau",
+     "fact": "O francês Jacques Cousteau mostrou o mundo submarino a milhões de pessoas. Fazia filmes e navegava no Calypso. Em 1982 e 1983 explorou a Amazônia.",
+     "qs": [
+      {
+       "q": "O que Jacques Cousteau explorava?",
+       "a": "O mundo submarino",
+       "w": [
+        "Os vulcões",
+        "As pirâmides",
+        "O espaço"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como se chamava o famoso navio de Jacques Cousteau?",
+       "a": "Calypso",
+       "w": [
+        "Nautilus",
+        "Beagle",
+        "Kon-Tiki"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que Jacques Cousteau sempre usava na cabeça?",
+       "a": "Um gorro vermelho",
+       "w": [
+        "Um chapéu branco",
+        "Uma cartola preta",
+        "Um chapéu de palha"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Que prêmio o filme de Cousteau «O Mundo do Silêncio» ganhou em Cannes em 1956?",
+      "a": "A Palma de Ouro",
+      "w": [
+       "O Leão de Ouro",
+       "O Urso de Ouro",
+       "O Globo de Ouro"
+      ],
+      "x": "Por quase meio século foi o único documentário com o prêmio máximo de Cannes. O seguinte foi «Fahrenheit 11 de Setembro», em 2004. O filme de Cousteau também ganhou um Oscar.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "slocum",
+     "e": "⛵",
+     "name": "Joshua Slocum",
+     "fact": "Joshua Slocum foi o primeiro a dar a volta ao mundo sozinho. Navegou de 1895 a 1898 no Spray, um barco velho que ele mesmo reconstruiu.",
+     "qs": [
+      {
+       "q": "O que Joshua Slocum fez pela primeira vez na história?",
+       "a": "A volta ao mundo sozinho",
+       "w": [
+        "A travessia a nado do canal da Mancha",
+        "A chegada ao Polo Norte",
+        "A primeira visita à Antártida"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quanto durou mais ou menos a volta ao mundo de Joshua Slocum sozinho?",
+       "a": "Três anos",
+       "w": [
+        "Três semanas",
+        "Oitenta dias",
+        "Dez anos"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como se chamava o barco de Joshua Slocum?",
+       "a": "Spray",
+       "w": [
+        "Fram",
+        "Kon-Tiki",
+        "Pilgrim"
+       ],
+       "x": "O nome quer dizer «borrifo». Slocum reconstruiu sozinho o velho barco, que apodrecia num campo.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Como Joshua Slocum protegeu o barco de visitantes noturnos na Terra do Fogo?",
+      "a": "Espalhou tachinhas no convés",
+      "w": [
+       "Levou um cão bravo",
+       "Pendurou redes em volta",
+       "Passou piche nos costados"
+      ],
+      "x": "Assaltantes descalços subiram a bordo no escuro, pisaram nas pontas e pularam na água aos gritos. Ele conta isso no livro «Sozinho ao Redor do Mundo».",
+      "lv": 4
+     }
+    },
+    {
+     "id": "heyerdahl",
+     "e": "🌾",
+     "name": "Thor Heyerdahl",
+     "fact": "O norueguês Thor Heyerdahl testava lendas antigas na prática. Em 1970 cruzou o Atlântico em um barco de papiro, o Ra II.",
+     "qs": [
+      {
+       "q": "De que era feito o barco Ra, de Thor Heyerdahl?",
+       "a": "De papiro",
+       "w": [
+        "De aço",
+        "De vidro",
+        "De gelo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que Thor Heyerdahl queria provar com a viagem do Ra?",
+       "a": "Os antigos podiam cruzar oceanos",
+       "w": [
+        "Existe mais um continente",
+        "O papiro é mais forte que o ferro",
+        "A vela é mais rápida que o motor"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De que país era Thor Heyerdahl?",
+       "a": "Da Noruega",
+       "w": [
+        "Da Dinamarca",
+        "Da Islândia",
+        "Da Holanda"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Por que Thor Heyerdahl queimou o seu barco de junco Tigris em 1978?",
+      "a": "Em protesto contra a guerra",
+      "w": [
+       "Para pedir socorro",
+       "Por um costume antigo",
+       "Porque entrava água"
+      ],
+      "x": "As guerras em volta do mar Vermelho não deixavam o barco seguir, então a tripulação o queimou no Djibuti e escreveu uma carta à ONU. Heyerdahl sempre viajava com gente de vários países para mostrar que era possível conviver.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "konyukhov",
+     "e": "🎈",
+     "name": "Fiódor Koniúkhov",
+     "fact": "O russo Fiódor Koniúkhov deu a volta ao mundo a vela, subiu o Everest e cruzou oceanos a remo. Em 2016 contornou a Terra sozinho em um balão.",
+     "qs": [
+      {
+       "q": "Como Fiódor Koniúkhov deu a volta à Terra sozinho em 2016?",
+       "a": "De balão",
+       "w": [
+        "De helicóptero",
+        "De asa-delta",
+        "De dirigível"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quantos dias durou a volta ao mundo de balão de Fiódor Koniúkhov?",
+       "a": "11",
+       "w": [
+        "3",
+        "40",
+        "80"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Em que Fiódor Koniúkhov atravessou sozinho o Atlântico e o Pacífico?",
+       "a": "Num barco a remo",
+       "w": [
+        "Num pedalinho",
+        "Numa jangada",
+        "Num submarino"
+       ],
+       "x": "Ele cruzou o Atlântico remando em 46 dias e o Pacífico, do Chile à Austrália, em 160.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "De quem era o recorde da volta ao mundo de balão sozinho que Fiódor Koniúkhov bateu?",
+      "a": "De Steve Fossett",
+      "w": [
+       "De Richard Branson",
+       "De Bertrand Piccard",
+       "De Charles Lindbergh"
+      ],
+      "x": "O americano Steve Fossett contornou a Terra em 2002 em mais de 13 dias. Os dois saíram da Austrália, e Koniúkhov também pousou lá.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baumgartner",
+     "e": "🪂",
+     "name": "Felix Baumgartner",
+     "fact": "Em 2012 o austríaco Felix Baumgartner saltou de paraquedas da estratosfera, a uns 39 quilômetros de altura. Na queda, passou a velocidade do som.",
+     "qs": [
+      {
+       "q": "De que altura Felix Baumgartner saltou em 2012?",
+       "a": "Uns 39 quilômetros",
+       "w": [
+        "4 quilômetros",
+        "12 quilômetros",
+        "400 quilômetros"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que Felix Baumgartner ultrapassou em queda livre?",
+       "a": "A velocidade do som",
+       "w": [
+        "A velocidade da luz",
+        "A velocidade da Lua",
+        "A velocidade de um foguete"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que levou Felix Baumgartner até a estratosfera?",
+       "a": "Um balão de hélio",
+       "w": [
+        "Um foguete",
+        "Uma asa-delta",
+        "Uma mochila a jato"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Quem saltou em 2014 de ainda mais alto que Felix Baumgartner?",
+      "a": "Alan Eustace",
+      "w": [
+       "Elon Musk",
+       "Tom Cruise",
+       "Jeff Bezos"
+      ],
+      "x": "Eustace, um executivo do Google, saltou de mais de 41 quilômetros quase sem publicidade. Subiu pendurado no balão com um traje espacial, sem cápsula.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Rumo ao desconhecido",
+   "items": [
+    {
+     "id": "orellana",
+     "e": "🛶",
+     "name": "Francisco de Orellana",
+     "fact": "Em 1541 e 1542 o espanhol Francisco de Orellana foi o primeiro europeu a descer o Amazonas, de perto dos Andes até o oceano.",
+     "qs": [
+      {
+       "q": "Que rio Francisco de Orellana percorreu antes de qualquer outro europeu?",
+       "a": "O Amazonas",
+       "w": [
+        "O São Francisco",
+        "O Mississippi",
+        "O Paraná"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem inspirou o nome do rio Amazonas?",
+       "a": "Guerreiras da mitologia",
+       "w": [
+        "Uma rainha espanhola",
+        "A filha do capitão",
+        "Uma deusa da chuva"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De que país era Francisco de Orellana?",
+       "a": "Da Espanha",
+       "w": [
+        "Do Brasil",
+        "Da Inglaterra",
+        "Da França"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "O que procurava a expedição da qual Francisco de Orellana se separou?",
+      "a": "O Eldorado e a canela",
+      "w": [
+       "As nascentes do Nilo",
+       "Um caminho para o Ártico",
+       "A ilha de Páscoa"
+      ],
+      "x": "Os homens de Gonzalo Pizarro passavam fome na selva, e Orellana foi na frente buscar comida. Não conseguiu voltar contra a corrente e seguiu até o Atlântico. Os espanhóis contaram que no caminho lutaram com mulheres guerreiras.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "laperouse",
+     "e": "🚢",
+     "name": "La Pérouse",
+     "fact": "Em 1785 o francês La Pérouse saiu para explorar o Pacífico com dois navios. No caminho parou em Santa Catarina. Em 1788 a expedição deixou a Austrália e sumiu.",
+     "qs": [
+      {
+       "q": "O que aconteceu com a expedição de La Pérouse em 1788?",
+       "a": "Ela desapareceu",
+       "w": [
+        "Ela descobriu a Antártida",
+        "Ela voltou com ouro",
+        "Piratas a capturaram"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que duas ilhas são separadas pelo estreito de La Pérouse?",
+       "a": "Sacalina e Hokkaido",
+       "w": [
+        "Sicília e Malta",
+        "Cuba e Haiti",
+        "Java e Sumatra"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Que homem famoso, como contam, quis ir quando jovem com La Pérouse e não foi escolhido?",
+       "a": "Napoleão",
+       "w": [
+        "Mozart",
+        "Voltaire",
+        "Robespierre"
+       ],
+       "x": "Um colega contou que o cadete Bonaparte, de 16 anos, estava na lista. Os dois navios se perderam, então ele teve sorte.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Segundo a lenda, que rei perguntou por La Pérouse pouco antes de ser executado?",
+      "a": "Luís XVI",
+      "w": [
+       "Carlos I",
+       "Luís XIV",
+       "Henrique VIII"
+      ],
+      "x": "Luís XVI tinha ajudado a planejar a viagem. Os destroços dos navios, a Boussole e a Astrolabe, só foram achados no século XIX, perto da ilha de Vanikoro.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baret",
+     "e": "🌺",
+     "name": "Jeanne Baret",
+     "fact": "Jeanne Baret foi a primeira mulher a dar a volta ao mundo. Para embarcar, ela se disfarçou de homem. Passou até pelo Rio de Janeiro.",
+     "qs": [
+      {
+       "q": "Por que Jeanne Baret se disfarçou de homem em 1766?",
+       "a": "Mulheres não podiam embarcar",
+       "w": [
+        "Tinha perdido uma aposta",
+        "Era espiã do rei",
+        "A roupa de homem era mais quente"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Qual era o trabalho de Jeanne Baret na volta ao mundo?",
+       "a": "Ajudante de um botânico",
+       "w": [
+        "Ajudante de cozinha",
+        "Médica de bordo",
+        "Timoneira"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que Jeanne Baret foi a primeira mulher a fazer?",
+       "a": "Dar a volta ao mundo",
+       "w": [
+        "Subir o Mont Blanc",
+        "Cruzar o mar voando",
+        "Chegar a um polo"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Que planta de cores vivas tem o nome do chefe da expedição de Jeanne Baret?",
+      "a": "Buganvília",
+      "w": [
+       "Magnólia",
+       "Camélia",
+       "Begônia"
+      ],
+      "x": "O chefe era Louis Antoine de Bougainville. Baret colhia plantas com Philibert Commerson, e a buganvília foi encontrada perto do Rio de Janeiro. Mais tarde a coroa francesa deu a ela uma pensão.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lewisclark",
+     "e": "🦅",
+     "name": "Lewis e Clark",
+     "fact": "Entre 1804 e 1806 Meriwether Lewis e William Clark cruzaram a América do Norte até o Pacífico e voltaram.",
+     "qs": [
+      {
+       "q": "A que oceano chegou a expedição de Lewis e Clark?",
+       "a": "Ao Pacífico",
+       "w": [
+        "Ao Índico",
+        "Ao Ártico",
+        "Ao Antártico"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que presidente dos Estados Unidos enviou a expedição de Lewis e Clark?",
+       "a": "Thomas Jefferson",
+       "w": [
+        "Abraham Lincoln",
+        "George Washington",
+        "Theodore Roosevelt"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Para que lado partiu a expedição de Lewis e Clark pela América?",
+       "a": "Para o oeste",
+       "w": [
+        "Para o leste",
+        "Para o norte",
+        "Para o sul"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Quem ajudou Lewis e Clark como intérprete, com um bebê nas costas?",
+      "a": "Sacagawea",
+      "w": [
+       "Pocahontas",
+       "Calamity Jane",
+       "Hiawatha"
+      ],
+      "x": "Sacagawea, do povo shoshone, tinha uns 16 anos. A tribo a quem pediram cavalos era chefiada pelo irmão dela. Ao ver uma mulher com um bebê, os povos indígenas entendiam que o grupo vinha em paz.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "franklin",
+     "e": "🧊",
+     "name": "Expedição de Franklin",
+     "fact": "Em 1845 John Franklin partiu com os navios Erebus e Terror em busca da Passagem do Noroeste. Os 129 homens morreram.",
+     "qs": [
+      {
+       "q": "O que a expedição de John Franklin procurava em 1845?",
+       "a": "A Passagem do Noroeste",
+       "w": [
+        "O polo sul magnético",
+        "A Atlântida perdida",
+        "O ouro do Alasca"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chamavam os navios da expedição perdida de John Franklin?",
+       "a": "Erebus e Terror",
+       "w": [
+        "Niña e Pinta",
+        "Trinidad e Victoria",
+        "Boussole e Astrolabe"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Que comida pode ter envenenado com chumbo os marinheiros de Franklin?",
+       "a": "As conservas",
+       "w": [
+        "Os biscoitos",
+        "O peixe salgado",
+        "As nozes"
+       ],
+       "x": "As latas foram soldadas com chumbo às pressas. Hoje se discute se essa foi a causa principal das mortes.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Os relatos de quem ajudaram a achar os navios de Franklin 170 anos depois?",
+      "a": "Dos inuítes",
+      "w": [
+       "Dos baleeiros",
+       "Dos piratas",
+       "Dos vikings"
+      ],
+      "x": "Os inuítes contaram de geração em geração onde um grande navio tinha afundado. O Erebus foi achado em 2014, e o Terror, em 2016, muito bem conservado na água gelada.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "arsenyev",
+     "e": "🐅",
+     "name": "Vladímir Arsêniev",
+     "fact": "No começo do século XX Vladímir Arsêniev explorou as florestas selvagens do Extremo Oriente russo, terra do tigre-siberiano. Contou as viagens em livros.",
+     "qs": [
+      {
+       "q": "Que região selvagem Vladímir Arsêniev explorou?",
+       "a": "O Extremo Oriente russo",
+       "w": [
+        "As Montanhas Rochosas",
+        "O Saara",
+        "O Pantanal"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como se chamava o caçador e guia do livro de Vladímir Arsêniev?",
+       "a": "Dersu Uzala",
+       "w": [
+        "Chingachgook",
+        "Queequeg",
+        "Tenzing Norgay"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Que grande predador chegava perto do grupo de Vladímir Arsêniev?",
+       "a": "O tigre",
+       "w": [
+        "O leão",
+        "A onça",
+        "O urso-polar"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Que diretor ganhou o Oscar com um filme baseado no livro de Vladímir Arsêniev?",
+      "a": "Akira Kurosawa",
+      "w": [
+       "Andrei Tarkóvski",
+       "Steven Spielberg",
+       "Ingmar Bergman"
+      ],
+      "x": "«Dersu Uzala» foi um filme conjunto da União Soviética e do Japão. Saiu em 1975 e ganhou o Oscar de melhor filme em língua estrangeira. O papel principal foi de Maxim Munzuk, um ator de Tuva.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Caminhos de grandes viagens",
+   "n": 1,
+   "items": [
+    {
+     "id": "silkroad",
+     "e": "🐫",
+     "name": "A Rota da Seda",
+     "fact": "A Rota da Seda era uma rede de caminhos de caravanas da China até o Mediterrâneo. Por ela viajavam seda, especiarias e papel, e também ideias novas.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "De que país vinha a seda da Rota da Seda?",
+       "a": "Da China",
+       "w": [
+        "Do Egito",
+        "Da Grécia",
+        "Da Suécia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que animais levavam a carga pelos desertos da Rota da Seda?",
+       "a": "Camelos",
+       "w": [
+        "Elefantes",
+        "Lhamas",
+        "Renas"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Quem tornou popular no século XIX o nome \"Rota da Seda\"?",
+      "a": "O geógrafo Richthofen",
+      "w": [
+       "O mercador Marco Polo",
+       "O imperador da China",
+       "O arqueólogo Schliemann"
+      ],
+      "lv": 4,
+      "x": "O geógrafo alemão Ferdinand von Richthofen usou o nome em 1877. Os antigos mercadores não o conheciam."
+     }
+    },
+    {
+     "id": "caravanserai",
+     "e": "🏕️",
+     "name": "Caravançarai",
+     "fact": "O caravançarai era uma pousada para caravanas. Atrás dos muros grossos os mercadores descansavam, davam comida aos camelos e trocavam notícias.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Para quem se construíam os caravançarais?",
+       "a": "Para mercadores em viagem",
+       "w": [
+        "Para os reis",
+        "Para os marinheiros",
+        "Para os estudantes"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que havia no meio de um caravançarai?",
+       "a": "Um grande pátio",
+       "w": [
+        "Uma torre alta",
+        "Um jardim florido",
+        "Um banho público"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "A que distância um do outro ficavam em geral os caravançarais?",
+      "a": "A um dia de caminho",
+      "w": [
+       "A uma hora de caminho",
+       "A uma semana de caminho",
+       "A um mês de caminho"
+      ],
+      "lv": 4,
+      "x": "Uma caravana fazia uns 30 ou 40 quilômetros por dia, e no fim da tarde encontrava muros e água."
+     }
+    },
+    {
+     "id": "orientexpress",
+     "e": "🚂",
+     "name": "O Expresso do Oriente",
+     "fact": "Desde 1883 o Expresso do Oriente levava passageiros de Paris rumo a Istambul. Um livro de Agatha Christie tornou o trem de luxo ainda mais famoso.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "De que cidade saía o Expresso do Oriente?",
+       "a": "De Paris",
+       "w": [
+        "De Moscou",
+        "De Madri",
+        "Do Cairo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem escreveu um romance sobre um assassinato no Expresso do Oriente?",
+       "a": "Agatha Christie",
+       "w": [
+        "Arthur Conan Doyle",
+        "Júlio Verne",
+        "Edgar Allan Poe"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "O que parou o Expresso do Oriente por vários dias em 1929?",
+      "a": "A neve",
+      "w": [
+       "Um incêndio",
+       "Uma enchente",
+       "Um roubo"
+      ],
+      "lv": 4,
+      "x": "O trem ficou preso na Turquia, e os passageiros esperaram ajuda por uns cinco dias. O caso inspirou Agatha Christie."
+     }
+    },
+    {
+     "id": "transsib",
+     "e": "🛤️",
+     "name": "A Transiberiana",
+     "fact": "A Transiberiana é a linha de trem mais longa do mundo. De Moscou a Vladivostok são 9.288 quilômetros, quase uma semana de viagem.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Que cidades a Transiberiana liga?",
+       "a": "Moscou e Vladivostok",
+       "w": [
+        "Paris e Istambul",
+        "Kiev e Varsóvia",
+        "Pequim e Délhi"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quanto tempo mais ou menos o trem leva para percorrer toda a Transiberiana?",
+       "a": "Uma semana",
+       "w": [
+        "Um dia",
+        "Um mês",
+        "Meio ano"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Como os trens atravessavam o lago Baikal antes de haver trilhos em volta?",
+      "a": "Numa balsa quebra-gelo",
+      "w": [
+       "Por uma ponte comprida",
+       "Por um túnel",
+       "Pendurados num dirigível"
+      ],
+      "lv": 4,
+      "x": "A balsa «Baikal» levava os vagões, e num inverno puseram os trilhos direto no gelo."
+     }
+    },
+    {
+     "id": "camino",
+     "e": "🥾",
+     "name": "O Caminho de Santiago",
+     "fact": "Há mais de mil anos peregrinos andam até a cidade espanhola de Santiago de Compostela. Setas amarelas e conchas mostram a direção.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Em que país termina o Caminho de Santiago?",
+       "a": "Na Espanha",
+       "w": [
+        "Na Itália",
+        "Na Grécia",
+        "Na Alemanha"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que sinal marca o Caminho de Santiago?",
+       "a": "Uma concha",
+       "w": [
+        "Uma coroa",
+        "Uma âncora",
+        "Uma ferradura"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que escritor brasileiro contou sua caminhada até Santiago no livro O Diário de um Mago?",
+      "a": "Paulo Coelho",
+      "w": [
+       "Jorge Amado",
+       "Ariano Suassuna",
+       "Luis Fernando Verissimo"
+      ],
+      "lv": 4,
+      "x": "O livro saiu em 1987, e muitos brasileiros quiseram seguir a rota. Para ganhar o certificado é preciso andar ao menos 100 quilômetros."
+     }
+    },
+    {
+     "id": "route66",
+     "e": "🛣️",
+     "name": "A Rota 66",
+     "fact": "Em 1926 a Rota 66 ligou Chicago a Los Angeles. A estrada de quase quatro mil quilômetros ganhou o apelido de «estrada-mãe».",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Em que país fica a Rota 66?",
+       "a": "Nos Estados Unidos",
+       "w": [
+        "No Canadá",
+        "Na Austrália",
+        "No México"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que filme da Pixar se inspirou na Rota 66?",
+       "a": "Carros",
+       "w": [
+        "Up",
+        "Procurando Nemo",
+        "Ratatouille"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que escritor chamou a Rota 66 de «estrada-mãe»?",
+      "a": "John Steinbeck",
+      "w": [
+       "Mark Twain",
+       "Jack London",
+       "Ernest Hemingway"
+      ],
+      "lv": 4,
+      "x": "Em As Vinhas da Ira famílias fogem por ela da seca e da poeira rumo à Califórnia."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "O que os viajantes usam",
+   "n": 1,
+   "items": [
+    {
+     "id": "sextant",
+     "e": "📐",
+     "name": "Sextante",
+     "fact": "Com o sextante os marinheiros mediam a que altura estava o Sol ou uma estrela sobre o horizonte. Assim calculavam a distância até a linha do Equador.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "A altura de que os marinheiros mediam com o sextante?",
+       "a": "Do Sol e das estrelas",
+       "w": [
+        "Das ondas e da espuma",
+        "Do mastro",
+        "Do farol"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que estrela mostrava aos marinheiros onde ficava o norte?",
+       "a": "A Polar",
+       "w": [
+        "Sirius",
+        "O Sol",
+        "Vega"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "O que era preciso saber com exatidão para achar a longitude no mar?",
+      "a": "A hora",
+      "w": [
+       "A profundidade",
+       "A temperatura",
+       "O peso do navio"
+      ],
+      "lv": 4,
+      "x": "No século XVIII o inglês John Harrison fez relógios que não falhavam com o balanço. A longitude saía da diferença de horas."
+     }
+    },
+    {
+     "id": "passport",
+     "e": "🛂",
+     "name": "Passaporte",
+     "fact": "Passaportes como os de hoje surgiram depois da Primeira Guerra Mundial, quando os países combinaram regras comuns. Antes havia salvo-condutos.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "O que se põe no passaporte na fronteira?",
+       "a": "Um carimbo",
+       "w": [
+        "Um selo de carta",
+        "Uma pegada",
+        "Um desenho"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como se chama a permissão para entrar em outro país?",
+       "a": "Visto",
+       "w": [
+        "Cheque",
+        "Bilhete",
+        "Recibo"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "A múmia de que faraó, como contam, ganhou passaporte para ir à França?",
+      "a": "De Ramsés II",
+      "w": [
+       "De Tutancâmon",
+       "De Quéops",
+       "De Aquenáton"
+      ],
+      "lv": 4,
+      "x": "Em 1976 ela foi a Paris para ser tratada de fungos e foi recebida com honras, como um chefe de Estado."
+     }
+    },
+    {
+     "id": "guidebook",
+     "e": "📕",
+     "name": "Guia de viagem",
+     "fact": "Os primeiros guias foram escritos para os antigos gregos e para peregrinos. No século XIX ficaram famosos os livrinhos vermelhos de Karl Baedeker.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "O que se aprende num guia de viagem?",
+       "a": "O que ver numa cidade",
+       "w": [
+        "Como consertar um relógio",
+        "Como curar a tosse",
+        "Como jogar xadrez"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que sobrenome chegou a significar «guia de viagem»?",
+       "a": "Baedeker",
+       "w": [
+        "Cook",
+        "Pullman",
+        "Ritz"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que empresa de pneus dá estrelas a restaurantes em seu guia?",
+      "a": "Michelin",
+      "w": [
+       "Goodyear",
+       "Dunlop",
+       "Pirelli"
+      ],
+      "lv": 3,
+      "x": "Em 1900 os irmãos Michelin davam um livrinho com mapas e oficinas, para as pessoas viajarem mais e gastarem mais pneus."
+     }
+    },
+    {
+     "id": "thomascook",
+     "e": "🧳",
+     "name": "A primeira excursão",
+     "fact": "Em 1841 o inglês Thomas Cook contratou um trem para umas quinhentas pessoas, e assim nasceu a excursão. Mais tarde ele levou gente até para dar a volta ao mundo.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "O que Thomas Cook inventou?",
+       "a": "As excursões organizadas",
+       "w": [
+        "O balão de ar quente",
+        "A bússola",
+        "A mala com rodinhas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que viajaram os primeiros turistas de Thomas Cook?",
+       "a": "De trem",
+       "w": [
+        "De navio a vapor",
+        "De carruagem",
+        "De bicicleta"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Aonde ia o primeiro grupo de Thomas Cook em 1841?",
+      "a": "A um ato contra o álcool",
+      "w": [
+       "A uma corrida de cavalos",
+       "A uma feira de queijos",
+       "À praia"
+      ],
+      "lv": 4,
+      "x": "Cook era contra a bebida e levou as pessoas de Leicester a Loughborough, a apenas 18 quilômetros."
+     }
+    },
+    {
+     "id": "suitcase",
+     "e": "🛄",
+     "name": "Mala com rodinhas",
+     "fact": "A roda e a mala existiam havia muito tempo, mas só se juntaram na década de 1970. Bernard Sadow teve a ideia ao ver um operário empurrar uma máquina pesada sobre rodas.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "O que veio antes: a chegada à Lua ou a mala com rodinhas nas lojas?",
+       "a": "A chegada à Lua",
+       "w": [
+        "A mala com rodinhas",
+        "Na mesma semana",
+        "Não se sabe"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Para que a mala tem rodinhas?",
+       "a": "Para rodar",
+       "w": [
+        "Para ficar mais bonita",
+        "Para não molhar",
+        "Para pesar menos"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Qual era o trabalho de Robert Plath, inventor da mala vertical com alça que estica?",
+      "a": "Piloto de avião",
+      "w": [
+       "Taxista",
+       "Carregador",
+       "Relojoeiro"
+      ],
+      "lv": 4,
+      "x": "No fim dos anos 80 ele a fez para si e para outras tripulações. Os passageiros viram no aeroporto e quiseram uma igual."
+     }
+    },
+    {
+     "id": "timezones_travel",
+     "e": "🌍",
+     "name": "O jet lag",
+     "fact": "Se você cruza depressa vários fusos horários, o corpo continua vivendo na hora antiga. Isso se chama jet lag.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Por que dá sono de dia depois de um voo muito longo?",
+       "a": "O relógio do corpo está desajustado",
+       "w": [
+        "No avião faz muito calor",
+        "O tempo mudou",
+        "Os ouvidos entupiram"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que ajuda o corpo a se acostumar com a nova hora?",
+       "a": "A luz do dia",
+       "w": [
+        "Os óculos escuros",
+        "A música alta",
+        "A água fria"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Para que lado é mais difícil voar para a maioria das pessoas?",
+      "a": "Para o leste",
+      "w": [
+       "Para o oeste",
+       "Para o norte",
+       "Para o sul"
+      ],
+      "lv": 4,
+      "x": "Voando para o leste o dia encurta, e é preciso dormir mais cedo. Para o corpo é mais fácil esticar o dia."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

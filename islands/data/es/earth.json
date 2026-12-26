@@ -1,0 +1,2961 @@
+{
+ "lessons": [
+  {
+   "title": "Dentro del planeta",
+   "items": [
+    {
+     "id": "core",
+     "e": "🔥",
+     "name": "Núcleo de la Tierra",
+     "fact": "En el centro de la Tierra hay un núcleo de hierro y níquel. El núcleo externo es líquido y el interno sólido, aunque allí hace tanto calor como en la superficie del Sol.",
+     "qs": [
+      {
+       "q": "¿De qué está hecho sobre todo el núcleo de la Tierra?",
+       "a": "De hierro y níquel",
+       "w": [
+        "De roca y arena",
+        "De hielo",
+        "De oro"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué el núcleo interno es sólido aunque supera los 5000 °C?",
+       "a": "Lo comprime una presión enorme",
+       "w": [
+        "No hay oxígeno",
+        "Lo enfría el océano",
+        "Es de diamante"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuál de los núcleos de la Tierra es líquido?",
+       "a": "El externo",
+       "w": [
+        "El interno",
+        "Los dos",
+        "Ninguno"
+       ],
+       "x": "El hierro líquido del núcleo externo se mueve y crea el campo magnético. El interno es sólido.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Quién descubrió en 1936 que la Tierra tiene un núcleo interno sólido?",
+      "a": "Inge Lehmann",
+      "w": [
+       "Marie Curie",
+       "Alfred Wegener",
+       "Charles Richter"
+      ],
+      "x": "La sismóloga danesa Inge Lehmann vio ondas sísmicas débiles donde «no debía» haberlas. Las explicó como reflejos en un núcleo sólido dentro del líquido.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "crust",
+     "e": "🪨",
+     "name": "Corteza terrestre",
+     "fact": "La corteza es la capa más fina de la Tierra: 5–10 km bajo los océanos y hasta 70 km bajo las montañas. Debajo está el manto.",
+     "qs": [
+      {
+       "q": "¿Cuál es la capa más fina de la Tierra?",
+       "a": "La corteza",
+       "w": [
+        "El manto",
+        "El núcleo externo",
+        "El núcleo interno"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde se perforó el pozo más profundo del mundo, de más de 12 km?",
+       "a": "En la península de Kola (Rusia)",
+       "w": [
+        "En el Sahara",
+        "En la Antártida",
+        "En Hawái"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Dónde es más gruesa la corteza terrestre?",
+       "a": "Bajo las montañas",
+       "w": [
+        "Bajo el océano",
+        "Bajo los ríos",
+        "Igual en todas partes"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué parte del camino al centro de la Tierra recorrió el pozo superprofundo de Kola?",
+      "a": "Alrededor del 0,2 %",
+      "w": [
+       "Alrededor del 2 %",
+       "Alrededor del 10 %",
+       "Alrededor de una cuarta parte"
+      ],
+      "x": "El pozo llegó a 12 262 m en 1989, y hasta el centro de la Tierra hay unos 6371 km. Abajo había 180 °C en vez de los 100 °C esperados, y se dejó de perforar.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "plates",
+     "e": "🧩",
+     "name": "Placas y Pangea",
+     "fact": "La corteza está dividida en placas que se mueven despacio. Hace unos 300 millones de años todos los continentes formaban el supercontinente Pangea.",
+     "qs": [
+      {
+       "q": "¿Cómo se llamaba el antiguo supercontinente del que salieron todos los continentes?",
+       "a": "Pangea",
+       "w": [
+        "Atlántida",
+        "Hiperbórea",
+        "Lemuria"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quién propuso en 1912 que los continentes se desplazan?",
+       "a": "Alfred Wegener",
+       "w": [
+        "Isaac Newton",
+        "Charles Darwin",
+        "Galileo Galilei"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué se forma al chocar dos placas continentales?",
+       "a": "Montañas",
+       "w": [
+        "Ríos",
+        "Desiertos",
+        "Atolones"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿A qué velocidad se mueven las placas tectónicas?",
+      "a": "Unos centímetros al año",
+      "w": [
+       "Unos metros al día",
+       "Un kilómetro al año",
+       "No se mueven"
+      ],
+      "x": "Las placas avanzan más o menos a la velocidad a la que crecen las uñas. El Atlántico se ensancha 2–3 cm al año, y en millones de años eso son miles de kilómetros.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "magfield",
+     "e": "🧲",
+     "name": "Campo magnético",
+     "fact": "El hierro líquido del núcleo externo crea el campo magnético de la Tierra. Protege al planeta del viento solar y orienta la aguja de la brújula.",
+     "qs": [
+      {
+       "q": "¿Hacia dónde apunta la aguja de una brújula?",
+       "a": "Hacia el norte",
+       "w": [
+        "Siempre al Sol",
+        "A la montaña más cercana",
+        "Al ecuador"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué protege a la Tierra del viento solar?",
+       "a": "El campo magnético",
+       "w": [
+        "La Luna",
+        "Las nubes",
+        "Los océanos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué animales se guían por el campo magnético de la Tierra?",
+       "a": "Las aves migratorias",
+       "w": [
+        "Los topos",
+        "Las moscas",
+        "Los gatos caseros"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué les pasa de vez en cuando a los polos magnéticos de la Tierra?",
+      "a": "Se intercambian",
+      "w": [
+       "Desaparecen para siempre",
+       "Se van al ecuador",
+       "Nada, nunca cambian"
+      ],
+      "x": "Los polos magnéticos norte y sur se intercambian cada varios cientos de miles de años, la última vez hace unos 780 000 años. La huella quedó grabada en la lava del fondo del océano.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "age",
+     "e": "⏳",
+     "name": "Edad de la Tierra",
+     "fact": "La Tierra tiene unos 4500 millones de años. Su edad se mide por la desintegración de elementos radiactivos en rocas y meteoritos.",
+     "qs": [
+      {
+       "q": "¿Cuántos años tiene aproximadamente la Tierra?",
+       "a": "4500 millones",
+       "w": [
+        "6000",
+        "4,5 millones",
+        "45 000 millones"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo averiguan los científicos la edad de las rocas antiguas?",
+       "a": "Por la desintegración de elementos radiactivos",
+       "w": [
+        "Por su color",
+        "Por su olor",
+        "Por su peso"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿En qué capas leen los geólogos la historia de la Tierra?",
+       "a": "En las capas de roca",
+       "w": [
+        "En las capas de nubes",
+        "En las ondas del agua",
+        "En las huellas de ruedas"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Dónde se hallaron los cristales más antiguos de la Tierra, de unos 4400 millones de años?",
+      "a": "En Australia",
+      "w": [
+       "En Groenlandia",
+       "En Canadá",
+       "En la Antártida"
+      ],
+      "x": "Unos diminutos cristales de circón de las colinas Jack Hills, en Australia Occidental, son los pedacitos más antiguos de la Tierra. Sugieren que el planeta tuvo agua muy pronto.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "mohs",
+     "e": "💎",
+     "name": "Escala de Mohs",
+     "fact": "La escala de Mohs ordena la dureza de los minerales del 1 al 10: cada mineral raya a los de abajo. El talco es 1 y el diamante 10.",
+     "qs": [
+      {
+       "q": "¿Qué mide la escala de Mohs?",
+       "a": "La dureza de los minerales",
+       "w": [
+        "La fuerza de los terremotos",
+        "La fuerza del viento",
+        "El brillo de las estrellas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué mineral es el más blando de la escala de Mohs?",
+       "a": "El talco",
+       "w": [
+        "El cuarzo",
+        "El granito",
+        "El topacio"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué número tiene el diamante en la escala de Mohs?",
+       "a": "10",
+       "w": [
+        "1",
+        "5",
+        "100"
+       ],
+       "x": "Es el mineral natural más duro. El talco es el 1 y se raya con la uña.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cuál de estos minerales de la escala de Mohs raya el vidrio de una ventana?",
+      "a": "El cuarzo",
+      "w": [
+       "El talco",
+       "El yeso",
+       "La calcita"
+      ],
+      "x": "El vidrio tiene una dureza de unos 5,5. El cuarzo (7) lo raya, pero el yeso (2), la calcita (3) y el talco (1) no. Por eso la arena, casi toda de cuarzo, raya cristales y gafas.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Volcanes",
+   "items": [
+    {
+     "id": "ringoffire",
+     "e": "🌋",
+     "name": "Cinturón de Fuego",
+     "fact": "Alrededor del océano Pacífico se extiende el Cinturón de Fuego, una franja de volcanes y terremotos de unos 40 000 km.",
+     "qs": [
+      {
+       "q": "¿Alrededor de qué océano está el Cinturón de Fuego?",
+       "a": "El Pacífico",
+       "w": [
+        "El Atlántico",
+        "El Índico",
+        "El Ártico"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué parte de los volcanes activos de la Tierra está en el Cinturón de Fuego?",
+       "a": "Unas tres cuartas partes",
+       "w": [
+        "Una décima parte",
+        "La mitad",
+        "Todos sin excepción"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué volcán del Cinturón de Fuego está cerca de la Ciudad de México?",
+       "a": "El Popocatépetl",
+       "w": [
+        "El Teide",
+        "El Vesubio",
+        "El Etna"
+       ],
+       "x": "Su nombre náhuatl significa «montaña que humea». Mide más de 5400 metros y sigue activo.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué hay tantos volcanes en el Cinturón de Fuego?",
+      "a": "Las placas oceánicas se hunden bajo las vecinas",
+      "w": [
+       "El clima es más cálido",
+       "El aire es más fino",
+       "Caen meteoritos"
+      ],
+      "x": "Una pesada placa oceánica se hunde bajo su vecina y se funde en las profundidades. El magma sube y alimenta los volcanes de Japón, Kamchatka, los Andes y Alaska.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "krakatoa",
+     "e": "💥",
+     "name": "Krakatoa",
+     "fact": "En 1883 el volcán Krakatoa, en Indonesia, estalló con tal fuerza que desapareció la mayor parte de la isla. Fue el sonido más fuerte de la historia.",
+     "qs": [
+      {
+       "q": "¿En qué país está el volcán Krakatoa?",
+       "a": "Indonesia",
+       "w": [
+        "Italia",
+        "Islandia",
+        "México"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué es famosa la erupción del Krakatoa de 1883?",
+       "a": "Fue el sonido más fuerte de la historia",
+       "w": [
+        "Creó un continente",
+        "Tapó el Sol un año",
+        "Ocurrió bajo la Antártida"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama la isla volcánica que creció donde estaba el Krakatoa?",
+       "a": "Anak Krakatoa",
+       "w": [
+        "Sumatra",
+        "Tambora",
+        "Surtsey"
+       ],
+       "x": "En indonesio significa «hijo del Krakatoa». Salió del mar en 1927.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿A qué distancia se oyó la explosión del Krakatoa?",
+      "a": "Casi 5000 km",
+      "w": [
+       "50 km",
+       "500 km",
+       "50 000 km"
+      ],
+      "x": "El estruendo se oyó en la isla Rodrigues, en el océano Índico, a 4800 km, y lo tomaron por cañonazos. La onda de presión dio varias vueltas al planeta.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "maunakea",
+     "e": "🏔️",
+     "name": "Mauna Kea",
+     "fact": "El Mauna Kea es un volcán dormido de Hawái. Desde su base en el fondo del océano hasta la cima mide más de 10 km: más que el Everest.",
+     "qs": [
+      {
+       "q": "¿En qué islas está el volcán Mauna Kea?",
+       "a": "En Hawái",
+       "w": [
+        "En Canarias",
+        "En las Kuriles",
+        "En las Maldivas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué a veces se dice que el Mauna Kea es más alto que el Everest?",
+       "a": "Si se mide desde su base en el fondo del mar",
+       "w": [
+        "Su cima es más alta",
+        "Crece 10 metros al año",
+        "Por las nubes"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué cae en invierno en la cima del Mauna Kea, en Hawái?",
+       "a": "Nieve",
+       "w": [
+        "Arena",
+        "Cocos",
+        "Cristal volcánico"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué volcán hawaiano es el volcán activo más grande de la Tierra por volumen?",
+      "a": "Mauna Loa",
+      "w": [
+       "Kīlauea",
+       "Mauna Kea",
+       "Haleakalā"
+      ],
+      "x": "El Mauna Loa es vecino del Mauna Kea, una enorme montaña en «escudo» de lava fluida. En 2022 entró en erupción por primera vez en 38 años.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "paricutin",
+     "e": "🌽",
+     "name": "Paricutín",
+     "fact": "El volcán Paricutín nació en 1943 en medio de un maizal de México. Por primera vez los científicos vieron la vida de un volcán desde el primer día.",
+     "qs": [
+      {
+       "q": "¿Dónde apareció el volcán Paricutín en 1943?",
+       "a": "En un maizal",
+       "w": [
+        "En el fondo de un lago",
+        "En el centro de una ciudad",
+        "Sobre un glaciar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué país está el volcán Paricutín?",
+       "a": "México",
+       "w": [
+        "Chile",
+        "Japón",
+        "Italia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quién vio primero nacer el volcán Paricutín?",
+       "a": "Un campesino",
+       "w": [
+        "Un geólogo",
+        "Un piloto",
+        "Un cura"
+       ],
+       "x": "Dionisio Pulido trabajaba en su milpa cuando la tierra se abrió y salió humo con olor a azufre.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cuánto creció el Paricutín en su primer año?",
+      "a": "Más de 300 metros",
+      "w": [
+       "3 metros",
+       "30 metros",
+       "3 kilómetros"
+      ],
+      "x": "El campesino Dionisio Pulido vio abrirse una grieta en su campo y salir humo. El volcán estuvo activo 9 años y sepultó dos pueblos, pero la lava no mató a nadie.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "iceland",
+     "e": "🇮🇸",
+     "name": "Volcanes de Islandia",
+     "fact": "Islandia está sobre la dorsal mesoatlántica, donde se separan dos placas. En 2010 la ceniza de uno de sus volcanes paralizó los aviones de Europa.",
+     "qs": [
+      {
+       "q": "¿Por qué en 2010 casi no hubo vuelos en Europa durante una semana?",
+       "a": "Por la ceniza de un volcán islandés",
+       "w": [
+        "Por un huracán",
+        "Por una tormenta solar",
+        "Por una huelga de pilotos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué Islandia tiene tantos volcanes?",
+       "a": "Está donde se separan dos placas",
+       "w": [
+        "Está cerca del ecuador",
+        "La calienta la corriente del Golfo",
+        "Caen meteoritos"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Con qué se calientan casi todas las casas de Islandia?",
+       "a": "Con calor subterráneo",
+       "w": [
+        "Con leña y turba",
+        "Con carbón",
+        "Con aceite de ballena"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué significa el nombre del volcán islandés Eyjafjallajökull?",
+      "a": "Glaciar de los montes de la isla",
+      "w": [
+       "Montaña de fuego",
+       "Gigante dormido",
+       "Colina humeante"
+      ],
+      "x": "Eyja es isla, fjalla montes y jökull glaciar. La lava salió bajo el glaciar, el hielo se fundió y una ceniza fina y vítrea subió muy alto en el cielo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "lava",
+     "e": "🪨",
+     "name": "Lava y piedra pómez",
+     "fact": "La roca fundida en el interior es magma; al salir, es lava. Al enfriarse da basalto, piedra pómez y un vidrio volcánico negro, la obsidiana.",
+     "qs": [
+      {
+       "q": "¿Cómo se llama el magma que sale a la superficie?",
+       "a": "Lava",
+       "w": [
+        "Granito",
+        "Ceniza",
+        "Arcilla"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué roca volcánica flota en el agua?",
+       "a": "La piedra pómez",
+       "w": [
+        "El basalto",
+        "El granito",
+        "El mármol"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama la roca fundida cuando aún está bajo tierra?",
+       "a": "Magma",
+       "w": [
+        "Lava",
+        "Ceniza",
+        "Basalto"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Con qué vidrio volcánico hacían los pueblos antiguos cuchillos muy afilados?",
+      "a": "Con obsidiana",
+      "w": [
+       "Con cuarzo",
+       "Con ámbar",
+       "Con piedra pómez"
+      ],
+      "x": "La obsidiana es lava que se enfrió tan rápido que no cristalizó. Su filo es más agudo que una navaja de acero, y los aztecas hacían con ella hojas y espejos.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Montañas, cañones y cuevas",
+   "items": [
+    {
+     "id": "himalaya",
+     "e": "⛰️",
+     "name": "El Himalaya",
+     "fact": "El Himalaya tiene las montañas más altas de la Tierra. Surgieron cuando la India chocó con Asia, y siguen creciendo.",
+     "qs": [
+      {
+       "q": "¿Cuáles son las montañas más altas de la Tierra?",
+       "a": "El Himalaya",
+       "w": [
+        "Los Alpes",
+        "Los Andes",
+        "Los Pirineos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué el Himalaya sigue creciendo?",
+       "a": "La placa India sigue empujando contra Asia",
+       "w": [
+        "Por los volcanes",
+        "Por las nevadas",
+        "Lo levantan los glaciares"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama el Everest en Nepal?",
+       "a": "Sagarmatha",
+       "w": [
+        "Annapurna",
+        "Lhotse",
+        "Chogori"
+       ],
+       "x": "Se traduce como «frente del cielo». Los otros también pasan de ocho mil metros.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué se encuentra en lo alto del Himalaya, incluso cerca de la cima del Everest?",
+      "a": "Fósiles de animales marinos",
+      "w": [
+       "Huesos de dinosaurio",
+       "Cráteres de meteoritos",
+       "Monedas antiguas"
+      ],
+      "x": "Las rocas de la cima del Everest fueron el fondo del antiguo océano Tetis. Cuando chocaron las placas, el fondo subió casi 9 km con sus fósiles.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "andes",
+     "e": "🦙",
+     "name": "Los Andes",
+     "fact": "Los Andes son la cordillera más larga en tierra firme: unos 7000 km por el oeste de Sudamérica.",
+     "qs": [
+      {
+       "q": "¿Cuál es la cordillera más larga en tierra firme?",
+       "a": "Los Andes",
+       "w": [
+        "El Himalaya",
+        "Los Alpes",
+        "Las Rocosas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuál es la cumbre más alta de los Andes y de toda América?",
+       "a": "El Aconcagua",
+       "w": [
+        "El Kilimanjaro",
+        "El Mont Blanc",
+        "El Denali"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué ave enorme planea sobre los Andes?",
+       "a": "El cóndor",
+       "w": [
+        "El albatros",
+        "La cigüeña",
+        "El avestruz"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué volcán, el más alto de la Tierra, está en los Andes?",
+      "a": "Ojos del Salado",
+      "w": [
+       "Cotopaxi",
+       "Chimborazo",
+       "Aconcagua"
+      ],
+      "x": "El Ojos del Salado, de 6893 m, está en la frontera de Chile y Argentina. El Aconcagua es más alto pero no es un volcán, y el Cotopaxi es un kilómetro más bajo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "kilimanjaro",
+     "e": "🏔️",
+     "name": "Kilimanjaro",
+     "fact": "El Kilimanjaro es la montaña más alta de África (5895 m). Es un volcán dormido aislado con un casquete de nieve casi en el ecuador.",
+     "qs": [
+      {
+       "q": "¿En qué continente está el Kilimanjaro?",
+       "a": "En África",
+       "w": [
+        "En Asia",
+        "En Sudamérica",
+        "En Australia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué país está el Kilimanjaro?",
+       "a": "Tanzania",
+       "w": [
+        "Kenia",
+        "Etiopía",
+        "Egipto"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué cubre la cima del Kilimanjaro, casi en el ecuador?",
+       "a": "Hielo",
+       "w": [
+        "Bosque",
+        "Un lago",
+        "Sal"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué es el Kilimanjaro por su origen?",
+      "a": "Un volcán",
+      "w": [
+       "Una montaña plegada",
+       "Un glaciar",
+       "Un arrecife de coral"
+      ],
+      "x": "El Kilimanjaro está formado por tres conos volcánicos. Su última erupción fue hace cientos de miles de años, y sus glaciares han menguado mucho en el último siglo.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "grandcanyon",
+     "e": "🏜️",
+     "name": "Gran Cañón",
+     "fact": "El Gran Cañón, en Arizona, mide unos 450 km de largo y hasta 1,8 km de profundidad. Lo excavó el río Colorado durante millones de años.",
+     "qs": [
+      {
+       "q": "¿Qué río excavó el Gran Cañón?",
+       "a": "El Colorado",
+       "w": [
+        "El Misisipi",
+        "El Amazonas",
+        "El Nilo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué estado de EE. UU. está el Gran Cañón?",
+       "a": "Arizona",
+       "w": [
+        "Alaska",
+        "Florida",
+        "Nueva York"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuánto mide de largo más o menos el Gran Cañón?",
+       "a": "450 kilómetros",
+       "w": [
+        "45 kilómetros",
+        "5 kilómetros",
+        "4500 kilómetros"
+       ],
+       "x": "En algunos sitios tiene más de 1800 metros de hondo. Bajar y subir a pie lleva dos días.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué edad tienen las rocas más antiguas del fondo del Gran Cañón?",
+      "a": "Casi 2000 millones de años",
+      "w": [
+       "2000 años",
+       "2 millones de años",
+       "200 millones de años"
+      ],
+      "x": "Las paredes del cañón son como páginas de la historia de la Tierra: abajo las capas más viejas, arriba las más jóvenes. Las rocas junto al río se formaron hace casi 2000 millones de años.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sondoong",
+     "e": "🕳️",
+     "name": "Son Doong",
+     "fact": "Son Doong, en Vietnam, es la cueva más grande del mundo. Dentro cabría una manzana de rascacielos, y tiene su propia selva y nubes.",
+     "qs": [
+      {
+       "q": "¿En qué país está la cueva Son Doong?",
+       "a": "Vietnam",
+       "w": [
+        "México",
+        "Rusia",
+        "Eslovenia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué crece dentro de la cueva Son Doong?",
+       "a": "Una selva de verdad",
+       "w": [
+        "Solo musgo",
+        "Cristales de hielo",
+        "Nada"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué récord tiene la cueva Son Doong?",
+       "a": "La galería más grande",
+       "w": [
+        "La más larga",
+        "La más fría",
+        "La más alta"
+       ],
+       "x": "Dentro cabría una manzana de edificios de 40 pisos. La más larga es la cueva Mammoth, en EE. UU.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Quién encontró la entrada de la cueva Son Doong?",
+      "a": "Un vecino que se refugiaba de una tormenta",
+      "w": [
+       "Soldados franceses",
+       "Un turista japonés",
+       "Un dron"
+      ],
+      "x": "Hồ Khanh dio con la entrada en 1990 al oír un río dentro, pero luego no supo volver. La encontró de nuevo en 2008, y en 2009 espeleólogos británicos exploraron la cueva.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "stalactite",
+     "e": "🧊",
+     "name": "Estalactitas",
+     "fact": "En las cuevas de caliza el agua deja cal gota a gota. Del techo cuelgan carámbanos de piedra, las estalactitas, y desde el suelo suben las estalagmitas.",
+     "qs": [
+      {
+       "q": "¿Cómo se llaman los «carámbanos» de piedra que cuelgan del techo de una cueva?",
+       "a": "Estalactitas",
+       "w": [
+        "Estalagmitas",
+        "Cristalitas",
+        "Minaretes"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué mineral suelen estar hechas las estalactitas?",
+       "a": "Calcita",
+       "w": [
+        "Cuarzo",
+        "Sal",
+        "Granito"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se llaman las columnas que crecen hacia arriba desde el suelo de una cueva?",
+       "a": "Estalagmitas",
+       "w": [
+        "Estalactitas",
+        "Pilares",
+        "Cristales"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿A qué velocidad suele crecer una estalactita?",
+      "a": "Más o menos un centímetro cada cien años",
+      "w": [
+       "Un metro al año",
+       "Un centímetro al día",
+       "No crece"
+      ],
+      "x": "Cada gota deja una capa finísima de calcita. Una estalactita de un metro tarda decenas de miles de años en crecer; por eso no hay que tocarlas: la grasa de las manos frena su crecimiento.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Ríos, lagos y cascadas",
+   "items": [
+    {
+     "id": "amazon",
+     "e": "🌊",
+     "name": "El Amazonas",
+     "fact": "El Amazonas es el río más caudaloso del mundo. Vierte al océano más agua que los siguientes varios ríos juntos.",
+     "qs": [
+      {
+       "q": "¿Cuál es el río más caudaloso de la Tierra?",
+       "a": "El Amazonas",
+       "w": [
+        "El Nilo",
+        "El Volga",
+        "El Misisipi"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué desierto atraviesa el Nilo?",
+       "a": "El Sahara",
+       "w": [
+        "El Gobi",
+        "El de Atacama",
+        "El Kalahari"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué pez dentudo es famoso el Amazonas?",
+       "a": "Por la piraña",
+       "w": [
+        "Por el lucio",
+        "Por el siluro",
+        "Por el lenguado"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué parte del agua de los ríos que llega a los océanos aporta el Amazonas?",
+      "a": "Alrededor de la quinta parte",
+      "w": [
+       "La centésima parte",
+       "La mitad",
+       "Casi toda"
+      ],
+      "x": "El Amazonas vierte unos 200 000 metros cúbicos de agua por segundo. Su agua dulce se ve en el mar a cientos de kilómetros de la desembocadura.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baikal",
+     "e": "🏞️",
+     "name": "Lago Baikal",
+     "fact": "El lago Baikal, en Siberia, es el más profundo (1642 m) y el más antiguo de la Tierra. Guarda cerca de la quinta parte del agua dulce de los lagos del planeta.",
+     "qs": [
+      {
+       "q": "¿Cuál es el lago más profundo del mundo?",
+       "a": "El Baikal",
+       "w": [
+        "El mar Caspio",
+        "El Titicaca",
+        "El lago Superior"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuántos años tiene aproximadamente el lago Baikal?",
+       "a": "Unos 25 millones",
+       "w": [
+        "Unos 2000",
+        "Unos 10 000",
+        "Un millón"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuál es el único río que sale del lago Baikal?",
+       "a": "El Angará",
+       "w": [
+        "El Lena",
+        "El Selengá",
+        "El Yeniséi"
+       ],
+       "x": "Llegan al Baikal más de 300 ríos y arroyos. El Selengá es el mayor de ellos.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué parte del agua dulce superficial de la Tierra está en el Baikal?",
+      "a": "Alrededor del 20 %",
+      "w": [
+       "Alrededor del 1 %",
+       "Alrededor del 50 %",
+       "Alrededor del 90 %"
+      ],
+      "x": "El Baikal tiene más agua que los cinco Grandes Lagos de Norteamérica juntos. Casi todos los lagos duran decenas de miles de años; el Baikal, decenas de millones.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "angel",
+     "e": "🌈",
+     "name": "Salto Ángel",
+     "fact": "El Salto Ángel, en Venezuela, es la cascada más alta del mundo: el agua cae casi un kilómetro (979 m) desde un tepuy.",
+     "qs": [
+      {
+       "q": "¿Cuál es la cascada más alta del mundo?",
+       "a": "El Salto Ángel",
+       "w": [
+        "Las cataratas del Niágara",
+        "Las cataratas Victoria",
+        "Las cataratas del Iguazú"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué país está el Salto Ángel?",
+       "a": "Venezuela",
+       "w": [
+        "Brasil",
+        "Canadá",
+        "Noruega"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuánto mide más o menos el Salto Ángel?",
+       "a": "979 metros",
+       "w": [
+        "50 metros",
+        "300 metros",
+        "5000 metros"
+       ],
+       "x": "Es casi veinte veces más alto que el Niágara. En la época seca el agua se hace niebla antes de llegar abajo.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En honor de quién se llama el Salto Ángel?",
+      "a": "De un piloto estadounidense",
+      "w": [
+       "Del ángel de la guarda",
+       "De un monje español",
+       "De un cacique indígena"
+      ],
+      "x": "El piloto Jimmie Angel sobrevoló la cascada en 1933, y en 1937 aterrizó su avioneta en la cima del tepuy. Bajar a pie le llevó 11 días.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "niagara",
+     "e": "🛶",
+     "name": "Cataratas del Niágara",
+     "fact": "Las cataratas del Niágara están en la frontera de EE. UU. y Canadá. No son las más altas, pero sí de las más potentes del mundo.",
+     "qs": [
+      {
+       "q": "¿En la frontera de qué países están las cataratas del Niágara?",
+       "a": "EE. UU. y Canadá",
+       "w": [
+        "EE. UU. y México",
+        "Brasil y Argentina",
+        "Zambia y Zimbabue"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Entre qué lagos corre el río Niágara?",
+       "a": "Erie y Ontario",
+       "w": [
+        "Baikal y Ládoga",
+        "Victoria y Tanganica",
+        "Míchigan y Hurón"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué hace el agua con las cataratas del Niágara con el tiempo?",
+       "a": "Las mueve hacia atrás",
+       "w": [
+        "Las hace más altas",
+        "Las seca",
+        "Las vuelve saladas"
+       ],
+       "x": "El agua come el borde. En 12 000 años han retrocedido unos 11 kilómetros.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Quién fue la primera persona en sobrevivir a la caída del Niágara en un barril (1901)?",
+      "a": "Una maestra de 63 años",
+      "w": [
+       "Un acróbata de circo",
+       "Un bombero",
+       "Un capitán de barco"
+      ],
+      "x": "Annie Taylor esperaba hacerse rica con la hazaña. Sobrevivió con algunos moratones, pero no ganó dinero y dijo que no se lo aconsejaba a nadie.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "caspian",
+     "e": "🌊",
+     "name": "Mar Caspio",
+     "fact": "El mar Caspio es el lago más grande de la Tierra. Lo llaman mar por su tamaño y su agua salada.",
+     "qs": [
+      {
+       "q": "¿Cuál es el lago más grande de la Tierra por superficie?",
+       "a": "El mar Caspio",
+       "w": [
+        "El Baikal",
+        "El Victoria",
+        "El Superior"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué al Caspio lo llaman mar si es un lago?",
+       "a": "Es enorme y salado",
+       "w": [
+        "Está unido al océano",
+        "Viven ballenas",
+        "Lo decidió Pedro el Grande"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué pez del mar Caspio da el caviar negro?",
+       "a": "El esturión",
+       "w": [
+        "El salmón",
+        "El arenque",
+        "El bacalao"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cuántos países bordean el mar Caspio?",
+      "a": "Cinco",
+      "w": [
+       "Dos",
+       "Tres",
+       "Siete"
+      ],
+      "x": "Las orillas del Caspio las comparten Rusia, Kazajistán, Turkmenistán, Irán y Azerbaiyán. Su agua es unas tres veces menos salada que la del océano.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "congo",
+     "e": "🐊",
+     "name": "El Congo",
+     "fact": "El Congo es el segundo río más caudaloso del mundo y el más profundo: en algunos puntos su lecho está a 220 metros.",
+     "qs": [
+      {
+       "q": "¿En qué continente corre el río Congo?",
+       "a": "En África",
+       "w": [
+        "En Asia",
+        "En Sudamérica",
+        "En Europa"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuál es el río más profundo del mundo?",
+       "a": "El Congo",
+       "w": [
+        "El Amazonas",
+        "El Nilo",
+        "El Yangtsé"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué gran simio vive solo al sur del río Congo?",
+       "a": "El bonobo",
+       "w": [
+        "El gorila",
+        "El orangután",
+        "El gibón"
+       ],
+       "x": "El río separó a sus antepasados: al norte viven los chimpancés y al sur, los pacíficos bonobos.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cuántas veces cruza el ecuador el río Congo?",
+      "a": "Dos",
+      "w": [
+       "Ninguna",
+       "Una",
+       "Cinco"
+      ],
+      "x": "El Congo traza un enorme arco a través del ecuador y de vuelta. Así parte de su cuenca siempre está en época de lluvias, y el río va lleno todo el año.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Desiertos y hielos",
+   "items": [
+    {
+     "id": "sahara",
+     "e": "🐪",
+     "name": "El Sahara",
+     "fact": "El Sahara es el mayor desierto cálido, casi del tamaño de Estados Unidos. Hace solo 6000–10 000 años tenía sabanas, lagos e hipopótamos.",
+     "qs": [
+      {
+       "q": "¿Cuál es el desierto cálido más grande de la Tierra?",
+       "a": "El Sahara",
+       "w": [
+        "El Gobi",
+        "El de Atacama",
+        "El Kalahari"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo era el Sahara hace 6000–10 000 años?",
+       "a": "Una sabana verde con lagos",
+       "w": [
+        "Un glaciar",
+        "Un fondo marino",
+        "El mismo desierto"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama el lugar del desierto con agua y árboles?",
+       "a": "Oasis",
+       "w": [
+        "Espejismo",
+        "Duna",
+        "Sabana"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué parte del Sahara está cubierta de dunas de arena?",
+      "a": "Más o menos una cuarta parte",
+      "w": [
+       "Casi todo",
+       "Tres cuartas partes",
+       "Ninguna"
+      ],
+      "x": "La mayor parte del Sahara son mesetas rocosas y llanuras de grava. Los mares de arena, los ergs, ocupan alrededor de una cuarta parte del desierto.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "antarcticdesert",
+     "e": "❄️",
+     "name": "Desierto de hielo",
+     "fact": "Un desierto es un lugar con muy pocas precipitaciones, no necesariamente caluroso. Por eso el mayor desierto de la Tierra es la Antártida.",
+     "qs": [
+      {
+       "q": "¿Qué continente está casi entero cubierto de hielo?",
+       "a": "La Antártida",
+       "w": [
+        "África",
+        "Australia",
+        "Europa"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuál es el desierto más grande del mundo, contando los fríos?",
+       "a": "La Antártida",
+       "w": [
+        "El Sahara",
+        "El Gobi",
+        "El de Arabia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuánto hielo de agua dulce del mundo está en la Antártida?",
+       "a": "Un 90 %",
+       "w": [
+        "Un 10 %",
+        "Un 30 %",
+        "Un 50 %"
+       ],
+       "x": "Si se derritiera todo, el océano subiría unos 58 metros.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Dónde casi no ha caído lluvia ni nieve, quizá en millones de años?",
+      "a": "En los Valles Secos de la Antártida",
+      "w": [
+       "En el Sahara",
+       "En el Gobi",
+       "En el Valle de la Muerte"
+      ],
+      "x": "Los Valles Secos de McMurdo no tienen hielo: los vientos que bajan de las montañas secan el aire. Allí se preparan expediciones a Marte.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "atacama",
+     "e": "🔭",
+     "name": "Desierto de Atacama",
+     "fact": "El desierto de Atacama, en Chile, es el más seco de la Tierra fuera de los polos. Los astrónomos adoran su cielo despejado.",
+     "qs": [
+      {
+       "q": "¿En qué país está el desierto de Atacama?",
+       "a": "Chile",
+       "w": [
+        "Egipto",
+        "Mongolia",
+        "Australia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué se construyen grandes telescopios en el desierto de Atacama?",
+       "a": "El aire es seco y limpio, casi sin nubes",
+       "w": [
+        "Está más cerca de las estrellas",
+        "No hay viento",
+        "La tierra es barata"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué le pasa al desierto de Atacama tras una rara lluvia?",
+       "a": "Se llena de flores",
+       "w": [
+        "Se congela",
+        "Se hunde para siempre",
+        "Se vuelve bosque"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué se prueba en el desierto de Atacama por su parecido con Marte?",
+      "a": "Vehículos exploradores de Marte",
+      "w": [
+       "Submarinos",
+       "Aviones",
+       "Trajes de buceo"
+      ],
+      "x": "El suelo de Atacama es seco y casi sin vida, como el de Marte. Allí se prueban los instrumentos que buscarán vida antes de enviarlos a Marte.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "iceberg",
+     "e": "🧊",
+     "name": "Iceberg",
+     "fact": "Los icebergs se desprenden de glaciares y plataformas de hielo y flotan a la deriva. La mayor parte de un iceberg está bajo el agua.",
+     "qs": [
+      {
+       "q": "¿De dónde salen los icebergs?",
+       "a": "Se desprenden de los glaciares",
+       "w": [
+        "Se congela una ola",
+        "Caen del cielo",
+        "Los traen los ríos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué parte de un iceberg está bajo el agua?",
+       "a": "Alrededor del 90 %",
+       "w": [
+        "Alrededor del 10 %",
+        "La mitad",
+        "Todo el iceberg"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué hay icebergs azules?",
+       "a": "El hielo perdió el aire",
+       "w": [
+        "Reflejan ballenas",
+        "Tienen sal azul",
+        "Les crece musgo"
+       ],
+       "x": "Las burbujas de aire hacen blanco el hielo. Con mucha presión desaparecen y el hielo deja pasar la luz azul.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿De qué agua está hecho un iceberg?",
+      "a": "De agua dulce",
+      "w": [
+       "Salada, como el mar",
+       "Más salada que el mar",
+       "Dulce de azúcar"
+      ],
+      "x": "Un iceberg es un trozo de glaciar, y el glaciar se forma con nieve compactada. Por eso su hielo es dulce, y los exploradores polares lo fundían para beber.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "permafrost",
+     "e": "🦣",
+     "name": "Permafrost",
+     "fact": "El permafrost es suelo que sigue helado durante años. En él se conservan perfectamente los cuerpos de mamuts.",
+     "qs": [
+      {
+       "q": "¿Qué es el permafrost?",
+       "a": "Suelo que sigue helado durante años",
+       "w": [
+        "Hielo en las cumbres",
+        "Nieve en un tejado",
+        "Un mar helado"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué parte aproximada de Rusia está sobre permafrost?",
+       "a": "Unas dos terceras partes",
+       "w": [
+        "Una décima parte",
+        "Una cuarta parte",
+        "Toda"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Por qué las casas sobre permafrost van sobre pilotes?",
+       "a": "Para no derretir el suelo",
+       "w": [
+        "Para ver más lejos",
+        "Para huir de los lobos",
+        "Para tener más calor"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué revivieron los científicos en 2018 a partir de permafrost de decenas de miles de años?",
+      "a": "Gusanos microscópicos, nematodos",
+      "w": [
+       "Una cría de mamut",
+       "Una rana",
+       "Un oso de las cavernas"
+      ],
+      "x": "Científicos de Púshchino hallaron nematodos en el permafrost de Yakutia. Al descongelarlos, los gusanos revivieron y empezaron a moverse y comer tras decenas de miles de años en el hielo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "dunes",
+     "e": "🏜️",
+     "name": "Dunas",
+     "fact": "Las dunas en forma de media luna se llaman barjanes. El viento hace rodar la arena por la cresta, y la duna avanza por el desierto.",
+     "qs": [
+      {
+       "q": "¿Por qué se mueven las dunas de arena?",
+       "a": "El viento arrastra la arena",
+       "w": [
+        "Las empujan los camellos",
+        "Por los terremotos",
+        "Por ríos subterráneos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué forma tiene un barján?",
+       "a": "De media luna",
+       "w": [
+        "De cuadrado",
+        "De estrella",
+        "De círculo perfecto"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué mineral es sobre todo la arena del desierto?",
+       "a": "De cuarzo",
+       "w": [
+        "De tiza",
+        "De sal",
+        "De carbón"
+       ],
+       "x": "Es duro y no se disuelve en agua, y por eso queda cuando otros minerales ya se deshicieron.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué algunas dunas «cantan»?",
+      "a": "Una avalancha de arena zumba al deslizarse",
+      "w": [
+       "El viento silba en cuevas",
+       "Viven cigarras",
+       "Es el eco de los montes"
+      ],
+      "x": "Cuando la arena seca se desliza por la ladera, los granos vibran a la vez y la duna zumba con un sonido grave, como un órgano. Se oye a kilómetros.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "El tiempo",
+   "items": [
+    {
+     "id": "clouds",
+     "e": "☁️",
+     "name": "Nubes",
+     "fact": "Las nubes son gotitas de agua y cristalitos de hielo. Son tan pequeños que flotan en el aire.",
+     "qs": [
+      {
+       "q": "¿De qué están hechas las nubes?",
+       "a": "De gotas de agua y cristales de hielo",
+       "w": [
+        "De vapor",
+        "De polvo",
+        "De humo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué nubes traen tormentas?",
+       "a": "Los cumulonimbos",
+       "w": [
+        "Los cirros",
+        "Los estratos",
+        "Los altocúmulos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué nubes son altas y finas, como plumas?",
+       "a": "Los cirros",
+       "w": [
+        "Los estratos",
+        "Los cúmulos",
+        "Las de tormenta"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cuánto pesa aproximadamente el agua de un cúmulo esponjoso corriente?",
+      "a": "Unas 500 toneladas",
+      "w": [
+       "Un kilo",
+       "Una tonelada",
+       "5 millones de toneladas"
+      ],
+      "x": "Una nube de un kilómetro tiene medio gramo de agua en cada metro cúbico: cientos de toneladas en total. No cae porque las gotas son diminutas y las sostiene el aire cálido que sube.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hurricane",
+     "e": "🌀",
+     "name": "Huracán",
+     "fact": "Un huracán es un torbellino enorme sobre un océano cálido, de cientos de kilómetros de ancho. En su centro está el tranquilo «ojo».",
+     "qs": [
+      {
+       "q": "¿Cómo se llama el centro tranquilo de un huracán?",
+       "a": "El ojo",
+       "w": [
+        "El corazón",
+        "La cola",
+        "La oreja"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llaman los huracanes en el Pacífico cerca de Asia?",
+       "a": "Tifones",
+       "w": [
+        "Tornados",
+        "Monzones",
+        "Brisas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué da fuerza a un huracán?",
+       "a": "El agua cálida del mar",
+       "w": [
+        "El viento frío del monte",
+        "La luz de la luna",
+        "La arena del desierto"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué no se forman huracanes justo en el ecuador?",
+      "a": "Allí no hay fuerza que haga girar el torbellino",
+      "w": [
+       "El agua está fría",
+       "No hay viento",
+       "Es demasiado seco"
+      ],
+      "x": "El giro lo da la fuerza de Coriolis, debida a la rotación de la Tierra. En el ecuador es nula, por eso los huracanes nacen al menos a 5° de él.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "snowflake",
+     "e": "❄️",
+     "name": "Copo de nieve",
+     "fact": "Un copo de nieve es un cristal de hielo que creció en una nube. Por cómo se unen las moléculas de agua, tiene seis brazos.",
+     "qs": [
+      {
+       "q": "¿Cuántos brazos tiene un copo de nieve?",
+       "a": "Seis",
+       "w": [
+        "Cinco",
+        "Ocho",
+        "Doce"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué la nieve es blanca si el hielo es transparente?",
+       "a": "Los cristales dispersan toda la luz",
+       "w": [
+        "Está cubierta de tiza",
+        "Se mezcla con aire de las nubes",
+        "El sol la blanquea"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Hay copos de nieve con el mismo dibujo?",
+       "a": "Casi nunca",
+       "w": [
+        "Siempre",
+        "Uno de cada dos",
+        "Solo con mucho frío"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Quién fotografió por primera vez un copo de nieve al microscopio (1885)?",
+      "a": "El granjero Wilson Bentley",
+      "w": [
+       "Albert Einstein",
+       "Thomas Edison",
+       "Louis Pasteur"
+      ],
+      "x": "El granjero estadounidense Wilson Bentley fotografió más de 5000 copos y no halló dos iguales. Lo apodaron «Copo de Nieve» Bentley.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "monsoon",
+     "e": "🌧️",
+     "name": "Monzón",
+     "fact": "El monzón es un viento que cambia de dirección según la estación. En verano lleva lluvias torrenciales a la India.",
+     "qs": [
+      {
+       "q": "¿Qué lleva el monzón de verano a la India?",
+       "a": "Lluvias torrenciales",
+       "w": [
+        "Tormentas de arena",
+        "Nieve",
+        "Heladas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué el monzón cambia de dirección?",
+       "a": "La tierra y el mar se calientan de forma distinta",
+       "w": [
+        "Por las fases de la Luna",
+        "Por las montañas de África",
+        "Por los ríos"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué se planta en la India cuando llega el monzón?",
+       "a": "Arroz",
+       "w": [
+        "Uvas",
+        "Olivos",
+        "Centeno"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué lugar es uno de los más lluviosos de la Tierra?",
+      "a": "Mawsynram, en la India",
+      "w": [
+       "Londres",
+       "Singapur",
+       "Bogotá"
+      ],
+      "x": "En Mawsynram caen unos 11 800 mm al año, más de diez veces que en Bogotá. La vecina Cherrapunji tuvo una vez el récord de un solo año.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "oymyakon",
+     "e": "🥶",
+     "name": "Oymyakón",
+     "fact": "Oymyakón, en Yakutia (Siberia), es el polo del frío del hemisferio norte. En invierno allí se baja de −60 °C.",
+     "qs": [
+      {
+       "q": "¿Dónde está Oymyakón, el «polo del frío» del hemisferio norte?",
+       "a": "En Siberia",
+       "w": [
+        "En Noruega",
+        "En Alaska",
+        "En Groenlandia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde se midió la temperatura más baja de la Tierra, −89,2 °C?",
+       "a": "En la base Vostok, en la Antártida",
+       "w": [
+        "En Oymyakón",
+        "En el Polo Norte",
+        "En el Everest"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Por qué en el helado Oymyakón se deja a menudo el motor en marcha?",
+       "a": "Podría no volver a arrancar",
+       "w": [
+        "Se perdieron las llaves",
+        "Da calor a los perros",
+        "Lo manda la ley"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué hace tanto frío en Oymyakón?",
+      "a": "El aire frío se estanca en una hondonada entre montañas",
+      "w": [
+       "Está más cerca del polo que el Ártico",
+       "Soplan vientos de la Antártida",
+       "Está sobre un glaciar"
+      ],
+      "x": "El aire helado y pesado baja por las laderas a la hondonada y se queda allí sin viento. Por eso en Oymyakón hace más frío que en las costas del norte.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "deathvalley",
+     "e": "🔥",
+     "name": "Valle de la Muerte",
+     "fact": "El Valle de la Muerte, en California, es el lugar más caluroso de la Tierra. En 1913 se midieron allí 56,7 °C a la sombra.",
+     "qs": [
+      {
+       "q": "¿En qué estado de EE. UU. está el Valle de la Muerte?",
+       "a": "California",
+       "w": [
+        "Alaska",
+        "Míchigan",
+        "Maine"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué récord de calor se midió en el Valle de la Muerte en 1913?",
+       "a": "56,7 °C",
+       "w": [
+        "37 °C",
+        "45 °C",
+        "90 °C"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Quiénes dieron su nombre al Valle de la Muerte?",
+       "a": "Buscadores de oro",
+       "w": [
+        "Científicos",
+        "Soldados",
+        "Cineastas"
+       ],
+       "x": "En el invierno de 1849 a 1850 un grupo buscaba un atajo al oro de California y salió con vida por poco.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué las piedras «navegan» por un lago seco del Valle de la Muerte?",
+      "a": "El viento las empuja sobre placas finas de hielo",
+      "w": [
+       "Las mueven gusanos",
+       "Las atrae un imán",
+       "Las empujan turistas"
+      ],
+      "x": "El misterio se resolvió en 2014: en invierno se forma hielo fino sobre el agua poco profunda, se rompe en placas y el viento empuja despacio las piedras, que dejan largos surcos.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Islas y costas",
+   "items": [
+    {
+     "id": "galapagos",
+     "e": "🐢",
+     "name": "Islas Galápagos",
+     "fact": "Las Galápagos son islas volcánicas del Pacífico. Lo que Darwin vio allí le ayudó a crear la teoría de la evolución.",
+     "qs": [
+      {
+       "q": "¿A qué país pertenecen las islas Galápagos?",
+       "a": "A Ecuador",
+       "w": [
+        "A México",
+        "A Australia",
+        "A España"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué científico visitó las islas Galápagos en 1835?",
+       "a": "Charles Darwin",
+       "w": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Louis Pasteur"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué animales enormes dieron nombre a las islas Galápagos?",
+       "a": "Las tortugas",
+       "w": [
+        "Las iguanas",
+        "Las ballenas",
+        "Los pingüinos"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué hacen las iguanas marinas de las Galápagos que no hace ningún otro lagarto?",
+      "a": "Bucean en el mar en busca de algas",
+      "w": [
+       "Planean de árbol en árbol",
+       "Construyen presas en los ríos",
+       "Brillan en la oscuridad"
+      ],
+      "x": "Las iguanas marinas son los únicos lagartos que se alimentan en el mar. La sal que les sobra la «estornudan» por la nariz.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "madagascar",
+     "e": "🐒",
+     "name": "Madagascar",
+     "fact": "Madagascar es la cuarta isla más grande del mundo. Se separó de los continentes hace tanto que la mayoría de sus animales no viven en ningún otro lugar.",
+     "qs": [
+      {
+       "q": "¿Qué animales viven en libertad solo en Madagascar y en islitas cercanas?",
+       "a": "Los lémures",
+       "w": [
+        "Los koalas",
+        "Los perezosos",
+        "Los pandas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Frente a las costas de qué continente está la isla de Madagascar?",
+       "a": "África",
+       "w": [
+        "América del Sur",
+        "Australia",
+        "Europa"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué árboles bordean una famosa avenida de Madagascar?",
+       "a": "Baobabs",
+       "w": [
+        "Abedules",
+        "Cipreses",
+        "Eucaliptos"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿De qué país actual se separó Madagascar por última vez, hace unos 88 millones de años?",
+      "a": "De la India",
+      "w": [
+       "De Brasil",
+       "De Australia",
+       "De Japón"
+      ],
+      "x": "Primero Madagascar y la India se separaron juntas de África. Luego la India viajó al norte y chocó con Asia, y Madagascar se quedó sola.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "socotra",
+     "e": "🌳",
+     "name": "Socotra",
+     "fact": "Socotra es una isla del océano Índico que parece de otro planeta. Sus árboles de sangre de dragón parecen paraguas abiertos.",
+     "qs": [
+      {
+       "q": "¿A qué se parecen los árboles de sangre de dragón de Socotra?",
+       "a": "A paraguas abiertos",
+       "w": [
+        "A botellas gordas",
+        "A velas altas",
+        "A anclas del revés"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿A qué país pertenece la isla de Socotra?",
+       "a": "A Yemen",
+       "w": [
+        "A la India",
+        "A Egipto",
+        "A Grecia"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿En qué océano está la isla de Socotra?",
+       "a": "En el Índico",
+       "w": [
+        "En el Pacífico",
+        "En el Atlántico",
+        "En el Ártico"
+       ],
+       "x": "Se separó hace mucho del continente, y una de cada tres plantas no crece en ningún otro lugar.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué es la «sangre de dragón» que se exporta desde Socotra hace siglos?",
+      "a": "Resina roja de un árbol",
+      "w": [
+       "Zumo de bayas",
+       "Tinte de conchas marinas",
+       "Vino"
+      ],
+      "x": "Al cortar la corteza del árbol brota una resina rojo oscuro. Se usaba para curar heridas, teñir telas y, según algunos, barnizar violines. En Canarias crece un pariente suyo: el drago.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "surtsey",
+     "e": "🌋",
+     "name": "Isla de Surtsey",
+     "fact": "En 1963 surgió del mar una isla nueva frente a Islandia, creada por un volcán submarino. La llamaron Surtsey.",
+     "qs": [
+      {
+       "q": "¿Cómo apareció la isla de Surtsey?",
+       "a": "La creó un volcán submarino",
+       "w": [
+        "La construyó la gente",
+        "Se desprendió de Groenlandia",
+        "La formó un río"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quién puede desembarcar en la isla de Surtsey?",
+       "a": "Solo científicos",
+       "w": [
+        "Todos los turistas",
+        "Solo pescadores",
+        "Solo niños"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cerca de qué país surgió la isla de Surtsey?",
+       "a": "De Islandia",
+       "w": [
+        "De Japón",
+        "De Italia",
+        "De Chile"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué planta sorprendió a los científicos en Surtsey, aunque no podía haber llegado sola?",
+      "a": "Una tomatera",
+      "w": [
+       "Un cactus",
+       "Una piña",
+       "Un girasol"
+      ],
+      "x": "La isla está cerrada para observar cómo la vida ocupa por sí sola la lava desnuda. La tomatera creció donde un visitante había usado la lava como baño a escondidas: las semillas habían pasado por su estómago. La arrancaron enseguida.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "atoll",
+     "e": "🏝️",
+     "name": "Atolón",
+     "fact": "Un atolón es una isla de coral en forma de anillo con una laguna dentro. Todo un país, las Maldivas, está hecho de atolones.",
+     "qs": [
+      {
+       "q": "¿Qué forma tiene un atolón?",
+       "a": "De anillo",
+       "w": [
+        "De triángulo",
+        "De cruz",
+        "De espiral"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué destacan las Maldivas entre todos los países?",
+       "a": "Es el país más bajo",
+       "w": [
+        "Es el país más frío",
+        "Tiene el pico más alto",
+        "Tiene el río más largo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué hay dentro del anillo de un atolón?",
+       "a": "Una laguna",
+       "w": [
+        "Un cráter de lava",
+        "Un glaciar",
+        "Un desierto"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Según la teoría de Darwin, ¿qué había antes en el lugar de la laguna de un atolón?",
+      "a": "Un volcán",
+      "w": [
+       "Un glaciar",
+       "Una ciudad",
+       "Un lago de agua dulce"
+      ],
+      "x": "Los corales crecen alrededor de una isla volcánica. El volcán se hunde poco a poco y los corales siguen creciendo hacia arriba, hasta que solo queda el anillo. En los años cincuenta se perforó el atolón Enewetak y bajo el coral apareció roca volcánica.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "fjord",
+     "e": "🚣",
+     "name": "Fiordos",
+     "fact": "Un fiordo es un brazo de mar estrecho y profundo entre paredes de roca. Noruega es el país más famoso por ellos.",
+     "qs": [
+      {
+       "q": "¿Qué país es el más famoso por sus fiordos?",
+       "a": "Noruega",
+       "w": [
+        "Egipto",
+        "Polonia",
+        "Cuba"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué excavó los valles que se convirtieron en fiordos?",
+       "a": "Los glaciares",
+       "w": [
+        "El viento",
+        "Los ríos subterráneos",
+        "Los meteoritos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué país sudamericano tiene fiordos en su costa sur?",
+       "a": "Chile",
+       "w": [
+        "Paraguay",
+        "Venezuela",
+        "Bolivia"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué profundidad máxima tiene más o menos el Sognefjord, el fiordo más largo de Noruega?",
+      "a": "1300 metros",
+      "w": [
+       "30 metros",
+       "130 metros",
+       "13 kilómetros"
+      ],
+      "x": "El Sognefjord entra más de 200 kilómetros en la tierra. Un glaciar excavó el fondo muy por debajo del nivel del mar y, cuando se derritió, el océano inundó el valle.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Tesoros y cicatrices de la Tierra",
+   "items": [
+    {
+     "id": "ruby",
+     "e": "💍",
+     "name": "Rubí y zafiro",
+     "fact": "El rubí y el zafiro son el mismo mineral, el corindón. El color depende de pequeñísimas impurezas.",
+     "qs": [
+      {
+       "q": "¿De qué color es el rubí?",
+       "a": "Rojo",
+       "w": [
+        "Verde",
+        "Azul",
+        "Negro"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué tienen en común el rubí y el zafiro?",
+       "a": "Son el mismo mineral",
+       "w": [
+        "Están hechos de vidrio",
+        "Solo se hallan en el mar",
+        "Son más blandos que la tiza"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué da al rubí su color rojo?",
+       "a": "El cromo",
+       "w": [
+        "El hierro",
+        "El cobre",
+        "El oro"
+       ],
+       "x": "Hay menos de un uno por ciento. El zafiro es azul por el hierro y el titanio.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué resultó ser el famoso «Rubí del Príncipe Negro» de la corona británica?",
+      "a": "Una espinela",
+      "w": [
+       "Un vidrio",
+       "Un granate",
+       "Un ámbar"
+      ],
+      "x": "Durante siglos nadie distinguía la espinela roja del rubí. La piedra, casi del tamaño de un huevo de gallina, perteneció según la tradición al rey Pedro I de Castilla antes de llegar a Inglaterra.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "opal",
+     "e": "🌈",
+     "name": "Ópalo",
+     "fact": "El ópalo brilla con todos los colores del arcoíris. La mayoría de los ópalos preciosos se extrae en Australia.",
+     "qs": [
+      {
+       "q": "¿Qué país es el más famoso por sus minas de ópalo?",
+       "a": "Australia",
+       "w": [
+        "Islandia",
+        "Alemania",
+        "Japón"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué hace tan bello al ópalo precioso?",
+       "a": "Lanza destellos de colores",
+       "w": [
+        "Brilla en la oscuridad",
+        "Es claro como el agua",
+        "Cambia de forma"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué esconde dentro un ópalo precioso?",
+       "a": "Un poco de agua",
+       "w": [
+        "Un poco de petróleo",
+        "Polvo de oro",
+        "Una gota de resina"
+       ],
+       "x": "Es un gel de sílice endurecido con agua. Si se seca demasiado puede agrietarse.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué mucha gente de Coober Pedy, la capital del ópalo, vive bajo tierra?",
+      "a": "Para escapar del calor",
+      "w": [
+       "Para huir de los cocodrilos",
+       "Para guardar los ópalos del sol",
+       "Está prohibido construir arriba"
+      ],
+      "x": "En verano este pueblo australiano supera los 45 °C, pero en las casas excavadas en la roca hay unos 24 °C todo el año. Bajo tierra hay incluso iglesias y un hotel.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "coal",
+     "e": "🔥",
+     "name": "Carbón",
+     "fact": "El carbón es lo que queda de antiguos bosques pantanosos, aplastados bajo tierra durante millones de años. En él aparecen huellas de hojas.",
+     "qs": [
+      {
+       "q": "¿De qué se formó el carbón mineral?",
+       "a": "De plantas antiguas",
+       "w": [
+        "De lava endurecida",
+        "De huesos de dinosaurio",
+        "De sal marina"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué se encuentra a veces en los trozos de carbón mineral?",
+       "a": "Huellas de hojas",
+       "w": [
+        "Pisadas humanas",
+        "Conchas marinas",
+        "Cristales de hielo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuál es el mejor carbón, casi carbono puro?",
+       "a": "La antracita",
+       "w": [
+        "El lignito",
+        "La turba",
+        "El carbón vegetal"
+       ],
+       "x": "La turba se hace lignito, luego hulla y, con mucha presión, antracita.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué se marchó la gente de Centralia, un pueblo de Estados Unidos?",
+      "a": "Debajo arde el carbón",
+      "w": [
+       "Lo inundó un río",
+       "Se quedó sin agua",
+       "Le cayó un meteorito"
+      ],
+      "x": "El fuego arde desde 1962. Seguramente empezó en un basurero y pasó a las vetas de carbón. Nadie pudo apagarlo, y queda carbón para muchas décadas más.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "barringer",
+     "e": "☄️",
+     "name": "Cráter de Arizona",
+     "fact": "Hace unos 50 000 años cayó en Arizona un meteorito de hierro. Dejó un cráter de más de un kilómetro de ancho.",
+     "qs": [
+      {
+       "q": "¿Qué formó el gran cráter Barringer, en Arizona?",
+       "a": "El impacto de un meteorito",
+       "w": [
+        "La explosión de un volcán",
+        "Un terremoto",
+        "Una prueba nuclear"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quiénes se entrenaron en el cráter de Arizona en los años sesenta?",
+       "a": "Los astronautas del Apolo",
+       "w": [
+        "Los escaladores del Everest",
+        "Los buzos de la Marina",
+        "Los esquiadores olímpicos"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué anchura tiene el cráter de Arizona?",
+       "a": "Más de un kilómetro",
+       "w": [
+        "Unos 50 metros",
+        "Unos 100 kilómetros",
+        "Unos 10 metros"
+       ],
+       "x": "El meteorito medía solo unos 50 metros, pero volaba a más de 10 kilómetros por segundo.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué buscó en vano Daniel Barringer bajo el cráter de Arizona durante casi 30 años?",
+      "a": "Un meteorito de hierro",
+      "w": [
+       "El oro de los incas",
+       "Un río subterráneo",
+       "Huesos de dinosaurio"
+      ],
+      "x": "Barringer creía que debajo había millones de toneladas de hierro. En realidad, casi todo el meteorito se fundió y se evaporó con el choque. Pero acertó en lo principal: el cráter lo hizo un golpe llegado del espacio.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tunguska",
+     "e": "🌲",
+     "name": "Bólido de Tunguska",
+     "fact": "El 30 de junio de 1908 un cuerpo del espacio explotó sobre los bosques de Siberia. La explosión derribó unos 80 millones de árboles.",
+     "qs": [
+      {
+       "q": "¿Dónde ocurrió la explosión de Tunguska de 1908?",
+       "a": "En Siberia",
+       "w": [
+        "En Alaska",
+        "En Groenlandia",
+        "En Mongolia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué le hizo al bosque la explosión de Tunguska?",
+       "a": "Derribó millones de árboles",
+       "w": [
+        "Lo convirtió en un lago",
+        "Lo cubrió de arena",
+        "Lo enterró en nieve"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué hallaron los primeros científicos en Tunguska en vez de un cráter?",
+       "a": "Un bosque derribado",
+       "w": [
+        "Un lago nuevo",
+        "Una roca de hierro",
+        "Una colina de ceniza"
+       ],
+       "x": "Leonid Kulik no llegó hasta 1927. Los árboles yacían en filas y en el centro quedaban troncos pelados en pie.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué no se encontró un gran cráter en Tunguska?",
+      "a": "El cuerpo estalló en el aire",
+      "w": [
+       "La gente rellenó el cráter",
+       "Lo tapó un glaciar",
+       "El cuerpo cayó en un río"
+      ],
+      "x": "El cuerpo, de decenas de metros, se rompió a varios kilómetros del suelo. Justo debajo los árboles quedaron en pie, pero sin ramas. Por eso el 30 de junio es el Día del Asteroide.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "naica",
+     "e": "🔮",
+     "name": "Cueva de los Cristales",
+     "fact": "En la mina de Naica, en México, se halló una cueva con cristales de más de 10 metros. Son de los más grandes de la Tierra.",
+     "qs": [
+      {
+       "q": "¿Por qué es famosa la cueva de la mina de Naica, en México?",
+       "a": "Por sus cristales gigantes",
+       "w": [
+        "Por sus pinturas rupestres",
+        "Por su ciudad subterránea",
+        "Por sus murciélagos blancos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué mineral son los cristales gigantes de Naica?",
+       "a": "De yeso",
+       "w": [
+        "De diamante",
+        "De sal",
+        "De ámbar"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Cuánto miden los mayores cristales de la cueva de Naica?",
+       "a": "Unos 11 metros",
+       "w": [
+        "Un metro",
+        "Unos 30 centímetros",
+        "Unos 100 metros"
+       ],
+       "x": "Crecieron en agua caliente cientos de miles de años. Cuando la mina dejó de bombear, la cueva se inundó de nuevo.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué una persona sin protección solo aguanta unos minutos en la cueva de Naica?",
+      "a": "Hace mucho calor y humedad",
+      "w": [
+       "Hace un frío helador",
+       "Los cristales son venenosos",
+       "Hay un ruido ensordecedor"
+      ],
+      "x": "En la cueva hay casi 60 °C porque debajo hay magma. Calentaba un agua llena de minerales, y los cristales crecieron durante cientos de miles de años. Los científicos trabajaban allí con trajes llenos de hielo.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Maravillas del mundo",
+   "n": 1,
+   "items": [
+    {
+     "id": "uyuni",
+     "e": "🪞",
+     "name": "Salar de Uyuni",
+     "fact": "Uyuni, en Bolivia, es el mayor desierto de sal del mundo. Tras la lluvia una capa fina de agua lo convierte en un espejo gigante.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué está cubierto el Uyuni?",
+       "a": "De sal",
+       "w": [
+        "De nieve",
+        "De arena",
+        "De hierba"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué país está el salar de Uyuni?",
+       "a": "En Bolivia",
+       "w": [
+        "En Egipto",
+        "En España",
+        "En Mongolia"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Para qué usan los satélites la superficie lisa del Uyuni?",
+      "a": "Para ajustar sus aparatos",
+      "w": [
+       "Para aterrizar",
+       "Para captar calor",
+       "Para mandar señales"
+      ],
+      "lv": 4,
+      "x": "La sal está casi perfectamente nivelada en 10 000 kilómetros cuadrados y sirve para comprobar los medidores de altura."
+     }
+    },
+    {
+     "id": "titicaca",
+     "e": "🛶",
+     "name": "Lago Titicaca",
+     "fact": "El Titicaca está a 3800 metros, entre Perú y Bolivia. Los uros viven allí en islas flotantes de totora, una clase de junco.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué dos países comparten el lago Titicaca?",
+       "a": "Perú y Bolivia",
+       "w": [
+        "Chile y Argentina",
+        "Brasil y Uruguay",
+        "México y Cuba"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿De qué hacen los uros sus islas flotantes?",
+       "a": "De juncos",
+       "w": [
+        "De barriles",
+        "De hielo",
+        "De bambú"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué país sin costa entrena a su armada en el lago Titicaca?",
+      "a": "Bolivia",
+      "w": [
+       "Perú",
+       "Paraguay",
+       "Suiza"
+      ],
+      "lv": 4,
+      "x": "Bolivia perdió su costa en una guerra con Chile en el siglo XIX, pero conservó a sus marineros y celebra el Día del Mar."
+     }
+    },
+    {
+     "id": "bogs",
+     "e": "🐸",
+     "name": "Turberas y pantanos",
+     "fact": "Una turbera guarda agua y carbono mejor que muchos bosques. El pantano de Vasiugán, en Siberia, es mayor que Suiza.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué se forma en una turbera con las plantas muertas?",
+       "a": "Turba",
+       "w": [
+        "Arena",
+        "Granito",
+        "Tiza"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué parque español es famoso por sus marismas y sus aves?",
+       "a": "Doñana",
+       "w": [
+        "Teide",
+        "Ordesa",
+        "Timanfaya"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué aparecen en las turberas cuerpos antiguos bien conservados?",
+      "a": "Hay ácido y falta oxígeno",
+      "w": [
+       "Hace frío como en el hielo",
+       "Hay mucha sal",
+       "El aire es seco"
+      ],
+      "lv": 4,
+      "x": "Sin oxígeno las bacterias casi no trabajan, y los ácidos del musgo curten la piel. El Hombre de Tollund tiene más de 2000 años."
+     }
+    },
+    {
+     "id": "fog",
+     "e": "🌫️",
+     "name": "Niebla y rocío",
+     "fact": "La niebla es una nube que está en el suelo. Sus gotas son tan pequeñas que casi no caen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué es la niebla?",
+       "a": "Una nube junto al suelo",
+       "w": [
+        "Humo de hogueras",
+        "Polvo de caminos",
+        "Vapor subterráneo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuándo suele aparecer el rocío?",
+       "a": "Por la mañana temprano",
+       "w": [
+        "A mediodía",
+        "En la tormenta",
+        "En la ventisca"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Con qué atrapan agua de la niebla en el desierto de Atacama?",
+      "a": "Con grandes redes",
+      "w": [
+       "Con espejos",
+       "Con embudos de hielo",
+       "Con cometas"
+      ],
+      "lv": 3,
+      "x": "Las gotas quedan en la malla y bajan a un canalón. Una red grande puede dar cientos de litros al día. También se hace en Canarias."
+     }
+    },
+    {
+     "id": "jetstream",
+     "e": "🌬️",
+     "name": "Corriente en chorro",
+     "fact": "A unos 10 kilómetros de altura soplan ríos de viento de más de 200 kilómetros por hora. Los aviones los aprovechan.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿A qué altura sopla la corriente en chorro?",
+       "a": "A unos 10 kilómetros",
+       "w": [
+        "A unos 100 metros",
+        "A 1 metro",
+        "A unos 300 kilómetros"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Por qué un avión tarda menos de América a Europa que al revés?",
+       "a": "Lo empuja el viento",
+       "w": [
+        "La Tierra gira hacia él",
+        "El camino va cuesta abajo",
+        "Lleva menos gente"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Hacia dónde sopla sobre todo la corriente en chorro?",
+      "a": "De oeste a este",
+      "w": [
+       "De este a oeste",
+       "De sur a norte",
+       "De arriba abajo"
+      ],
+      "lv": 4,
+      "x": "La desvía el giro de la Tierra. Los pilotos notaron ese viento en la Segunda Guerra Mundial."
+     }
+    },
+    {
+     "id": "sinkhole",
+     "e": "🕳️",
+     "name": "Karst y socavones",
+     "fact": "El agua disuelve la caliza y el yeso y deja huecos bajo tierra. A veces el techo cede y se abre un socavón.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Quién «se come» la caliza y hace cuevas?",
+       "a": "El agua",
+       "w": [
+        "El viento",
+        "Los topos",
+        "El fuego"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama el hoyo redondo que se abre al caer el techo de una cueva?",
+       "a": "Socavón o dolina",
+       "w": [
+        "Cañón del río",
+        "Oasis",
+        "Volcán"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llaman los pozos naturales con agua de Yucatán?",
+      "a": "Cenotes",
+      "w": [
+       "Fiordos",
+       "Uadis",
+       "Géiseres"
+      ],
+      "lv": 4,
+      "x": "Para los mayas eran pozos y una puerta sagrada al inframundo. Hoy se bucea en ellos."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Las líneas del globo",
+   "n": 1,
+   "items": [
+    {
+     "id": "equator",
+     "e": "🌐",
+     "name": "El ecuador",
+     "fact": "El ecuador divide la Tierra en dos hemisferios y mide unos 40 000 kilómetros. Allí el día y la noche duran casi lo mismo todo el año.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿En qué divide el ecuador la Tierra?",
+       "a": "En dos hemisferios",
+       "w": [
+        "En cuatro océanos",
+        "En seis continentes",
+        "En día y noche"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué país lleva el nombre de esa línea?",
+       "a": "Ecuador",
+       "w": [
+        "Perú",
+        "Egipto",
+        "India"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué conviene lanzar cohetes cerca del ecuador?",
+      "a": "La Tierra gira allí más rápido",
+      "w": [
+       "El aire es más cálido",
+       "Los montes son más bajos",
+       "No hay viento"
+      ],
+      "lv": 3,
+      "x": "La superficie va a unos 1670 kilómetros por hora, y el cohete recibe gratis ese impulso."
+     }
+    },
+    {
+     "id": "greenwich",
+     "e": "🕰️",
+     "name": "El meridiano cero",
+     "fact": "El meridiano cero pasa por Greenwich, un barrio de Londres. Desde él se cuenta la longitud al este y al oeste. También cruza España, por Castellón.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Por qué capital pasa el meridiano cero?",
+       "a": "Por Londres",
+       "w": [
+        "Por París",
+        "Por Moscú",
+        "Por Roma"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué se cuenta desde el meridiano cero?",
+       "a": "La longitud",
+       "w": [
+        "La altura de los montes",
+        "La hondura del mar",
+        "La temperatura"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué país siguió más tiempo con su propio meridiano en vez del de Greenwich?",
+      "a": "Francia",
+      "w": [
+       "Suecia",
+       "Rusia",
+       "Italia"
+      ],
+      "lv": 4,
+      "x": "En 1884 los países eligieron Greenwich, pero los franceses contaron desde París hasta 1911."
+     }
+    },
+    {
+     "id": "timezones",
+     "e": "🕓",
+     "name": "Husos horarios",
+     "fact": "Mientras en una ciudad se desayuna, en otra se cena: la Tierra gira y el Sol sale a horas distintas. Por eso se dividió en husos horarios.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Por qué hay horas distintas en las ciudades del mundo?",
+       "a": "La Tierra gira",
+       "w": [
+        "Los relojes fallan",
+        "Unas están más altas",
+        "Así lo quisieron los marinos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde es siempre una hora menos que en Madrid?",
+       "a": "En Canarias",
+       "w": [
+        "En Baleares",
+        "En Galicia",
+        "En Ceuta"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué país enorme usa una sola hora, aunque podría tener cinco husos?",
+      "a": "China",
+      "w": [
+       "Canadá",
+       "Australia",
+       "Brasil"
+      ],
+      "lv": 4,
+      "x": "Desde 1949 todo el país vive con la hora de Pekín, y en el oeste el Sol sale en invierno sobre las diez."
+     }
+    },
+    {
+     "id": "polarnight",
+     "e": "🌌",
+     "name": "Noche polar",
+     "fact": "Más allá del círculo polar el Sol no sale durante semanas en invierno y no se pone durante semanas en verano. La causa es la inclinación del eje.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Cómo se llama el tiempo en que el Sol no se pone en todo el día?",
+       "a": "Día polar",
+       "w": [
+        "Luna llena",
+        "Equinoccio",
+        "Noche polar"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué país se puede vivir la noche polar?",
+       "a": "En Noruega",
+       "w": [
+        "En Italia",
+        "En Portugal",
+        "En Grecia"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cuánto dura la noche polar en el mismo polo?",
+      "a": "Medio año",
+      "w": [
+       "Una semana",
+       "Un mes",
+       "Dos días"
+      ],
+      "lv": 3,
+      "x": "En el polo el Sol sale y se pone una vez al año, así que todo el año parece un día larguísimo."
+     }
+    },
+    {
+     "id": "mercator",
+     "e": "🗺️",
+     "name": "El mapa de Mercator",
+     "fact": "No se puede aplanar una bola sin deformarla. En el mapa de Mercator Groenlandia parece tan grande como África, y es 14 veces menor.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Por qué un mapamundi plano siempre miente un poco?",
+       "a": "La Tierra es redonda",
+       "w": [
+        "Los dibujantes corren",
+        "El papel encoge",
+        "Los mares se mueven"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué isla parece mucho mayor en el mapa de Mercator?",
+       "a": "Groenlandia",
+       "w": [
+        "Madagascar",
+        "Cuba",
+        "Sri Lanka"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Para quién hizo Gerardus Mercator su mapa en 1569?",
+      "a": "Para los marinos",
+      "w": [
+       "Para los escolares",
+       "Para los artistas",
+       "Para los pilotos"
+      ],
+      "lv": 4,
+      "x": "En él el rumbo de la brújula es una línea recta, muy cómoda para navegar. A cambio se deformaron los tamaños."
+     }
+    },
+    {
+     "id": "seasons",
+     "e": "🍂",
+     "name": "Las estaciones",
+     "fact": "El verano no llega porque la Tierra esté más cerca del Sol. El eje está inclinado: en verano los rayos caen más rectos y los días son más largos.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué estación hay en Argentina cuando en España es invierno?",
+       "a": "Verano",
+       "w": [
+        "Otoño",
+        "Primavera",
+        "También invierno"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿A qué se deben las estaciones en la Tierra?",
+       "a": "A la inclinación del eje",
+       "w": [
+        "A la distancia de la Luna",
+        "A los vientos",
+        "A las nubes"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿En qué mes está la Tierra más cerca del Sol?",
+      "a": "En enero",
+      "w": [
+       "En julio",
+       "En abril",
+       "En octubre"
+      ],
+      "lv": 4,
+      "x": "A principios de enero estamos cinco millones de kilómetros más cerca que en julio, y en el norte es invierno."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

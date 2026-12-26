@@ -1,0 +1,3336 @@
+{
+ "lessons": [
+  {
+   "title": "El cuerpo humano",
+   "items": [
+    {
+     "id": "heart",
+     "e": "❤️",
+     "name": "Corazón",
+     "fact": "El corazón es una bomba hecha de músculo, del tamaño de tu puño. Late unas 100 000 veces al día.",
+     "qs": [
+      {
+       "q": "¿Cuántas veces late más o menos el corazón en un día?",
+       "a": "100 000",
+       "w": [
+        "10 000",
+        "1 000 000",
+        "1000"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué tamaño tiene el corazón?",
+       "a": "El de un puño",
+       "w": [
+        "El de una sandía",
+        "El de un guisante",
+        "El de un balón de fútbol"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama el médico que cura el corazón?",
+       "a": "Cardiólogo",
+       "w": [
+        "Oculista",
+        "Dentista",
+        "Traumatólogo"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "¿Cuántas veces late más o menos un corazón a lo largo de la vida?",
+      "a": "Unos 2500–3000 millones",
+      "w": [
+       "Unos 3 millones",
+       "Unos 300 millones",
+       "Unos 30 000 millones"
+      ],
+      "x": "A 70 latidos por minuto salen unos 100 000 al día y 37 millones al año. En 75–80 años son 2500–3000 millones.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "brain",
+     "e": "🧠",
+     "name": "Cerebro",
+     "fact": "El cerebro controla todo el cuerpo. Pesa alrededor de 1,4 kg, pero gasta una quinta parte de toda la energía del cuerpo.",
+     "qs": [
+      {
+       "q": "¿Qué controla todo el cuerpo?",
+       "a": "El cerebro",
+       "w": [
+        "El corazón",
+        "El estómago",
+        "El hígado"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuánto pesa más o menos el cerebro de un adulto?",
+       "a": "Alrededor de 1,4 kg",
+       "w": [
+        "Unos 100 g",
+        "Unos 5 kg",
+        "Unos 10 kg"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llaman las células del cerebro que transmiten señales?",
+       "a": "Neuronas",
+       "w": [
+        "Glóbulos rojos",
+        "Alvéolos",
+        "Plaquetas"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "El cerebro es un 2 % del peso del cuerpo. ¿Qué parte de la energía del cuerpo gasta?",
+      "a": "Alrededor del 20 %",
+      "w": [
+       "Alrededor del 2 %",
+       "Alrededor del 50 %",
+       "Alrededor del 5 %"
+      ],
+      "x": "Las neuronas mantienen siempre una carga eléctrica en sus membranas, y eso gasta mucha energía. Incluso durmiendo el cerebro gasta casi lo mismo.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "skeleton",
+     "e": "🦴",
+     "name": "Esqueleto",
+     "fact": "Un adulto tiene 206 huesos, y un bebé, unos 300: algunos se sueldan entre sí con el tiempo.",
+     "qs": [
+      {
+       "q": "¿Cuántos huesos tiene un adulto?",
+       "a": "206",
+       "w": [
+        "100",
+        "500",
+        "1000"
+       ],
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "¿Quién tiene más huesos?",
+       "a": "Un bebé",
+       "w": [
+        "Un adulto",
+        "Tienen los mismos",
+        "Las personas mayores"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué mineral necesitan sobre todo los huesos?",
+       "a": "Calcio",
+       "w": [
+        "Oro",
+        "Cobre",
+        "Mercurio"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "¿Cuál es el hueso más pequeño del cuerpo?",
+      "a": "El estribo, en el oído medio",
+      "w": [
+       "El hueso del meñique",
+       "El coxis",
+       "El hioides"
+      ],
+      "x": "El estribo, de unos 3 mm, transmite las vibraciones del tímpano al oído interno. Tiene forma de estribo de montar, de ahí su nombre.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lungs",
+     "e": "🫁",
+     "name": "Pulmones",
+     "fact": "Los pulmones toman el oxígeno del aire. El pulmón derecho es más grande que el izquierdo: a la izquierda tiene que haber sitio para el corazón.",
+     "qs": [
+      {
+       "q": "¿Qué gas toman los pulmones del aire?",
+       "a": "Oxígeno",
+       "w": [
+        "Dióxido de carbono",
+        "Helio",
+        "Nitrógeno"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué pulmón es más grande?",
+       "a": "El derecho",
+       "w": [
+        "El izquierdo",
+        "Son iguales",
+        "Depende de la edad"
+       ],
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "¿Qué gas echamos en mayor cantidad de la que respiramos?",
+       "a": "Dióxido de carbono",
+       "w": [
+        "Helio",
+        "Nitrógeno",
+        "Oxígeno"
+       ],
+       "x": "El aire que entra tiene cerca del 0,04 % de dióxido de carbono y el que sale, alrededor del 4 %.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "¿Por qué el pulmón derecho es más grande que el izquierdo?",
+      "a": "El corazón ocupa sitio a la izquierda",
+      "w": [
+       "El hígado tira de él hacia abajo",
+       "Respiramos más por la derecha",
+       "No lo es, son iguales"
+      ],
+      "x": "El corazón está algo desplazado a la izquierda y ocupa espacio. El pulmón derecho tiene tres lóbulos, y el izquierdo, dos.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "teeth",
+     "e": "🦷",
+     "name": "Dientes",
+     "fact": "Los niños tienen 20 dientes de leche, y los adultos, 32 definitivos. El esmalte dental es la sustancia más dura del cuerpo.",
+     "qs": [
+      {
+       "q": "¿Cuántos dientes de leche tiene un niño?",
+       "a": "20",
+       "w": [
+        "32",
+        "10",
+        "28"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuál es la sustancia más dura del cuerpo humano?",
+       "a": "El esmalte dental",
+       "w": [
+        "El hueso del cráneo",
+        "La uña",
+        "El pelo"
+       ],
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "¿Qué dientes muerden y cortan la comida?",
+       "a": "Los incisivos",
+       "w": [
+        "Los molares",
+        "Las muelas del juicio",
+        "Los premolares"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "¿Cuántos dientes definitivos tiene un adulto, contando las muelas del juicio?",
+      "a": "32",
+      "w": [
+       "28",
+       "30",
+       "36"
+      ],
+      "lv": 2
+     }
+    },
+    {
+     "id": "eye",
+     "e": "👁️",
+     "name": "Ojo",
+     "fact": "Parpadeamos unas 15–20 veces por minuto. Parpadear mantiene el ojo húmedo y limpio.",
+     "qs": [
+      {
+       "q": "¿Para qué parpadeamos?",
+       "a": "Para mantener el ojo húmedo",
+       "w": [
+        "Para oír mejor",
+        "Para calentarnos",
+        "Para nada"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuántas veces por minuto parpadeamos más o menos?",
+       "a": "15–20",
+       "w": [
+        "1–2",
+        "100",
+        "500"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué parte del ojo puede ser azul, marrón o verde?",
+       "a": "El iris",
+       "w": [
+        "La pupila",
+        "La retina",
+        "El cristalino"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "¿Por qué tenemos un «punto ciego»?",
+      "a": "Ahí sale el nervio óptico de la retina",
+      "w": [
+       "Ahí no hay cristalino",
+       "Es la marca de una herida de la infancia",
+       "Lo tapa el párpado"
+      ],
+      "x": "Donde el nervio sale del ojo no hay células que capten la luz. El cerebro rellena el hueco con la imagen de alrededor, así que no lo notamos.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Sentidos y salud",
+   "items": [
+    {
+     "id": "ear",
+     "e": "👂",
+     "name": "Oído",
+     "fact": "El hueso más pequeño del cuerpo, el estribo, se esconde en el oído. Es del tamaño de un grano de arroz.",
+     "qs": [
+      {
+       "q": "¿Dónde está el hueso más pequeño del cuerpo humano?",
+       "a": "En el oído",
+       "w": [
+        "En un dedo",
+        "En la nariz",
+        "En el pie"
+       ],
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "¿Cómo se llama el hueso más pequeño?",
+       "a": "Estribo",
+       "w": [
+        "Clavícula",
+        "Vértebra",
+        "Falange"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué unidades se mide el volumen del sonido?",
+       "a": "En decibelios",
+       "w": [
+        "En grados",
+        "En litros",
+        "En vatios"
+       ],
+       "x": "Un susurro son unos 30 decibelios y un avión que despega cerca, unos 140, que ya hacen daño.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "¿Qué parte del cuerpo se encarga del equilibrio?",
+      "a": "El sistema vestibular del oído interno",
+      "w": [
+       "El tímpano del oído medio",
+       "El cerebelo, sin el oído",
+       "Los músculos del cuello"
+      ],
+      "x": "En los canales semicirculares del oído interno se mueve un líquido. Por ese movimiento el cerebro sabe cómo está girada la cabeza.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "nose",
+     "e": "👃",
+     "name": "Nariz y olfato",
+     "fact": "La nariz distingue miles de olores. El olfato ayuda a notar el sabor: con la nariz tapada, la comida parece sosa.",
+     "qs": [
+      {
+       "q": "¿Por qué la comida parece no saber a nada cuando estás resfriado?",
+       "a": "La nariz no huele",
+       "w": [
+        "La lengua se duerme",
+        "La comida se estropea",
+        "Pierdes el apetito"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué sentido se encarga de los olores?",
+       "a": "El olfato",
+       "w": [
+        "El tacto",
+        "La vista",
+        "El oído"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué mascota tiene mucho mejor olfato que las personas?",
+       "a": "El perro",
+       "w": [
+        "La gallina",
+        "El loro",
+        "El pez de colores"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "Según un cálculo de 2014, ¿cuántos olores puede distinguir una persona?",
+      "a": "Alrededor de un billón",
+      "w": [
+       "Unos 1000",
+       "Unos 10 000",
+       "Alrededor de un millón"
+      ],
+      "x": "Los científicos mezclaron olores y comprobaron si la gente distinguía las mezclas. Al extrapolar salió alrededor de un billón, aunque luego el método recibió críticas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "skin",
+     "e": "🖐️",
+     "name": "Piel",
+     "fact": "La piel es el órgano más grande del cuerpo humano. Protege el cuerpo de los gérmenes, el calor y el frío.",
+     "qs": [
+      {
+       "q": "¿Cuál es el órgano más grande del cuerpo humano?",
+       "a": "La piel",
+       "w": [
+        "El hígado",
+        "El cerebro",
+        "Los pulmones"
+       ],
+       "lv": 1,
+       "o": 1
+      },
+      {
+       "q": "¿De qué te protege la piel?",
+       "a": "De los gérmenes, el calor y el frío",
+       "w": [
+        "Solo del sol",
+        "De nada",
+        "Solo del agua"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué suelta la piel para enfriarse?",
+       "a": "Sudor",
+       "w": [
+        "Saliva",
+        "Bilis",
+        "Cera"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "¿Qué pigmento da a la piel el bronceado?",
+      "a": "La melanina",
+      "w": [
+       "La clorofila",
+       "La hemoglobina",
+       "El caroteno"
+      ],
+      "lv": 2
+     }
+    },
+    {
+     "id": "blood",
+     "e": "🩸",
+     "name": "Sangre",
+     "fact": "La sangre lleva el oxígeno por todo el cuerpo. Un adulto tiene unos 5 litros. Hay cuatro grupos sanguíneos principales.",
+     "qs": [
+      {
+       "q": "¿Qué lleva la sangre por todo el cuerpo?",
+       "a": "Oxígeno",
+       "w": [
+        "Aire",
+        "Luz",
+        "Sonido"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuántos grupos sanguíneos principales tienen las personas?",
+       "a": "Cuatro",
+       "w": [
+        "Dos",
+        "Diez",
+        "Uno"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué células de la sangre ayudan a cortar una hemorragia?",
+       "a": "Las plaquetas",
+       "w": [
+        "Los glóbulos rojos",
+        "Los glóbulos blancos",
+        "Las neuronas"
+       ],
+       "x": "Se pegan en la herida y ponen en marcha la coagulación.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "¿Cuánto vive un glóbulo rojo?",
+      "a": "Unos 120 días",
+      "w": [
+       "Un día",
+       "Unos 10 años",
+       "Una semana"
+      ],
+      "x": "Un glóbulo rojo no tiene núcleo y no puede repararse. Pasados cuatro meses, el bazo y el hígado lo desmontan.",
+      "lv": 3,
+      "o": 1
+     }
+    },
+    {
+     "id": "vitamins",
+     "e": "🍊",
+     "name": "Vitaminas",
+     "fact": "La vitamina C está en el escaramujo, la grosella negra, el kiwi y los cítricos. Sin ella los marineros enfermaban de escorbuto.",
+     "qs": [
+      {
+       "q": "¿Qué tiene mucha vitamina C?",
+       "a": "Las naranjas y los kiwis",
+       "w": [
+        "El pan blanco y la pasta",
+        "La mantequilla",
+        "El tocino"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué enfermedad sufrían los marineros sin vitamina C?",
+       "a": "El escorbuto",
+       "w": [
+        "La amigdalitis",
+        "La varicela",
+        "La gripe"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿La falta de qué vitamina empeora la vista en la oscuridad?",
+       "a": "De la A",
+       "w": [
+        "De la C",
+        "De la K",
+        "De la B12"
+       ],
+       "x": "Con ella el ojo fabrica rodopsina, una sustancia sensible a la luz. La zanahoria tiene mucho de lo que hace falta para obtenerla.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "¿La falta de qué vitamina causaba el escorbuto en los marineros?",
+      "a": "Vitamina C",
+      "w": [
+       "Vitamina A",
+       "Vitamina D",
+       "Vitamina B12"
+      ],
+      "x": "En los viajes largos no había fruta ni verdura fresca. La marina británica empezó a dar a los marineros zumo de limón y de lima, y de ahí viene su apodo inglés «limey».",
+      "lv": 2,
+      "o": 1
+     }
+    },
+    {
+     "id": "sleep",
+     "e": "😴",
+     "name": "Sueño",
+     "fact": "Los niños necesitan dormir 9–12 horas. Mientras dormimos, el cerebro guarda lo que aprendió durante el día.",
+     "qs": [
+      {
+       "q": "¿Cuántas horas necesita dormir un escolar?",
+       "a": "9–12",
+       "w": [
+        "3–4",
+        "5–6",
+        "15–18"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué hace el cerebro mientras dormimos?",
+       "a": "Guarda lo que aprendió",
+       "w": [
+        "Se apaga por completo",
+        "Duplica su tamaño",
+        "Nada"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Quién estudia el sueño?",
+       "a": "El somnólogo",
+       "w": [
+        "El sismólogo",
+        "El glaciólogo",
+        "El filólogo"
+       ],
+       "x": "Viene del latín «somnus», sueño. El sismólogo estudia los terremotos y el glaciólogo, el hielo.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "¿En qué fase del sueño tenemos los sueños más vívidos?",
+      "a": "En la fase REM",
+      "w": [
+       "En el sueño profundo de ondas lentas",
+       "Al quedarnos dormidos",
+       "Solo justo antes de despertar"
+      ],
+      "x": "En la fase REM (de movimientos oculares rápidos) los ojos se mueven bajo los párpados y el cerebro trabaja casi como de día. Mientras, los músculos están relajados, así que no «representamos» lo que soñamos.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Grandes científicos",
+   "items": [
+    {
+     "id": "newton",
+     "e": "🍎",
+     "name": "Isaac Newton",
+     "fact": "Según la leyenda, Newton vio caer una manzana y pensó en la fuerza que atrae todo hacia la Tierra: la gravedad.",
+     "qs": [
+      {
+       "q": "Según la leyenda, ¿qué cayó delante de Newton?",
+       "a": "Una manzana",
+       "w": [
+        "Una pera",
+        "Una estrella",
+        "Un ladrillo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué ley descubrió Newton?",
+       "a": "La ley de la gravitación universal",
+       "w": [
+        "La conservación de la energía",
+        "El principio de Arquímedes",
+        "La ley de Ohm"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por dónde hizo pasar Newton un rayo de sol para obtener un arcoíris?",
+       "a": "Por un prisma de vidrio",
+       "w": [
+        "Por una botella de aceite",
+        "Por un espejo",
+        "Por espuma de jabón"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "¿Qué cargo tuvo Newton en las últimas décadas de su vida?",
+      "a": "Director de la Real Casa de la Moneda",
+      "w": [
+       "Primer ministro",
+       "Arzobispo de Canterbury",
+       "Almirante de la Marina Real"
+      ],
+      "x": "Desde 1696 Newton trabajó en la Casa de la Moneda y persiguió personalmente a los falsificadores. Varios acabaron en la horca.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "archimedes",
+     "e": "🛁",
+     "name": "Arquímedes",
+     "fact": "El sabio griego Arquímedes comprendió en su baño cómo el agua empuja los objetos hacia arriba y gritó: «¡Eureka!».",
+     "qs": [
+      {
+       "q": "¿Qué gritó Arquímedes?",
+       "a": "«¡Eureka!»",
+       "w": [
+        "«¡Vamos!»",
+        "«¡Tierra a la vista!»",
+        "«¡Hurra!»"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde hizo Arquímedes su descubrimiento?",
+       "a": "En el baño",
+       "w": [
+        "En un bosque",
+        "En un barco",
+        "En una biblioteca"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De quién era, según la leyenda, la corona que estudiaba Arquímedes al gritar «¡Eureka!»?",
+       "a": "Del rey Hierón",
+       "w": [
+        "Del rey Midas",
+        "De Alejandro Magno",
+        "De Julio César"
+       ],
+       "x": "Hierón, gobernante de Siracusa, quería saber si el orfebre había mezclado plata en su corona de oro.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "Según la tradición, ¿cómo murió Arquímedes?",
+      "a": "Lo mató un soldado romano al caer Siracusa",
+      "w": [
+       "Se ahogó en el baño durante un experimento",
+       "Se cayó de la muralla",
+       "Lo ejecutaron por hereje"
+      ],
+      "x": "Cuando Siracusa fue tomada en el 212 a. C., un soldado encontró a Arquímedes dibujando en la arena. Según la leyenda, dijo: «¡No me estropees los círculos!».",
+      "lv": 3
+     }
+    },
+    {
+     "id": "curie",
+     "e": "☢️",
+     "name": "Marie Curie",
+     "fact": "Marie Skłodowska-Curie fue la primera mujer en ganar un Premio Nobel y la única persona que lo ha ganado en Física y en Química.",
+     "qs": [
+      {
+       "q": "¿Cuántos Premios Nobel ganó Marie Curie?",
+       "a": "Dos",
+       "w": [
+        "Uno",
+        "Tres",
+        "Ninguno"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En honor de qué país llamó Marie Curie polonio a un elemento?",
+       "a": "Polonia",
+       "w": [
+        "Francia",
+        "Portugal",
+        "Italia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué fenómeno estudió y bautizó Marie Curie?",
+       "a": "La radiactividad",
+       "w": [
+        "La luz infrarroja",
+        "Los rayos X",
+        "La aurora boreal"
+       ],
+       "x": "Marie y Pierre Curie inventaron la palabra «radiactividad» al estudiar los rayos del uranio.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "¿Qué hace única a Marie Curie entre los premios Nobel?",
+      "a": "Ganó premios en dos ciencias distintas",
+      "w": [
+       "Ganó tres Nobel de la Paz",
+       "Rechazó el premio",
+       "Lo ganó después de morir"
+      ],
+      "x": "Curie ganó el de Física en 1903 y el de Química en 1911. Otras personas han ganado dos premios, pero solo ella en dos ciencias naturales distintas.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "pavlov",
+     "e": "🐕",
+     "name": "Iván Pávlov",
+     "fact": "Iván Pávlov estudió los reflejos en perros y en 1904 fue el primer ruso en ganar un Premio Nobel.",
+     "qs": [
+      {
+       "q": "¿En qué animales estudió Pávlov los reflejos?",
+       "a": "En perros",
+       "w": [
+        "En gatos",
+        "En ratones",
+        "En monos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Pávlov fue el primer ruso en ganar ¿qué?",
+       "a": "Un Premio Nobel",
+       "w": [
+        "Un viaje al espacio",
+        "Un oro olímpico",
+        "Un Óscar"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿En qué ciudad hizo Iván Pávlov sus famosos experimentos?",
+       "a": "En San Petersburgo",
+       "w": [
+        "En Moscú",
+        "En Viena",
+        "En Varsovia"
+       ],
+       "x": "Trabajó en el Instituto de Medicina Experimental, donde aún hay un monumento al perro.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "¿Por qué ganó Pávlov el Premio Nobel en 1904?",
+      "a": "Por su trabajo sobre la digestión",
+      "w": [
+       "Por los reflejos condicionados",
+       "Por descubrir las vitaminas",
+       "Por una vacuna"
+      ],
+      "x": "Pávlov estudió cómo funcionan el estómago y las glándulas digestivas. Sus famosos reflejos condicionados los estudió más tarde, y no ganó el premio por ellos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pasteur",
+     "e": "💉",
+     "name": "Louis Pasteur",
+     "fact": "El francés Louis Pasteur demostró que los gérmenes causan enfermedades y creó una vacuna contra la rabia. Calentar la leche para que no se estropee se llama pasteurización.",
+     "qs": [
+      {
+       "q": "¿Qué creó Louis Pasteur?",
+       "a": "Una vacuna contra la rabia",
+       "w": [
+        "El teléfono",
+        "El microscopio",
+        "La pila"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama calentar la leche para que no se estropee?",
+       "a": "Pasteurización",
+       "w": [
+        "Fermentación",
+        "Destilación",
+        "Gravitación"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿A quién salvó primero Louis Pasteur de la rabia con una vacuna?",
+       "a": "A un niño llamado Joseph",
+       "w": [
+        "Al rey de Francia",
+        "A su hermano",
+        "A un soldado llamado Henri"
+       ],
+       "x": "En 1885 un perro mordió a Joseph Meister, de nueve años. Las inyecciones funcionaron y vivió.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "¿Qué proceso lleva el nombre de Pasteur?",
+      "a": "La pasteurización",
+      "w": [
+       "La fermentación",
+       "La esterilización",
+       "La vacunación"
+      ],
+      "x": "Pasteur demostró que el vino se agria por culpa de microbios y propuso calentarlo a unos 60 °C. Más tarde se usó el mismo truco con la leche.",
+      "lv": 1,
+      "o": 1
+     }
+    },
+    {
+     "id": "tesla",
+     "e": "⚡",
+     "name": "Nikola Tesla",
+     "fact": "El inventor Nikola Tesla ayudó a que el mundo pasara a la corriente alterna. La unidad de densidad de flujo magnético se llama tesla.",
+     "qs": [
+      {
+       "q": "¿Con qué tipo de corriente eléctrica se asocia el nombre de Tesla?",
+       "a": "Con la corriente alterna",
+       "w": [
+        "Con la corriente continua",
+        "Con una corriente marina",
+        "Con una corriente de aire"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué lleva el nombre de Tesla?",
+       "a": "Una unidad de medida",
+       "w": [
+        "Una isla",
+        "Un planeta",
+        "Un río"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Desde qué país viajó en barco Nikola Tesla para trabajar en América?",
+       "a": "Desde Francia",
+       "w": [
+        "Desde Rusia",
+        "Desde España",
+        "Desde Suecia"
+       ],
+       "x": "Tesla, serbio, trabajaba en París para la compañía de Edison y llegó a Nueva York en 1884.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "¿Qué tipo de corriente defendió Tesla en la «guerra de las corrientes» contra Edison?",
+      "a": "La alterna",
+      "w": [
+       "La continua",
+       "La estática",
+       "La pulsada"
+      ],
+      "x": "La corriente alterna se eleva fácilmente con un transformador y se envía lejos. Edison apostó por la continua y perdió: las redes eléctricas del mundo funcionan con alterna.",
+      "lv": 2,
+      "o": 1
+     }
+    }
+   ]
+  },
+  {
+   "title": "La física a nuestro alrededor",
+   "items": [
+    {
+     "id": "water",
+     "e": "💧",
+     "name": "Agua",
+     "fact": "El agua es H₂O. Se congela a 0 °C y hierve a 100 °C. El hielo es más ligero que el agua, por eso flota.",
+     "qs": [
+      {
+       "q": "¿A qué temperatura hierve el agua al nivel del mar?",
+       "a": "A 100 °C",
+       "w": [
+        "A 0 °C",
+        "A 38 °C",
+        "A 200 °C"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué flota el hielo?",
+       "a": "Es más ligero que el agua",
+       "w": [
+        "Está caliente",
+        "Está hueco por dentro",
+        "Lo sostiene el viento"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué elementos está hecha el agua?",
+       "a": "Hidrógeno y oxígeno",
+       "w": [
+        "Nitrógeno y carbono",
+        "Oxígeno y hierro",
+        "Hidrógeno y helio"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "¿A qué temperatura es más densa el agua?",
+      "a": "A unos 4 °C",
+      "w": [
+       "A 0 °C",
+       "A −4 °C",
+       "A 100 °C"
+      ],
+      "x": "Por debajo de 4 °C el agua vuelve a dilatarse. Por eso en invierno el fondo de un lago se queda a unos 4 °C y los peces no se congelan.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "states",
+     "e": "🧊",
+     "name": "Tres estados de la materia",
+     "fact": "La materia puede ser sólida, líquida o gaseosa. El hielo, el agua y el vapor son la misma sustancia.",
+     "qs": [
+      {
+       "q": "¿En qué se convierte el agua cuando hierve?",
+       "a": "En vapor",
+       "w": [
+        "En hielo",
+        "En arena",
+        "En sal"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuántos estados básicos de la materia se estudian en el colegio?",
+       "a": "Tres",
+       "w": [
+        "Uno",
+        "Cinco",
+        "Diez"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama el cuarto estado de la materia, el de las estrellas?",
+       "a": "Plasma",
+       "w": [
+        "Éter",
+        "Niebla",
+        "Cristal"
+       ],
+       "x": "En el plasma el gas está tan caliente que los electrones se separan de los átomos. El rayo también es plasma.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "¿Cómo se llama el paso directo de sólido a gas?",
+      "a": "Sublimación",
+      "w": [
+       "Condensación",
+       "Fusión",
+       "Cristalización"
+      ],
+      "x": "Así «humea» el hielo seco y así desaparece la nieve cuando hiela. El paso contrario, de gas a sólido, se llama sublimación inversa o deposición: así se forma la escarcha.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "magnet",
+     "e": "🧲",
+     "name": "Imán",
+     "fact": "Un imán tiene dos polos, norte y sur. Los polos iguales se repelen y los opuestos se atraen. La Tierra también es un imán.",
+     "qs": [
+      {
+       "q": "¿Qué hacen los polos iguales de dos imanes?",
+       "a": "Se repelen",
+       "w": [
+        "Se atraen",
+        "Brillan",
+        "Se calientan"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué funciona una brújula?",
+       "a": "La Tierra es un gran imán",
+       "w": [
+        "La atrae el Sol",
+        "Tiene una pila",
+        "La mueve el viento"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué objeto atrae un imán?",
+       "a": "Un clavo de hierro",
+       "w": [
+        "Una moneda de cobre",
+        "Una cuchara de madera",
+        "Una canica de vidrio"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "¿Por qué la aguja de una brújula apunta al norte?",
+      "a": "Se alinea con el campo magnético de la Tierra",
+      "w": [
+       "La atrae la Estrella Polar",
+       "La atraen yacimientos de hierro del norte",
+       "Porque la Tierra gira"
+      ],
+      "x": "La propia Tierra funciona como un imán gigante. El polo magnético no está en el mismo sitio que el geográfico y se desplaza poco a poco.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "light",
+     "e": "💡",
+     "name": "Luz",
+     "fact": "La luz viaja a unos 300 000 km por segundo. Tarda unos 8 minutos en llegar del Sol a la Tierra.",
+     "qs": [
+      {
+       "q": "¿Cuánto tarda la luz en llegar del Sol a la Tierra?",
+       "a": "Unos 8 minutos",
+       "w": [
+        "Un segundo",
+        "Un día entero",
+        "Un año"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué es lo más rápido del universo?",
+       "a": "La luz",
+       "w": [
+        "El sonido",
+        "Un cohete",
+        "El viento"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿A qué velocidad va la luz?",
+       "a": "A unos 300 000 km/s",
+       "w": [
+        "A unos 300 km/s",
+        "A unos 3000 km/s",
+        "A unos 30 millones de km/s"
+       ],
+       "x": "En un segundo la luz podría dar más de siete vueltas a la Tierra.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "¿Cuánto tarda más o menos la luz en llegar de la Luna a la Tierra?",
+      "a": "Algo más de 1 segundo",
+      "w": [
+       "Unos 8 minutos",
+       "Alrededor de 1 hora",
+       "Nada de tiempo"
+      ],
+      "x": "La Luna está a unos 384 000 km, y la luz recorre 300 000 km por segundo. Salen unos 1,3 segundos.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "sound",
+     "e": "🔊",
+     "name": "Sonido",
+     "fact": "El sonido son vibraciones del aire. En el espacio no hay aire, así que allí reina el silencio.",
+     "qs": [
+      {
+       "q": "¿Por qué no hay sonido en el espacio?",
+       "a": "No hay aire",
+       "w": [
+        "Hace demasiado frío",
+        "Está oscuro",
+        "No hay personas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué es el sonido?",
+       "a": "Vibraciones del aire",
+       "w": [
+        "Luz",
+        "Calor",
+        "Magnetismo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué rompe un avión al superar la velocidad del sonido?",
+       "a": "La barrera del sonido",
+       "w": [
+        "La ola de calor",
+        "El puente de radio",
+        "La sombra del sonido"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "¿En qué material viaja más rápido el sonido?",
+      "a": "En el acero",
+      "w": [
+       "En el aire",
+       "En el vacío",
+       "Donde más rápido va es en el agua"
+      ],
+      "x": "En el acero el sonido recorre unos 5 km por segundo; en el agua, unos 1,5 km, y en el aire, unos 340 m. Cuanto más denso y rígido es el material, más rápido.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rainbow",
+     "e": "🌈",
+     "name": "Arcoíris",
+     "fact": "El arcoíris aparece cuando la luz del Sol atraviesa gotas de lluvia. Tiene siete colores: rojo, naranja, amarillo, verde, azul, añil y violeta.",
+     "qs": [
+      {
+       "q": "¿Cuántos colores tiene el arcoíris?",
+       "a": "Siete",
+       "w": [
+        "Cinco",
+        "Tres",
+        "Diez"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué hace falta para que aparezca un arcoíris?",
+       "a": "Sol y gotas de agua",
+       "w": [
+        "La Luna y nieve",
+        "Viento y polvo",
+        "Una tormenta de noche"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué color del arcoíris está entre el naranja y el verde?",
+       "a": "El amarillo",
+       "w": [
+        "El rojo",
+        "El azul",
+        "El violeta"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "¿Por qué solo ves el arcoíris con el Sol a tu espalda?",
+      "a": "Las gotas devuelven la luz con un ángulo de unos 42°",
+      "w": [
+       "El Sol te deslumbra",
+       "El arcoíris es la sombra de las nubes",
+       "Así funcionan las gafas polarizadas"
+      ],
+      "x": "La luz entra en una gota, rebota en su pared del fondo y vuelve a salir. Por eso solo ves el arcoíris cuando tienes el Sol detrás.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Inventos útiles",
+   "items": [
+    {
+     "id": "microscope",
+     "e": "🔬",
+     "name": "Microscopio",
+     "fact": "Anton van Leeuwenhoek pulía sus propias lentes y fue el primero en ver microbios en una gota de agua con un microscopio.",
+     "qs": [
+      {
+       "q": "¿Qué vio Leeuwenhoek en una gota de agua?",
+       "a": "Microbios",
+       "w": [
+        "Pececillos",
+        "Estrellas",
+        "Polvo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Para qué sirve un microscopio?",
+       "a": "Para ver cosas muy pequeñas",
+       "w": [
+        "Para mirar las estrellas",
+        "Para medir el calor",
+        "Para escuchar el corazón"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué son las lentes de un microscopio corriente?",
+       "a": "De vidrio",
+       "w": [
+        "De hierro",
+        "De madera",
+        "De goma"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "¿Quién vio por primera vez bacterias con un microscopio?",
+      "a": "Anton van Leeuwenhoek",
+      "w": [
+       "Robert Hooke",
+       "Louis Pasteur",
+       "Galileo Galilei"
+      ],
+      "x": "El comerciante de telas neerlandés Leeuwenhoek pulía sus propias lentes, y en la década de 1670 vio «animalillos» en una gota de agua y en el sarro de los dientes.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "compass",
+     "e": "🧭",
+     "name": "Brújula",
+     "fact": "Las primeras brújulas se inventaron en la antigua China. La aguja de una brújula siempre señala el norte.",
+     "qs": [
+      {
+       "q": "¿Hacia dónde señala la aguja de una brújula?",
+       "a": "Al norte",
+       "w": [
+        "Al sur",
+        "Al Sol",
+        "A cualquier sitio"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde se inventó la brújula?",
+       "a": "En la antigua China",
+       "w": [
+        "En el antiguo Egipto",
+        "En Inglaterra",
+        "En Rusia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde intenta la aguja de la brújula señalar casi hacia abajo?",
+       "a": "En el polo magnético",
+       "w": [
+        "En el ecuador",
+        "En la cima del Everest",
+        "En el Sáhara"
+       ],
+       "x": "Allí las líneas del campo de la Tierra bajan casi en vertical, y una brújula corriente no sirve.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "¿Dónde se inventó la brújula magnética?",
+      "a": "En China",
+      "w": [
+       "En Grecia",
+       "En Egipto",
+       "En Portugal"
+      ],
+      "x": "Las primeras brújulas chinas eran una cuchara magnética sobre una placa de bronce lisa. Se empezaron a usar para navegar por el mar hacia el siglo XI.",
+      "lv": 2,
+      "o": 1
+     }
+    },
+    {
+     "id": "celsius",
+     "e": "🌡️",
+     "name": "Termómetro",
+     "fact": "El científico sueco Anders Celsius creó la escala de temperatura en la que 0 es el punto de congelación del agua y 100 el de ebullición. Estados Unidos usa sobre todo la escala Fahrenheit, en la que el agua se congela a 32 grados.",
+     "qs": [
+      {
+       "q": "¿Qué escala de temperatura usa la mayoría de los países del mundo?",
+       "a": "Celsius",
+       "w": [
+        "Fahrenheit",
+        "Kelvin",
+        "Newton"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué significa el 0 en la escala Celsius?",
+       "a": "El agua se congela",
+       "w": [
+        "El agua hierve",
+        "El día más caluroso",
+        "Nada"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿A cuántos grados Fahrenheit se congela el agua?",
+       "a": "A 32",
+       "w": [
+        "A 0",
+        "A 100",
+        "A 212"
+       ],
+       "x": "El agua hierve a 212 grados Fahrenheit, y la temperatura normal del cuerpo es de unos 98.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "¿Cómo puso el propio Celsius el 0 y el 100 en su escala?",
+      "a": "Al revés: 0 era la ebullición y 100 la congelación",
+      "w": [
+       "Igual que hoy",
+       "El 0 era la temperatura del cuerpo",
+       "El 100 era la temperatura del cuerpo"
+      ],
+      "x": "En 1742 Celsius ponía la ebullición del agua en 0 y la congelación en 100. Tras su muerte la escala se dio la vuelta.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "photo",
+     "e": "📷",
+     "name": "Fotografía",
+     "fact": "La primera fotografía se hizo en Francia hacia 1826. Tardó horas en tomarse.",
+     "qs": [
+      {
+       "q": "¿Cuánto se tardó en tomar la primera fotografía?",
+       "a": "Varias horas",
+       "w": [
+        "Un segundo",
+        "Un minuto",
+        "Un año"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué país se hizo la primera fotografía?",
+       "a": "En Francia",
+       "w": [
+        "En Japón",
+        "En Estados Unidos",
+        "En Australia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué significa en griego la palabra «fotografía»?",
+       "a": "Dibujar con luz",
+       "w": [
+        "Tiempo congelado",
+        "Copia exacta",
+        "Retrato rápido"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "¿Cuánto duró la exposición de la primera fotografía de Niépce?",
+      "a": "Muchas horas",
+      "w": [
+       "Un segundo",
+       "Medio minuto",
+       "Alrededor de un mes"
+      ],
+      "x": "Hacia 1826 Niépce fotografió la vista desde una ventana en una placa cubierta de betún. La exposición duró de ocho horas a varios días, por eso el Sol ilumina ambos lados del patio.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "velcro",
+     "e": "🌰",
+     "name": "Velcro",
+     "fact": "El ingeniero suizo George de Mestral se fijó en cómo los frutos de la bardana se pegaban al pelo de su perro e inventó el velcro.",
+     "qs": [
+      {
+       "q": "¿Qué planta dio la idea del velcro?",
+       "a": "La bardana",
+       "w": [
+        "El diente de león",
+        "La ortiga",
+        "La margarita"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde se usa el velcro?",
+       "a": "En zapatos y ropa",
+       "w": [
+        "En motores",
+        "En brújulas",
+        "En bombillas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué ruido hace el velcro al abrirse?",
+       "a": "Un rasgado",
+       "w": [
+        "Un timbre",
+        "Un silbido",
+        "Ninguno"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "¿Qué inspiró al inventor del velcro?",
+      "a": "Frutos de bardana pegados al pelo de su perro",
+      "w": [
+       "Las patas de un geco en el cristal",
+       "Las ventosas de un pulpo",
+       "Una tela de araña"
+      ],
+      "x": "Tras una cacería, George de Mestral miró los frutos de bardana al microscopio y vio diminutos ganchos. Patentó su cierre en 1955.",
+      "lv": 3,
+      "o": 1
+     }
+    },
+    {
+     "id": "battery",
+     "e": "🔋",
+     "name": "Pila",
+     "fact": "El italiano Alessandro Volta construyó la primera pila en 1800. El voltio lleva su nombre.",
+     "qs": [
+      {
+       "q": "¿Quién construyó la primera pila?",
+       "a": "Volta",
+       "w": [
+        "Edison",
+        "Newton",
+        "Tesla"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué lleva el nombre de Volta?",
+       "a": "El voltio",
+       "w": [
+        "El vatio",
+        "El metro",
+        "El kilogramo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿La pata de qué animal ayudó a inventar la pila?",
+       "a": "La de una rana",
+       "w": [
+        "La de un gato",
+        "La de un pollito",
+        "La de un conejo"
+       ],
+       "x": "Luigi Galvani vio que la pata de una rana se movía al tocarla con metal. Volta entendió que la corriente la daban los metales.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "¿Con qué construyó Volta su primera pila?",
+      "a": "Con discos de zinc y cobre y cartón empapado en agua salada",
+      "w": [
+       "Con limones y monedas de cobre",
+       "Con placas de carbón y hierro",
+       "Con plomo y ácido sulfúrico"
+      ],
+      "x": "En 1800 Volta apiló discos alternos con cartón empapado en agua salada. La unidad de tensión eléctrica, el voltio, lleva su nombre.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Máquinas y transporte",
+   "items": [
+    {
+     "id": "steam",
+     "e": "🚂",
+     "name": "Locomotora de vapor",
+     "fact": "Las primeras locomotoras de vapor funcionaron en Gran Bretaña. En 1804 la máquina de Richard Trevithick arrastró el primer tren sobre raíles.",
+     "qs": [
+      {
+       "q": "¿Quién construyó en 1804 la primera locomotora de vapor sobre raíles?",
+       "a": "Richard Trevithick",
+       "w": [
+        "Thomas Edison",
+        "Henry Ford",
+        "James Watt"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué movía una locomotora de vapor?",
+       "a": "El vapor",
+       "w": [
+        "La electricidad",
+        "La gasolina",
+        "El viento"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué ciudades unió en 1848 el primer ferrocarril de la península ibérica?",
+       "a": "Barcelona y Mataró",
+       "w": [
+        "Madrid y Aranjuez",
+        "Sevilla y Cádiz",
+        "Lisboa y Oporto"
+       ],
+       "lv": 4,
+       "x": "La línea medía unos 28 kilómetros. En Cuba, entonces española, el tren circulaba ya desde 1837.",
+       "n": 1
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "¿Cómo se llamaba la famosa locomotora de Stephenson que ganó las pruebas de 1829?",
+      "a": "La Rocket",
+      "w": [
+       "La Comet",
+       "La Victory",
+       "La Arrow"
+      ],
+      "x": "En las pruebas de Rainhill la Rocket alcanzó unos 45 km/h y fue la única máquina que completó todos los recorridos. Su diseño se copió durante muchos años.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "car",
+     "e": "🚗",
+     "name": "Automóvil",
+     "fact": "El primer coche con motor de gasolina lo construyó el alemán Karl Benz en 1886. Tenía tres ruedas.",
+     "qs": [
+      {
+       "q": "¿Cuántas ruedas tenía el primer coche de Benz?",
+       "a": "Tres",
+       "w": [
+        "Cuatro",
+        "Dos",
+        "Seis"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿De qué país era Karl Benz?",
+       "a": "De Alemania",
+       "w": [
+        "De Estados Unidos",
+        "De Francia",
+        "De Japón"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué coche de Henry Ford hecho en cadena fue el primero para las masas?",
+       "a": "El Ford T",
+       "w": [
+        "El Mustang",
+        "El Cadillac",
+        "El Escarabajo"
+       ],
+       "x": "De 1908 a 1927 se fabricaron más de 15 millones.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "¿Quién hizo el primer viaje largo en coche y demostró que los coches eran útiles?",
+      "a": "Bertha Benz, la esposa del inventor",
+      "w": [
+       "La reina Victoria",
+       "Henry Ford",
+       "Marie Curie"
+      ],
+      "x": "En 1888 Bertha Benz condujo unos 100 km con sus hijos sin decírselo a su marido. Compró combustible en una farmacia.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "mouse",
+     "e": "🖱️",
+     "name": "Ratón de ordenador",
+     "fact": "El ratón lo inventó Douglas Engelbart en los años sesenta. El primer ratón tenía la carcasa de madera.",
+     "qs": [
+      {
+       "q": "¿De qué era la carcasa del primer ratón?",
+       "a": "De madera",
+       "w": [
+        "De cristal",
+        "De hierro",
+        "De goma"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Por qué se llamó ratón?",
+       "a": "El cable parecía una cola",
+       "w": [
+        "Chillaba al hacer clic",
+        "Era gris",
+        "Era del tamaño de un ratón"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué década se presentó el primer ratón de ordenador?",
+       "a": "En los años 60",
+       "w": [
+        "En los años 40",
+        "En los años 80",
+        "En los años 90"
+       ],
+       "x": "Douglas Engelbart lo mostró al público el 9 de diciembre de 1968, junto con videollamadas e hipervínculos.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 32,
+     "qh": {
+      "q": "¿Quién inventó el ratón de ordenador?",
+      "a": "Douglas Engelbart",
+      "w": [
+       "Steve Jobs",
+       "Bill Gates",
+       "Alan Turing"
+      ],
+      "lv": 2
+     }
+    },
+    {
+     "id": "internet",
+     "e": "🌐",
+     "name": "World Wide Web",
+     "fact": "Tim Berners-Lee inventó la World Wide Web (WWW) en 1989 para que los científicos compartieran documentos.",
+     "qs": [
+      {
+       "q": "¿Qué significa WWW?",
+       "a": "World Wide Web",
+       "w": [
+        "Water World Wave",
+        "War of the Worlds Web",
+        "Watts Weight Width"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Para quién se creó al principio la WWW?",
+       "a": "Para científicos",
+       "w": [
+        "Para jugadores",
+        "Para el ejército",
+        "Para escolares"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué signo lleva una dirección de correo electrónico?",
+       "a": "@",
+       "w": [
+        "#",
+        "&",
+        "%"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "¿Quién inventó la World Wide Web?",
+      "a": "Tim Berners-Lee en el CERN",
+      "w": [
+       "Bill Gates en Microsoft",
+       "Steve Jobs en Apple",
+       "ARPA en 1969"
+      ],
+      "x": "En 1989 Tim Berners-Lee propuso al CERN enlazar los documentos entre sí. Su jefe escribió en la propuesta: «Vaga, pero emocionante».",
+      "lv": 3
+     }
+    },
+    {
+     "id": "robot",
+     "e": "🤖",
+     "name": "Robot",
+     "fact": "La palabra «robot» apareció por primera vez en una obra de teatro de 1920 del escritor checo Karel Čapek. Significa «trabajo forzado».",
+     "qs": [
+      {
+       "q": "¿De qué idioma viene la palabra «robot»?",
+       "a": "Del checo",
+       "w": [
+        "Del inglés",
+        "Del japonés",
+        "Del latín"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué significa originalmente la palabra «robot»?",
+       "a": "Trabajo forzado",
+       "w": [
+        "Hombre de hierro",
+        "Máquina lista",
+        "Ordenador"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quién ideó las tres leyes de la robótica?",
+       "a": "Isaac Asimov",
+       "w": [
+        "Ray Bradbury",
+        "Julio Verne",
+        "H. G. Wells"
+       ],
+       "x": "El escritor las formuló en 1942. La primera dice que un robot no puede hacer daño a un ser humano.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "¿De dónde salió la palabra «robot»?",
+      "a": "De una obra de Karel Čapek, del checo «trabajo forzado»",
+      "w": [
+       "De un ingeniero llamado Robertson",
+       "De la palabra inglesa «rotor»",
+       "Del japonés"
+      ],
+      "x": "En la obra de Karel Čapek de 1920, los robots son trabajadores artificiales. La palabra la inventó su hermano Josef.",
+      "lv": 2,
+      "o": 1
+     }
+    },
+    {
+     "id": "helicopter",
+     "e": "🚁",
+     "name": "Helicóptero",
+     "fact": "Ígor Sikorski construyó el primer helicóptero fabricado en serie. Un helicóptero puede despegar sin pista y quedarse quieto en el aire.",
+     "qs": [
+      {
+       "q": "¿Qué puede hacer un helicóptero que no puede un avión?",
+       "a": "Quedarse quieto en el aire",
+       "w": [
+        "Volar más rápido que el sonido",
+        "Nadar bajo el agua",
+        "Volar al espacio"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Quién construyó el primer helicóptero fabricado en serie?",
+       "a": "Sikorski",
+       "w": [
+        "Boeing",
+        "Los hermanos Wright",
+        "Lockheed"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Para qué necesita el helicóptero una hélice pequeña en la cola?",
+       "a": "Para que el cuerpo no gire",
+       "w": [
+        "Para volar más alto",
+        "Para enfriar el motor",
+        "Para asustar a los pájaros"
+       ],
+       "x": "La hélice grande empuja el cuerpo hacia el otro lado y la de la cola anula ese giro.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "¿Quién construyó el primer helicóptero fabricado en serie en EE. UU.?",
+      "a": "Ígor Sikorski",
+      "w": [
+       "Los hermanos Wright",
+       "Mijaíl Mil",
+       "Howard Hughes"
+      ],
+      "x": "Ígor Sikorski emigró de Rusia en 1919. Su R-4 de 1942 fue el primer helicóptero fabricado en serie.",
+      "lv": 2,
+      "o": 1
+     }
+    }
+   ]
+  },
+  {
+   "title": "La química a nuestro alrededor",
+   "items": [
+    {
+     "id": "gold",
+     "e": "🥇",
+     "name": "Oro",
+     "fact": "El oro no se oxida y casi no reacciona con nada, por eso las joyas antiguas siguen brillando. Su símbolo químico, Au, viene del latín aurum.",
+     "qs": [
+      {
+       "q": "¿Por qué las joyas antiguas de oro no se han estropeado en miles de años?",
+       "a": "El oro casi no reacciona con el aire ni el agua",
+       "w": [
+        "Los sacerdotes las pulían cada año",
+        "Estaban barnizadas",
+        "Bajo tierra no hay aire"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuál es el símbolo químico del oro?",
+       "a": "Au",
+       "w": [
+        "Or",
+        "Ag",
+        "Gd"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué líquido puede disolver el oro?",
+       "a": "El agua regia",
+       "w": [
+        "El vinagre",
+        "El zumo de limón",
+        "El agua con jabón"
+       ],
+       "x": "Es una mezcla de ácidos clorhídrico y nítrico. En 1940 disolvieron en ella medallas Nobel de oro para esconderlas de los nazis.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "¿Cuánto pesa más o menos un cubo de oro puro de 10 cm de lado?",
+      "a": "Unos 19 kg",
+      "w": [
+       "Unos 2 kg",
+       "Unos 8 kg",
+       "Unos 50 kg"
+      ],
+      "x": "La densidad del oro es de unos 19,3 gramos por centímetro cúbico, casi 20 veces la del agua. Un cubo de oro del tamaño de un litro se puede levantar, pero cuesta.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "salt",
+     "e": "🧂",
+     "name": "Sal de mesa",
+     "fact": "La sal de mesa es cloruro de sodio. Se saca del agua del mar y de capas subterráneas. La sal fue tan valiosa que se usaba para pagar sueldos.",
+     "qs": [
+      {
+       "q": "¿Cuál es el nombre químico de la sal de mesa?",
+       "a": "Cloruro de sodio",
+       "w": [
+        "Carbonato de calcio",
+        "Óxido de silicio",
+        "Sulfato de cobre"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Según una teoría, ¿qué palabra viene de la sal que se pagaba a los soldados romanos?",
+       "a": "Salario",
+       "w": [
+        "Dólar",
+        "Sueldo",
+        "Legión"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿De dónde se saca la sal de mesa?",
+       "a": "Del mar y de minas",
+       "w": [
+        "De la corteza de árboles",
+        "De las nubes",
+        "De la leche"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "¿Por qué se echa sal en las carreteras en invierno?",
+      "a": "El agua salada se congela a menor temperatura",
+      "w": [
+       "La sal calienta el asfalto",
+       "La sal absorbe la nieve como una esponja",
+       "La sal hace el hielo rugoso"
+      ],
+      "x": "La sal se disuelve en la fina capa de agua del hielo, y esa disolución no se congela a 0 °C sino a unos −10 a −20 °C. Por eso el hielo se derrite incluso con helada.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rust",
+     "e": "🔩",
+     "name": "Óxido",
+     "fact": "La herrumbre es óxido de hierro. Se forma cuando el hierro entra en contacto con el oxígeno y el agua. El acero inoxidable no se oxida gracias al cromo.",
+     "qs": [
+      {
+       "q": "¿Qué necesita el hierro para oxidarse?",
+       "a": "Oxígeno y agua",
+       "w": [
+        "Solo luz solar",
+        "Solo frío",
+        "Electricidad"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué metal se añade al acero para que no se oxide?",
+       "a": "Cromo",
+       "w": [
+        "Plomo",
+        "Estaño",
+        "Mercurio"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿De qué color es el óxido del hierro?",
+       "a": "Rojizo",
+       "w": [
+        "Azul",
+        "Blanco",
+        "Verde"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "¿Por qué no se ha oxidado del todo el pilar de hierro de Delhi, de unos 1600 años?",
+      "a": "Se formó una fina película protectora gracias al fósforo del hierro",
+      "w": [
+       "Lo pintan y engrasan cada año",
+       "Es de níquel puro",
+       "En Delhi casi nunca llueve"
+      ],
+      "x": "Los antiguos herreros hicieron un hierro con algo de fósforo. Sobre el pilar creció una película densa que protege el metal de más óxido.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "diamond",
+     "e": "💎",
+     "name": "Diamante y grafito",
+     "fact": "El diamante y el grafito de un lápiz están hechos de la misma sustancia, el carbono. Solo cambia cómo se ordenan los átomos.",
+     "qs": [
+      {
+       "q": "¿De qué está hecho el diamante?",
+       "a": "De carbono",
+       "w": [
+        "De cuarzo",
+        "De vidrio",
+        "De silicio"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuál de estas cosas está hecha de la misma sustancia que el diamante?",
+       "a": "La mina de un lápiz",
+       "w": [
+        "El vidrio",
+        "La sal",
+        "La arena"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué puede rayar un diamante?",
+       "a": "Otro diamante",
+       "w": [
+        "Un cuchillo de acero",
+        "El granito",
+        "El vidrio"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "¿Cómo se llama un diamante tallado con 57 o 58 facetas para que brille al máximo?",
+      "a": "Un brillante",
+      "w": [
+       "Un zafiro",
+       "Un rubí",
+       "Una esmeralda"
+      ],
+      "x": "Un brillante es un diamante con una talla redonda especial que hace rebotar la luz dentro para que la piedra destelle. El zafiro, el rubí y la esmeralda son minerales distintos.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "oxygen",
+     "e": "🫧",
+     "name": "Oxígeno",
+     "fact": "Respiramos oxígeno. El aire tiene un 21 % de oxígeno, pero hay más nitrógeno. El oxígeno lo producen las plantas y las algas del océano.",
+     "qs": [
+      {
+       "q": "¿Qué gas es el más abundante en el aire?",
+       "a": "El nitrógeno",
+       "w": [
+        "El oxígeno",
+        "El dióxido de carbono",
+        "El hidrógeno"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué produce más de la mitad del oxígeno de la Tierra?",
+       "a": "Las algas y bacterias del océano",
+       "w": [
+        "Las selvas tropicales",
+        "Los bosques del norte",
+        "Los volcanes"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué tipo de reacción química es la combustión?",
+       "a": "Oxidación",
+       "w": [
+        "Evaporación",
+        "Disolución",
+        "Fusión"
+       ],
+       "x": "Al arder, la sustancia se une deprisa con el oxígeno y da calor y luz. El hierro se oxida igual, pero despacio.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "¿Qué porcentaje del aire es oxígeno?",
+      "a": "Alrededor del 21 %",
+      "w": [
+       "Alrededor del 50 %",
+       "Alrededor del 78 %",
+       "Alrededor del 5 %"
+      ],
+      "x": "El aire tiene un 78 % de nitrógeno, un 21 % de oxígeno y un 1 % de argón. El dióxido de carbono es solo un 0,04 %.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "helium",
+     "e": "🎈",
+     "name": "Helio",
+     "fact": "El helio es más ligero que el aire, por eso los globos llenos de helio salen volando. Se descubrió primero en el Sol, por su luz, y solo después en la Tierra.",
+     "qs": [
+      {
+       "q": "¿Con qué gas se llenan los globos que flotan?",
+       "a": "Con helio",
+       "w": [
+        "Con oxígeno",
+        "Con dióxido de carbono",
+        "Con nitrógeno"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué la voz se vuelve aguda al respirar helio?",
+       "a": "El sonido va más rápido en el helio",
+       "w": [
+        "El helio aprieta las cuerdas vocales",
+        "El helio está frío",
+        "El helio hace cosquillas en la garganta"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Qué gas es más ligero que el helio?",
+       "a": "El hidrógeno",
+       "w": [
+        "El nitrógeno",
+        "El oxígeno",
+        "El dióxido de carbono"
+       ],
+       "x": "El hidrógeno es el gas más ligero, pero arde. Por eso los globos se llenan de helio, que es seguro.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "¿Dónde se descubrió el helio por primera vez?",
+      "a": "En el Sol, por su luz",
+      "w": [
+       "En el Vesubio",
+       "En el agua del mar",
+       "En un globo"
+      ],
+      "x": "En 1868 los astrónomos vieron una línea amarilla desconocida en la luz del Sol durante un eclipse. El nuevo elemento se llamó así por Helios, dios griego del Sol. En la Tierra el helio no se encontró hasta 1895.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Científicos que cambiaron el mundo",
+   "items": [
+    {
+     "id": "darwin",
+     "e": "🐢",
+     "name": "Charles Darwin",
+     "fact": "Charles Darwin navegó cinco años en el HMS Beagle y desarrolló la teoría de la evolución. Su libro El origen de las especies se publicó en 1859.",
+     "qs": [
+      {
+       "q": "¿Qué teoría desarrolló Charles Darwin?",
+       "a": "La teoría de la evolución",
+       "w": [
+        "La teoría de la relatividad",
+        "La teoría de la gravedad",
+        "La teoría del Big Bang"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué barco viajó Darwin?",
+       "a": "En el HMS Beagle",
+       "w": [
+        "En el Endeavour",
+        "En la Victoria",
+        "En el Mayflower"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se titula el libro más importante de Charles Darwin?",
+       "a": "El origen de las especies",
+       "w": [
+        "La vida de los animales",
+        "El sistema de la naturaleza",
+        "Cosmos"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "¿Los picos de qué aves de las islas Galápagos ayudaron a Darwin a entender la evolución?",
+      "a": "De los pinzones",
+      "w": [
+       "De los loros",
+       "De los pingüinos",
+       "De los albatros"
+      ],
+      "x": "En distintas islas Galápagos hay pinzones con picos distintos: gruesos para semillas duras y finos para insectos. Más tarde se llamaron pinzones de Darwin.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "copernicus",
+     "e": "☀️",
+     "name": "Nicolás Copérnico",
+     "fact": "El astrónomo polaco Nicolás Copérnico defendió que la Tierra gira alrededor del Sol, y no al revés. Su libro se publicó en 1543, el año de su muerte.",
+     "qs": [
+      {
+       "q": "¿Qué dijo Copérnico?",
+       "a": "Que la Tierra gira alrededor del Sol",
+       "w": [
+        "Que el Sol gira alrededor de la Tierra",
+        "Que la Tierra es plana",
+        "Que las estrellas están clavadas en el cielo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué país era Nicolás Copérnico?",
+       "a": "De Polonia",
+       "w": [
+        "De Italia",
+        "De Alemania",
+        "De Holanda"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué se creía que estaba en el centro del mundo antes de Copérnico?",
+       "a": "La Tierra",
+       "w": [
+        "La Luna",
+        "Marte",
+        "La estrella Polar"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "¿Cómo se llama el modelo del mundo de Copérnico, con el Sol en el centro?",
+      "a": "Heliocéntrico",
+      "w": [
+       "Geocéntrico",
+       "Ptolemaico",
+       "Galáctico"
+      ],
+      "x": "«Helios» significa Sol en griego. Antes de Copérnico dominaba el sistema geocéntrico de Ptolomeo, con la Tierra en el centro.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cajal",
+     "e": "🔬",
+     "name": "Santiago Ramón y Cajal",
+     "fact": "El aragonés Santiago Ramón y Cajal demostró que el sistema nervioso está formado por células separadas, las neuronas. En 1906 ganó el Premio Nobel de Medicina.",
+     "qs": [
+      {
+       "q": "¿Qué descubrió Santiago Ramón y Cajal?",
+       "a": "Que el sistema nervioso está hecho de neuronas separadas",
+       "w": [
+        "La penicilina",
+        "La vacuna de la viruela",
+        "La circulación de la sangre"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué premio ganó Ramón y Cajal en 1906?",
+       "a": "El Nobel de Medicina",
+       "w": [
+        "El Nobel de Literatura",
+        "El Nobel de Física",
+        "El Premio Cervantes"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Con qué técnica italiana teñía Ramón y Cajal las neuronas para verlas?",
+       "a": "Con la de Golgi",
+       "w": [
+        "Con la de Galvani",
+        "Con la de Volta",
+        "Con la de Fermi"
+       ],
+       "lv": 4,
+       "x": "Camillo Golgi tiñó células con plata. Cajal mejoró su método, y en 1906 los dos compartieron el Nobel, aunque no estaban de acuerdo.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué quería ser de niño Ramón y Cajal antes de dedicarse a la ciencia?",
+      "a": "Pintor",
+      "w": [
+       "Torero",
+       "Marinero",
+       "Músico"
+      ],
+      "x": "De niño Cajal dibujaba sin parar, y su padre lo puso de aprendiz de barbero y de zapatero para quitarle la idea. Sus preciosos dibujos de neuronas todavía se usan en los libros.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cierva",
+     "e": "🚁",
+     "name": "Juan de la Cierva",
+     "fact": "El ingeniero murciano Juan de la Cierva inventó el autogiro, que voló por primera vez en 1923. Sus palas giratorias abrieron el camino al helicóptero.",
+     "qs": [
+      {
+       "q": "¿Qué aparato inventó Juan de la Cierva?",
+       "a": "El autogiro",
+       "w": [
+        "El submarino",
+        "El globo aerostático",
+        "El paracaídas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué tiene el autogiro encima?",
+       "a": "Unas palas que giran con el aire",
+       "w": [
+        "Un globo de gas",
+        "Dos alas de tela",
+        "Una vela"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué hazaña logró en 1928 el autogiro de Juan de la Cierva?",
+       "a": "Cruzar el canal de la Mancha",
+       "w": [
+        "Cruzar el océano Atlántico",
+        "Volar sobre el Polo Norte",
+        "Subir al Everest"
+       ],
+       "lv": 4,
+       "x": "Voló de Londres a París. Las ideas de su rotor se usaron después en los helicópteros.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En qué año voló por primera vez el autogiro de Juan de la Cierva?",
+      "a": "1923",
+      "w": [
+       "1903",
+       "1936",
+       "1950"
+      ],
+      "x": "El autogiro tiene una hélice que lo empuja hacia delante, y el aire hace girar libremente las palas de arriba, que lo sostienen. Así casi no puede entrar en pérdida y caer, el gran peligro de los aviones de entonces.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "faraday",
+     "e": "🧲",
+     "name": "Michael Faraday",
+     "fact": "Michael Faraday era hijo de un herrero, empezó como encuadernador y se convirtió en un gran físico. Descubrió que un imán puede crear una corriente eléctrica.",
+     "qs": [
+      {
+       "q": "¿Qué descubrió Michael Faraday?",
+       "a": "La inducción electromagnética",
+       "w": [
+        "La ley de la gravedad",
+        "Los rayos X",
+        "La radiactividad del uranio"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuál fue el primer trabajo de Michael Faraday?",
+       "a": "Encuadernador",
+       "w": [
+        "Farmacéutico",
+        "Marinero",
+        "Relojero"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Qué actos navideños empezó Michael Faraday en Londres?",
+       "a": "Conferencias de ciencia para jóvenes",
+       "w": [
+        "Conciertos de órgano",
+        "Carreras de máquinas de vapor",
+        "Funciones de títeres"
+       ],
+       "x": "Las Conferencias de Navidad empezaron en 1825 y aún se celebran. La serie famosa de Faraday trataba de una vela.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "¿Cómo se llama la jaula de malla metálica que bloquea los campos eléctricos, en honor a Faraday?",
+      "a": "Jaula de Faraday",
+      "w": [
+       "Red de Ohm",
+       "Rejilla de Volta",
+       "Cúpula de Tesla"
+      ],
+      "x": "Dentro de una envoltura metálica cerrada no hay campo eléctrico exterior. Por eso un rayo puede caer en un avión sin dañar a los pasajeros. La rejilla de un microondas funciona igual.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "linnaeus",
+     "e": "🌸",
+     "name": "Carlos Linneo",
+     "fact": "El científico sueco Carlos Linneo empezó a dar a cada planta y animal un nombre científico de dos palabras latinas, como Homo sapiens, «humano sabio».",
+     "qs": [
+      {
+       "q": "¿Qué ideó Carlos Linneo?",
+       "a": "Los nombres latinos de dos palabras para las especies",
+       "w": [
+        "El primer microscopio óptico",
+        "Una forma de prensar plantas",
+        "Dividir las plantas en árboles y hierbas"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuál es el nombre científico de la especie humana?",
+       "a": "Homo sapiens",
+       "w": [
+        "Homo erectus",
+        "Homo habilis",
+        "Pan sapiens"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué país era Carlos Linneo, el que puso nombre a plantas y animales?",
+       "a": "De Suecia",
+       "w": [
+        "De Alemania",
+        "De Italia",
+        "De Inglaterra"
+       ],
+       "x": "Su retrato estuvo en el billete sueco de 100 coronas, y su jardín de Upsala sigue abierto.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "¿Qué tipo de «reloj» diseñó Carlos Linneo?",
+      "a": "Un reloj de flores: un parterre",
+      "w": [
+       "Un reloj de sol con la sombra de un árbol",
+       "Un reloj de arena con semillas",
+       "Un reloj de agua con savia"
+      ],
+      "x": "Linneo notó que distintas flores se abren y se cierran a horas fijas. Propuso plantarlas en círculo para saber la hora por las flores abiertas.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "La Tierra y el tiempo",
+   "items": [
+    {
+     "id": "thunder",
+     "e": "⛈️",
+     "name": "Truenos y rayos",
+     "fact": "El rayo es una chispa eléctrica gigante. Su luz nos llega al instante, y el sonido recorre aproximadamente 1 km cada 3 segundos. Así puedes saber a qué distancia está la tormenta.",
+     "qs": [
+      {
+       "q": "¿Por qué oyes el trueno después de ver el rayo?",
+       "a": "La luz es más rápida que el sonido",
+       "w": [
+        "El trueno empieza después del rayo",
+        "El sonido rebota en las nubes",
+        "Los ojos son más rápidos que los oídos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿A qué distancia está una tormenta si el trueno llega 9 segundos después del destello?",
+       "a": "A unos 3 km",
+       "w": [
+        "A unos 30 km",
+        "A unos 100 m",
+        "A unos 300 km"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué no hay que hacer durante una tormenta con rayos?",
+       "a": "Ponerse bajo un árbol solitario",
+       "w": [
+        "Quedarse dentro del coche",
+        "Leer en casa",
+        "Cerrar las ventanas"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "¿Cuántas veces más caliente que la superficie del Sol es un rayo?",
+      "a": "Unas 5 veces",
+      "w": [
+       "La mitad",
+       "Igual",
+       "Unas 100 veces"
+      ],
+      "x": "El aire de un rayo se calienta a unos 30 000 °C, y la superficie del Sol está a unos 5500 °C. La dilatación brusca de ese aire tan caliente produce el trueno.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "earthquake",
+     "e": "🫨",
+     "name": "Terremoto",
+     "fact": "Los terremotos ocurren cuando se mueven las placas de la corteza terrestre. Un instrumento llamado sismógrafo los registra.",
+     "qs": [
+      {
+       "q": "¿Por qué ocurren los terremotos?",
+       "a": "Se mueven las placas de la corteza terrestre",
+       "w": [
+        "El viento sacude las montañas",
+        "Los provoca la Luna",
+        "Explota gas bajo tierra"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama el instrumento que registra los terremotos?",
+       "a": "Sismógrafo",
+       "w": [
+        "Barómetro",
+        "Higrómetro",
+        "Anemómetro"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama el punto de la superficie justo encima del origen de un terremoto?",
+       "a": "Epicentro",
+       "w": [
+        "Cráter",
+        "Polo",
+        "Ecuador"
+       ],
+       "x": "El origen está bajo tierra y se llama hipocentro. Suele temblar más cerca del epicentro.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "¿Dónde ocurrió el terremoto más fuerte registrado con instrumentos?",
+      "a": "En Chile, en 1960",
+      "w": [
+       "En Japón, en 2011",
+       "En San Francisco, en 1906",
+       "En Alaska, en 1964"
+      ],
+      "x": "El gran terremoto de Valdivia del 22 de mayo de 1960 tuvo una magnitud de 9,5. Provocó un tsunami que llegó a Japón y Hawái. El de Alaska de 1964 es el segundo más fuerte.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tornado",
+     "e": "🌪️",
+     "name": "Tornado",
+     "fact": "Un tornado es un torbellino que baja desde una nube de tormenta hasta el suelo. La mayoría de los tornados se dan en el centro de Estados Unidos, en el «Callejón de los Tornados».",
+     "qs": [
+      {
+       "q": "¿Qué país tiene más tornados?",
+       "a": "Estados Unidos",
+       "w": [
+        "Rusia",
+        "Japón",
+        "Egipto"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De dónde baja el embudo de un tornado?",
+       "a": "De una nube de tormenta",
+       "w": [
+        "Del mar",
+        "De una cueva",
+        "Del desierto"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Con qué escala se mide la fuerza de un tornado?",
+       "a": "Con la de Fujita",
+       "w": [
+        "Con la de Richter",
+        "Con la de Beaufort",
+        "Con la de Celsius"
+       ],
+       "x": "Lleva el nombre de Ted Fujita y va de cero a cinco. Richter medía terremotos.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "¿Cómo se llama un tornado sobre el agua?",
+      "a": "Tromba marina",
+      "w": [
+       "Remolino de polvo",
+       "Haboob",
+       "Siroco"
+      ],
+      "x": "Una tromba marina es una columna de aire que gira sobre un lago o el mar. Un remolino de polvo es un pequeño torbellino sobre suelo caliente, el haboob es una tormenta de polvo del desierto y el siroco, un viento caliente del Sáhara.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "glacier",
+     "e": "🏔️",
+     "name": "Glaciares",
+     "fact": "Los casquetes de hielo de la Antártida y Groenlandia guardan cerca del 70 % del agua dulce de la Tierra. Si se derritieran, el océano subiría más de 60 m.",
+     "qs": [
+      {
+       "q": "¿Dónde está la mayor parte del agua dulce de la Tierra?",
+       "a": "En el hielo de los glaciares",
+       "w": [
+        "En los ríos",
+        "En los Grandes Lagos",
+        "En lagos subterráneos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde está el mayor casquete de hielo de la Tierra?",
+       "a": "En la Antártida",
+       "w": [
+        "En Groenlandia",
+        "En Asia",
+        "En Norteamérica"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué los glaciares bajan poco a poco?",
+       "a": "Por su propio peso",
+       "w": [
+        "Por el viento",
+        "Por las mareas",
+        "Por los terremotos"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "¿Cómo se llama un trozo de glaciar que se ha desprendido y flota en el mar?",
+      "a": "Iceberg",
+      "w": [
+       "Cresta de presión",
+       "Morrena",
+       "Neviza"
+      ],
+      "x": "Los icebergs se desprenden de los glaciares, y un 90 % de su volumen queda oculto bajo el agua. Una morrena es un cordón de rocas arrastradas por un glaciar, y la neviza es nieve granulada y compacta.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "geyser",
+     "e": "♨️",
+     "name": "Géiser",
+     "fact": "Un géiser es una fuente termal que de vez en cuando lanza un chorro de agua y vapor. El Parque Nacional de Yellowstone, en EE. UU., tiene cerca de la mitad de los géiseres del mundo.",
+     "qs": [
+      {
+       "q": "¿Qué parque nacional de EE. UU. tiene más géiseres del mundo?",
+       "a": "Yellowstone",
+       "w": [
+        "Yosemite",
+        "Gran Cañón",
+        "Everglades"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué lanza un géiser?",
+       "a": "Agua caliente y vapor",
+       "w": [
+        "Lava al rojo vivo",
+        "Ceniza volcánica",
+        "Barro caliente"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué parque de Estados Unidos está el géiser Old Faithful?",
+       "a": "En Yellowstone",
+       "w": [
+        "En el Gran Cañón",
+        "En Yosemite",
+        "En Sequoia"
+       ],
+       "x": "El «Viejo Fiel» entra en erupción cada hora y media más o menos, así que es fácil verlo.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "Todos los géiseres llevan el nombre de un géiser de ¿qué país?",
+      "a": "Islandia",
+      "w": [
+       "Estados Unidos",
+       "Nueva Zelanda",
+       "Japón"
+      ],
+      "x": "El géiser islandés Geysir se conoce desde el siglo XIII; su nombre significa «el que brota». De él viene la palabra «géiser» en muchos idiomas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "ozone",
+     "e": "🛡️",
+     "name": "Capa de ozono",
+     "fact": "La capa de ozono, a 20–30 km de altura, protege la Tierra de los peligrosos rayos ultravioleta del Sol. En los años ochenta se descubrió un agujero de ozono sobre la Antártida.",
+     "qs": [
+      {
+       "q": "¿De qué nos protege la capa de ozono?",
+       "a": "De los rayos ultravioleta del Sol",
+       "w": [
+        "De los meteoritos",
+        "Del frío del espacio",
+        "De las ondas de radio"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Sobre qué continente se descubrió el agujero de ozono?",
+       "a": "La Antártida",
+       "w": [
+        "África",
+        "Australia",
+        "Europa"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuántos átomos de oxígeno tiene una molécula de ozono?",
+       "a": "Tres",
+       "w": [
+        "Uno",
+        "Dos",
+        "Cuatro"
+       ],
+       "x": "El oxígeno corriente tiene dos átomos y el ozono, tres. El olor fresco tras una tormenta es ozono.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "¿Qué sustancias dañaron más la capa de ozono y se prohibieron en 1987?",
+      "a": "Los CFC de neveras y aerosoles",
+      "w": [
+       "Los gases de los coches",
+       "El humo de los incendios",
+       "El vapor de agua de los aviones"
+      ],
+      "x": "El Protocolo de Montreal de 1987 prohibió los CFC, usados en frigoríficos y aerosoles. El agujero de ozono empezó a cerrarse poco a poco y se espera que se recupere hacia la década de 2060.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Experimentos en la cocina",
+   "n": 1,
+   "items": [
+    {
+     "id": "volcano_soda",
+     "e": "🌋",
+     "name": "Bicarbonato y vinagre",
+     "fact": "Si mezclas bicarbonato y vinagre, todo burbujea. El ácido y el bicarbonato se convierten en agua, una sal y dióxido de carbono, que forma la espuma.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué gas burbujea al mezclar bicarbonato y vinagre?",
+       "a": "Dióxido de carbono",
+       "w": [
+        "Oxígeno",
+        "Vapor de agua",
+        "Helio"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué famoso experimento escolar se hace con bicarbonato y vinagre?",
+       "a": "Un volcán",
+       "w": [
+        "Un arcoíris",
+        "Un imán",
+        "Un rayo"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué sal queda en el agua tras la reacción del bicarbonato con vinagre?",
+      "a": "Acetato de sodio",
+      "w": [
+       "Cloruro de sodio",
+       "Sulfato de cobre",
+       "Carbonato de calcio"
+      ],
+      "lv": 4,
+      "x": "El ácido acético da un acetato. El acetato de sodio se usa en calentadores de manos reutilizables: al endurecerse suelta calor."
+     }
+    },
+    {
+     "id": "soapbubble",
+     "e": "🫧",
+     "name": "Pompa de jabón",
+     "fact": "Una pompa de jabón libre siempre es una bola. La película se encoge para que su superficie sea la menor posible.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué forma tiene una pompa de jabón en el aire?",
+       "a": "De bola",
+       "w": [
+        "De cubo",
+        "De pirámide",
+        "De anillo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué una pompa de jabón brilla con muchos colores?",
+       "a": "La luz rebota en los dos lados de la película",
+       "w": [
+        "Al jabón se le echa tinte",
+        "El aire de dentro se calienta",
+        "La película brilla sola"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se ve una pompa de jabón justo antes de estallar?",
+      "a": "Casi negra por arriba",
+      "w": [
+       "Roja por abajo",
+       "Blanca por los bordes",
+       "Azul por completo"
+      ],
+      "lv": 4,
+      "x": "El agua baja, la película se vuelve muy fina arriba y los rayos reflejados se anulan. Una mancha oscura avisa de que pronto estallará."
+     }
+    },
+    {
+     "id": "milk",
+     "e": "🥛",
+     "name": "La leche y su nata",
+     "fact": "La leche es blanca porque unas gotitas de grasa y partículas de proteína dispersan la luz. Al calentarla, las proteínas forman una telilla.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Por qué es blanca la leche?",
+       "a": "Gotas de grasa y proteína dispersan la luz",
+       "w": [
+        "Las vacas comen flores blancas",
+        "Lleva tiza disuelta",
+        "Tiene mucho aire"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué se forma encima de la leche caliente?",
+       "a": "Una telilla",
+       "w": [
+        "Hielo",
+        "Cristales",
+        "Óxido"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llama una mezcla con gotitas de grasa flotando en agua?",
+      "a": "Emulsión",
+      "w": [
+       "Aleación",
+       "Aerosol",
+       "Disolución"
+      ],
+      "lv": 4,
+      "x": "La leche y la mayonesa son emulsiones. En una disolución las partículas son mucho menores y no se ven ni con un microscopio corriente."
+     }
+    },
+    {
+     "id": "yeast",
+     "e": "🍞",
+     "name": "Levadura",
+     "fact": "La levadura es un hongo vivo de una sola célula. Come azúcar y suelta dióxido de carbono, que hace subir la masa.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Por qué sube la masa con levadura?",
+       "a": "La levadura suelta gas",
+       "w": [
+        "La harina absorbe luz",
+        "La sal hierve",
+        "El agua se congela"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué es la levadura?",
+       "a": "Un hongo",
+       "w": [
+        "Una planta",
+        "Un insecto",
+        "Un virus"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Quién demostró que la levadura viva causa la fermentación?",
+      "a": "Louis Pasteur",
+      "w": [
+       "Antoine Lavoisier",
+       "John Dalton",
+       "Alfred Nobel"
+      ],
+      "lv": 4,
+      "x": "Antes de Pasteur muchos químicos creían que era una simple descomposición. Hacia 1850 él mostró que sin células vivas no ocurre."
+     }
+    },
+    {
+     "id": "litmus",
+     "e": "🧪",
+     "name": "Ácido y básico",
+     "fact": "El jugo de col lombarda cambia de color: con un ácido se pone rojo y con una base, verde. A estas sustancias se las llama indicadores.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué color se pone el jugo de col lombarda con limón?",
+       "a": "Rojo",
+       "w": [
+        "Verde",
+        "Negro",
+        "Blanco"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama una sustancia que cambia de color con un ácido?",
+       "a": "Indicador",
+       "w": [
+        "Catalizador",
+        "Conservante",
+        "Imán"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué pH tiene el agua pura?",
+      "a": "7",
+      "w": [
+       "0",
+       "14",
+       "100"
+      ],
+      "lv": 3,
+      "x": "Por debajo de siete están los ácidos y por encima, las bases. El limón tiene un pH de alrededor de dos."
+     }
+    },
+    {
+     "id": "microwave",
+     "e": "📡",
+     "name": "Microondas",
+     "fact": "Las microondas agitan las moléculas de agua de la comida y la calientan. Lo descubrió el ingeniero Percy Spencer cuando se le derritió una chocolatina junto a un radar.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué calientan las microondas en la comida?",
+       "a": "El agua",
+       "w": [
+        "La sal",
+        "El plato",
+        "El aire"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué se derritió en el bolsillo de Percy Spencer junto a un radar?",
+       "a": "Una chocolatina",
+       "w": [
+        "Un cubito de hielo",
+        "Una vela",
+        "Un trozo de jabón"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué gira el plato del microondas?",
+      "a": "Las ondas no calientan por igual",
+      "w": [
+       "Así hace menos ruido",
+       "Así no se rompe la vajilla",
+       "Así sale el vapor"
+      ],
+      "lv": 4,
+      "x": "Dentro del horno hay puntos donde las ondas se suman y otros donde se anulan. Al girar se igualan las zonas calientes y frías."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "El mundo invisible",
+   "n": 1,
+   "items": [
+    {
+     "id": "atom",
+     "e": "⚛️",
+     "name": "Átomo",
+     "fact": "Todo lo que nos rodea está hecho de átomos. El núcleo es diminuto: si el átomo fuera un estadio, el núcleo sería un guisante en el centro.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué está hecho todo lo que nos rodea?",
+       "a": "De átomos",
+       "w": [
+        "De imanes",
+        "De luz",
+        "De arena"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué se mueve alrededor del núcleo del átomo?",
+       "a": "Electrones",
+       "w": [
+        "Planetas",
+        "Moléculas",
+        "Células"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Quién descubrió el núcleo del átomo lanzando partículas contra una lámina de oro?",
+      "a": "Ernest Rutherford",
+      "w": [
+       "Niels Bohr",
+       "J. J. Thomson",
+       "Marie Curie"
+      ],
+      "lv": 4,
+      "x": "En 1911 Rutherford explicó por qué algunas partículas rebotaban: chocaban con un núcleo pequeño y denso."
+     }
+    },
+    {
+     "id": "periodic",
+     "e": "🧾",
+     "name": "Tabla periódica",
+     "fact": "En 1869 Dmitri Mendeléyev ordenó los elementos y dejó huecos. Predijo las propiedades de elementos que nadie había visto aún.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué está ordenado en la tabla periódica?",
+       "a": "Los elementos químicos",
+       "w": [
+        "Los planetas",
+        "Las plantas",
+        "Las ciudades"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Para qué dejó huecos Mendeléyev en su tabla?",
+       "a": "Para elementos aún no descubiertos",
+       "w": [
+        "Para que fuera bonita",
+        "Por error",
+        "Para sus notas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué elemento confirmó primero la predicción de Mendeléyev?",
+      "a": "El galio",
+      "w": [
+       "El oro",
+       "El helio",
+       "El uranio"
+      ],
+      "lv": 4,
+      "x": "El galio se descubrió en 1875. Mendeléyev lo había descrito antes como «eka-aluminio» y hasta corrigió su densidad medida."
+     }
+    },
+    {
+     "id": "radio",
+     "e": "📻",
+     "name": "Ondas de radio",
+     "fact": "La radio, el wifi y los móviles funcionan con ondas de radio. Son lo mismo que la luz, pero con una longitud de onda mucho mayor.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Con qué funcionan el wifi y los móviles?",
+       "a": "Con ondas de radio",
+       "w": [
+        "Con sonido",
+        "Con olores",
+        "Con imanes"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Quién envió en 1901 la primera señal de radio a través del Atlántico?",
+       "a": "Guglielmo Marconi",
+       "w": [
+        "Alexander Graham Bell",
+        "Thomas Edison",
+        "Samuel Morse"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Quién demostró primero con un experimento que existen las ondas de radio?",
+      "a": "Heinrich Hertz",
+      "w": [
+       "Guglielmo Marconi",
+       "Thomas Edison",
+       "James Watt"
+      ],
+      "lv": 4,
+      "x": "Hertz lo hizo en la década de 1880, y la unidad de frecuencia lleva su nombre. Marconi convirtió después la radio en medio de comunicación."
+     }
+    },
+    {
+     "id": "infrared",
+     "e": "🌡️",
+     "name": "Luz infrarroja",
+     "fact": "Los objetos calientes emiten luz infrarroja, que el ojo no ve. La ven las cámaras térmicas, y el mando de la tele la usa para dar órdenes.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Con qué controla la tele un mando corriente?",
+       "a": "Con luz infrarroja",
+       "w": [
+        "Con un silbido",
+        "Con un imán",
+        "Con el calor de la mano"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué aparato muestra el calor con colores?",
+       "a": "La cámara térmica",
+       "w": [
+        "El telescopio",
+        "El barómetro",
+        "El microscopio"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Quién descubrió los rayos infrarrojos midiendo la temperatura de los colores del arcoíris?",
+      "a": "William Herschel",
+      "w": [
+       "Isaac Newton",
+       "Wilhelm Röntgen",
+       "Michael Faraday"
+      ],
+      "lv": 4,
+      "x": "En 1800 Herschel puso un termómetro junto a la franja roja, donde no se veía luz, y marcó la temperatura más alta."
+     }
+    },
+    {
+     "id": "bacteria",
+     "e": "🦠",
+     "name": "Bacterias",
+     "fact": "Las bacterias viven en todas partes: en la tierra, en el yogur, en la piel y hasta en aguas termales. La mayoría son inofensivas.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué bacterias hacen falta para hacer yogur?",
+       "a": "Las lácticas",
+       "w": [
+        "Las de los pantanos",
+        "Las del suelo",
+        "Las del mar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuántas células tiene una bacteria?",
+       "a": "Una",
+       "w": [
+        "Dos",
+        "Diez",
+        "Mil"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En cuánto tiempo puede dividirse la bacteria E. coli en buenas condiciones?",
+      "a": "En 20 minutos",
+      "w": [
+       "En 20 segundos",
+       "En 20 horas",
+       "En 20 días"
+      ],
+      "lv": 4,
+      "x": "Si hubiera comida suficiente, en siete horas una célula daría más de dos millones."
+     }
+    },
+    {
+     "id": "friction",
+     "e": "🛷",
+     "name": "Rozamiento",
+     "fact": "El rozamiento o fricción dificulta deslizarse, pero sin él no podríamos caminar, escribir ni frenar. Además, calienta los objetos.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué pasa si te frotas rápido las palmas?",
+       "a": "Se calientan",
+       "w": [
+        "Se congelan",
+        "Brillan",
+        "Pesan menos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué cuesta caminar sobre el hielo?",
+       "a": "Hay poco rozamiento",
+       "w": [
+        "El hielo atrae",
+        "El aire es más denso",
+        "Los pies pesan más"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llama la ciencia del rozamiento y el desgaste?",
+      "a": "Tribología",
+      "w": [
+       "Sismología",
+       "Acústica",
+       "Óptica"
+      ],
+      "lv": 4,
+      "x": "Viene del griego «frotar». Los tribólogos inventan lubricantes y materiales para que las máquinas duren más."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

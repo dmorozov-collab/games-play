@@ -1,0 +1,121 @@
+/* Острова знаний — соревнования (compete.js) */
+.cmp-hub{padding-bottom:12px}
+.cmp-hub .lesson-row .num{font-size:22px}
+.cmp-hub .lesson-row small{display:block;font-size:12px;color:var(--ink2);font-weight:700}
+.cmp-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red2);vertical-align:middle;margin-left:4px}
+.cmp-input{width:100%;font:inherit;font-size:18px;font-weight:800;color:var(--ink);background:#fff;border:2px solid var(--edge);border-radius:14px;padding:12px 14px;outline:none;-webkit-user-select:text;user-select:text}
+.cmp-input:focus{border-color:var(--gold2)}
+.cmp-code{text-align:center;font-size:30px;letter-spacing:10px}
+.cmp-qn{color:var(--ink2);font-size:13px}
+.cmp-q .task{gap:12px;overflow-y:auto;scrollbar-width:none}
+.cmp-q .task::-webkit-scrollbar{display:none}
+.cmp-q .tclock i{animation-name:tclock}
+
+/* вопросы дня */
+.cmp-today{display:flex;flex-direction:column;align-items:center;gap:4px}
+.cmp-big{font-size:56px;font-weight:900;color:#b5741d;line-height:1}
+.cmp-marks{font-size:20px;letter-spacing:1px;text-align:center}
+.cmp-marks.big{font-size:24px}
+.cmp-days{display:flex;gap:4px;margin-top:8px}
+.cmp-days div{flex:1;display:flex;flex-direction:column;align-items:center;background:var(--paper2);border-radius:10px;padding:6px 0;opacity:.6}
+.cmp-days div.on{background:#fff0c9;opacity:1}
+.cmp-days b{font-size:15px}
+.cmp-days small{font-size:10px;font-weight:700;color:var(--ink2)}
+.cmp-shot{width:62%;margin:0 auto;display:block;border-radius:14px;box-shadow:0 4px 12px rgba(90,60,30,.25)}
+
+/* дуэль по ссылке */
+.cmp-send{justify-content:center}
+.cmp-qrbox{display:flex;flex-direction:column;align-items:center;gap:10px}
+.qr{width:min(64vw,250px);aspect-ratio:1;display:block;border-radius:12px}
+.cmp-room{font-size:40px;font-weight:900;letter-spacing:8px;color:#b5741d}
+.vs small{font-size:12px;color:var(--ink2);font-weight:800}
+.cmp-res{font-size:12px;min-width:76px;text-align:right}
+.lrow small{color:var(--ink2);font-weight:700}
+.cmp-table{padding:8px 10px}
+.cmp-row{display:flex;align-items:center;gap:6px;padding:6px 0;border-bottom:1px solid var(--paper2);font-size:14px}
+.cmp-row:last-child{border-bottom:none}
+.cmp-row.head{font-size:13px;color:var(--ink2)}
+.cmp-row > b{width:56px;text-align:center;flex:none}
+.cmp-row b.ok{color:var(--green2)}
+.cmp-row b.no{color:var(--red2)}
+.cmp-qt{flex:1;font-weight:800;min-width:0}
+.cmp-qt small{display:block;font-weight:700;color:var(--ink2);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* игра компанией */
+.cmp-names{display:flex;flex-direction:column;gap:8px;padding:12px}
+.cmp-name{display:flex;align-items:center;gap:8px}
+.cmp-name > span{width:26px;font-weight:900;color:var(--ink2);text-align:center;flex:none}
+.cmp-name .cmp-input{padding:9px 12px;font-size:16px}
+.cmp-name .iconbtn{width:36px;height:36px;font-size:14px}
+.cmp-names .btn{padding:10px;font-size:15px}
+.cmp-pass{font-size:40px;font-weight:900;text-align:center;color:#b5741d;animation:pop .4s}
+
+/* турнир */
+.cmp-bracket{display:flex;gap:6px;padding:10px 8px;overflow-x:auto}
+.cmp-col{flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:6px;min-width:0}
+.cmp-col > small{text-align:center;font-weight:800;color:var(--ink2);font-size:10px}
+.cmp-pair{display:flex;flex-direction:column;gap:2px;background:var(--paper2);border-radius:8px;padding:3px}
+.cmp-pair div{font-size:11px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:2px 3px;border-radius:5px}
+.cmp-pair div.me{background:#fff0c9}
+.cmp-pair div.out{opacity:.4;text-decoration:line-through}
+.cmp-champ{display:flex;flex-direction:column;align-items:center;font-size:30px}
+.cmp-champ b{font-size:11px}
+.vs .vsx{font-size:15px;text-align:center}
+
+/* табло тем */
+.cmp-board{display:flex;flex-direction:column;gap:8px;padding:10px}
+.cmp-brow{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(4,minmax(0,1fr));gap:5px;align-items:center}
+.cmp-brow > span{font-size:12px;font-weight:900;line-height:1.15;-webkit-hyphens:auto;hyphens:auto}
+.cmp-cell{height:46px;border-radius:12px;border:2px solid #d39a33;background:linear-gradient(#f6cf63,#eab44a);box-shadow:0 3px 0 #c58b2c;font-weight:900;font-size:14px;color:#5a3b14;cursor:pointer;padding:0}
+.cmp-cell[disabled]{background:var(--paper2);border-color:var(--edge);box-shadow:none;cursor:default}
+.cmp-cell.ok{color:var(--green2)}
+.cmp-cell.no{color:var(--red2)}
+
+/* гонка с призраком */
+.cmp-race{flex:1;display:flex;flex-direction:column;gap:4px;background:var(--paper);border:2px solid var(--edge);border-radius:14px;padding:6px 10px;box-shadow:0 3px 0 var(--edge)}
+.cmp-lane{display:flex;align-items:center;gap:6px;font-size:15px}
+.cmp-lane > div{flex:1;height:10px;background:var(--paper2);border-radius:6px;overflow:hidden}
+.cmp-lane i{display:block;height:100%;width:0;border-radius:6px;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width .3s}
+.cmp-lane.ghost i{background:linear-gradient(90deg,#cfc3e6,#a68fc6)}
+.cmp-lane b{min-width:22px;text-align:right}
+.cmp-sec{font-size:20px;color:#b5741d;min-width:30px;text-align:center}
+
+/* босс недели */
+.cmp-boss{display:flex;flex-direction:column;align-items:center;gap:6px}
+.cmp-boss-e{font-size:96px;line-height:1.1;text-align:center;animation:hop 2.2s ease-in-out infinite;filter:drop-shadow(0 6px 8px rgba(90,60,30,.3))}
+.cmp-boss-e.dead{filter:grayscale(1);opacity:.6;animation:none;transform:rotate(-12deg)}
+.cmp-hp{position:relative;width:100%;height:22px;background:var(--paper2);border-radius:11px;overflow:hidden;border:2px solid var(--edge)}
+.cmp-hp i{display:block;height:100%;background:linear-gradient(90deg,#ec8b7e,#d4675a);transition:width .4s}
+.cmp-hp b{position:absolute;inset:0;display:grid;place-items:center;font-size:12px}
+.cmp-hp.sm{flex:1;height:12px;border-width:1px}
+
+/* игра рядом */
+.cmp-live{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin:0 0 8px}
+.cmp-live span{background:var(--paper);border:2px solid var(--edge);border-radius:10px;padding:1px 7px;font-size:12px;font-weight:800}
+.cmp-live span.me{background:#fff0c9;border-color:var(--gold2)}
+.cmp-app{display:block;text-align:center;text-decoration:none;color:var(--ink)}
+.cmp-app-note{font-size:12px;margin-top:-6px}
+.cmp-legend{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 12px;font-size:12px;font-weight:800;color:var(--ink2)}
+.cmp-legend span{display:flex;align-items:center;gap:4px}
+.cmp-legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
+.cmp-legend i.g{background:#5fa36a}.cmp-legend i.y{background:#f2c14e}.cmp-legend i.r{background:#d4675a}
+
+/* смешанная игра с друзьями: выбор формата и раунды */
+.mx-fmt{gap:10px}
+.mx-segs{display:flex;gap:6px}
+.mx-seg{flex:1;font:inherit;font-size:15px;font-weight:800;color:var(--ink);background:var(--paper2);border:2px solid var(--edge);border-radius:14px;padding:10px 4px;cursor:pointer}
+.mx-seg.on{background:#fff0c9;border-color:var(--gold2);color:#8a5a12}
+.mx-list{gap:6px}
+.mx-list .lesson-row{padding:8px 12px;min-height:0}
+.mx-list .lesson-row .num{font-size:22px}
+.mx-g{opacity:.55}
+.mx-g.on{opacity:1}
+.mx-chk{margin-left:auto;width:28px;height:28px;flex:none;border-radius:9px;border:2px solid var(--edge);background:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;color:#fff}
+.mx-g.on .mx-chk{background:var(--green2);border-color:var(--green2)}
+.mx-intro{align-items:center;text-align:center;gap:10px}
+.mx-intro > .card,.mx-intro > .btn{align-self:stretch}
+.mx-big{font-size:64px;line-height:1}
+.mx-fin{background:#fff0c9;color:#b5741d;font-weight:900}
+.mx-chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.mx-chip{background:var(--paper2);border-radius:12px;padding:4px 10px;font-size:13px;font-weight:800}
+.mx-line{font-weight:800}

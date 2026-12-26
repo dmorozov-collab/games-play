@@ -1,0 +1,3306 @@
+{
+ "lessons": [
+  {
+   "title": "Große Gemälde",
+   "items": [
+    {
+     "id": "mona",
+     "e": "🖼️",
+     "name": "Die Mona Lisa",
+     "fact": "Leonardo da Vinci arbeitete mehrere Jahre an der Mona Lisa, auch La Gioconda genannt. Das Bild hängt im Louvre in Paris und ist berühmt für sein geheimnisvolles Lächeln.",
+     "qs": [
+      {
+       "q": "Wer malte die Mona Lisa?",
+       "a": "Leonardo da Vinci",
+       "w": [
+        "Raffael",
+        "Michelangelo",
+        "Rembrandt"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie lange blieb die Mona Lisa nach ihrem Diebstahl 1911 aus dem Louvre verschwunden?",
+       "a": "Etwa zwei Jahre",
+       "w": [
+        "Etwa einen Monat",
+        "Etwa zehn Jahre",
+        "Etwa ein halbes Jahr"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was sieht man im Gesicht der Mona Lisa kaum?",
+       "a": "Augenbrauen",
+       "w": [
+        "Lippen",
+        "Eine Nase",
+        "Augen"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "In welchem Museum hängt die Mona Lisa?",
+      "a": "Im Louvre",
+      "w": [
+       "In den Uffizien",
+       "Im Prado",
+       "In der Eremitage"
+      ],
+      "x": "Der französische König Franz I. kaufte das Bild. Heute hängt es im Louvre hinter Panzerglas.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "starry",
+     "e": "🌌",
+     "name": "Die Sternennacht",
+     "fact": "Vincent van Gogh malte die Sternennacht 1889. Der Himmel auf dem Bild wirbelt in leuchtenden Strudeln. Es hängt im Museum of Modern Art (MoMA) in New York.",
+     "qs": [
+      {
+       "q": "Wer malte die Sternennacht?",
+       "a": "Van Gogh",
+       "w": [
+        "Claude Monet",
+        "Pablo Picasso",
+        "Salvador Dalí"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was zeigt Van Goghs Sternennacht?",
+       "a": "Einen Nachthimmel voller Wirbel",
+       "w": [
+        "Einen Sturm auf dem Meer",
+        "Das Bildnis eines Mädchens",
+        "Blumen in einer Vase"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Baum steht dunkel auf van Goghs Sternennacht?",
+       "a": "Eine Zypresse",
+       "w": [
+        "Eine Eiche",
+        "Eine Birke",
+        "Eine Palme"
+       ],
+       "x": "Van Gogh schrieb seinem Bruder, die Zypresse sei schön wie ein ägyptischer Obelisk.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "Wo malte Van Gogh die Sternennacht?",
+      "a": "In einer Heilanstalt in Saint-Rémy",
+      "w": [
+       "In Paris auf dem Montmartre",
+       "In Amsterdam",
+       "In Arles im Gelben Haus"
+      ],
+      "x": "1889 ließ sich Van Gogh freiwillig in eine Heilanstalt in Saint-Rémy aufnehmen. Das Dorf malte er aus dem Gedächtnis: Von seinem Fenster aus konnte er es nicht sehen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "wanderer",
+     "e": "🏔️",
+     "name": "Der Wanderer über dem Nebelmeer",
+     "fact": "Caspar David Friedrich malte um 1818 den „Wanderer über dem Nebelmeer“: Ein Mann steht von hinten gesehen auf einem Felsen und blickt über ein Meer aus Nebel. Das Bild hängt in der Hamburger Kunsthalle.",
+     "qs": [
+      {
+       "q": "Wer malte den Wanderer über dem Nebelmeer?",
+       "a": "Caspar David Friedrich",
+       "w": [
+        "Albrecht Dürer",
+        "Franz Marc",
+        "Adolph Menzel"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie ist der Mann auf dem Wanderer über dem Nebelmeer zu sehen?",
+       "a": "Von hinten",
+       "w": [
+        "Von vorn",
+        "Liegend",
+        "Auf einem Pferd"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was hält der Wanderer über dem Nebelmeer in der Hand?",
+       "a": "Einen Stock",
+       "w": [
+        "Ein Fernrohr",
+        "Eine Laterne",
+        "Einen Hut"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In welchem Museum hängt der Wanderer über dem Nebelmeer?",
+      "a": "In der Hamburger Kunsthalle",
+      "w": [
+       "In der Alten Pinakothek",
+       "Im Städel in Frankfurt",
+       "Im Louvre"
+      ],
+      "lv": 3,
+      "x": "Friedrich stammte aus Greifswald und ist der bekannteste Maler der deutschen Romantik. Die „Rückenfigur“ lässt den Betrachter die Landschaft mit ihren Augen sehen. Berühmt sind auch seine „Kreidefelsen auf Rügen“."
+     }
+    },
+    {
+     "id": "poet",
+     "e": "☂️",
+     "name": "Der arme Poet",
+     "fact": "Carl Spitzweg malte 1839 „Der arme Poet“: Ein Dichter liegt in einer kalten Dachkammer im Bett, und über ihm hängt ein aufgespannter Regenschirm. Eine Fassung hängt in der Neuen Pinakothek in München.",
+     "qs": [
+      {
+       "q": "Was hängt über dem Bett des armen Poeten?",
+       "a": "Ein aufgespannter Regenschirm",
+       "w": [
+        "Ein Vogelkäfig",
+        "Eine Laterne",
+        "Ein Kronleuchter"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer malte „Der arme Poet“?",
+       "a": "Carl Spitzweg",
+       "w": [
+        "Caspar David Friedrich",
+        "Lucas Cranach",
+        "Albrecht Dürer"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt lebte Carl Spitzweg, der Maler des armen Poeten?",
+       "a": "In München",
+       "w": [
+        "In Hamburg",
+        "In Köln",
+        "In Leipzig"
+       ],
+       "lv": 3,
+       "x": "Er kam dort zur Welt und blieb sein Leben lang. Für den armen Poeten gab es 1839 zuerst nur Spott.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welchen Beruf hatte Carl Spitzweg, bevor er Maler wurde?",
+      "a": "Apotheker",
+      "w": [
+       "Arzt",
+       "Lehrer",
+       "Bäcker"
+      ],
+      "lv": 3,
+      "x": "Der Schirm schützt den Dichter vor dem Regen, der durch das undichte Dach tropft. Spitzweg malte gern mit leisem Humor kleine Leute: Bücherwürmer, Hagestolze und Sonntagsjäger."
+     }
+    },
+    {
+     "id": "wave",
+     "e": "🌊",
+     "name": "Die neunte Woge",
+     "fact": "Der russische Maler Iwan Aiwasowski malte das Meer. „Die neunte Woge“ zeigt Seeleute, die sich nach einem Sturm an einen zerbrochenen Mast klammern. Insgesamt malte er etwa 6.000 Bilder.",
+     "qs": [
+      {
+       "q": "Was malte Iwan Aiwasowski am liebsten?",
+       "a": "Das Meer",
+       "w": [
+        "Wälder",
+        "Berge",
+        "Städte"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was ist die „neunte Woge“ auf Aiwasowskis Bild?",
+       "a": "Die stärkste Welle eines Sturms",
+       "w": [
+        "Der Name eines Schiffes",
+        "Der neunte Tag auf See",
+        "Ein Riff unter Wasser"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt am Meer lebte und malte Iwan Aiwasowski?",
+       "a": "In Feodossija",
+       "w": [
+        "In Neapel",
+        "In Odessa",
+        "In Lübeck"
+       ],
+       "x": "Er wurde dort geboren, baute sich ein Haus am Ufer und schenkte der Stadt seine Galerie.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "Was zeigt Aiwasowskis „Die neunte Woge“?",
+      "a": "Menschen an einem zerbrochenen Mast nach einem Sturm",
+      "w": [
+       "Eine Seeschlacht",
+       "Den Untergang der Titanic",
+       "Ein ruhiges Meer im Morgengrauen"
+      ],
+      "x": "Seeleute glaubten, dass die neunte Welle die stärkste ist. Aiwasowski malte sie im Morgengrauen, und die Menschen am Mast schöpfen im Sonnenlicht Hoffnung.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "gesandten",
+     "e": "💀",
+     "name": "Die Gesandten",
+     "fact": "Hans Holbein der Jüngere malte 1533 „Die Gesandten“: zwei Franzosen zwischen Globen und Instrumenten. Im Vordergrund schwebt ein verzerrter Totenschädel, den man nur von der Seite richtig erkennt. Das Bild hängt in der National Gallery in London.",
+     "qs": [
+      {
+       "q": "Wer malte „Die Gesandten“?",
+       "a": "Hans Holbein der Jüngere",
+       "w": [
+        "Albrecht Dürer",
+        "Lucas Cranach",
+        "Rembrandt"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was ist auf den Gesandten von Holbein verzerrt im Vordergrund versteckt?",
+       "a": "Ein Totenschädel",
+       "w": [
+        "Eine Katze",
+        "Ein Schlüssel",
+        "Eine Uhr"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Hofmaler welches Königs war Hans Holbein der Jüngere?",
+       "a": "Heinrichs VIII.",
+       "w": [
+        "Ludwigs XIV.",
+        "Karls V.",
+        "Friedrichs des Großen"
+       ],
+       "lv": 3,
+       "x": "Holbein kam aus Augsburg nach London und malte Heinrich VIII. so, wie wir ihn uns bis heute vorstellen.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In welchem Museum hängen Holbeins Gesandte?",
+      "a": "In der National Gallery in London",
+      "w": [
+       "Im Louvre",
+       "In der Alten Pinakothek",
+       "Im Prado"
+      ],
+      "lv": 3,
+      "x": "Ein so verzerrtes Bild, das erst aus einem bestimmten Winkel richtig aussieht, nennt man Anamorphose. Der Augsburger Holbein wurde Hofmaler des englischen Königs Heinrich VIII."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Künstler",
+   "items": [
+    {
+     "id": "leonardo",
+     "e": "✍️",
+     "name": "Leonardo da Vinci",
+     "fact": "Leonardo war Maler, Forscher und Erfinder. Er zeichnete Pläne für Flugmaschinen und schrieb rückwärts, in Spiegelschrift.",
+     "qs": [
+      {
+       "q": "Wie schrieb Leonardo da Vinci seine Notizen?",
+       "a": "In Spiegelschrift",
+       "w": [
+        "In Hieroglyphen",
+        "Nur mit Zahlen",
+        "Im Morsecode"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Wandbild schuf Leonardo in Mailand?",
+       "a": "Das Abendmahl",
+       "w": [
+        "Die Erschaffung Adams",
+        "Die Nachtwache",
+        "Die Geburt der Venus"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Zeichnung von Leonardo zeigt einen Mann in Kreis und Quadrat?",
+       "a": "Der vitruvianische Mensch",
+       "w": [
+        "Der wiedergeborene Adam",
+        "Der ideale Krieger",
+        "Der himmlische Athlet"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "Wo befindet sich Leonardos Abendmahl?",
+      "a": "In Mailand",
+      "w": [
+       "In Rom",
+       "In Florenz",
+       "In Venedig"
+      ],
+      "x": "Leonardo malte es an die Wand des Speisesaals im Kloster Santa Maria delle Grazie in Mailand. Er nutzte Tempera auf trockenem Putz, und die Farbe blätterte schon zu seinen Lebzeiten ab.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "michelangelo",
+     "e": "🗿",
+     "name": "Michelangelo",
+     "fact": "Michelangelo bemalte die Decke der Sixtinischen Kapelle und schuf aus Marmor die Statue des David.",
+     "qs": [
+      {
+       "q": "Was bemalte Michelangelo?",
+       "a": "Die Decke der Sixtinischen Kapelle",
+       "w": [
+        "Die Wände des Kremls",
+        "Die Spitze des Eiffelturms",
+        "Das Kolosseum"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Woraus ist Michelangelos David?",
+       "a": "Aus Marmor",
+       "w": [
+        "Aus Bronze",
+        "Aus Holz",
+        "Aus Granit"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie lange malte Michelangelo an der Decke der Sixtinischen Kapelle?",
+       "a": "Rund vier Jahre",
+       "w": [
+        "Ein Jahr",
+        "Rund zwölf Jahre",
+        "Rund dreißig Jahre"
+       ],
+       "x": "Er arbeitete von 1508 bis 1512, stehend auf einem Gerüst mit dem Kopf im Nacken, nicht im Liegen, wie viele glauben.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "Woraus ist Michelangelos David gemacht?",
+      "a": "Aus einem einzigen Marmorblock",
+      "w": [
+       "Aus Bronze",
+       "Aus Gips",
+       "Aus mehreren Kalksteinblöcken"
+      ],
+      "x": "Zwei Bildhauer hatten den Block aus Carrara-Marmor vor ihm verdorben und ihn 25 Jahre liegen lassen. Mit 26 Jahren schlug Michelangelo daraus eine 5 m hohe Figur.",
+      "lv": 3,
+      "o": 1
+     }
+    },
+    {
+     "id": "rembrandt",
+     "e": "🌗",
+     "name": "Rembrandt",
+     "fact": "Der niederländische Maler Rembrandt war ein Meister von Licht und Schatten. Sein größtes Bild ist „Die Nachtwache“.",
+     "qs": [
+      {
+       "q": "Aus welchem Land kam Rembrandt?",
+       "a": "Aus den Niederlanden",
+       "w": [
+        "Aus Italien",
+        "Aus Spanien",
+        "Aus Frankreich"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Bild stammt von Rembrandt?",
+       "a": "Die Nachtwache",
+       "w": [
+        "Die Sternennacht",
+        "Die Sonnenblumen",
+        "Die Mona Lisa"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was für Bilder machte Rembrandt rund 80-mal von sich?",
+       "a": "Selbstbildnisse",
+       "w": [
+        "Stillleben",
+        "Landschaften",
+        "Seestücke"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "Welche Tageszeit zeigt Rembrandts Nachtwache eigentlich?",
+      "a": "Den Tag: Das Bild ist unter dem Firnis nachgedunkelt",
+      "w": [
+       "Tiefe Nacht bei Fackelschein",
+       "Die Morgendämmerung",
+       "Den späten Abend"
+      ],
+      "x": "Rembrandt gab dem Bild einen anderen Titel; der Spitzname „Nachtwache“ entstand, als dunkler Firnis die Szene nächtlich wirken ließ. Nach der Reinigung zeigte sich, dass sie am Tag spielt.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "monet",
+     "e": "🪷",
+     "name": "Claude Monet",
+     "fact": "Der französische Maler Monet malte Licht und Eindrücke. Eine ganze Kunstrichtung, der Impressionismus, ist nach seinem Bild „Impression, Sonnenaufgang“ benannt.",
+     "qs": [
+      {
+       "q": "Welche Kunstrichtung ist nach einem Bild von Monet benannt?",
+       "a": "Der Impressionismus",
+       "w": [
+        "Der Kubismus",
+        "Der Surrealismus",
+        "Der Klassizismus"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was malte Monet oft in seinem Garten?",
+       "a": "Seerosen",
+       "w": [
+        "Sonnenblumen in einer Vase",
+        "Blühende Mandelbäume",
+        "Einen Sternenhimmel über Zypressen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Augenkrankheit ließ Monet im Alter Farben anders sehen?",
+       "a": "Grauer Star",
+       "w": [
+        "Farbenblindheit",
+        "Schielen",
+        "Kurzsichtigkeit"
+       ],
+       "x": "Seine späten Bilder wurden rotbraun. Nach einer Operation 1923 sah er wieder Blau.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "In welchem Dorf liegen Monets Haus und Garten mit dem Seerosenteich?",
+      "a": "Giverny",
+      "w": [
+       "Arles",
+       "Nizza",
+       "Barbizon"
+      ],
+      "x": "Monet kaufte das Haus in Giverny 1890 und ließ einen Teich mit einer japanischen Brücke anlegen. In seinen letzten 30 Lebensjahren malte er seine Seerosen etwa 250-mal.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "picasso",
+     "e": "🕊️",
+     "name": "Pablo Picasso",
+     "fact": "Der spanische Künstler Picasso aus Málaga erfand den Kubismus: Er malte Dinge mit Kanten und geometrischen Formen. Er zeichnete die Friedenstaube.",
+     "qs": [
+      {
+       "q": "Welchen Kunststil erfand Picasso?",
+       "a": "Den Kubismus",
+       "w": [
+        "Den Impressionismus",
+        "Die Aquarellmalerei",
+        "Die Ikonenmalerei"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welchen Vogel zeichnete Picasso als Friedenssymbol?",
+       "a": "Eine Taube",
+       "w": [
+        "Einen Adler",
+        "Eine Schwalbe",
+        "Einen Storch"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Farbe hatte Picassos frühe traurige Periode?",
+       "a": "Blau",
+       "w": [
+        "Grün",
+        "Schwarz",
+        "Gelb"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "Welches Bild Picassos handelt von der Bombardierung einer spanischen Stadt?",
+      "a": "Guernica",
+      "w": [
+       "Les Demoiselles d'Avignon",
+       "Akrobat auf der Kugel",
+       "Der alte Gitarrenspieler"
+      ],
+      "x": "1937 bombardierten deutsche und italienische Flugzeuge die baskische Stadt Guernica. Picasso malte die riesige Leinwand in Schwarz-Weiß in einem Monat für eine Ausstellung in Paris. Heute hängt sie im Museo Reina Sofía in Madrid.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "malevich",
+     "e": "⬛",
+     "name": "Das Schwarze Quadrat",
+     "fact": "Kasimir Malewitsch malte 1915 das Schwarze Quadrat. Dieses so einfache Bild wurde eines der meistdiskutierten der Welt.",
+     "qs": [
+      {
+       "q": "Wer malte das Schwarze Quadrat?",
+       "a": "Malewitsch",
+       "w": [
+        "Kandinsky",
+        "Chagall",
+        "Repin"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Farbe hat Malewitschs berühmtes Quadrat?",
+       "a": "Schwarz",
+       "w": [
+        "Rot",
+        "Blau",
+        "Weiß"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Auf welcher Ausstellung zeigte man 1915 das Schwarze Quadrat?",
+       "a": "„0,10“",
+       "w": [
+        "„Documenta“",
+        "„Karo-Bube“",
+        "„Eselsschwanz“"
+       ],
+       "x": "Es hing hoch in einer Ecke, dort, wo Russen ihre Ikonen aufhängen.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "Was fanden Forscher mit Röntgenstrahlen unter dem Schwarzen Quadrat?",
+      "a": "Frühere farbige Kompositionen",
+      "w": [
+       "Ein Bildnis der Frau des Malers",
+       "Nichts, die Leinwand war leer",
+       "Eine Ikone aus dem 16. Jahrhundert"
+      ],
+      "x": "Malewitsch malte das Quadrat über frühere Werke. 2015 fand man darunter zwei farbige Kompositionen und eine scherzhafte Inschrift, die an ein altes Spaßbild von Alphonse Allais erinnert.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Musik",
+   "items": [
+    {
+     "id": "mozart",
+     "e": "🎼",
+     "name": "Wolfgang Amadeus Mozart",
+     "fact": "Der Komponist Mozart aus Salzburg schrieb seit seinem fünften Lebensjahr Musik und spielte als Kind vor Königen. Er schrieb die Oper „Die Zauberflöte“.",
+     "qs": [
+      {
+       "q": "Mit wie vielen Jahren begann Mozart zu komponieren?",
+       "a": "Mit fünf",
+       "w": [
+        "Mit fünfzehn",
+        "Mit zwanzig",
+        "Mit dreißig"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Oper schrieb Mozart?",
+       "a": "Die Zauberflöte",
+       "w": [
+        "Eugen Onegin",
+        "Carmen",
+        "Aida"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem heutigen Land wurde Mozart geboren?",
+       "a": "In Österreich",
+       "w": [
+        "In Deutschland",
+        "In Italien",
+        "In Tschechien"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "Welches Werk konnte Mozart nicht mehr vollenden?",
+      "a": "Sein Requiem",
+      "w": [
+       "Die Hochzeit des Figaro",
+       "Eine kleine Nachtmusik",
+       "Don Giovanni"
+      ],
+      "x": "Ein unbekannter Graf bestellte das Requiem, und Mozart starb 1791, ohne es zu beenden. Vollendet hat es sein Schüler Franz Xaver Süßmayr.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "beethoven",
+     "e": "🎹",
+     "name": "Ludwig van Beethoven",
+     "fact": "Der Bonner Beethoven wurde taub, komponierte aber weiter. Die „Ode an die Freude“ aus seiner Neunten Sinfonie wurde die Hymne der Europäischen Union.",
+     "qs": [
+      {
+       "q": "Was geschah mit Beethovens Gehör?",
+       "a": "Er wurde taub",
+       "w": [
+        "Es wurde besser",
+        "Nichts",
+        "Er hörte nur noch hohe Töne"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Melodie Beethovens ist die Hymne der Europäischen Union?",
+       "a": "Die „Ode an die Freude“",
+       "w": [
+        "Die „Mondscheinsonate“",
+        "„Für Elise“",
+        "„Die vier Jahreszeiten“"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Beethoven-Sinfonie hat am Ende einen Chor?",
+       "a": "Die neunte",
+       "w": [
+        "Die fünfte",
+        "Die dritte",
+        "Die erste"
+       ],
+       "x": "Es war seine letzte vollendete Sinfonie. Bei der Uraufführung hörte der taube Beethoven den Applaus nicht.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "Was für ein Stück ist Beethovens „Für Elise“?",
+      "a": "Eine Bagatelle in a-Moll",
+      "w": [
+       "Die Sonate Nr. 14",
+       "Die Wut über den verlorenen Groschen",
+       "Ein Walzer in C-Dur"
+      ],
+      "x": "„Für Elise“ ist ein kurzes Stück, eine Bagatelle in a-Moll. Die Handschrift tauchte nach Beethovens Tod auf, und bis heute wird gerätselt, wer Elise war.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tchaikovsky",
+     "e": "🩰",
+     "name": "Pjotr Tschaikowsky",
+     "fact": "Der russische Komponist Tschaikowsky schrieb die Ballette „Der Nussknacker“ und „Schwanensee“. Der Nussknacker gehört in vielen Ländern zu Weihnachten.",
+     "qs": [
+      {
+       "q": "Welches Ballett schrieb Tschaikowsky?",
+       "a": "Der Nussknacker",
+       "w": [
+        "Giselle",
+        "Spartacus",
+        "Aschenbrödel"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer schrieb „Schwanensee“?",
+       "a": "Tschaikowsky",
+       "w": [
+        "Glinka",
+        "Rimski-Korsakow",
+        "Prokofjew"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In was verwandelte der Zauberer Odette in Tschaikowskys Ballett?",
+       "a": "In einen Schwan",
+       "w": [
+        "In eine Rose",
+        "In eine Puppe",
+        "In ein Eichhörnchen"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "Welche Ouvertüre schrieb Tschaikowsky über Russlands Sieg über Napoleon?",
+      "a": "Die Ouvertüre 1812",
+      "w": [
+       "Romeo und Julia",
+       "Der Sturm",
+       "Francesca da Rimini"
+      ],
+      "x": "In der Ouvertüre 1812 kämpft die „Marseillaise“ gegen die russische Hymne, und am Ende läuten Glocken und donnern Kanonen. Tschaikowsky selbst fand sie zu laut.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "hildegard",
+     "e": "🌿",
+     "name": "Hildegard von Bingen",
+     "fact": "Hildegard von Bingen war im 12. Jahrhundert Äbtissin am Rhein. Sie komponierte über 70 geistliche Gesänge und schrieb Bücher über Heilkunde und Natur.",
+     "qs": [
+      {
+       "q": "Wer war Hildegard von Bingen?",
+       "a": "Eine Äbtissin und Komponistin des Mittelalters",
+       "w": [
+        "Eine Sängerin an Mozarts Hof",
+        "Eine Popsängerin der 80er",
+        "Eine Pianistin der Romantik"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Worüber schrieb Hildegard von Bingen außer über Glauben?",
+       "a": "Über Heilkunde und Natur",
+       "w": [
+        "Über Dampfmaschinen",
+        "Über Fußball",
+        "Über Raumfahrt"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "An welchem Fluss liegt Bingen, der Ort im Namen der Hildegard?",
+       "a": "Am Rhein",
+       "w": [
+        "An der Elbe",
+        "An der Donau",
+        "An der Weser"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In welchem Jahrhundert lebte Hildegard von Bingen?",
+      "a": "Im 12. Jahrhundert",
+      "w": [
+       "Im 9. Jahrhundert",
+       "Im 15. Jahrhundert",
+       "Im 17. Jahrhundert"
+      ],
+      "lv": 3,
+      "x": "Hildegard lebte von 1098 bis 1179. Ihr Singspiel „Ordo Virtutum“ ist eines der ältesten Musikdramen überhaupt. 2012 wurde sie zur Kirchenlehrerin erhoben."
+     }
+    },
+    {
+     "id": "orchestra",
+     "e": "🎺",
+     "name": "Orchester",
+     "fact": "Ein Sinfonieorchester hat Streicher, Holzbläser, Blechbläser und Schlagwerk. Es wird vom Dirigenten mit einem Taktstock geleitet.",
+     "qs": [
+      {
+       "q": "Wer leitet ein Orchester?",
+       "a": "Der Dirigent",
+       "w": [
+        "Der Komponist",
+        "Der Solist",
+        "Der Souffleur"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Womit leitet der Dirigent das Orchester?",
+       "a": "Mit einem Taktstock",
+       "w": [
+        "Mit einer Pfeife",
+        "Mit einer Fahne",
+        "Mit einer Glocke"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Instrumente gibt es im Sinfonieorchester am meisten?",
+       "a": "Streicher",
+       "w": [
+        "Bläser",
+        "Schlagzeug",
+        "Tasteninstrumente"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "Welches Instrument gibt dem Orchester das A zum Stimmen?",
+      "a": "Die Oboe",
+      "w": [
+       "Die Geige",
+       "Die Trompete",
+       "Die Pauken"
+      ],
+      "x": "Die Stimmung der Oboe ändert sich bei Wärme kaum, und ihr Klang ist im Orchester gut zu hören. Darum stimmen alle nach ihr.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "notes",
+     "e": "🎵",
+     "name": "Notennamen",
+     "fact": "In vielen Ländern heißen die sieben Töne Do, Re, Mi, Fa, Sol, La und Si. Im Deutschen sagt man C, D, E, F, G, A und H. Noten stehen auf fünf Linien.",
+     "qs": [
+      {
+       "q": "Wie viele Grundtöne hat die Tonleiter?",
+       "a": "Sieben",
+       "w": [
+        "Fünf",
+        "Zehn",
+        "Zwölf"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Linien hat ein Notensystem?",
+       "a": "Fünf",
+       "w": [
+        "Drei",
+        "Vier",
+        "Sieben"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Zeichen steht am Anfang einer Notenzeile?",
+       "a": "Ein Notenschlüssel",
+       "w": [
+        "Ein Kreuz",
+        "Ein Ausrufezeichen",
+        "Ein Punkt"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "Woher kommen die Silben Do, Re, Mi?",
+      "a": "Von den Anfangssilben eines lateinischen Hymnus",
+      "w": [
+       "Von arabischen Zahlen",
+       "Von den Namen griechischer Musen",
+       "Mozart hat sie erfunden"
+      ],
+      "x": "Im 11. Jahrhundert nahm der Mönch Guido von Arezzo die Anfangssilben eines Hymnus an Johannes den Täufer: Ut, Re, Mi, Fa, Sol, La. Später wurde Ut zu Do, und das Si kam von „Sancte Ioannes“.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Instrumente",
+   "items": [
+    {
+     "id": "violin",
+     "e": "🎻",
+     "name": "Geige",
+     "fact": "Die Geige hat vier Saiten und wird mit einem Bogen gespielt. Geigen von Stradivari kosten Millionen.",
+     "qs": [
+      {
+       "q": "Wie viele Saiten hat eine Geige?",
+       "a": "Vier",
+       "w": [
+        "Sechs",
+        "Drei",
+        "Sieben"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Womit spielt man Geige?",
+       "a": "Mit einem Bogen",
+       "w": [
+        "Mit einem Plektrum",
+        "Mit Schlägeln",
+        "Mit einem Hammer"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Womit reibt man einen Geigenbogen ein?",
+       "a": "Mit Kolophonium",
+       "w": [
+        "Mit Kreide",
+        "Mit Kerzenwachs",
+        "Mit Öl"
+       ],
+       "x": "Es kommt aus Kiefernharz und macht das Rosshaar griffig. Ohne es gleitet der Bogen stumm über die Saite.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "Welcher Geigenbauer aus Cremona gilt als der beste aller Zeiten?",
+      "a": "Antonio Stradivari",
+      "w": [
+       "Niccolò Paganini",
+       "Giuseppe Verdi",
+       "Antonio Vivaldi"
+      ],
+      "x": "Stradivari baute über tausend Instrumente, etwa 650 sind erhalten. Über das Geheimnis seines Klangs wird noch gestritten: Holz, Lack oder Behandlung.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "piano",
+     "e": "🎹",
+     "name": "Klavier",
+     "fact": "Das Klavier wurde um 1700 in Italien erfunden. Sein voller Name, Pianoforte, bedeutet „leise-laut“. Es hat meist 88 Tasten.",
+     "qs": [
+      {
+       "q": "Wie viele Tasten hat ein Klavier?",
+       "a": "88",
+       "w": [
+        "52",
+        "64",
+        "100"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was bedeutet das Wort „Pianoforte“?",
+       "a": "Leise-laut",
+       "w": [
+        "Große Musik",
+        "Schwarz-weiß",
+        "Holzkasten"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Farben haben Klaviertasten?",
+       "a": "Weiß und Schwarz",
+       "w": [
+        "Rot und Weiß",
+        "Blau und Schwarz",
+        "Nur Weiß"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "Warum bekam das Pianoforte diesen Namen?",
+      "a": "Es kann leise (piano) und laut (forte) klingen",
+      "w": [
+       "Nach seinem italienischen Erfinder",
+       "Es war für Paläste und Festungen",
+       "Von „Form“ und „piano“, leise"
+      ],
+      "x": "Beim Cembalo ändert sich die Lautstärke kaum. Um 1700 baute Cristofori ein Instrument mit Hämmerchen, bei dem die Lautstärke davon abhing, wie fest man die Taste anschlug.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "akkordeon",
+     "e": "🪗",
+     "name": "Akkordeon",
+     "fact": "Beim Akkordeon zieht und drückt man einen Balg und spielt dazu auf Tasten und Knöpfen. Die Firma Hohner aus Trossingen in Württemberg wurde mit Mundharmonikas und Akkordeons weltberühmt.",
+     "qs": [
+      {
+       "q": "Wie entsteht der Ton beim Akkordeon?",
+       "a": "Durch Luft aus einem Balg, den man zieht und drückt",
+       "w": [
+        "Durch Saiten, die man zupft",
+        "Durch Hämmerchen auf Saiten",
+        "Durch Schlagen auf ein Fell"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher Stadt sitzt die Firma Hohner?",
+       "a": "Trossingen",
+       "w": [
+        "Hamburg",
+        "Leipzig",
+        "Dresden"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie nennt man ein kleines Akkordeon mit Knöpfen, wie man es in den Alpen spielt?",
+       "a": "Steirische Harmonika",
+       "w": [
+        "Schrammelgeige",
+        "Hackbrett",
+        "Maultrommel"
+       ],
+       "lv": 3,
+       "x": "Beim Drücken und Ziehen klingen verschiedene Töne. Man hört sie in der Volksmusik in Bayern und Österreich.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welches Instrument aus Krefeld wurde zur Stimme des argentinischen Tangos?",
+      "a": "Das Bandoneon",
+      "w": [
+       "Die Mundharmonika",
+       "Die Zither",
+       "Das Alphorn"
+      ],
+      "lv": 3,
+      "x": "Das Akkordeon ließ sich Cyrill Demian 1829 in Wien patentieren. Heinrich Band aus Krefeld entwickelte um 1846 das Bandoneon, und Auswanderer brachten es nach Buenos Aires."
+     }
+    },
+    {
+     "id": "harp",
+     "e": "🪉",
+     "name": "Harfe",
+     "fact": "Die Harfe ist eines der ältesten Instrumente. Man spielt sie, indem man die Saiten mit den Fingern zupft.",
+     "qs": [
+      {
+       "q": "Wie spielt man Harfe?",
+       "a": "Man zupft die Saiten mit den Fingern",
+       "w": [
+        "Man bläst in ein Rohr",
+        "Man schlägt mit Schlägeln",
+        "Mit einem Bogen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Zu welcher Instrumentengruppe gehört die Harfe?",
+       "a": "Zu den Saiteninstrumenten",
+       "w": [
+        "Zu den Blasinstrumenten",
+        "Zum Schlagwerk",
+        "Zu den E-Pianos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Saiten hat eine Konzertharfe etwa?",
+       "a": "47",
+       "w": [
+        "7",
+        "24",
+        "88"
+       ],
+       "x": "Einige sind rot und schwarz, damit man sich nicht vergreift. 88 ist die Zahl der Klaviertasten.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "Wie viele Pedale hat eine Konzertharfe?",
+      "a": "Sieben",
+      "w": [
+       "Zwei",
+       "Zwölf",
+       "Keines"
+      ],
+      "x": "Jedes der sieben Pedale steuert einen Ton der Tonleiter in allen Oktaven und kann ihn um einen Halbton erhöhen oder erniedrigen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "organ",
+     "e": "⛪",
+     "name": "Orgel",
+     "fact": "Die Orgel ist das größte Musikinstrument. Ihr Klang kommt aus Pfeifen, und man spielt sie mit Händen und Füßen.",
+     "qs": [
+      {
+       "q": "Woher kommt der Klang einer Orgel?",
+       "a": "Aus Pfeifen",
+       "w": [
+        "Aus Saiten",
+        "Aus Trommeln",
+        "Aus Lautsprechern"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Womit spielt der Organist außer mit den Händen?",
+       "a": "Mit den Füßen",
+       "w": [
+        "Mit den Ellbogen",
+        "Mit dem Kopf",
+        "Mit nichts sonst"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Pfeifen kann eine große Orgel haben?",
+       "a": "Mehrere tausend",
+       "w": [
+        "Ungefähr zehn",
+        "Genau hundert",
+        "Höchstens 30"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "Welches Instrument nennt man „die Königin der Instrumente“?",
+      "a": "Die Orgel",
+      "w": [
+       "Den Flügel",
+       "Die Geige",
+       "Die Harfe"
+      ],
+      "x": "Eine große Orgel hat Tausende Pfeifen, von Bleistiftgröße bis zur Höhe von drei Stockwerken, und mehrere Klaviaturen, eine davon für die Füße. Mozart nannte sie in einem Brief den „König aller Instrumente“.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "flute",
+     "e": "🪈",
+     "name": "Flöte",
+     "fact": "Die Flöte ist ein Blasinstrument. Ihr Ton entsteht, wenn der Musiker über eine Öffnung bläst.",
+     "qs": [
+      {
+       "q": "Was für ein Instrument ist die Flöte?",
+       "a": "Ein Blasinstrument",
+       "w": [
+        "Ein Saiteninstrument",
+        "Ein Schlaginstrument",
+        "Ein Tasteninstrument"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie entsteht der Ton einer Flöte?",
+       "a": "Der Musiker bläst über eine Öffnung",
+       "w": [
+        "Man schlägt auf ihren Körper",
+        "Man zupft eine Saite",
+        "Man tritt auf ein Pedal"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt die kleine Flöte mit dem höchsten Ton im Orchester?",
+       "a": "Piccolo",
+       "w": [
+        "Fagott",
+        "Klarinette",
+        "Oboe"
+       ],
+       "x": "Sie ist halb so lang wie die normale Querflöte und klingt eine Oktave höher.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "Woraus waren die ältesten Flöten von vor etwa 40.000 Jahren?",
+      "a": "Aus Knochen",
+      "w": [
+       "Aus Bambus",
+       "Aus gebranntem Ton",
+       "Aus Bronze"
+      ],
+      "x": "Die Flöten wurden in Höhlen der Schwäbischen Alb gefunden. Sie waren aus Vogelknochen und Mammutelfenbein; das Elfenbein musste gespalten und wieder zusammengeklebt werden.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Skulptur und Architektur",
+   "items": [
+    {
+     "id": "venus",
+     "e": "🏺",
+     "name": "Venus von Milo",
+     "fact": "Diese Statue aus dem antiken Griechenland wurde auf der Insel Milos gefunden. Sie hat keine Arme und steht im Louvre.",
+     "qs": [
+      {
+       "q": "Was fehlt der Venus von Milo?",
+       "a": "Die Arme",
+       "w": [
+        "Der Kopf",
+        "Die Beine",
+        "Das Gesicht"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wo wurde die Venus von Milo gefunden?",
+       "a": "Auf der Insel Milos",
+       "w": [
+        "In Rom",
+        "In Ägypten",
+        "In Athen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche griechische Göttin zeigt die Venus von Milo?",
+       "a": "Aphrodite",
+       "w": [
+        "Hera",
+        "Athene",
+        "Artemis"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "In welchem Museum steht die Venus von Milo?",
+      "a": "Im Louvre",
+      "w": [
+       "Im British Museum",
+       "In der Eremitage",
+       "In den Vatikanischen Museen"
+      ],
+      "x": "Ein Bauer fand die Statue 1820, und Frankreich kaufte sie kurz darauf. Die Arme wurden nie gefunden.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "thinker",
+     "e": "🤔",
+     "name": "Der Denker",
+     "fact": "Der französische Bildhauer Auguste Rodin schuf eine Bronzestatue eines Mannes, der tief in Gedanken versunken ist.",
+     "qs": [
+      {
+       "q": "Wer schuf den Denker?",
+       "a": "Rodin",
+       "w": [
+        "Michelangelo",
+        "Falconet",
+        "Canova"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was zeigt die Haltung des Denkers?",
+       "a": "Er denkt tief nach",
+       "w": [
+        "Er schläft",
+        "Er weint",
+        "Er tanzt"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wen sollte Rodins Denker zuerst darstellen?",
+       "a": "Den Dichter Dante",
+       "w": [
+        "König Salomo",
+        "Den Philosophen Platon",
+        "Rodin selbst"
+       ],
+       "x": "Er saß über dem „Höllentor“ nach Dantes Gedicht und hieß zuerst „Der Dichter“.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "Zu welchem größeren Werk Rodins gehörte der Denker ursprünglich?",
+      "a": "Zum Höllentor",
+      "w": [
+       "Zu den Bürgern von Calais",
+       "Zum Kuss",
+       "Zum Balzac-Denkmal"
+      ],
+      "x": "Rodin arbeitete an Bronzetüren nach Dantes „Inferno“. Der Denker saß oben darauf und stellte Dante selbst dar; später wurde er eine eigene Skulptur.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hermann",
+     "e": "🗡️",
+     "name": "Hermannsdenkmal",
+     "fact": "Das Hermannsdenkmal im Teutoburger Wald bei Detmold wurde 1875 fertig. Es zeigt den Cherusker Arminius, der im Jahr 9 n. Chr. drei römische Legionen besiegte. Mit Sockel ist es über 53 Meter hoch.",
+     "qs": [
+      {
+       "q": "Wen stellt das Hermannsdenkmal dar?",
+       "a": "Arminius, den Sieger über die Römer",
+       "w": [
+        "Karl den Großen",
+        "Siegfried den Drachentöter",
+        "Kaiser Barbarossa"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Gebirge steht das Hermannsdenkmal?",
+       "a": "Im Teutoburger Wald",
+       "w": [
+        "Im Harz",
+        "Im Schwarzwald",
+        "Im Erzgebirge"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was hält Hermann auf dem Denkmal hoch?",
+       "a": "Ein Schwert",
+       "w": [
+        "Eine Fackel",
+        "Eine Fahne",
+        "Einen Adler"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wer schuf das Hermannsdenkmal?",
+      "a": "Ernst von Bandel",
+      "w": [
+       "Johann Gottfried Schadow",
+       "Tilman Riemenschneider",
+       "Albrecht Dürer"
+      ],
+      "lv": 3,
+      "x": "Bandel arbeitete fast 40 Jahre an dem Denkmal und steckte sein eigenes Vermögen hinein. Das erhobene Schwert ist 7 Meter lang. Wo die Varusschlacht genau stattfand, ist umstritten; viele Funde stammen aus Kalkriese bei Osnabrück."
+     }
+    },
+    {
+     "id": "brandenburg",
+     "e": "🏛️",
+     "name": "Brandenburger Tor",
+     "fact": "Das Brandenburger Tor in Berlin wurde 1791 fertig, nach Plänen von Carl Gotthard Langhans. Oben steht die Quadriga: eine Siegesgöttin auf einem Wagen mit vier Pferden.",
+     "qs": [
+      {
+       "q": "Was steht oben auf dem Brandenburger Tor?",
+       "a": "Eine Quadriga, ein Wagen mit vier Pferden",
+       "w": [
+        "Ein Adler aus Gold",
+        "Ein Reiterstandbild des Königs",
+        "Eine große Uhr"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher Stadt steht das Brandenburger Tor?",
+       "a": "Berlin",
+       "w": [
+        "Potsdam",
+        "Brandenburg an der Havel",
+        "Hamburg"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Land teilte das Brandenburger Tor bis 1989 mit einer Mauer ab?",
+       "a": "Die DDR",
+       "w": [
+        "Polen",
+        "Frankreich",
+        "Die Schweiz"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wer ließ die Quadriga 1806 nach Paris bringen?",
+      "a": "Napoleon",
+      "w": [
+       "Ludwig XIV.",
+       "Bismarck",
+       "Peter der Große"
+      ],
+      "lv": 3,
+      "x": "Die Quadriga schuf Johann Gottfried Schadow. Napoleon nahm sie als Beute mit, 1814 kam sie zurück. Von 1961 bis 1989 stand das Tor direkt an der Mauer."
+     }
+    },
+    {
+     "id": "basil",
+     "e": "🕌",
+     "name": "Basilius-Kathedrale",
+     "fact": "Die bunte Kathedrale am Roten Platz in Moskau wurde unter Iwan dem Schrecklichen zur Erinnerung an die Eroberung Kasans gebaut. Alle ihre Kuppeln sind verschieden.",
+     "qs": [
+      {
+       "q": "Wo steht die Basilius-Kathedrale?",
+       "a": "Am Roten Platz",
+       "w": [
+        "Am Schlossplatz",
+        "In Susdal",
+        "In Nowgorod"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Unter welchem Zaren wurde die Basilius-Kathedrale gebaut?",
+       "a": "Iwan dem Schrecklichen",
+       "w": [
+        "Peter dem Großen",
+        "Katharina der Großen",
+        "Nikolaus II."
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welchem Gemüse ähneln die Kuppeln der Basilius-Kathedrale?",
+       "a": "Einer Zwiebel",
+       "w": [
+        "Einem Kürbis",
+        "Einer Möhre",
+        "Einer Gurke"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "Wie heißt die Basilius-Kathedrale offiziell?",
+      "a": "Mariä-Schutz-und-Fürbitte-Kathedrale am Graben",
+      "w": [
+       "Mariä-Entschlafens-Kathedrale",
+       "Christi-Erlöser-Kathedrale",
+       "Erzengel-Kathedrale"
+      ],
+      "x": "Die Kathedrale feierte die Eroberung Kasans, das am Fest Mariä Schutz und Fürbitte fiel. An der Kremlmauer lag damals ein Graben. Der volkstümliche Name kommt von Basilius, einem „Narren in Christo“, der an der Kirche begraben ist.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tajmahal",
+     "e": "🤍",
+     "name": "Taj Mahal",
+     "fact": "Das strahlend weiße Mausoleum in Indien ließ der Herrscher Shah Jahan zum Andenken an seine geliebte Frau bauen.",
+     "qs": [
+      {
+       "q": "In welchem Land steht der Taj Mahal?",
+       "a": "In Indien",
+       "w": [
+        "In Ägypten",
+        "In der Türkei",
+        "In China"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Woraus ist der Taj Mahal gebaut?",
+       "a": "Aus weißem Marmor",
+       "w": [
+        "Aus rotem Ziegel",
+        "Aus Holz",
+        "Aus Glas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt steht das Taj Mahal?",
+       "a": "In Agra",
+       "w": [
+        "In Delhi",
+        "In Mumbai",
+        "In Kalkutta"
+       ],
+       "x": "Agra war eine Hauptstadt des Mogulreichs. Das Grabmal steht am Fluss Yamuna.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "Für wen wurde der Taj Mahal gebaut?",
+      "a": "Für die Frau des Kaisers Shah Jahan",
+      "w": [
+       "Als Palast eines Radschas",
+       "Als Tempel des Gottes Shiva",
+       "Als Festung gegen die Briten"
+      ],
+      "x": "Shah Jahan baute das Mausoleum für seine Frau Mumtaz Mahal, die 1631 starb. Etwa 20.000 Menschen arbeiteten über zwanzig Jahre daran.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Museen und Theater",
+   "items": [
+    {
+     "id": "hermitage",
+     "e": "🐈",
+     "name": "Eremitage",
+     "fact": "Die Eremitage in Sankt Petersburg in Russland ist eines der größten Museen der Welt. Ihr Hauptgebäude ist der Winterpalast. Das Museum hat sogar eigene Katzen.",
+     "qs": [
+      {
+       "q": "In welcher Stadt ist die Eremitage?",
+       "a": "Sankt Petersburg",
+       "w": [
+        "Moskau",
+        "Paris",
+        "Kasan"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Tiere „arbeiten“ in der Eremitage?",
+       "a": "Katzen",
+       "w": [
+        "Hunde",
+        "Papageien",
+        "Eulen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Palast liegt das Hauptgebäude der Eremitage?",
+       "a": "Im Winterpalast",
+       "w": [
+        "Im Sommerpalast",
+        "Im Buckingham-Palast",
+        "Im Schloss Versailles"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "Wer begründete die Sammlung der Eremitage?",
+      "a": "Katharina die Große",
+      "w": [
+       "Peter der Große",
+       "Nikolaus I.",
+       "Kaiserin Elisabeth"
+      ],
+      "x": "1764 kaufte Katharina die Große 225 Gemälde vom Berliner Kaufmann Gotzkowsky. Dieses Jahr gilt als Gründungsjahr der Eremitage. Katharina war übrigens eine deutsche Prinzessin aus Anhalt-Zerbst.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "louvre",
+     "e": "🔺",
+     "name": "Louvre",
+     "fact": "Der Louvre in Paris ist das meistbesuchte Museum der Welt. Vor ihm steht eine Glaspyramide.",
+     "qs": [
+      {
+       "q": "Was steht vor dem Eingang des Louvre?",
+       "a": "Eine Glaspyramide",
+       "w": [
+        "Ein goldener Bogen",
+        "Ein Brunnen mit einem Riesenwal",
+        "Ein Riesenrad"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher Stadt ist der Louvre?",
+       "a": "Paris",
+       "w": [
+        "London",
+        "Rom",
+        "Madrid"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer entwarf die Glaspyramide am Louvre?",
+       "a": "I. M. Pei",
+       "w": [
+        "Gustave Eiffel",
+        "Zaha Hadid",
+        "Le Corbusier"
+       ],
+       "x": "Der Amerikaner chinesischer Herkunft eröffnete sie 1989. Er baute auch den Glasbau am Deutschen Historischen Museum in Berlin.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "Was war der Louvre, bevor er Museum wurde?",
+      "a": "Eine Festung und ein Palast",
+      "w": [
+       "Ein Benediktinerkloster",
+       "Das Stadtgefängnis",
+       "Die königlichen Ställe"
+      ],
+      "x": "Um 1200 baute König Philipp August eine Festung zum Schutz von Paris. Später wurde sie ein Palast und 1793 ein Museum.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "museumsinsel",
+     "e": "🏛️",
+     "name": "Museumsinsel",
+     "fact": "Auf der Museumsinsel in Berlin stehen fünf große Museen auf einer Insel in der Spree. Seit 1999 ist sie Welterbe der UNESCO. Im Neuen Museum ist die berühmte Büste der Nofretete zu sehen.",
+     "qs": [
+      {
+       "q": "In welchem Fluss liegt die Berliner Museumsinsel?",
+       "a": "In der Spree",
+       "w": [
+        "Im Rhein",
+        "In der Elbe",
+        "Im Main"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche ägyptische Königin zeigt die berühmte Büste im Neuen Museum?",
+       "a": "Nofretete",
+       "w": [
+        "Kleopatra",
+        "Hatschepsut",
+        "Nefertari"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches babylonische Tor steht im Pergamonmuseum auf der Museumsinsel?",
+       "a": "Das Ischtar-Tor",
+       "w": [
+        "Das Löwentor",
+        "Das Hadrianstor",
+        "Das Goldene Tor"
+       ],
+       "lv": 3,
+       "x": "Die blauen Ziegel mit Stieren und Drachen wurden aus unzähligen Scherben zusammengesetzt.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie viele Museen stehen auf der Berliner Museumsinsel?",
+      "a": "Fünf",
+      "w": [
+       "Zwei",
+       "Zehn",
+       "Zwanzig"
+      ],
+      "lv": 3,
+      "x": "Die Büste der Nofretete ist über 3.300 Jahre alt und wurde 1912 in Amarna ausgegraben. Im Pergamonmuseum steht das Ischtar-Tor aus Babylon."
+     }
+    },
+    {
+     "id": "semperoper",
+     "e": "🎭",
+     "name": "Semperoper",
+     "fact": "Die Semperoper in Dresden ist nach ihrem Architekten Gottfried Semper benannt. Sie wurde zweimal zerstört, 1869 durch ein Feuer und 1945 durch Bomben, und jedes Mal wieder aufgebaut.",
+     "qs": [
+      {
+       "q": "In welcher Stadt steht die Semperoper?",
+       "a": "Dresden",
+       "w": [
+        "Leipzig",
+        "München",
+        "Wien"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Nach wem ist die Semperoper benannt?",
+       "a": "Nach dem Architekten Gottfried Semper",
+       "w": [
+        "Nach einem Sänger",
+        "Nach einem König",
+        "Nach einem Komponisten"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Oper wurde an der Semperoper uraufgeführt?",
+       "a": "Der Rosenkavalier",
+       "w": [
+        "Die Zauberflöte",
+        "Carmen",
+        "Aida"
+       ],
+       "lv": 4,
+       "x": "Richard Strauss brachte dort 1911 den Rosenkavalier auf die Bühne. Die Zauberflöte erklang zuerst in Wien.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wann wurde die Semperoper nach dem Krieg wiedereröffnet?",
+      "a": "1985, genau 40 Jahre nach ihrer Zerstörung",
+      "w": [
+       "1950",
+       "1990",
+       "2005"
+      ],
+      "lv": 3,
+      "x": "Die Bomben fielen am 13. Februar 1945, die Wiedereröffnung war am 13. Februar 1985. In Dresden wurden Opern von Richard Wagner und Richard Strauss uraufgeführt, etwa „Der Rosenkavalier“."
+     }
+    },
+    {
+     "id": "ballet",
+     "e": "🩰",
+     "name": "Ballett",
+     "fact": "Ballett kommt ohne Worte aus: Die Geschichte wird getanzt. Ballerinen tanzen auf den Zehenspitzen in besonderen Spitzenschuhen.",
+     "qs": [
+      {
+       "q": "Wie heißen die besonderen Schuhe einer Ballerina?",
+       "a": "Spitzenschuhe",
+       "w": [
+        "Turnschuhe",
+        "Steppschuhe",
+        "Filzstiefel"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie wird im Ballett eine Geschichte erzählt?",
+       "a": "Durch Tanz",
+       "w": [
+        "Durch Gesang",
+        "Mit Worten",
+        "Mit Zauberei"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt der steife, runde Rock einer Ballerina?",
+       "a": "Tutu",
+       "w": [
+        "Tunika",
+        "Reifrock",
+        "Dirndl"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "Welches Ballett von Tschaikowsky fiel bei der ersten Premiere durch?",
+      "a": "Schwanensee",
+      "w": [
+       "Der Nussknacker",
+       "Dornröschen",
+       "Giselle"
+      ],
+      "x": "Die Premiere 1877 am Bolschoi-Theater misslang wegen einer schwachen Inszenierung. Der Erfolg kam 1895, nach dem Tod des Komponisten, mit der Fassung von Petipa und Iwanow.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cartoon",
+     "e": "🎞️",
+     "name": "Zeichentrick",
+     "fact": "Ein Zeichentrickfilm besteht aus vielen Bildern, die schnell wechseln. Im Kino zeigt man 24 Bilder pro Sekunde.",
+     "qs": [
+      {
+       "q": "Wie viele Bilder pro Sekunde zeigt man im Kino?",
+       "a": "24",
+       "w": [
+        "5",
+        "100",
+        "1.000"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Woraus bestehen klassische Zeichentrickfilme?",
+       "a": "Aus vielen Zeichnungen",
+       "w": [
+        "Aus einem einzigen Bild",
+        "Aus Fotos von Stars",
+        "Aus Liedern"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt ein Künstler, der Zeichnungen zum Leben erweckt?",
+       "a": "Animator",
+       "w": [
+        "Dekorateur",
+        "Kalligraf",
+        "Restaurator"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "Wie hieß Walt Disneys erster abendfüllender Zeichentrickfilm von 1937?",
+      "a": "Schneewittchen und die sieben Zwerge",
+      "w": [
+       "Pinocchio",
+       "Bambi",
+       "Cinderella"
+      ],
+      "x": "Die Leute nannten ihn „Disneys Wahnsinn“ und erwarteten einen Reinfall. Er wurde ein Riesenerfolg, und Disney bekam einen Ehren-Oscar: eine normale Statuette und sieben kleine. Die Geschichte stammt von den Brüdern Grimm.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Deutsche Künstler",
+   "items": [
+    {
+     "id": "duerer",
+     "e": "🐇",
+     "name": "Albrecht Dürer",
+     "fact": "Albrecht Dürer aus Nürnberg war der berühmteste deutsche Maler der Renaissance. Sein „Feldhase“ von 1502 ist eines der bekanntesten Tierbilder der Welt.",
+     "qs": [
+      {
+       "q": "In welcher Stadt lebte und arbeitete Albrecht Dürer?",
+       "a": "Nürnberg",
+       "w": [
+        "Köln",
+        "Hamburg",
+        "Dresden"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Tier malte Dürer 1502 so genau, dass man jedes Haar sieht?",
+       "a": "Einen Feldhasen",
+       "w": [
+        "Einen Fuchs",
+        "Eine Katze",
+        "Ein Eichhörnchen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Mit welchen Buchstaben signierte Albrecht Dürer seine Werke?",
+       "a": "AD",
+       "w": [
+        "ALD",
+        "DÜ",
+        "HD"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie entstand Dürers berühmter Holzschnitt eines Nashorns von 1515?",
+      "a": "Nach Beschreibungen, ohne dass er je ein Nashorn sah",
+      "w": [
+       "Im Nürnberger Tiergarten",
+       "Auf einer Reise nach Afrika",
+       "Nach einem ausgestopften Tier"
+      ],
+      "lv": 3,
+      "x": "Das Nashorn war als Geschenk an den Papst unterwegs und ging bei einem Schiffbruch unter. Dürer zeichnete es nach einem Brief und einer Skizze, mit Panzerplatten und einem Horn im Nacken. Der Feldhase hängt in der Albertina in Wien."
+     }
+    },
+    {
+     "id": "cranach",
+     "e": "🐍",
+     "name": "Lucas Cranach der Ältere",
+     "fact": "Lucas Cranach der Ältere hatte in Wittenberg eine große Malerwerkstatt. Er war mit Martin Luther befreundet und malte ihn viele Male. Seine Bilder signierte er mit einer geflügelten Schlange.",
+     "qs": [
+      {
+       "q": "Mit welchem Reformator war Lucas Cranach befreundet?",
+       "a": "Martin Luther",
+       "w": [
+        "Johannes Gutenberg",
+        "Johann Sebastian Bach",
+        "Otto von Bismarck"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Womit signierte Lucas Cranach seine Bilder?",
+       "a": "Mit einer geflügelten Schlange",
+       "w": [
+        "Mit einem Hasen",
+        "Mit einer Krone",
+        "Mit einem Stern"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was machte Lucas Cranach in Wittenberg neben der Malerei?",
+       "a": "Er führte eine Apotheke",
+       "w": [
+        "Er baute Schiffe",
+        "Er lehrte Fechten",
+        "Er schmiedete Glocken"
+       ],
+       "lv": 4,
+       "x": "Er hatte auch eine Druckerei und war Bürgermeister. Die Apotheke gibt es dort noch heute.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In welcher Stadt hatte Cranach seine Werkstatt?",
+      "a": "Wittenberg",
+      "w": [
+       "Augsburg",
+       "Köln",
+       "Lübeck"
+      ],
+      "lv": 3,
+      "x": "Cranach war Hofmaler der sächsischen Kurfürsten, besaß eine Apotheke und eine Druckerei und war mehrmals Bürgermeister von Wittenberg. Durch seine Bildnisse wissen wir, wie Luther aussah."
+     }
+    },
+    {
+     "id": "modersohn",
+     "e": "🎨",
+     "name": "Paula Modersohn-Becker",
+     "fact": "Paula Modersohn-Becker malte in der Künstlerkolonie Worpswede bei Bremen einfache Menschen, Kinder und sich selbst, in kräftigen, schlichten Formen. Sie starb 1907 mit nur 31 Jahren.",
+     "qs": [
+      {
+       "q": "In welcher Künstlerkolonie malte Paula Modersohn-Becker?",
+       "a": "Worpswede",
+       "w": [
+        "Montmartre",
+        "Giverny",
+        "Murnau"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt steht das Museum für Paula Modersohn-Becker?",
+       "a": "Bremen",
+       "w": [
+        "Berlin",
+        "München",
+        "Köln"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welchen Dichter porträtierte Paula Modersohn-Becker?",
+       "a": "Rainer Maria Rilke",
+       "w": [
+        "Heinrich Heine",
+        "Hermann Hesse",
+        "Bertolt Brecht"
+       ],
+       "lv": 4,
+       "x": "Rilke war mit ihr befreundet und schrieb nach ihrem frühen Tod das „Requiem für eine Freundin“.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was war das Museum für Paula Modersohn-Becker bei seiner Eröffnung 1927?",
+      "a": "Das erste Museum der Welt für das Werk einer Malerin",
+      "w": [
+       "Ein Museum für Bauernmöbel",
+       "Das älteste Museum Deutschlands",
+       "Ein Museum nur für Kinder"
+      ],
+      "lv": 3,
+      "x": "Das Museum steht in der Bremer Böttcherstraße. Paula reiste mehrmals nach Paris und lernte dort die Werke von Cézanne und Gauguin kennen. Zu Lebzeiten verkaufte sie nur wenige Bilder."
+     }
+    },
+    {
+     "id": "riemenschneider",
+     "e": "🗿",
+     "name": "Tilman Riemenschneider",
+     "fact": "Tilman Riemenschneider war um 1500 der berühmteste Bildschnitzer in Würzburg. Seine Altäre schnitzte er aus Lindenholz und ließ sie oft unbemalt.",
+     "qs": [
+      {
+       "q": "Aus welchem Holz schnitzte Riemenschneider seine Figuren meist?",
+       "a": "Aus Lindenholz",
+       "w": [
+        "Aus Eichenholz",
+        "Aus Ebenholz",
+        "Aus Bambus"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt arbeitete Tilman Riemenschneider?",
+       "a": "Würzburg",
+       "w": [
+        "Hamburg",
+        "Berlin",
+        "Bremen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt steht Riemenschneiders berühmter Heiligblutaltar?",
+       "a": "In Rothenburg ob der Tauber",
+       "w": [
+        "In Heidelberg am Neckar",
+        "In Trier",
+        "In Rostock"
+       ],
+       "lv": 4,
+       "x": "Er steht in der Kirche St. Jakob. Die Lindenholzfiguren blieben unbemalt, das war damals neu.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was geschah mit Riemenschneider im Bauernkrieg 1525?",
+      "a": "Er stand auf der Seite der Bauern und wurde eingekerkert",
+      "w": [
+       "Er wurde zum Bischof gewählt",
+       "Er floh nach Italien",
+       "Er schnitzte ein Denkmal für die Sieger"
+      ],
+      "lv": 3,
+      "x": "Riemenschneider war auch Ratsherr und Bürgermeister von Würzburg. Sein Heilig-Blut-Altar steht in Rothenburg ob der Tauber."
+     }
+    },
+    {
+     "id": "sanssouci",
+     "e": "🌿",
+     "name": "Schloss Sanssouci",
+     "fact": "Schloss Sanssouci in Potsdam ließ sich König Friedrich der Große 1745 bis 1747 als Sommerschloss bauen. Es liegt über Weinbergterrassen in einem großen Park.",
+     "qs": [
+      {
+       "q": "Welcher König ließ Schloss Sanssouci bauen?",
+       "a": "Friedrich der Große",
+       "w": [
+        "Ludwig II.",
+        "Wilhelm II.",
+        "Karl der Große"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was bedeutet der französische Name „Sanssouci“?",
+       "a": "Ohne Sorge",
+       "w": [
+        "Schöne Aussicht",
+        "Sommerhaus",
+        "Weinberg"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt steht Schloss Sanssouci?",
+       "a": "In Potsdam",
+       "w": [
+        "In Schwerin",
+        "In Weimar",
+        "In Dresden"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was legen Besucher auf das Grab Friedrichs des Großen in Sanssouci?",
+      "a": "Kartoffeln",
+      "w": [
+       "Rosen",
+       "Münzen",
+       "Federn"
+      ],
+      "lv": 3,
+      "x": "Friedrich förderte den Kartoffelanbau in Preußen. Er wollte bei seinen Hunden in Sanssouci begraben werden; erst 1991 wurde dieser Wunsch erfüllt."
+     }
+    },
+    {
+     "id": "bauhaus",
+     "e": "📐",
+     "name": "Bauhaus",
+     "fact": "Das Bauhaus war eine Kunstschule, die Walter Gropius 1919 in Weimar gründete. Es verband Kunst, Handwerk und Technik und prägte mit klaren, schlichten Formen die moderne Architektur und das Design.",
+     "qs": [
+      {
+       "q": "Wer gründete das Bauhaus?",
+       "a": "Walter Gropius",
+       "w": [
+        "Albrecht Dürer",
+        "Karl Friedrich Schinkel",
+        "Gottfried Semper"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt wurde das Bauhaus gegründet?",
+       "a": "Weimar",
+       "w": [
+        "Berlin",
+        "München",
+        "Hamburg"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welche Stadt zog das Bauhaus 1925 um?",
+       "a": "Nach Dessau",
+       "w": [
+        "Nach Leipzig",
+        "Nach Frankfurt",
+        "Nach Wien"
+       ],
+       "lv": 3,
+       "x": "Dort baute Gropius das berühmte Gebäude aus Glas und Beton. 1932 kam noch ein Umzug nach Berlin.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welche berühmten Maler unterrichteten am Bauhaus?",
+      "a": "Wassily Kandinsky und Paul Klee",
+      "w": [
+       "Monet und Renoir",
+       "Dürer und Cranach",
+       "Picasso und Dalí"
+      ],
+      "lv": 3,
+      "x": "1925 zog das Bauhaus nach Dessau, in ein Gebäude von Gropius, das heute Welterbe ist. 1933 schloss es unter dem Druck der Nationalsozialisten, und viele Lehrer gingen in die USA."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Meisterwerke der Welt",
+   "items": [
+    {
+     "id": "vermeer",
+     "e": "💎",
+     "name": "Das Mädchen mit dem Perlenohrring",
+     "fact": "Das Mädchen mit dem Perlenohrring malte der Niederländer Johannes Vermeer um 1665. Man nennt es „die Mona Lisa des Nordens“. Es hängt im Mauritshuis in Den Haag.",
+     "qs": [
+      {
+       "q": "Wer malte das Mädchen mit dem Perlenohrring?",
+       "a": "Johannes Vermeer",
+       "w": [
+        "Rembrandt",
+        "Frans Hals",
+        "Pieter Bruegel"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie nennt man Vermeers Mädchen mit dem Perlenohrring auch?",
+       "a": "Die Mona Lisa des Nordens",
+       "w": [
+        "Die holländische Venus",
+        "Die Müllerstochter",
+        "Die stille Jungfrau"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche Farbe hat der Turban des Mädchens mit dem Perlenohrgehänge?",
+       "a": "Blau und gelb",
+       "w": [
+        "Weiß",
+        "Rot und grün",
+        "Schwarz"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "In welcher Stadt hängt Vermeers Mädchen mit dem Perlenohrring?",
+      "a": "Den Haag",
+      "w": [
+       "Amsterdam",
+       "Delft",
+       "London"
+      ],
+      "x": "Das Bild hängt im Mauritshuis in Den Haag. Vermeer lebte im nahen Delft und malte in seinem ganzen Leben nur etwa 35 Bilder.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hokusai",
+     "e": "🌊",
+     "name": "Die große Welle vor Kanagawa",
+     "fact": "Die große Welle vor Kanagawa schuf der japanische Künstler Katsushika Hokusai um 1831 als Farbholzschnitt. Hinter der Welle sieht man in der Ferne den Berg Fuji.",
+     "qs": [
+      {
+       "q": "Welcher Berg ist hinter der Welle auf der großen Welle vor Kanagawa zu sehen?",
+       "a": "Der Fuji",
+       "w": [
+        "Der Everest",
+        "Der Kilimandscharo",
+        "Der Vesuv"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Technik nutzte Hokusai für die große Welle vor Kanagawa?",
+       "a": "Farbholzschnitt",
+       "w": [
+        "Öl auf Leinwand",
+        "Fresko",
+        "Mosaik"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer sitzt in den Booten unter Hokusais großer Welle?",
+       "a": "Fischer",
+       "w": [
+        "Samurai",
+        "Kinder",
+        "Mönche"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Zu welcher Bildserie gehört Hokusais große Welle?",
+      "a": "36 Ansichten des Berges Fuji",
+      "w": [
+       "Die 53 Stationen des Tōkaidō",
+       "100 berühmte Ansichten von Edo",
+       "100 Ansichten des Mondes"
+      ],
+      "x": "Hokusai war über 70, als er die 36 Ansichten des Berges Fuji herausgab. Sie waren so erfolgreich, dass noch 10 Blätter dazukamen. Die 53 Stationen des Tōkaidō sind eine Serie eines anderen Meisters, Hiroshige.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "munch",
+     "e": "😱",
+     "name": "Der Schrei",
+     "fact": "„Der Schrei“ des Norwegers Edvard Munch zeigt eine Gestalt mit den Händen am Kopf auf einer Brücke unter rotem Himmel. Munch schuf mehrere Fassungen; eine wurde 2012 für fast 120 Millionen Dollar verkauft.",
+     "qs": [
+      {
+       "q": "Wer malte den Schrei?",
+       "a": "Edvard Munch",
+       "w": [
+        "Vincent van Gogh",
+        "Pablo Picasso",
+        "Salvador Dalí"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Aus welchem Land kam Edvard Munch, der Maler des Schreis?",
+       "a": "Aus Norwegen",
+       "w": [
+        "Aus Schweden",
+        "Aus Dänemark",
+        "Aus den Niederlanden"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Jahr fand man den 2004 in Oslo geraubten „Schrei“ wieder?",
+       "a": "2006",
+       "w": [
+        "2005",
+        "2010",
+        "2020"
+       ],
+       "x": "Räuber holten ihn am helllichten Tag mit Waffengewalt. Die Polizei fand ihn zwei Jahre später, feucht, aber ganz.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Wie viele Hauptfassungen des Schreis schuf Edvard Munch?",
+      "a": "Vier",
+      "w": [
+       "Eine",
+       "Zwei",
+       "Zehn"
+      ],
+      "x": "Munch schuf den Schrei als Gemälde und in Pastell, außerdem als Lithografie. Die beiden gemalten Fassungen sind in Oslo; sie wurden 1994 und 2004 gestohlen, aber beide wiedergefunden.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "raphael",
+     "e": "👼",
+     "name": "Die Sixtinische Madonna",
+     "fact": "Raffael malte die Sixtinische Madonna um 1513. Unten sitzen zwei nachdenkliche Engelchen, die auch allein berühmt wurden. Das Bild hängt in Dresden.",
+     "qs": [
+      {
+       "q": "Wer malte die Sixtinische Madonna?",
+       "a": "Raffael",
+       "w": [
+        "Leonardo da Vinci",
+        "Michelangelo",
+        "Tizian"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt hängt Raffaels Sixtinische Madonna?",
+       "a": "Dresden",
+       "w": [
+        "Rom",
+        "Vatikan",
+        "Paris"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer schaut unten auf Raffaels Sixtinischer Madonna nach oben?",
+       "a": "Zwei Engelchen",
+       "w": [
+        "Zwei Hunde",
+        "Zwei Könige",
+        "Zwei Tauben"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Wohin kam Raffaels Sixtinische Madonna nach dem Zweiten Weltkrieg?",
+      "a": "Nach Moskau; 1955 kehrte sie nach Dresden zurück",
+      "w": [
+       "Nach London",
+       "Nach New York",
+       "Sie verbrannte bei einem Luftangriff"
+      ],
+      "x": "Sowjetische Soldaten fanden die Bilder der Dresdner Galerie in Bergwerksstollen und brachten sie nach Moskau. 1955 wurde die Sixtinische Madonna im Puschkin-Museum gezeigt und an Deutschland zurückgegeben.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "klimt",
+     "e": "✨",
+     "name": "Der Kuss",
+     "fact": "„Der Kuss“ des österreichischen Malers Gustav Klimt entstand 1908 mit echtem Blattgold. Er ist das Hauptwerk seiner „Goldenen Periode“ und hängt in Wien.",
+     "qs": [
+      {
+       "q": "Wer malte den Kuss mit echtem Gold?",
+       "a": "Gustav Klimt",
+       "w": [
+        "Egon Schiele",
+        "Alfons Mucha",
+        "Pierre-Auguste Renoir"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was verwendete Gustav Klimt im Kuss außer Farbe?",
+       "a": "Blattgold",
+       "w": [
+        "Glasscherben",
+        "Muscheln",
+        "Silberdraht"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Land lebte Gustav Klimt?",
+       "a": "In Österreich",
+       "w": [
+        "In Deutschland",
+        "In Ungarn",
+        "In der Schweiz"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "In welchem Museum hängt Klimts Kuss?",
+      "a": "Im Belvedere in Wien",
+      "w": [
+       "Im Louvre",
+       "Im Prado",
+       "In den Uffizien"
+      ],
+      "x": "Die Österreichische Galerie kaufte das Bild 1908, noch bevor es fertig war. Seitdem hat der Kuss Wien nie verlassen und hängt im Schloss Belvedere.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "botticelli",
+     "e": "🐚",
+     "name": "Die Geburt der Venus",
+     "fact": "Sandro Botticelli malte die Geburt der Venus um 1485: Die Göttin kommt auf einer riesigen Muschel ans Ufer. Das Bild hängt in Florenz.",
+     "qs": [
+      {
+       "q": "Worauf kommt die Göttin auf Botticellis Geburt der Venus ans Ufer?",
+       "a": "Auf einer Muschel",
+       "w": [
+        "Auf einem Delfin",
+        "Auf einer Wolke",
+        "In einem Boot"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer malte die Geburt der Venus?",
+       "a": "Sandro Botticelli",
+       "w": [
+        "Tizian",
+        "Raffael",
+        "Giotto"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Bild mit dem Namen einer Jahreszeit malte Botticelli?",
+       "a": "Der Frühling",
+       "w": [
+        "Der Sommer",
+        "Der Herbst",
+        "Der Winterabend"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Welche Galerie besitzt Botticellis Geburt der Venus?",
+      "a": "Die Uffizien in Florenz",
+      "w": [
+       "Der Louvre in Paris",
+       "Der Vatikan",
+       "Der Prado in Madrid"
+      ],
+      "x": "Die Uffizien in Florenz besitzen Botticellis beste Bilder, die Geburt der Venus und den Frühling. Sie wurden für die Familie Medici gemalt.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Wunder der Architektur",
+   "items": [
+    {
+     "id": "colosseum",
+     "e": "🏟️",
+     "name": "Kolosseum",
+     "fact": "Das Kolosseum in Rom wurde im Jahr 80 eröffnet. Es fasste etwa 50.000 Zuschauer, die Gladiatorenkämpfe sahen. Über der Arena spannte man ein Sonnensegel.",
+     "qs": [
+      {
+       "q": "Wer kämpfte in der Arena des Kolosseums?",
+       "a": "Gladiatoren",
+       "w": [
+        "Ritter",
+        "Musketiere",
+        "Samurai"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Zuschauer fasste das Kolosseum?",
+       "a": "Etwa 50.000",
+       "w": [
+        "Etwa 5.000",
+        "Etwa 200.000",
+        "Etwa 1.000"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In welcher Stadt steht das Kolosseum?",
+       "a": "In Rom",
+       "w": [
+        "In Athen",
+        "In Neapel",
+        "In Mailand"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "Wie hieß das riesige Sonnensegel über dem Kolosseum?",
+      "a": "Velarium",
+      "w": [
+       "Portikus",
+       "Aquädukt",
+       "Atrium"
+      ],
+      "x": "Das Velarium hing an 240 Masten oben an der Mauer. Bedient wurde es von Matrosen der Flotte von Misenum, die mit Segeln und Seilen umgehen konnten.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "parthenon",
+     "e": "🏛️",
+     "name": "Parthenon",
+     "fact": "Der Parthenon ist der Tempel der Göttin Athene auf der Akropolis von Athen. Er wurde im 5. Jahrhundert v. Chr. aus weißem Marmor gebaut. Seine Säulen neigen und wölben sich leicht, damit sie gerade wirken.",
+     "qs": [
+      {
+       "q": "Welcher Göttin ist der Parthenon geweiht?",
+       "a": "Athene",
+       "w": [
+        "Aphrodite",
+        "Hera",
+        "Artemis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Auf welchem Hügel steht der Parthenon?",
+       "a": "Auf der Akropolis",
+       "w": [
+        "Auf dem Palatin",
+        "Auf dem Olymp",
+        "Auf dem Kapitol"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wohin kamen im 19. Jahrhundert viele Skulpturen des Parthenons?",
+       "a": "Nach London",
+       "w": [
+        "Nach Berlin",
+        "Nach Wien",
+        "Nach Moskau"
+       ],
+       "x": "Lord Elgin nahm sie mit, heute sind sie im Britischen Museum. Griechenland bittet seit Jahren um die Rückgabe.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "Warum sind die Säulen des Parthenon in der Mitte etwas dicker und nach innen geneigt?",
+      "a": "Damit sie von weitem vollkommen gerade wirken",
+      "w": [
+       "Sie waren leichter aufzustellen",
+       "Wegen der Erdbeben",
+       "Es war ein Fehler der Baumeister"
+      ],
+      "x": "Die Griechen wussten, dass gerade Säulen von weitem nach innen gewölbt wirken. Die Verdickung in der Mitte, Entasis genannt, gleicht diese Täuschung aus. Am Parthenon gibt es fast keine wirklich geraden Linien.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sagrada",
+     "e": "🏗️",
+     "name": "Sagrada Família",
+     "fact": "An der Sagrada Família in Barcelona wird seit 1882 nach Plänen des Architekten Antoni Gaudí gebaut. Die Bauzeit beträgt schon über 140 Jahre.",
+     "qs": [
+      {
+       "q": "In welcher Stadt wird die Sagrada Família gebaut?",
+       "a": "Barcelona",
+       "w": [
+        "Madrid",
+        "Lissabon",
+        "Rom"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Architekt entwarf die Sagrada Família?",
+       "a": "Antoni Gaudí",
+       "w": [
+        "Le Corbusier",
+        "Frank Lloyd Wright",
+        "Zaha Hadid"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was ahmen die Säulen in der Sagrada Família nach?",
+       "a": "Bäume",
+       "w": [
+        "Wellen",
+        "Kerzen",
+        "Menschen"
+       ],
+       "x": "Gaudí lernte von der Natur: Oben verzweigen sich die Säulen, und man geht wie durch einen Wald.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "Warum hatte Gaudí es mit der Sagrada Família nicht eilig?",
+      "a": "Er sagte: „Mein Auftraggeber hat keine Eile“",
+      "w": [
+       "Er wartete, bis Bäume für die Balken wuchsen",
+       "In Spanien fehlte Marmor",
+       "Die Regierung verbot es"
+      ],
+      "x": "Auf Fragen nach Terminen sagte Gaudí, sein Auftraggeber, Gott, habe keine Eile. In seinen letzten Jahren wohnte er auf der Baustelle; er starb 1926, nachdem ihn eine Straßenbahn erfasst hatte.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pisa",
+     "e": "🗼",
+     "name": "Schiefer Turm von Pisa",
+     "fact": "Der Schiefe Turm von Pisa ist der Glockenturm des Doms von Pisa. Schon beim Bau im 12. Jahrhundert begann er sich wegen des weichen Bodens zu neigen.",
+     "qs": [
+      {
+       "q": "In welchem Land steht der Schiefe Turm?",
+       "a": "Italien",
+       "w": [
+        "Spanien",
+        "Frankreich",
+        "Griechenland"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Warum ist der Turm von Pisa schief?",
+       "a": "Der weiche Boden gab beim Bau unter ihm nach",
+       "w": [
+        "Ein Erdbeben beschädigte ihn",
+        "Der Architekt plante es so",
+        "Ein Sturm drückte ihn schief"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Als was wurde der Schiefe Turm von Pisa gebaut?",
+       "a": "Als Glockenturm",
+       "w": [
+        "Als Leuchtturm",
+        "Als Gefängnis",
+        "Als Festung"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Welches Experiment soll Galilei am Turm von Pisa gemacht haben?",
+      "a": "Er ließ Kugeln mit verschiedenem Gewicht fallen",
+      "w": [
+       "Er warf Steine ins Wasser",
+       "Er maß oben ein Pendel",
+       "Er ließ einen Drachen steigen"
+      ],
+      "x": "Laut einem Schüler Galileis ließ er Kugeln mit verschiedener Masse vom Turm fallen, und sie kamen gleichzeitig unten an. Historiker bezweifeln, dass es den Versuch gab, aber die Legende wurde berühmt.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "neuschwanstein",
+     "e": "🏰",
+     "name": "Schloss Neuschwanstein",
+     "fact": "Schloss Neuschwanstein im Allgäu ließ König Ludwig II. von Bayern ab 1869 wie eine Märchenburg bauen. Es wurde nie ganz fertig und ist heute eines der meistbesuchten Schlösser Europas.",
+     "qs": [
+      {
+       "q": "Welcher König ließ Neuschwanstein bauen?",
+       "a": "Ludwig II. von Bayern",
+       "w": [
+        "Friedrich der Große",
+        "Wilhelm I.",
+        "Karl der Große"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Bundesland steht Schloss Neuschwanstein?",
+       "a": "Bayern",
+       "w": [
+        "Sachsen",
+        "Hessen",
+        "Niedersachsen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Filmschloss hat Neuschwanstein zum Vorbild?",
+       "a": "Das Dornröschenschloss von Disney",
+       "w": [
+        "Das Schloss von Graf Dracula",
+        "Hogwarts",
+        "Die Burg aus Shrek"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie lange wohnte Ludwig II. selbst in Neuschwanstein?",
+      "a": "Nur etwa ein halbes Jahr",
+      "w": [
+       "Über 30 Jahre",
+       "10 Jahre",
+       "Keinen einzigen Tag"
+      ],
+      "lv": 3,
+      "x": "Ludwig verbrachte nur rund 172 Tage im Schloss. Sieben Wochen nach seinem Tod 1886 wurde es für Besucher geöffnet. Es diente als Vorbild für das Dornröschenschloss im Disneyland."
+     }
+    },
+    {
+     "id": "bigben",
+     "e": "🕰️",
+     "name": "Big Ben",
+     "fact": "Big Ben ist kein Turm, sondern die größte Glocke im Uhrturm des Westminster-Palasts in London. Seit 2012 heißt der Turm Elizabeth Tower.",
+     "qs": [
+      {
+       "q": "Was ist Big Ben eigentlich?",
+       "a": "Die große Glocke im Uhrturm",
+       "w": [
+        "Der Turm selbst",
+        "Das Zifferblatt",
+        "Das Parlamentsgebäude"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In welcher Stadt steht Big Ben?",
+       "a": "London",
+       "w": [
+        "Edinburgh",
+        "Dublin",
+        "Manchester"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "An welchem Fluss steht Big Ben?",
+       "a": "An der Themse",
+       "w": [
+        "An der Seine",
+        "Am Rhein",
+        "An der Donau"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Wie heißt der Uhrturm von Big Ben seit 2012 offiziell?",
+      "a": "Elizabeth Tower",
+      "w": [
+       "Victoria Tower",
+       "St. Stephen's Tower",
+       "Royal Tower"
+      ],
+      "x": "Der Turm wurde zum diamantenen Thronjubiläum von Königin Elizabeth II. umbenannt. Der Victoria Tower ist ein anderer, größerer Turm desselben Westminster-Palasts.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Schätze der Vorzeit",
+   "n": 1,
+   "items": [
+    {
+     "id": "lascaux",
+     "e": "🐂",
+     "name": "Höhle von Lascaux",
+     "fact": "In Lascaux malten Künstler vor etwa 17.000 bis 20.000 Jahren Stiere, Pferde und Hirsche. Jugendliche entdeckten die Höhle 1940.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was malten die Menschen an die Wände der Höhle von Lascaux?",
+       "a": "Tiere",
+       "w": [
+        "Häuser",
+        "Schiffe",
+        "Könige"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Land liegt die Höhle von Lascaux?",
+       "a": "In Frankreich",
+       "w": [
+        "In Griechenland",
+        "In Russland",
+        "In Mexiko"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Warum schloss man die Höhle von Lascaux 1963 für Besucher?",
+      "a": "Der Atem schadete den Bildern",
+      "w": [
+       "Die Decke stürzte ein",
+       "Ein Fluss überflutete sie",
+       "Bären zogen ein"
+      ],
+      "lv": 4,
+      "x": "Wärme und Feuchtigkeit ließen Algen und Schimmel wachsen. Daneben entstand eine genaue Kopie."
+     }
+    },
+    {
+     "id": "nefertiti",
+     "e": "👸",
+     "name": "Büste der Nofretete",
+     "fact": "Die Büste der Königin Nofretete fand man 1912 in der Werkstatt des Bildhauers Thutmosis. Ihre Farben halten seit über dreitausend Jahren.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Königin welches Landes war Nofretete?",
+       "a": "Von Ägypten",
+       "w": [
+        "Von Griechenland",
+        "Von Persien",
+        "Von Indien"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher Stadt steht die Büste der Nofretete?",
+       "a": "In Berlin",
+       "w": [
+        "In Kairo",
+        "In London",
+        "In Paris"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Was fehlt der Büste der Nofretete?",
+      "a": "Ein Auge",
+      "w": [
+       "Die Nase",
+       "Die Krone",
+       "Die Lippen"
+      ],
+      "lv": 4,
+      "x": "Links fehlt die Einlage. Vielleicht war die Büste ein Vorbild für Lehrlinge, und das Auge wurde nie eingesetzt."
+     }
+    },
+    {
+     "id": "terracotta",
+     "e": "🏺",
+     "name": "Die Terrakotta-Armee",
+     "fact": "Rund achttausend Krieger aus Ton bewachen das Grab des ersten Kaisers von China. Bauern fanden sie 1974 beim Graben eines Brunnens.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Woraus sind die Krieger der Terrakotta-Armee?",
+       "a": "Aus Ton",
+       "w": [
+        "Aus Bronze",
+        "Aus Holz",
+        "Aus Jade"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer fand die Terrakotta-Armee?",
+       "a": "Bauern beim Brunnengraben",
+       "w": [
+        "Archäologen mit einer Karte",
+        "Touristen",
+        "Soldaten"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie sahen die Krieger der Terrakotta-Armee anfangs aus?",
+      "a": "Bunt bemalt",
+      "w": [
+       "Weiß",
+       "Vergoldet",
+       "Schwarz"
+      ],
+      "lv": 4,
+      "x": "Die Farbe saß auf Lack und fiel nach dem Ausgraben in Minuten ab, als der Lack an der Luft trocknete."
+     }
+    },
+    {
+     "id": "hagiasophia",
+     "e": "🕌",
+     "name": "Hagia Sophia",
+     "fact": "Die Hagia Sophia in Konstantinopel war 537 nach nicht einmal sechs Jahren fertig. Fast tausend Jahre lang war sie die größte Kathedrale der Welt.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welcher heutigen Stadt steht die Hagia Sophia mit ihrer riesigen Kuppel?",
+       "a": "In Istanbul",
+       "w": [
+        "In Athen",
+        "In Rom",
+        "In Kairo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Unter welchem Kaiser wurde die Hagia Sophia gebaut?",
+       "a": "Unter Justinian",
+       "w": [
+        "Unter Nero",
+        "Unter Augustus",
+        "Unter Konstantin XI."
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "Was bauten die Osmanen nach 1453 an die Hagia Sophia an?",
+      "a": "Minarette",
+      "w": [
+       "Einen Glockenturm",
+       "Eine Pyramide",
+       "Einen Burggraben"
+      ],
+      "lv": 3,
+      "x": "Die Kirche wurde zur Moschee, und vier Minarette entstanden. Im 20. Jahrhundert war sie Museum, seit 2020 ist sie wieder Moschee."
+     }
+    },
+    {
+     "id": "mosaic",
+     "e": "🟦",
+     "name": "Mosaik",
+     "fact": "Ein Mosaik legt man aus kleinen Stücken Stein oder Glas. Die Römer schmückten damit Böden, die Byzantiner Kirchenwände.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Woraus legt man ein Mosaik?",
+       "a": "Aus kleinen Stückchen",
+       "w": [
+        "Aus langen Fäden",
+        "Aus nassem Lehm",
+        "Aus Papierbögen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher deutschen Stadt liegt das berühmte römische Dionysosmosaik?",
+       "a": "In Köln",
+       "w": [
+        "In Hamburg",
+        "In Dresden",
+        "In Kiel"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Was steht auf dem Mosaik mit dem Hund am Eingang eines Hauses in Pompeji?",
+      "a": "„Vorsicht, Hund“",
+      "w": [
+       "„Willkommen“",
+       "„Hier wohnt ein Dichter“",
+       "„Leise, wir schlafen“"
+      ],
+      "lv": 4,
+      "x": "Auf Latein heißt es „Cave canem“. Den schwarzen Hund an der Kette sieht jeder Besucher von Pompeji."
+     }
+    },
+    {
+     "id": "faberge",
+     "e": "🥚",
+     "name": "Fabergé-Eier",
+     "fact": "Die Firma von Carl Fabergé fertigte für die russische Zarenfamilie Ostereier mit einer Überraschung darin. Das erste, das Hennen-Ei, bekam die Zarin 1885.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Zu welchem Fest schenkte man Fabergé-Eier?",
+       "a": "Zu Ostern",
+       "w": [
+        "Zu Neujahr",
+        "Zu Karneval",
+        "Zu Weihnachten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was steckte in den Fabergé-Eiern?",
+       "a": "Eine Überraschung",
+       "w": [
+        "Ein Parfüm",
+        "Ein Palastschlüssel",
+        "Ein Brief"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie viele Ostereier von Fabergé bekam die Zarenfamilie?",
+      "a": "50",
+      "w": [
+       "5",
+       "15",
+       "500"
+      ],
+      "lv": 4,
+      "x": "Von den 50 sind über 40 erhalten. Neun davon zeigt das Fabergé-Museum in Sankt Petersburg."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Künstler des 20. Jahrhunderts und neue Künste",
+   "n": 1,
+   "items": [
+    {
+     "id": "dali2",
+     "e": "⏰",
+     "name": "Salvador Dalí",
+     "fact": "Der Spanier Salvador Dalí malte Träume. Auf dem Bild „Die Beständigkeit der Erinnerung“ zerfließen Uhren wie weicher Käse.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was zerfließt auf Salvador Dalís berühmtem Bild?",
+       "a": "Uhren",
+       "w": [
+        "Kerzen",
+        "Spiegel",
+        "Häuser"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Zu welcher Kunstrichtung gehören Salvador Dalís Bilder?",
+       "a": "Zum Surrealismus",
+       "w": [
+        "Zum Impressionismus",
+        "Zum Kubismus",
+        "Zum Realismus"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Für welche Süßigkeit zeichnete Salvador Dalí 1969 das Logo?",
+      "a": "Für Chupa Chups",
+      "w": [
+       "Für Haribo",
+       "Für Mentos",
+       "Für Milka"
+      ],
+      "lv": 4,
+      "x": "Er brauchte für den Entwurf rund eine Stunde und setzte die Blume nach oben, damit man sie immer ganz sieht."
+     }
+    },
+    {
+     "id": "matisse",
+     "e": "✂️",
+     "name": "Henri Matisse",
+     "fact": "Henri Matisse liebte reine, leuchtende Farben. Im Alter fiel ihm das Malen im Stehen schwer, und er schnitt Bilder mit der Schere aus bemaltem Papier.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchem Land kam Henri Matisse?",
+       "a": "Aus Frankreich",
+       "w": [
+        "Aus Spanien",
+        "Aus Italien",
+        "Aus Österreich"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Womit „zeichnete“ Matisse im Alter?",
+       "a": "Mit der Schere",
+       "w": [
+        "Mit einem Messer",
+        "Mit einem Schwamm",
+        "Mit einem Nagel"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Was geschah 1961 mit dem Bild „Das Boot“ von Matisse in einem New Yorker Museum?",
+      "a": "Es hing verkehrt herum",
+      "w": [
+       "Es ging im Lager verloren",
+       "Es wurde übermalt",
+       "Es wurde versehentlich verkauft"
+      ],
+      "lv": 4,
+      "x": "47 Tage lang merkte es niemand. Dann entdeckte die Besucherin Genevieve Habert den Fehler."
+     }
+    },
+    {
+     "id": "mondrian",
+     "e": "🟥",
+     "name": "Piet Mondrian",
+     "fact": "Der Niederländer Piet Mondrian malte schwarze Linien und rote, blaue und gelbe Rechtecke. Er suchte die einfachste Schönheit.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchen Formen bestehen Mondrians berühmte Bilder?",
+       "a": "Aus Rechtecken",
+       "w": [
+        "Aus Kreisen",
+        "Aus Sternen",
+        "Aus Spiralen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Aus welchem Land kam Piet Mondrian?",
+       "a": "Aus den Niederlanden",
+       "w": [
+        "Aus der Schweiz",
+        "Aus Griechenland",
+        "Aus Schweden"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welcher Modeschöpfer entwarf 1965 Kleider nach Bildern von Mondrian?",
+      "a": "Yves Saint Laurent",
+      "w": [
+       "Karl Lagerfeld",
+       "Christian Dior",
+       "Giorgio Armani"
+      ],
+      "lv": 4,
+      "x": "Die geraden Kleider mit Farbblöcken wurden zu einem Zeichen der Mode der 1960er."
+     }
+    },
+    {
+     "id": "banksy",
+     "e": "🎈",
+     "name": "Banksy",
+     "fact": "Niemand weiß genau, wer hinter dem Namen Banksy steckt. Er malt mit Schablonen auf Wände, und seine Werke kosten Millionen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wo malt Banksy meistens?",
+       "a": "Auf Hauswände",
+       "w": [
+        "Auf Porzellan",
+        "Auf Segel",
+        "Auf Sand"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was fliegt dem Mädchen auf Banksys bekanntestem Werk davon?",
+       "a": "Ein roter Ballon",
+       "w": [
+        "Eine weiße Taube",
+        "Ein blauer Hut",
+        "Ein Drachen"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was geschah 2018 mit Banksys „Mädchen mit Ballon“ gleich nach dem Verkauf?",
+      "a": "Ein Schredder im Rahmen zerschnitt es",
+      "w": [
+       "Diebe trugen es aus dem Saal",
+       "Es war nur eine Kopie",
+       "Es wurde übermalt"
+      ],
+      "lv": 4,
+      "x": "Der Künstler hatte den Schredder im Rahmen versteckt. Er blieb auf halbem Weg stehen. Das Werk hing danach auch in Stuttgart und wurde viel teurer verkauft."
+     }
+    },
+    {
+     "id": "origami",
+     "e": "🦢",
+     "name": "Origami",
+     "fact": "Origami ist die Kunst, Figuren aus Papier zu falten, ohne Schere und Kleber. Die bekannteste Figur ist der Kranich.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchem Land kommt das Wort „Origami“?",
+       "a": "Aus Japan",
+       "w": [
+        "Aus Indien",
+        "Aus Frankreich",
+        "Aus Ägypten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Papierkraniche muss man nach japanischer Tradition falten, damit ein Wunsch in Erfüllung geht?",
+       "a": "Tausend",
+       "w": [
+        "Zehn",
+        "Hundert",
+        "Sieben"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wo nutzen Ingenieure Falttechniken aus dem Origami?",
+      "a": "Bei Solarsegeln von Satelliten",
+      "w": [
+       "Bei Eisenbahnschienen",
+       "Bei Ziegelmauern",
+       "Bei Schiffsankern"
+      ],
+      "lv": 3,
+      "x": "Eine große Fläche wird gefaltet, damit sie in die Rakete passt, und im All öffnet sie sich in einem Zug."
+     }
+    },
+    {
+     "id": "frida2",
+     "e": "🌺",
+     "name": "Frida Kahlo",
+     "fact": "Nach einem schweren Unfall lag die Mexikanerin Frida Kahlo lange im Bett. Sie begann, sich selbst zu malen, und sah dabei in einen Spiegel.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchem Land kam die Malerin Frida Kahlo?",
+       "a": "Aus Mexiko",
+       "w": [
+        "Aus Spanien",
+        "Aus Brasilien",
+        "Aus Kuba"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wen malte Frida Kahlo am häufigsten?",
+       "a": "Sich selbst",
+       "w": [
+        "Könige",
+        "Matrosen",
+        "Pferde"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Aus welcher deutschen Stadt wanderte Frida Kahlos Vater nach Mexiko aus?",
+      "a": "Aus Pforzheim",
+      "w": [
+       "Aus Lübeck",
+       "Aus Leipzig",
+       "Aus Aachen"
+      ],
+      "lv": 4,
+      "x": "Guillermo Kahlo kam 1891 nach Mexiko und wurde ein bekannter Fotograf. Das Blaue Haus der Familie ist heute Fridas Museum."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

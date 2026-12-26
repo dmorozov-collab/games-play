@@ -1,0 +1,2962 @@
+{
+ "lessons": [
+  {
+   "title": "Giants and Elders",
+   "items": [
+    {
+     "id": "baobab",
+     "e": "🌳",
+     "name": "Baobab",
+     "fact": "The baobab grows in the savannas of Africa, on Madagascar and in Australia. Its thick trunk stores tons of water for the dry season.",
+     "qs": [
+      {
+       "q": "What does a baobab store in its thick trunk?",
+       "a": "Water",
+       "w": [
+        "Honey",
+        "Air",
+        "Sand"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where do the most species of baobab grow?",
+       "a": "Madagascar",
+       "w": [
+        "India",
+        "Brazil",
+        "Mexico"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which animal with a trunk loves to chew on baobabs?",
+       "a": "Elephant",
+       "w": [
+        "Tapir",
+        "Boar",
+        "Giraffe"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Why is the baobab called the \"upside-down tree\"?",
+      "a": "Its bare branches look like roots",
+      "w": [
+       "It grows down from a cliff",
+       "Its roots are above the ground",
+       "It blooms underground"
+      ],
+      "x": "For most of the year the baobab stands leafless, and its sprawling bare branches look like roots. An African legend says an angry god pulled the tree up and stuck it back in the ground crown first.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "sequoia",
+     "e": "🌲",
+     "name": "Redwood",
+     "fact": "Redwoods grow in the western United States. The coast redwood is the tallest tree on Earth, and the giant sequoia holds the most wood.",
+     "qs": [
+      {
+       "q": "In which U.S. state do the world's tallest trees, the redwoods, grow?",
+       "a": "California",
+       "w": [
+        "Florida",
+        "Texas",
+        "Alaska"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What kind of bark helps a redwood survive forest fires?",
+       "a": "Thick, spongy bark that barely burns",
+       "w": [
+        "Thin, shiny bark",
+        "Bark coated in resin",
+        "Bark wet with dew"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is the name of the largest sequoia by volume?",
+       "a": "General Sherman",
+       "w": [
+        "Hyperion",
+        "Methuselah",
+        "Old Tjikko"
+       ],
+       "x": "This tree holds about 52,000 cubic feet of wood. Hyperion, a redwood, is taller but thinner, and Methuselah is an ancient pine.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What is the name of the tallest known tree, a redwood about 380 feet tall?",
+      "a": "Hyperion",
+      "w": [
+       "General Sherman",
+       "Methuselah",
+       "Goliath"
+      ],
+      "x": "Hyperion was found in California in 2006, and its location is kept secret. General Sherman is the largest tree by volume, and Methuselah is an ancient bristlecone pine almost 5,000 years old.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "oak",
+     "e": "🌰",
+     "name": "Oak",
+     "fact": "An oak lives for hundreds of years, and its wood is hard and heavy. Its fruits are acorns, eaten by boars, squirrels and jays.",
+     "qs": [
+      {
+       "q": "What are the fruits of an oak called?",
+       "a": "Acorns",
+       "w": [
+        "Cones",
+        "Catkins",
+        "Pods"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which tree did the ancient Greeks dedicate to Zeus and the Slavs to Perun?",
+       "a": "The oak",
+       "w": [
+        "The birch",
+        "The linden",
+        "The spruce"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which bird hides acorns and so plants new oaks?",
+       "a": "Jay",
+       "w": [
+        "Woodpecker",
+        "Owl",
+        "Cuckoo"
+       ],
+       "x": "A single jay can hide thousands of acorns in the ground in one fall. It forgets some, and they grow into oaks.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What did people use for centuries to make ink from oak leaves?",
+      "a": "Galls caused by gall wasps",
+      "w": [
+       "Unripe acorns",
+       "Bracket fungi",
+       "Hardened sap"
+      ],
+      "x": "A gall wasp lays an egg in an oak leaf, and a little ball, a gall, grows around it. Galls and iron sulfate made iron gall ink, used for many medieval manuscripts and even the U.S. Constitution.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "birch",
+     "e": "🪵",
+     "name": "Birch",
+     "fact": "The birch is a tree with white bark that is among the first to grow back on cleared or burned land. In spring sweet sap flows from its trunk.",
+     "qs": [
+      {
+       "q": "When is birch sap collected?",
+       "a": "In early spring",
+       "w": [
+        "In summer",
+        "In late autumn",
+        "In winter"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What substance makes birch bark white?",
+       "a": "Betulin",
+       "w": [
+        "Chlorophyll",
+        "Chalk",
+        "Starch"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What light boats did Native Americans make from birch bark?",
+       "a": "Canoes",
+       "w": [
+        "Submarines",
+        "Sailing ships",
+        "Rafts for horses"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What have archaeologists found in medieval Novgorod, Russia, written on birch bark?",
+      "a": "Letters and notes of townspeople",
+      "w": [
+       "Treasure maps",
+       "Royal decrees",
+       "Icons"
+      ],
+      "lv": 3,
+      "x": "Letters were scratched into the bark with a sharp stylus. Since 1951 more than a thousand birch bark letters have been found in Novgorod: messages, debt records and even the school drills of a boy named Onfim."
+     }
+    },
+    {
+     "id": "larch",
+     "e": "🌲",
+     "name": "Larch",
+     "fact": "The larch is a conifer that drops its needles for winter, like a birch drops its leaves. That is how it survives frosts down to −76 °F.",
+     "qs": [
+      {
+       "q": "How is a larch different from a pine or a spruce?",
+       "a": "It drops its needles for winter",
+       "w": [
+        "It has no cones",
+        "It has pink flowers",
+        "It grows only in mountains"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which tree covers the largest area of Russia's forests?",
+       "a": "Larch",
+       "w": [
+        "Birch",
+        "Pine",
+        "Spruce"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Which island city has stood for centuries on wooden piles, some of them larch?",
+       "a": "Venice",
+       "w": [
+        "Amsterdam",
+        "Stockholm",
+        "Manhattan"
+       ],
+       "x": "Underwater, without air, the wood does not rot but becomes almost as hard as stone.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Where is Ary-Mas, the northernmost forest on the planet, made of larches?",
+      "a": "On the Taymyr Peninsula",
+      "w": [
+       "In Chukotka",
+       "On the Kola Peninsula",
+       "In Alaska"
+      ],
+      "x": "Ary-Mas lies in the tundra of Taymyr at almost 72° north. It is an island of forest in the tundra: Dahurian larches survive there thanks to a warm river valley.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "bamboo",
+     "e": "🎋",
+     "name": "Bamboo",
+     "fact": "Bamboo is not a tree but a giant grass. Some species grow almost three feet in a single day.",
+     "qs": [
+      {
+       "q": "What is bamboo really?",
+       "a": "A giant grass",
+       "w": [
+        "A tree",
+        "A shrub",
+        "A seaweed"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How much can the fastest bamboo grow in one day?",
+       "a": "Almost three feet",
+       "w": [
+        "Half an inch",
+        "Four inches",
+        "15 feet"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Who chews bamboo almost all day?",
+       "a": "Giant panda",
+       "w": [
+        "Tiger",
+        "Moose",
+        "Howler monkey"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What is unusual about the flowering of many bamboo species?",
+      "a": "All plants of a species bloom at once every few decades and then die",
+      "w": [
+       "They bloom every day",
+       "They bloom only under snow",
+       "Their flowers glow in the dark"
+      ],
+      "x": "Some bamboos bloom once every 60 to 120 years, all at the same time around the world. After flowering the thickets die, and the mountains of seeds attract rats, which has caused famines in India more than once.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Amazing Flowers",
+   "items": [
+    {
+     "id": "sunflower",
+     "e": "🌻",
+     "name": "Sunflower",
+     "fact": "The sunflower comes from North America, where Native peoples grew it for thousands of years. Young flower heads turn to follow the sun.",
+     "qs": [
+      {
+       "q": "Why is the sunflower called a sunflower?",
+       "a": "Young flower heads turn to follow the sun",
+       "w": [
+        "It blooms only at noon",
+        "It glows",
+        "It grows only in the south"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where does the sunflower originally come from?",
+       "a": "North America",
+       "w": [
+        "Russia",
+        "India",
+        "Egypt"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is pressed from sunflower seeds?",
+       "a": "Oil",
+       "w": [
+        "Bread flour",
+        "Paint",
+        "Starch"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What numbers hide in the spirals of sunflower seeds?",
+      "a": "Fibonacci numbers",
+      "w": [
+       "Prime numbers",
+       "Only even numbers",
+       "The digits of pi"
+      ],
+      "x": "The seeds form spirals in two directions, usually 34 and 55 or 55 and 89 of them — neighboring Fibonacci numbers. This packs the seeds most tightly into the circle.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "tulip",
+     "e": "🌷",
+     "name": "Tulip",
+     "fact": "Tulips came to Europe from the Ottoman Empire in the 16th century. In Holland people went so crazy for them that one bulb could cost as much as a house.",
+     "qs": [
+      {
+       "q": "Which country is famous for its tulip fields?",
+       "a": "The Netherlands",
+       "w": [
+        "Italy",
+        "Norway",
+        "Greece"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where did tulips come to Europe from?",
+       "a": "The Ottoman Empire",
+       "w": [
+        "China",
+        "Mexico",
+        "Egypt"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What does the Dutch royal family send Canada every year?",
+       "a": "Tulip bulbs",
+       "w": [
+        "A basket of roses",
+        "Wheat seeds",
+        "Young oaks"
+       ],
+       "x": "During World War II Canada sheltered Princess Juliana, and her daughter was born in Ottawa. The bulbs are a thank-you.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What happened in Holland in 1637?",
+      "a": "Tulip bulb prices crashed",
+      "w": [
+       "The black tulip was bred",
+       "Tulips were banned",
+       "The tulip became the national emblem"
+      ],
+      "x": "This is called tulip mania: prices of rare bulbs rose for several years, then in February 1637 buyers vanished and prices collapsed. It is often called one of the first financial bubbles.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lotus",
+     "e": "🪷",
+     "name": "Lotus",
+     "fact": "The lotus grows in mud, yet its leaves and flowers are always clean. It is a sacred flower in India and a symbol of purity in Buddhism.",
+     "qs": [
+      {
+       "q": "Which flower is the national flower of India?",
+       "a": "The lotus",
+       "w": [
+        "The rose",
+        "The tulip",
+        "The orchid"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the \"lotus effect\"?",
+       "a": "Water rolls off the leaf and carries dirt away",
+       "w": [
+        "The flower glows at night",
+        "The leaf heats up in the sun",
+        "The flower closes in the rain"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Where does the lotus grow?",
+       "a": "In water",
+       "w": [
+        "In deserts",
+        "On trees",
+        "In snow"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "How long did lotus seeds lie in the ground and still sprout?",
+      "a": "About 1,300 years",
+      "w": [
+       "About 10 years",
+       "About 100 years",
+       "About 100,000 years"
+      ],
+      "x": "Scientists germinated sacred lotus seeds from a dried-up lake in China whose radiocarbon age was about 1,300 years. The hard seed coat protects the embryo for centuries.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rafflesia",
+     "e": "🌺",
+     "name": "Rafflesia",
+     "fact": "Rafflesia arnoldii grows in the forests of Sumatra and Borneo. Its flower, up to three feet across, is the largest single flower in the world.",
+     "qs": [
+      {
+       "q": "What does a rafflesia flower smell like?",
+       "a": "Rotting meat",
+       "w": [
+        "Roses",
+        "Honey",
+        "Vanilla"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What record is the rafflesia famous for?",
+       "a": "The largest single flower",
+       "w": [
+        "The tallest plant",
+        "The sweetest fruit",
+        "The longest roots"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which part of the world does rafflesia grow?",
+       "a": "Southeast Asia",
+       "w": [
+        "Central Africa",
+        "South America",
+        "Northern Europe"
+       ],
+       "x": "It lives in forests on Sumatra and Borneo. The bud takes months to ripen, but the flower lasts only a few days.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "How does the rafflesia live without leaves, stem or roots?",
+      "a": "It is a parasite on a Tetrastigma vine",
+      "w": [
+       "It catches insects",
+       "It feeds on air",
+       "It eats rocks"
+      ],
+      "x": "Rafflesia lives inside the vine as thin threads and only comes out as a bud. The smell of rotting meat lures the flies that pollinate it.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "vanilla",
+     "e": "🍦",
+     "name": "Vanilla",
+     "fact": "Vanilla comes from the pods of an orchid vine from Mexico. Each of its flowers opens for just one day.",
+     "qs": [
+      {
+       "q": "The spice vanilla is the fruit of what kind of plant?",
+       "a": "An orchid",
+       "w": [
+        "A palm",
+        "A rose",
+        "A pea"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where does the vanilla orchid come from?",
+       "a": "Mexico",
+       "w": [
+        "India",
+        "France",
+        "Egypt"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How long does a vanilla flower stay open?",
+       "a": "One day",
+       "w": [
+        "A month",
+        "A week",
+        "A year"
+       ],
+       "x": "It opens in the morning and wilts by evening. If it is not pollinated, there will be no bean.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Who invented hand-pollinating vanilla, a method still used today?",
+      "a": "A teenager on the island of Réunion",
+      "w": [
+       "A Paris botanist",
+       "An Aztec ruler",
+       "A Mexican monk"
+      ],
+      "x": "Outside Mexico vanilla had no bees to pollinate it. In 1841 a 12-year-old enslaved boy, Edmond Albius, on Réunion found a way to pollinate the flower with a stick and his thumb — still done today.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "victoria",
+     "e": "🍃",
+     "name": "Giant Water Lily",
+     "fact": "The Victoria water lily lives in the rivers of South America. Its round leaves reach 10 feet across and can hold a small child on the water.",
+     "qs": [
+      {
+       "q": "Who is the giant water lily Victoria named after?",
+       "a": "Queen Victoria",
+       "w": [
+        "The goddess of victory",
+        "Its discoverer",
+        "The city of Victoria"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What can a leaf of the giant Victoria water lily hold?",
+       "a": "A small child",
+       "w": [
+        "Only a frog",
+        "A grown elephant",
+        "A boat with rowers"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where does the giant Amazon water lily grow?",
+       "a": "On rivers and lakes",
+       "w": [
+        "On mountain cliffs",
+        "On sand dunes",
+        "On tree branches"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which building was modeled on the ribs of a Victoria water lily leaf?",
+      "a": "The Crystal Palace in London",
+      "w": [
+       "The Eiffel Tower",
+       "The Sydney Opera House",
+       "The Brooklyn Bridge"
+      ],
+      "x": "Gardener Joseph Paxton grew the Victoria in England and noticed how its stiff ribs supported the huge leaf. He used this design for the glass roof of the Crystal Palace in 1851.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Hunters and Oddballs",
+   "items": [
+    {
+     "id": "flytrap",
+     "e": "🪤",
+     "name": "Venus Flytrap",
+     "fact": "The Venus flytrap catches insects with leaves that snap shut like traps. In the wild it grows only in the bogs of North and South Carolina.",
+     "qs": [
+      {
+       "q": "What does a Venus flytrap eat?",
+       "a": "Insects",
+       "w": [
+        "Fish",
+        "Mushrooms",
+        "Mice"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where does the Venus flytrap grow in the wild?",
+       "a": "Only in the Carolinas, USA",
+       "w": [
+        "All over Africa",
+        "In Siberia",
+        "On Madagascar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What do the leaves of a Venus flytrap look like?",
+       "a": "Jaws with teeth",
+       "w": [
+        "Umbrellas",
+        "Pitchers",
+        "Spoons"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Why must prey touch the flytrap's trigger hairs twice?",
+      "a": "So it doesn't snap at raindrops and debris",
+      "w": [
+       "To call pollinators",
+       "To warm up",
+       "To keep time"
+      ],
+      "x": "The trap shuts only if its hairs are touched twice within 20 to 30 seconds. This way the plant doesn't waste energy on a falling drop and catches live, wriggling prey.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "sundew",
+     "e": "💧",
+     "name": "Sundew",
+     "fact": "A sundew is covered with hairs tipped with shiny sticky drops. An insect gets stuck, and the leaf slowly wraps around it and digests it.",
+     "qs": [
+      {
+       "q": "How does a sundew catch insects?",
+       "a": "With sticky drops on its hairs",
+       "w": [
+        "With a long tongue",
+        "With thorns",
+        "With poisonous smoke"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why do meat-eating plants often grow in bogs?",
+       "a": "Bog soil has little nitrogen, so they get it from insects",
+       "w": [
+        "Bogs have no light",
+        "It is too hot there",
+        "There is no water there"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Where might you find a sundew in the wild?",
+       "a": "In mossy bogs",
+       "w": [
+        "On dry dunes",
+        "In caves",
+        "On rooftops"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which scientist wrote the book \"Insectivorous Plants\" (1875)?",
+      "a": "Charles Darwin",
+      "w": [
+       "Carl Linnaeus",
+       "Gregor Mendel",
+       "Jean-Baptiste Lamarck"
+      ],
+      "x": "For years Darwin fed sundews meat, egg white and even bits of cheese to test what the plant could digest. He called the sundew \"the most wonderful plant in the world.\"",
+      "lv": 4
+     }
+    },
+    {
+     "id": "mimosa",
+     "e": "🌿",
+     "name": "Sensitive Plant",
+     "fact": "The sensitive plant, Mimosa pudica, folds its leaflets when touched. A few minutes later they open again.",
+     "qs": [
+      {
+       "q": "What does the sensitive plant Mimosa pudica do when you touch it?",
+       "a": "Folds its leaves",
+       "w": [
+        "Smells",
+        "Changes color",
+        "Squeaks"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How quickly does Mimosa pudica fold its leaves after a touch?",
+       "a": "Within a few seconds",
+       "w": [
+        "In an hour",
+        "In a day",
+        "In a week"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What color are the fluffy flowers of the sensitive plant?",
+       "a": "Pink",
+       "w": [
+        "Blue",
+        "Black",
+        "Green"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What did experiments show in which pots of Mimosa pudica were dropped many times from a small height?",
+      "a": "It gets used to harmless drops and remembers for weeks",
+      "w": [
+       "It starts to glow",
+       "It stops growing",
+       "It tells colors apart"
+      ],
+      "x": "In 2014 biologist Monica Gagliano dropped pots of mimosa. Soon the plants stopped folding their leaves when dropped harmlessly, yet still reacted to shaking. The \"memory\" lasted about a month.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "welwitschia",
+     "e": "🏜️",
+     "name": "Welwitschia",
+     "fact": "Welwitschia grows in the Namib Desert and lives for over a thousand years. In its whole life it grows only two leaves, which never stop growing.",
+     "qs": [
+      {
+       "q": "In which desert does welwitschia grow?",
+       "a": "The Namib",
+       "w": [
+        "The Sahara",
+        "The Gobi",
+        "The Atacama"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How long can a welwitschia live?",
+       "a": "More than a thousand years",
+       "w": [
+        "About a year",
+        "About 10 years",
+        "About 50 years"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Where does welwitschia get water in the Namib Desert?",
+       "a": "From fog and deep soil",
+       "w": [
+        "From melting snow",
+        "From cacti",
+        "From the sea"
+       ],
+       "x": "Fog rolls in from the ocean, settles on the leaves and runs down to the roots.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "How many leaves does a welwitschia grow in its whole life?",
+      "a": "Two",
+      "w": [
+       "None",
+       "A hundred",
+       "Thousands"
+      ],
+      "x": "The two leaves grow from the base all its life while their ends wear out and split into ribbons, so it seems to have many. The plant collects water from fog rolling in off the ocean.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "saguaro",
+     "e": "🌵",
+     "name": "Saguaro",
+     "fact": "The saguaro is a giant cactus of the Sonoran Desert in the U.S. and Mexico. It grows over 40 feet tall and stores hundreds of gallons of water in its trunk.",
+     "qs": [
+      {
+       "q": "What does a saguaro cactus store in its trunk?",
+       "a": "Water",
+       "w": [
+        "Sugar",
+        "Air",
+        "Sand"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which desert does the saguaro cactus grow?",
+       "a": "The Sonoran",
+       "w": [
+        "The Sahara",
+        "The Namib",
+        "The Gobi"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who lives in holes in the saguaro cactus?",
+       "a": "A tiny owl",
+       "w": [
+        "A coyote",
+        "A giant rattlesnake",
+        "A fox"
+       ],
+       "x": "Woodpeckers make the holes, and then the elf owl, one of the smallest owls in the world, moves in.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "When does a saguaro cactus usually grow its first side \"arms\"?",
+      "a": "At about 50–75 years old",
+      "w": [
+       "After one year",
+       "At 5 years old",
+       "At 500 years old"
+      ],
+      "x": "Saguaros grow very slowly: in their first 10 years they may reach only an inch or two. The first arms appear when the cactus is half a century old or more, and it lives 150–200 years.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "titanarum",
+     "e": "🌸",
+     "name": "Titan Arum",
+     "fact": "The titan arum grows on Sumatra. It blooms once every few years for just a couple of days and smells so bad it is called the \"corpse flower.\"",
+     "qs": [
+      {
+       "q": "What is the titan arum nicknamed because of its smell?",
+       "a": "The corpse flower",
+       "w": [
+        "The honey flower",
+        "The lemon tree",
+        "The perfume flower"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How often does the titan arum bloom?",
+       "a": "Once every few years for 1–2 days",
+       "w": [
+        "Every morning",
+        "Every spring for a month",
+        "Only once a century"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "On which island does the corpse flower grow wild?",
+       "a": "Sumatra",
+       "w": [
+        "Madagascar",
+        "Cuba",
+        "Iceland"
+       ],
+       "x": "It grows only in Sumatra's forests. In botanical gardens people stand in long lines to see and smell it bloom.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What record does the titan arum hold?",
+      "a": "The largest unbranched flower cluster",
+      "w": [
+       "The largest single flower",
+       "The heaviest fruit",
+       "The longest roots"
+      ],
+      "x": "Its \"flower,\" up to 10 feet tall, is really a cluster of thousands of tiny flowers on one spike. The largest single flower belongs to the rafflesia, which grows on the same island.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Plants That Feed Us",
+   "items": [
+    {
+     "id": "wheat",
+     "e": "🌾",
+     "name": "Wheat",
+     "fact": "People began growing wheat about 10,000 years ago in the Middle East. Today it covers more farmland than any other grain.",
+     "qs": [
+      {
+       "q": "What is made from wheat flour?",
+       "a": "Bread and pasta",
+       "w": [
+        "Sugar",
+        "Butter",
+        "Chocolate"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where was wheat first farmed?",
+       "a": "In the Middle East",
+       "w": [
+        "In America",
+        "In Australia",
+        "In Scandinavia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is the light husk around wheat grains called?",
+       "a": "Chaff",
+       "w": [
+        "Petals",
+        "Pinecones",
+        "Pods"
+       ],
+       "x": "When the grain is threshed, the wind carries the light chaff away.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which grain covers the most farmland in the world?",
+      "a": "Wheat",
+      "w": [
+       "Rice",
+       "Corn",
+       "Barley"
+      ],
+      "x": "Wheat is grown on more than 500 million acres. More corn is harvested by weight, but wheat has the most fields.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rice",
+     "e": "🍚",
+     "name": "Rice",
+     "fact": "Rice is the main food for more than half of humanity. It is often grown in flooded fields.",
+     "qs": [
+      {
+       "q": "For what share of humanity is rice the main food?",
+       "a": "More than half",
+       "w": [
+        "One tenth",
+        "One hundredth",
+        "Almost nobody"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why are rice fields flooded with water?",
+       "a": "The water keeps weeds and pests down",
+       "w": [
+        "Rice floats",
+        "It makes the rice white",
+        "To raise fish for the rice"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "On which continent is the most rice grown?",
+       "a": "Asia",
+       "w": [
+        "Europe",
+        "Africa",
+        "Australia"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What is \"golden rice\"?",
+      "a": "Rice that scientists made to contain provitamin A",
+      "w": [
+       "Rice cooked with saffron",
+       "The most expensive variety",
+       "Rice with gold dust"
+      ],
+      "x": "Golden rice is yellowish from beta-carotene. It was created to fight vitamin A deficiency, which blinds children in poor countries. The Philippines approved growing it in 2021.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "potato",
+     "e": "🥔",
+     "name": "Potato",
+     "fact": "The potato comes from the Andes in South America. The Spanish brought it to Europe in the 16th century, and it became one of the world's main foods.",
+     "qs": [
+      {
+       "q": "Which continent does the potato come from?",
+       "a": "South America",
+       "w": [
+        "Europe",
+        "Asia",
+        "Africa"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a potato tuber, botanically speaking?",
+       "a": "A swollen underground stem",
+       "w": [
+        "A root",
+        "A fruit",
+        "A seed"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which queen of France wore potato flowers in her hair?",
+       "a": "Marie Antoinette",
+       "w": [
+        "Catherine de' Medici",
+        "Queen Victoria",
+        "Cleopatra"
+       ],
+       "x": "King Louis XVI wore them in his buttonhole. They wanted people to try the new food.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What caused the Great Famine in Ireland in 1845–1849?",
+      "a": "A potato disease, late blight",
+      "w": [
+       "A drought",
+       "A plague of locusts",
+       "An earthquake"
+      ],
+      "x": "Poor Irish families lived almost entirely on potatoes. When blight destroyed the harvest year after year, about a million people died and even more emigrated, many to America.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "corn",
+     "e": "🌽",
+     "name": "Corn",
+     "fact": "Native peoples of Mexico bred corn from a wild grass about 9,000 years ago. Today more corn is harvested than any other grain.",
+     "qs": [
+      {
+       "q": "Popcorn is made from the kernels of which plant?",
+       "a": "Corn",
+       "w": [
+        "Rice",
+        "Peas",
+        "Wheat"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where was corn first farmed?",
+       "a": "Mexico",
+       "w": [
+        "India",
+        "Egypt",
+        "China"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is made from corn for cars?",
+       "a": "Fuel",
+       "w": [
+        "Tires",
+        "Windows",
+        "Paint"
+       ],
+       "x": "Corn is turned into an alcohol called ethanol. In the U.S. it uses more than a third of the crop.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What is the wild grass that corn came from called?",
+      "a": "Teosinte",
+      "w": [
+       "Sorghum",
+       "Millet",
+       "Amaranth"
+      ],
+      "x": "Teosinte has a tiny ear with about a dozen hard kernels. Thousands of years of selection turned it into a big cob. Today the world harvests more corn than wheat or rice.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "cocoa",
+     "e": "🍫",
+     "name": "Cocoa",
+     "fact": "The cacao tree grows in the tropics, and its pods hang right on the trunk. Chocolate is made from cocoa beans.",
+     "qs": [
+      {
+       "q": "What is made from cocoa beans?",
+       "a": "Chocolate",
+       "w": [
+        "Coffee",
+        "Vanilla",
+        "Tea"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What did the Aztecs use as money?",
+       "a": "Cocoa beans",
+       "w": [
+        "Corn kernels",
+        "Hummingbird feathers",
+        "Seashells"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who pollinates cacao flowers?",
+       "a": "Tiny midges",
+       "w": [
+        "Hummingbirds",
+        "Honeybees",
+        "Bats"
+       ],
+       "x": "The flowers are so small that only a fly the size of a pinhead can get in.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which country grows the most cocoa?",
+      "a": "Côte d'Ivoire",
+      "w": [
+       "Switzerland",
+       "Brazil",
+       "Mexico"
+      ],
+      "x": "Almost 40% of the world's cocoa is grown in Côte d'Ivoire, and much of the rest in neighboring Ghana. Switzerland is famous for chocolate, but no cocoa grows there.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "coffee",
+     "e": "☕",
+     "name": "Coffee",
+     "fact": "The coffee plant comes from Ethiopia. Coffee \"beans\" are the seeds of red berries, which are roasted.",
+     "qs": [
+      {
+       "q": "Which country grows the most coffee?",
+       "a": "Brazil",
+       "w": [
+        "Italy",
+        "Ethiopia",
+        "Turkey"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a coffee \"bean\" really?",
+       "a": "The seed of a coffee berry",
+       "w": [
+        "A nut",
+        "A kind of bean",
+        "A root"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What color is a ripe coffee cherry?",
+       "a": "Red",
+       "w": [
+        "White",
+        "Black",
+        "Blue"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "According to legend, who first noticed coffee's energizing effect?",
+      "a": "A goatherd in Ethiopia",
+      "w": [
+       "An Italian monk",
+       "A Venetian merchant",
+       "A Turkish sultan"
+      ],
+      "x": "The goatherd Kaldi saw his goats prancing all night after eating red berries. The legend is a late one, but coffee really did come from Ethiopia by way of Yemen.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "How a Plant Lives",
+   "items": [
+    {
+     "id": "photosynth",
+     "e": "☀️",
+     "name": "Photosynthesis",
+     "fact": "In light, plants turn carbon dioxide and water into sugar. The by-product is the oxygen we breathe.",
+     "qs": [
+      {
+       "q": "What gas do plants give off in light?",
+       "a": "Oxygen",
+       "w": [
+        "Carbon dioxide",
+        "Nitrogen",
+        "Helium"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What gas do plants take from the air for photosynthesis?",
+       "a": "Carbon dioxide",
+       "w": [
+        "Oxygen",
+        "Nitrogen",
+        "Hydrogen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does a plant make from water, air and light?",
+       "a": "Sugar",
+       "w": [
+        "Salt",
+        "Iron",
+        "Sand"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Where does the oxygen a plant releases in photosynthesis come from?",
+      "a": "From water",
+      "w": [
+       "From carbon dioxide",
+       "From the soil",
+       "From sugar"
+      ],
+      "x": "Many people think the oxygen comes from carbon dioxide, but experiments with labeled oxygen showed the plant splits water. The carbon from CO₂ goes into sugar.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chlorophyll",
+     "e": "🍂",
+     "name": "Chlorophyll",
+     "fact": "Chlorophyll is the green substance in leaves that captures light. In autumn it breaks down, revealing yellow and red pigments.",
+     "qs": [
+      {
+       "q": "What substance makes leaves green?",
+       "a": "Chlorophyll",
+       "w": [
+        "Starch",
+        "Hemoglobin",
+        "Melanin"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why do leaves turn yellow in autumn?",
+       "a": "Chlorophyll breaks down and yellow pigments show",
+       "w": [
+        "The leaves freeze",
+        "Insects paint them",
+        "The wind dries them"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which tiny cell parts is chlorophyll hidden?",
+       "a": "Chloroplasts",
+       "w": [
+        "Mitochondria",
+        "Nuclei",
+        "Vacuoles"
+       ],
+       "x": "Chloroplasts were once free-living bacteria. Long ago a cell swallowed their ancestors and let them live inside.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What color of light does chlorophyll barely absorb and reflect instead?",
+      "a": "Green",
+      "w": [
+       "Red",
+       "Blue",
+       "Violet"
+      ],
+      "x": "Chlorophyll absorbs blue and red light best and reflects green — that's why leaves are green. In the shade of a forest, plants get mostly that \"leftover\" green light.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rings",
+     "e": "🪵",
+     "name": "Tree Rings",
+     "fact": "Every year a tree adds a new layer of wood. A cross-section shows rings that tell its age and the weather of past years.",
+     "qs": [
+      {
+       "q": "How can you tell the age of a cut tree?",
+       "a": "Count its growth rings",
+       "w": [
+        "Measure its height",
+        "Count its branches",
+        "Weigh the trunk"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why are tree rings different widths?",
+       "a": "In warm, wet years the tree grows faster",
+       "w": [
+        "Because of wind",
+        "Because of birds",
+        "Their width is random"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where does a tree grow its new ring?",
+       "a": "Under the bark",
+       "w": [
+        "In the very middle",
+        "On the leaves",
+        "In the roots"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What is the science of dating by tree rings called?",
+      "a": "Dendrochronology",
+      "w": [
+       "Paleontology",
+       "Stratigraphy",
+       "Radiology"
+      ],
+      "x": "The pattern of wide and narrow rings can date a log from an old building exactly. Long ring records of oaks and pines reach back more than 10,000 years.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "seeds",
+     "e": "🌬️",
+     "name": "Traveling Seeds",
+     "fact": "Seeds spread in different ways: they fly on the wind, float on the sea, hitch rides in fur or shoot out of their fruit.",
+     "qs": [
+      {
+       "q": "How do dandelion seeds travel?",
+       "a": "On the wind with fluffy \"parachutes\"",
+       "w": [
+        "Ants carry them",
+        "They hop",
+        "Fish carry them"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which seed can float across an ocean and sprout on a faraway island?",
+       "a": "A coconut",
+       "w": [
+        "An acorn",
+        "An apple seed",
+        "A pea"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which tree sends out \"helicopter\" seeds?",
+       "a": "Maple",
+       "w": [
+        "Oak",
+        "Apple",
+        "Chestnut"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which plant shoots out its seeds when you touch a ripe fruit?",
+      "a": "The squirting cucumber",
+      "w": [
+       "The pumpkin",
+       "The watermelon",
+       "The zucchini"
+      ],
+      "x": "A ripe squirting cucumber is filled with liquid under pressure. Touch it, and it breaks off its stalk and sprays seeds and slime several yards away.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "pollination",
+     "e": "🐝",
+     "name": "Pollination",
+     "fact": "For seeds to form, pollen must get from flower to flower. Wind, insects, birds and even bats carry it.",
+     "qs": [
+      {
+       "q": "What do bees carry from flower to flower?",
+       "a": "Pollen",
+       "w": [
+        "Water",
+        "Seeds",
+        "Leaves"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which bird pollinates flowers while hovering over them?",
+       "a": "The hummingbird",
+       "w": [
+        "The penguin",
+        "The ostrich",
+        "The owl"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which night animals do white, sweet-smelling flowers attract?",
+       "a": "Moths and bats",
+       "w": [
+        "Earthworms",
+        "Moles and hedgehogs",
+        "Owls"
+       ],
+       "x": "White shows up in the dark, and a strong smell leads visitors from far away.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "How does the bee orchid (Ophrys) attract pollinators?",
+      "a": "Its flower looks like a female bee or wasp",
+      "w": [
+       "It smells of honey",
+       "It glows at night",
+       "It buzzes"
+      ],
+      "x": "An Ophrys flower looks and smells like a female insect. Males try to \"meet\" it and carry pollen to the next flower — and get no nectar for their trouble.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "banyan",
+     "e": "🌳",
+     "name": "Banyan",
+     "fact": "The banyan is a fig tree from India. Its aerial roots hang from the branches, grow into the ground and become new trunks, so one tree turns into a grove.",
+     "qs": [
+      {
+       "q": "For which country is the banyan the national tree?",
+       "a": "India",
+       "w": [
+        "Egypt",
+        "Brazil",
+        "Japan"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How does one banyan tree become a whole grove?",
+       "a": "Its aerial roots grow into the ground and become trunks",
+       "w": [
+        "Its branches break off and sprout",
+        "Its seeds fall nearby",
+        "People plant it"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Under which relative of the banyan is Buddha said to have found enlightenment?",
+       "a": "The sacred fig",
+       "w": [
+        "A cedar",
+        "A mango tree",
+        "A palm"
+       ],
+       "x": "It is also called the bodhi tree. A descendant of that tree still grows in the Indian town of Bodh Gaya.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Where does the Great Banyan grow, its crown covering almost 5 acres?",
+      "a": "Near Kolkata",
+      "w": [
+       "In London",
+       "In Cairo",
+       "In Hawaii"
+      ],
+      "x": "The Great Banyan in the botanical garden of Howrah near Kolkata is over 250 years old. Its main trunk died, but thousands of aerial roots hold up the crown like a separate grove.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Plants and People",
+   "items": [
+    {
+     "id": "cotton",
+     "e": "☁️",
+     "name": "Cotton",
+     "fact": "Cotton is the fluffy fiber around the seeds of the cotton plant. It is spun into thread for jeans, T-shirts and cotton balls.",
+     "qs": [
+      {
+       "q": "Which of these is usually made of cotton fabric?",
+       "a": "Jeans",
+       "w": [
+        "Silk scarves",
+        "Wool sweaters",
+        "Nylon tights"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which part of the cotton plant is used for cloth?",
+       "a": "The fibers around the seeds",
+       "w": [
+        "The leaves",
+        "The roots",
+        "The bark"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How long ago did people start growing cotton?",
+       "a": "More than 5,000 years ago",
+       "w": [
+        "100 years ago",
+        "500 years ago",
+        "100,000 years ago"
+       ],
+       "x": "Ancient cotton cloth was found in the Indus Valley and in Peru. The two peoples learned it on their own.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which invention of 1793 sped up cleaning seeds out of cotton?",
+      "a": "Eli Whitney's cotton gin",
+      "w": [
+       "The power loom",
+       "The locomotive",
+       "The sewing machine"
+      ],
+      "lv": 2,
+      "x": "Whitney's gin separated seeds from fiber dozens of times faster than by hand. Cotton became the South's main crop, which sadly also strengthened slavery on the plantations."
+     }
+    },
+    {
+     "id": "rubber",
+     "e": "🛞",
+     "name": "Rubber Tree",
+     "fact": "The rubber tree, Hevea, comes from the Amazon rainforest. Its milky sap is made into natural rubber for tires.",
+     "qs": [
+      {
+       "q": "The sap of which tree is made into natural rubber?",
+       "a": "Hevea, the rubber tree",
+       "w": [
+        "Birch",
+        "Palm",
+        "Pine"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where does the rubber tree come from?",
+       "a": "The Amazon",
+       "w": [
+        "Siberia",
+        "Australia",
+        "The Sahara"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which name for rubber comes from native words often translated as \"weeping wood\"?",
+       "a": "Caoutchouc",
+       "w": [
+        "Mango",
+        "Cocoa",
+        "Mahogany"
+       ],
+       "x": "When the bark is cut, white drops run down the trunk of the rubber tree.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "How did rubber tree seeds reach Asia, where almost all rubber grows today?",
+      "a": "The Englishman Henry Wickham took them from Brazil",
+      "w": [
+       "Birds carried them",
+       "A Chinese emperor bought them",
+       "They were found on Ceylon"
+      ],
+      "x": "In 1876 Wickham shipped tens of thousands of seeds to London. Seedlings from Kew Gardens were planted in Ceylon and Malaya, and Asia overtook Brazil in rubber production.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tea",
+     "e": "🍵",
+     "name": "Tea",
+     "fact": "Tea is made from the leaves of the Chinese camellia. Black and green tea come from the same plant; the difference is how the leaves are processed.",
+     "qs": [
+      {
+       "q": "Where does tea come from?",
+       "a": "China",
+       "w": [
+        "England",
+        "Brazil",
+        "Egypt"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How is green tea different from black tea?",
+       "a": "In how the leaves are processed — it's one plant",
+       "w": [
+        "They are different plants",
+        "In soil color",
+        "Green tea is picked in winter"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which tea leaves are picked for the best teas?",
+       "a": "The youngest at the top",
+       "w": [
+        "The old ones at the bottom",
+        "Those that fell down",
+        "Yellowed ones"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What is the plant whose leaves make tea called?",
+      "a": "Camellia sinensis",
+      "w": [
+       "Peppermint",
+       "Rose hip",
+       "Jasmine"
+      ],
+      "x": "Black tea is left to oxidize for a long time, while green tea is heated quickly to stop oxidation. Camellia sinensis is an evergreen shrub, trimmed to waist height on plantations.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cinchona",
+     "e": "💊",
+     "name": "Cinchona Tree",
+     "fact": "The cinchona tree grows in the Andes. Its bark gives quinine, the first effective medicine against malaria.",
+     "qs": [
+      {
+       "q": "Which disease did cinchona bark protect against?",
+       "a": "Malaria",
+       "w": [
+        "The common cold",
+        "Measles",
+        "Toothache"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which drink tastes bitter because of quinine?",
+       "a": "Tonic water",
+       "w": [
+        "Lemonade",
+        "Root beer",
+        "Lemon iced tea"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which country's coat of arms shows the cinchona tree?",
+       "a": "Peru",
+       "w": [
+        "Cuba",
+        "Mexico",
+        "Canada"
+       ],
+       "x": "Beside it are a vicuña and a horn of plenty: the country's animals, plants and minerals.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In which mountains does the cinchona tree grow?",
+      "a": "The Andes",
+      "w": [
+       "The Himalayas",
+       "The Alps",
+       "The Rockies"
+      ],
+      "x": "Peruvians knew the healing bark long before, and Jesuit missionaries brought it to Europe in the 17th century, so it was called \"Jesuits' powder.\" Pure quinine was isolated in 1820.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "papyrus",
+     "e": "📃",
+     "name": "Papyrus",
+     "fact": "Papyrus is a tall reed from the banks of the Nile. Egyptians made sheets for writing from its stems and joined the sheets into long scrolls.",
+     "qs": [
+      {
+       "q": "What did the Egyptians make from papyrus?",
+       "a": "Scrolls for writing",
+       "w": [
+        "Bread",
+        "Clay tablets",
+        "Mummy wrappings"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where did the papyrus used for scrolls grow?",
+       "a": "Along the Nile",
+       "w": [
+        "In the Atlas Mountains",
+        "In the Sahara Desert",
+        "On the Greek islands"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where did papyrus scrolls survive for thousands of years?",
+       "a": "In dry sand",
+       "w": [
+        "In river mud",
+        "In ice",
+        "In seawater"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "How was a sheet of papyrus made?",
+      "a": "Strips of stem were laid crosswise and pressed",
+      "w": [
+       "Bark was boiled",
+       "Leaves were dried",
+       "Roots were cut"
+      ],
+      "x": "The stem was cut into thin strips, laid in two layers at right angles and pressed. The sap glued the strips into a sheet, and sheets were glued into scrolls. The word \"paper\" comes from \"papyrus.\"",
+      "lv": 3
+     }
+    },
+    {
+     "id": "flax",
+     "e": "💙",
+     "name": "Flax",
+     "fact": "Flax is a plant with blue flowers. Linen is woven from the fibers of its stem, and oil is pressed from its seeds.",
+     "qs": [
+      {
+       "q": "What color are flax flowers?",
+       "a": "Blue",
+       "w": [
+        "Red",
+        "Black",
+        "Orange"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What did the ancient Egyptians wrap mummies in?",
+       "a": "Linen",
+       "w": [
+        "Silk",
+        "Wool",
+        "Cotton"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the oil from flax seeds, used in oil paints, called?",
+       "a": "Linseed oil",
+       "w": [
+        "Castor oil",
+        "Palm oil",
+        "Olive oil"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which floor covering got its name from linseed oil?",
+      "a": "Linoleum",
+      "w": [
+       "Laminate",
+       "Parquet",
+       "Tile"
+      ],
+      "x": "Linoleum was invented in England in the 1860s: linseed oil was oxidized and mixed with cork dust. The name comes from Latin: linum, flax, and oleum, oil.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Fruits, Berries and Nuts",
+   "items": [
+    {
+     "id": "apple",
+     "e": "🍎",
+     "name": "Apple Tree",
+     "fact": "The ancestor of all orchard apples is a wild apple that still grows in the mountains of Kazakhstan. Today there are thousands of apple varieties.",
+     "qs": [
+      {
+       "q": "Why does an apple float in water?",
+       "a": "It's one-quarter air",
+       "w": [
+        "Its skin is waxed",
+        "Its flesh is full of sugar",
+        "Its core is hollow"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In the mountains of which country does the wild ancestor of orchard apples grow?",
+       "a": "Kazakhstan",
+       "w": [
+        "Italy",
+        "Canada",
+        "Norway"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which hero of American legend planted apple trees across the country?",
+       "a": "Johnny Appleseed",
+       "w": [
+        "Paul Bunyan",
+        "Davy Crockett",
+        "Tom Sawyer"
+       ],
+       "x": "His real name was John Chapman. He walked barefoot and started apple nurseries in new lands.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Why do growers graft apple trees instead of planting seeds?",
+      "a": "A seed grows different apples",
+      "w": [
+       "Apple seeds never sprout",
+       "A seed grows only a bush",
+       "Seeds spread orchard diseases"
+      ],
+      "x": "Every seed is a new mix of two parents, so its apples will almost surely be different, often sour. To keep a variety, growers join a twig from the right tree to another tree's roots.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "banana",
+     "e": "🍌",
+     "name": "Banana",
+     "fact": "A banana plant isn't a tree but a giant herb: its \"trunk\" is made of rolled leaves. To a botanist, the banana is a berry.",
+     "qs": [
+      {
+       "q": "What do bananas really grow on?",
+       "a": "A giant herb",
+       "w": [
+        "A palm tree",
+        "A vine",
+        "A shrub"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What do botanists call a banana?",
+       "a": "A berry",
+       "w": [
+        "A nut",
+        "A pod",
+        "A root"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How much can one whole bunch of bananas weigh on the plant?",
+       "a": "Up to 110 pounds",
+       "w": [
+        "Up to 2 pounds",
+        "Up to 10 pounds",
+        "Up to 1,100 pounds"
+       ],
+       "x": "A big bunch has a hundred or more bananas. Stores sell only small parts of it, called hands.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Why did the Gros Michel banana almost vanish from stores in the 1950s?",
+      "a": "A fungus killed the plantations",
+      "w": [
+       "Apples became more popular",
+       "It turned out to be poisonous",
+       "Shipping it was banned"
+      ],
+      "x": "Panama disease, a soil fungus, wiped out Gros Michel plantations, and the world switched to the Cavendish. All Cavendish plants are copies of one another, so a new form of the fungus threatens them too.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pineapple",
+     "e": "🍍",
+     "name": "Pineapple",
+     "fact": "A pineapple is dozens of fruits fused together: each \"scale\" grew from its own flower. It comes from South America.",
+     "qs": [
+      {
+       "q": "Where do pineapples grow?",
+       "a": "On low, leafy plants",
+       "w": [
+        "On tall palm trees",
+        "On long vines",
+        "Underground, like carrots"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does a single pineapple form from?",
+       "a": "Many fused flowers",
+       "w": [
+        "One big flower",
+        "A root",
+        "A rolled leaf"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What does a pineapple carved on a gate mean in the American South?",
+       "a": "Welcome",
+       "w": [
+        "Beware of the dog",
+        "House for sale",
+        "Doctor's office"
+       ],
+       "x": "The story goes that sea captains home from the tropics put a pineapple by the door to invite guests.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What did wealthy people in 18th-century England do with pineapples to show off?",
+      "a": "Rented them for the table",
+      "w": [
+       "Wore them on hats",
+       "Gave them to servants",
+       "Buried them under doorsteps"
+      ],
+      "x": "A hothouse pineapple cost a fortune. People rented one for an evening as a table decoration, and later it was sold to someone rich enough to eat it.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "strawberry",
+     "e": "🍓",
+     "name": "Strawberry",
+     "fact": "The \"seeds\" on a strawberry are its real fruits, tiny dry nutlets. The red flesh is the swollen base of the flower.",
+     "qs": [
+      {
+       "q": "Where are a strawberry's \"seeds\"?",
+       "a": "On the outside",
+       "w": [
+        "In the very center",
+        "In the leaves",
+        "In the roots"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "To a botanist, what are the \"seeds\" on a strawberry?",
+       "a": "Fruits",
+       "w": [
+        "Buds",
+        "Pollen",
+        "Spores"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which plant do small wild forest berries that look like strawberries grow on?",
+       "a": "Wild strawberry",
+       "w": [
+        "Raspberry",
+        "Cranberry",
+        "Blueberry"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Who brought Europe the large Chilean strawberry, an ancestor of the garden strawberry?",
+      "a": "Amédée Frézier",
+      "w": [
+       "Christopher Columbus",
+       "James Cook",
+       "Charles Darwin"
+      ],
+      "x": "Frézier, a French officer, was studying Spanish forts in Chile and brought plants home in 1714. In France the Chilean strawberry crossed with a North American one. By coincidence, his name resembles fraise, French for \"strawberry.\"",
+      "lv": 4
+     }
+    },
+    {
+     "id": "peanut",
+     "e": "🥜",
+     "name": "Peanut",
+     "fact": "We call the peanut a nut, but it's a relative of peas and beans. Its pods ripen underground.",
+     "qs": [
+      {
+       "q": "Which plant is a relative of the peanut?",
+       "a": "The pea",
+       "w": [
+        "The oak",
+        "The walnut",
+        "The sunflower"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where do peanuts ripen?",
+       "a": "Underground",
+       "w": [
+        "At the top of the bush",
+        "On tree branches",
+        "Underwater"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What spread do we make from peanuts?",
+       "a": "Peanut butter",
+       "w": [
+        "Hummus",
+        "Marmalade",
+        "Mustard"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "How do peanut pods end up underground?",
+      "a": "The flower stalk pushes them in",
+      "w": [
+       "Mice bury them",
+       "The flowers open underground",
+       "They grow on roots like potatoes"
+      ],
+      "x": "Yellow peanut flowers open above ground. Then the stalk under the young pod grows longer, bends down and pushes the pod into the soil, where it ripens.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "avocado",
+     "e": "🥑",
+     "name": "Avocado",
+     "fact": "Avocados come from Mexico and Central America, where people have eaten them for thousands of years. To a botanist, the avocado is a berry with one big seed.",
+     "qs": [
+      {
+       "q": "What is the main ingredient of guacamole?",
+       "a": "Avocado",
+       "w": [
+        "Cucumber",
+        "Spinach",
+        "Peas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which country grows the most avocados?",
+       "a": "Mexico",
+       "w": [
+        "Spain",
+        "China",
+        "Egypt"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which ancient animal probably spread avocado seeds?",
+       "a": "Giant ground sloth",
+       "w": [
+        "Tyrannosaurus",
+        "Polar bear",
+        "Kangaroo"
+       ],
+       "x": "Only a giant could swallow such a pit. The sloths died out, but people saved the avocado.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What was the job of Rudolph Hass, whose yard produced the most popular avocado variety?",
+      "a": "Mail carrier",
+      "w": [
+       "Doctor",
+       "Baker",
+       "Priest"
+      ],
+      "x": "Hass, who lived in California, wanted to cut the odd little tree down, but his children loved the fruit. He patented it in 1935, and now most avocados sold worldwide are Hass.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Record-Breakers and Legends",
+   "items": [
+    {
+     "id": "ginkgo",
+     "e": "🍂",
+     "name": "Ginkgo",
+     "fact": "The ginkgo is called a living fossil: its relatives grew on Earth before the dinosaurs, and it's the only one left. Its leaves look like fans.",
+     "qs": [
+      {
+       "q": "What does a ginkgo leaf look like?",
+       "a": "A fan",
+       "w": [
+        "A needle",
+        "A star",
+        "A heart"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why is the ginkgo called a \"living fossil\"?",
+       "a": "It has hardly changed in millions of years",
+       "w": [
+        "It was found inside a cave",
+        "It grows only on bare rocks",
+        "Its wood is as hard as bone"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What color does a ginkgo turn in fall?",
+       "a": "Bright yellow",
+       "w": [
+        "Red",
+        "Blue",
+        "It stays green"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which disaster did several ginkgo trees still standing today survive?",
+      "a": "The atomic bomb in Hiroshima",
+      "w": [
+       "The eruption of Vesuvius",
+       "The San Francisco earthquake",
+       "The Great Fire of London"
+      ],
+      "x": "The 1945 blast burned ginkgos about a mile or less from its center, but they sprouted again. Today they are protected and marked with special signs.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "wolffia",
+     "e": "💚",
+     "name": "Duckweed and Wolffia",
+     "fact": "Wolffia, a relative of duckweed, is the smallest flowering plant in the world. It's less than a millimeter long and floats on water.",
+     "qs": [
+      {
+       "q": "Where does duckweed grow?",
+       "a": "On the surface of ponds",
+       "w": [
+        "On cliffs",
+        "In deserts",
+        "On tree trunks"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What record does the plant wolffia hold?",
+       "a": "The smallest flower",
+       "w": [
+        "The most poisonous flower",
+        "The longest root",
+        "The fastest growth"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Who loves to eat duckweed on a pond?",
+       "a": "Ducks",
+       "w": [
+        "Foxes",
+        "Hedgehogs",
+        "Sparrows"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What does wolffia lack, unlike common duckweed?",
+      "a": "Roots",
+      "w": [
+       "Flowers",
+       "Green color",
+       "Fruits"
+      ],
+      "x": "Wolffia is just a green speck with no roots, leaves or stem. Still, it can bloom, and in Thailand people eat it: it's rich in protein.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moss",
+     "e": "🌱",
+     "name": "Moss",
+     "fact": "Mosses appeared hundreds of millions of years ago and live without roots or flowers. They soak up water with their whole surface.",
+     "qs": [
+      {
+       "q": "What do mosses not have?",
+       "a": "True roots",
+       "w": [
+        "Green color",
+        "Tiny leaves",
+        "A need for water"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How do mosses reproduce?",
+       "a": "With spores",
+       "w": [
+        "With bulbs",
+        "With seeds",
+        "With nuts"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "On which side of a tree does moss grow, according to folk wisdom?",
+       "a": "North",
+       "w": [
+        "South",
+        "East",
+        "All sides the same"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Why did people gather sphagnum moss during World War I?",
+      "a": "To make bandages",
+      "w": [
+       "To feed horses",
+       "To hide ships",
+       "To weave ropes"
+      ],
+      "x": "Sphagnum holds about 20 times its weight in water and slows bacteria. When cotton ran short, it was made into wound dressings.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rose",
+     "e": "🌹",
+     "name": "Rose",
+     "fact": "People have grown roses for thousands of years, and there are over 30,000 varieties. The rose is the national flower of the United States.",
+     "qs": [
+      {
+       "q": "What is the national flower of the United States?",
+       "a": "The rose",
+       "w": [
+        "The tulip",
+        "The daisy",
+        "The orchid"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which country is famous for its Rose Valley and rose oil?",
+       "a": "Bulgaria",
+       "w": [
+        "Finland",
+        "Ireland",
+        "Cuba"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What are a rose's thorns for?",
+       "a": "Protection",
+       "w": [
+        "Beauty",
+        "Drinking water",
+        "Warmth"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which roses stood for the houses of Lancaster and York in the Wars of the Roses?",
+      "a": "Red for Lancaster, white for York",
+      "w": [
+       "White for Lancaster, red for York",
+       "White for both houses",
+       "Red for both houses"
+      ],
+      "x": "The wars for the English throne began in 1455 and lasted some 30 years. The winner, Henry Tudor, married Elizabeth of York, and the two roses became one: the red and white Tudor rose.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "edelweiss",
+     "e": "🏔️",
+     "name": "Edelweiss",
+     "fact": "Edelweiss grows high in the mountains. Its white \"petals\" are really leaves covered with thick fuzz.",
+     "qs": [
+      {
+       "q": "Where does edelweiss grow in nature?",
+       "a": "High in the mountains",
+       "w": [
+        "On the sea floor",
+        "In swamps",
+        "In jungles"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does the German word \"edelweiss\" mean?",
+       "a": "Noble white",
+       "w": [
+        "Mountain star",
+        "Snow king",
+        "Quiet flower"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Where does the song \"Edelweiss\" from The Sound of Music come from?",
+       "a": "It was written for the show",
+       "w": [
+        "It is Austria's anthem",
+        "It is an old ballad",
+        "It is a shepherds' song"
+       ],
+       "x": "Many think it is an old Austrian tune, but Rodgers and Hammerstein wrote it in America in 1959.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Why does edelweiss have white fuzz?",
+      "a": "To guard against sun and wind",
+      "w": [
+       "To attract mountain birds",
+       "To catch small insects",
+       "To help its seeds fly"
+      ],
+      "x": "Mountains have strong ultraviolet light, wind and cold. The hairs absorb harmful rays and keep the plant from drying out.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "seedvault",
+     "e": "🏦",
+     "name": "Seed Vault",
+     "fact": "The Svalbard Global Seed Vault is built inside a mountain on an Arctic island of Norway. It holds backup samples of crops from all over the world.",
+     "qs": [
+      {
+       "q": "Why was the Svalbard Global Seed Vault built?",
+       "a": "To save crops in case of disaster",
+       "w": [
+        "To sell seeds to farmers",
+        "To feed polar birds",
+        "To grow flowers in winter"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why was the Global Seed Vault put on icy Svalbard?",
+       "a": "Permafrost keeps it cold without power",
+       "w": [
+        "The soil there is the richest",
+        "Many gardeners live there",
+        "It never gets dark there"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which animal must you watch out for near the seed vault on Svalbard?",
+       "a": "Polar bear",
+       "w": [
+        "Wolf",
+        "Tiger",
+        "Cougar"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "War in which country led to the first withdrawal of seeds from the Svalbard vault?",
+      "a": "Syria",
+      "w": [
+       "Afghanistan",
+       "Yugoslavia",
+       "Libya"
+      ],
+      "x": "In 2015 scientists took back samples of wheat, barley and beans: their own seed bank was in Aleppo, where there was fighting. They grew more seeds in Lebanon and Morocco and returned some to Svalbard.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "The Vegetable Garden",
+   "n": 1,
+   "items": [
+    {
+     "id": "carrot",
+     "e": "🥕",
+     "name": "Carrot",
+     "fact": "The first carrots were purple and yellow. Dutch gardeners grew the orange kind in the 1600s.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which part of the carrot do we usually eat?",
+       "a": "The root",
+       "w": [
+        "The leaf",
+        "The flower",
+        "The seed"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What color were ancient garden carrots?",
+       "a": "Purple",
+       "w": [
+        "Orange",
+        "Blue",
+        "Black with white dots"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "How long does a carrot need before it flowers?",
+      "a": "Two years",
+      "w": [
+       "One month",
+       "Five years",
+       "Ten years"
+      ],
+      "lv": 4,
+      "x": "In its first year a carrot stores sugar in the root, and in its second it spends it on flowers and seeds."
+     }
+    },
+    {
+     "id": "onion_pl",
+     "e": "🧅",
+     "name": "Onion and Garlic",
+     "fact": "An onion makes us cry: its cut cells let out a stinging gas. That is how the plant protects itself from anyone who wants to eat it.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What is an onion bulb?",
+       "a": "Thick, juicy leaves",
+       "w": [
+        "A swollen root",
+        "An unripe fruit",
+        "One big seed"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is one section of a garlic bulb called?",
+       "a": "A clove",
+       "w": [
+        "A feather",
+        "A root slice",
+        "A claw"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "What do onions take from the soil to become sharp and smelly?",
+      "a": "Sulfur",
+      "w": [
+       "Iron",
+       "Potassium",
+       "Iodine"
+      ],
+      "lv": 4,
+      "x": "The stinging gas and the smell come from sulfur. Where the soil has little of it, onions grow mild and sweet, like Vidalia onions in Georgia."
+     }
+    },
+    {
+     "id": "cabbage",
+     "e": "🥬",
+     "name": "Cabbage",
+     "fact": "Cabbage, cauliflower, broccoli, kohlrabi and Brussels sprouts are all one species. For centuries people picked plants for their leaves, buds or flowers.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What do we eat in a cauliflower?",
+       "a": "Unopened flowers",
+       "w": [
+        "Young roots",
+        "Ripe seeds",
+        "Lower leaves"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which vegetable is a \"sister\" of cabbage?",
+       "a": "Broccoli",
+       "w": [
+        "Radish",
+        "Carrot",
+        "Cucumber"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Which vegetables come from wild cabbage that grew on sea cliffs?",
+      "a": "Broccoli and kohlrabi",
+      "w": [
+       "Lettuce and spinach",
+       "Carrots and beets",
+       "Onions and garlic"
+      ],
+      "lv": 3,
+      "x": "Wild cabbage still grows on cliffs along the coasts of England and France and looks like an ordinary weed."
+     }
+    },
+    {
+     "id": "pumpkin",
+     "e": "🎃",
+     "name": "Pumpkin",
+     "fact": "The biggest pumpkins weigh more than a ton, as much as a small car. No other fruit gets that heavy.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which fruit is the heaviest in the world?",
+       "a": "Pumpkin",
+       "w": [
+        "Watermelon",
+        "Melon",
+        "Coconut"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which holiday do people carve pumpkins for?",
+       "a": "Halloween",
+       "w": [
+        "Easter",
+        "Valentine's Day",
+        "The Fourth of July"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Which vegetable did the Irish carve into lanterns before pumpkins?",
+      "a": "Turnips",
+      "w": [
+       "Cabbages",
+       "Beets",
+       "Potatoes"
+      ],
+      "lv": 4,
+      "x": "They first met the pumpkin in America. It was bigger, softer and easier to carve."
+     }
+    },
+    {
+     "id": "watermelon",
+     "e": "🍉",
+     "name": "Watermelon",
+     "fact": "The watermelon came from Africa, and its seeds were found in the tomb of Tutankhamun. More than nine-tenths of a watermelon is water.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What is a watermelon mostly made of?",
+       "a": "Water",
+       "w": [
+        "Sugar",
+        "Fiber",
+        "Protein"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which continent do watermelons come from?",
+       "a": "Africa",
+       "w": [
+        "North America",
+        "Europe",
+        "Australia"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What shape are some watermelons grown in Japan for show?",
+      "a": "Cube",
+      "w": [
+       "Star",
+       "Flat disk",
+       "Ring"
+      ],
+      "lv": 3,
+      "x": "A young melon is put in a clear box and takes its shape. Such melons are expensive and hardly ever eaten."
+     }
+    },
+    {
+     "id": "cucumber",
+     "e": "🥒",
+     "name": "Cucumber",
+     "fact": "The cucumber grew from a wild vine at the foot of the Himalayas. The inside of a cucumber on the vine can be much cooler than the air outside.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What is a cucumber to a botanist?",
+       "a": "A berry",
+       "w": [
+        "A root",
+        "A leaf",
+        "A tuber"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where does the cucumber come from?",
+       "a": "India",
+       "w": [
+        "Mexico",
+        "Egypt",
+        "France"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Why are cucumbers sometimes bitter?",
+      "a": "Heat and too little water",
+      "w": [
+       "Too much rain all summer",
+       "Unripe salt",
+       "Moonlight"
+      ],
+      "lv": 4,
+      "x": "A stressed plant stores bitter substances called cucurbitacins. Wild cucumbers used them to scare off animals."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Amazing Greenery",
+   "n": 1,
+   "items": [
+    {
+     "id": "ivy",
+     "e": "🌿",
+     "name": "Vines and Ivy",
+     "fact": "A vine doesn't waste strength on a thick trunk but climbs to the light on someone else's. Ivy holds on to walls with tiny roots.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What do vines hold on to so they can climb to the light?",
+       "a": "Other plants",
+       "w": [
+        "Clouds",
+        "Birds",
+        "Nothing at all"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How does ivy stick to a wall?",
+       "a": "With tiny clinging roots",
+       "w": [
+        "With sharp thorns",
+        "With spiderwebs",
+        "With sticky nectar"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Where does ivy have smooth leaves without lobes?",
+      "a": "On flowering branches",
+      "w": [
+       "On its roots",
+       "Inside the wall",
+       "Only on seedlings"
+      ],
+      "lv": 4,
+      "x": "Young ivy with lobed leaves crawls upward, while grown ivy in the sun puts out different leaves and blooms."
+     }
+    },
+    {
+     "id": "mistletoe",
+     "e": "🎄",
+     "name": "Mistletoe",
+     "fact": "Mistletoe grows right on tree branches and takes water from them. In winter its green balls stand out among the bare twigs.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Where does mistletoe grow?",
+       "a": "On tree branches",
+       "w": [
+        "At the bottom of ponds",
+        "In caves",
+        "On rocks"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What do people do under the mistletoe at Christmas?",
+       "a": "Kiss",
+       "w": [
+        "Sing",
+        "Make a snowman",
+        "Light candles"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "How do mistletoe seeds get from tree to tree?",
+      "a": "Stuck to birds' beaks",
+      "w": [
+       "By wind",
+       "By water",
+       "In wolves' fur"
+      ],
+      "lv": 4,
+      "x": "Birds eat the white berries and wipe their sticky beaks on a branch, where the seed clings and sprouts."
+     }
+    },
+    {
+     "id": "fern",
+     "e": "🌱",
+     "name": "Ferns",
+     "fact": "Ferns are older than dinosaurs. They have no flowers and spread by spores from the underside of their leaves.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What do ferns spread with?",
+       "a": "Spores",
+       "w": [
+        "Nuts",
+        "Berries",
+        "Bulbs"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Do ferns ever have flowers?",
+       "a": "No, never",
+       "w": [
+        "Yes, in spring",
+        "Yes, once in 100 years",
+        "Yes, underground"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "What did ancient forests of ferns and horsetails turn into?",
+      "a": "Coal",
+      "w": [
+       "Amber",
+       "Marble",
+       "Diamonds"
+      ],
+      "lv": 3,
+      "x": "About 300 million years ago trunks fell into swamps and were buried in mud. Without air they slowly became coal."
+     }
+    },
+    {
+     "id": "cactus",
+     "e": "🌵",
+     "name": "Cacti",
+     "fact": "The spines of a cactus are changed leaves. They lose almost no water, give shade and protect the plant from animals.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What are cactus spines really?",
+       "a": "Leaves",
+       "w": [
+        "Roots",
+        "Fur",
+        "Branches"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which part of the world do cacti come from?",
+       "a": "The Americas",
+       "w": [
+        "Africa",
+        "Australia",
+        "Asia"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Why do cacti open their pores at night and not by day?",
+      "a": "To save water",
+      "w": [
+       "To see the moon",
+       "To keep warm",
+       "To drink dew"
+      ],
+      "lv": 4,
+      "x": "Nights are cooler, so less water escapes. The cactus stores carbon dioxide and uses it by day with its pores closed."
+     }
+    },
+    {
+     "id": "orchid",
+     "e": "🌸",
+     "name": "Orchids",
+     "fact": "There are more than 25,000 species of orchids, one of the largest families of flowers. Many live on trees and take water from the air with their roots.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Where do many tropical orchids grow?",
+       "a": "On trees",
+       "w": [
+        "In the sea",
+        "Underground",
+        "On ice"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What do orchid seeds look like?",
+       "a": "As fine as dust",
+       "w": [
+        "As big as beans",
+        "As round as peas",
+        "With wings like a maple's"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Whose help does an orchid seed need to sprout in nature?",
+      "a": "A fungus",
+      "w": [
+       "An ant",
+       "A bird",
+       "A bee"
+      ],
+      "lv": 4,
+      "x": "The tiny seed has no food of its own. A fungus living in its cells feeds the sprout."
+     }
+    },
+    {
+     "id": "tumbleweed",
+     "e": "🌾",
+     "name": "Tumbleweed",
+     "fact": "A tumbleweed dries up, breaks off at the root and rolls with the wind. On the way the ball scatters its seeds.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Why does a tumbleweed roll across the plains?",
+       "a": "To scatter seeds",
+       "w": [
+        "To look for water",
+        "To run from animals",
+        "To get warm"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What makes a tumbleweed roll?",
+       "a": "Wind",
+       "w": [
+        "Roots",
+        "Animals",
+        "Water"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Where did the tumbleweed of the American West come from?",
+      "a": "Russia",
+      "w": [
+       "Africa",
+       "India",
+       "Australia"
+      ],
+      "lv": 4,
+      "x": "The seeds arrived in South Dakota in the 1870s in bags of flax seed brought by immigrants. Its other name is Russian thistle."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

@@ -1,0 +1,3316 @@
+{
+ "lessons": [
+  {
+   "title": "The Olympic Games",
+   "items": [
+    {
+     "id": "olympia",
+     "e": "🏛️",
+     "name": "Ancient Olympics",
+     "fact": "The first Olympic Games were held in Greece in 776 BC, in the town of Olympia.",
+     "qs": [
+      {
+       "q": "In which country were the Olympic Games invented?",
+       "a": "Greece",
+       "w": [
+        "Italy",
+        "Egypt",
+        "China"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which town were the ancient Olympic Games held?",
+       "a": "Olympia",
+       "w": [
+        "Rome",
+        "Sparta",
+        "Troy"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What did winners get in ancient Olympia?",
+       "a": "An olive wreath",
+       "w": [
+        "A gold medal",
+        "A bag of silver",
+        "A cup"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "What was the only event at the first known Olympic Games in 776 BC?",
+      "a": "A sprint of one stadion",
+      "w": [
+       "Wrestling",
+       "Chariot racing",
+       "Discus throw"
+      ],
+      "x": "A stadion, about 210 yards (192 m), was said to equal 600 of Hercules's feet. The first known winner was a cook named Koroibos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rings",
+     "e": "🌍",
+     "name": "Olympic Cities",
+     "fact": "The Summer Olympics are held every four years in a new city. London was the first to host them three times: in 1908, 1948 and 2012. Paris matched it in 2024, and Los Angeles will host for the third time in 2028.",
+     "qs": [
+      {
+       "q": "Which US city will host the 2028 Summer Olympics?",
+       "a": "Los Angeles",
+       "w": [
+        "New York",
+        "Chicago",
+        "Atlanta"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which city was the first to host the Summer Olympics three times?",
+       "a": "London",
+       "w": [
+        "Athens",
+        "Los Angeles",
+        "Stockholm"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How many rings are on the Olympic flag?",
+       "a": "Five",
+       "w": [
+        "Three",
+        "Four",
+        "Seven"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "At which Summer Olympics did women compete for the first time?",
+      "a": "Paris 1900",
+      "w": [
+       "Athens 1896",
+       "London 1908",
+       "Stockholm 1912"
+      ],
+      "x": "There were no women at the first Games in Athens in 1896. In Paris in 1900, 22 women competed in tennis, golf, sailing and other sports. Tennis player Charlotte Cooper became the first female Olympic champion.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "flame",
+     "e": "🔥",
+     "name": "Olympic Flame",
+     "fact": "The Olympic flame is lit in Olympia from the sun's rays using a mirror, then carried to the Games in a relay.",
+     "qs": [
+      {
+       "q": "How is the Olympic flame lit?",
+       "a": "By the sun, with a mirror",
+       "w": [
+        "With a match",
+        "With a lighter",
+        "By lightning"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How does the Olympic flame get to the Games?",
+       "a": "By torch relay",
+       "w": [
+        "By mail",
+        "In a rocket",
+        "It isn't brought"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "At which Games was the first Olympic torch relay held?",
+       "a": "Berlin 1936",
+       "w": [
+        "Athens 1896",
+        "Paris 1924",
+        "Moscow 1980"
+       ],
+       "x": "A flame had burned at the stadium since 1928, but carrying it from Olympia was the idea of the German Carl Diem.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "How exactly is the Olympic flame lit in Olympia?",
+      "a": "With sunlight and a curved mirror",
+      "w": [
+       "With a match from the Olympia museum",
+       "From a lamp burning there since ancient times",
+       "From the last Games' fire"
+      ],
+      "x": "The sun's rays are gathered by a curved mirror, and the torch catches fire at the focus. If it's cloudy, they use a flame lit this way in advance.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "motto",
+     "e": "🏃",
+     "name": "Olympic Motto",
+     "fact": "The Olympic motto is \"Faster, Higher, Stronger.\" Later the word \"Together\" was added.",
+     "qs": [
+      {
+       "q": "What is the Olympic motto?",
+       "a": "Faster, Higher, Stronger",
+       "w": [
+        "Winning is everything",
+        "One for all",
+        "Slow and steady wins the race"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which word was added to the Olympic motto?",
+       "a": "Together",
+       "w": [
+        "Smarter",
+        "More beautiful",
+        "Louder"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What language is the Olympic motto \"Citius, Altius, Fortius\" in?",
+       "a": "Latin",
+       "w": [
+        "French",
+        "Greek",
+        "Italian"
+       ],
+       "x": "Pierre de Coubertin proposed the motto, and it came from his friend, the priest Henri Didon.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "In what year was the word \"Together\" added to the Olympic motto?",
+      "a": "2021",
+      "w": [
+       "1896",
+       "1980",
+       "2000"
+      ],
+      "lv": 3,
+      "x": "The motto \"Faster, Higher, Stronger\" was extended with \"Together\" to stress solidarity during the pandemic."
+     }
+    },
+    {
+     "id": "winter",
+     "e": "⛸️",
+     "name": "Winter Olympics",
+     "fact": "The Winter Olympics have been held since 1924. The first ones took place in Chamonix, France.",
+     "qs": [
+      {
+       "q": "Since what year have the Winter Olympics been held?",
+       "a": "1924",
+       "w": [
+        "1896",
+        "1980",
+        "2000"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Where were the first Winter Olympics held?",
+       "a": "Chamonix",
+       "w": [
+        "Sochi",
+        "Oslo",
+        "Lake Placid"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which Russian city hosted the 2014 Winter Olympics?",
+       "a": "Sochi",
+       "w": [
+        "Kazan",
+        "Moscow",
+        "Murmansk"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "Where and when were the first Winter Olympic Games held?",
+      "a": "Chamonix, 1924",
+      "w": [
+       "Sochi, 2014",
+       "Lake Placid, 1932",
+       "Oslo, 1952"
+      ],
+      "x": "In 1924 Chamonix, France, held \"International Winter Sports Week.\" The IOC later recognized it as the first Winter Games.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "medal",
+     "e": "🥇",
+     "name": "Medals",
+     "fact": "First place wins gold, second silver and third bronze. A \"gold\" medal is actually silver inside, coated with gold.",
+     "qs": [
+      {
+       "q": "Which medal is given for third place?",
+       "a": "Bronze",
+       "w": [
+        "Silver",
+        "Gold",
+        "Wood"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is a \"gold\" medal mostly made of?",
+       "a": "Silver",
+       "w": [
+        "Pure gold",
+        "Chocolate",
+        "Iron"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which medal does the winner get?",
+       "a": "Gold",
+       "w": [
+        "Silver",
+        "Bronze",
+        "Platinum"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "What is an Olympic \"gold\" medal mostly made of?",
+      "a": "Gold-plated silver",
+      "w": [
+       "Pure gold",
+       "Bronze",
+       "Platinum"
+      ],
+      "x": "IOC rules say a gold medal must contain at least 6 grams of gold. The last solid gold medals were given in 1912.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Team Sports",
+   "items": [
+    {
+     "id": "football",
+     "e": "⚽",
+     "name": "Soccer",
+     "fact": "A soccer team has 11 players on the field. Only the goalkeeper may touch the ball with their hands. Most of the world calls it football.",
+     "qs": [
+      {
+       "q": "How many players does a soccer team have on the field?",
+       "a": "11",
+       "w": [
+        "5",
+        "7",
+        "15"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who may touch the ball with their hands in soccer?",
+       "a": "The goalkeeper",
+       "w": [
+        "The captain",
+        "The striker",
+        "No one"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How long is a soccer match without added time?",
+       "a": "90 minutes",
+       "w": [
+        "40 minutes",
+        "60 minutes",
+        "120 minutes"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "When and where was the first soccer World Cup held?",
+      "a": "1930, in Uruguay",
+      "w": [
+       "1904, in France",
+       "1950, in Brazil",
+       "1924, in England"
+      ],
+      "x": "Uruguay was the two-time Olympic champion and was celebrating 100 years as a country. It hosted the tournament and won it.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "basketball",
+     "e": "🏀",
+     "name": "Basketball",
+     "fact": "Basketball was invented by teacher James Naismith in 1891 in Springfield, Massachusetts. At first, peach baskets were used instead of hoops.",
+     "qs": [
+      {
+       "q": "What was used instead of hoops in the first basketball games?",
+       "a": "Peach baskets",
+       "w": [
+        "Coal buckets",
+        "Fishing nets",
+        "Bottomless barrels"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Who invented basketball?",
+       "a": "A gym teacher",
+       "w": [
+        "A baseball coach",
+        "A soccer captain",
+        "A college president"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How high is a basketball hoop?",
+       "a": "10 feet",
+       "w": [
+        "8 feet",
+        "12 feet",
+        "15 feet"
+       ],
+       "x": "At that height James Naismith nailed peach baskets to the gym balcony, and it has not changed since.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "In what year was basketball invented?",
+      "a": "1891",
+      "w": [
+       "1801",
+       "1936",
+       "1921"
+      ],
+      "x": "James Naismith needed an indoor game for winter at a YMCA school. He wrote 13 rules and nailed two peach baskets to the balcony.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "hockey",
+     "e": "🏒",
+     "name": "Ice Hockey",
+     "fact": "In ice hockey, each team has 6 players on the ice: 5 skaters and a goalie. It's played with sticks and a puck.",
+     "qs": [
+      {
+       "q": "What is ice hockey played with?",
+       "a": "A puck",
+       "w": [
+        "A ball",
+        "A shuttlecock",
+        "A stone"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many players from each team are on the ice in hockey?",
+       "a": "6",
+       "w": [
+        "11",
+        "4",
+        "9"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is a hockey puck made of?",
+       "a": "Rubber",
+       "w": [
+        "Iron",
+        "Wood",
+        "Ice"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "Which city is considered the birthplace of modern ice hockey?",
+      "a": "Montreal",
+      "w": [
+       "Moscow",
+       "Stockholm",
+       "Chicago"
+      ],
+      "x": "On March 3, 1875, the first known indoor game with rules was played in Montreal. A flat wooden puck was used instead of a ball.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "volleyball",
+     "e": "🏐",
+     "name": "Volleyball",
+     "fact": "In volleyball each team has 6 players. You can't catch the ball, only hit it over the net.",
+     "qs": [
+      {
+       "q": "What can't you do with the ball in volleyball?",
+       "a": "Catch it",
+       "w": [
+        "Hit it",
+        "Serve it",
+        "Send it over the net"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many players are on a volleyball team on court?",
+       "a": "6",
+       "w": [
+        "11",
+        "3",
+        "8"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How many times may a volleyball team touch the ball before sending it over the net?",
+       "a": "Three",
+       "w": [
+        "One",
+        "Two",
+        "Five"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "What was volleyball originally called?",
+      "a": "Mintonette",
+      "w": [
+       "Passball",
+       "Skyball",
+       "Netball"
+      ],
+      "x": "William Morgan, a YMCA instructor in Massachusetts, invented the game in 1895 for people who found basketball too rough. The name \"volleyball\" came a year later.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "handball",
+     "e": "🤾",
+     "name": "Handball",
+     "fact": "Handball is played with the hands: teams of 7 throw the ball into the goal.",
+     "qs": [
+      {
+       "q": "What is handball played with?",
+       "a": "The hands",
+       "w": [
+        "The feet",
+        "A stick",
+        "A racket"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many players does a handball team have on court?",
+       "a": "7",
+       "w": [
+        "5",
+        "11",
+        "3"
+       ],
+       "lv": 3,
+       "o": 1
+      },
+      {
+       "q": "How many steps may a handball player take while holding the ball?",
+       "a": "Three",
+       "w": [
+        "One",
+        "Five",
+        "Any number"
+       ],
+       "x": "More than three steps is a foul, so players dribble or pass quickly.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "How many players does a handball team have on court?",
+      "a": "Seven",
+      "w": [
+       "Five",
+       "Six",
+       "Eleven"
+      ],
+      "x": "Six court players and a goalkeeper. Players may not shoot from inside the 6-meter zone, which belongs to the goalkeeper.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "nfl",
+     "e": "🏈",
+     "name": "American Football",
+     "fact": "An American football team has 11 players on the field. A touchdown is worth 6 points. The NFL's championship game, the Super Bowl, is the most-watched TV event in the US.",
+     "qs": [
+      {
+       "q": "How many points is a touchdown worth?",
+       "a": "6",
+       "w": [
+        "3",
+        "1",
+        "10"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the NFL's championship game called?",
+       "a": "The Super Bowl",
+       "w": [
+        "The World Series",
+        "The Stanley Cup",
+        "The Final Four"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many yards must a football team gain for a first down?",
+       "a": "10",
+       "w": [
+        "5",
+        "20",
+        "50"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "How many players does each American football team have on the field?",
+      "a": "11",
+      "w": [
+       "9",
+       "12",
+       "15"
+      ],
+      "lv": 2,
+      "x": "Teams have separate players for offense, defense and special teams, so a roster has 53 players, but only 11 per side are on the field at once. A field goal is worth 3 points."
+     }
+    }
+   ]
+  },
+  {
+   "title": "One on One",
+   "items": [
+    {
+     "id": "tennis",
+     "e": "🎾",
+     "name": "Tennis",
+     "fact": "The oldest tennis tournament is Wimbledon in England. It's played on grass, and players wear white.",
+     "qs": [
+      {
+       "q": "What surface is Wimbledon played on?",
+       "a": "Grass",
+       "w": [
+        "Sand",
+        "Ice",
+        "Asphalt"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What color must players wear at Wimbledon?",
+       "a": "White",
+       "w": [
+        "Red",
+        "Black",
+        "Any color"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is a score of 40-40 in tennis called?",
+       "a": "Deuce",
+       "w": [
+        "Draw",
+        "Stalemate",
+        "Match point"
+       ],
+       "x": "After deuce you must win two points in a row to take the game.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "Which Grand Slam tournament is played on grass?",
+      "a": "Wimbledon",
+      "w": [
+       "Roland Garros",
+       "The US Open",
+       "The Australian Open"
+      ],
+      "x": "Wimbledon is the oldest tennis tournament, held since 1877. It still has a strict all-white dress code.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "chess",
+     "e": "♟️",
+     "name": "Chess",
+     "fact": "Chess is a sport for the mind. The board has 64 squares, and the strongest piece is the queen.",
+     "qs": [
+      {
+       "q": "How many squares are on a chessboard?",
+       "a": "64",
+       "w": [
+        "100",
+        "36",
+        "48"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which chess piece is the strongest?",
+       "a": "The queen",
+       "w": [
+        "The king",
+        "The pawn",
+        "The knight"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which chess piece moves in an L shape?",
+       "a": "Knight",
+       "w": [
+        "Bishop",
+        "Rook",
+        "Pawn"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "Who was the first official world chess champion?",
+      "a": "Wilhelm Steinitz",
+      "w": [
+       "Bobby Fischer",
+       "Alexander Alekhine",
+       "Paul Morphy"
+      ],
+      "x": "Steinitz beat Zukertort in a match in 1886, partly played in New York. He was the first to explain positional play.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "swim",
+     "e": "🏊",
+     "name": "Swimming",
+     "fact": "The fastest swimming stroke is the front crawl. There are also breaststroke, butterfly and backstroke.",
+     "qs": [
+      {
+       "q": "Which swimming stroke is the fastest?",
+       "a": "Front crawl",
+       "w": [
+        "Breaststroke",
+        "Backstroke",
+        "Doggy paddle"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which stroke is named after an insect?",
+       "a": "Butterfly",
+       "w": [
+        "Front crawl",
+        "Breaststroke",
+        "Dolphin kick"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How long is an Olympic pool?",
+       "a": "50 meters",
+       "w": [
+        "25 meters",
+        "100 meters",
+        "33 meters"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "Which stroke is the fastest?",
+      "a": "Front crawl",
+      "w": [
+       "Breaststroke",
+       "Backstroke",
+       "Butterfly"
+      ],
+      "x": "In freestyle you can swim any way you want, and almost everyone chooses the front crawl. The arms work in turn, without pauses.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "gymnastics",
+     "e": "🎀",
+     "name": "Rhythmic Gymnastics",
+     "fact": "In rhythmic gymnastics, athletes perform with a ribbon, a hoop, a ball, clubs and a rope.",
+     "qs": [
+      {
+       "q": "Which item is used in rhythmic gymnastics?",
+       "a": "A ribbon",
+       "w": [
+        "A hockey stick",
+        "A racket",
+        "A puck"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What are the bottle-shaped batons used in rhythmic gymnastics called?",
+       "a": "Clubs",
+       "w": [
+        "Pins",
+        "Rolling pins",
+        "Flutes"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How many gymnasts perform in a rhythmic group routine?",
+       "a": "Five",
+       "w": [
+        "Two",
+        "Eight",
+        "Twelve"
+       ],
+       "x": "All five throw and catch ropes, hoops or balls together, so one mistake shows at once.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "Which of these is NOT used in rhythmic gymnastics?",
+      "a": "Parallel bars",
+      "w": [
+       "Hoop",
+       "Ribbon",
+       "Clubs"
+      ],
+      "x": "Rhythmic gymnastics uses a ball, hoop, ribbon, clubs and rope. Parallel bars are apparatus of artistic gymnastics.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "skating",
+     "e": "⛸️",
+     "name": "Figure Skating",
+     "fact": "Figure skaters jump and spin on ice to music. The jumps are called the axel, the lutz and the salchow.",
+     "qs": [
+      {
+       "q": "Which of these is a figure skating jump?",
+       "a": "Axel",
+       "w": [
+        "Goal",
+        "Ace",
+        "Knockout"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What do figure skaters perform to?",
+       "a": "Music",
+       "w": [
+        "A whistle",
+        "Silence",
+        "Drumbeats"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which kind of figure skating is like ballroom dancing?",
+       "a": "Ice dance",
+       "w": [
+        "Speed skating",
+        "Pair curling",
+        "Short track"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "Who was the first woman to land a quadruple jump in an official competition?",
+      "a": "Miki Ando",
+      "w": [
+       "Irina Rodnina",
+       "Evgenia Medvedeva",
+       "Katarina Witt"
+      ],
+      "x": "Japan's Miki Ando landed a quad salchow in 2002 at the Junior Grand Prix Final. She was 14.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "marathon",
+     "e": "🏃‍♂️",
+     "name": "Marathon",
+     "fact": "A marathon is a race of 26.2 miles (42.195 km). According to legend, a messenger ran from the town of Marathon to Athens with news of a victory.",
+     "qs": [
+      {
+       "q": "How long is a marathon?",
+       "a": "26.2 miles",
+       "w": [
+        "6.2 miles",
+        "100 yards",
+        "13.1 miles"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "According to legend, where did the first marathon runner run?",
+       "a": "From Marathon to Athens",
+       "w": [
+        "From Rome to Paris",
+        "From Boston to New York",
+        "From Olympia to Sparta"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who was the first to run the marathon distance in under two hours, at a special event in 2019?",
+       "a": "Eliud Kipchoge",
+       "w": [
+        "Usain Bolt",
+        "Mo Farah",
+        "Kenenisa Bekele"
+       ],
+       "x": "In Vienna teams of pacers took turns helping him, so his 1:59:40 was not counted as a record.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "Why is a marathon exactly 26.2 miles (42.195 km)?",
+      "a": "That was the course of the 1908 London Olympics",
+      "w": [
+       "It's exactly the messenger's route",
+       "It was decided in Athens in 1896",
+       "It's 100 stadia"
+      ],
+      "x": "At the 1908 Games, the start was placed at Windsor Castle and the finish in front of the royal box in the stadium. This distance was made official in 1921.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Records and Legends",
+   "items": [
+    {
+     "id": "bolt",
+     "e": "⚡",
+     "name": "The Fastest Runner",
+     "fact": "Jamaica's Usain Bolt ran 100 meters in 9.58 seconds. It has been the world record since 2009.",
+     "qs": [
+      {
+       "q": "How many seconds did it take Usain Bolt to run 100 meters?",
+       "a": "9.58",
+       "w": [
+        "15.2",
+        "5.01",
+        "12.7"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which country is Usain Bolt from?",
+       "a": "Jamaica",
+       "w": [
+        "The USA",
+        "Kenya",
+        "Brazil"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What nickname did reporters give Usain Bolt?",
+       "a": "Lightning",
+       "w": [
+        "Panther",
+        "Rocket",
+        "Hurricane"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "What is Usain Bolt's 100-meter world record?",
+      "a": "9.58 seconds",
+      "w": [
+       "9.85 seconds",
+       "9.69 seconds",
+       "10.02 seconds"
+      ],
+      "x": "The record was set at the 2009 World Championships in Berlin. Bolt's average speed was about 23 mph (37.6 km/h).",
+      "lv": 3
+     }
+    },
+    {
+     "id": "phelps",
+     "e": "🏊‍♂️",
+     "name": "Michael Phelps",
+     "fact": "American swimmer Michael Phelps won 23 Olympic gold medals, more than anyone in history.",
+     "qs": [
+      {
+       "q": "Which sport did Michael Phelps compete in?",
+       "a": "Swimming",
+       "w": [
+        "Running",
+        "Tennis",
+        "Boxing"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many Olympic gold medals does Michael Phelps have?",
+       "a": "23",
+       "w": [
+        "3",
+        "10",
+        "50"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How many gold medals did Michael Phelps win at the 2008 Beijing Olympics?",
+       "a": "Eight",
+       "w": [
+        "Five",
+        "Six",
+        "Twelve"
+       ],
+       "x": "He beat the record of Mark Spitz, who won seven golds in Munich in 1972.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "How many Olympic medals does Michael Phelps have in all?",
+      "a": "28",
+      "w": [
+       "18",
+       "23",
+       "35"
+      ],
+      "x": "Of Phelps's 28 medals, 23 are gold. In Beijing in 2008 he won 8 golds at a single Games.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pele",
+     "e": "👑",
+     "name": "Pelé",
+     "fact": "Brazil's Pelé is the only soccer player to win the World Cup three times.",
+     "qs": [
+      {
+       "q": "How old was Pelé when he first won the World Cup in 1958?",
+       "a": "17",
+       "w": [
+        "21",
+        "19",
+        "23"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which country was Pelé from?",
+       "a": "Brazil",
+       "w": [
+        "Argentina",
+        "Spain",
+        "Italy"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What was Pelé's real name?",
+       "a": "Edson Arantes",
+       "w": [
+        "Diego Armando",
+        "Ronaldo Luís",
+        "Manuel Francisco"
+       ],
+       "x": "His full name was Edson Arantes do Nascimento. His parents named him after Thomas Edison.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "How many times did Pelé win the World Cup?",
+      "a": "Three",
+      "w": [
+       "One",
+       "Two",
+       "Four"
+      ],
+      "x": "Pelé won in 1958, 1962 and 1970. He is the only player with three World Cup titles. In 1975 he joined the New York Cosmos and made soccer popular in the US.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "miracle",
+     "e": "🥅",
+     "name": "Miracle on Ice",
+     "fact": "At the 1980 Winter Olympics in Lake Placid, a US team of college players beat the mighty Soviet hockey team 4–3. The game became known as the \"Miracle on Ice.\"",
+     "qs": [
+      {
+       "q": "What is the US hockey team's 1980 win over the Soviet Union called?",
+       "a": "The Miracle on Ice",
+       "w": [
+        "The Cold War Cup",
+        "The Lake Placid Upset",
+        "The Golden Goal"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which town were the 1980 Winter Olympics held?",
+       "a": "Lake Placid",
+       "w": [
+        "Salt Lake City",
+        "Squaw Valley",
+        "Calgary"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What question did announcer Al Michaels shout at the end of the Miracle on Ice?",
+       "a": "\"Do you believe in miracles?\"",
+       "w": [
+        "\"Can you hear America sing?\"",
+        "\"Who's laughing now, Moscow?\"",
+        "\"Is this the end of hockey?\""
+       ],
+       "lv": 3,
+       "x": "The U.S. team of college players was leading 4-3 with seconds to go. Two days later it beat Finland and won the gold.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Who coached the US team that won the Miracle on Ice?",
+      "a": "Herb Brooks",
+      "w": [
+       "Vince Lombardi",
+       "Scotty Bowman",
+       "Phil Jackson"
+      ],
+      "lv": 4,
+      "x": "Coach Herb Brooks built a team of amateur college players. After beating the Soviets, the US beat Finland and won the gold medal. The Soviet goalie Vladislav Tretiak was pulled after the first period."
+     }
+    },
+    {
+     "id": "isinbaeva",
+     "e": "🏅",
+     "name": "Yelena Isinbayeva",
+     "fact": "Russia's Yelena Isinbayeva was the first woman to pole vault over 5 meters (16 ft 5 in). She's called the \"Queen of the Pole.\"",
+     "qs": [
+      {
+       "q": "What sport did Yelena Isinbayeva compete in?",
+       "a": "Pole vault",
+       "w": [
+        "Long jump",
+        "Ski jumping",
+        "Diving"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which height was Yelena Isinbayeva the first woman to clear?",
+       "a": "Over 5 meters",
+       "w": [
+        "Over 2 meters",
+        "Over 10 meters",
+        "Over 1 meter"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which city was pole vaulter Yelena Isinbayeva born?",
+       "a": "Volgograd",
+       "w": [
+        "Sochi",
+        "Omsk",
+        "Kazan"
+       ],
+       "x": "As a girl she did gymnastics but grew too tall, and her coach took her to the pole vaulters.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "How many world records did Yelena Isinbayeva set?",
+      "a": "28",
+      "w": [
+       "5",
+       "12",
+       "50"
+      ],
+      "x": "Isinbayeva broke pole vault world records 28 times, outdoors and indoors. She was the first woman to clear 5 meters.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "everest",
+     "e": "🏔️",
+     "name": "Height and Strength",
+     "fact": "Mountaineering means climbing mountains. The highest peak in the world, Mount Everest, is 29,032 feet (8,849 m).",
+     "qs": [
+      {
+       "q": "What is climbing mountains called?",
+       "a": "Mountaineering",
+       "w": [
+        "Diving",
+        "Surfing",
+        "Caving"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which mountain is the highest in the world?",
+       "a": "Mount Everest",
+       "w": [
+        "Denali",
+        "Kilimanjaro",
+        "Mont Blanc"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What are the people who live near Everest and work as mountain guides called?",
+       "a": "Sherpas",
+       "w": [
+        "Gauchos",
+        "Berbers",
+        "Samurai"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "What makes altitudes above 26,000 feet (8,000 m) so dangerous for climbers?",
+      "a": "It's the \"death zone,\" with a third as much oxygen",
+      "w": [
+       "There's almost no gravity",
+       "It's always −148 °F (−100 °C)",
+       "You can't light a fire because of the wind"
+      ],
+      "x": "Air pressure there is about three times lower, and every breath holds about a third as much oxygen. The body can't adapt and slowly weakens.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Winter Sports",
+   "items": [
+    {
+     "id": "ski",
+     "e": "⛷️",
+     "name": "Cross-Country Skiing",
+     "fact": "Cross-country skiing has a classic style and a skating style, in which the skier pushes off like a speed skater.",
+     "qs": [
+      {
+       "q": "Which of these is a cross-country skiing style?",
+       "a": "Skating",
+       "w": [
+        "Walking",
+        "Crawling",
+        "Swimming"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does a cross-country skier need besides skis?",
+       "a": "Poles",
+       "w": [
+        "A hockey stick",
+        "A racket",
+        "A puck"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is put on skis to make them glide?",
+       "a": "Wax",
+       "w": [
+        "Soap",
+        "Butter",
+        "Glue"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "Which skiing style was invented by watching speed skaters?",
+      "a": "Skate skiing",
+      "w": [
+       "Classic",
+       "Herringbone",
+       "Diagonal stride"
+      ],
+      "x": "In the 1980s skiers noticed that pushing off sideways, like a skater, was faster. Since 1988 the classic and skating styles have separate Olympic races.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "biathlon",
+     "e": "🎯",
+     "name": "Biathlon",
+     "fact": "Biathlon is cross-country skiing combined with target shooting. For each miss, you ski a penalty loop.",
+     "qs": [
+      {
+       "q": "What does biathlon combine?",
+       "a": "Skiing and shooting",
+       "w": [
+        "Swimming and running",
+        "Skating and dancing",
+        "Running and jumping"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What happens when a biathlete misses a target?",
+       "a": "They ski a penalty loop",
+       "w": [
+        "Nothing",
+        "They're sent off",
+        "They get a yellow card"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which two positions do biathletes shoot?",
+       "a": "Lying and standing",
+       "w": [
+        "Sitting and standing",
+        "Lying and kneeling",
+        "Running and lying"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "From what distance do biathletes shoot?",
+      "a": "50 meters",
+      "w": [
+       "10 meters",
+       "100 meters",
+       "25 meters"
+      ],
+      "x": "The targets are 45 mm (1.8 in) across for shooting lying down and 115 mm (4.5 in) standing. Each miss means a 150-meter penalty loop or an extra minute.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "curling",
+     "e": "🥌",
+     "name": "Curling",
+     "fact": "In curling a heavy granite stone slides across the ice, and players sweep the ice with brooms. It's called \"chess on ice.\"",
+     "qs": [
+      {
+       "q": "What is curling called?",
+       "a": "Chess on ice",
+       "w": [
+        "Soccer on ice",
+        "Ice boxing",
+        "Winter tennis"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What do curling players sweep the ice with?",
+       "a": "Brooms",
+       "w": [
+        "Hockey sticks",
+        "Skis",
+        "Their hands"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "About how much does a curling stone weigh?",
+       "a": "42 pounds",
+       "w": [
+        "7 pounds",
+        "18 pounds",
+        "110 pounds"
+       ],
+       "x": "The rules allow no more than 44 pounds. It is pushed across the ice by its handle.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "What are curling stones made of?",
+      "a": "Scottish granite",
+      "w": [
+       "Marble",
+       "Icelandic basalt",
+       "Canadian limestone"
+      ],
+      "x": "Granite from the Scottish island of Ailsa Craig hardly absorbs water and doesn't crack from impacts. A stone weighs about 44 pounds (20 kg).",
+      "lv": 4
+     }
+    },
+    {
+     "id": "bobsled",
+     "e": "🛷",
+     "name": "Bobsled",
+     "fact": "In bobsled, athletes race down an icy chute on a sled at more than 80 mph (130 km/h).",
+     "qs": [
+      {
+       "q": "What do athletes ride in bobsled?",
+       "a": "A sled",
+       "w": [
+        "Skis",
+        "Skates",
+        "A bicycle"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where are bobsled races held?",
+       "a": "In an icy chute",
+       "w": [
+        "In a stadium",
+        "In a pool",
+        "On a road"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How does the driver steer a bobsled?",
+       "a": "With two ropes",
+       "w": [
+        "With a car wheel",
+        "With a brake lever",
+        "By voice"
+       ],
+       "x": "The driver pulls rings on two ropes, and the front runners turn. The last crew member brakes.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "Which country with no snow became famous for bobsled in 1988?",
+      "a": "Jamaica",
+      "w": [
+       "Egypt",
+       "Brazil",
+       "Kenya"
+      ],
+      "x": "The Jamaicans trained on a pushcart and competed in Calgary. Their sled crashed, but the team carried it to the finish to applause. The movie Cool Runnings is about them.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "snowboard",
+     "e": "🏂",
+     "name": "Snowboarding",
+     "fact": "Snowboarding means riding down a mountain on one wide board, with your feet strapped on sideways.",
+     "qs": [
+      {
+       "q": "How many boards does a snowboarder ride?",
+       "a": "One",
+       "w": [
+        "Two",
+        "Three",
+        "None"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where do people snowboard?",
+       "a": "On a snowy slope",
+       "w": [
+        "On water",
+        "On asphalt",
+        "On a skating rink"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is the U-shaped channel where snowboarders do tricks called?",
+       "a": "Halfpipe",
+       "w": [
+        "Slalom",
+        "Big air",
+        "Rink"
+       ],
+       "x": "It looks like half of a pipe. Riders fly many feet above its edges.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "Since what year has snowboarding been in the Olympics?",
+      "a": "1998",
+      "w": [
+       "1924",
+       "1980",
+       "2014"
+      ],
+      "x": "Snowboarding first appeared at the Winter Games in Nagano in 1998: halfpipe and giant slalom. American Shaun White later won three Olympic golds in the halfpipe.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "skijump",
+     "e": "🎿",
+     "name": "Ski Jumping",
+     "fact": "Ski jumpers fly more than 330 feet (100 m), and on the biggest hills more than 800 feet (250 m).",
+     "qs": [
+      {
+       "q": "What do ski jumpers jump from?",
+       "a": "A ski jump",
+       "w": [
+        "A diving tower",
+        "A plane",
+        "A roof"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How far do jumpers fly on the biggest ski jumps?",
+       "a": "More than 800 feet",
+       "w": [
+        "30 feet",
+        "1 mile",
+        "2 feet"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where does a ski jumper hold their arms in flight?",
+       "a": "Along the body",
+       "w": [
+        "Straight ahead",
+        "Out like wings",
+        "Over the head"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "What is the style where skis are spread in a V shape called?",
+      "a": "The V-style",
+      "w": [
+       "The Daniels style",
+       "Parallel",
+       "Telemark"
+      ],
+      "x": "Sweden's Jan Boklöv started jumping this way in 1985. At first he lost style points for it, but the jumps were 10% longer, and now everyone uses it.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Fitness and Fighting Sports",
+   "items": [
+    {
+     "id": "warmup",
+     "e": "🤸",
+     "name": "Warm-up",
+     "fact": "Before training you should always warm up: it heats up your muscles and helps prevent injury.",
+     "qs": [
+      {
+       "q": "Why do you need to warm up before training?",
+       "a": "To avoid injury",
+       "w": [
+        "To get tired",
+        "To get hungry",
+        "You don't"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "When do you warm up?",
+       "a": "Before training",
+       "w": [
+        "After sleeping",
+        "At night",
+        "Only after a game"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which exercise is good for a warm-up?",
+       "a": "Arm circles",
+       "w": [
+        "Lifting a heavy barbell",
+        "A parachute jump",
+        "A marathon"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "Why should you cool down after training?",
+      "a": "To lower your pulse gently and help muscles recover",
+      "w": [
+       "To burn more fat",
+       "The referees require it",
+       "To warm up muscles for tomorrow"
+      ],
+      "x": "Stopping suddenly after hard exercise can make you dizzy. Light jogging or walking helps your heart and blood vessels shift to rest.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "water",
+     "e": "🚰",
+     "name": "Water for Athletes",
+     "fact": "During training the body loses water through sweat. That's why athletes need to drink water.",
+     "qs": [
+      {
+       "q": "Why do athletes need to drink water?",
+       "a": "The body loses water through sweat",
+       "w": [
+        "To get heavier",
+        "The referee says so",
+        "To stay awake"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is best to drink during training?",
+       "a": "Water",
+       "w": [
+        "Soda",
+        "Coffee",
+        "Nothing"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does the body lose with sweat besides water?",
+       "a": "Salt",
+       "w": [
+        "Sugar",
+        "Vitamin A",
+        "Bone"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "About how much water can an athlete lose in an hour of hard training in the heat?",
+      "a": "Up to 1–2 quarts (1–2 liters)",
+      "w": [
+       "About 2 ounces",
+       "About 10 quarts",
+       "About 5 quarts"
+      ],
+      "x": "The body cools itself by sweating. Losing 2% of body weight as water already lowers endurance, so you need to drink during training.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "baseball",
+     "e": "⚾",
+     "name": "Baseball",
+     "fact": "Baseball is called \"America's pastime.\" A team has 9 players on the field, and a game usually has 9 innings. The championship is called the World Series.",
+     "qs": [
+      {
+       "q": "How many innings does a regular baseball game have?",
+       "a": "9",
+       "w": [
+        "4",
+        "7",
+        "12"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is Major League Baseball's championship called?",
+       "a": "The World Series",
+       "w": [
+        "The Super Bowl",
+        "The Stanley Cup",
+        "The Grand Slam"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does a catcher in baseball wear to protect the face?",
+       "a": "A mask",
+       "w": [
+        "A scarf",
+        "Sunglasses",
+        "A towel"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "How many strikes make an out in baseball?",
+      "a": "Three",
+      "w": [
+       "Two",
+       "Four",
+       "Five"
+      ],
+      "lv": 2,
+      "x": "\"Three strikes and you're out!\" Four balls let the batter walk to first base. The first World Series was played in 1903."
+     }
+    },
+    {
+     "id": "judo",
+     "e": "🥋",
+     "name": "Judo",
+     "fact": "Judo comes from Japan. Its name means \"the gentle way\": you win with skill, not brute force.",
+     "qs": [
+      {
+       "q": "Where was judo invented?",
+       "a": "Japan",
+       "w": [
+        "Germany",
+        "India",
+        "Mexico"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does \"judo\" mean?",
+       "a": "The gentle way",
+       "w": [
+        "Fast strike",
+        "Iron fist",
+        "High jump"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who created judo in 1882?",
+       "a": "Jigoro Kano",
+       "w": [
+        "Masutatsu Oyama",
+        "Gichin Funakoshi",
+        "Morihei Ueshiba"
+       ],
+       "x": "Kano, a teacher, took dangerous moves out of old wrestling and opened the Kodokan school. Funakoshi spread karate and Ueshiba created aikido.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "How is \"judo\" translated?",
+      "a": "\"The gentle way\"",
+      "w": [
+       "\"The way of the sword\"",
+       "\"Empty hand\"",
+       "\"Tiger strength\""
+      ],
+      "x": "In judo, the opponent's strength is turned against them. It was created by Jigoro Kano in 1882.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "karate",
+     "e": "🥋",
+     "name": "Karate",
+     "fact": "Karate means \"empty hand.\" The color of the belt shows a fighter's skill level, and the highest is black.",
+     "qs": [
+      {
+       "q": "What does the belt color in karate show?",
+       "a": "Skill level",
+       "w": [
+        "Age",
+        "Favorite color",
+        "Weight"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which karate belt is the highest?",
+       "a": "Black",
+       "w": [
+        "White",
+        "Yellow",
+        "Green"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "On which Japanese island did karate take shape?",
+       "a": "Okinawa",
+       "w": [
+        "Hokkaido",
+        "Shikoku",
+        "Sado"
+       ],
+       "x": "Local fighting skills and Chinese martial arts came together on Okinawa.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "How is \"karate\" translated?",
+      "a": "\"Empty hand\"",
+      "w": [
+       "\"The gentle way\"",
+       "\"Lightning strike\"",
+       "\"The way of the warrior\""
+      ],
+      "x": "Karate means \"empty hand,\" fighting without weapons. The characters originally meant \"Chinese hand\"; they were changed in the 1930s.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "fairplay",
+     "e": "🤝",
+     "name": "Fair Play",
+     "fact": "Fair play means playing honestly: respecting your opponent, the referee and the rules, even when you lose.",
+     "qs": [
+      {
+       "q": "What is fair play?",
+       "a": "Playing honestly",
+       "w": [
+        "Playing fast",
+        "Playing without a referee",
+        "Playing for money"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What should you do after a game, in the spirit of fair play?",
+       "a": "Shake hands with your opponent",
+       "w": [
+        "Leave without a word",
+        "Argue with the referee",
+        "Take the ball home"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does a referee show a soccer player for rough play?",
+       "a": "A card",
+       "w": [
+        "A flag",
+        "A whistle",
+        "A book"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "What is the international award for sportsmanship called?",
+      "a": "The Fair Play Award",
+      "w": [
+       "The Ballon d'Or",
+       "The Sports Oscar",
+       "The Davis Cup"
+      ],
+      "x": "Fair Play awards go to people who give up a win for the sake of honesty, for example by giving the ball back to an opponent or helping someone who fell.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Soccer Stars",
+   "items": [
+    {
+     "id": "worldcup",
+     "e": "🏆",
+     "name": "The World Cup",
+     "fact": "The FIFA World Cup has been held every four years since 1930. Brazil has won it the most, five times. In 2026 the US, Canada and Mexico hosted it together.",
+     "qs": [
+      {
+       "q": "Which national team has won the World Cup the most times?",
+       "a": "Brazil",
+       "w": [
+        "Germany",
+        "Italy",
+        "Argentina"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How often is the World Cup held?",
+       "a": "Every four years",
+       "w": [
+        "Every year",
+        "Every two years",
+        "Every five years"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which country hosted the 2018 men's World Cup?",
+       "a": "Russia",
+       "w": [
+        "Brazil",
+        "Qatar",
+        "Germany"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "Which country hosted and won the first World Cup in 1930?",
+      "a": "Uruguay",
+      "w": [
+       "Italy",
+       "Brazil",
+       "England"
+      ],
+      "x": "The first World Cup was held in Uruguay, the reigning Olympic champion. The hosts beat Argentina 4–2 in the final. Only four teams came from Europe: the ocean voyage took too long.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "uswnt",
+     "e": "🇺🇸",
+     "name": "US Women's National Team",
+     "fact": "The US women's soccer team is the most successful in the world: it won the Women's World Cup four times, in 1991, 1999, 2015 and 2019.",
+     "qs": [
+      {
+       "q": "How many Women's World Cups has the US women's national team won?",
+       "a": "Four",
+       "w": [
+        "One",
+        "Two",
+        "Six"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which year did the US win the Women's World Cup on penalties at the Rose Bowl, with Brandi Chastain scoring the winner?",
+       "a": "1999",
+       "w": [
+        "1991",
+        "2011",
+        "2019"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Which player with pink hair was the star of the U.S. win at the 2019 Women's World Cup?",
+       "a": "Megan Rapinoe",
+       "w": [
+        "Mia Hamm",
+        "Brandi Chastain",
+        "Hope Solo"
+       ],
+       "lv": 3,
+       "x": "She was the tournament's best player and one of its top scorers. Hamm and Chastain won in 1999.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which US forward scored a hat trick in the first 16 minutes of the 2015 Women's World Cup final?",
+      "a": "Carli Lloyd",
+      "w": [
+       "Mia Hamm",
+       "Megan Rapinoe",
+       "Alex Morgan"
+      ],
+      "lv": 4,
+      "x": "Carli Lloyd scored three goals in 16 minutes against Japan, the last one from the halfway line. The US won 5–2."
+     }
+    },
+    {
+     "id": "pele_maradona",
+     "e": "⚽",
+     "name": "Diego Maradona",
+     "fact": "Argentina's Diego Maradona led his team to victory at the 1986 World Cup. Against England he scored a goal with his hand and the \"Goal of the Century.\"",
+     "qs": [
+      {
+       "q": "Which team did Diego Maradona lead to victory at the 1986 World Cup?",
+       "a": "Argentina",
+       "w": [
+        "Brazil",
+        "Italy",
+        "Spain"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What did Maradona call his handball goal against England in 1986?",
+       "a": "\"The Hand of God\"",
+       "w": [
+        "\"The Golden Hand\"",
+        "\"The Referee's Mistake\"",
+        "\"The Miracle of Mexico City\""
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which Italian club did Diego Maradona play for?",
+       "a": "Napoli",
+       "w": [
+        "Juventus",
+        "Milan",
+        "Roma"
+       ],
+       "x": "With him Napoli won the Italian title for the first time. Today the stadium in Naples carries his name.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "What number did Diego Maradona wear?",
+      "a": "10",
+      "w": [
+       "7",
+       "9",
+       "11"
+      ],
+      "x": "In soccer the number 10 goes to the team's main playmaker. It was worn by Pelé, Maradona, Messi and Zidane.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "offside",
+     "e": "🚩",
+     "name": "Offside",
+     "fact": "Offside is soccer's trickiest rule. You can't receive a pass if you're closer to the opponent's goal than both the ball and the second-to-last defender.",
+     "qs": [
+      {
+       "q": "What does the assistant referee raise to signal offside?",
+       "a": "A flag",
+       "w": [
+        "A yellow card",
+        "A whistle",
+        "A hand holding the ball"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many players does one soccer team have on the field?",
+       "a": "11",
+       "w": [
+        "9",
+        "10",
+        "12"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which half of the field can a player be offside?",
+       "a": "The opponent's half",
+       "w": [
+        "Their own half",
+        "Either half",
+        "Only the center"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "Can a player be offside when receiving the ball directly from a throw-in?",
+      "a": "No, there's no offside on a throw-in",
+      "w": [
+       "Yes, like any pass",
+       "Only in the penalty area",
+       "Only in the second half"
+      ],
+      "x": "The offside rule doesn't apply if the ball comes directly from a throw-in, a goal kick or a corner kick. Teams use this with long throw-ins.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "var",
+     "e": "📺",
+     "name": "VAR",
+     "fact": "Since 2018, video replay called VAR has helped referees at the World Cup. Even earlier, goal-line technology began telling the referee whether the ball crossed the goal line.",
+     "qs": [
+      {
+       "q": "What is VAR in soccer for?",
+       "a": "Letting the referee review disputed moments on video",
+       "w": [
+        "Counting the miles players run",
+        "Showing replays to fans",
+        "Watching the weather"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Since which World Cup has VAR been used?",
+       "a": "2018 in Russia",
+       "w": [
+        "2006 in Germany",
+        "2010 in South Africa",
+        "2022 in Qatar"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What sign does a soccer referee make before checking the video replay?",
+       "a": "Draws a rectangle",
+       "w": [
+        "Raises two fingers",
+        "Taps an ear twice",
+        "Waves a flag"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "Which disputed goal in the 1966 World Cup final is still debated?",
+      "a": "Geoff Hurst's shot off the crossbar against West Germany",
+      "w": [
+       "Pelé's goal against Sweden",
+       "Zidane's header",
+       "An own goal by Lev Yashin"
+      ],
+      "x": "In the 1966 England–West Germany final, Hurst's shot hit the crossbar and bounced down. The Soviet linesman Tofiq Bahramov ruled it a goal. England won 4–2.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "penalty",
+     "e": "🥅",
+     "name": "Penalty Kick",
+     "fact": "A penalty kick is taken from 12 yards (11 m) for a foul in the penalty area. Penalty shootouts decide tied cup matches.",
+     "qs": [
+      {
+       "q": "From what distance is a soccer penalty kick taken?",
+       "a": "12 yards",
+       "w": [
+        "9 yards",
+        "18 yards",
+        "22 yards"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How is a tied cup final decided if extra time doesn't help?",
+       "a": "A penalty shootout",
+       "w": [
+        "A coin toss",
+        "A replay next week",
+        "The home team wins"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How many players may guard the goal during a penalty kick?",
+       "a": "Only the goalkeeper",
+       "w": [
+        "The goalkeeper and a defender",
+        "The whole team",
+        "Nobody"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "What is a soft, chipped penalty down the middle, invented by Czech player Antonín Panenka, called?",
+      "a": "A Panenka",
+      "w": [
+       "A scorpion kick",
+       "A falling leaf",
+       "A rabona"
+      ],
+      "x": "In the 1976 European Championship final, Panenka gently chipped the ball into the center while the goalkeeper dove to a corner. Czechoslovakia became champion. The \"falling leaf\" was a swerving free kick by Brazil's Didi.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Summer Sports",
+   "items": [
+    {
+     "id": "boxing",
+     "e": "🥊",
+     "name": "Boxing",
+     "fact": "Boxers fight in a ring wearing gloves, in three-minute rounds. Muhammad Ali described himself: \"Float like a butterfly, sting like a bee.\"",
+     "qs": [
+      {
+       "q": "What is the area where boxers fight called?",
+       "a": "A ring",
+       "w": [
+        "A tatami",
+        "A mat",
+        "A court"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which boxer said, \"Float like a butterfly, sting like a bee\"?",
+       "a": "Muhammad Ali",
+       "w": [
+        "Mike Tyson",
+        "Joe Frazier",
+        "Floyd Mayweather"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How long is a round in men's boxing?",
+       "a": "Three minutes",
+       "w": [
+        "One minute",
+        "Five minutes",
+        "Ten minutes"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "What is a knockout in boxing?",
+      "a": "A boxer can't continue after a count of ten",
+      "w": [
+       "A low blow and disqualification",
+       "A draw on points",
+       "Stopping a fight because of a cut"
+      ],
+      "x": "If a boxer goes down and doesn't get up while the referee counts to ten, it's a knockout. A technical knockout is when the fight is stopped because one boxer is clearly beaten or hurt.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "fencing",
+     "e": "🤺",
+     "name": "Fencing",
+     "fact": "Fencing uses three weapons: the épée, the foil and the saber. Touches are scored electronically. Fencing has been in every Olympics since 1896.",
+     "qs": [
+      {
+       "q": "Which of these is not a fencing weapon?",
+       "a": "A dagger",
+       "w": [
+        "An épée",
+        "A foil",
+        "A saber"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How are touches detected in modern fencing?",
+       "a": "Electronically, with wires and sensors",
+       "w": [
+        "By the referee's eye",
+        "By chalk marks",
+        "By the fencer's shout"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What protects a fencer's face?",
+       "a": "A mesh mask",
+       "w": [
+        "A helmet with a visor",
+        "Goggles",
+        "A scarf"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "With which weapon does a touch anywhere on the body, even the foot, score?",
+      "a": "The épée",
+      "w": [
+       "The foil",
+       "The saber",
+       "All three"
+      ],
+      "x": "In épée the whole body is a target. In foil only touches to the torso count, and in saber only above the waist, and saber fencers can also slash.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "cycling",
+     "e": "🚴",
+     "name": "Tour de France",
+     "fact": "The Tour de France is the most famous bike race: about 2,200 miles (3,500 km) on the roads of France in three weeks. The race leader wears a yellow jersey.",
+     "qs": [
+      {
+       "q": "What color jersey does the leader of the Tour de France wear?",
+       "a": "Yellow",
+       "w": [
+        "Red",
+        "Green",
+        "Pink"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How long does the Tour de France last?",
+       "a": "About three weeks",
+       "w": [
+        "One day",
+        "One week",
+        "Two months"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "On which famous Paris street does the Tour de France usually finish?",
+       "a": "The Champs-Élysées",
+       "w": [
+        "Montmartre Hill",
+        "Abbey Road",
+        "The banks of the Seine"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "What does the polka-dot jersey mean in the Tour de France?",
+      "a": "Best climber",
+      "w": [
+       "Best young rider",
+       "Best sprinter",
+       "Unluckiest rider"
+      ],
+      "x": "The white jersey with red dots goes to the \"King of the Mountains,\" who scores the most points on climbs. The green jersey goes to the best sprinter, and the white to the best young rider.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "weightlifting",
+     "e": "🏋️",
+     "name": "Weightlifting",
+     "fact": "Weightlifters compete in two lifts: the snatch and the clean and jerk. The winner has the highest total of their two best lifts.",
+     "qs": [
+      {
+       "q": "Which two lifts make up a weightlifting competition?",
+       "a": "The snatch and the clean and jerk",
+       "w": [
+        "The bench press and squat",
+        "The throw and hold",
+        "Up and down"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is a weightlifter's equipment called?",
+       "a": "A barbell",
+       "w": [
+        "A kettlebell",
+        "A club",
+        "A shot put"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What do weightlifters rub on their hands?",
+       "a": "Chalk",
+       "w": [
+        "Oil",
+        "Soap",
+        "Wax"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Which Soviet weightlifter was called \"the strongest man on the planet\" after the 1960 Olympics?",
+      "a": "Yuri Vlasov",
+      "w": [
+       "Vasily Alekseyev",
+       "Leonid Zhabotinsky",
+       "David Rigert"
+      ],
+      "x": "Yuri Vlasov won at the 1960 Rome Olympics and was called the strongest man on the planet. In 1964 Leonid Zhabotinsky beat him, and Vasily Alekseyev was champion in 1972 and 1976.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rowing",
+     "e": "🚣",
+     "name": "Rowing",
+     "fact": "In rowing, athletes sit facing backward and pull oars in long, narrow boats. The Olympic distance is 2,000 meters.",
+     "qs": [
+      {
+       "q": "Which way do rowers face?",
+       "a": "Backward, away from the finish",
+       "w": [
+        "Toward the finish",
+        "They stand",
+        "They lie on a board"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the Olympic rowing distance?",
+       "a": "2,000 meters",
+       "w": [
+        "500 meters",
+        "1,000 meters",
+        "10 kilometers"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Who faces the rowers and gives the commands in an eight?",
+       "a": "The coxswain",
+       "w": [
+        "The stroke",
+        "The coach",
+        "The captain"
+       ],
+       "x": "The coxswain steers and sets the rhythm. The stroke is the rower everyone else follows.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Which two universities race eights on the Thames every spring?",
+      "a": "Oxford and Cambridge",
+      "w": [
+       "Harvard and Yale",
+       "the Sorbonne and Bologna",
+       "Moscow and St. Petersburg"
+      ],
+      "x": "The Oxford–Cambridge Boat Race has been held almost every year since 1829, over about 4.2 miles (6.8 km) from Putney to Mortlake. Harvard and Yale have their own race in the US, even older as a college sports event.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "pentathlon",
+     "e": "🎯",
+     "name": "Modern Pentathlon",
+     "fact": "Modern pentathlon was invented by Pierre de Coubertin, the founder of the modern Olympics. It combines fencing, swimming, show jumping, running and shooting: the skills of a soldier-messenger.",
+     "qs": [
+      {
+       "q": "Who invented the modern pentathlon?",
+       "a": "Pierre de Coubertin",
+       "w": [
+        "Juan Antonio Samaranch",
+        "Jacques Rogge",
+        "Avery Brundage"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which modern pentathlon event is being replaced by an obstacle course?",
+       "a": "Horse riding",
+       "w": [
+        "Swimming",
+        "Shooting",
+        "Fencing"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "How many events are in the modern pentathlon?",
+       "a": "Five",
+       "w": [
+        "Three",
+        "Seven",
+        "Ten"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "What idea is the modern pentathlon based on?",
+      "a": "An officer-messenger crossing enemy lands",
+      "w": [
+       "A hunter chasing a deer",
+       "An ancient Greek athlete",
+       "A medieval knight at a tournament"
+      ],
+      "x": "In Coubertin's idea, an officer had to ride an unfamiliar horse, fight with swords, shoot, swim a river and run. From 2028, show jumping will be replaced by an obstacle course.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Unusual Sports",
+   "items": [
+    {
+     "id": "f1",
+     "e": "🏎️",
+     "name": "Formula 1",
+     "fact": "Formula 1 is the fastest circuit racing. Its cars reach more than 220 mph (350 km/h). The record for titles is 7 each, held by Michael Schumacher and Lewis Hamilton.",
+     "qs": [
+      {
+       "q": "How many Formula 1 titles do record holders Schumacher and Hamilton each have?",
+       "a": "7",
+       "w": [
+        "3",
+        "5",
+        "10"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is a Formula 1 car often called?",
+       "a": "A single-seater",
+       "w": [
+        "A go-kart",
+        "A dune buggy",
+        "A roadster"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is a stop to change tires during a race called?",
+       "a": "A pit stop",
+       "w": [
+        "A time-out",
+        "An intermission",
+        "A rest area"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "Which flag is shown to drivers at the finish?",
+      "a": "The checkered flag",
+      "w": [
+       "Red",
+       "Yellow",
+       "Blue"
+      ],
+      "x": "The checkered flag means the finish. Red means the race is stopped, yellow means danger on the track and no passing, and blue means let a faster car by.",
+      "lv": 1
+     }
+    },
+    {
+     "id": "sumo",
+     "e": "🍙",
+     "name": "Sumo",
+     "fact": "Sumo is Japanese wrestling on a round ring. You lose if anything but the soles of your feet touches the ground or you leave the circle. The highest rank is yokozuna.",
+     "qs": [
+      {
+       "q": "In which country did sumo wrestling begin?",
+       "a": "Japan",
+       "w": [
+        "China",
+        "Korea",
+        "Mongolia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How do you lose in sumo?",
+       "a": "Touch the ground with anything but your feet, or leave the circle",
+       "w": [
+        "Take three slaps",
+        "Fall twice",
+        "Fail to attack for a minute"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What do sumo wrestlers throw into the ring before a match?",
+       "a": "Salt",
+       "w": [
+        "Rice",
+        "Sand",
+        "Flowers"
+       ],
+       "x": "By an old custom, salt cleans the ring of evil spirits.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "What is the highest rank in sumo called?",
+      "a": "Yokozuna",
+      "w": [
+       "Shogun",
+       "Samurai",
+       "Sensei"
+      ],
+      "x": "Yokozuna means \"grand champion,\" who wears a thick rope around the waist. The rank is for life, but a yokozuna must retire once he stops winning. Many recent yokozuna came from Mongolia.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "golf",
+     "e": "⛳",
+     "name": "Golf",
+     "fact": "In golf you try to get the ball into the hole in as few strokes as possible. Golf comes from Scotland. In 1971 astronaut Alan Shepard hit a golf ball on the Moon.",
+     "qs": [
+      {
+       "q": "Which country is considered the birthplace of golf?",
+       "a": "Scotland",
+       "w": [
+        "Ireland",
+        "The USA",
+        "The Netherlands"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where did an astronaut hit a golf ball in 1971?",
+       "a": "On the Moon",
+       "w": [
+        "On the ISS",
+        "On Mars",
+        "On a plane"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How many holes are on a full golf course?",
+       "a": "18",
+       "w": [
+        "9",
+        "12",
+        "24"
+       ],
+       "x": "That is how the Old Course at St Andrews in Scotland was laid out, and since the 18th century the number has become the rule.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "What is it called when a golfer gets the ball in the hole with one stroke?",
+      "a": "A hole in one",
+      "w": [
+       "A birdie",
+       "An eagle",
+       "Par"
+      ],
+      "x": "A birdie is one stroke under par, an eagle two under, and par is the expected number of strokes for a hole.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rugby",
+     "e": "🏉",
+     "name": "Rugby",
+     "fact": "Rugby was invented at an English school in the town of Rugby in the 19th century. According to legend, student William Webb Ellis picked up the ball during a soccer game and ran.",
+     "qs": [
+      {
+       "q": "What shape is a rugby ball?",
+       "a": "Oval",
+       "w": [
+        "Round",
+        "Square",
+        "Flat"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Where does the name \"rugby\" come from?",
+       "a": "An English school in the town of Rugby",
+       "w": [
+        "The inventor's name",
+        "The word for \"tear\"",
+        "Scottish for \"ball\""
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which dance does New Zealand's rugby team perform before a match?",
+       "a": "The haka",
+       "w": [
+        "The samba",
+        "The hula",
+        "The polka"
+       ],
+       "x": "The haka is a Māori dance with stamping and shouting. It greeted both guests and enemies.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "In which direction can't you throw the ball to a teammate in rugby?",
+      "a": "Forward",
+      "w": [
+       "Backward",
+       "Sideways",
+       "Up"
+      ],
+      "x": "In rugby you can only pass backward or sideways. The ball moves forward by running or kicking. That's a big difference from American football, which grew out of rugby.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cricket",
+     "e": "🏏",
+     "name": "Cricket",
+     "fact": "Cricket is a bat-and-ball game popular in England, India and Australia. Its longest format, the Test match, lasts up to five days.",
+     "qs": [
+      {
+       "q": "How long can a Test match in cricket last?",
+       "a": "Up to five days",
+       "w": [
+        "An hour and a half",
+        "One day",
+        "Two weeks"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In which country is cricket the most popular sport?",
+       "a": "India",
+       "w": [
+        "China",
+        "Brazil",
+        "The USA"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is the ball hit with in cricket?",
+       "a": "A flat bat",
+       "w": [
+        "A racket",
+        "A hockey stick",
+        "A cue"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "What is the strip in the middle of a cricket field, where the batters stand, called?",
+      "a": "The pitch",
+      "w": [
+       "The court",
+       "The ring",
+       "The pit stop"
+      ],
+      "x": "The pitch is a strip of mowed ground about 22 yards (20 m) long with wickets at each end. The bowler throws the ball at the wicket, and the batter hits it away.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "esports",
+     "e": "🎮",
+     "name": "Esports",
+     "fact": "Esports means video game competitions. Tournaments fill stadiums with fans and offer millions of dollars in prizes.",
+     "qs": [
+      {
+       "q": "What are esports?",
+       "a": "Video game tournaments",
+       "w": [
+        "Robot competitions",
+        "Drone races",
+        "Chess by mail"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which company makes the game Dota 2?",
+       "a": "Valve",
+       "w": [
+        "Nintendo",
+        "Microsoft",
+        "Sony"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What do professional gamers play Dota 2 on?",
+       "a": "A computer",
+       "w": [
+        "An arcade machine",
+        "A TV with a remote",
+        "A calculator"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Which game's tournament, The International, offers tens of millions of dollars in prizes?",
+      "a": "Dota 2",
+      "w": [
+       "Tetris",
+       "Online chess",
+       "Minecraft"
+      ],
+      "x": "The International for Dota 2 has been held since 2011. In 2021 its prize pool topped $40 million, a record for esports.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "The Paralympics and New Sports",
+   "n": 1,
+   "items": [
+    {
+     "id": "paralympics",
+     "e": "🦽",
+     "name": "Paralympic Games",
+     "fact": "The Paralympic Games are held right after the Olympics in the same city. They were started by doctor Ludwig Guttmann, who treated wounded soldiers.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Who competes in the Paralympic Games?",
+       "a": "Athletes with disabilities",
+       "w": [
+        "Athletes over the age of 50",
+        "Only students",
+        "Only coaches"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "When are the Paralympic Games held?",
+       "a": "After the Olympics",
+       "w": [
+        "Before the Olympics",
+        "Every hundred years",
+        "Every month"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What were the 1948 games that grew into the Paralympics called?",
+      "a": "The Stoke Mandeville Games",
+      "w": [
+       "The Goodwill Games",
+       "The Highland Games",
+       "The Commonwealth Games"
+      ],
+      "lv": 4,
+      "x": "They were held at Stoke Mandeville Hospital in England on the opening day of the London Olympics."
+     }
+    },
+    {
+     "id": "climbing",
+     "e": "🧗",
+     "name": "Sport Climbing",
+     "fact": "Climbing became an Olympic sport in Tokyo. The fastest athletes race up a 49-foot wall in less than five seconds.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What do climbers go up in competitions?",
+       "a": "A wall with holds",
+       "w": [
+        "A rope",
+        "A ladder",
+        "A net"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What do climbers put on their hands?",
+       "a": "Chalk",
+       "w": [
+        "Flour",
+        "Sand",
+        "Sugar"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What is climbing low rocks without a rope called?",
+      "a": "Bouldering",
+      "w": [
+       "Diving",
+       "Curling",
+       "Slacklining"
+      ],
+      "lv": 4,
+      "x": "It comes from \"boulder.\" Falling is not scary, because thick mats lie below."
+     }
+    },
+    {
+     "id": "skateboard",
+     "e": "🛹",
+     "name": "Skateboarding",
+     "fact": "California surfers came up with the skateboard to ride when there were no waves. It has been an Olympic sport since 2021.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What does a skateboarder ride?",
+       "a": "A board with wheels",
+       "w": [
+        "A single skate",
+        "A ski",
+        "A hoop"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why did surfers invent the skateboard?",
+       "a": "To ride when there were no waves",
+       "w": [
+        "To carry groceries home",
+        "To tow a boat",
+        "To get to work faster"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What is a jump with the board without using your hands called?",
+      "a": "An ollie",
+      "w": [
+       "An axel",
+       "A dribble",
+       "A slalom"
+      ],
+      "lv": 4,
+      "x": "The trick is named after the nickname of Alan Gelfand, who invented it in the late 1970s."
+     }
+    },
+    {
+     "id": "surfing",
+     "e": "🏄",
+     "name": "Surfing",
+     "fact": "Surfing was born in Polynesia, and in Hawaii even kings rode the waves. The biggest waves ever ridden were over 80 feet high.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What does a surfer stand on?",
+       "a": "A board",
+       "w": [
+        "A mattress",
+        "A barrel",
+        "A boat"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "On which islands was surfing a sport of kings?",
+       "a": "Hawaii",
+       "w": [
+        "The Canary Islands",
+        "The Bahamas",
+        "Malta"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Off the coast of which country were the highest waves in the world ridden?",
+      "a": "Portugal",
+      "w": [
+       "Norway",
+       "Greece",
+       "Japan"
+      ],
+      "lv": 4,
+      "x": "Near the town of Nazaré an underwater canyon makes waves stronger, and in winter they rise higher than an eight-story building."
+     }
+    },
+    {
+     "id": "badminton",
+     "e": "🏸",
+     "name": "Badminton",
+     "fact": "A badminton shuttlecock can fly faster than 250 miles per hour. It is the fastest object in any racket sport.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What is hit over the net in badminton?",
+       "a": "A shuttlecock",
+       "w": [
+        "A puck",
+        "A tennis ball",
+        "A ring"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What are the best tournament shuttlecocks made of?",
+       "a": "Goose feathers",
+       "w": [
+        "Rubber",
+        "Cloth",
+        "Wood"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What is badminton named after?",
+      "a": "An English estate",
+      "w": [
+       "An Indian city",
+       "Its inventor",
+       "A kind of bird"
+      ],
+      "lv": 4,
+      "x": "In the 1870s guests at Badminton House, the home of the Duke of Beaufort, were shown a game brought from India."
+     }
+    },
+    {
+     "id": "breaking",
+     "e": "🕺",
+     "name": "Breaking",
+     "fact": "Breakdancing was born on the streets of New York in the 1970s. In 2024 in Paris dancers competed for Olympic medals for the first time.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What do competitors in breaking do?",
+       "a": "Dance",
+       "w": [
+        "Run",
+        "Swim",
+        "Shoot"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which city did breakdancing begin?",
+       "a": "New York",
+       "w": [
+        "Paris",
+        "Tokyo",
+        "Rio de Janeiro"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What are breakdancers called?",
+      "a": "B-boys and b-girls",
+      "w": [
+       "Rockers",
+       "Scouts",
+       "Figure skaters"
+      ],
+      "lv": 3,
+      "x": "The \"b\" comes from \"break\": dancers came out during the drum break, which the DJ played over and over."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Sports Stories",
+   "n": 1,
+   "items": [
+    {
+     "id": "owens",
+     "e": "🏃",
+     "name": "Jesse Owens",
+     "fact": "At the 1936 Olympics in Berlin the Black American runner Jesse Owens won four gold medals in front of Hitler.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "How many gold medals did Jesse Owens win in 1936?",
+       "a": "Four",
+       "w": [
+        "One",
+        "Two",
+        "Eight"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In which city were the 1936 Summer Olympics held?",
+       "a": "Berlin",
+       "w": [
+        "London",
+        "Rome",
+        "Moscow"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which German rival was the first to congratulate Jesse Owens in the long jump?",
+      "a": "Luz Long",
+      "w": [
+       "Max Schmeling",
+       "Armin Hary",
+       "Carl Kaufmann"
+      ],
+      "lv": 4,
+      "x": "Long hugged him after the final jump, and they walked off arm in arm. Long was killed in World War II."
+     }
+    },
+    {
+     "id": "nadia",
+     "e": "🤸",
+     "name": "Nadia Comăneci",
+     "fact": "At 14 the Romanian Nadia Comăneci became the first gymnast to earn a perfect 10 at the Olympics.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In which sport did Nadia Comăneci earn a perfect 10?",
+       "a": "Gymnastics",
+       "w": [
+        "Swimming",
+        "Diving",
+        "Figure skating"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which country was gymnast Nadia Comăneci from?",
+       "a": "Romania",
+       "w": [
+        "Bulgaria",
+        "Hungary",
+        "Poland"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What did the scoreboard show instead of Nadia Comăneci's first perfect 10 in 1976?",
+      "a": "1.00",
+      "w": [
+       "0.00",
+       "9.99",
+       "100"
+      ],
+      "lv": 4,
+      "x": "The board could not show four digits: nobody had thought a 10.00 would be needed."
+     }
+    },
+    {
+     "id": "bikila",
+     "e": "🦶",
+     "name": "Abebe Bikila",
+     "fact": "The Ethiopian Abebe Bikila won the 1960 Olympic marathon in Rome running barefoot. Four years later he won again, this time in shoes.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What was Abebe Bikila not wearing during the marathon in Rome?",
+       "a": "Shoes",
+       "w": [
+        "A shirt",
+        "A number",
+        "Shorts"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which country was marathon runner Abebe Bikila from?",
+       "a": "Ethiopia",
+       "w": [
+        "Kenya",
+        "Egypt",
+        "Morocco"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What operation did Abebe Bikila have about six weeks before his win in 1964?",
+      "a": "His appendix was removed",
+      "w": [
+       "A tooth was pulled",
+       "His knee was fixed",
+       "His tonsils were removed"
+      ],
+      "lv": 4,
+      "x": "In Tokyo he still won in world-record time and began doing exercises right after the finish."
+     }
+    },
+    {
+     "id": "jackierobinson",
+     "e": "⚾",
+     "name": "Jackie Robinson",
+     "fact": "In 1947 Jackie Robinson became the first Black player in modern Major League Baseball. He faced insults with calm and became a star of the Brooklyn Dodgers.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which sport did Jackie Robinson change in 1947?",
+       "a": "Baseball",
+       "w": [
+        "Football",
+        "Boxing",
+        "Tennis"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which team did Jackie Robinson play for?",
+       "a": "The Brooklyn Dodgers",
+       "w": [
+        "The New York Yankees",
+        "The Boston Red Sox",
+        "The Chicago Cubs"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which number do all major league players wear on Jackie Robinson Day?",
+      "a": "42",
+      "w": [
+       "7",
+       "23",
+       "99"
+      ],
+      "lv": 3,
+      "x": "Every April 15 the whole league wears Robinson's number. On other days it is retired on every team."
+     }
+    },
+    {
+     "id": "karelin",
+     "e": "🤼",
+     "name": "Aleksandr Karelin",
+     "fact": "Russian wrestler Aleksandr Karelin won the Olympics three times and did not lose a match for 13 years.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which sport did Aleksandr Karelin compete in?",
+       "a": "Wrestling",
+       "w": [
+        "Boxing",
+        "Weightlifting",
+        "Hockey"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How many Olympic gold medals does Aleksandr Karelin have?",
+       "a": "Three",
+       "w": [
+        "One",
+        "Five",
+        "Ten"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What did Aleksandr Karelin carry up to his apartment by himself, as the story goes?",
+      "a": "A refrigerator",
+      "w": [
+       "A piano",
+       "A car",
+       "A barbell"
+      ],
+      "lv": 4,
+      "x": "He is said to have hauled it up eight flights of stairs. His famous throw was called the \"Karelin lift.\""
+     }
+    },
+    {
+     "id": "christmastruce",
+     "e": "⚽",
+     "name": "Soccer in Wartime",
+     "fact": "At Christmas 1914 British and German soldiers climbed out of their trenches, traded gifts and, by some accounts, kicked a ball around.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What did soldiers play during the truce of 1914, as the story goes?",
+       "a": "Soccer",
+       "w": [
+        "Tennis",
+        "Chess",
+        "Golf"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "On which holiday did soldiers of World War I leave the trenches to meet the enemy?",
+       "a": "Christmas",
+       "w": [
+        "Easter",
+        "Halloween",
+        "New Year's Day"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What did German soldiers sing from their trenches the night before the truce of 1914?",
+      "a": "Silent Night",
+      "w": [
+       "La Marseillaise",
+       "Jingle Bells",
+       "Ode to Joy"
+      ],
+      "lv": 3,
+      "x": "The Germans began \"Stille Nacht,\" and the British answered with carols of their own. Commanders later banned such meetings."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

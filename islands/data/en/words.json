@@ -1,0 +1,2961 @@
+{
+ "lessons": [
+  {
+   "title": "Languages of the Planet",
+   "items": [
+    {
+     "id": "languages",
+     "e": "🌍",
+     "name": "Seven Thousand Languages",
+     "fact": "About 7,000 languages are spoken on Earth. Papua New Guinea has the most, and nearly half the world's languages are endangered.",
+     "qs": [
+      {
+       "q": "About how many languages are spoken on Earth?",
+       "a": "About 7,000",
+       "w": [
+        "About 70",
+        "About 700",
+        "About 70,000"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which country has the largest number of languages?",
+       "a": "Papua New Guinea",
+       "w": [
+        "China",
+        "Russia",
+        "The United States"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What do you call a person who knows many languages?",
+       "a": "Polyglot",
+       "w": [
+        "Philatelist",
+        "Ambidextrous",
+        "Lexicon"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What share of the world's languages do linguists estimate are endangered?",
+      "a": "About 40%",
+      "w": [
+       "About 1%",
+       "About 10%",
+       "About 90%"
+      ],
+      "x": "Many languages are known only by elders, while children speak the language of their neighbors or school. When the last speaker dies, the language disappears along with its songs and names for plants.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chinese",
+     "e": "🀄",
+     "name": "Chinese",
+     "fact": "More people speak Chinese as their first language than any other language. A syllable changes its meaning depending on the tone of voice.",
+     "qs": [
+      {
+       "q": "Which language has the most native speakers?",
+       "a": "Chinese",
+       "w": [
+        "English",
+        "Spanish",
+        "Hindi"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What changes the meaning of the Chinese syllable \"ma\": \"mother,\" \"horse\" or \"scold\"?",
+       "a": "The tone of voice",
+       "w": [
+        "Loudness",
+        "Length of the pause",
+        "A hand gesture"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the system for writing Chinese words in Latin letters called?",
+       "a": "Pinyin",
+       "w": [
+        "Katakana",
+        "Hangul",
+        "Esperanto"
+       ],
+       "x": "Pinyin was adopted in China in 1958. Children learn to read with it, and adults use it to type on phones.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "How many main tones does Mandarin, official Chinese, have?",
+      "a": "Four",
+      "w": [
+       "Two",
+       "Seven",
+       "Twelve"
+      ],
+      "x": "The tones are high and level, rising, dipping then rising, and sharply falling, plus a light \"neutral\" one. Cantonese has even more — six or more.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "english",
+     "e": "🇬🇧",
+     "name": "English",
+     "fact": "English is the world's most widespread language if you count those who learned it. It has thousands of words from French.",
+     "qs": [
+      {
+       "q": "Which language is spoken by the most people, counting those who learned it?",
+       "a": "English",
+       "w": [
+        "French",
+        "Russian",
+        "German"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which language did the Normans bring to England in 1066, leaving thousands of words in English?",
+       "a": "French",
+       "w": [
+        "Spanish",
+        "Italian",
+        "Greek"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What do you call words that sound the same but are spelled differently, like \"sea\" and \"see\"?",
+       "a": "Homophones",
+       "w": [
+        "Synonyms",
+        "Antonyms",
+        "Pronouns"
+       ],
+       "lv": 3,
+       "x": "\"Homophone\" is Greek for \"same sound.\" Synonyms mean the same thing, and antonyms mean the opposite.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which letter appears most often in English texts?",
+      "a": "E",
+      "w": [
+       "A",
+       "T",
+       "S"
+      ],
+      "lv": 2,
+      "x": "The letter E makes up about one in eight letters of English text. Codebreakers knew this: letter frequencies helped crack simple ciphers."
+     }
+    },
+    {
+     "id": "spanish",
+     "e": "🇪🇸",
+     "name": "Spanish",
+     "fact": "Spanish is spoken in Spain and almost all of Latin America. It is second in the world in native speakers, after Chinese.",
+     "qs": [
+      {
+       "q": "Which country has the most Spanish speakers?",
+       "a": "Mexico",
+       "w": [
+        "Spain",
+        "Argentina",
+        "Colombia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which letter is in the Spanish alphabet but not the English one?",
+       "a": "Ñ",
+       "w": [
+        "W",
+        "K",
+        "Q"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "How do you say \"thank you\" in Spanish?",
+       "a": "Gracias",
+       "w": [
+        "Merci",
+        "Danke",
+        "Grazie"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which country is estimated to be second in the world in Spanish speakers?",
+      "a": "The United States",
+      "w": [
+       "Spain",
+       "Colombia",
+       "Argentina"
+      ],
+      "lv": 3,
+      "x": "Tens of millions of people in the U.S. speak Spanish at home or as a second language. By the Instituto Cervantes count, that's more than in Colombia or Spain."
+     }
+    },
+    {
+     "id": "basque",
+     "e": "🏔️",
+     "name": "Basque",
+     "fact": "The Basque language lives in the mountains on the border of Spain and France. It is not related to any other language on Earth.",
+     "qs": [
+      {
+       "q": "Where is the Basque language spoken?",
+       "a": "On the border of Spain and France",
+       "w": [
+        "In Scotland",
+        "On Cyprus",
+        "In Norway"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the Basque language famous for?",
+       "a": "It is related to no other language",
+       "w": [
+        "It has no vowels",
+        "It is only sung",
+        "It is the youngest language"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which fast sport with a ball and a wall are the Basques famous for?",
+       "a": "Pelota",
+       "w": [
+        "Cricket",
+        "Rugby",
+        "Polo"
+       ],
+       "x": "Pelota is played with a hand, a bat or a wicker basket. In its fastest form, jai alai, the ball flies at more than 180 miles per hour.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What do the Basques call their language?",
+      "a": "Euskara",
+      "w": [
+       "Catalan",
+       "Galician",
+       "Ladino"
+      ],
+      "x": "Basque is older than Latin and outlived the Romans, Visigoths and Moors. Almost all European languages are relatives, but Basque is a loner: its ancestors lived here before the Indo-Europeans arrived.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "signlang",
+     "e": "🤟",
+     "name": "Sign Languages",
+     "fact": "Sign languages are full languages with their own grammar. There is no single sign language: there are hundreds around the world.",
+     "qs": [
+      {
+       "q": "Is there one sign language for the whole world?",
+       "a": "No, there are hundreds",
+       "w": [
+        "Yes, one",
+        "There are two: Eastern and Western",
+        "Only in Europe"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is spelling out letters with the fingers called in sign language?",
+       "a": "Fingerspelling",
+       "w": [
+        "Calligraphy",
+        "Pantomime",
+        "Shorthand"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What do people speak with in sign language?",
+       "a": "Hands and face",
+       "w": [
+        "Drums",
+        "Flags",
+        "Whistles"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which sign language is American Sign Language related to?",
+      "a": "French",
+      "w": [
+       "British",
+       "Spanish",
+       "Chinese"
+      ],
+      "lv": 3,
+      "x": "In 1817 deaf teacher Laurent Clerc from Paris helped open the first school for the deaf in the U.S. That's why ASL is closer to French Sign Language than to British."
+     }
+    }
+   ]
+  },
+  {
+   "title": "How People Write",
+   "items": [
+    {
+     "id": "phoenician",
+     "e": "⛵",
+     "name": "Phoenician Alphabet",
+     "fact": "The Phoenicians, seafarers from Lebanon, invented an alphabet about 3,000 years ago in which each sign stood for a sound. Greek, Latin and Cyrillic writing grew from it.",
+     "qs": [
+      {
+       "q": "Where does the word \"alphabet\" come from?",
+       "a": "The first Greek letters, alpha and beta",
+       "w": [
+        "King Alpheus",
+        "Latin for \"ABC\"",
+        "The name of an island"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which people created the alphabet that Greek and Latin came from?",
+       "a": "The Phoenicians",
+       "w": [
+        "The Romans",
+        "The Egyptians",
+        "The Vikings"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which product were the Phoenicians most famous for?",
+       "a": "Purple dye",
+       "w": [
+        "Silk",
+        "Tea",
+        "Pepper"
+       ],
+       "x": "The dye came from sea snails. It cost so much that purple became the color of kings.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which letters did the Phoenician alphabet not have?",
+      "a": "Vowels",
+      "w": [
+       "Consonants",
+       "Capital letters",
+       "Hissing sounds"
+      ],
+      "x": "Phoenician writing had 22 signs, all for consonants. The Greeks took the signs they didn't need and turned them into vowels — so aleph became alpha.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "cyrillic",
+     "e": "📖",
+     "name": "Cyrillic",
+     "fact": "The Cyrillic alphabet was created in Bulgaria in the 9th–10th centuries from Greek writing. It is named after the missionary Saint Cyril, and Russian is written in it.",
+     "qs": [
+      {
+       "q": "Who is the Cyrillic alphabet named after?",
+       "a": "The missionary Saint Cyril",
+       "w": [
+        "Prince Cyril",
+        "The town of Kirillov",
+        "King Cyrus"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which writing was the Cyrillic alphabet based on?",
+       "a": "Greek",
+       "w": [
+        "Latin",
+        "Arabic",
+        "Runic"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which of these countries writes in the Cyrillic alphabet?",
+       "a": "Bulgaria",
+       "w": [
+        "Poland",
+        "The Czech Republic",
+        "Romania"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which alphabet did Cyril and Methodius actually invent?",
+      "a": "Glagolitic",
+      "w": [
+       "Cyrillic",
+       "Latin",
+       "Runes"
+      ],
+      "x": "The brothers created Glagolitic around 863 to translate books into Slavonic. Cyrillic was put together later by their students, who took Greek letters and added new ones.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hangul",
+     "e": "🇰🇷",
+     "name": "Hangul",
+     "fact": "The Korean alphabet, Hangul, was created under King Sejong in 1443. It can be learned in a few days.",
+     "qs": [
+      {
+       "q": "What is the Korean alphabet called?",
+       "a": "Hangul",
+       "w": [
+        "Kana",
+        "Devanagari",
+        "Hanzi"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which ruler created the Korean alphabet Hangul?",
+       "a": "King Sejong",
+       "w": [
+        "Emperor Qin Shi Huang",
+        "Genghis Khan",
+        "King Arthur"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which country has a holiday in honor of its alphabet?",
+       "a": "South Korea",
+       "w": [
+        "Japan",
+        "China",
+        "India"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What do the shapes of some Hangul consonants show?",
+      "a": "The position of the tongue and lips",
+      "w": [
+       "Animals",
+       "Stars",
+       "Parts of a house"
+      ],
+      "x": "For example, the letter for \"k\" looks like a tongue pressed against the roof of the mouth. Linguists praise Hangul as one of the best-designed writing systems.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "braille",
+     "e": "✋",
+     "name": "Braille",
+     "fact": "Braille is read with the fingertips over raised dots. It was invented by a blind French teenager, Louis Braille.",
+     "qs": [
+      {
+       "q": "How many dots are in one Braille cell?",
+       "a": "Six",
+       "w": [
+        "Two",
+        "Four",
+        "Ten"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How old was Louis Braille when he invented his system?",
+       "a": "About 15",
+       "w": [
+        "6",
+        "40",
+        "70"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What do people read braille with?",
+       "a": "Their fingers",
+       "w": [
+        "Their ears",
+        "Their eyes",
+        "Their nose"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What did Braille grow out of?",
+      "a": "Army \"night writing\"",
+      "w": [
+       "Musical notation",
+       "Morse code",
+       "A chessboard"
+      ],
+      "x": "Captain Charles Barbier devised dot writing so soldiers could read orders in the dark without light. Braille simplified it: a six-dot cell fits under one fingertip.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "japanese",
+     "e": "🗾",
+     "name": "Japanese Writing",
+     "fact": "The Japanese write with three systems at once: kanji characters and two syllable alphabets, hiragana and katakana.",
+     "qs": [
+      {
+       "q": "How many writing systems do the Japanese use at once?",
+       "a": "Three",
+       "w": [
+        "One",
+        "Two",
+        "Five"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How is Japanese traditionally written?",
+       "a": "Top to bottom, columns right to left",
+       "w": [
+        "Only left to right",
+        "Bottom to top",
+        "In circles"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What are the characters that came to Japan from China called?",
+       "a": "Kanji",
+       "w": [
+        "Hiragana",
+        "Katakana",
+        "Sushi"
+       ],
+       "x": "Hiragana and katakana are Japanese syllable alphabets, and every student learns more than two thousand kanji.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What is katakana usually used for in Japanese?",
+      "a": "Foreign words",
+      "w": [
+       "Emperors' names",
+       "Numbers",
+       "Poems"
+      ],
+      "x": "Katakana is used for borrowed words: kōhī is coffee, konpyūta is computer. Hiragana writes endings and grammar, and kanji write word roots.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "arabic",
+     "e": "✍️",
+     "name": "Arabic Script",
+     "fact": "Arabic is written from right to left, the letters in a word are joined, and there are no capital letters.",
+     "qs": [
+      {
+       "q": "Which way is Arabic written?",
+       "a": "Right to left",
+       "w": [
+        "Left to right",
+        "Top to bottom",
+        "Bottom to top"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why are the digits 1, 2, 3 called Arabic, though they were invented in India?",
+       "a": "Europe learned them from the Arabs",
+       "w": [
+        "An Arab sultan drew them",
+        "They were found in Arabia",
+        "It's a translation mistake"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is the art of beautiful writing, which the Arab world is famous for, called?",
+       "a": "Calligraphy",
+       "w": [
+        "Painting",
+        "Shorthand",
+        "Typography"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "How many letters are in the Arabic alphabet?",
+      "a": "28",
+      "w": [
+       "10",
+       "33",
+       "52"
+      ],
+      "x": "Each of the 28 letters changes shape: it is written differently at the start, middle and end of a word. Short vowels usually aren't written at all.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Amazing Ways to Talk",
+   "items": [
+    {
+     "id": "silbo",
+     "e": "🎶",
+     "name": "Whistled Language",
+     "fact": "On La Gomera in the Canary Islands people talk by whistling — it's called Silbo. The whistle carries across deep ravines for miles.",
+     "qs": [
+      {
+       "q": "On which island do people speak the whistled language Silbo?",
+       "a": "La Gomera (Canary Islands)",
+       "w": [
+        "Sicily",
+        "Madagascar",
+        "Cuba"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why do people on La Gomera call to each other by whistling?",
+       "a": "A whistle carries across ravines for miles",
+       "w": [
+        "It's quieter",
+        "So birds won't understand",
+        "The law requires it"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where is a whistled language handier than shouting?",
+       "a": "In the mountains",
+       "w": [
+        "In a room",
+        "On the subway",
+        "Under water"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "How did the Canary Islands save Silbo from dying out?",
+      "a": "They made it a required school subject",
+      "w": [
+       "They banned phones",
+       "They paid whistlers a salary",
+       "They recorded it on vinyl"
+      ],
+      "x": "Since 1999 Silbo has been taught in La Gomera's schools, and in 2009 UNESCO added it to its list of intangible heritage. The whistles carry ordinary Spanish speech.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "clicks",
+     "e": "🗣️",
+     "name": "Click Languages",
+     "fact": "Some languages of southern Africa have clicks instead of ordinary consonants. One of them is Xhosa.",
+     "qs": [
+      {
+       "q": "What is unusual about Xhosa and the Khoisan languages of Africa?",
+       "a": "Click sounds",
+       "w": [
+        "No vowels",
+        "Only songs",
+        "Whistling"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which famous person spoke Xhosa as his first language?",
+       "a": "Nelson Mandela",
+       "w": [
+        "Muhammad Ali",
+        "Bob Marley",
+        "Pelé"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In which country is Xhosa an official language?",
+       "a": "South Africa",
+       "w": [
+        "Egypt",
+        "Morocco",
+        "Nigeria"
+       ],
+       "x": "South Africa has twelve official languages, among them Xhosa, Zulu, Afrikaans, English and sign language.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What does the X in isiXhosa, the name of the Xhosa language, stand for?",
+      "a": "A click",
+      "w": [
+       "The sound \"ks\"",
+       "Stress",
+       "A silent letter"
+      ],
+      "x": "In writing, Xhosa clicks are marked with the Latin letters c, q and x. The x click is made with the side of the tongue, like urging on a horse.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "esperanto",
+     "e": "💚",
+     "name": "Esperanto",
+     "fact": "Esperanto is the best-known invented language. It was created in 1887 so that peoples could easily understand each other.",
+     "qs": [
+      {
+       "q": "What is the best-known invented language for international communication?",
+       "a": "Esperanto",
+       "w": [
+        "Latin",
+        "Sanskrit",
+        "Hebrew"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What does the word \"Esperanto\" mean?",
+       "a": "One who hopes",
+       "w": [
+        "Universal",
+        "New",
+        "Peaceful"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What color is the Esperanto flag?",
+       "a": "Green",
+       "w": [
+        "Red",
+        "Blue",
+        "Yellow"
+       ],
+       "x": "Green stands for hope, and the five-pointed star for five parts of the world.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What was Ludwik Zamenhof, the creator of Esperanto, by profession?",
+      "a": "An eye doctor",
+      "w": [
+       "A king",
+       "A sailor",
+       "A general"
+      ],
+      "x": "Zamenhof grew up in Białystok, where Poles, Jews, Germans and Russians struggled to understand one another. He signed his textbook \"Doktoro Esperanto,\" and the pen name became the language's name.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "morse",
+     "e": "📡",
+     "name": "Morse Code",
+     "fact": "Morse code sends letters as short and long signals — dots and dashes. It was created in the 1830s for the telegraph.",
+     "qs": [
+      {
+       "q": "What does Morse code send?",
+       "a": "Letters as dots and dashes",
+       "w": [
+        "Musical notes",
+        "Colors",
+        "Pictures"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why was SOS chosen as the distress signal?",
+       "a": "Three dots, three dashes, three dots are easy to recognize",
+       "w": [
+        "It stands for \"Save Our Souls\"",
+        "It was the name of the first rescued ship",
+        "They are the first letters of the code"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which letter is a single dot in Morse code?",
+       "a": "E",
+       "w": [
+        "S",
+        "O",
+        "T"
+       ],
+       "x": "The most common English letters got the shortest signals: E is a dot and T is a dash.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Who developed the code together with Samuel Morse?",
+      "a": "Alfred Vail",
+      "w": [
+       "Thomas Edison",
+       "Nikola Tesla",
+       "Alexander Graham Bell"
+      ],
+      "x": "Vail, Morse's mechanic and partner, gave the most common letters the shortest codes: E is a single dot. The \"Save Our Souls\" meaning was invented afterward.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "drums",
+     "e": "🥁",
+     "name": "Talking Drums",
+     "fact": "In West Africa, drums carry whole messages from village to village. The drum copies the melody and rhythm of speech.",
+     "qs": [
+      {
+       "q": "Where are \"talking drums\" used?",
+       "a": "In West Africa",
+       "w": [
+        "In Antarctica",
+        "In Iceland",
+        "In Japan"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How does a \"talking drum\" send words?",
+       "a": "It copies the tones and rhythm of speech",
+       "w": [
+        "It taps Morse code",
+        "It plays letters by number",
+        "It changes color"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What does a drummer change to make a talking drum sound higher or lower?",
+       "a": "The tightness of the skin",
+       "w": [
+        "The color of the sticks",
+        "The place in the square",
+        "The number of hands"
+       ],
+       "x": "The drum looks like an hourglass. The player squeezes the cords on its sides with an arm, and the sound goes up.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Why is a drum message usually longer than a spoken phrase?",
+      "a": "Extra phrases are added so words aren't confused",
+      "w": [
+       "Drummers are slow",
+       "Custom demands it",
+       "A drum can't pause"
+      ],
+      "x": "Many words share the same tones, so \"moon\" on the drum becomes \"the moon that looks down at the earth.\" The long formula keeps similar words from being mixed up.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "emoji",
+     "e": "😀",
+     "name": "Emoji",
+     "fact": "The first emoji were drawn in 1999 by Japanese designer Shigetaka Kurita for mobile internet. There were 176 of them.",
+     "qs": [
+      {
+       "q": "Which language does the word \"emoji\" come from?",
+       "a": "Japanese",
+       "w": [
+        "English",
+        "Latin",
+        "French"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does the Japanese word \"emoji\" mean?",
+       "a": "\"Picture\" plus \"character\"",
+       "w": [
+        "\"Emotion\"",
+        "\"Smile\"",
+        "\"Funny face\""
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In which country were the first emoji for phones made?",
+       "a": "Japan",
+       "w": [
+        "The United States",
+        "China",
+        "Finland"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Where are the first 176 emoji kept?",
+      "a": "The Museum of Modern Art in New York",
+      "w": [
+       "The Louvre",
+       "The British Museum",
+       "The Hermitage"
+      ],
+      "x": "In Japanese \"e\" means picture and \"moji\" means character; the likeness to \"emotion\" is pure coincidence. In 2016 New York's Museum of Modern Art added the original emoji to its collection.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Traveling Words",
+   "items": [
+    {
+     "id": "robot",
+     "e": "🤖",
+     "name": "Robot",
+     "fact": "The word \"robot\" was first heard in 1920 in the play \"R.U.R.\" by Czech writer Karel Čapek.",
+     "qs": [
+      {
+       "q": "Which language does the word \"robot\" come from?",
+       "a": "Czech",
+       "w": [
+        "English",
+        "Japanese",
+        "Latin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does the Czech word \"robota\" mean?",
+       "a": "Hard forced labor",
+       "w": [
+        "Iron man",
+        "Machine",
+        "The king's servant"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What is the play by Karel Čapek where robots first appeared called?",
+       "a": "R.U.R.",
+       "w": [
+        "Frankenstein",
+        "Metropolis",
+        "Don Juan"
+       ],
+       "x": "It stands for Rossum's Universal Robots. The play was staged in Prague in 1921.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Who actually came up with the word \"robot\"?",
+      "a": "Josef Čapek, the writer's brother",
+      "w": [
+       "Isaac Asimov",
+       "Nikola Tesla",
+       "Karel Čapek himself"
+      ],
+      "x": "Karel Čapek wanted to call his artificial workers \"labori,\" but his brother, the painter Josef, suggested \"roboti.\" Karel told the story himself.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chocolate",
+     "e": "🍫",
+     "name": "Chocolate and Tomato",
+     "fact": "The words \"chocolate,\" \"tomato\" and \"coyote\" came into other languages from Nahuatl, the language of the Aztecs, through Spanish.",
+     "qs": [
+      {
+       "q": "The words \"chocolate\" and \"tomato\" come from the language of which people?",
+       "a": "The Aztecs",
+       "w": [
+        "The Romans",
+        "The Egyptians",
+        "The people of India"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the Aztec language, still spoken in Mexico today, called?",
+       "a": "Nahuatl",
+       "w": [
+        "Quechua",
+        "K'iche' Maya",
+        "Guarani"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which avocado dish also got its name from the Aztecs?",
+       "a": "Guacamole",
+       "w": [
+        "Hummus",
+        "Paella",
+        "Fondue"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which of these words, like \"chocolate,\" came from the Aztec language Nahuatl?",
+      "a": "Coyote",
+      "w": [
+       "Jaguar",
+       "Llama",
+       "Kangaroo"
+      ],
+      "x": "Coyotl in Nahuatl is a coyote. \"Jaguar\" comes from Tupi in Brazil, \"llama\" from Quechua in the Andes, and \"kangaroo\" from an Aboriginal language of Australia.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "algebra",
+     "e": "➗",
+     "name": "Algebra",
+     "fact": "The word \"algebra\" comes from the title of a book by the Baghdad scholar al-Khwarizmi, written around 820.",
+     "qs": [
+      {
+       "q": "Which language does the word \"algebra\" come from?",
+       "a": "Arabic",
+       "w": [
+        "Greek",
+        "Latin",
+        "German"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Whose name turned into the word \"algorithm\"?",
+       "a": "Al-Khwarizmi",
+       "w": [
+        "Archimedes",
+        "Euclid",
+        "Pythagoras"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which of these words came from Arabic?",
+       "a": "Sugar",
+       "w": [
+        "Bread",
+        "Snow",
+        "Water"
+       ],
+       "x": "The Arabs brought sugar to Europe together with the word \"sukkar,\" and they had learned about it from India.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What does the Arabic \"al-jabr,\" the root of \"algebra,\" mean?",
+      "a": "Restoring",
+      "w": [
+       "Number",
+       "Riddle",
+       "Counting on fingers"
+      ],
+      "x": "Al-jabr means moving a subtracted term to the other side of an equation — \"restoring\" what is missing. In Spain bone-setters were once called algebristas too: they \"restored\" bones.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "dollar",
+     "e": "💵",
+     "name": "Dollar",
+     "fact": "The word \"dollar\" comes from the thaler, a silver coin minted from 1520 in Joachimsthal in Bohemia, today's Czech Republic.",
+     "qs": [
+      {
+       "q": "The word \"dollar\" comes from the name of which coin?",
+       "a": "The thaler",
+       "w": [
+        "The dinar",
+        "The ducat",
+        "The ruble"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What does the German \"Thal\" in the town name Joachimsthal mean?",
+       "a": "Valley",
+       "w": [
+        "Silver",
+        "King",
+        "Coin"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Which sign stands for the dollar?",
+       "a": "$",
+       "w": [
+        "€",
+        "£",
+        "¥"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In which modern country were the first thalers minted?",
+      "a": "The Czech Republic",
+      "w": [
+       "England",
+       "The United States",
+       "Spain"
+      ],
+      "x": "Joachimsthaler was shortened to thaler, which became \"daalder\" in Dutch and \"dollar\" in English. Today the town is called Jáchymov.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "kangaroo",
+     "e": "🦘",
+     "name": "Kangaroo",
+     "fact": "A popular story says \"kangaroo\" means \"I don't understand you.\" In fact it is a word from the Guugu Yimithirr language of Aboriginal Australians.",
+     "qs": [
+      {
+       "q": "Is it true that \"kangaroo\" means \"I don't understand you\"?",
+       "a": "No, it's a myth",
+       "w": [
+        "Yes, in an Aboriginal language",
+        "Yes, in English",
+        "Yes, in Dutch"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Whose expedition first wrote down the word \"kangaroo\" in 1770?",
+       "a": "James Cook's",
+       "w": [
+        "Christopher Columbus's",
+        "Ferdinand Magellan's",
+        "Vasco da Gama's"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which other animal got its name from an Aboriginal language of Australia?",
+       "a": "Koala",
+       "w": [
+        "Penguin",
+        "Llama",
+        "Panda"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What does the Guugu Yimithirr word gangurru mean?",
+      "a": "Grey kangaroo",
+      "w": [
+       "Jumper",
+       "I don't understand",
+       "Pouch"
+      ],
+      "x": "In 1972 linguist John Haviland confirmed that Guugu Yimithirr speakers still call the large grey kangaroo by this name. That ended the \"I don't understand\" story.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "shampoo",
+     "e": "🧴",
+     "name": "Shampoo",
+     "fact": "The word \"shampoo\" comes from Hindi: \"champo\" means \"press, massage!\" It was brought to Europe by an Indian, Sake Dean Mahomed.",
+     "qs": [
+      {
+       "q": "Which language does the word \"shampoo\" come from?",
+       "a": "Hindi",
+       "w": [
+        "French",
+        "Japanese",
+        "Turkish"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What did the Hindi \"champo\" originally mean?",
+       "a": "Press, massage",
+       "w": [
+        "Wash",
+        "Foam",
+        "Flower"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which piece of clothing also got its English name through Hindi?",
+       "a": "Pajamas",
+       "w": [
+        "Coat",
+        "Hat",
+        "Sweater"
+       ],
+       "x": "In India the word meant loose pants. The British brought them home and began to sleep in them.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Where did Sake Dean Mahomed open a fashionable \"shampooing\" bath in 1814?",
+      "a": "Brighton, England",
+      "w": [
+       "Paris",
+       "Delhi",
+       "New York"
+      ],
+      "x": "At his bath, clients were massaged with herbal oils — that was \"shampooing.\" Mahomed became \"Shampooing Surgeon\" to Kings George IV and William IV.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Mysteries of Writing",
+   "items": [
+    {
+     "id": "linearb",
+     "e": "🏺",
+     "name": "Linear B",
+     "fact": "Tablets in Linear B script were found on Crete and in Greece. Michael Ventris deciphered them in 1952.",
+     "qs": [
+      {
+       "q": "On which island were Linear B tablets found?",
+       "a": "Crete",
+       "w": [
+        "Sicily",
+        "Cyprus",
+        "Malta"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What language did the Linear B records turn out to be?",
+       "a": "Ancient Greek",
+       "w": [
+        "Egyptian",
+        "Latin",
+        "An unknown language"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Who gave the ancient scripts of Crete the names Linear A and Linear B?",
+       "a": "Arthur Evans",
+       "w": [
+        "Heinrich Schliemann",
+        "Howard Carter",
+        "Jean-François Champollion"
+       ],
+       "x": "The archaeologist Evans began to dig up the palace of Knossos in 1900. Linear B has been read, but Linear A is still a mystery.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What was Michael Ventris, who deciphered Linear B, by profession?",
+      "a": "An architect",
+      "w": [
+       "A sailor",
+       "A doctor",
+       "A pilot"
+      ],
+      "x": "Ventris got hooked on the puzzle at 14 after hearing a lecture by Arthur Evans. The tablets turned out to be storeroom accounts: how many sheep, jars of wine and chariots. Linear A is still unread.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "maya",
+     "e": "🗿",
+     "name": "Maya Writing",
+     "fact": "The Maya were the only people of pre-Columbian America with a full writing system. The key to deciphering it was found by Soviet scholar Yuri Knorozov.",
+     "qs": [
+      {
+       "q": "Which people of pre-Columbian America had a full writing system?",
+       "a": "The Maya",
+       "w": [
+        "The Inca",
+        "The Iroquois",
+        "The Apache"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who took the key step in deciphering Maya writing?",
+       "a": "Yuri Knorozov",
+       "w": [
+        "Jean-François Champollion",
+        "Michael Ventris",
+        "Heinrich Schliemann"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Where else, besides paper, did the Maya leave their writing?",
+       "a": "On stone slabs",
+       "w": [
+        "On silk",
+        "On ice",
+        "On glass"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Why have only four Maya books survived?",
+      "a": "Spanish friars burned them",
+      "w": [
+       "Termites ate them",
+       "The Maya didn't write books",
+       "A flood washed them away"
+      ],
+      "x": "In 1562 the friar Diego de Landa burned dozens of Maya codices. Ironically, his own notes on the Maya \"alphabet\" helped Knorozov see that the signs stood for syllables.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "voynich",
+     "e": "📕",
+     "name": "Voynich Manuscript",
+     "fact": "The Voynich manuscript is written in unknown characters and full of drawings of strange plants. No one can read it.",
+     "qs": [
+      {
+       "q": "What is the Voynich manuscript famous for?",
+       "a": "No one can read it",
+       "w": [
+        "It is the biggest book",
+        "It is made of gold",
+        "Shakespeare wrote it"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is drawn in the Voynich manuscript?",
+       "a": "Unknown plants, stars and bathers",
+       "w": [
+        "Maps of America",
+        "Portraits of kings",
+        "Leonardo's machines"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Whose name does the Voynich manuscript carry?",
+       "a": "A book dealer's",
+       "w": [
+        "Its author's",
+        "A pope's",
+        "A chemist's"
+       ],
+       "x": "Wilfrid Voynich bought the manuscript in 1912. Today it is kept at Yale University.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What century does the parchment of the Voynich manuscript date from?",
+      "a": "The 15th century",
+      "w": [
+       "The 1st century",
+       "The 10th century",
+       "The 19th century"
+      ],
+      "x": "Radiocarbon dating in 2009 placed the parchment between 1404 and 1438. The manuscript is named after book dealer Wilfrid Voynich, who bought it in 1912. It is kept at Yale.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rongorongo",
+     "e": "🪵",
+     "name": "Rongorongo",
+     "fact": "Rongorongo is an undeciphered script on wooden tablets from Easter Island. Only about two dozen tablets survive.",
+     "qs": [
+      {
+       "q": "Besides its moai statues, what is Easter Island famous for?",
+       "a": "The undeciphered rongorongo script",
+       "w": [
+        "Pyramids",
+        "A volcano taller than Everest",
+        "Glaciers"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What are rongorongo texts written on?",
+       "a": "Wooden tablets",
+       "w": [
+        "Clay tablets",
+        "Papyrus",
+        "Leather"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which country does Easter Island, the home of rongorongo, belong to?",
+       "a": "Chile",
+       "w": [
+        "Peru",
+        "Australia",
+        "France"
+       ],
+       "x": "The island lies about 2,200 miles off the coast of Chile and has been part of that country since 1888.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "How are rongorongo lines read?",
+      "a": "The tablet is turned over at the end of each line",
+      "w": [
+       "Only right to left",
+       "Bottom to top in a circle",
+       "Only in a mirror"
+      ],
+      "x": "Each line of rongorongo is upside down compared to the one before. After reading a line, you turn the tablet 180° and keep reading.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "runes",
+     "e": "🪨",
+     "name": "Runes",
+     "fact": "Runes are the letters of the ancient Germanic peoples and Scandinavians. They were carved in stone, wood and bone, so their lines are straight and angular.",
+     "qs": [
+      {
+       "q": "What were the letters of the ancient Scandinavians called?",
+       "a": "Runes",
+       "w": [
+        "Hieroglyphs",
+        "Cuneiform",
+        "Glyphs"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What is the ancient runic alphabet called, after its first six letters?",
+       "a": "Futhark",
+       "w": [
+        "Abecedary",
+        "Kana",
+        "Aleph-bet"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What did the Vikings carve runes on?",
+       "a": "Stone and wood",
+       "w": [
+        "Sand",
+        "Glass",
+        "Paper"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which modern symbol is made of two runes?",
+      "a": "The Bluetooth logo",
+      "w": [
+       "The dollar sign",
+       "The recycling symbol",
+       "The euro sign"
+      ],
+      "x": "Bluetooth is named after the Danish king Harald Bluetooth, who united tribes. The logo is his initials H and B, written in runes and merged into one sign.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "syllabary",
+     "e": "🏛️",
+     "name": "Syllabaries",
+     "fact": "Not every writing system uses letters. In a syllabary one sign stands for a whole syllable, as in Japanese kana or the Cherokee script.",
+     "qs": [
+      {
+       "q": "What does one sign stand for in a syllabary?",
+       "a": "A whole syllable",
+       "w": [
+        "One letter",
+        "A whole word",
+        "A number"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who single-handedly created a writing system for the Cherokee people in 1821?",
+       "a": "Sequoyah",
+       "w": [
+        "Pocahontas",
+        "Sitting Bull",
+        "Geronimo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What unit of sound does one sign stand for in a syllabary?",
+       "a": "A syllable",
+       "w": [
+        "A sentence",
+        "An accent",
+        "A paragraph"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What is remarkable about Sequoyah, creator of the Cherokee script?",
+      "a": "He couldn't read in any language himself",
+      "w": [
+       "He was 10 years old",
+       "He was blind",
+       "He invented it in a dream"
+      ],
+      "x": "Sequoyah saw white men reading \"talking leaves\" and decided his people could do the same. Within a few years most Cherokee could read, and by one account the sequoia trees are named after him.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "What Names Mean",
+   "items": [
+    {
+     "id": "argentina",
+     "e": "🇦🇷",
+     "name": "Argentina",
+     "fact": "The name Argentina comes from the Latin argentum, silver. The Spanish hoped to find mountains of silver there.",
+     "qs": [
+      {
+       "q": "What does the name Argentina mean?",
+       "a": "Silvery",
+       "w": [
+        "Sunny",
+        "Faraway",
+        "Green"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is the big estuary by Buenos Aires, also \"silver,\" called?",
+       "a": "Río de la Plata",
+       "w": [
+        "The Amazon",
+        "The Orinoco",
+        "Strait of Magellan"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which South American capital's name means \"good airs\" in Spanish?",
+       "a": "Buenos Aires",
+       "w": [
+        "Montevideo",
+        "Santiago",
+        "Lima"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which chemical element is written Ag, from the same root as Argentina?",
+      "a": "Silver",
+      "w": [
+       "Gold",
+       "Aluminum",
+       "Mercury"
+      ],
+      "x": "Ag is short for the Latin argentum. The Spanish called the river La Plata, \"silver,\" because of the silver jewelry of local peoples, though the silver actually came from the Andes.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "venezuela",
+     "e": "🏠",
+     "name": "Venezuela",
+     "fact": "Venezuela means \"little Venice.\" Sailors named the country after seeing native houses on stilts over the water.",
+     "qs": [
+      {
+       "q": "What does the name Venezuela mean?",
+       "a": "Little Venice",
+       "w": [
+        "Land of mountains",
+        "Land of jaguars",
+        "Golden river"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Why did Spanish sailors think of Venice?",
+       "a": "They saw houses on stilts over the water",
+       "w": [
+        "There were canals with gondolas",
+        "Venetians sailed there",
+        "There were many stone bridges"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Who is in Venezuela's full name, the Bolivarian Republic of Venezuela?",
+       "a": "Simón Bolívar",
+       "w": [
+        "Christopher Columbus",
+        "José de San Martín",
+        "Amerigo Vespucci"
+       ],
+       "x": "Bolívar was born in Caracas and freed several countries from Spain. One of them, Bolivia, is also named after him.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Over which lake did sailors see houses on stilts in 1499?",
+      "a": "Maracaibo",
+      "w": [
+       "Titicaca",
+       "Nicaragua",
+       "Baikal"
+      ],
+      "x": "The expedition of Alonso de Ojeda, with Amerigo Vespucci aboard, saw stilt villages on Lake Maracaibo. Houses on stilts still stand there today.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "canada",
+     "e": "🍁",
+     "name": "Canada",
+     "fact": "The word Canada comes from an Iroquoian language: \"kanata\" means \"village, settlement.\"",
+     "qs": [
+      {
+       "q": "What does \"kanata\" mean in an Iroquoian language?",
+       "a": "Village",
+       "w": [
+        "Big country",
+        "Lake",
+        "Maple"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Who decided in 1535 that \"Canada\" was the name of the whole region?",
+       "a": "Jacques Cartier",
+       "w": [
+        "James Cook",
+        "Henry Hudson",
+        "Christopher Columbus"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which language besides English is official in Canada?",
+       "a": "French",
+       "w": [
+        "Spanish",
+        "German",
+        "Danish"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What does the name of the Canadian city Montreal mean?",
+      "a": "Royal mountain",
+      "w": [
+       "New port",
+       "White river",
+       "Maple city"
+      ],
+      "x": "Local people showed Cartier the way \"to the kanata\" — to their village. The Frenchman took the word as the name of the whole land. Montreal is named after Mount Royal.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "sahara_name",
+     "e": "🐫",
+     "name": "Sahara Desert",
+     "fact": "Some names repeat themselves: \"Sahara\" means \"desert\" in Arabic, so the \"Sahara Desert\" is the \"Desert Desert.\"",
+     "qs": [
+      {
+       "q": "What does the word \"Sahara\" mean in Arabic?",
+       "a": "Desert",
+       "w": [
+        "Sand",
+        "Sun",
+        "Heat"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does \"Avon,\" the name of several rivers in England, mean?",
+       "a": "River",
+       "w": [
+        "Lake",
+        "Hill",
+        "Bridge"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What does the name of the river Rio Grande mean?",
+       "a": "Big river",
+       "w": [
+        "Green valley",
+        "Cold water",
+        "Old border"
+       ],
+       "x": "\"Río\" is Spanish for river and \"grande\" is big. In Mexico the same river is called the Río Bravo, the fierce river.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What does the name Mississippi mean in the Ojibwe language?",
+      "a": "Great river",
+      "w": [
+       "Muddy water",
+       "Father of fish",
+       "Long road"
+      ],
+      "lv": 2,
+      "x": "In an old Celtic language \"avon\" meant \"river,\" so the River Avon is the \"River River.\" And Mississippi comes from Ojibwe misi-ziibi, \"great river.\""
+     }
+    },
+    {
+     "id": "himalaya_name",
+     "e": "❄️",
+     "name": "Himalayas and Everest",
+     "fact": "\"Himalaya\" means \"abode of snow\" in Sanskrit. Everest's English name honors a British surveyor.",
+     "qs": [
+      {
+       "q": "What does \"Himalaya\" mean in Sanskrit?",
+       "a": "Abode of snow",
+       "w": [
+        "Roof of the world",
+        "Home of the gods",
+        "Stone wall"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Who is Mount Everest named after?",
+       "a": "A British surveyor",
+       "w": [
+        "The first climber",
+        "An Indian king",
+        "A Tibetan monk"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does \"Chomolungma,\" the Tibetan name of Mount Everest, mean?",
+       "a": "Holy mother",
+       "w": [
+        "White wall",
+        "Edge of the world",
+        "Big stone"
+       ],
+       "x": "It is usually translated as \"goddess mother of the world.\"",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What do Tibetans call Mount Everest?",
+      "a": "Chomolungma",
+      "w": [
+       "Kilimanjaro",
+       "Chogori",
+       "Annapurna"
+      ],
+      "x": "George Everest led the mapping of India but apparently never saw the mountain and even objected to the name. In Nepal the mountain is called Sagarmatha.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "greenland",
+     "e": "🧊",
+     "name": "Greenland and Iceland",
+     "fact": "Icy Greenland was named \"green land,\" and green Iceland \"ice land.\" Erik the Red came up with Greenland's name.",
+     "qs": [
+      {
+       "q": "What does the name Iceland mean?",
+       "a": "Ice land",
+       "w": [
+        "Green land",
+        "Fire island",
+        "Northern harbor"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Why did Erik the Red name an icy island \"Greenland\"?",
+       "a": "To attract settlers",
+       "w": [
+        "He was color-blind",
+        "It really was warm",
+        "It was his ship's name"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What do the people of Greenland call their island?",
+       "a": "Kalaallit Nunaat",
+       "w": [
+        "Thule",
+        "Alaska",
+        "Nunavut"
+       ],
+       "x": "It means \"land of the Kalaallit,\" which is what Greenland's Inuit call themselves.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "How much of Greenland is covered by ice?",
+      "a": "About 80%",
+      "w": [
+       "About 10%",
+       "About 40%",
+       "Every last inch"
+      ],
+      "x": "According to the sagas, Erik the Red brought the first settlers to Greenland around 985, saying a pretty name would draw people. In places Greenland's ice is more than two miles thick.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Languages With a Past",
+   "items": [
+    {
+     "id": "latin",
+     "e": "🏛️",
+     "name": "Latin",
+     "fact": "Latin was spoken in ancient Rome. Italian, French, Spanish, Portuguese and Romanian all grew out of it.",
+     "qs": [
+      {
+       "q": "In which ancient state did people speak Latin?",
+       "a": "Rome",
+       "w": [
+        "Egypt",
+        "China",
+        "Persia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which of these languages comes from Latin?",
+       "a": "Romanian",
+       "w": [
+        "Hungarian",
+        "Bulgarian",
+        "Finnish"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which Latin phrase of Caesar's means \"I came, I saw, I conquered\"?",
+       "a": "Veni, vidi, vici",
+       "w": [
+        "Carpe diem",
+        "Alea iacta est",
+        "Et tu, Brute"
+       ],
+       "x": "Carpe diem means \"seize the day,\" Alea iacta est \"the die is cast,\" and Et tu, Brute \"you too, Brutus.\"",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In which country might an ATM offer you a menu in Latin?",
+      "a": "Vatican City",
+      "w": [
+       "Greece",
+       "Mexico",
+       "San Marino"
+      ],
+      "x": "Latin is the official language of the Holy See. New Latin words are coined for modern things: a computer, for example, is instrumentum computatorium.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "hebrew",
+     "e": "🌱",
+     "name": "Hebrew",
+     "fact": "For almost two thousand years Hebrew was a language of books and prayers. In the late 19th century it became a spoken language again.",
+     "qs": [
+      {
+       "q": "In which country do people speak Hebrew today?",
+       "a": "Israel",
+       "w": [
+        "Turkey",
+        "Iran",
+        "India"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What makes the history of Hebrew unique?",
+       "a": "It was revived after centuries",
+       "w": [
+        "One poet invented it",
+        "Nobody ever wrote it down",
+        "It is only whispered"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What is usually left out of texts in Hebrew?",
+       "a": "Vowels",
+       "w": [
+        "Consonants",
+        "Numbers",
+        "Periods"
+       ],
+       "x": "Vowels are shown with dots and dashes, but mostly in children's books, dictionaries and poems.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Who became the first child in centuries to grow up with Hebrew as a native language?",
+      "a": "The son of Eliezer Ben-Yehuda",
+      "w": [
+       "The daughter of Theodor Herzl",
+       "The son of King Solomon",
+       "The grandson of Albert Einstein"
+      ],
+      "x": "Ben-Yehuda spoke only Hebrew to his son and coined missing words himself, such as \"dictionary\" and \"ice cream.\" He also began the first great dictionary of modern Hebrew.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sanskrit",
+     "e": "🪷",
+     "name": "Sanskrit",
+     "fact": "Sanskrit is an ancient language of India, used for sacred texts and huge epic poems. It's a distant relative of English, Greek and Latin.",
+     "qs": [
+      {
+       "q": "In which country did Sanskrit arise?",
+       "a": "India",
+       "w": [
+        "Japan",
+        "Greece",
+        "Mexico"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which ancient poem was written in Sanskrit?",
+       "a": "The Mahabharata",
+       "w": [
+        "The Iliad",
+        "The Aeneid",
+        "The Kalevala"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which word for exercises with poses and breathing came from Sanskrit?",
+       "a": "Yoga",
+       "w": [
+        "Fitness",
+        "Karate",
+        "Judo"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What was the ancient scholar Panini famous for?",
+      "a": "Describing Sanskrit grammar",
+      "w": [
+       "Inventing a kind of sandwich",
+       "Translating the Iliad",
+       "Measuring the Earth"
+      ],
+      "x": "More than two thousand years ago Panini described Sanskrit in almost 4,000 short rules. They are so exact that they're compared to a computer program. The sandwich has nothing to do with him.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hungarian",
+     "e": "🇭🇺",
+     "name": "Hungarian",
+     "fact": "Hungarian is unlike the languages of its neighbors. Its relatives are Finnish, Estonian and some languages of Siberia.",
+     "qs": [
+      {
+       "q": "Which of these languages is related to Hungarian?",
+       "a": "Finnish",
+       "w": [
+        "German",
+        "Romanian",
+        "Polish"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "The name of which ground spice came to English from Hungarian?",
+       "a": "Paprika",
+       "w": [
+        "Vanilla",
+        "Cinnamon",
+        "Ginger"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What do Hungarians call themselves?",
+       "a": "Magyars",
+       "w": [
+        "Vlachs",
+        "Goths",
+        "Moors"
+       ],
+       "x": "In Hungarian the country is called Magyarország, \"land of the Magyars.\"",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Whose languages are the closest relatives of Hungarian?",
+      "a": "The Khanty and Mansi of Siberia",
+      "w": [
+       "The Basques and Catalans of Spain",
+       "The Czechs and Slovaks",
+       "The Turks and Tatars"
+      ],
+      "x": "The ancestors of the Hungarians came to Europe from beyond the Ural Mountains over a thousand years ago. The Khanty and Mansi live in western Siberia, and some of their words, such as \"fish\" and \"hand,\" are still similar.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "icelandic",
+     "e": "🇮🇸",
+     "name": "Icelandic",
+     "fact": "Icelandic has changed so little that Icelanders can read sagas written down 800 years ago. For new things they coin words of their own.",
+     "qs": [
+      {
+       "q": "Why can Icelanders read sagas written down 800 years ago?",
+       "a": "Their language has hardly changed",
+       "w": [
+        "The sagas are drawn as pictures",
+        "The sagas are in English",
+        "Everyone there learns Latin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How do most Icelanders get their last name?",
+       "a": "From a parent's first name",
+       "w": [
+        "From their hometown",
+        "From their job",
+        "From their birth month"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What are the old Icelandic stories of heroes called?",
+       "a": "Sagas",
+       "w": [
+        "Fables",
+        "Operas",
+        "Limericks"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which two words did Icelanders join to make tölva, their word for \"computer\"?",
+      "a": "\"Number\" and \"prophetess\"",
+      "w": [
+       "\"Smart\" and \"box\"",
+       "\"Fast\" and \"table\"",
+       "\"Light\" and \"window\""
+      ],
+      "x": "Tala is \"number\" and völva is a \"prophetess\" from the old sagas. This way Icelanders keep foreign words out: their telephone is sími, from an old word for \"thread.\"",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tokpisin",
+     "e": "🏝️",
+     "name": "Tok Pisin",
+     "fact": "Papua New Guinea has hundreds of languages, so people there share one: Tok Pisin. It grew out of simplified English.",
+     "qs": [
+      {
+       "q": "Which language gave Tok Pisin most of its words?",
+       "a": "English",
+       "w": [
+        "Chinese",
+        "Russian",
+        "Arabic"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Why did the people of Papua New Guinea need Tok Pisin?",
+       "a": "To talk between tribes",
+       "w": [
+        "To write poetry",
+        "To speak to animals",
+        "To keep secrets"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What does \"tok\" mean in Tok Pisin?",
+       "a": "To talk",
+       "w": [
+        "To run",
+        "To sleep",
+        "To eat"
+       ],
+       "x": "It comes from the English \"talk.\" The whole name of the language means \"pidgin talk.\"",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What does gras bilong het, \"grass of the head,\" mean in Tok Pisin?",
+      "a": "Hair",
+      "w": [
+       "A hat",
+       "Thoughts",
+       "A pillow"
+      ],
+      "x": "Say it aloud and you'll hear \"grass belong head.\" A beard is gras bilong fes, \"grass of the face,\" and a hospital is haus sik, \"sick house.\"",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Word Games",
+   "items": [
+    {
+     "id": "palindrome",
+     "e": "🪞",
+     "name": "Palindrome",
+     "fact": "A palindrome reads the same forward and backward. A famous one is \"A man, a plan, a canal: Panama!\"",
+     "qs": [
+      {
+       "q": "Which of these words is a palindrome?",
+       "a": "Racecar",
+       "w": [
+        "School",
+        "Garden",
+        "Window"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What do you call a phrase reading the same both ways?",
+       "a": "A palindrome",
+       "w": [
+        "An anagram",
+        "A pun",
+        "A tongue twister"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which name reads the same both ways?",
+       "a": "Hannah",
+       "w": [
+        "Olivia",
+        "Sarah",
+        "Emma"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What does the Finnish palindrome saippuakauppias mean?",
+      "a": "Soap seller",
+      "w": [
+       "Reindeer",
+       "Forest road",
+       "Sea breeze"
+      ],
+      "x": "Saippua is \"soap\" and kauppias is \"seller.\" Finns can stretch it even further: saippuakivikauppias, 19 letters, is a seller of soapstone.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pangram",
+     "e": "🦊",
+     "name": "Pangram",
+     "fact": "A pangram is a short sentence that uses every letter of the alphabet. In English it's \"The quick brown fox jumps over the lazy dog.\"",
+     "qs": [
+      {
+       "q": "What is special about the pangram \"The quick brown fox jumps over the lazy dog\"?",
+       "a": "It has every letter of the alphabet",
+       "w": [
+        "It reads the same backward",
+        "All its words start alike",
+        "Shakespeare wrote it"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "What are pangrams most often used for on a computer?",
+       "a": "To show what a font looks like",
+       "w": [
+        "To measure internet speed",
+        "To test the speakers",
+        "To make up a password"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "How many letters are in the English alphabet?",
+       "a": "26",
+       "w": [
+        "24",
+        "30",
+        "33"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What do you pack \"my box\" with in another famous English pangram?",
+      "a": "Five dozen liquor jugs",
+      "w": [
+       "Six old silver spoons",
+       "Ten big lazy cats",
+       "Four quiet zebras"
+      ],
+      "x": "\"Pack my box with five dozen liquor jugs\" also has all 26 letters and is even shorter than the one about the fox. Such sentences were used to test typewriters and telegraph lines.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "longword",
+     "e": "📏",
+     "name": "Longest Words",
+     "fact": "In German and Finnish you can glue words together almost without end. And Wales has a village whose name has 58 letters.",
+     "qs": [
+      {
+       "q": "Which language is famous for very long compound words?",
+       "a": "German",
+       "w": [
+        "Chinese",
+        "French",
+        "Vietnamese"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where is the village with a 58-letter name starting with Llanfairpwllgwyngyll?",
+       "a": "Wales",
+       "w": [
+        "Iceland",
+        "Bavaria",
+        "New Zealand"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "What do you call a phrase that is hard to say fast, like \"She sells seashells\"?",
+       "a": "A tongue twister",
+       "w": [
+        "A palindrome",
+        "A riddle",
+        "A pangram"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What was the German law with a 63-letter name, repealed in 2013, about?",
+      "a": "Beef labeling checks",
+      "w": [
+       "Highway speed limits",
+       "A tax on dogs",
+       "School vacations"
+      ],
+      "x": "The law's name began with Rindfleischetikettierungs… and dealt with beef checks in the days of mad cow disease. When it was repealed, newspapers said goodbye to the longest word in German law.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rooster",
+     "e": "🐓",
+     "name": "What the Rooster Says",
+     "fact": "Roosters crow alike everywhere, but people hear them differently. In French it's \"cocorico,\" in Japanese \"kokekokko.\"",
+     "qs": [
+      {
+       "q": "What does a rooster say in English?",
+       "a": "Cock-a-doodle-doo",
+       "w": [
+        "Bow-wow",
+        "Cocorico",
+        "Tweet-tweet"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which animal says \"wan-wan\" in Japanese?",
+       "a": "A dog",
+       "w": [
+        "A cow",
+        "A cat",
+        "A frog"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "How does a dog bark in Spanish?",
+       "a": "Guau-guau",
+       "w": [
+        "Miau-miau",
+        "Muu",
+        "Cua-cua"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "What do we call words that imitate sounds, like \"meow,\" \"boom\" or \"buzz\"?",
+      "a": "Onomatopoeia",
+      "w": [
+       "Synonyms",
+       "Antonyms",
+       "Palindromes"
+      ],
+      "x": "The word is Greek and means \"making names.\" Sound words differ between languages because each language has its own set of sounds.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "weekdays",
+     "e": "🌙",
+     "name": "Days of the Week",
+     "fact": "In many languages the days of the week are named after heavenly bodies and gods. English days honor the Sun, the Moon, Saturn and the gods of the North.",
+     "qs": [
+      {
+       "q": "Which day of the week is named after the Moon?",
+       "a": "Monday",
+       "w": [
+        "Friday",
+        "Tuesday",
+        "Thursday"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which planet is Saturday named after?",
+       "a": "Saturn",
+       "w": [
+        "Jupiter",
+        "Mars",
+        "Venus"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which day of the week is named after the thunder god Thor?",
+       "a": "Thursday",
+       "w": [
+        "Tuesday",
+        "Friday",
+        "Sunday"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which Norse god is hidden in the word Wednesday?",
+      "a": "Odin",
+      "w": [
+       "Thor",
+       "Loki",
+       "Balder"
+      ],
+      "x": "Odin was called Woden in Old English, so Wednesday is \"Woden's day.\" The next day, Thursday, went to Thor the thunderer, and Friday to the goddess Frigg.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "okay",
+     "e": "👌",
+     "name": "The Word \"OK\"",
+     "fact": "\"OK\" is understood in almost every country. It was born in America in the 19th century as a newspaper joke.",
+     "qs": [
+      {
+       "q": "In which country did the word \"OK\" appear?",
+       "a": "The United States",
+       "w": [
+        "Japan",
+        "Spain",
+        "India"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which century did the word \"OK\" appear?",
+       "a": "The 19th",
+       "w": [
+        "The 17th",
+        "The 12th",
+        "The 21st"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Which gesture often means \"okay\"?",
+       "a": "A ring made of fingers",
+       "w": [
+        "Crossed arms",
+        "A fist",
+        "A bow"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Which joke spelling is the most likely source of \"OK\"?",
+      "a": "Oll korrect",
+      "w": [
+       "Old king",
+       "Only kids",
+       "Open kitchen"
+      ],
+      "x": "In 1839 a Boston paper jokingly shortened a misspelled \"all correct.\" In 1840 supporters of President Martin Van Buren, nicknamed Old Kinderhook, picked the word up.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "People Who Became Words",
+   "n": 1,
+   "items": [
+    {
+     "id": "sandwich",
+     "e": "🥪",
+     "name": "Sandwich",
+     "fact": "The sandwich is named after the English Earl of Sandwich. The story goes that in the 18th century he asked for meat between slices of bread so he would not have to stop what he was doing.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Who was the man the sandwich is named after?",
+       "a": "An earl",
+       "w": [
+        "A cook",
+        "A pirate",
+        "A baker"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Which country does the word \"sandwich\" come from?",
+       "a": "England",
+       "w": [
+        "Germany",
+        "Italy",
+        "Turkey"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Which islands did Captain Cook name the Sandwich Islands after the same earl?",
+      "a": "Hawaii",
+      "w": [
+       "The Canary Islands",
+       "The Galápagos",
+       "The Bahamas"
+      ],
+      "lv": 4,
+      "x": "The Earl of Sandwich ran the British navy and helped Cook's voyages, so for a long time Hawaii carried his name."
+     }
+    },
+    {
+     "id": "boycott",
+     "e": "🙅",
+     "name": "Boycott",
+     "fact": "In 1880 Irish farm workers stopped working for the land agent Charles Boycott and even stopped talking to him. His last name became a word.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What does it mean to boycott a store?",
+       "a": "To refuse to buy there",
+       "w": [
+        "To rob it",
+        "To work there",
+        "To paint it"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which country did the word \"boycott\" appear?",
+       "a": "Ireland",
+       "w": [
+        "Spain",
+        "Russia",
+        "India"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "What was the job of Charles Boycott, whose name became a word?",
+      "a": "Managing a landlord's estate",
+      "w": [
+       "Judging in a county court",
+       "Running a port",
+       "Teaching school"
+      ],
+      "lv": 4,
+      "x": "He collected rent and evicted people who could not pay. In return nobody greeted him, sold him food or brought his mail."
+     }
+    },
+    {
+     "id": "silhouette",
+     "e": "👤",
+     "name": "Silhouette",
+     "fact": "The word \"silhouette\" comes from Étienne de Silhouette, a finance minister of France in the 18th century. Cheap portraits cut from black paper got his name.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What is a silhouette?",
+       "a": "A dark outline",
+       "w": [
+        "A bright portrait",
+        "A hairstyle",
+        "An old dance"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What was Étienne de Silhouette?",
+       "a": "A finance minister",
+       "w": [
+        "A painter",
+        "A tailor",
+        "A photographer"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Why did Silhouette's name stick to cheap portraits?",
+      "a": "He told people to save money",
+      "w": [
+       "He drew them himself",
+       "He banned paint",
+       "He was very thin"
+      ],
+      "lv": 4,
+      "x": "The minister cut spending and invented taxes. People jokingly called everything plain and cheap \"à la Silhouette.\""
+     }
+    },
+    {
+     "id": "mentor",
+     "e": "🧙",
+     "name": "Mentor",
+     "fact": "In the Odyssey, Mentor stayed behind to look after the son of Odysseus. His name became a word for a wise teacher.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Who is called a mentor today?",
+       "a": "An experienced guide",
+       "w": [
+        "A rival",
+        "A doctor",
+        "A salesperson"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which poem does Mentor, whose name became a word, appear?",
+       "a": "The Odyssey",
+       "w": [
+        "The Iliad",
+        "The Aeneid",
+        "Beowulf"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Who took the form of Mentor to help the son of Odysseus?",
+      "a": "Athena",
+      "w": [
+       "Aphrodite",
+       "Hermes",
+       "Circe"
+      ],
+      "lv": 4,
+      "x": "The goddess of wisdom guided Telemachus disguised as an old family friend. No wonder Mentor's advice was so wise."
+     }
+    },
+    {
+     "id": "vandal",
+     "e": "🔨",
+     "name": "Vandal",
+     "fact": "The Vandals were an ancient Germanic people who plundered Rome in 455. Now a vandal is someone who damages things that belong to others.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What does a vandal do?",
+       "a": "Damages property",
+       "w": [
+        "Collects stamps",
+        "Repairs houses",
+        "Writes laws"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which city did the Vandals plunder in 455?",
+       "a": "Rome",
+       "w": [
+        "Paris",
+        "Athens",
+        "London"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "On which continent was the Vandal kingdom with its capital in Carthage?",
+      "a": "Africa",
+      "w": [
+       "Asia",
+       "Europe",
+       "North America"
+      ],
+      "lv": 4,
+      "x": "The Vandals crossed Spain, sailed over the Strait of Gibraltar and ruled what is now Tunisia for almost a hundred years."
+     }
+    },
+    {
+     "id": "volcano_word",
+     "e": "🌋",
+     "name": "Volcano",
+     "fact": "The word \"volcano\" comes from Vulcan, the Roman god of fire. The Romans believed his forge was under a mountain on the island of Vulcano.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which Roman god are volcanoes named after?",
+       "a": "The god of fire",
+       "w": [
+        "The god of the sea",
+        "The god of trade",
+        "The god of sleep"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Where did the Romans think the god Vulcan worked?",
+       "a": "In a forge under a mountain",
+       "w": [
+        "In a temple on a beach",
+        "In a garden",
+        "On a ship"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which ancient figure's name is hidden in the word \"ocean\"?",
+      "a": "The Titan Oceanus",
+      "w": [
+       "King Neptune",
+       "The god Poseidon",
+       "Prince Triton"
+      ],
+      "lv": 3,
+      "x": "For the Greeks the Titan Oceanus was a great river that flowed around the whole world."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Signs and Letters",
+   "n": 1,
+   "items": [
+    {
+     "id": "atsign",
+     "e": "📧",
+     "name": "The At Sign",
+     "fact": "Italians call the @ sign a snail, Russians call it a little dog, and in other languages it is a monkey's tail or a rolled herring. Merchants used it long before computers.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What do Italians call the @ sign?",
+       "a": "A snail",
+       "w": [
+        "A fish",
+        "A cat",
+        "A rose"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Where do you always need the @ sign?",
+       "a": "In an email address",
+       "w": [
+        "In a phone number",
+        "In a price",
+        "In a last name"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Who chose the @ sign for email in 1971?",
+      "a": "Ray Tomlinson",
+      "w": [
+       "Bill Gates",
+       "Steve Jobs",
+       "Tim Berners-Lee"
+      ],
+      "lv": 4,
+      "x": "The programmer looked for a sign that never appears in people's names. The @ was on the keyboard, and hardly anyone used it."
+     }
+    },
+    {
+     "id": "ampersand",
+     "e": "🔗",
+     "name": "Ampersand",
+     "fact": "The & sign means \"and.\" It grew out of the Latin word \"et,\" whose two letters scribes began to write as one.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What does the & sign mean?",
+       "a": "And",
+       "w": [
+        "Or",
+        "Not",
+        "Almost"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Which Latin word turned into the & sign?",
+       "a": "et",
+       "w": [
+        "sum",
+        "non",
+        "ave"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Who, by tradition, invented a shorthand sign for \"et\" back in the first century BC?",
+      "a": "Cicero's secretary Tiro",
+      "w": [
+       "The poet Virgil",
+       "Emperor Nero",
+       "The historian Plutarch"
+      ],
+      "lv": 4,
+      "x": "Tiro, first a slave and then a free man, wrote down Cicero's speeches and created a whole system of fast writing."
+     }
+    },
+    {
+     "id": "qwerty",
+     "e": "⌨️",
+     "name": "QWERTY Keyboard",
+     "fact": "The QWERTY layout was invented in the 1870s for the typewriter. It outlived typewriters and moved on to computers and phones.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Why is the layout called QWERTY?",
+       "a": "After its first six letters",
+       "w": [
+        "After its inventor",
+        "After a city",
+        "After the color of the keys"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "What machine was the QWERTY layout invented for?",
+       "a": "The typewriter",
+       "w": [
+        "The telegraph",
+        "The computer",
+        "The piano"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Which company, known for guns, made the first typewriters with the QWERTY layout?",
+      "a": "Remington",
+      "w": [
+       "Colt",
+       "Winchester",
+       "Browning"
+      ],
+      "lv": 4,
+      "x": "Christopher Sholes sold his invention to Remington in 1873. Mark Twain was one of the first writers to use such a machine."
+     }
+    },
+    {
+     "id": "questionmark",
+     "e": "❓",
+     "name": "Question Mark",
+     "fact": "The question mark did not appear right away: ancient texts did without it. Greek still uses a semicolon in its place.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which mark goes at the end of a question?",
+       "a": "?",
+       "w": [
+        "!",
+        ",",
+        ":"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In which language does an upside-down question mark also go at the beginning?",
+       "a": "Spanish",
+       "w": [
+        "German",
+        "French",
+        "Polish"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "What shows a question in Greek?",
+      "a": "A semicolon",
+      "w": [
+       "A colon",
+       "Two dots",
+       "A dash"
+      ],
+      "lv": 4,
+      "x": "A Greek will write \"How are you;\" and that is a question. The job of our semicolon is done by a raised dot."
+     }
+    },
+    {
+     "id": "space",
+     "e": "⬜",
+     "name": "Space Between Words",
+     "fact": "Ancient Romans and Greeks often wrote without spaces, in one solid line. Irish monks began to separate words in the early Middle Ages.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "What separates words in a text?",
+       "a": "A space",
+       "w": [
+        "A period",
+        "A capital letter",
+        "A bracket"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Who were the first in Europe to put spaces between words regularly?",
+       "a": "Irish monks",
+       "w": [
+        "Roman soldiers",
+        "Greek actors",
+        "German merchants"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "In which language are words still usually written without spaces?",
+      "a": "Thai",
+      "w": [
+       "Turkish",
+       "Finnish",
+       "Greek"
+      ],
+      "lv": 4,
+      "x": "In Thai a space goes between phrases. Chinese and Japanese are also written without spaces between words."
+     }
+    },
+    {
+     "id": "capital",
+     "e": "🔠",
+     "name": "Capital Letters",
+     "fact": "Capital letters are older than small ones: the Romans carved only capitals in stone. Small letters came from scribes who had to write fast.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Which letters appeared first?",
+       "a": "Capitals",
+       "w": [
+        "Small letters",
+        "Both on one day",
+        "Italics"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In which language are all nouns written with a capital letter?",
+       "a": "German",
+       "w": [
+        "Spanish",
+        "Italian",
+        "French"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "At the court of which ruler did clear small letters spread across Europe?",
+      "a": "Charlemagne",
+      "w": [
+       "Julius Caesar",
+       "Napoleon",
+       "Richard the Lionheart"
+      ],
+      "lv": 4,
+      "x": "Around the year 800 he ordered books to be copied in one clear hand. Our small letters come from it."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

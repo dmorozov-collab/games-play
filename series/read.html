@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Series: история</title>
+<script src="i18n.js"></script>
+<script src="econ.js"></script>
+<script src="meta.js"></script>
+<meta name="claude:search" content="Interactive story reader for the Series visual novel: tap to read dialogue over illustrated backgrounds, see character sprites with emotions and pick choices that branch the plot. Portrait phone layout with a dialogue box, choice buttons and fullscreen cutscene images. Similar to Episode or Choices style story games.">
+<style>
+  :root { --accent:#ff5c8a; --ink:#1d1b26; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body { margin:0; height:100%; background:#000; color:#fff; font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; overflow:hidden; }
+  #stage { position:relative; margin:0 auto; height:100%; max-width:calc(100vh * 0.5625); overflow:hidden; background:#111; user-select:none; -webkit-user-select:none; }
+  .bg { position:absolute; inset:0; background:center/cover no-repeat; transition:opacity .45s; }
+  #chr { position:absolute; left:50%; bottom:0; height:80%; transform:translateX(-50%); transition:opacity .25s, transform .25s; pointer-events:none; }
+  #chr.hidden { opacity:0; transform:translateX(-50%) translateY(12px); }
+  #chr img { position:absolute; display:block; }
+  #load { position:absolute; inset:0; z-index:20; background:#0d0b14; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; }
+  #load .bar { width:60%; height:6px; border-radius:3px; background:rgba(255,255,255,.15); overflow:hidden; }
+  #load .bar i { display:block; height:100%; width:0; background:var(--accent); transition:width .2s; }
+  #box { position:absolute; left:4%; right:4%; bottom:calc(3% + env(safe-area-inset-bottom)); min-height:22%; padding:18px 18px 22px; border-radius:18px; background:rgba(255,255,255,.95); color:var(--ink); box-shadow:0 6px 30px rgba(0,0,0,.35); }
+  #box.narr { background:rgba(20,18,30,.86); color:#fff; }
+  #box.hint { background:rgba(255,236,190,.97); }
+  #name { position:absolute; top:-15px; left:16px; padding:4px 14px; border-radius:12px; background:var(--accent); color:#fff; font-weight:700; font-size:14px; }
+  #name:empty { display:none; }
+  #text { font-size:17px; white-space:pre-wrap; }
+  #tap { position:absolute; right:14px; bottom:8px; font-size:12px; opacity:.45; }
+  #choices { position:absolute; left:6%; right:6%; bottom:calc(27% + env(safe-area-inset-bottom)); display:flex; flex-direction:column; gap:10px; }
+  #choices button { border:0; border-radius:14px; padding:14px 16px; font:600 16px/1.3 inherit; font-family:inherit; background:rgba(255,255,255,.96); color:var(--ink); text-align:left; box-shadow:0 3px 14px rgba(0,0,0,.3); }
+  #choices button.prem { background:linear-gradient(90deg,#ffd76a,#ffb13b); }
+  #choices button .gem { float:right; }
+  #choices .ask { background:rgba(0,0,0,.6); border-radius:14px; padding:14px; display:flex; flex-direction:column; gap:10px; text-align:center; }
+  #choices .ask input { font:600 18px/1.3 inherit; font-family:inherit; padding:12px; border-radius:12px; border:0; text-align:center; }
+  #choices .look { display:flex; align-items:center; gap:10px; }
+  #choices .look .lbl { flex:1; text-align:center; background:rgba(0,0,0,.55); border-radius:14px; padding:10px; font-weight:700; }
+  #choices .look .lbl small { display:block; opacity:.6; font-weight:500; font-size:12px; }
+  #choices .look .arr { width:52px; height:52px; padding:0; text-align:center; font-size:30px; border-radius:26px; }
+  #cut { position:absolute; inset:0; background:#000 center/contain no-repeat; display:none; }
+  #top { position:absolute; top:calc(8px + env(safe-area-inset-top)); left:8px; right:8px; display:flex; justify-content:space-between; z-index:5; }
+  #top button { border:0; border-radius:12px; padding:7px 12px; background:rgba(0,0,0,.45); color:#fff; font-weight:600; font-size:13px; font-family:inherit; }
+  #menu { position:absolute; inset:0; background:linear-gradient(#1d1b26ee,#000e); z-index:10; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; padding:24px; text-align:center; }
+  #menu h1 { margin:0 0 6px; font-size:28px; }
+  #menu p { margin:0; opacity:.75; }
+  #menu .row2 { display:flex; gap:10px; width:80%; } #menu .row2 button { flex:1; min-width:0; width:auto; padding:14px 8px; }
+  #menu .rate { display:flex; align-items:center; gap:8px; margin:2px 0 8px; } #menu .rate span { opacity:.75; font-size:14px; margin-right:4px; }
+  #menu .rate button { width:auto; padding:8px 14px; font-size:20px; background:rgba(255,255,255,.12); } #menu .rate button.on { background:#ff5c8a; }
+  #menu p.small { font-size:13px; opacity:.6; }
+  #menu .stat { display:flex; gap:28px; margin:6px 0 10px; } #menu .stat b { display:block; font-size:22px; color:#ffcf3b; }
+  #menu button.ad { background:#2e8b57; }
+  #menu button { width:80%; border:0; border-radius:14px; padding:14px; font-weight:700; font-size:17px; font-family:inherit; background:var(--accent); color:#fff; }
+  #menu button.sec { background:rgba(255,255,255,.14); }
+  #toast { position:absolute; top:18%; left:10%; right:10%; padding:14px; border-radius:14px; background:rgba(0,0,0,.72); text-align:center; font-weight:600; display:none; }
+  #chips { position:absolute; top:calc(56px + env(safe-area-inset-top)); left:0; right:0; display:flex; flex-direction:column; align-items:center; gap:6px; z-index:8; pointer-events:none; }
+  #chips div { background:rgba(20,16,32,.88); border:1px solid rgba(255,255,255,.18); color:#fff; border-radius:16px; padding:7px 14px; font-weight:700; font-size:14px; animation:chipIn .3s ease-out; }
+  #chips div.sh { background:linear-gradient(135deg,#6a3cff,#ff5c8a); }
+  @keyframes chipIn { from { opacity:0; transform:translateY(-8px); } to { opacity:1; transform:none; } }
+  #menu .ach { display:flex; flex-direction:column; gap:6px; width:84%; } #menu .ach div { background:rgba(255,207,59,.14); border-radius:12px; padding:8px 12px; text-align:left; font-size:14px; }
+  #menu .rels { width:84%; display:flex; flex-direction:column; gap:5px; font-size:13px; text-align:left; } #menu .rels i { display:inline-block; height:6px; border-radius:3px; background:#ff5c8a; vertical-align:middle; margin-left:6px; }
+  .hide { display:none !important; }
+  #choices .tip { background:rgba(20,12,40,.92); color:#fff; border:1px solid #ffcf3b; border-radius:14px; padding:10px 12px; font-size:13px; line-height:1.35; margin-bottom:8px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="bg" id="bgA"></div><div class="bg" id="bgB" style="opacity:0"></div>
+  <div id="chr" class="hidden"></div>
+  <div id="box" class="hide"><div id="name"></div><div id="text"></div><div id="tap">▼</div></div>
+  <div id="choices"></div>
+  <div id="cut"></div>
+  <div id="toast"></div>
+  <div id="chips"></div>
+  <div id="top"><button id="btnMenu">☰</button><div id="hud"></div></div>
+  <div id="menu" class="hide"></div>
+  <div id="load" class="hide"><div data-i18n>Загрузка эпизода…</div><div class="bar"><i id="loadBar"></i></div></div>
+</div>
+<script>
+'use strict';
+const qs = new URLSearchParams(location.search);
+const STORY = decodeURIComponent(location.hash.slice(1)) || qs.get('story') || 'SummerDoor';
+const BASE = CONTENT_BASE + `stories/${STORY}/`;
+const SAVE_KEY = `series:${STORY}`;
+let S, OV = {}, lang = localStorage.getItem('series:storylang:' + new URLSearchParams(location.search).get('story')) || I18N.lang;
+let V = {}, CP = {}, BACK = null, cur = null, curScene = null, curBg = 'A', music = null, waiting = null, history = 0;
+const $ = id => document.getElementById(id);
+const NARRATOR_NAMES = ['Автор','Author','Информация','Подсказка','Tutorial','Выбор пути','Отношения','Эпизод','Игрок'];
+
+function tx(t) { if (!t) return ''; if (typeof t === 'string') t = { ru: t }; return (t[lang] ?? (t.ru != null ? OV[t.ru] : null) ?? (lang === 'ru' ? null : t.en) ?? t.ru ?? t.en ?? Object.values(t)[0] ?? '').replace(/\[\/?[a-z]+(=[^\]]*)?\]/gi, '').replace(/\{([\w.]+)\}/g, (_, k) => V[k] ?? '').replace(/_([A-Za-zЕе]{2,}?)_/g, (m, k) => nameVar(k) || ''); }
+// Player-entered names: _cname_, _pname_, _blogTitle_... -> V["Enter._x_"], else V["Names.x"], else a default.
+function nameVar(tok) {
+  const low = tok.replace(/е/g, 'e').toLowerCase(), ok = v => v != null && String(v).trim() && v !== '...';
+  const ek = Object.keys(V).find(k => k.toLowerCase() === 'enter._' + low + '_'); if (ek && ok(V[ek])) return latinName(V[ek]);
+  const nk = Object.keys(V).find(k => k.toLowerCase() === 'names.' + low || (low === 'blogtitle' && k === 'Names.Blog')); if (nk && ok(V[nk])) return latinName(V[nk]);
+  const me = latinName(localStorage.getItem('series:name') || L('Алекс'));
+  return { cname: me, pseudonym: me, nik: me, blogtitle: L('Мой блог') }[low] ?? '';
+}
+const NAME_ASK = { cname: 'Как тебя зовут?', pseudonym: 'Твой псевдоним', nik: 'Твой ник', blogtitle: 'Название блога' };
+function askName(key) {
+  const low = key.replace(/_/g, '').replace(/е/g, 'e').toLowerCase();
+  return new Promise(r => {
+    const box = $('choices');
+    box.innerHTML = `<div class="ask"><b>${html(L(NAME_ASK[low] || 'Придумай имя'))}</b><input id="askIn" maxlength="18" autocomplete="off" value="${html(nameVar(low)).replace(/"/g, '&quot;')}"></div><button id="askOk" style="text-align:center">${L('Готово')}</button>`;
+    const inp = $('askIn'), done = ev => { if (ev) ev.stopPropagation(); const v = inp.value.trim().replace(/[<>{}\[\]_]/g, '') || nameVar(low); box.innerHTML = ''; r(v); };
+    inp.onclick = ev => ev.stopPropagation();
+    inp.onkeydown = ev => { if (ev.key === 'Enter') done(ev); };
+    $('askOk').onclick = done;
+  });
+}
+function html(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/&lt;(\/?)([ib])>/g,'<$1$2>'); }
+
+function api() {
+  return {
+    PlayMusic: n => { const src = S.music[n]; if (music) { music.pause(); music = null; } if (src) { music = new Audio(BASE + src); music.loop = true; music.volume = .5; music.play().catch(()=>{}); } },
+    PlaySound: n => { const src = S.sounds[n]; if (src) { const a = new Audio(BASE + src); a.play().catch(()=>{}); } },
+    StopMusic: () => { if (music) music.pause(); music = null; },
+    StartSlideshow: n => {},
+    StartVideo: n => {},
+    Checkpoint: n => { if (BACK === n && CP[n]) { for (const k of Object.keys(V)) delete V[k]; Object.assign(V, JSON.parse(CP[n])); } else CP[n] = JSON.stringify(V); },
+  };
+}
+function run(code) {
+  if (!code) return;
+  const relBefore = /Rel|Trust/.test(code) ? Meta.rels(STORY, V, S) : null;
+  try { const f = api(); new Function('V', ...Object.keys(f), code)(V, ...Object.values(f)); } catch (e) { console.warn('script', code, e); }
+  if (relBefore) for (const r of Meta.rels(STORY, V, S)) { const b = relBefore.find(x => x.key === r.key); const d = r.v - (b ? b.v : 0); if (d) chip(`${d > 0 ? '♥' : '💔'} ${(r.ru ? latinName(r.ru) : r.name)} ${d > 0 ? '+' : ''}${d}`); }
+}
+// ---- meta-game hooks: gallery, shards, chips ----
+function chip(text, cls) { const el = document.createElement('div'); el.textContent = text; if (cls) el.className = cls; $('chips').appendChild(el); setTimeout(() => el.remove(), 2200); }
+function galleryMark(src) { if (src && S && S.meta && S.meta.gallery.includes(src) && Meta.seen(STORY, src)) { /* silent: the album fills up */ } }
+function shardCheck(key) {
+  if (!S.meta || !S.meta.shards.includes(key)) return;
+  const n = Meta.addShard(STORY, key); if (n) chip(`✦ ${L('Осколок найден!')} ${n}/${S.meta.shards.length}`, 'sh');
+}
+function achChips() { for (const a of Meta.takeFresh()) chip(`${a.icon} ${L('Достижение')}: ${a.title}`); }
+function test(code) { if (!code) return true; try { const f = api(); return !!new Function('V', ...Object.keys(f), 'return (' + code + ');')(V, ...Object.values(f)); } catch (e) { console.warn('cond', code, e); return false; } }
+
+function setBg(src) {
+  const next = curBg === 'A' ? 'B' : 'A', el = $('bg' + next), old = $('bg' + curBg);
+  el.style.backgroundImage = src ? `url(${BASE + src})` : 'none';
+  galleryMark(src);
+  el.style.opacity = 1; old.style.opacity = 0; curBg = next;
+}
+function enterScene(sid) {
+  if (sid === curScene) return; curScene = sid;
+  const sc = S.scenes[sid]; if (sc && S.locations[sc.location] !== undefined) setBg(S.locations[sc.location]);
+}
+// Old stories keep the shown name in vars Names.<key> (changes as the story reveals who is who); the key is only a fallback.
+function speakerName(who) { const n = speakerName0(who); return NARRATOR_NAMES.includes(n) ? n : latinName(n); }
+// Outside Russian a name must never show in Cyrillic (saved/entered names too): default name -> UI translation, else overlay, else transliteration.
+function latinName(v) { if (lang === 'ru' || !v || !/[А-Яа-яЁё]/.test(v)) return v; if (v.trim() === 'Алекс') return L('Алекс'); return OV[v] || translit(v); }
+function speakerName0(who) {
+  const c = S.characters[who]; const n = c ? tx(c.name) : '';
+  const key = c && c.name && (typeof c.name === 'string' ? c.name : (c.name.ru ?? c.name.en));
+  if (n === 'Главный герой' || n === 'Main character' || key === 'Главный герой') return nameVar('cname');
+  const nv = key != null ? V['Names.' + key] : undefined;
+  if (typeof nv === 'string' && nv.trim()) {
+    if (lang === 'ru' || !/[А-Яа-яЁё]/.test(nv)) return nv;
+    if (OV[nv]) return OV[nv];
+    return /[А-Яа-яЁё]/.test(n) ? (OV[n] || translit(n)) : /_Shadow$/.test(n) ? '???' : n.replace(/^Main(?=[A-Z])/, '').replace(/_\d+$/, '').replace(/_/g, ' ');
+  }
+  return lang !== 'ru' && /[А-Яа-яЁё]/.test(n) && !NARRATOR_NAMES.includes(n) ? (OV[n] || translit(n)) : n;
+}
+// Last resort for a Russian name with no translation: Latin letters instead of Cyrillic.
+function translit(t) {
+  const m = { а:'a',б:'b',в:'v',г:'g',д:'d',е:'e',ё:'yo',ж:'zh',з:'z',и:'i',й:'y',к:'k',л:'l',м:'m',н:'n',о:'o',п:'p',р:'r',с:'s',т:'t',у:'u',ф:'f',х:'kh',ц:'ts',ч:'ch',ш:'sh',щ:'shch',ъ:'',ы:'y',ь:'',э:'e',ю:'yu',я:'ya' };
+  return t.replace(/[А-Яа-яЁё]/g, ch => { const lo = ch.toLowerCase(), r = m[lo] ?? ''; return ch === lo ? r : r.charAt(0).toUpperCase() + r.slice(1); });
+}
+function hasLook(c) { return c && (Object.keys(c.sprites).length || (c.skin && c.skin.slots.length)); }
+function isNarr(who) { return NARRATOR_NAMES.includes(speakerName(who)) || !hasLook(S.characters[who]); }
+
+// Character look: layered skins (body + hair + clothes + outfit + emotion), same rules as the old client.
+// Categories: 1 default, 2 race, 3 hair, 4 clothes, 5 full outfit, 6 emotion, 7 gender.
+function skinState(c, emo) {
+  const st = { 1: 0, 6: emo }; const vars = (c.skin && c.skin.vars) || {};
+  for (const t of ['2','3','4','5','7']) st[t] = vars[t] ? (Number(V[vars[t]]) || 0) : 0;
+  return st;
+}
+function findSlot(slots, t, st) {
+  const pick = f => slots.find(s => s.t === t && f(s));
+  const exact = s => s.k === st[t] && (t === 7 || s.g === st[7]) && ((t !== 6 && t !== 3) || s.r === st[2]);
+  return pick(exact) || pick(s => s.k === st[t]) || (t === 6 ? pick(s => s.k === 0) || pick(() => true) : null);
+}
+function lookOf(c, emo) {
+  if (c.skin && c.skin.slots.length) {
+    const st = skinState(c, emo), layers = [], used = new Set(); let h = c.h;
+    // a slot nested inside another variant (e.g. hair inside an outfit) only counts when that variant is chosen
+    const live = c.skin.slots.filter(s => !s.p || s.p.every(([t, k]) => (st[t] ?? 0) === k || (t === 6 && !c.skin.slots.some(x => x.t === 6 && x.k === st[6]) && k === 0)));
+    const groups = {};
+    for (const s of live) (groups[s.t + '|' + JSON.stringify(s.p || [])] ||= []).push(s);
+    for (const [g, ss] of Object.entries(groups)) {
+      const t = ss[0].t;
+      // base body: all its parts, but only of the chosen gender (and race) when the character has several bodies
+      const body = () => { let b = ss; if (new Set(b.map(s => s.g)).size > 1) b = b.filter(s => s.g === st[7]).length ? b.filter(s => s.g === st[7]) : b;
+        if (new Set(b.map(s => s.r)).size > 1) b = b.filter(s => s.r === st[2]).length ? b.filter(s => s.r === st[2]) : b.filter(s => s.r === Math.min(...b.map(x => x.r))); return b; };
+      const chosen = t === 1 ? body() : [findSlot(ss, t, st)].filter(Boolean);
+      for (const sl of chosen) { if (sl.h) h = sl.h; layers.push(...sl.l); used.add(t); }
+    }
+    // never show a character without clothes or hair: if the Wardrobe value has no matching variant, use the default one
+    const fallback = ts => { if (ts.some(x => used.has(x))) return; for (const x of ts) { const top = live.filter(s => s.t === x && !s.p).sort((a, b) => a.k - b.k);
+      if (top.length) { const sl = top.find(s => s.g === st[7]) || top[0]; if (sl.h) h = sl.h; layers.push(...sl.l); used.add(x); return; } } };
+    fallback([4, 5]); fallback([3]);
+    layers.sort((a, b) => a[1] - b[1]);
+    return { layers, h, canvas: c.skin.canvas };
+  }
+  // Spine characters with outfits: frames per Wardrobe.<Name> value (base skin + outfit skin)
+  const sp = (c.wv && c.wv.map[String(Math.round(+V[c.wv.var] || 0))]) || c.sprites;
+  const img = sp[String(emo)] || sp['0'] || c.sprites[String(emo)] || c.sprites['0'] || Object.values(sp)[0] || Object.values(c.sprites)[0];
+  return img ? { layers: [[img, 0, 0, 0]], h: c.h } : null;
+}
+let chrKey = '', chrShown = '', chrToken = 0;
+function loadImg(src) { return new Promise(res => { const im = new Image(); im.onload = () => (im.decode ? im.decode().catch(()=>{}) : Promise.resolve()).then(() => res(im)); im.onerror = () => res(null); im.src = BASE + src; }); }
+async function showChar(c, emo) {
+  const look = lookOf(c, emo); if (!look || !look.layers.length) { hideChar(); return; }
+  const key = look.layers.map(l => l[0]).join('|'); const el = $('chr');
+  el.style.height = Math.min(95, Math.max(30, look.h || 80)) + '%';
+  if (key === chrKey && chrShown === key) { el.classList.remove('hidden'); return; }
+  const tok = ++chrToken; chrKey = key;
+  const imgs = await Promise.all(look.layers.map(l => loadImg(l[0])));   // wait for EVERY layer before showing
+  if (tok !== chrToken) return;
+  const W = look.canvas ? look.canvas[0] : Math.max(...look.layers.map((l, i) => l[2] || (imgs[i] ? imgs[i].naturalWidth : 1)));
+  const H = look.canvas ? look.canvas[1] : Math.max(...look.layers.map((l, i) => l[3] || (imgs[i] ? imgs[i].naturalHeight : 1)));
+  el.style.aspectRatio = W + ' / ' + H; el.style.width = 'auto';
+  el.replaceChildren(...imgs.map((im, i) => { if (!im) return document.createComment('x'); const l = look.layers[i];
+    const w = (l[2] || im.naturalWidth) / W * 100, h = (l[3] || im.naturalHeight) / H * 100;
+    im.style.width = w + '%'; im.style.height = h + '%';
+    im.style.left = (l.length > 4 ? l[4] / W * 100 : (100 - w) / 2) + '%'; im.style.top = (l.length > 5 ? l[5] / H * 100 : (100 - h) / 2) + '%'; return im; }));
+  chrShown = key;
+  el.classList.remove('hidden');
+}
+function hideChar() { chrToken++; $('chr').classList.add('hidden'); }
+
+// Preload every picture an episode can show, so nothing pops in half-drawn.
+function episodeAssets(epId) {
+  const out = new Set(), emos = {};
+  for (const [id, n] of Object.entries(S.nodes)) {
+    const sc = S.scenes[id.split(':')[0]]; if (!sc || sc.episode !== epId) continue;
+    if (S.locations[sc.location]) out.add(S.locations[sc.location]);
+    if (n.cut) (S.cutscenes[n.cut] || []).forEach(x => out.add(x));
+    if (n.who != null && S.characters[n.who]) (emos[n.who] ||= new Set()).add(n.emo ?? 0);
+  }
+  for (const [who, es] of Object.entries(emos)) {
+    const c = S.characters[who];
+    if (c.skin) c.skin.slots.forEach(sl => { if (sl.t !== 6 || es.has(sl.k)) sl.l.forEach(l => out.add(l[0])); });
+    else for (const sp of [c.sprites, ...Object.values((c.wv || {}).map || {})]) es.forEach(e => { const im = sp[String(e)] || sp['0']; if (im) out.add(im); });
+  }
+  return [...out];
+}
+async function preloadEpisode(epId) {
+  const list = episodeAssets(epId); if (!list.length) return;
+  const ld = $('load'), bar = $('loadBar'); let done = 0; ld.classList.remove('hide'); bar.style.width = '0';
+  const ei = S.episodes.findIndex(e => e.id === epId); if (ei >= 0) ld.firstElementChild.textContent = `${L('Эпизод {0}', ei + 1)}. ${tx(S.episodes[ei].title).replace(/^(Эпизод|Episode)\s*\d+\.?\s*/i, '')}`;
+  const queue = list.slice();
+  async function worker() { while (queue.length) { const src = queue.shift(); try { await fetch(BASE + src, { cache: 'force-cache' }).then(r => r.blob()); } catch (e) {} bar.style.width = (++done / list.length * 100) + '%'; } }
+  await Promise.all(Array.from({ length: 6 }, worker));
+  ld.classList.add('hide');
+}
+
+function showLine(n) {
+  const who = n.who, nm = speakerName(who), narr = isNarr(who);
+  $('box').classList.remove('hide','narr','hint');
+  if (narr) $('box').classList.add(nm === 'Подсказка' || nm === 'Tutorial' ? 'hint' : 'narr');
+  $('name').textContent = narr ? '' : nm;
+  $('text').innerHTML = html(tx(n.t));
+  $('text').style.fontStyle = n.i ? 'italic' : '';
+  const c = S.characters[who];
+  if (!narr && c) showChar(c, n.emo ?? 0); else hideChar();
+}
+
+function pickNext(ids) {
+  for (const id of ids) { const t = S.nodes[id]; if (!t) continue; if (t.k === 'cond' || t.if) { if (test(t.if)) return id; } else return id; }
+  return null;
+}
+
+function save() { localStorage.setItem(SAVE_KEY, JSON.stringify({ cur, V, scene: curScene, ep: curEpisodeIndex(), started: true })); }
+
+async function play(id) { const sc = S.scenes[String(id).split(':')[0]]; if (sc) await preloadEpisode(sc.episode); step(id); }
+async function step(id) {
+  let guard = 0;
+  while (id && guard++ < 5000) {
+    const n = S.nodes[id]; if (!n) { console.warn('missing', id); break; }
+    BACK = (S.nodes[cur] || {}).back || null; cur = id; enterScene(id.split(':')[0]);
+    switch (n.k) {
+      case 'speech': case 'notice': case 'epname': case 'item':
+        if (n.do) run(n.do);
+        if (!tx(n.t).trim()) { id = pickNext(n.n); continue; }   // empty system lines are skipped
+        if (n.k === 'notice') { await toast(tx(n.t)); id = pickNext(n.n); continue; }
+        showLine(n); save(); await tap(); id = pickNext(n.n); continue;
+      case 'choice': {
+        showLine(n); save();
+        const opts = n.n.map(o => [o, S.nodes[o]]).filter(([, o]) => o && test(o.if));
+        const wd = wardrobeOf(opts);
+        id = await (wd ? chooseLook(opts, wd) : choose(opts)); continue;
+      }
+      case 'cutscene': {
+        if (n.do) run(n.do);
+        const imgs = S.cutscenes[n.cut] || [];
+        for (const im of imgs) { await showCut(im); }
+        id = pickNext(n.n); continue;
+      }
+      case 'branch': id = pickNext(n.n); continue;
+      case 'enter': {          // the player types a name (hero, pet, blog...)
+        if (n.do) run(n.do);
+        const key = ((n.do || '').match(/Enter\.(_\w+_)/) || [])[1];
+        if (key) { const v = await askName(key); V['Enter.' + key] = v; if (/^_cname_$/i.test(key)) localStorage.setItem('series:name', v); save(); }
+        id = pickNext(n.n); continue;
+      }
+      default:
+        if (n.do) run(n.do);
+        id = pickNext(n.n);
+    }
+  }
+  finishEpisode();
+}
+
+function tap() { return new Promise(r => { waiting = r; }); }
+function choose(opts) {
+  return new Promise(r => {
+    const box = $('choices'); box.innerHTML = '';
+    if (opts.some(([, o]) => o.premium) && !localStorage.getItem('series:tip:prem')) {
+      localStorage.setItem('series:tip:prem', '1');
+      const t = document.createElement('div'); t.className = 'tip';
+      t.innerHTML = '💎 ' + L('Золотой вариант — особый выбор за кристаллы: он открывает редкие сцены. У тебя {0} 💎.', Econ.crystals());
+      box.appendChild(t);
+    }
+    for (const [oid, o] of opts) {
+      const b = document.createElement('button'), pkey = STORY + ':' + oid, owned = o.premium && Econ.premiumOwned(pkey);
+      b.innerHTML = html(optLabel(o, opts.findIndex(x => x[0] === oid))) + (o.premium ? `<span class="gem">${owned ? '✓' : '💎 ' + Econ.PREMIUM_PRICE}</span>` : '');
+      if (o.premium) b.className = 'prem';
+      b.onclick = async ev => {
+        ev.stopPropagation();
+        if (o.premium && !Econ.premiumOwned(pkey)) {
+          if (!Econ.canSpend(Econ.PREMIUM_PRICE) && !(await UI.noCrystals(Econ.PREMIUM_PRICE))) return;
+          if (!Econ.buyPremium(pkey, Econ.PREMIUM_PRICE)) return;
+        }
+        if (o.exit) { location.href = 'index.html'; return; }   // e.g. "No" on the 18+ question leaves the story
+        Meta.choice(!!o.premium); shardCheck(oid); achChips();
+        box.innerHTML = ''; if (o.do) run(o.do); r(pickNext(o.n));
+      };
+      box.appendChild(b);
+    }
+  });
+}
+
+// Appearance picks (race, hair, outfit): the options set a Wardrobe.* variable. Show the hero wearing each option.
+function wardrobeVal(id, depth = 0) {
+  const n = S.nodes[id]; if (!n || depth > 5) return null;
+  const m = /V\["(Wardrobe\.[^"]+)"\]\s*=\s*(\d+)/.exec(n.do || '');
+  if (m) return { v: m[1], val: +m[2] };
+  if (n.k === 'option' && n.do) return null;
+  return n.n && n.n.length === 1 ? wardrobeVal(n.n[0], depth + 1) : null;
+}
+function wardrobeOf(opts) {
+  const ws = opts.map(([oid]) => wardrobeVal(oid));
+  if (!ws.length || ws.some(w => !w) || ws.some(w => w.v !== ws[0].v)) return null;
+  const who = Object.keys(S.characters).find(k => { const c = S.characters[k]; return c.skin && Object.values(c.skin.vars).includes(ws[0].v); });
+  return who ? { who, ws } : null;
+}
+function optLabel(o, k) { const t = o && o.t ? tx(o.t).replace(/^\[premium\]/i, '').trim() : ''; return t || L('Вариант {0}', k + 1); }
+function chooseLook(opts, wd) {
+  return new Promise(r => {
+    const box = $('choices'), c = S.characters[wd.who]; let k = 0;
+    const draw = () => {
+      const [oid, o] = opts[k], w = wd.ws[k], pkey = STORY + ':' + oid, prem = o.premium && !Econ.premiumOwned(pkey);
+      const old = V[w.v]; V[w.v] = w.val; showChar(c, 0); V[w.v] = old;
+      box.innerHTML = `<div class="look"><button class="arr" id="lkL">‹</button><div class="lbl">${html(optLabel(o, k))}<small>${L('{0} из {1}', k + 1, opts.length)}</small></div><button class="arr" id="lkR">›</button></div>
+        <button id="lkOk" class="${prem ? 'prem' : ''}" style="text-align:center">${L('Выбрать')}${prem ? ` <span class="gem">💎 ${Econ.PREMIUM_PRICE}</span>` : ''}</button>`;
+      $('lkL').onclick = ev => { ev.stopPropagation(); k = (k + opts.length - 1) % opts.length; draw(); };
+      $('lkR').onclick = ev => { ev.stopPropagation(); k = (k + 1) % opts.length; draw(); };
+      $('lkOk').onclick = async ev => {
+        ev.stopPropagation();
+        if (prem) { if (!Econ.canSpend(Econ.PREMIUM_PRICE) && !(await UI.noCrystals(Econ.PREMIUM_PRICE))) return; if (!Econ.buyPremium(pkey, Econ.PREMIUM_PRICE)) return; }
+        Meta.choice(!!o.premium); Meta.look(STORY, wd.who, speakerName(wd.who), tx(o.t) ? optLabel(o, k) : (speakerName(wd.who) + ': ' + L('образ {0}', k + 1))); achChips();
+        box.innerHTML = ''; if (o.do) run(o.do); r(o.k === 'option' ? pickNext(o.n) : oid);
+      };
+    };
+    draw();
+  });
+}
+function showCut(src) {
+  galleryMark(src);
+  return new Promise(r => { const c = $('cut'); c.style.backgroundImage = `url(${BASE + src})`; c.style.display = 'block';
+    c.onclick = ev => { ev.stopPropagation(); c.style.display = 'none'; r(); }; });
+}
+function toast(t) {
+  return new Promise(r => { const el = $('toast'); el.textContent = t; el.style.display = 'block'; setTimeout(() => { el.style.display = 'none'; r(); }, 1800); });
+}
+$('stage').addEventListener('click', () => { if (waiting) { const w = waiting; waiting = null; w(); } });
+
+function menu(html_) { const m = $('menu'); m.innerHTML = html_; m.classList.remove('hide'); }
+function closeMenu() { $('menu').classList.add('hide'); }
+function title() { return tx(S.title) || S.id; }
+const toStory = () => { location.href = 'index.html#story=' + encodeURIComponent(STORY); };
+function showMenu() {
+  menu(`<h1>${title()}</h1><p>${L('Эпизод {0} из {1}', curEpisodeIndex() + 1, S.episodes.length)}</p>
+    <button id="mCont">${L('Продолжить')}</button>
+    <div id="mLang" style="margin:4px 0 8px;width:80%"><div style="opacity:.75;font-size:14px;margin-bottom:6px">${L('Язык истории')}</div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">${I18N.LANGS.filter(l => S.languages.includes(l)).map(l => `<button data-l="${l}" class="sec" style="width:100%;margin:0;padding:11px 2px;font-size:14px;font-weight:600;white-space:nowrap${l === lang ? ';background:#ff5a8a;color:#fff' : ''}">${I18N.NAMES[l] || l.toUpperCase()}</button>`).join('')}</div></div>
+    <button id="mStory" class="sec">${L('К истории')}</button>
+    <button id="mCat" class="sec">🏠 ${L('На главную')}</button>`);
+  $('mCont').onclick = closeMenu;
+  $('mStory').onclick = toStory;
+  $('mCat').onclick = () => { location.href = 'index.html'; };
+  $('mLang').querySelectorAll('button[data-l]').forEach(b => b.onclick = async () => { await setLang(b.dataset.l); localStorage.setItem('series:storylang:' + STORY, lang); if (cur && S.nodes[cur].t) showLine(S.nodes[cur]); showMenu(); });
+}
+// Start an episode: costs a ticket (the first episode is free, VIP is unlimited).
+async function startEpisode(ep, vars) {
+  closeMenu();
+  if (!Econ.canRead(ep) && !(await UI.noTickets())) { toStory(); return; }
+  if (!Econ.spendRead(ep)) { toStory(); return; }
+  V = vars ? JSON.parse(JSON.stringify(vars)) : JSON.parse(JSON.stringify(S.vars)); CP = {}; curScene = null; $('choices').innerHTML = '';
+  localStorage.setItem(SAVE_KEY, JSON.stringify({ cur: S.episodes[ep].start, V, scene: null, ep, started: true }));
+  play(S.episodes[ep].start);
+}
+function curEpisodeIndex() { const sc = S.scenes[curScene]; const id = sc ? sc.episode : 0; const i = S.episodes.findIndex(e => e.id === id); return i < 0 ? 0 : i; }
+async function finishEpisode() {
+  if (music) music.pause();
+  hideChar(); $('box').classList.add('hide');
+  const i = curEpisodeIndex(), next = i + 1 < S.episodes.length ? i + 1 : -1;
+  Prog.set(STORY, i + 1);
+  const reward = Econ.episodeDone(STORY, i);
+  Meta.episodeDone(STORY, i, next < 0); if (next < 0) shardCheck('end');
+  const fresh = Meta.takeFresh(), shN = S.meta ? S.meta.shards.length : 0;
+  const achHtml = fresh.length ? `<div class="ach">${fresh.map(a => `<div>${a.icon} <b>${a.title}</b> · ${a.desc}</div>`).join('')}</div>` : '';
+  const relList = Meta.rels(STORY, V, S).filter(r => r.v > 0).sort((a, b) => b.v - a.v).slice(0, 3);
+  const relHtml = relList.length ? `<div class="rels">${relList.map(r => `<div>♥ ${(r.ru ? latinName(r.ru) : r.name)}<i style="width:${Math.min(100, r.v * 12)}px"></i> ${r.v}</div>`).join('')}</div>` : '';
+  localStorage.setItem(SAVE_KEY, JSON.stringify(next >= 0 ? { cur: S.episodes[next].start, V, scene: null, ep: next, started: false } : { done: true, V }));
+  if (!Econ.vip()) await UI.showAd(false);   // interstitial between episodes
+  const rate = `<div class="rate"><span>${L('Как тебе эпизод?')}</span><button id="lkUp" class="${Social.like(STORY, i) === 1 ? 'on' : ''}">👍</button><button id="lkDn" class="${Social.like(STORY, i) === -1 ? 'on' : ''}">👎</button><button id="lkFav" class="${Social.isFav(STORY) ? 'on' : ''}">${Social.isFav(STORY) ? '♥' : '♡'}</button></div>`;
+  const stats = `<div class="stat"><div><b>${reward ? '+' + reward + ' 💎' : '✓'}</b>${L('награда')}</div><div><b>${i + 1}/${S.episodes.length}</b>${L('эпизодов')}</div>${shN ? `<div><b>✦ ${Meta.shardCount(STORY)}/${shN}</b>${L('осколков')}</div>` : ''}</div>`;
+  if (next >= 0) {
+    const cost = Econ.isFree(next) ? (Econ.vip() ? 'VIP' : L('бесплатно')) : '🎫 1';
+    menu(`<p>${title()}</p><h1>${L('Эпизод {0} пройден!', i + 1)}</h1>${stats}${achHtml}${relHtml}${rate}
+      <button id="mNext">${L('Эпизод {0}', next + 1)} · ${cost}</button>
+      ${!Econ.isFree(next) && Econ.tickets() === 0 ? `<p class="small" id="mWait">${L('Следующий эпизод откроется через')} <b id="mTimer"></b></p><button id="mAd" class="ad">▶ ${L('Реклама: открыть сейчас')}</button><button id="mCr">💎 ${Econ.SKIP_PRICE}: ${L('открыть сейчас')}</button>` : ''}
+      <div class="row2"><button id="mStory" class="sec">${L('К истории')}</button><button id="mHome" class="sec">🏠 ${L('На главную')}</button></div>
+      ${!Econ.vip() && !Econ.isFree(next) && Econ.tickets() ? `<p class="small">${L('Билетов: {0} · VIP — без ожидания', Econ.tickets())}</p>` : ''}`);
+    if ($('mTimer')) UI.liveTimer($('mTimer'));
+    if ($('mCr')) $('mCr').onclick = async () => { if (await UI.skipWithCrystals()) finishCardRefresh(); };
+    $('mNext').onclick = () => startEpisode(next, V);
+    if ($('mAd')) $('mAd').onclick = async () => { await UI.rewardTicket(); finishCardRefresh(); };
+    $('mStory').onclick = toStory;
+  } else {
+    const endFlag = await fetch('catalog.json').then(r => r.json()).then(c => ((Array.isArray(c) ? c : c.stories || []).find(x => x.id === STORY) || {}).end).catch(() => null);
+    const endTitle = endFlag === 'cont' ? L('Продолжение следует') : endFlag === 'season' ? L('Сезон 1 завершён') : L('История пройдена!');
+    menu(`<p>${title()}</p><h1>${endTitle}</h1>${stats}${achHtml}${relHtml}${rate}<button id="mCat">${L('Выбрать новую историю')}</button><button id="mAgain" class="sec">${L('Пройти заново')}</button><button id="mHome" class="sec">🏠 ${L('На главную')}</button>`);
+    $('mCat').onclick = () => { location.href = 'index.html'; };
+    $('mAgain').onclick = () => { localStorage.removeItem('series:prog:' + STORY); startEpisode(0); };
+  }
+  if ($('mHome')) $('mHome').onclick = () => { location.href = 'index.html'; };
+  const bindRate = () => {
+    $('lkUp').onclick = () => { const v = Social.setLike(STORY, i, 1); $('lkUp').classList.toggle('on', v === 1); $('lkDn').classList.remove('on'); };
+    $('lkDn').onclick = () => { const v = Social.setLike(STORY, i, -1); $('lkDn').classList.toggle('on', v === -1); $('lkUp').classList.remove('on'); };
+    $('lkFav').onclick = () => { const on = Social.toggleFav(STORY); $('lkFav').classList.toggle('on', on); $('lkFav').textContent = on ? '♥' : '♡'; };
+  };
+  bindRate();
+  function finishCardRefresh() { ['mAd', 'mCr', 'mWait'].forEach(k => $(k) && $(k).remove()); }
+}
+$('btnMenu').onclick = ev => { ev.stopPropagation(); showMenu(); };
+UI.hud($('hud'));
+
+// Story text in another language: inline t[lang], else overlay stories/<id>/lang/<lang>.json (ru text -> translation).
+async function setLang(l) { lang = l; OV = {}; if (l !== 'ru' && (S.overlays || []).includes(l)) { try { OV = await fetch(BASE + 'lang/' + l + '.json').then(r => r.ok ? r.json() : {}); } catch (e) { OV = {}; } } }
+fetch(BASE + 'story.json').then(r => r.json()).then(async j => {
+  S = j; S.languages = S.languages || ['ru'];
+  const want_ = S.languages.includes(lang) ? lang : S.languages.includes(I18N.lang) ? I18N.lang : S.languages.includes('en') && I18N.lang !== 'ru' ? 'en' : S.languages[0];
+  await setLang(want_); document.title = title();
+  Meta.startStory(STORY); setTimeout(achChips, 800);
+  const qep = qs.get('ep'), sv = Prog.save(STORY);
+  const want = qep !== null ? Math.min(+qep, S.episodes.length - 1) : null;
+  if (sv && !sv.done && sv.started && (want === null || want === sv.ep)) {      // resume inside an episode, free
+    V = sv.V; curScene = null; play(sv.cur);
+  } else if (want === 0 || !sv || (sv.done && (want ?? Prog.get(STORY)) >= S.episodes.length)) startEpisode(want ?? 0);
+  else startEpisode(Math.min(want ?? sv.ep ?? Prog.get(STORY), S.episodes.length - 1), sv.V);   // also continues a finished story when new episodes came out
+});
+</script>
+</body>
+</html>

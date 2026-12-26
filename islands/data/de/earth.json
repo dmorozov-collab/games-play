@@ -1,0 +1,2961 @@
+{
+ "lessons": [
+  {
+   "title": "Das Innere des Planeten",
+   "items": [
+    {
+     "id": "core",
+     "e": "🔥",
+     "name": "Erdkern",
+     "fact": "Im Zentrum der Erde liegt ein Kern aus Eisen und Nickel. Der äußere Kern ist flüssig, der innere fest, obwohl er so heiß ist wie die Oberfläche der Sonne.",
+     "qs": [
+      {
+       "q": "Woraus besteht der Erdkern hauptsächlich?",
+       "a": "Aus Eisen und Nickel",
+       "w": [
+        "Aus Gestein und Sand",
+        "Aus Eis",
+        "Aus Gold"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum ist der innere Erdkern fest, obwohl er über 5.000 °C heiß ist?",
+       "a": "Ein gewaltiger Druck presst ihn zusammen",
+       "w": [
+        "Es gibt dort keinen Sauerstoff",
+        "Der Ozean kühlt ihn",
+        "Er besteht aus Diamant"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welcher Kern der Erde ist flüssig?",
+       "a": "Der äußere",
+       "w": [
+        "Der innere",
+        "Beide",
+        "Keiner"
+       ],
+       "x": "Flüssiges Eisen strömt im äußeren Kern und erzeugt das Magnetfeld. Der innere Kern ist fest.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wer entdeckte 1936, dass die Erde einen festen inneren Kern hat?",
+      "a": "Inge Lehmann",
+      "w": [
+       "Marie Curie",
+       "Alfred Wegener",
+       "Charles Richter"
+      ],
+      "x": "Die dänische Seismologin Inge Lehmann bemerkte schwache Erdbebenwellen, wo es „keine“ hätte geben dürfen. Sie erklärte sie als Spiegelungen an einem festen Kern im flüssigen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "crust",
+     "e": "🪨",
+     "name": "Erdkruste",
+     "fact": "Die Kruste ist die dünnste Schicht der Erde: 5–10 km unter den Ozeanen und bis zu 70 km unter Gebirgen. Darunter liegt der Mantel.",
+     "qs": [
+      {
+       "q": "Welche Schicht der Erde ist die dünnste?",
+       "a": "Die Kruste",
+       "w": [
+        "Der Mantel",
+        "Der äußere Kern",
+        "Der innere Kern"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo wurde das tiefste Bohrloch der Welt, über 12 km tief, gebohrt?",
+       "a": "Auf der Halbinsel Kola in Russland",
+       "w": [
+        "In der Sahara",
+        "In der Antarktis",
+        "Auf Hawaii"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wo ist die Erdkruste dicker?",
+       "a": "Unter Gebirgen",
+       "w": [
+        "Unter dem Ozean",
+        "Unter Flüssen",
+        "Überall gleich"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welchen Teil des Weges zum Erdmittelpunkt schaffte die Kola-Bohrung?",
+      "a": "Etwa 0,2 %",
+      "w": [
+       "Etwa 2 %",
+       "Etwa 10 %",
+       "Etwa ein Viertel"
+      ],
+      "x": "Die Bohrung erreichte 1989 eine Tiefe von 12.262 m, der Erdmittelpunkt liegt aber rund 6.370 km tief. Unten herrschten 180 °C statt der erwarteten 100 °C, und man hörte auf zu bohren.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "plates",
+     "e": "🧩",
+     "name": "Platten und Pangaea",
+     "fact": "Die Erdkruste ist in Platten zerbrochen, die sich langsam bewegen. Vor etwa 300 Millionen Jahren waren alle Kontinente im Superkontinent Pangaea vereint.",
+     "qs": [
+      {
+       "q": "Wie hieß der alte Superkontinent, aus dem alle Kontinente hervorgingen?",
+       "a": "Pangaea",
+       "w": [
+        "Atlantis",
+        "Hyperborea",
+        "Lemuria"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher deutsche Forscher schlug 1912 vor, dass die Kontinente wandern?",
+       "a": "Alfred Wegener",
+       "w": [
+        "Isaac Newton",
+        "Charles Darwin",
+        "Galileo Galilei"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was entsteht, wenn zwei Kontinentalplatten zusammenstoßen?",
+       "a": "Gebirge",
+       "w": [
+        "Flüsse",
+        "Wüsten",
+        "Atolle"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie schnell bewegen sich die Erdplatten?",
+      "a": "Ein paar Zentimeter im Jahr",
+      "w": [
+       "Ein paar Meter am Tag",
+       "Einen Kilometer im Jahr",
+       "Sie bewegen sich nicht"
+      ],
+      "x": "Die Platten kriechen etwa so schnell, wie unsere Fingernägel wachsen. Der Atlantik wird jedes Jahr ein paar Zentimeter breiter, und in Jahrmillionen macht das Tausende Kilometer aus.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "magfield",
+     "e": "🧲",
+     "name": "Magnetfeld",
+     "fact": "Flüssiges Eisen im äußeren Kern erzeugt das Magnetfeld der Erde. Es schützt den Planeten vor dem Sonnenwind und lenkt die Kompassnadel.",
+     "qs": [
+      {
+       "q": "Wohin zeigt eine Kompassnadel?",
+       "a": "Nach Norden",
+       "w": [
+        "Immer zur Sonne",
+        "Zum nächsten Berg",
+        "Zum Äquator"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was schützt die Erde vor dem Sonnenwind?",
+       "a": "Das Magnetfeld",
+       "w": [
+        "Der Mond",
+        "Die Wolken",
+        "Die Ozeane"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Tiere finden ihren Weg mit dem Magnetfeld der Erde?",
+       "a": "Zugvögel",
+       "w": [
+        "Maulwürfe",
+        "Fliegen",
+        "Hauskatzen"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was passiert von Zeit zu Zeit mit den magnetischen Polen der Erde?",
+      "a": "Sie tauschen die Plätze",
+      "w": [
+       "Sie verschwinden für immer",
+       "Sie wandern zum Äquator",
+       "Nichts, sie ändern sich nie"
+      ],
+      "x": "Der magnetische Nord- und Südpol tauschen alle paar Hunderttausend Jahre die Plätze, zuletzt vor etwa 780.000 Jahren. Das ist in der Lava am Meeresboden festgehalten.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "age",
+     "e": "⏳",
+     "name": "Alter der Erde",
+     "fact": "Die Erde ist etwa 4,5 Milliarden Jahre alt. Ihr Alter wird am Zerfall radioaktiver Elemente in Gesteinen und Meteoriten gemessen.",
+     "qs": [
+      {
+       "q": "Wie alt ist die Erde ungefähr?",
+       "a": "4,5 Milliarden Jahre",
+       "w": [
+        "6.000 Jahre",
+        "4,5 Millionen Jahre",
+        "45 Milliarden Jahre"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie bestimmen Forscher das Alter uralter Gesteine?",
+       "a": "Am Zerfall radioaktiver Elemente",
+       "w": [
+        "An ihrer Farbe",
+        "An ihrem Geruch",
+        "An ihrem Gewicht"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In welchen Schichten lesen Geologen die Geschichte der Erde?",
+       "a": "In Gesteinsschichten",
+       "w": [
+        "In Wolkenschichten",
+        "In Wellen auf dem Wasser",
+        "In Reifenspuren"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wo wurden die ältesten Kristalle der Erde, etwa 4,4 Milliarden Jahre alt, gefunden?",
+      "a": "In Australien",
+      "w": [
+       "In Grönland",
+       "In Kanada",
+       "In der Antarktis"
+      ],
+      "x": "Winzige Zirkonkristalle aus den Jack Hills in Westaustralien sind die ältesten bekannten Stücke der Erde. Sie deuten darauf hin, dass es auf dem Planeten sehr früh Wasser gab.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "mohs",
+     "e": "💎",
+     "name": "Mohs-Skala",
+     "fact": "Die Mohs-Skala ordnet die Härte von Mineralen von 1 bis 10: Jedes Mineral ritzt die darunter. Talk hat 1, Diamant 10.",
+     "qs": [
+      {
+       "q": "Was misst die Mohs-Skala?",
+       "a": "Die Härte von Mineralen",
+       "w": [
+        "Die Stärke von Erdbeben",
+        "Die Windstärke",
+        "Die Helligkeit von Sternen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Mineral ist auf der Mohs-Skala das weichste?",
+       "a": "Talk",
+       "w": [
+        "Quarz",
+        "Granit",
+        "Topas"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche Nummer hat der Diamant auf der Mohs-Skala?",
+       "a": "10",
+       "w": [
+        "1",
+        "5",
+        "100"
+       ],
+       "x": "Er ist das härteste natürliche Mineral. Talk hat Nummer 1, ihn ritzt schon ein Fingernagel. Mohs selbst kam aus Gernrode im Harz.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welches dieser Minerale der Mohs-Skala ritzt Fensterglas?",
+      "a": "Quarz",
+      "w": [
+       "Talk",
+       "Gips",
+       "Calcit"
+      ],
+      "x": "Glas hat eine Härte von etwa 5,5. Quarz (7) ritzt es, Gips (2), Calcit (3) und Talk (1) nicht. Darum zerkratzt Sand, der meist aus Quarz besteht, Fenster und Brillen.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Vulkane",
+   "items": [
+    {
+     "id": "ringoffire",
+     "e": "🌋",
+     "name": "Pazifischer Feuerring",
+     "fact": "Rund um den Pazifik zieht sich der Feuerring, ein etwa 40.000 km langer Gürtel aus Vulkanen und Erdbeben.",
+     "qs": [
+      {
+       "q": "Um welchen Ozean zieht sich der Feuerring?",
+       "a": "Um den Pazifik",
+       "w": [
+        "Um den Atlantik",
+        "Um den Indischen Ozean",
+        "Um das Nordpolarmeer"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher Teil der aktiven Vulkane der Erde liegt im Pazifischen Feuerring?",
+       "a": "Etwa drei Viertel",
+       "w": [
+        "Etwa ein Zehntel",
+        "Etwa die Hälfte",
+        "Alle"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welcher berühmte Vulkan am Feuerring ist der höchste Berg Japans?",
+       "a": "Der Fuji",
+       "w": [
+        "Der Ätna",
+        "Der Vesuv",
+        "Der Teide"
+       ],
+       "x": "Er ist 3.776 Meter hoch und brach zuletzt 1707 aus. Der Feuerring umgibt den Pazifik.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Warum gibt es entlang des Pazifischen Feuerrings so viele Vulkane?",
+      "a": "Ozeanplatten tauchen unter benachbarte Platten ab",
+      "w": [
+       "Das Klima ist heißer",
+       "Die Luft ist dünner",
+       "Dort fallen Meteoriten"
+      ],
+      "x": "Eine schwere Ozeanplatte taucht unter ihre Nachbarin ab und schmilzt in der Tiefe. Die Schmelze steigt auf und speist die Vulkane Japans, Kamtschatkas, der Anden und Alaskas.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "krakatoa",
+     "e": "💥",
+     "name": "Krakatau",
+     "fact": "1883 explodierte der Vulkan Krakatau in Indonesien so heftig, dass der größte Teil der Insel verschwand. Es war das lauteste Geräusch der überlieferten Geschichte.",
+     "qs": [
+      {
+       "q": "In welchem Land liegt der Vulkan Krakatau?",
+       "a": "In Indonesien",
+       "w": [
+        "In Italien",
+        "In Island",
+        "In Mexiko"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wofür ist der Ausbruch des Krakatau 1883 berühmt?",
+       "a": "Für das lauteste Geräusch der Geschichte",
+       "w": [
+        "Er schuf einen neuen Kontinent",
+        "Er verdunkelte ein Jahr lang die Sonne",
+        "Er geschah unter der Antarktis"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie heißt die Vulkaninsel, die an der Stelle des Krakatau wuchs?",
+       "a": "Anak Krakatau",
+       "w": [
+        "Sumatra",
+        "Tambora",
+        "Surtsey"
+       ],
+       "x": "Das heißt auf Indonesisch „Kind des Krakatau“. Sie stieg 1927 aus dem Meer.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie weit war die Explosion des Krakatau zu hören?",
+      "a": "Fast 4.800 km",
+      "w": [
+       "50 km",
+       "500 km",
+       "50.000 km"
+      ],
+      "x": "Das Donnern hörte man auf der Insel Rodrigues im Indischen Ozean, 4.800 km entfernt, und hielt es für Kanonenschüsse. Die Druckwelle umrundete den Planeten mehrmals.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "maunakea",
+     "e": "🏔️",
+     "name": "Mauna Kea",
+     "fact": "Der Mauna Kea ist ein ruhender Vulkan auf Hawaii. Von seinem Fuß am Meeresboden bis zum Gipfel misst er über 10.000 m – mehr als der Everest.",
+     "qs": [
+      {
+       "q": "Auf welchen Inseln steht der Vulkan Mauna Kea?",
+       "a": "Auf Hawaii",
+       "w": [
+        "Auf den Kanaren",
+        "Auf den Kurilen",
+        "Auf den Malediven"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum nennt man den Mauna Kea manchmal höher als den Everest?",
+       "a": "Wenn man ihn von seinem Fuß am Meeresboden misst",
+       "w": [
+        "Sein Gipfel liegt höher",
+        "Er wächst 10 m im Jahr",
+        "Wegen der Wolken"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was fällt im Winter auf den Gipfel des Mauna Kea auf Hawaii?",
+       "a": "Schnee",
+       "w": [
+        "Wüstensand",
+        "Kokosnüsse",
+        "Vulkanglas"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welcher Vulkan auf Hawaii ist nach Volumen der größte aktive Vulkan der Erde?",
+      "a": "Mauna Loa",
+      "w": [
+       "Kīlauea",
+       "Mauna Kea",
+       "Haleakalā"
+      ],
+      "x": "Der Mauna Loa ist der Nachbar des Mauna Kea, ein riesiger „Schildvulkan“ aus dünnflüssiger Lava. 2022 brach er zum ersten Mal seit 38 Jahren aus.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "paricutin",
+     "e": "🌽",
+     "name": "Parícutin",
+     "fact": "Der Vulkan Parícutin entstand 1943 mitten in einem Maisfeld in Mexiko. Zum ersten Mal konnten Forscher das Leben eines Vulkans vom ersten Tag an beobachten.",
+     "qs": [
+      {
+       "q": "Wo entstand 1943 der Vulkan Parícutin?",
+       "a": "In einem Maisfeld",
+       "w": [
+        "Auf dem Grund eines Sees",
+        "Mitten in einer Stadt",
+        "Auf einem Gletscher"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Land liegt der Vulkan Parícutin?",
+       "a": "In Mexiko",
+       "w": [
+        "In Chile",
+        "In Japan",
+        "In Italien"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer sah als Erster, wie der Vulkan Paricutín entstand?",
+       "a": "Ein Bauer",
+       "w": [
+        "Ein Geologe",
+        "Ein Pilot",
+        "Ein Priester"
+       ],
+       "x": "Dionisio Pulido arbeitete auf seinem Maisfeld, als der Boden aufriss und Rauch mit Schwefelgeruch herauskam.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie hoch wuchs der Parícutin in seinem ersten Jahr?",
+      "a": "Über 300 m",
+      "w": [
+       "3 m",
+       "30 m",
+       "3 km"
+      ],
+      "x": "Der Bauer Dionisio Pulido sah, wie sich in seinem Feld ein Spalt öffnete und Rauch herausquoll. Der Vulkan war 9 Jahre aktiv und begrub zwei Dörfer, aber niemand starb durch die Lava.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "iceland",
+     "e": "🇮🇸",
+     "name": "Vulkane Islands",
+     "fact": "Island liegt auf dem Mittelatlantischen Rücken, wo zwei Platten auseinanderdriften. 2010 legte die Asche eines seiner Vulkane den Flugverkehr in Europa lahm.",
+     "qs": [
+      {
+       "q": "Warum blieben 2010 fast eine Woche lang Flugzeuge über Europa am Boden?",
+       "a": "Wegen der Asche eines isländischen Vulkans",
+       "w": [
+        "Wegen eines Hurrikans",
+        "Wegen eines Sonnensturms",
+        "Wegen eines Pilotenstreiks"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum hat Island so viele Vulkane?",
+       "a": "Es liegt dort, wo zwei Platten auseinanderdriften",
+       "w": [
+        "Es liegt nahe am Äquator",
+        "Der Golfstrom heizt es",
+        "Dort fallen Meteoriten"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Womit heizt man auf Island fast alle Häuser?",
+       "a": "Mit Erdwärme",
+       "w": [
+        "Mit Holz und Torf",
+        "Mit Kohle",
+        "Mit Waltran"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was bedeutet der Name des isländischen Vulkans Eyjafjallajökull?",
+      "a": "Inselberggletscher",
+      "w": [
+       "Feuerberg",
+       "Schlafender Riese",
+       "Rauchender Hügel"
+      ],
+      "x": "Eyja heißt Insel, fjalla Berge und jökull Gletscher. Lava brach unter dem Gletscher aus, das Eis schmolz, und feine, glasige Asche schoss hoch in den Himmel.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "lava",
+     "e": "🪨",
+     "name": "Lava und Bims",
+     "fact": "Geschmolzenes Gestein unter der Erde heißt Magma, an der Oberfläche Lava. Beim Abkühlen entstehen Basalt, Bimsstein und schwarzes Vulkanglas, der Obsidian.",
+     "qs": [
+      {
+       "q": "Wie heißt Magma, wenn es an die Oberfläche kommt?",
+       "a": "Lava",
+       "w": [
+        "Granit",
+        "Asche",
+        "Ton"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches vulkanische Gestein schwimmt auf dem Wasser?",
+       "a": "Bimsstein",
+       "w": [
+        "Basalt",
+        "Granit",
+        "Marmor"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt geschmolzenes Gestein, solange es unter der Erde ist?",
+       "a": "Magma",
+       "w": [
+        "Lava",
+        "Asche",
+        "Basalt"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welches Vulkanglas nutzten Menschen früher für sehr scharfe Messer?",
+      "a": "Obsidian",
+      "w": [
+       "Quarz",
+       "Bernstein",
+       "Bimsstein"
+      ],
+      "x": "Obsidian ist Lava, die so schnell abkühlte, dass sie nicht kristallisieren konnte. Seine Kanten sind schärfer als eine Rasierklinge aus Stahl; die Azteken machten daraus Klingen und Spiegel.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Berge, Schluchten und Höhlen",
+   "items": [
+    {
+     "id": "himalaya",
+     "e": "⛰️",
+     "name": "Himalaya",
+     "fact": "Der Himalaya ist das höchste Gebirge der Erde. Er entstand, als Indien mit Asien zusammenstieß, und er wächst noch immer.",
+     "qs": [
+      {
+       "q": "Welches Gebirge ist das höchste der Erde?",
+       "a": "Der Himalaya",
+       "w": [
+        "Die Alpen",
+        "Die Anden",
+        "Die Rocky Mountains"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Warum wächst der Himalaya noch immer?",
+       "a": "Die Indische Platte schiebt sich weiter nach Asien",
+       "w": [
+        "Wegen Vulkanen",
+        "Wegen Schneefällen",
+        "Gletscher bauen ihn auf"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie heißt der Mount Everest in Nepal?",
+       "a": "Sagarmatha",
+       "w": [
+        "Annapurna",
+        "Lhotse",
+        "Chogori"
+       ],
+       "x": "Man übersetzt es mit „Stirn des Himmels“. Die anderen sind ebenfalls Achttausender.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was findet man hoch im Himalaya, sogar nahe dem Gipfel des Everest?",
+      "a": "Versteinerte Meerestiere",
+      "w": [
+       "Dinosaurierknochen",
+       "Meteoritenkrater",
+       "Alte Münzen"
+      ],
+      "x": "Die Gesteine am Gipfel des Everest waren einst der Boden des Urozeans Tethys. Als die Platten zusammenstießen, hob sich der Meeresboden fast 9 km hoch – samt Fossilien.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "andes",
+     "e": "🦙",
+     "name": "Anden",
+     "fact": "Die Anden sind das längste Gebirge an Land: etwa 7.000 km entlang der Westküste Südamerikas.",
+     "qs": [
+      {
+       "q": "Welches Gebirge ist das längste an Land?",
+       "a": "Die Anden",
+       "w": [
+        "Der Himalaya",
+        "Die Alpen",
+        "Die Rocky Mountains"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher ist der höchste Gipfel der Anden und ganz Amerikas?",
+       "a": "Der Aconcagua",
+       "w": [
+        "Der Kilimandscharo",
+        "Der Mont Blanc",
+        "Der Denali"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welcher riesige Vogel kreist über den Anden?",
+       "a": "Der Kondor",
+       "w": [
+        "Der Albatros",
+        "Der Storch",
+        "Der Strauß"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welcher ist der höchste Vulkan der Erde, der in den Anden steht?",
+      "a": "Ojos del Salado",
+      "w": [
+       "Cotopaxi",
+       "Chimborazo",
+       "Aconcagua"
+      ],
+      "x": "Der Ojos del Salado (6.893 m) steht an der Grenze zwischen Chile und Argentinien. Der Aconcagua ist höher, aber kein Vulkan, und der Cotopaxi ist fast 1.000 m niedriger.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "kilimanjaro",
+     "e": "🏔️",
+     "name": "Kilimandscharo",
+     "fact": "Der Kilimandscharo ist der höchste Berg Afrikas (5.895 m). Er ist ein frei stehender ruhender Vulkan mit einer Schneekappe fast am Äquator.",
+     "qs": [
+      {
+       "q": "Auf welchem Kontinent liegt der Kilimandscharo?",
+       "a": "In Afrika",
+       "w": [
+        "In Asien",
+        "In Südamerika",
+        "In Australien"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Land liegt der Kilimandscharo?",
+       "a": "In Tansania",
+       "w": [
+        "In Kenia",
+        "In Äthiopien",
+        "In Ägypten"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was bedeckt den Gipfel des Kilimandscharo, fast am Äquator?",
+       "a": "Eis",
+       "w": [
+        "Wald",
+        "Ein See",
+        "Salz"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was ist der Kilimandscharo seiner Entstehung nach?",
+      "a": "Ein Vulkan",
+      "w": [
+       "Ein Faltengebirge",
+       "Ein Gletscher",
+       "Ein Korallenriff"
+      ],
+      "x": "Der Kilimandscharo besteht aus drei Vulkankegeln. Zuletzt brach er vor Hunderttausenden Jahren aus. 1889 bestiegen ihn als Erste der Leipziger Hans Meyer und der Österreicher Ludwig Purtscheller.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "grandcanyon",
+     "e": "🏜️",
+     "name": "Grand Canyon",
+     "fact": "Der Grand Canyon in Arizona ist etwa 450 km lang und bis zu 1,8 km tief. Der Colorado River hat ihn in Jahrmillionen gegraben.",
+     "qs": [
+      {
+       "q": "Welcher Fluss hat den Grand Canyon gegraben?",
+       "a": "Der Colorado",
+       "w": [
+        "Der Mississippi",
+        "Der Amazonas",
+        "Der Nil"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem US-Bundesstaat liegt der Grand Canyon?",
+       "a": "In Arizona",
+       "w": [
+        "In Alaska",
+        "In Florida",
+        "In New York"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie lang ist der Grand Canyon etwa?",
+       "a": "450 Kilometer",
+       "w": [
+        "45 Kilometer",
+        "5 Kilometer",
+        "4.500 Kilometer"
+       ],
+       "x": "Stellenweise ist er über 1.800 Meter tief. Hinab und wieder hinauf braucht man zu Fuß zwei Tage.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie alt sind die ältesten Gesteine am Grund des Grand Canyon?",
+      "a": "Fast 2 Milliarden Jahre",
+      "w": [
+       "2.000 Jahre",
+       "2 Millionen Jahre",
+       "200 Millionen Jahre"
+      ],
+      "x": "Die Wände des Canyons sind wie Seiten der Erdgeschichte: unten die ältesten Schichten, oben die jüngeren. Die Gesteine am Fluss entstanden vor fast 2 Milliarden Jahren.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sondoong",
+     "e": "🕳️",
+     "name": "Son Doong",
+     "fact": "Son Doong in Vietnam ist die größte Höhle der Welt. Ein ganzer Block Wolkenkratzer hätte darin Platz, und sie hat ihren eigenen Dschungel und eigene Wolken.",
+     "qs": [
+      {
+       "q": "In welchem Land liegt die Höhle Son Doong?",
+       "a": "In Vietnam",
+       "w": [
+        "In Mexiko",
+        "In Russland",
+        "In Slowenien"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was wächst in der Höhle Son Doong?",
+       "a": "Ein echter Dschungel",
+       "w": [
+        "Nur Moos",
+        "Eiskristalle",
+        "Nichts"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welchen Rekord hält die Höhle Son Doong?",
+       "a": "Den größten Höhlengang",
+       "w": [
+        "Die längste Strecke",
+        "Die tiefste Temperatur",
+        "Die höchste Lage"
+       ],
+       "x": "Ein Häuserblock mit 40 Stockwerken würde hineinpassen. Am längsten ist die Mammuthöhle in den USA.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wer fand den Eingang der Höhle Son Doong?",
+      "a": "Ein Einheimischer, der vor einem Unwetter Schutz suchte",
+      "w": [
+       "Französische Soldaten",
+       "Ein japanischer Tourist",
+       "Eine Drohne"
+      ],
+      "x": "Hồ Khanh stieß 1990 auf den Eingang und hörte drinnen einen Fluss, fand ihn aber jahrelang nicht wieder. 2008 entdeckte er ihn erneut, und 2009 erforschten britische Höhlenforscher die Höhle.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "stalactite",
+     "e": "🧊",
+     "name": "Tropfsteine",
+     "fact": "In Kalksteinhöhlen hinterlässt tropfendes Wasser Kalk. Steinerne Eiszapfen, die Stalaktiten, wachsen von der Decke herab, die Stalagmiten wachsen ihnen entgegen.",
+     "qs": [
+      {
+       "q": "Wie heißen die steinernen „Eiszapfen“, die von einer Höhlendecke hängen?",
+       "a": "Stalaktiten",
+       "w": [
+        "Stalagmiten",
+        "Kristallite",
+        "Minarette"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Aus welchem Mineral bestehen Tropfsteine meist?",
+       "a": "Aus Calcit",
+       "w": [
+        "Aus Quarz",
+        "Aus Salz",
+        "Aus Granit"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie heißen die Tropfsteine, die vom Höhlenboden nach oben wachsen?",
+       "a": "Stalagmiten",
+       "w": [
+        "Stalaktiten",
+        "Säulen",
+        "Kristalle"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie schnell wächst ein Stalaktit meist?",
+      "a": "Etwa einen Zentimeter in hundert Jahren",
+      "w": [
+       "Einen Meter im Jahr",
+       "Einen Zentimeter am Tag",
+       "Er wächst nicht"
+      ],
+      "x": "Jeder Tropfen hinterlässt eine hauchdünne Schicht Calcit. Meterlange Tropfsteine brauchen Zehntausende Jahre, darum fasst man sie in Höhlen nicht an: Hautfett stoppt ihr Wachstum.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Flüsse, Seen und Wasserfälle",
+   "items": [
+    {
+     "id": "amazon",
+     "e": "🌊",
+     "name": "Amazonas",
+     "fact": "Der Amazonas führt mehr Wasser als jeder andere Fluss. Er ergießt mehr ins Meer als die nächsten mehreren Flüsse zusammen.",
+     "qs": [
+      {
+       "q": "Welcher Fluss führt das meiste Wasser der Erde?",
+       "a": "Der Amazonas",
+       "w": [
+        "Der Nil",
+        "Die Wolga",
+        "Der Mississippi"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Durch welche Wüste fließt der Nil?",
+       "a": "Durch die Sahara",
+       "w": [
+        "Durch die Gobi",
+        "Durch die Atacama",
+        "Durch die Kalahari"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Für welchen Raubfisch ist der Amazonas berühmt?",
+       "a": "Für den Piranha",
+       "w": [
+        "Für den Hecht",
+        "Für den Wels",
+        "Für die Flunder"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welcher Teil des Flusswassers, das in die Ozeane fließt, kommt aus dem Amazonas?",
+      "a": "Etwa ein Fünftel",
+      "w": [
+       "Etwa ein Hundertstel",
+       "Etwa die Hälfte",
+       "Fast alles"
+      ],
+      "x": "Der Amazonas ergießt etwa 200.000 Kubikmeter Wasser pro Sekunde. Sein Süßwasser ist im Ozean noch Hunderte Kilometer vor der Mündung zu erkennen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baikal",
+     "e": "🏞️",
+     "name": "Baikalsee",
+     "fact": "Der Baikalsee in Sibirien ist der tiefste (1.642 m) und älteste See der Erde. Er enthält etwa ein Fünftel des Süßwassers aller Seen des Planeten.",
+     "qs": [
+      {
+       "q": "Welcher See ist der tiefste der Welt?",
+       "a": "Der Baikalsee",
+       "w": [
+        "Das Kaspische Meer",
+        "Der Obere See",
+        "Der Titicacasee"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie alt ist der Baikalsee ungefähr?",
+       "a": "Etwa 25 Millionen Jahre",
+       "w": [
+        "Etwa 2.000 Jahre",
+        "Etwa 10.000 Jahre",
+        "Etwa 1 Million Jahre"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welcher Fluss fließt als einziger aus dem Baikalsee ab?",
+       "a": "Die Angara",
+       "w": [
+        "Die Lena",
+        "Die Selenga",
+        "Der Jenissei"
+       ],
+       "x": "Mehr als 300 Flüsse und Bäche münden in den Baikal. Die Selenga ist der größte davon.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welcher Teil des Oberflächen-Süßwassers der Erde ist im Baikalsee?",
+      "a": "Etwa 20 %",
+      "w": [
+       "Etwa 1 %",
+       "Etwa 50 %",
+       "Etwa 90 %"
+      ],
+      "x": "Der Baikal enthält mehr Wasser als alle fünf Großen Seen Nordamerikas zusammen und fast 500-mal so viel wie der Bodensee. Die meisten Seen bestehen Zehntausende Jahre, der Baikal Dutzende Millionen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "angel",
+     "e": "🌈",
+     "name": "Salto Ángel",
+     "fact": "Der Salto Ángel in Venezuela ist der höchste Wasserfall der Welt: Das Wasser stürzt 979 m von einem Tafelberg.",
+     "qs": [
+      {
+       "q": "Welcher Wasserfall ist der höchste der Welt?",
+       "a": "Der Salto Ángel",
+       "w": [
+        "Die Niagarafälle",
+        "Die Victoriafälle",
+        "Die Iguazú-Fälle"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Land liegt der Salto Ángel?",
+       "a": "In Venezuela",
+       "w": [
+        "In Brasilien",
+        "In Kanada",
+        "In Norwegen"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie hoch ist der Salto Ángel ungefähr?",
+       "a": "979 Meter",
+       "w": [
+        "50 Meter",
+        "300 Meter",
+        "5.000 Meter"
+       ],
+       "x": "Das ist fast zwanzigmal so hoch wie die Niagarafälle. In der Trockenzeit wird das Wasser zu Nebel, bevor es unten ankommt.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Nach wem ist der Salto Ángel benannt?",
+      "a": "Nach einem amerikanischen Piloten",
+      "w": [
+       "Nach einem Schutzengel",
+       "Nach einem spanischen Mönch",
+       "Nach einem Häuptling"
+      ],
+      "x": "Der Pilot Jimmie Angel überflog den Wasserfall 1933, und 1937 landete er sein Flugzeug oben auf dem Berg. Für den Abstieg zu Fuß brauchte er 11 Tage.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "niagara",
+     "e": "🛶",
+     "name": "Niagarafälle",
+     "fact": "Die Niagarafälle liegen an der Grenze zwischen den USA und Kanada. Sie sind nicht die höchsten, aber einer der wasserreichsten Wasserfälle der Welt.",
+     "qs": [
+      {
+       "q": "An der Grenze welcher Länder liegen die Niagarafälle?",
+       "a": "USA und Kanada",
+       "w": [
+        "USA und Mexiko",
+        "Brasilien und Argentinien",
+        "Sambia und Simbabwe"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Zwischen welchen Seen fließt der Niagara River?",
+       "a": "Eriesee und Ontariosee",
+       "w": [
+        "Baikal und Ladoga",
+        "Victoriasee und Tanganjikasee",
+        "Michigansee und Huronsee"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was macht das Wasser mit der Zeit mit den Niagarafällen?",
+       "a": "Es schiebt sie zurück",
+       "w": [
+        "Es macht sie höher",
+        "Es trocknet sie aus",
+        "Es macht sie salzig"
+       ],
+       "x": "Das Wasser frisst die Kante ab. In 12.000 Jahren sind die Fälle rund 11 Kilometer zurückgewandert.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wer überlebte als Erster eine Fahrt über die Niagarafälle in einem Fass (1901)?",
+      "a": "Eine 63-jährige Lehrerin",
+      "w": [
+       "Ein Zirkusakrobat",
+       "Ein Feuerwehrmann",
+       "Ein Schiffskapitän"
+      ],
+      "x": "Annie Edson Taylor hoffte, mit dem Kunststück reich zu werden. Sie überlebte mit kleinen Prellungen, verdiente aber nie Geld damit und riet niemandem, es nachzumachen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "caspian",
+     "e": "🌊",
+     "name": "Kaspisches Meer",
+     "fact": "Das Kaspische Meer ist der größte See der Erde. Meer heißt es wegen seiner Größe und seines salzigen Wassers.",
+     "qs": [
+      {
+       "q": "Welcher See ist flächenmäßig der größte der Erde?",
+       "a": "Das Kaspische Meer",
+       "w": [
+        "Der Baikalsee",
+        "Der Victoriasee",
+        "Der Obere See"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum heißt das Kaspische Meer Meer, obwohl es ein See ist?",
+       "a": "Es ist riesig und salzig",
+       "w": [
+        "Es ist mit dem Ozean verbunden",
+        "Darin leben Wale",
+        "Peter der Große hat es so befohlen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher Fisch aus dem Kaspischen Meer liefert schwarzen Kaviar?",
+       "a": "Der Stör",
+       "w": [
+        "Der Lachs",
+        "Der Hering",
+        "Der Kabeljau"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie viele Länder grenzen an das Kaspische Meer?",
+      "a": "Fünf",
+      "w": [
+       "Zwei",
+       "Drei",
+       "Sieben"
+      ],
+      "x": "Die Ufer des Kaspischen Meeres teilen sich Russland, Kasachstan, Turkmenistan, Iran und Aserbaidschan. Sein Wasser ist etwa ein Drittel so salzig wie der Ozean.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "congo",
+     "e": "🐊",
+     "name": "Kongo",
+     "fact": "Der Kongo ist nach Wassermenge der zweitgrößte Fluss der Welt und der tiefste: Stellenweise liegt sein Bett 220 m tief.",
+     "qs": [
+      {
+       "q": "Auf welchem Kontinent fließt der Kongo?",
+       "a": "In Afrika",
+       "w": [
+        "In Asien",
+        "In Südamerika",
+        "In Europa"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Fluss ist der tiefste der Welt?",
+       "a": "Der Kongo",
+       "w": [
+        "Der Amazonas",
+        "Der Nil",
+        "Der Jangtse"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welcher Menschenaffe lebt nur südlich des Kongo?",
+       "a": "Der Bonobo",
+       "w": [
+        "Der Gorilla",
+        "Der Orang-Utan",
+        "Der Gibbon"
+       ],
+       "x": "Der Fluss trennte die Vorfahren: Im Norden leben Schimpansen, im Süden die friedlicheren Bonobos.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie oft überquert der Kongo den Äquator?",
+      "a": "Zweimal",
+      "w": [
+       "Nie",
+       "Einmal",
+       "Fünfmal"
+      ],
+      "x": "Der Kongo beschreibt einen riesigen Bogen über den Äquator und zurück. Deshalb ist in einem Teil seines Einzugsgebiets immer Regenzeit, und der Fluss führt das ganze Jahr viel Wasser.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Wüsten und Eis",
+   "items": [
+    {
+     "id": "sahara",
+     "e": "🐪",
+     "name": "Sahara",
+     "fact": "Die Sahara ist die größte heiße Wüste, fast so groß wie die USA. Noch vor 6.000 bis 10.000 Jahren gab es dort Savannen, Seen und Flusspferde.",
+     "qs": [
+      {
+       "q": "Welche heiße Wüste ist die größte der Erde?",
+       "a": "Die Sahara",
+       "w": [
+        "Die Gobi",
+        "Die Atacama",
+        "Die Kalahari"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie sah die Sahara vor 6.000 bis 10.000 Jahren aus?",
+       "a": "Wie eine grüne Savanne mit Seen",
+       "w": [
+        "Wie ein Gletscher",
+        "Wie ein Meeresboden",
+        "Wie dieselbe Wüste"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie heißt ein Ort in der Wüste mit Wasser und Bäumen?",
+       "a": "Oase",
+       "w": [
+        "Fata Morgana",
+        "Düne",
+        "Savanne"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welcher Teil der Sahara ist mit Sanddünen bedeckt?",
+      "a": "Etwa ein Viertel",
+      "w": [
+       "Fast alles",
+       "Etwa drei Viertel",
+       "Gar nichts"
+      ],
+      "x": "Der größte Teil der Sahara sind Felsplateaus und Kiesebenen. Sandmeere, Erg genannt, bedecken etwa ein Viertel der Wüste.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "antarcticdesert",
+     "e": "❄️",
+     "name": "Wüste aus Eis",
+     "fact": "Eine Wüste ist ein Ort mit sehr wenig Niederschlag, nicht unbedingt mit Hitze. Deshalb ist die größte Wüste der Erde die Antarktis.",
+     "qs": [
+      {
+       "q": "Welcher Kontinent ist fast ganz mit Eis bedeckt?",
+       "a": "Die Antarktis",
+       "w": [
+        "Afrika",
+        "Australien",
+        "Europa"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Wüste ist die größte der Welt, wenn man kalte mitzählt?",
+       "a": "Die Antarktis",
+       "w": [
+        "Die Sahara",
+        "Die Gobi",
+        "Die Arabische Wüste"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie viel vom Süßwassereis der Welt liegt in der Antarktis?",
+       "a": "Rund 90 Prozent",
+       "w": [
+        "Rund 10 Prozent",
+        "Rund 30 Prozent",
+        "Rund 50 Prozent"
+       ],
+       "x": "Würde es ganz schmelzen, stiege der Ozean um rund 58 Meter.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wo auf der Erde ist vielleicht seit Millionen Jahren fast kein Regen oder Schnee gefallen?",
+      "a": "In den Trockentälern der Antarktis",
+      "w": [
+       "In der Sahara",
+       "In der Wüste Gobi",
+       "Im Death Valley"
+      ],
+      "x": "Die McMurdo-Trockentäler sind eisfrei: Fallwinde aus den Bergen trocknen die Luft aus. Forscher bereiten sich dort auf Expeditionen zum Mars vor.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "atacama",
+     "e": "🔭",
+     "name": "Atacama",
+     "fact": "Die Atacama in Chile ist abseits der Pole die trockenste Wüste der Erde. Astronomen lieben ihren klaren Himmel.",
+     "qs": [
+      {
+       "q": "In welchem Land liegt die Atacama-Wüste?",
+       "a": "In Chile",
+       "w": [
+        "In Ägypten",
+        "In der Mongolei",
+        "In Australien"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum baut man in der Atacama-Wüste große Teleskope?",
+       "a": "Die Luft ist trocken und klar, fast ohne Wolken",
+       "w": [
+        "Sie liegt näher an den Sternen",
+        "Es gibt keinen Wind",
+        "Das Land ist billig"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was geschieht mit der Atacama-Wüste nach einem seltenen Regen?",
+       "a": "Sie blüht auf",
+       "w": [
+        "Sie gefriert",
+        "Sie versinkt für immer",
+        "Sie wird ein Wald"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was wird in der Atacama-Wüste getestet, weil sie dem Mars so ähnlich ist?",
+      "a": "Marsrover",
+      "w": [
+       "U-Boote",
+       "Flugzeuge",
+       "Taucheranzüge"
+      ],
+      "x": "Der Boden der Atacama ist trocken und fast leblos wie der Marsboden. Geräte, die auf dem Mars nach Leben suchen sollen, werden dort getestet.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "iceberg",
+     "e": "🧊",
+     "name": "Eisberg",
+     "fact": "Eisberge brechen von Gletschern und Schelfeis ab und treiben im Meer. Der größte Teil eines Eisbergs liegt unter Wasser.",
+     "qs": [
+      {
+       "q": "Woher kommen Eisberge?",
+       "a": "Sie brechen von Gletschern ab",
+       "w": [
+        "Eine Meereswelle gefriert",
+        "Sie fallen vom Himmel",
+        "Flüsse bringen sie"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Teil eines Eisbergs liegt unter Wasser?",
+       "a": "Etwa 90 %",
+       "w": [
+        "Etwa 10 %",
+        "Etwa die Hälfte",
+        "Alles"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum sind manche Eisberge blau?",
+       "a": "Die Luft wurde herausgepresst",
+       "w": [
+        "Sie spiegeln Wale",
+        "Sie enthalten blaues Salz",
+        "Auf ihnen wächst Moos"
+       ],
+       "x": "Luftblasen machen Eis weiß. Unter großem Druck verschwinden sie, und das Eis lässt blaues Licht durch.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Aus welchem Wasser besteht ein Eisberg?",
+      "a": "Aus Süßwasser",
+      "w": [
+       "Aus Salzwasser wie das Meer",
+       "Salziger als das Meer",
+       "Süß mit Zucker"
+      ],
+      "x": "Ein Eisberg ist ein Stück Gletscher, und Gletscher bestehen aus gepresstem Schnee. Darum ist Eisbergeis süß, und Polarforscher schmolzen es zu Trinkwasser.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "permafrost",
+     "e": "🦣",
+     "name": "Permafrost",
+     "fact": "Permafrost ist Boden, der jahrelang gefroren bleibt. Kadaver von Wollhaarmammuts sind darin bestens erhalten.",
+     "qs": [
+      {
+       "q": "Was ist Permafrost?",
+       "a": "Boden, der jahrelang gefroren bleibt",
+       "w": [
+        "Eis auf Berggipfeln",
+        "Schnee auf dem Dach",
+        "Ein zugefrorenes Meer"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Etwa welcher Teil Russlands liegt auf Permafrost?",
+       "a": "Etwa zwei Drittel",
+       "w": [
+        "Etwa ein Zehntel",
+        "Etwa ein Viertel",
+        "Ganz Russland"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Warum baut man Häuser auf Permafrost auf Pfähle?",
+       "a": "Damit der Boden nicht taut",
+       "w": [
+        "Damit man weiter sieht",
+        "Zum Schutz vor Wölfen",
+        "Damit es wärmer ist"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was erweckten Forscher 2018 aus Zehntausende Jahre altem Permafrost wieder zum Leben?",
+      "a": "Winzige Fadenwürmer (Nematoden)",
+      "w": [
+       "Ein Mammutbaby",
+       "Einen Frosch",
+       "Einen Höhlenbären"
+      ],
+      "x": "Forscher aus Puschtschino fanden Nematoden im Permafrost Jakutiens. Aufgetaut begannen die Würmer nach Zehntausenden Jahren im Eis sich zu bewegen und zu fressen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "dunes",
+     "e": "🏜️",
+     "name": "Sanddünen",
+     "fact": "Sicheldünen nennt man Barchane. Der Wind rollt den Sand über den Kamm, und die Düne wandert durch die Wüste.",
+     "qs": [
+      {
+       "q": "Warum wandern Sanddünen?",
+       "a": "Der Wind trägt den Sand",
+       "w": [
+        "Kamele schieben sie",
+        "Wegen Erdbeben",
+        "Wegen unterirdischer Flüsse"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Form hat eine Barchan-Düne?",
+       "a": "Eine Sichel",
+       "w": [
+        "Ein Quadrat",
+        "Ein Stern",
+        "Ein perfekter Kreis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Aus welchem Mineral ist Wüstensand vor allem?",
+       "a": "Aus Quarz",
+       "w": [
+        "Aus Kreide",
+        "Aus Salz",
+        "Aus Kohle"
+       ],
+       "x": "Quarz ist hart und löst sich nicht in Wasser, darum bleibt er übrig, wenn andere Minerale zerfallen sind.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Warum „singen“ manche Dünen?",
+      "a": "Eine rutschende Sandlawine brummt",
+      "w": [
+       "Der Wind pfeift in Höhlen",
+       "Dort leben Zikaden",
+       "Ein Echo aus den Bergen"
+      ],
+      "x": "Wenn trockener Sand einen Hang hinabrutscht, schwingen die Körner gemeinsam, und die Düne brummt tief wie eine Orgel. Das ist kilometerweit zu hören.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Wetter",
+   "items": [
+    {
+     "id": "clouds",
+     "e": "☁️",
+     "name": "Wolken",
+     "fact": "Wolken bestehen aus winzigen Wassertröpfchen und Eiskristallen. Sie sind so klein, dass sie in der Luft schweben.",
+     "qs": [
+      {
+       "q": "Woraus bestehen Wolken?",
+       "a": "Aus Wassertröpfchen und Eiskristallen",
+       "w": [
+        "Aus Dampf",
+        "Aus Staub",
+        "Aus Rauch"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Wolken bringen Gewitter?",
+       "a": "Cumulonimbus",
+       "w": [
+        "Cirrus",
+        "Stratus",
+        "Altocumulus"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Wolken sind hoch und dünn wie Federn?",
+       "a": "Zirruswolken",
+       "w": [
+        "Schichtwolken",
+        "Quellwolken",
+        "Gewitterwolken"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie viel wiegt etwa das Wasser in einer gewöhnlichen Haufenwolke?",
+      "a": "Etwa 500 Tonnen",
+      "w": [
+       "Etwa ein Kilogramm",
+       "Etwa eine Tonne",
+       "Etwa 5 Millionen Tonnen"
+      ],
+      "x": "Eine Wolke von etwa einem Kilometer Größe enthält rund ein halbes Gramm Wasser pro Kubikmeter – insgesamt Hunderte Tonnen. Sie fällt nicht herunter, weil die Tröpfchen winzig sind und warme Aufwinde sie tragen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hurricane",
+     "e": "🌀",
+     "name": "Hurrikan",
+     "fact": "Ein Hurrikan ist ein riesiger Wirbelsturm über warmem Meer, Hunderte Kilometer breit. In seiner Mitte liegt das ruhige „Auge“.",
+     "qs": [
+      {
+       "q": "Wie heißt die ruhige Mitte eines Hurrikans?",
+       "a": "Das Auge",
+       "w": [
+        "Das Herz",
+        "Der Schwanz",
+        "Das Ohr"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißen Hurrikane im Pazifik nahe Asien?",
+       "a": "Taifune",
+       "w": [
+        "Tornados",
+        "Monsune",
+        "Brisen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was gibt einem Hurrikan seine Kraft?",
+       "a": "Warmes Meerwasser",
+       "w": [
+        "Kalter Bergwind",
+        "Mondlicht",
+        "Wüstensand"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Warum entstehen Hurrikane nicht direkt am Äquator?",
+      "a": "Dort fehlt die Kraft, die den Sturm in Drehung versetzt",
+      "w": [
+       "Das Wasser ist kalt",
+       "Es gibt keinen Wind",
+       "Es ist zu trocken"
+      ],
+      "x": "Die Drehung kommt von der Corioliskraft, die durch die Erdrotation entsteht. Am Äquator ist sie null, deshalb bilden sich Hurrikane mindestens 5° davon entfernt.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "snowflake",
+     "e": "❄️",
+     "name": "Schneeflocke",
+     "fact": "Eine Schneeflocke ist ein Eiskristall, der in einer Wolke gewachsen ist. Weil Wassermoleküle sich auf bestimmte Weise verbinden, hat sie sechs Arme.",
+     "qs": [
+      {
+       "q": "Wie viele Arme hat eine Schneeflocke?",
+       "a": "Sechs",
+       "w": [
+        "Fünf",
+        "Acht",
+        "Zwölf"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Warum ist Schnee weiß, obwohl Eis durchsichtig ist?",
+       "a": "Die Kristalle streuen das ganze Licht",
+       "w": [
+        "Schnee ist mit Kreide bedeckt",
+        "Schnee mischt sich mit Wolkenluft",
+        "Die Sonne bleicht ihn"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Gibt es Schneeflocken mit gleichem Muster?",
+       "a": "So gut wie nie",
+       "w": [
+        "Immer",
+        "Jede zweite",
+        "Nur bei strengem Frost"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wer fotografierte 1885 als Erster eine Schneeflocke unter dem Mikroskop?",
+      "a": "Der Bauer Wilson Bentley",
+      "w": [
+       "Albert Einstein",
+       "Thomas Edison",
+       "Louis Pasteur"
+      ],
+      "lv": 3,
+      "x": "Der Farmer Wilson Bentley aus Vermont fotografierte über 5.000 Schneeflocken und fand nie zwei gleiche. Man nannte ihn „Snowflake“ Bentley."
+     }
+    },
+    {
+     "id": "monsoon",
+     "e": "🌧️",
+     "name": "Monsun",
+     "fact": "Ein Monsun ist ein Wind, der mit den Jahreszeiten die Richtung wechselt. Im Sommer bringt er Indien heftigen Regen.",
+     "qs": [
+      {
+       "q": "Was bringt der Sommermonsun nach Indien?",
+       "a": "Heftigen Regen",
+       "w": [
+        "Sandstürme",
+        "Schnee",
+        "Strengen Frost"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum wechselt der Monsun die Richtung?",
+       "a": "Land und Meer erwärmen sich unterschiedlich",
+       "w": [
+        "Wegen der Mondphasen",
+        "Wegen der Berge Afrikas",
+        "Wegen der Flussströmungen"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was pflanzt man in Indien, wenn der Monsun kommt?",
+       "a": "Reis",
+       "w": [
+        "Wein",
+        "Oliven",
+        "Roggen"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welcher Ort gilt als einer der regenreichsten der Erde?",
+      "a": "Mawsynram in Indien",
+      "w": [
+       "London",
+       "Singapur",
+       "Hamburg"
+      ],
+      "x": "In Mawsynram fallen etwa 11.800 mm Regen im Jahr – rund 15-mal so viel wie in Hamburg. Das benachbarte Cherrapunji hielt einst den Rekord für ein einzelnes Jahr.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "oymyakon",
+     "e": "🥶",
+     "name": "Oimjakon",
+     "fact": "Oimjakon in Jakutien, Sibirien, gilt als Kältepol der Nordhalbkugel. Im Winter fällt die Temperatur dort unter −60 °C.",
+     "qs": [
+      {
+       "q": "Wo liegt Oimjakon, der „Kältepol“ der Nordhalbkugel?",
+       "a": "In Sibirien",
+       "w": [
+        "In Norwegen",
+        "In Alaska",
+        "In Grönland"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo wurde die tiefste Temperatur der Erde, −89,2 °C, gemessen?",
+       "a": "In der Station Wostok in der Antarktis",
+       "w": [
+        "In Oimjakon",
+        "Am Nordpol",
+        "Auf dem Everest"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Warum lassen im eisigen Oimjakon viele den Motor laufen?",
+       "a": "Er springt sonst vielleicht nicht an",
+       "w": [
+        "Die Schlüssel sind verloren",
+        "Das wärmt die Hunde",
+        "Das Gesetz verlangt es"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Warum ist es in Oimjakon so kalt?",
+      "a": "Kalte Luft sammelt sich in einem Becken zwischen Bergen",
+      "w": [
+       "Es liegt näher am Pol als die Arktis",
+       "Winde wehen aus der Antarktis",
+       "Es liegt auf einem Gletscher"
+      ],
+      "x": "Schwere, frostige Luft fließt die Hänge hinab ins Becken und bleibt ohne Wind dort liegen. Deshalb ist es in Oimjakon kälter als an den Nordküsten.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "deathvalley",
+     "e": "🔥",
+     "name": "Death Valley",
+     "fact": "Das Death Valley in Kalifornien ist der heißeste Ort der Erde. 1913 wurden dort 56,7 °C im Schatten gemessen.",
+     "qs": [
+      {
+       "q": "In welchem US-Bundesstaat liegt das Death Valley?",
+       "a": "In Kalifornien",
+       "w": [
+        "In Alaska",
+        "In Michigan",
+        "In Maine"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher Hitzerekord wurde 1913 im Death Valley gemessen?",
+       "a": "56,7 °C",
+       "w": [
+        "37 °C",
+        "45 °C",
+        "90 °C"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer gab dem Tal des Todes seinen Namen?",
+       "a": "Goldsucher",
+       "w": [
+        "Forscher",
+        "Soldaten",
+        "Filmleute"
+       ],
+       "x": "Im Winter 1849/50 suchte eine Gruppe eine Abkürzung zum Gold Kaliforniens und kam nur knapp davon.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Warum „wandern“ Steine über einen ausgetrockneten See im Death Valley?",
+      "a": "Der Wind schiebt sie auf dünnen Eisplatten",
+      "w": [
+       "Würmer bewegen sie",
+       "Ein Magnet zieht sie",
+       "Touristen schieben sie"
+      ],
+      "x": "Das Rätsel wurde 2014 gelöst: Im Winter bildet sich auf flachem Wasser dünnes Eis, zerbricht in Platten, und der Wind schiebt die Steine langsam weiter. Sie hinterlassen lange Spuren.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Inseln und Küsten",
+   "items": [
+    {
+     "id": "galapagos",
+     "e": "🐢",
+     "name": "Galápagos-Inseln",
+     "fact": "Die Galápagos-Inseln sind vulkanische Inseln im Pazifik. Was Darwin dort sah, half ihm bei der Evolutionstheorie.",
+     "qs": [
+      {
+       "q": "Zu welchem Land gehören die Galápagos-Inseln?",
+       "a": "Ecuador",
+       "w": [
+        "Mexiko",
+        "Australien",
+        "Spanien"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welcher Forscher besuchte 1835 die Galápagos-Inseln?",
+       "a": "Charles Darwin",
+       "w": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Louis Pasteur"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche riesigen Tiere gaben den Galápagosinseln den Namen?",
+       "a": "Schildkröten",
+       "w": [
+        "Leguane",
+        "Wale",
+        "Pinguine"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was können die Meerechsen der Galápagos-Inseln, was keine andere Echse tut?",
+      "a": "Im Meer nach Algen tauchen",
+      "w": [
+       "Von Baum zu Baum gleiten",
+       "Dämme in Flüssen bauen",
+       "Im Dunkeln leuchten"
+      ],
+      "x": "Meerechsen sind die einzigen Echsen, die ihr Futter im Meer suchen. Überschüssiges Salz „niesen“ sie durch die Nase aus.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "madagascar",
+     "e": "🐒",
+     "name": "Madagaskar",
+     "fact": "Madagaskar ist die viertgrößte Insel der Welt. Sie trennte sich vor so langer Zeit von den Kontinenten, dass die meisten ihrer Tiere nirgendwo sonst leben.",
+     "qs": [
+      {
+       "q": "Welche Tiere leben wild nur auf Madagaskar und kleinen Nachbarinseln?",
+       "a": "Lemuren",
+       "w": [
+        "Koalas",
+        "Faultiere",
+        "Pandas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Vor der Küste welches Kontinents liegt die Insel Madagaskar?",
+       "a": "Afrika",
+       "w": [
+        "Südamerika",
+        "Australien",
+        "Europa"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Bäume stehen auf Madagaskar an einer berühmten Allee?",
+       "a": "Affenbrotbäume",
+       "w": [
+        "Birken",
+        "Zypressen",
+        "Eukalyptusbäume"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Von welchem heutigen Land trennte sich Madagaskar zuletzt, vor rund 88 Millionen Jahren?",
+      "a": "Indien",
+      "w": [
+       "Brasilien",
+       "Australien",
+       "Japan"
+      ],
+      "x": "Zuerst lösten sich Madagaskar und Indien gemeinsam von Afrika. Dann driftete Indien nach Norden und stieß auf Asien, und Madagaskar blieb allein zurück.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "socotra",
+     "e": "🌳",
+     "name": "Sokotra",
+     "fact": "Sokotra ist eine Insel im Indischen Ozean, die wie ein fremder Planet aussieht. Ihre Drachenblutbäume ähneln aufgespannten Regenschirmen.",
+     "qs": [
+      {
+       "q": "Wie sehen die Drachenblutbäume von Sokotra aus?",
+       "a": "Wie aufgespannte Schirme",
+       "w": [
+        "Wie bauchige Flaschen",
+        "Wie hohe Kerzen",
+        "Wie umgedrehte Anker"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Zu welchem Land gehört die Insel Sokotra?",
+       "a": "Jemen",
+       "w": [
+        "Indien",
+        "Ägypten",
+        "Griechenland"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "In welchem Ozean liegt die Insel Sokotra?",
+       "a": "Im Indischen",
+       "w": [
+        "Im Pazifischen",
+        "Im Atlantischen",
+        "Im Arktischen"
+       ],
+       "x": "Sie trennte sich vor langer Zeit vom Festland, und jede dritte Pflanze dort wächst nirgendwo sonst.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was ist das „Drachenblut“, das seit Jahrhunderten von Sokotra kommt?",
+      "a": "Rotes Baumharz",
+      "w": [
+       "Beerensaft",
+       "Muschelfarbe",
+       "Rotwein"
+      ],
+      "x": "Ritzt man die Rinde des Drachenblutbaums an, tritt dunkelrotes Harz aus. Damit behandelte man Wunden, färbte Stoffe und lackierte angeblich auch Geigen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "surtsey",
+     "e": "🌋",
+     "name": "Insel Surtsey",
+     "fact": "1963 stieg vor Island eine neue Insel aus dem Meer, erschaffen von einem Unterwasservulkan. Man nannte sie Surtsey.",
+     "qs": [
+      {
+       "q": "Wie entstand die Insel Surtsey?",
+       "a": "Durch einen Unterwasservulkan",
+       "w": [
+        "Menschen schütteten sie auf",
+        "Sie brach von Grönland ab",
+        "Ein Fluss spülte sie an"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer darf die Insel Surtsey betreten?",
+       "a": "Nur Forscher",
+       "w": [
+        "Alle Touristen",
+        "Nur Fischer",
+        "Nur Kinder"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Bei welchem Land stieg die Insel Surtsey aus dem Meer?",
+       "a": "Bei Island",
+       "w": [
+        "Bei Japan",
+        "Bei Italien",
+        "Bei Chile"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welche Pflanze überraschte die Forscher auf Surtsey, obwohl sie nicht von selbst dorthin gelangt sein konnte?",
+      "a": "Eine Tomate",
+      "w": [
+       "Ein Kaktus",
+       "Eine Ananas",
+       "Eine Sonnenblume"
+      ],
+      "x": "Die Insel ist gesperrt, damit man beobachten kann, wie das Leben nackte Lava von allein besiedelt. Die Tomate wuchs, wo ein Besucher heimlich die Lava als Toilette benutzt hatte: Die Samen waren durch seinen Magen gewandert. Man entfernte sie sofort.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "atoll",
+     "e": "🏝️",
+     "name": "Atoll",
+     "fact": "Ein Atoll ist eine ringförmige Koralleninsel mit einer Lagune in der Mitte. Ein ganzes Land, die Malediven, besteht aus Atollen.",
+     "qs": [
+      {
+       "q": "Welche Form hat ein Atoll?",
+       "a": "Einen Ring",
+       "w": [
+        "Ein Dreieck",
+        "Ein Kreuz",
+        "Eine Spirale"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wofür sind die Malediven unter allen Ländern bekannt?",
+       "a": "Sie sind das flachste Land",
+       "w": [
+        "Sie sind das kälteste Land",
+        "Sie haben den höchsten Berg",
+        "Sie haben den längsten Fluss"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was liegt im Inneren eines Atolls?",
+       "a": "Eine Lagune",
+       "w": [
+        "Ein Lavakrater",
+        "Ein Gletscher",
+        "Eine Wüste"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was stand laut Darwins Theorie früher dort, wo heute die Lagune eines Atolls ist?",
+      "a": "Ein Vulkan",
+      "w": [
+       "Ein Gletscher",
+       "Eine Stadt",
+       "Ein Süßwassersee"
+      ],
+      "x": "Korallen wachsen rund um eine Vulkaninsel. Der Vulkan sinkt langsam ab, die Korallen bauen weiter nach oben, bis nur der Ring bleibt. In den 1950ern fand man bei Bohrungen im Eniwetok-Atoll Vulkangestein unter den Korallen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "fjord",
+     "e": "🚣",
+     "name": "Fjorde",
+     "fact": "Ein Fjord ist ein schmaler, tiefer Meeresarm zwischen steilen Felsen. Am berühmtesten ist Norwegen dafür.",
+     "qs": [
+      {
+       "q": "Welches Land ist am meisten für seine Fjorde berühmt?",
+       "a": "Norwegen",
+       "w": [
+        "Ägypten",
+        "Polen",
+        "Kuba"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was schürfte die Täler aus, die zu Fjorden wurden?",
+       "a": "Gletscher",
+       "w": [
+        "Wind",
+        "Unterirdische Flüsse",
+        "Meteoriten"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Meer füllte die Fjorde Norwegens?",
+       "a": "Der Atlantik",
+       "w": [
+        "Das Schwarze Meer",
+        "Der Pazifik",
+        "Das Kaspische Meer"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie tief ist der Sognefjord, der längste Fjord Norwegens, ungefähr an der tiefsten Stelle?",
+      "a": "1.300 Meter",
+      "w": [
+       "30 Meter",
+       "130 Meter",
+       "13 Kilometer"
+      ],
+      "x": "Der Sognefjord reicht über 200 Kilometer ins Land. Ein Gletscher grub den Grund weit unter den Meeresspiegel, und als er schmolz, füllte das Meer das Tal.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Schätze und Narben der Erde",
+   "items": [
+    {
+     "id": "ruby",
+     "e": "💍",
+     "name": "Rubin und Saphir",
+     "fact": "Rubin und Saphir sind dasselbe Mineral, nämlich Korund. Die Farbe hängt von winzigen Beimengungen ab.",
+     "qs": [
+      {
+       "q": "Welche Farbe hat ein Rubin?",
+       "a": "Rot",
+       "w": [
+        "Grün",
+        "Blau",
+        "Schwarz"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was haben Rubin und Saphir gemeinsam?",
+       "a": "Sie sind dasselbe Mineral",
+       "w": [
+        "Sie bestehen aus Glas",
+        "Man findet sie nur im Meer",
+        "Sie sind weicher als Kreide"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was macht den Rubin rot?",
+       "a": "Chrom",
+       "w": [
+        "Eisen",
+        "Kupfer",
+        "Gold"
+       ],
+       "x": "Es ist weniger als ein Prozent darin. Der Saphir ist durch Eisen und Titan blau.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Als was entpuppte sich der berühmte „Black Prince’s Ruby“ in der britischen Krone?",
+      "a": "Als Spinell",
+      "w": [
+       "Als Glas",
+       "Als Granat",
+       "Als Bernstein"
+      ],
+      "x": "Jahrhundertelang konnte niemand roten Spinell von Rubin unterscheiden. Der Stein, fast so groß wie ein Hühnerei, schmückt noch heute die Imperial State Crown.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "opal",
+     "e": "🌈",
+     "name": "Opal",
+     "fact": "Ein Opal schillert in allen Farben des Regenbogens. Die meisten Edelopale kommen aus Australien.",
+     "qs": [
+      {
+       "q": "Welches Land ist am meisten für seine Opale berühmt?",
+       "a": "Australien",
+       "w": [
+        "Island",
+        "Dänemark",
+        "Japan"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was macht den Edelopal so schön?",
+       "a": "Er schillert in vielen Farben",
+       "w": [
+        "Er leuchtet im Dunkeln",
+        "Er ist klar wie Wasser",
+        "Er verändert seine Form"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was steckt in einem Edelopal?",
+       "a": "Etwas Wasser",
+       "w": [
+        "Etwas Erdöl",
+        "Goldstaub",
+        "Ein Tropfen Harz"
+       ],
+       "x": "Opal ist erstarrtes Kieselgel mit Wasser. Trocknet er zu sehr aus, kann er reißen.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Warum wohnen viele Menschen in der Opalstadt Coober Pedy unter der Erde?",
+      "a": "Um der Hitze zu entgehen",
+      "w": [
+       "Aus Angst vor Krokodilen",
+       "Um Opale vor Licht zu schützen",
+       "Oben ist Bauen verboten"
+      ],
+      "x": "Im Sommer wird es in dieser australischen Stadt über 45 °C heiß, in den Felswohnungen sind es das ganze Jahr etwa 24 °C. Unter der Erde gibt es sogar Kirchen und ein Hotel.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "coal",
+     "e": "🔥",
+     "name": "Steinkohle",
+     "fact": "Steinkohle ist der Rest uralter Sumpfwälder, die Millionen Jahre unter der Erde zusammengepresst wurden. Oft findet man darin Blattabdrücke.",
+     "qs": [
+      {
+       "q": "Woraus entstand Steinkohle?",
+       "a": "Aus uralten Pflanzen",
+       "w": [
+        "Aus erstarrter Lava",
+        "Aus Dinosaurierknochen",
+        "Aus Meersalz"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Jahr schloss mit Prosper-Haniel die letzte Zeche für Steinkohle in Deutschland?",
+       "a": "2018",
+       "w": [
+        "1968",
+        "1989",
+        "2005"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche Kohle ist die beste, fast reiner Kohlenstoff?",
+       "a": "Anthrazit",
+       "w": [
+        "Braunkohle",
+        "Torf",
+        "Holzkohle"
+       ],
+       "x": "Aus Torf wird Braunkohle, dann Steinkohle und unter hohem Druck Anthrazit. In Ibbenbüren förderte man ihn bis 2018.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Warum verließen die Menschen die US-Kleinstadt Centralia?",
+      "a": "Unter ihr brennt Kohle",
+      "w": [
+       "Ein Fluss überflutete sie",
+       "Ihr ging das Wasser aus",
+       "Ein Meteorit traf sie"
+      ],
+      "x": "Das Feuer brennt seit 1962. Wahrscheinlich begann es auf einer Müllkippe und griff auf die Kohleflöze über. Niemand konnte es löschen, und die Kohle reicht noch für viele Jahrzehnte.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "barringer",
+     "e": "☄️",
+     "name": "Krater in Arizona",
+     "fact": "Vor rund 50.000 Jahren schlug in Arizona ein Eisenmeteorit ein. Er hinterließ einen Krater von mehr als einem Kilometer Breite. Auch in Deutschland gibt es einen Einschlagkrater: das Nördlinger Ries.",
+     "qs": [
+      {
+       "q": "Wodurch entstand das Nördlinger Ries in Bayern?",
+       "a": "Durch einen Asteroideneinschlag",
+       "w": [
+        "Durch einen Vulkanausbruch",
+        "Durch ein Erdbeben",
+        "Durch einen Bergwerkseinsturz"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer trainierte in den 1960ern im Meteoritenkrater von Arizona?",
+       "a": "Apollo-Astronauten",
+       "w": [
+        "Everest-Bergsteiger",
+        "Marinetaucher",
+        "Olympia-Skifahrer"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie breit ist der Krater in Arizona?",
+       "a": "Über einen Kilometer",
+       "w": [
+        "Rund 50 Meter",
+        "Rund 100 Kilometer",
+        "Rund 10 Meter"
+       ],
+       "x": "Der Meteorit maß nur rund 50 Meter, flog aber schneller als 10 Kilometer pro Sekunde.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was suchte Daniel Barringer fast 30 Jahre vergeblich unter dem Krater in Arizona?",
+      "a": "Einen Eisenmeteoriten",
+      "w": [
+       "Das Gold der Inka",
+       "Einen unterirdischen Fluss",
+       "Dinosaurierknochen"
+      ],
+      "x": "Barringer glaubte, dass dort Millionen Tonnen Eisen lägen. Tatsächlich schmolz und verdampfte der Meteorit beim Aufprall größtenteils. In der Hauptsache hatte er recht: Den Krater schlug ein Körper aus dem All.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tunguska",
+     "e": "🌲",
+     "name": "Tunguska-Ereignis",
+     "fact": "Am 30. Juni 1908 explodierte ein Körper aus dem All über den Wäldern Sibiriens. Die Explosion fällte rund 80 Millionen Bäume.",
+     "qs": [
+      {
+       "q": "Wo geschah 1908 die Tunguska-Explosion?",
+       "a": "In Sibirien",
+       "w": [
+        "In Alaska",
+        "In Grönland",
+        "In der Mongolei"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was richtete die Tunguska-Explosion im Wald an?",
+       "a": "Sie fällte Millionen Bäume",
+       "w": [
+        "Sie machte ihn zum See",
+        "Sie bedeckte ihn mit Sand",
+        "Sie begrub ihn im Schnee"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was fanden die ersten Forscher an der Tunguska statt eines Kraters?",
+       "a": "Umgeworfenen Wald",
+       "w": [
+        "Einen neuen See",
+        "Einen Eisenbrocken",
+        "Einen Aschehügel"
+       ],
+       "x": "Leonid Kulik kam erst 1927 dorthin. Die Bäume lagen in Reihen, in der Mitte standen kahle Stämme.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Warum fand man an der Tunguska keinen großen Krater?",
+      "a": "Der Körper explodierte in der Luft",
+      "w": [
+       "Menschen schütteten den Krater zu",
+       "Ein Gletscher verdeckte ihn",
+       "Der Körper fiel in einen Fluss"
+      ],
+      "x": "Der Körper war einige Dutzend Meter groß und zerbrach mehrere Kilometer über dem Boden. Direkt darunter blieben die Bäume stehen, aber ohne Äste. Deshalb ist der 30. Juni der Tag der Asteroiden.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "naica",
+     "e": "🔮",
+     "name": "Höhle der Kristalle",
+     "fact": "In der Mine von Naica in Mexiko fand man eine Höhle mit über 10 Meter langen Kristallen. Sie gehören zu den größten der Erde.",
+     "qs": [
+      {
+       "q": "Wofür ist die Höhle in der mexikanischen Mine Naica berühmt?",
+       "a": "Für riesige Kristalle",
+       "w": [
+        "Für Höhlenmalereien",
+        "Für eine unterirdische Stadt",
+        "Für weiße Fledermäuse"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Aus welchem Mineral bestehen die Riesenkristalle von Naica?",
+       "a": "Aus Gips",
+       "w": [
+        "Aus Diamant",
+        "Aus Salz",
+        "Aus Bernstein"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Wie lang sind die größten Kristalle der Höhle von Naica?",
+       "a": "Rund 11 Meter",
+       "w": [
+        "Rund 1 Meter",
+        "Rund 30 Zentimeter",
+        "Rund 100 Meter"
+       ],
+       "x": "Sie wuchsen Hunderttausende Jahre in heißem Wasser. Als das Bergwerk nicht mehr pumpte, lief die Höhle wieder voll.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Warum hält man es ohne Schutz nur Minuten in der Kristallhöhle von Naica aus?",
+      "a": "Es ist extrem heiß und feucht",
+      "w": [
+       "Es ist eiskalt",
+       "Die Kristalle sind giftig",
+       "Der Lärm ist ohrenbetäubend"
+      ],
+      "x": "In der Höhle sind es fast 60 °C, denn darunter liegt Magma. Es erwärmte mineralreiches Wasser, und die Kristalle wuchsen Hunderttausende Jahre lang. Forscher arbeiteten dort in Anzügen voller Eis.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Wunder rund um die Welt",
+   "n": 1,
+   "items": [
+    {
+     "id": "uyuni",
+     "e": "🪞",
+     "name": "Salar de Uyuni",
+     "fact": "Der Uyuni in Bolivien ist die größte Salzwüste der Welt. Nach Regen macht eine dünne Wasserschicht einen riesigen Spiegel daraus.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Womit ist der Uyuni bedeckt?",
+       "a": "Mit Salz",
+       "w": [
+        "Mit Schnee",
+        "Mit Sand",
+        "Mit Gras"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Land liegt der Salar de Uyuni?",
+       "a": "In Bolivien",
+       "w": [
+        "In Ägypten",
+        "In Spanien",
+        "In der Mongolei"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Wozu nutzen Satelliten die glatte Fläche des Uyuni?",
+      "a": "Um Messgeräte zu prüfen",
+      "w": [
+       "Um zu landen",
+       "Um Wärme zu sammeln",
+       "Um zu funken"
+      ],
+      "lv": 4,
+      "x": "Das Salz liegt auf 10.000 Quadratkilometern fast vollkommen eben. Damit prüft man die Höhenmesser."
+     }
+    },
+    {
+     "id": "titicaca",
+     "e": "🛶",
+     "name": "Titicacasee",
+     "fact": "Der Titicacasee liegt 3.800 Meter hoch zwischen Peru und Bolivien. Die Uros leben dort auf schwimmenden Inseln aus Schilf.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welche zwei Länder teilen sich den Titicacasee?",
+       "a": "Peru und Bolivien",
+       "w": [
+        "Chile und Argentinien",
+        "Brasilien und Uruguay",
+        "Mexiko und Kuba"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Woraus bauen die Uros ihre schwimmenden Inseln?",
+       "a": "Aus Schilf",
+       "w": [
+        "Aus Fässern",
+        "Aus Eis",
+        "Aus Bambus"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Die Marine welches Landes ohne Küste übt auf dem Titicacasee?",
+      "a": "Die von Bolivien",
+      "w": [
+       "Die von Peru",
+       "Die von Paraguay",
+       "Die der Schweiz"
+      ],
+      "lv": 4,
+      "x": "Bolivien verlor seine Küste im 19. Jahrhundert im Krieg gegen Chile, behielt aber seine Matrosen und feiert einen Tag des Meeres."
+     }
+    },
+    {
+     "id": "bogs",
+     "e": "🐸",
+     "name": "Moore",
+     "fact": "Ein Moor speichert Wasser und Kohlenstoff besser als viele Wälder. Das Wasjugan-Moor in Sibirien ist größer als die Schweiz.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was entsteht im Moor aus abgestorbenen Pflanzen?",
+       "a": "Torf",
+       "w": [
+        "Sand",
+        "Granit",
+        "Kreide"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Moor liegt bei Bremen und zog viele Maler an?",
+       "a": "Das Teufelsmoor",
+       "w": [
+        "Der Spreewald",
+        "Das Elbsandsteingebirge",
+        "Der Darß"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Warum findet man im Moor gut erhaltene Körper aus alter Zeit?",
+      "a": "Dort ist es sauer ohne Sauerstoff",
+      "w": [
+       "Dort ist es kalt wie Eis",
+       "Dort ist viel Salz",
+       "Dort ist die Luft trocken"
+      ],
+      "lv": 4,
+      "x": "Ohne Sauerstoff arbeiten Bakterien kaum, und Säuren aus dem Moos gerben die Haut. Der Tollund-Mann ist über 2.000 Jahre alt."
+     }
+    },
+    {
+     "id": "fog",
+     "e": "🌫️",
+     "name": "Nebel und Tau",
+     "fact": "Nebel ist eine Wolke, die auf dem Boden liegt. Seine Tröpfchen sind so klein, dass sie kaum fallen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was ist Nebel?",
+       "a": "Eine Wolke am Boden",
+       "w": [
+        "Rauch von Feuern",
+        "Staub von Straßen",
+        "Dampf aus der Erde"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wann bildet sich meistens Tau?",
+       "a": "Am frühen Morgen",
+       "w": [
+        "Am Mittag",
+        "Bei Gewitter",
+        "Im Schneesturm"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Womit fängt man in der Atacama-Wüste Wasser aus dem Nebel?",
+      "a": "Mit großen Netzen",
+      "w": [
+       "Mit Spiegeln",
+       "Mit Trichtern aus Eis",
+       "Mit Drachen"
+      ],
+      "lv": 3,
+      "x": "Tropfen bleiben am Netz hängen und laufen in eine Rinne. Ein großes Netz gibt bis zu einige hundert Liter am Tag."
+     }
+    },
+    {
+     "id": "jetstream",
+     "e": "🌬️",
+     "name": "Jetstream",
+     "fact": "In rund 10 Kilometern Höhe wehen Windflüsse mit oft über 200 Kilometern pro Stunde. Flugzeuge nutzen sie als Rückenwind.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welcher Höhe weht der Jetstream?",
+       "a": "Rund 10 Kilometer",
+       "w": [
+        "Rund 100 Meter",
+        "Rund 1 Meter",
+        "Rund 300 Kilometer"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Warum fliegt man von Amerika nach Europa schneller als zurück?",
+       "a": "Der Rückenwind hilft",
+       "w": [
+        "Die Erde dreht sich entgegen",
+        "Es geht bergab",
+        "Es sind weniger Leute an Bord"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In welche Richtung weht der Jetstream vor allem?",
+      "a": "Von West nach Ost",
+      "w": [
+       "Von Ost nach West",
+       "Von Süd nach Nord",
+       "Auf und ab"
+      ],
+      "lv": 4,
+      "x": "Die Erddrehung lenkt ihn ab. Piloten bemerkten diesen Wind im Zweiten Weltkrieg."
+     }
+    },
+    {
+     "id": "sinkhole",
+     "e": "🕳️",
+     "name": "Karst und Erdfälle",
+     "fact": "Wasser löst Kalk und Gips auf, und unter der Erde entstehen Hohlräume. Manchmal gibt die Decke nach, und ein Loch tut sich auf.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wer „frisst“ Höhlen in den Kalkstein?",
+       "a": "Wasser",
+       "w": [
+        "Wind",
+        "Maulwürfe",
+        "Feuer"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt die runde Grube, die beim Einsturz einer Höhlendecke entsteht?",
+       "a": "Doline",
+       "w": [
+        "Canyon",
+        "Oase",
+        "Vulkan"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie heißen die Löcher mit Wasser auf der Halbinsel Yucatán?",
+      "a": "Cenoten",
+      "w": [
+       "Fjorde",
+       "Wadis",
+       "Geysire"
+      ],
+      "lv": 4,
+      "x": "Für die Maya waren sie Brunnen und ein heiliges Tor zur Unterwelt. Heute tauchen Menschen darin."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Die Linien auf dem Globus",
+   "n": 1,
+   "items": [
+    {
+     "id": "equator",
+     "e": "🌐",
+     "name": "Der Äquator",
+     "fact": "Der Äquator teilt die Erde in zwei Halbkugeln und ist rund 40.000 Kilometer lang. Tag und Nacht sind dort das ganze Jahr fast gleich lang.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Worin teilt der Äquator die Erde?",
+       "a": "In zwei Halbkugeln",
+       "w": [
+        "In vier Ozeane",
+        "In sechs Erdteile",
+        "In Tag und Nacht"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Land ist nach dem Äquator benannt?",
+       "a": "Ecuador",
+       "w": [
+        "Peru",
+        "Ägypten",
+        "Indien"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Warum startet man Raketen gern nahe am Äquator?",
+      "a": "Die Erde dreht sich dort schneller",
+      "w": [
+       "Die Luft ist dort wärmer",
+       "Die Berge sind dort niedriger",
+       "Es gibt dort keinen Wind"
+      ],
+      "lv": 3,
+      "x": "Die Oberfläche bewegt sich dort mit 1.670 Kilometern pro Stunde, und die Rakete bekommt diesen Schwung geschenkt."
+     }
+    },
+    {
+     "id": "greenwich",
+     "e": "🕰️",
+     "name": "Der Nullmeridian",
+     "fact": "Der Nullmeridian verläuft durch Greenwich, einen Stadtteil von London. Von ihm aus zählt man die Längengrade nach Osten und Westen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Durch welche Stadt läuft der Nullmeridian?",
+       "a": "Durch London",
+       "w": [
+        "Durch Paris",
+        "Durch Moskau",
+        "Durch Rom"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was zählt man vom Nullmeridian aus?",
+       "a": "Die geografische Länge",
+       "w": [
+        "Die Höhe der Berge",
+        "Die Tiefe des Meeres",
+        "Die Temperatur"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welches Land hielt lange an seinem eigenen Meridian statt Greenwich fest?",
+      "a": "Frankreich",
+      "w": [
+       "Spanien",
+       "Russland",
+       "Italien"
+      ],
+      "lv": 4,
+      "x": "1884 wählten die Länder Greenwich, aber die Franzosen zählten bis 1911 von Paris aus."
+     }
+    },
+    {
+     "id": "timezones",
+     "e": "🕓",
+     "name": "Zeitzonen",
+     "fact": "Während man in einer Stadt frühstückt, isst man in einer anderen zu Abend: Die Erde dreht sich, und die Sonne geht nicht überall gleichzeitig auf. Darum gibt es Zeitzonen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Warum ist es in den Städten der Welt verschieden spät?",
+       "a": "Die Erde dreht sich",
+       "w": [
+        "Uhren gehen kaputt",
+        "Manche liegen höher",
+        "Seeleute wollten es so"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Zeitzonen hat Deutschland?",
+       "a": "Eine",
+       "w": [
+        "Zwei",
+        "Vier",
+        "Sieben"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welches riesige Land hat nur eine Uhrzeit, obwohl es fünf Zonen haben könnte?",
+      "a": "China",
+      "w": [
+       "Kanada",
+       "Australien",
+       "Brasilien"
+      ],
+      "lv": 4,
+      "x": "Seit 1949 gilt überall die Zeit von Peking, und im Westen geht die Wintersonne erst gegen zehn auf."
+     }
+    },
+    {
+     "id": "polarnight",
+     "e": "🌌",
+     "name": "Polarnacht",
+     "fact": "Jenseits des Polarkreises geht die Sonne im Winter wochenlang nicht auf und im Sommer wochenlang nicht unter. Schuld ist die geneigte Erdachse.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wie nennt man es, wenn die Sonne den ganzen Tag nicht untergeht?",
+       "a": "Polartag",
+       "w": [
+        "Vollmond",
+        "Tagundnachtgleiche",
+        "Polarnacht"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Land kann man die Polarnacht erleben?",
+       "a": "In Norwegen",
+       "w": [
+        "In Italien",
+        "In Polen",
+        "In Griechenland"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie lange dauert die Polarnacht direkt am Pol?",
+      "a": "Rund ein halbes Jahr",
+      "w": [
+       "Rund eine Woche",
+       "Rund einen Monat",
+       "Rund zwei Tage"
+      ],
+      "lv": 3,
+      "x": "Am Pol geht die Sonne einmal im Jahr auf und unter, das ganze Jahr ist dort wie ein einziger langer Tag."
+     }
+    },
+    {
+     "id": "mercator",
+     "e": "🗺️",
+     "name": "Mercators Karte",
+     "fact": "Eine Kugel kann man nicht flach machen, ohne etwas zu verzerren. Auf Mercators Karte wirkt Grönland so groß wie Afrika, dabei ist es 14-mal kleiner.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Warum lügt eine flache Weltkarte immer ein bisschen?",
+       "a": "Die Erde ist rund",
+       "w": [
+        "Die Zeichner haben es eilig",
+        "Papier schrumpft",
+        "Meere bewegen sich"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Insel wirkt auf Mercators Karte viel größer, als sie ist?",
+       "a": "Grönland",
+       "w": [
+        "Madagaskar",
+        "Kuba",
+        "Sri Lanka"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Für wen schuf Gerhard Mercator 1569 seine Weltkarte?",
+      "a": "Für Seeleute",
+      "w": [
+       "Für Schulkinder",
+       "Für Künstler",
+       "Für Piloten"
+      ],
+      "lv": 4,
+      "x": "Ein Kompasskurs ist darauf eine gerade Linie, das hilft beim Steuern. Mercator arbeitete in Duisburg."
+     }
+    },
+    {
+     "id": "seasons",
+     "e": "🍂",
+     "name": "Jahreszeiten",
+     "fact": "Sommer wird es nicht, weil die Erde näher an der Sonne ist. Die Achse ist geneigt: Im Sommer fallen die Strahlen steiler, und die Tage sind länger.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welche Jahreszeit ist in Australien, wenn bei uns Winter ist?",
+       "a": "Sommer",
+       "w": [
+        "Herbst",
+        "Frühling",
+        "Auch Winter"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wodurch entstehen auf der Erde die Jahreszeiten?",
+       "a": "Durch die geneigte Achse",
+       "w": [
+        "Durch den Abstand zum Mond",
+        "Durch die Winde",
+        "Durch die Wolken"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In welchem Monat ist die Erde der Sonne am nächsten?",
+      "a": "Im Januar",
+      "w": [
+       "Im Juli",
+       "Im April",
+       "Im Oktober"
+      ],
+      "lv": 4,
+      "x": "Anfang Januar sind wir ihr fünf Millionen Kilometer näher als im Juli, und trotzdem ist bei uns Winter."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

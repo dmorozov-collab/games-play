@@ -1,0 +1,2250 @@
+{
+"facts": [
+{
+"c": "History",
+"t": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+"ok": true,
+"w": "The pyramid was built around 2560 BC, and Cleopatra died in 30 BC. The Moon landing came about 2,000 years after her.",
+"lv": 3
+},
+{
+"c": "History",
+"t": "Napoleon was unusually short, only about 5 feet tall.",
+"ok": false,
+"w": "He was about 5 feet 7 inches, normal for his time. The myth came from confusion between French and English inches and from British cartoons.",
+"lv": 2
+},
+{
+"c": "History",
+"t": "Vikings wore helmets with horns.",
+"ok": false,
+"w": "No horned Viking battle helmet has ever been found. Costume designers for Wagner's operas invented the look in the 1800s.",
+"lv": 2
+},
+{
+"c": "History",
+"t": "Oxford University is older than the Aztec Empire.",
+"ok": true,
+"w": "Teaching at Oxford was going on by 1096, and the Aztec capital Tenochtitlán was founded in 1325.",
+"lv": 3
+},
+{
+"c": "History",
+"t": "The Great Wall of China can be seen from the Moon with the naked eye.",
+"ok": false,
+"w": "The wall is narrow, about 20 feet, and blends in with the land. It can't even be seen from low orbit without help.",
+"lv": 2
+},
+{
+"c": "History",
+"t": "The shortest war in history lasted less than an hour.",
+"ok": true,
+"w": "The Anglo-Zanzibar War of 1896 lasted about 38 to 45 minutes.",
+"lv": 3
+},
+{
+"c": "History",
+"t": "People in the Middle Ages believed the Earth was flat.",
+"ok": false,
+"w": "Educated Europeans had known the Earth was round since ancient times. The \"flat Earth of the Middle Ages\" myth spread in the 1800s.",
+"lv": 3
+},
+{
+"c": "History",
+"t": "Woolly mammoths were still alive when the Egyptian pyramids were being built.",
+"ok": true,
+"w": "The last mammoths lived on Wrangel Island until about 2000 BC.",
+"lv": 3
+},
+{
+"c": "History",
+"t": "George Washington had wooden teeth.",
+"ok": false,
+"w": "His dentures were made of ivory, metal and human and animal teeth, but not wood.",
+"lv": 1
+},
+{
+"c": "History",
+"t": "Nintendo was founded in the 1800s.",
+"ok": true,
+"w": "The company was founded in 1889 in Kyoto and made hanafuda playing cards.",
+"lv": 4
+},
+{
+"c": "History",
+"t": "Dr. Guillotin invented the guillotine and was executed on it himself.",
+"ok": false,
+"w": "Guillotin only proposed a \"humane\" execution, and the surgeon Antoine Louis designed the machine. Guillotin died of natural causes in 1814.",
+"lv": 3
+},
+{
+"c": "History",
+"t": "The United States bought Alaska for about $7.2 million.",
+"ok": true,
+"w": "The 1867 deal cost $7.2 million, about two cents an acre.",
+"lv": 2
+},
+{
+"c": "History",
+"t": "Harvard University is older than calculus.",
+"ok": true,
+"w": "Harvard was founded in 1636. Newton and Leibniz developed calculus in the 1660s and 1670s.",
+"lv": 1
+},
+{
+"c": "History",
+"t": "Ancient Romans used urine to wash and whiten clothes.",
+"ok": true,
+"w": "The ammonia in urine bleached cloth well. Emperor Vespasian even put a tax on collecting it.",
+"lv": 3
+},
+{
+"c": "History",
+"t": "Columbus was the first European to reach the Americas.",
+"ok": false,
+"w": "Around the year 1000, the Viking Leif Erikson founded a settlement in Newfoundland, confirmed by digs at L'Anse aux Meadows.",
+"lv": 2
+},
+{
+"c": "History",
+"t": "All the signers of the Declaration of Independence signed it on July 4, 1776.",
+"ok": false,
+"w": "Congress approved it on July 4, but most delegates signed the handwritten copy on August 2, 1776, and some signed even later.",
+"lv": 2
+},
+{
+"c": "History",
+"t": "France last used the guillotine in 1977.",
+"ok": true,
+"w": "The execution of Hamida Djandoubi took place in September 1977, the year the first Star Wars movie came out.",
+"lv": 4
+},
+{
+"c": "History",
+"t": "The Eiffel Tower was built to stand forever.",
+"ok": false,
+"w": "It was built for the 1889 World's Fair with a 20-year permit. Its use as a radio antenna saved it.",
+"lv": 3
+},
+{
+"c": "Science",
+"t": "People use only 10% of their brains.",
+"ok": false,
+"w": "Brain scans show that all parts of the brain are active over a day. The 10% myth has no scientific basis.",
+"lv": 1
+},
+{
+"c": "Science",
+"t": "Lightning never strikes the same place twice.",
+"ok": false,
+"w": "It does, often: the Empire State Building is hit about 20 to 25 times a year.",
+"lv": 2
+},
+{
+"c": "Science",
+"t": "Bananas are slightly radioactive.",
+"ok": true,
+"w": "Bananas have lots of potassium, and a small part of natural potassium is radioactive potassium-40. The dose is tiny.",
+"lv": 3
+},
+{
+"c": "Science",
+"t": "Water conducts electricity because of dissolved salts, and pure distilled water barely conducts at all.",
+"ok": true,
+"w": "Ions carry the current. Very pure water has few ions and is a poor conductor.",
+"lv": 3
+},
+{
+"c": "Science",
+"t": "Glass is a very slow-flowing liquid, which is why old windows are thicker at the bottom.",
+"ok": false,
+"w": "At room temperature glass wouldn't flow noticeably in millions of years. Old panes were uneven, and builders put the thick edge at the bottom.",
+"lv": 3
+},
+{
+"c": "Science",
+"t": "Sunlight takes about 8 minutes to reach Earth.",
+"ok": true,
+"w": "About 8 minutes 20 seconds: we see the Sun as it was eight minutes ago.",
+"lv": 1
+},
+{
+"c": "Science",
+"t": "Earth is closest to the Sun in summer, which is why it's hot.",
+"ok": false,
+"w": "Earth is closest to the Sun in early January. The seasons come from the tilt of Earth's axis.",
+"lv": 2
+},
+{
+"c": "Science",
+"t": "An adult's body has about as many bacterial cells as human cells.",
+"ok": true,
+"w": "A 2016 estimate counted about 38 trillion bacteria and 30 trillion human cells, close to 1 to 1.",
+"lv": 4
+},
+{
+"c": "Science",
+"t": "Waking a sleepwalker can give them a heart attack.",
+"ok": false,
+"w": "There is no danger to the heart. A sleepwalker who is woken may be confused, but it does no harm.",
+"lv": 2
+},
+{
+"c": "Science",
+"t": "Chameleons change color mainly to blend into the background.",
+"ok": false,
+"w": "The main reasons are temperature, mood and signals to other chameleons. Camouflage comes second.",
+"lv": 2
+},
+{
+"c": "Science",
+"t": "Astronauts on the ISS grow taller by a few inches.",
+"ok": true,
+"w": "Without gravity, the disks in the spine spread out, adding up to about 2 inches. Back on Earth they shrink again.",
+"lv": 3
+},
+{
+"c": "Science",
+"t": "Hair and nails keep growing after death.",
+"ok": false,
+"w": "It's an illusion: the skin dries and pulls back, showing more of the nails and stubble.",
+"lv": 2
+},
+{
+"c": "Science",
+"t": "Honey can stay edible for thousands of years.",
+"ok": true,
+"w": "Archaeologists have found edible honey in Egyptian tombs. It has little water and is acidic.",
+"lv": 2
+},
+{
+"c": "Science",
+"t": "The tongue has zones: sweet at the tip, bitter at the back.",
+"ok": false,
+"w": "The \"tongue map\" came from a mistranslation of a German paper from 1901. The whole tongue senses all tastes.",
+"lv": 3
+},
+{
+"c": "Science",
+"t": "A diamond and pencil graphite are made of the same element.",
+"ok": true,
+"w": "Both are pure carbon. Only the crystal structure is different.",
+"lv": 2
+},
+{
+"c": "Science",
+"t": "People swallow an average of 8 spiders a year in their sleep.",
+"ok": false,
+"w": "It's an internet myth with no studies behind it. Spiders avoid the vibrations of breathing and heartbeats.",
+"lv": 3
+},
+{
+"c": "Science",
+"t": "Blood in veins is blue and turns red only when it meets air.",
+"ok": false,
+"w": "Blood is always red, and blood in veins is just darker. Veins look blue because of how skin scatters light.",
+"lv": 1
+},
+{
+"c": "Science",
+"t": "Antibiotics don't work against viruses.",
+"ok": true,
+"w": "Antibiotics act on bacteria. They don't affect flu or cold viruses.",
+"lv": 3
+},
+{
+"c": "Science",
+"t": "Hot water sometimes freezes faster than cold water in a freezer.",
+"ok": true,
+"w": "This is the Mpemba effect. It shows up only under certain conditions, and scientists still debate why.",
+"lv": 3
+},
+{
+"c": "Science",
+"t": "Humans have five senses and no more.",
+"ok": false,
+"w": "Besides sight, hearing, taste, smell and touch, we sense balance, body position, temperature, pain and more.",
+"lv": 2
+},
+{
+"c": "Science",
+"t": "A blue whale's heart can be as big as a small car.",
+"ok": true,
+"w": "A blue whale's heart weighs about 400 pounds and is roughly the size of a golf cart.",
+"lv": 1
+},
+{
+"c": "Science",
+"t": "About 60% of human genes have related genes in bananas.",
+"ok": true,
+"w": "Basic cell machinery is shared by all living things.",
+"lv": 3
+},
+{
+"c": "Nature",
+"t": "Ostriches bury their heads in the sand when in danger.",
+"ok": false,
+"w": "An ostrich lowers its head to turn its eggs in the nest or to hide, but it doesn't bury it.",
+"lv": 1
+},
+{
+"c": "Nature",
+"t": "An octopus has three hearts and blue blood.",
+"ok": true,
+"w": "Two hearts pump blood through the gills and the third through the body. The blood is blue because of copper.",
+"lv": 2
+},
+{
+"c": "Nature",
+"t": "Goldfish have a memory of only 3 seconds.",
+"ok": false,
+"w": "Experiments show goldfish remember for months and can be trained to respond to signals.",
+"lv": 1
+},
+{
+"c": "Nature",
+"t": "Sharks existed before trees.",
+"ok": true,
+"w": "Sharks have been around for about 450 million years, and the first trees appeared about 385 million years ago.",
+"lv": 3
+},
+{
+"c": "Nature",
+"t": "The color red makes bulls angry.",
+"ok": false,
+"w": "Bulls barely see red. It's the movement of the cape that provokes them.",
+"lv": 1
+},
+{
+"c": "Nature",
+"t": "Bats are blind.",
+"ok": false,
+"w": "All bats can see, and fruit bats see well. Echolocation adds to their vision.",
+"lv": 2
+},
+{
+"c": "Nature",
+"t": "Wombats make cube-shaped poop.",
+"ok": true,
+"w": "The cubes form in the intestine because its walls stretch unevenly. Wombats use them to mark territory.",
+"lv": 2
+},
+{
+"c": "Nature",
+"t": "An earthworm cut in half becomes two worms.",
+"ok": false,
+"w": "Usually only the front half with the head survives, and not always. You don't get two worms.",
+"lv": 3
+},
+{
+"c": "Nature",
+"t": "Hummingbirds can't walk.",
+"ok": true,
+"w": "Their feet are too weak for walking: they can only perch and shuffle sideways.",
+"lv": 2
+},
+{
+"c": "Nature",
+"t": "Mosquitoes bite people to feed on blood.",
+"ok": false,
+"w": "Mosquitoes feed on nectar. Only females drink blood, which they need to make eggs.",
+"lv": 4
+},
+{
+"c": "Nature",
+"t": "Bamboo can grow almost 3 feet in a day.",
+"ok": true,
+"w": "Some kinds of bamboo grow up to 35 inches a day, among the fastest-growing plants.",
+"lv": 3
+},
+{
+"c": "Nature",
+"t": "A porcupine can shoot its quills at an enemy.",
+"ok": false,
+"w": "The quills come off easily on contact, but a porcupine can't fire them.",
+"lv": 2
+},
+{
+"c": "Nature",
+"t": "A snail has thousands of teeth.",
+"ok": true,
+"w": "Its tongue-like radula has thousands of tiny teeth. Some kinds have more than 20,000.",
+"lv": 4
+},
+{
+"c": "Nature",
+"t": "Owls can turn their heads all the way around, 360 degrees.",
+"ok": false,
+"w": "An owl can turn its head about 270 degrees. That's still a record among birds.",
+"lv": 2
+},
+{
+"c": "Nature",
+"t": "Flamingos are pink because of their food.",
+"ok": true,
+"w": "Pigments called carotenoids from shrimp and algae color their feathers. On other food the birds turn pale.",
+"lv": 1
+},
+{
+"c": "Nature",
+"t": "A camel stores water in its hump.",
+"ok": false,
+"w": "The hump holds fat, a store of energy. Camels store water in their blood and tissues.",
+"lv": 1
+},
+{
+"c": "Nature",
+"t": "Jellyfish have existed longer than dinosaurs did.",
+"ok": true,
+"w": "Jellyfish appeared more than 500 million years ago, and the first dinosaurs about 230 million years ago.",
+"lv": 2
+},
+{
+"c": "Nature",
+"t": "If you touch a baby bird, its mother will abandon it because of your smell.",
+"ok": false,
+"w": "Most birds have a poor sense of smell and don't abandon chicks that were touched.",
+"lv": 3
+},
+{
+"c": "Nature",
+"t": "Botanically, a watermelon is a berry.",
+"ok": true,
+"w": "Botanists classify it as a special kind of berry, a pepo, like the cucumber.",
+"lv": 3
+},
+{
+"c": "Nature",
+"t": "Botanically, a strawberry is a berry.",
+"ok": false,
+"w": "The red part is a swollen base of the flower, and the real fruits are the little \"seeds\" on the outside.",
+"lv": 2
+},
+{
+"c": "Culture",
+"t": "The Mona Lisa was once stolen from the Louvre and was missing for two years.",
+"ok": true,
+"w": "In 1911 the Italian Vincenzo Peruggia carried it out. It was found in Florence in 1913.",
+"lv": 2
+},
+{
+"c": "Culture",
+"t": "Shakespeare's writing is the first known use of more than a thousand English words.",
+"ok": true,
+"w": "Hundreds of words, like \"lonely\" and \"bedroom,\" first appear in his works. Some estimates go up to 1,700.",
+"lv": 3
+},
+{
+"c": "Culture",
+"t": "Beethoven wrote his Ninth Symphony when he could hardly hear.",
+"ok": true,
+"w": "By 1824 he was almost completely deaf and didn't hear the applause at the premiere.",
+"lv": 2
+},
+{
+"c": "Culture",
+"t": "In the books, Sherlock Holmes says \"Elementary, my dear Watson.\"",
+"ok": false,
+"w": "Conan Doyle never wrote that exact phrase. It came from parodies and films.",
+"lv": 3
+},
+{
+"c": "Culture",
+"t": "Founding Father Alexander Hamilton was born in the Caribbean.",
+"ok": true,
+"w": "Hamilton was born on the island of Nevis and came to New York as a teenager.",
+"lv": 2
+},
+{
+"c": "Culture",
+"t": "The Statue of Liberty was originally copper-colored.",
+"ok": true,
+"w": "It's made of copper and was reddish-brown. The green patina formed over 20 to 30 years.",
+"lv": 1
+},
+{
+"c": "Culture",
+"t": "Mozart was poisoned by Salieri.",
+"ok": false,
+"w": "The poisoning story is a legend made popular by Pushkin and the film Amadeus. Historians don't support it.",
+"lv": 4
+},
+{
+"c": "Culture",
+"t": "Tchaikovsky wrote the music for The Nutcracker ballet.",
+"ok": true,
+"w": "It premiered at the Mariinsky Theatre in St. Petersburg in 1892.",
+"lv": 2
+},
+{
+"c": "Culture",
+"t": "Frankenstein is the name of the monster in Mary Shelley's novel.",
+"ok": false,
+"w": "Frankenstein is the scientist's last name. The creature has no name in the novel.",
+"lv": 1
+},
+{
+"c": "Culture",
+"t": "Mary Shelley began writing Frankenstein at 18.",
+"ok": true,
+"w": "The idea came to her in the summer of 1816 at a villa on Lake Geneva, and the novel came out in 1818.",
+"lv": 4
+},
+{
+"c": "Culture",
+"t": "Leo Tolstoy won the Nobel Prize in Literature but turned it down.",
+"ok": false,
+"w": "He was never awarded it. In 1906 he himself asked the Swedish Academy not to give it to him.",
+"lv": 2
+},
+{
+"c": "Culture",
+"t": "Salvador Dalí designed the Chupa Chups lollipop logo.",
+"ok": true,
+"w": "In 1969 Dalí sketched the daisy design in about an hour, and it's still used.",
+"lv": 4
+},
+{
+"c": "Culture",
+"t": "Edvard Munch made several versions of The Scream.",
+"ok": true,
+"w": "There are two painted versions, two pastels and prints.",
+"lv": 3
+},
+{
+"c": "Inventions",
+"t": "The first computer program was written by a woman in the 1800s.",
+"ok": true,
+"w": "In 1843 Ada Lovelace described an algorithm for Charles Babbage's Analytical Engine.",
+"lv": 3
+},
+{
+"c": "Inventions",
+"t": "Edison invented the electric light bulb from scratch.",
+"ok": false,
+"w": "Joseph Swan and others made bulbs before him. Edison made a long-lasting bulb and a whole power system.",
+"lv": 2
+},
+{
+"c": "Inventions",
+"t": "The microwave oven was invented after an engineer's chocolate bar melted in his pocket.",
+"ok": true,
+"w": "In 1945 Percy Spencer noticed it near a working radar set and patented the oven.",
+"lv": 2
+},
+{
+"c": "Inventions",
+"t": "Bubble wrap was first invented as wallpaper.",
+"ok": true,
+"w": "In 1957 its inventors tried selling it as textured wallpaper, then as insulation and finally as packaging.",
+"lv": 4
+},
+{
+"c": "Inventions",
+"t": "The world's first website is still online.",
+"ok": true,
+"w": "CERN's 1991 site has been restored at info.cern.ch.",
+"lv": 3
+},
+{
+"c": "Inventions",
+"t": "Thomas Edison invented the telephone.",
+"ok": false,
+"w": "Alexander Graham Bell received the telephone patent in 1876. Edison improved the microphone.",
+"lv": 2
+},
+{
+"c": "Inventions",
+"t": "The first computer \"bug\" was a real insect.",
+"ok": true,
+"w": "In 1947 a moth was found in a relay of the Harvard Mark II computer and taped into the logbook: \"First actual case of bug being found.\"",
+"lv": 3
+},
+{
+"c": "Inventions",
+"t": "Early fire hydrants in London were connected to wooden pipes.",
+"ok": true,
+"w": "Early water mains were hollowed-out elm logs, and firefighters drilled into them to get water.",
+"lv": 4
+},
+{
+"c": "Inventions",
+"t": "The \"Door Close\" button in many elevators doesn't do anything.",
+"ok": true,
+"w": "In many US elevators it works only in service mode, because of accessibility rules.",
+"lv": 4
+},
+{
+"c": "Inventions",
+"t": "Wi-Fi stands for \"Wireless Fidelity.\"",
+"ok": false,
+"w": "A branding agency invented the name to sound like \"Hi-Fi.\" It doesn't stand for anything.",
+"lv": 3
+},
+{
+"c": "Inventions",
+"t": "Karl Benz built the first practical gasoline-powered car.",
+"ok": true,
+"w": "His Motorwagen of 1885–1886 is considered the first practical car with a combustion engine.",
+"lv": 2
+},
+{
+"c": "Inventions",
+"t": "Alfred Nobel invented dynamite.",
+"ok": true,
+"w": "Nobel patented dynamite in 1867 and left his fortune to fund the Nobel Prizes.",
+"lv": 2
+},
+{
+"c": "Geography",
+"t": "Mount Everest is the tallest mountain from base to peak.",
+"ok": false,
+"w": "Mauna Kea in Hawaii rises more than 33,000 feet from its base on the ocean floor. Everest is the highest above sea level.",
+"lv": 3
+},
+{
+"c": "Geography",
+"t": "Russia has 11 time zones.",
+"ok": true,
+"w": "They stretch from Kaliningrad (UTC+2) to Kamchatka (UTC+12).",
+"lv": 2
+},
+{
+"c": "Geography",
+"t": "The Sahara is the largest desert on Earth.",
+"ok": false,
+"w": "The largest is Antarctica. The Sahara is the largest hot desert.",
+"lv": 3
+},
+{
+"c": "Geography",
+"t": "Lake Baikal holds about 20% of the world's unfrozen fresh water.",
+"ok": true,
+"w": "It holds about 5,700 cubic miles of water, more than all of North America's Great Lakes combined.",
+"lv": 2
+},
+{
+"c": "Geography",
+"t": "Canberra is Australia's largest city.",
+"ok": false,
+"w": "Canberra is the capital, but the largest cities are Sydney and Melbourne.",
+"lv": 2
+},
+{
+"c": "Geography",
+"t": "France has more time zones than any other country.",
+"ok": true,
+"w": "Counting its overseas territories, France has 12 time zones (13 with its Antarctic claim).",
+"lv": 3
+},
+{
+"c": "Geography",
+"t": "No bridge crosses the Amazon River.",
+"ok": true,
+"w": "The banks are swampy and few roads reach the river, so there's no bridge over its main channel.",
+"lv": 3
+},
+{
+"c": "Geography",
+"t": "Vatican City is the only country completely inside another country.",
+"ok": false,
+"w": "San Marino is also inside Italy, and Lesotho is inside South Africa.",
+"lv": 3
+},
+{
+"c": "Geography",
+"t": "Africa is bigger than the US, China and India combined.",
+"ok": true,
+"w": "Africa is about 11.7 million square miles, and the three countries together about 8.5 million.",
+"lv": 2
+},
+{
+"c": "Geography",
+"t": "The shore of the Dead Sea is the lowest point on land.",
+"ok": true,
+"w": "It lies about 1,410 feet below sea level.",
+"lv": 2
+},
+{
+"c": "Geography",
+"t": "Greenland is bigger than Africa.",
+"ok": false,
+"w": "Africa is 14 times bigger. Greenland looks huge on the Mercator map because of distortion.",
+"lv": 2
+},
+{
+"c": "Misc",
+"t": "The word \"sputnik\" entered English after 1957.",
+"ok": true,
+"w": "After the first satellite was launched, \"sputnik\" became an international word.",
+"lv": 2
+},
+{
+"c": "Misc",
+"t": "The word \"robot\" first appeared in a Czech play.",
+"ok": true,
+"w": "It appeared in Karel Čapek's play R.U.R. (1920), and his brother Josef came up with it.",
+"lv": 2
+},
+{
+"c": "Misc",
+"t": "The hamburger is named after the German city of Hamburg.",
+"ok": true,
+"w": "The dish came to America with German immigrants as the \"Hamburg steak.\"",
+"lv": 3
+},
+{
+"c": "Misc",
+"t": "Toast always lands butter-side down because of bad luck.",
+"ok": false,
+"w": "It lands butter-side down more often because of the height of a table: it has time to make about half a turn.",
+"lv": 1
+},
+{
+"c": "Misc",
+"t": "Using a cell phone at a gas station can cause an explosion.",
+"ok": false,
+"w": "There are no documented cases. Gas station fires are caused by static electricity.",
+"lv": 2
+},
+{
+"c": "Misc",
+"t": "There are more possible chess games than atoms in the observable universe.",
+"ok": true,
+"w": "The Shannon number (10^120 games) is far bigger than the estimated number of atoms (about 10^80).",
+"lv": 3
+},
+{
+"c": "Misc",
+"t": "A glass of tap water in London has passed through several people before you.",
+"ok": true,
+"w": "Water from the Thames is cleaned and returned to the system many times. The water cycle works like that almost everywhere.",
+"lv": 3
+},
+{
+"c": "Misc",
+"t": "\"OK\" began as a joke abbreviation for \"oll korrect.\"",
+"ok": true,
+"w": "In 1839 a Boston newspaper used \"O.K.\" for the misspelled \"all correct.\" It became one of the most used words in the world.",
+"lv": 3
+},
+{
+"c": "Misc",
+"t": "Leonardo da Vinci invented scissors.",
+"ok": false,
+"w": "Scissors were known in ancient Egypt and Rome, long before Leonardo.",
+"lv": 2
+},
+{
+"c": "Misc",
+"t": "Square watermelons are sold in Japan.",
+"ok": true,
+"w": "They are grown in clear boxes, mostly as expensive gifts.",
+"lv": 2
+},
+{
+"c": "History",
+"t": "George Washington lived in the White House.",
+"ok": false,
+"w": "Washington chose the site but never lived there. John Adams was the first president to move in, in 1800.",
+"lv": 3
+},
+{
+"c": "History",
+"t": "Almost all gladiator fights ended in the death of one fighter.",
+"ok": false,
+"w": "Gladiators were expensive and trained for years. Historians think deaths were the exception, and losers were often spared.",
+"lv": 3
+},
+{
+"c": "History",
+"t": "We know that \"thumbs down\" in the Colosseum meant death for a gladiator.",
+"ok": false,
+"w": "Historians don't know exactly which gesture meant what. The familiar image comes from an 1872 painting by Jean-Léon Gérôme.",
+"lv": 3
+},
+{
+"c": "History",
+"t": "Sand in their bread wore down the teeth of ancient Egyptians.",
+"ok": true,
+"w": "Sand and grit from grindstones got into the flour. Even noble mummies have badly worn teeth.",
+"lv": 3
+},
+{
+"c": "History",
+"t": "The first modern Olympic Games were held in Athens in 1896.",
+"ok": true,
+"w": "The Frenchman Pierre de Coubertin revived them. About 240 athletes from 14 countries competed.",
+"lv": 2
+},
+{
+"c": "History",
+"t": "Knights in armor had to be lifted onto their horses with a crane.",
+"ok": false,
+"w": "Full armor weighed about 45 to 55 pounds and was spread over the body. A knight could mount by himself and even run. The crane scene was invented for movies.",
+"lv": 3
+},
+{
+"c": "History",
+"t": "Napoleon was once attacked by a horde of rabbits.",
+"ok": true,
+"w": "According to General Thiébault's memoirs, in 1807 hundreds of tame rabbits released for a hunt ran straight to the emperor, expecting food.",
+"lv": 4
+},
+{
+"c": "History",
+"t": "January is named after the two-faced Roman god Janus.",
+"ok": true,
+"w": "Janus was the god of doors and beginnings. One face looked to the past and one to the future, so his month opens the year.",
+"lv": 2
+},
+{
+"c": "History",
+"t": "The first animal to orbit Earth was the dog Laika.",
+"ok": true,
+"w": "She was launched on Sputnik 2 on November 3, 1957. Earlier dogs had flown only on suborbital rockets.",
+"lv": 2
+},
+{
+"c": "History",
+"t": "Belka and Strelka were the first dogs in space.",
+"ok": false,
+"w": "Dogs had flown on rockets above 60 miles since 1951, and Laika orbited Earth in 1957. In 1960 Belka and Strelka were the first to return alive from orbit.",
+"lv": 3
+},
+{
+"c": "History",
+"t": "The first nuclear-powered submarine was American.",
+"ok": true,
+"w": "USS Nautilus went to sea in 1955 and in 1958 became the first ship to travel under the North Pole.",
+"lv": 3
+},
+{
+"c": "History",
+"t": "Genghis Khan was an emperor of China.",
+"ok": false,
+"w": "Genghis Khan founded the Mongol Empire. His descendants conquered China, and his grandson Kublai founded the Yuan dynasty.",
+"lv": 2
+},
+{
+"c": "Science",
+"t": "Sound travels faster in water than in air.",
+"ok": true,
+"w": "In air it moves about 1,100 feet per second, and in water about 4,900, roughly four and a half times faster.",
+"lv": 2
+},
+{
+"c": "Science",
+"t": "A person in space without a spacesuit instantly freezes and explodes.",
+"ok": false,
+"w": "In a vacuum the body loses heat slowly and doesn't explode. The danger is that a person blacks out from lack of oxygen within 10 to 15 seconds.",
+"lv": 3
+},
+{
+"c": "Science",
+"t": "A day on Venus is longer than its year.",
+"ok": true,
+"w": "Venus turns on its axis once every 243 Earth days, but goes around the Sun in 225.",
+"lv": 3
+},
+{
+"c": "Science",
+"t": "A compass needle points exactly to the North Pole.",
+"ok": false,
+"w": "It points to the magnetic north pole, which is hundreds of miles from the geographic pole and keeps moving.",
+"lv": 2
+},
+{
+"c": "Science",
+"t": "The human body glows faintly in the dark.",
+"ok": true,
+"w": "In 2009, Japanese scientists filmed this glow with a super-sensitive camera. It's a thousand times too weak for the eye to see.",
+"lv": 4
+},
+{
+"c": "Science",
+"t": "Sugar makes children hyperactive.",
+"ok": false,
+"w": "Double-blind studies found no link. When parents were told their kids had sugar, they rated them as wilder even when there was none.",
+"lv": 3
+},
+{
+"c": "Science",
+"t": "Swallowed gum stays in your stomach for seven years.",
+"ok": false,
+"w": "Gum isn't digested, but it leaves the body in a few days, like other undigested food.",
+"lv": 2
+},
+{
+"c": "Science",
+"t": "At the top of Mount Everest, water boils at 212 °F.",
+"ok": false,
+"w": "The air pressure there is about a third as high, and water boils at about 160 °F, so cooking meat is very hard.",
+"lv": 2
+},
+{
+"c": "Science",
+"t": "A penny dropped from a skyscraper can kill someone below.",
+"ok": false,
+"w": "A light, flat coin tumbles in the air and doesn't fall faster than about 25 to 30 miles per hour. It stings but isn't deadly.",
+"lv": 3
+},
+{
+"c": "Science",
+"t": "Ice is lighter than water, which is why icebergs float.",
+"ok": true,
+"w": "Water expands about 9% when it freezes, and about a tenth of an iceberg stays above water.",
+"lv": 1
+},
+{
+"c": "Science",
+"t": "Days on Earth are slowly getting longer.",
+"ok": true,
+"w": "The Moon's tides slow Earth's spin. The day grows about 1.7 milliseconds longer every century.",
+"lv": 3
+},
+{
+"c": "Science",
+"t": "It never rains in Antarctica.",
+"ok": false,
+"w": "It really rains on the Antarctic Peninsula in summer. But the interior gets so little precipitation that it's one of the driest deserts on Earth.",
+"lv": 3
+},
+{
+"c": "Science",
+"t": "Dry ice is frozen water.",
+"ok": false,
+"w": "Dry ice is solid carbon dioxide. At −109 °F it turns straight into gas without becoming liquid.",
+"lv": 1
+},
+{
+"c": "Nature",
+"t": "A koala sleeps up to 20 hours a day.",
+"ok": true,
+"w": "Eucalyptus leaves give little energy and are hard to digest, so koalas save their strength.",
+"lv": 2
+},
+{
+"c": "Nature",
+"t": "Lemmings jump off cliffs in large groups.",
+"ok": false,
+"w": "The myth was spread by the 1958 Disney film White Wilderness: the filmmakers pushed the animals off themselves.",
+"lv": 3
+},
+{
+"c": "Nature",
+"t": "A shrimp's heart is in its head.",
+"ok": true,
+"w": "More exactly, it's in the front part of the body, where almost all of a shrimp's organs are.",
+"lv": 3
+},
+{
+"c": "Nature",
+"t": "A honeybee dies after stinging anything.",
+"ok": false,
+"w": "The barbed stinger gets stuck only in the stretchy skin of mammals. A bee can sting another insect many times.",
+"lv": 3
+},
+{
+"c": "Nature",
+"t": "A giraffe has the same number of neck bones as a human.",
+"ok": true,
+"w": "Both have seven, like almost all mammals. Each giraffe neck bone is up to 10 inches long.",
+"lv": 2
+},
+{
+"c": "Nature",
+"t": "Elephants are afraid of mice.",
+"ok": false,
+"w": "There's no scientific proof. Elephants are more likely startled by any sudden movement near their feet.",
+"lv": 1
+},
+{
+"c": "Nature",
+"t": "Sea otters hold hands while sleeping so they don't drift apart.",
+"ok": true,
+"w": "They also wrap themselves in kelp as an anchor. A group of resting otters is called a \"raft.\"",
+"lv": 2
+},
+{
+"c": "Nature",
+"t": "A duck's quack doesn't echo.",
+"ok": false,
+"w": "It does, but the echo is quiet and blends with the quack. Acoustics experts at the University of Salford tested it in 2003.",
+"lv": 3
+},
+{
+"c": "Nature",
+"t": "Tardigrades have survived in outer space.",
+"ok": true,
+"w": "In 2007 they were sent into open space on a satellite for 10 days, and some came back to life and had young.",
+"lv": 3
+},
+{
+"c": "Nature",
+"t": "A sunflower follows the Sun all its life.",
+"ok": false,
+"w": "Only young plants do that. Once it blooms, a sunflower stops and faces east.",
+"lv": 4
+},
+{
+"c": "Nature",
+"t": "Trees in a forest exchange nutrients through fungus networks.",
+"ok": true,
+"w": "Fungal threads connect the roots of different trees, and sugar, water and nitrogen move along this network. Scientists call it the \"wood wide web.\"",
+"lv": 3
+},
+{
+"c": "Culture",
+"t": "Malevich's Black Square isn't a perfect square.",
+"ok": true,
+"w": "Its sides differ slightly, and colored paint from an earlier picture shows through cracks in the black layer.",
+"lv": 3
+},
+{
+"c": "Culture",
+"t": "Van Gogh sold many paintings in his lifetime.",
+"ok": false,
+"w": "Only one sale is known for certain, The Red Vineyard. He became famous after his death.",
+"lv": 2
+},
+{
+"c": "Culture",
+"t": "A story like Cinderella was told in ancient Egypt.",
+"ok": true,
+"w": "The Greek geographer Strabo wrote about a girl named Rhodopis: an eagle carried her sandal to the pharaoh, who searched for its owner.",
+"lv": 4
+},
+{
+"c": "Culture",
+"t": "The song \"Jingle Bells\" doesn't mention Christmas.",
+"ok": true,
+"w": "James Lord Pierpont published it in 1857 as \"One Horse Open Sleigh.\" It's about sleigh racing in winter.",
+"lv": 2
+},
+{
+"c": "Culture",
+"t": "Agatha Christie is the best-selling fiction writer of all time.",
+"ok": true,
+"w": "According to Guinness World Records, about 2 billion copies of her books have been sold.",
+"lv": 3
+},
+{
+"c": "Culture",
+"t": "In the first version of Pinocchio, the story ended with Pinocchio being hanged.",
+"ok": true,
+"w": "When the story ran in a magazine in 1881, Carlo Collodi ended it there. Readers protested, and he continued it into the happy ending we know.",
+"lv": 2
+},
+{
+"c": "Culture",
+"t": "Dr. Seuss wrote Green Eggs and Ham using only 50 different words.",
+"ok": true,
+"w": "His publisher bet him $50 that he couldn't do it. The book became one of the best-selling children's books ever.",
+"lv": 3
+},
+{
+"c": "Culture",
+"t": "Tchaikovsky's Swan Lake was a big success from the start.",
+"ok": false,
+"w": "The 1877 premiere at the Bolshoi Theatre went badly. The ballet became famous in Petipa and Ivanov's 1895 version, after Tchaikovsky's death.",
+"lv": 3
+},
+{
+"c": "Culture",
+"t": "The Greek national anthem has 158 verses.",
+"ok": true,
+"w": "It's Dionysios Solomos's poem \"Hymn to Liberty.\" Only the first two verses are officially performed.",
+"lv": 4
+},
+{
+"c": "Inventions",
+"t": "The first wristwatches were worn mainly by women.",
+"ok": true,
+"w": "Until the 1900s men carried pocket watches, and wristwatches were seen as ladies' jewelry. World War I changed that.",
+"lv": 3
+},
+{
+"c": "Inventions",
+"t": "Ketchup was sold as medicine in the 1800s.",
+"ok": true,
+"w": "In the 1830s in the US, tomato extract pills were advertised as a cure for indigestion.",
+"lv": 3
+},
+{
+"c": "Inventions",
+"t": "Soda water was invented in the 1900s.",
+"ok": false,
+"w": "The Englishman Joseph Priestley described how to add carbon dioxide to water in 1767.",
+"lv": 2
+},
+{
+"c": "Inventions",
+"t": "The oldest surviving photograph took hours to expose.",
+"ok": true,
+"w": "Nicéphore Niépce took \"View from the Window at Le Gras\" around 1827. The exposure took from several hours to several days.",
+"lv": 3
+},
+{
+"c": "Inventions",
+"t": "The Internet and the World Wide Web are the same thing.",
+"ok": false,
+"w": "The Internet is a network of computers built from the 1960s to the 1980s. Tim Berners-Lee invented the web of linked sites on top of it in 1989.",
+"lv": 3
+},
+{
+"c": "Inventions",
+"t": "The zipper was invented for astronauts.",
+"ok": false,
+"w": "A similar fastener was patented in the US in 1893, and Gideon Sundback made the modern zipper in 1913.",
+"lv": 2
+},
+{
+"c": "Geography",
+"t": "Australia has the largest population of wild camels.",
+"ok": true,
+"w": "They were brought in the 1800s for desert expeditions and later released. Hundreds of thousands now roam free.",
+"lv": 3
+},
+{
+"c": "Geography",
+"t": "The Amazon River flows into the Pacific Ocean.",
+"ok": false,
+"w": "The Amazon flows east from the Andes and empties into the Atlantic.",
+"lv": 1
+},
+{
+"c": "Geography",
+"t": "The Caspian Sea is actually the world's largest lake.",
+"ok": true,
+"w": "It isn't connected to the ocean, so it counts as a lake, even though its water is slightly salty.",
+"lv": 2
+},
+{
+"c": "Geography",
+"t": "Antarctica is the wettest continent.",
+"ok": false,
+"w": "It's the driest continent: the interior gets less than 2 inches of precipitation a year, less than the Sahara.",
+"lv": 2
+},
+{
+"c": "Geography",
+"t": "Until 2025, no mosquitoes had ever been found in the wild in Iceland.",
+"ok": true,
+"w": "The first three were found north of Reykjavik in October 2025. Now Antarctica is thought to be the only place without mosquitoes.",
+"lv": 3
+},
+{
+"c": "Geography",
+"t": "Istanbul is the capital of Turkey.",
+"ok": false,
+"w": "The capital has been Ankara since 1923. Istanbul is the largest city.",
+"lv": 1
+},
+{
+"c": "Geography",
+"t": "Russia shares a border with North Korea.",
+"ok": true,
+"w": "The border runs along the Tumen River and is only about 11 miles long.",
+"lv": 3
+},
+{
+"c": "Misc",
+"t": "The words \"café\" and \"coffee\" are related.",
+"ok": true,
+"w": "Both come from the Turkish \"kahve\": first the drink, then the place where you drink it.",
+"lv": 2
+},
+{
+"c": "Misc",
+"t": "Holland and the Netherlands are the same thing.",
+"ok": false,
+"w": "Holland is just two of the twelve provinces, North and South Holland, although the name is often used for the whole country.",
+"lv": 3
+},
+{
+"c": "Misc",
+"t": "\"Checkmate\" means \"the king is dead.\"",
+"ok": true,
+"w": "\"Shah mat\" came from Persian through Arabic and means \"the king is dead\" or \"the king is helpless.\"",
+"lv": 2
+},
+{
+"c": "Misc",
+"t": "The @ sign was invented for email.",
+"ok": false,
+"w": "Merchants used it in the Middle Ages as a sign for measures. In 1971 Ray Tomlinson chose it for email addresses.",
+"lv": 2
+},
+{
+"c": "Misc",
+"t": "The Italian word for tomato means \"golden apple.\"",
+"ok": true,
+"w": "\"Pomodoro\" comes from \"pomo d'oro.\" The first tomatoes in Europe were yellow.",
+"lv": 2
+},
+{
+"c": "Misc",
+"t": "\"Kangaroo\" means \"I don't understand you\" in an Aboriginal language.",
+"ok": false,
+"w": "That's a legend. In the Guugu Yimithirr language, \"gangurru\" is the name of the gray kangaroo, recorded by James Cook in 1770.",
+"lv": 3
+},
+{
+"c": "History",
+"t": "The marble statues of ancient Greece and Rome were painted in bright colors.",
+"ok": true,
+"w": "They turned white over time as the paint wore off, but traces of it are still found.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "History",
+"t": "The pyramids of Giza were built by slaves.",
+"ok": false,
+"w": "Archaeologists found the builders' village and graves: they were workers paid in food and beer.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "History",
+"t": "In Russia under Peter the Great, men had to pay a tax to keep a beard.",
+"ok": true,
+"w": "Those who paid got a special beard token.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "History",
+"t": "Nero played the violin while Rome burned.",
+"ok": false,
+"w": "The violin was invented about 1,500 years after the fire of the year 64.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "History",
+"t": "The Hundred Years' War lasted more than 100 years.",
+"ok": true,
+"w": "It ran on and off from 1337 to 1453, which is 116 years.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "History",
+"t": "The world's first postage stamp was issued in the United States.",
+"ok": false,
+"w": "The first was Britain's Penny Black in 1840. The first general US stamps came out in 1847.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "History",
+"t": "The captain of the Titanic went down with his ship.",
+"ok": true,
+"w": "Edward Smith died when the liner sank on the night of April 15, 1912.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "History",
+"t": "In the 1930s, the Australian army tried to defeat emus and failed.",
+"ok": true,
+"w": "In 1932 soldiers with machine guns went out against the birds, but the emus kept scattering.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "History",
+"t": "Eiffel built his tower only so people could look at the city from it.",
+"ok": false,
+"w": "It was the entrance arch to the 1889 World's Fair, and later radio saved it.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "History",
+"t": "The ancient Egyptians had dentists.",
+"ok": true,
+"w": "In the tomb of an official named Hesy-Ra, he is called the chief of those who treat teeth.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "History",
+"t": "All the pharaohs were men.",
+"ok": false,
+"w": "Women ruled Egypt too. Hatshepsut did so for about 20 years.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "History",
+"t": "In colonial Virginia, people used tobacco as money.",
+"ok": true,
+"w": "Coins were scarce, so even taxes and fines were set in pounds of tobacco.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "History",
+"t": "The Liberty Bell cracked on July 4, 1776.",
+"ok": false,
+"w": "It first cracked soon after it arrived in the 1750s, and its famous wide crack dates from the 1840s.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "History",
+"t": "The Washington Monument is made of stone in two different shades.",
+"ok": true,
+"w": "Work stopped for more than 20 years, and the marble used afterward came from another quarry.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "History",
+"t": "Marie Curie won the Nobel Prize only once.",
+"ok": false,
+"w": "She won two: in physics in 1903 and in chemistry in 1911.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "History",
+"t": "Samurai sometimes shaved the front of their heads to stay cooler under a helmet.",
+"ok": true,
+"w": "That is the usual explanation for the shaved forehead and topknot.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "History",
+"t": "Queen Victoria spoke only English.",
+"ok": false,
+"w": "She was fluent in German, wrote in French, and studied Urdu in her old age.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "History",
+"t": "In 1967 all of Sweden switched from driving on the left to the right overnight.",
+"ok": true,
+"w": "It happened on September 3 and was called \"H Day.\"",
+"lv": 3,
+"n": 1
+},
+{
+"c": "History",
+"t": "The Black Death killed at least a third of the people of Europe.",
+"ok": true,
+"w": "By various estimates, the 14th-century plague took from a third to a half of the population.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "History",
+"t": "The ancient Greeks competed at Olympia for gold medals.",
+"ok": false,
+"w": "Winners got a wreath of olive branches. Medals came only with the modern Games.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "History",
+"t": "Olympic medals were once awarded to painters and poets too.",
+"ok": true,
+"w": "From 1912 to 1948 the Games included art competitions.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "History",
+"t": "Paul Revere rode through the night alone.",
+"ok": false,
+"w": "William Dawes and Samuel Prescott rode too, and dozens of other riders spread the alarm.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Science",
+"t": "Sound can't travel through empty space.",
+"ok": true,
+"w": "Sound needs something to move through: air, water, or a solid.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Science",
+"t": "The Moon shines with its own light.",
+"ok": false,
+"w": "It reflects the light of the Sun.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Science",
+"t": "Astronauts' footprints can still be seen on the Moon.",
+"ok": true,
+"w": "There is no wind or rain there, so the prints wear away very slowly.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Science",
+"t": "In a vacuum, a heavy ball falls faster than a light one.",
+"ok": false,
+"w": "Without air everything falls the same way. On the Moon this was shown with a hammer and a feather.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Science",
+"t": "Mercury is a metal that is liquid at room temperature.",
+"ok": true,
+"w": "It freezes only at about minus 38 °F.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Science",
+"t": "Gold sticks to a magnet.",
+"ok": false,
+"w": "An ordinary magnet attracts iron, nickel, and cobalt, but not gold.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Science",
+"t": "Helium was found on the Sun before it was found on Earth.",
+"ok": true,
+"w": "It was spotted in sunlight in 1868 and isolated on Earth in 1895.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Science",
+"t": "The air we breathe is almost all oxygen.",
+"ok": false,
+"w": "It is only about 21% oxygen. Most of it, 78%, is nitrogen.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Science",
+"t": "The smallest bone in the human body is in the ear.",
+"ok": true,
+"w": "It is the stirrup, about a tenth of an inch long.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Science",
+"t": "An adult has more bones than a baby.",
+"ok": false,
+"w": "It's the other way around: a baby has about 270, and as some fuse together, 206 remain.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Science",
+"t": "Identical twins have different fingerprints.",
+"ok": true,
+"w": "The pattern forms before birth and depends on many small accidents.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Science",
+"t": "Cracking your knuckles is sure to give you arthritis.",
+"ok": false,
+"w": "Dr. Donald Unger cracked the knuckles of one hand for decades and found no difference between his hands.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Science",
+"t": "The stomach renews its inner lining every few days.",
+"ok": true,
+"w": "Otherwise the acid would start to eat away at the stomach itself.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Science",
+"t": "Reading in dim light damages your eyes forever.",
+"ok": false,
+"w": "Your eyes get tired, but doctors say it does no lasting harm.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Science",
+"t": "A person's nose and ears get noticeably longer with age.",
+"ok": true,
+"w": "Skin and cartilage lose their firmness and slowly sag.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Science",
+"t": "Saturn is the only planet with rings.",
+"ok": false,
+"w": "Jupiter, Uranus, and Neptune have rings too, only faint ones.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Science",
+"t": "The tallest known volcano in the solar system is on Mars.",
+"ok": true,
+"w": "Olympus Mons rises about 14 miles.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Science",
+"t": "The center of the Sun is cooler than its surface.",
+"ok": false,
+"w": "The center is about 27 million °F, and the surface is about 10,000 °F.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Science",
+"t": "Glowing soot is what makes a candle flame yellow.",
+"ok": true,
+"w": "The yellow light comes from tiny hot bits of carbon.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Science",
+"t": "Plants breathe only during the day.",
+"ok": false,
+"w": "Plants breathe around the clock, and in daylight they also make oxygen.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Science",
+"t": "Zero can be divided by any other number.",
+"ok": true,
+"w": "Zero divided by five is zero. What you can't do is divide by zero.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Science",
+"t": "The number 1 is prime.",
+"ok": false,
+"w": "A prime number has exactly two divisors, and 1 has only one.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Science",
+"t": "If you add up all the numbers from 1 to 100, you get 5,050.",
+"ok": true,
+"w": "That's 50 pairs of 101. Legend says young Gauss worked it out that way.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Science",
+"t": "In a room of 23 people, there's a better than even chance that two share a birthday.",
+"ok": true,
+"w": "Such a group has 253 pairs, so the chance is about 50.7%.",
+"lv": 4,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "A sea star can grow back a lost arm.",
+"ok": true,
+"w": "In some species a whole new star can grow from one arm.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "A whale is a very big fish.",
+"ok": false,
+"w": "A whale breathes air and feeds its young milk. It is a mammal.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "A spider is an insect.",
+"ok": false,
+"w": "Insects have six legs and spiders have eight. They belong to a different class.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "Polar bears and penguins never meet in the wild.",
+"ok": true,
+"w": "The bears live in the Arctic, and penguins live in the Southern Hemisphere.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "Dolphins sleep with half of their brain at a time.",
+"ok": true,
+"w": "The other half makes sure the dolphin comes up to breathe.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "A turtle can crawl out of its shell.",
+"ok": false,
+"w": "The shell is joined to its ribs and spine.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "A caterpillar almost completely dissolves inside its chrysalis.",
+"ok": true,
+"w": "The butterfly is built from that \"soup\" and a few special groups of cells.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "Any shark will suffocate if it stops swimming.",
+"ok": false,
+"w": "Nurse sharks and many others rest on the bottom and pump water over their gills.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "Male seahorses carry the babies.",
+"ok": true,
+"w": "The female lays her eggs in a pouch on the male's belly.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "Hyenas eat only what other animals have killed.",
+"ok": false,
+"w": "Spotted hyenas mostly hunt for themselves, as a clan.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "Polar bears have black skin.",
+"ok": true,
+"w": "Their hairs are clear and hollow and only look white.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "The ancient Egyptians saw wild cacti in their desert.",
+"ok": false,
+"w": "Almost all cacti come from the Americas, so the pharaohs never saw one.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "Crows remember people's faces.",
+"ok": true,
+"w": "In experiments, crows scolded a person in the mask of their catcher for years.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "Hedgehogs stick apples on their spines and carry them home.",
+"ok": false,
+"w": "They eat beetles and worms, store no food, and don't load apples on their backs.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "A cheetah can't roar, but it can purr.",
+"ok": true,
+"w": "Lions and tigers roar. A cheetah is built more like a house cat.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "Under its fur, a zebra's skin is white.",
+"ok": false,
+"w": "Its skin is black, and the white stripes are hair without pigment.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "An emperor penguin hatches its egg standing up, on its own feet.",
+"ok": true,
+"w": "A warm fold of skin covers the egg from above.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "A tree's roots go down as deep as the trunk goes up.",
+"ok": false,
+"w": "Most trees keep nearly all their roots in the top few feet of soil.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "Fungi are closer relatives of animals than of plants.",
+"ok": true,
+"w": "They can't live on light, and their cell walls contain chitin, like a beetle's shell.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "A cucumber is a vegetable to a botanist, too.",
+"ok": false,
+"w": "To a botanist it is a fruit with seeds, just like a tomato.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "The largest living thing on Earth by area is a fungus.",
+"ok": true,
+"w": "A honey fungus in Oregon covers almost 4 square miles underground.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "Potatoes that have turned green are the healthiest.",
+"ok": false,
+"w": "Green potatoes build up poisonous solanine, so it's better not to eat them.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "A starling can copy a phone's ring and other birds' songs.",
+"ok": true,
+"w": "It works borrowed sounds into its song, even a creaking door.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Nature",
+"t": "Crocodiles are more closely related to birds than to lizards.",
+"ok": true,
+"w": "Both descend from archosaurs, ancient ruling reptiles.",
+"lv": 4,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "About twelve publishers turned down Harry Potter.",
+"ok": true,
+"w": "Then a small company called Bloomsbury took the book.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "Winnie-the-Pooh was created by Walt Disney.",
+"ok": false,
+"w": "He was created by the English writer A. A. Milne. Disney made the cartoons later.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "Alice's Adventures in Wonderland was written by a math teacher.",
+"ok": true,
+"w": "Lewis Carroll, whose real name was Charles Dodgson, taught at Oxford.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "Mark Twain was the writer's real name.",
+"ok": false,
+"w": "He was born Samuel Clemens and took his pen name from a riverboat call.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "Moby-Dick sold poorly while Herman Melville was alive.",
+"ok": true,
+"w": "It became a classic only in the 1920s, decades after his death.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "Michelangelo painted the Sistine Chapel ceiling lying on his back.",
+"ok": false,
+"w": "He worked standing with his head tilted back, and complained about it in a poem.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "People in very old photographs rarely smile.",
+"ok": true,
+"w": "They had to hold still for a long time, and having a picture taken was serious business.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "A violin has six strings.",
+"ok": false,
+"w": "A violin has four. An ordinary guitar has six.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "Mozart's Requiem was finished by a student after his death.",
+"ok": true,
+"w": "Mozart died before completing it, and Süssmayr finished the work.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "An Oscar statuette is made of solid gold.",
+"ok": false,
+"w": "It is bronze and only plated with gold.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "Walt Disney himself was the voice of Mickey Mouse in the early sound cartoons.",
+"ok": true,
+"w": "He voiced the mouse for almost 20 years.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "Russian nesting dolls are a toy from ancient times.",
+"ok": false,
+"w": "The first one was carved and painted in the 1890s near Moscow.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "The story of Romeo and Juliet was told before Shakespeare.",
+"ok": true,
+"w": "He took the plot from a poem by Arthur Brooke, which grew out of Italian tales.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "Van Gogh cut off both of his ears.",
+"ok": false,
+"w": "He hurt only his left ear, in December 1888.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "In John Cage's piece 4′33″, the musician doesn't play a note.",
+"ok": true,
+"w": "The chance sounds in the hall become the music.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "John Lennon wrote the song \"Yesterday\" by himself.",
+"ok": false,
+"w": "The tune came to Paul McCartney in a dream.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "In Shakespeare's theater, women's roles were played by boys.",
+"ok": true,
+"w": "Women in England weren't allowed on the public stage then.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "Tchaikovsky made up the story of the Nutcracker.",
+"ok": false,
+"w": "He wrote the music. The story came from E. T. A. Hoffmann.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Culture",
+"t": "Thumbelina and The Steadfast Tin Soldier were written by the same author.",
+"ok": true,
+"w": "Both tales are by Hans Christian Andersen.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Inventions",
+"t": "Canned food was invented before the can opener.",
+"ok": true,
+"w": "For almost 50 years people opened cans with a hammer and chisel.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Inventions",
+"t": "The light bulb, the radio, and the telephone were invented by one person.",
+"ok": false,
+"w": "Different people worked on them: Edison, Marconi, Bell, and many others.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Inventions",
+"t": "Velcro was invented by someone looking at burrs in a dog's fur.",
+"ok": true,
+"w": "The Swiss engineer George de Mestral saw tiny hooks under a microscope.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Inventions",
+"t": "Steve Jobs invented the computer mouse.",
+"ok": false,
+"w": "Douglas Engelbart showed it to the world, and the first mouse was made of wood.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Inventions",
+"t": "X-rays were discovered by accident.",
+"ok": true,
+"w": "Röntgen noticed a screen glowing in a dark room.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Inventions",
+"t": "The very first text message was about the weather.",
+"ok": false,
+"w": "In December 1992 an engineer sent the words \"Merry Christmas.\"",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Inventions",
+"t": "The QWERTY keyboard first appeared on typewriters.",
+"ok": true,
+"w": "It was designed in the 1870s, long before computers.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Inventions",
+"t": "Paper was invented in ancient Rome.",
+"ok": false,
+"w": "It was invented in China. Romans wrote on papyrus and wax tablets.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Inventions",
+"t": "The glue on sticky notes was first considered a failure.",
+"ok": true,
+"w": "Spencer Silver wanted a strong glue and got a weak one that could be used again and again.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Inventions",
+"t": "Submarines weren't invented until the 20th century.",
+"ok": false,
+"w": "Cornelis Drebbel traveled under the Thames in the 1620s.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Inventions",
+"t": "The first traffic light ran on gas and blew up.",
+"ok": true,
+"w": "It was put up in London in 1868, near Parliament.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Inventions",
+"t": "The Band-Aid was invented for soldiers at war.",
+"ok": false,
+"w": "Earle Dickson made it for his wife, who often cut herself in the kitchen.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Inventions",
+"t": "The first digital camera weighed about 8 pounds.",
+"ok": true,
+"w": "Kodak engineer Steven Sasson built it in 1975.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Inventions",
+"t": "Teflon was created for the first flight to the Moon.",
+"ok": false,
+"w": "The chemist Roy Plunkett got it by accident back in 1938.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Inventions",
+"t": "Treadmills were once used as a punishment in English prisons.",
+"ok": true,
+"w": "From 1818, prisoners spent hours climbing the steps of a giant wheel.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Inventions",
+"t": "The Popsicle was invented by accident by an 11-year-old boy.",
+"ok": true,
+"w": "In 1905 Frank Epperson left a drink with a stick in it out in the cold.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Geography",
+"t": "Russia and the United States are only about 2.4 miles apart.",
+"ok": true,
+"w": "That's the distance between Big Diomede and Little Diomede in the Bering Strait.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Geography",
+"t": "The capital of Brazil is Rio de Janeiro.",
+"ok": false,
+"w": "The capital has been the city of Brasília since 1960.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Geography",
+"t": "Istanbul lies on two continents at once.",
+"ok": true,
+"w": "The Bosporus divides the city into a European and an Asian side.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Geography",
+"t": "The Mississippi is the longest river in the United States.",
+"ok": false,
+"w": "The Missouri is a little longer, about 2,340 miles.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Geography",
+"t": "In Venice, boats do the job of ambulances.",
+"ok": true,
+"w": "Doctors, firefighters, and police all travel the canals by motorboat.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Geography",
+"t": "In Australia, December is a winter month.",
+"ok": false,
+"w": "In the Southern Hemisphere, December is in summer.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Geography",
+"t": "New York's Central Park is more than seven times bigger than Vatican City.",
+"ok": true,
+"w": "Vatican City covers about 110 acres, and the park covers 843.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Geography",
+"t": "The longest border between two countries is between Russia and China.",
+"ok": false,
+"w": "The longest is between the US and Canada, about 5,500 miles.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Geography",
+"t": "Saudi Arabia doesn't have a single permanent river.",
+"ok": true,
+"w": "Its riverbeds, called wadis, fill up only after rain.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Geography",
+"t": "The equator runs through Egypt.",
+"ok": false,
+"w": "It runs much farther south, through Kenya, Uganda, both Congos, and Gabon.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Geography",
+"t": "The world's tallest waterfall is in Venezuela.",
+"ok": true,
+"w": "It's Angel Falls, 3,212 feet high.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Geography",
+"t": "London stands on the Seine River.",
+"ok": false,
+"w": "London stands on the Thames. Paris stands on the Seine.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Geography",
+"t": "The flag of Nepal is not a rectangle.",
+"ok": true,
+"w": "It's made of two triangles, one above the other.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Geography",
+"t": "The Bolivian city where the government meets is more than 11,500 feet above sea level.",
+"ok": true,
+"w": "Visitors to La Paz often find it hard to breathe.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Geography",
+"t": "People live on every Greek island.",
+"ok": false,
+"w": "There are about 6,000 islands and islets, and people live on about 200 of them.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Geography",
+"t": "Madagascar was once joined to India.",
+"ok": true,
+"w": "They split apart about 88 million years ago.",
+"lv": 4,
+"n": 1
+},
+{
+"c": "Misc",
+"t": "In chess, the two kings can never stand next to each other.",
+"ok": true,
+"w": "There must be at least one square between them.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Misc",
+"t": "There are more than 200 hours in a week.",
+"ok": false,
+"w": "Seven times 24 is 168 hours.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Misc",
+"t": "The word \"umbrella\" comes from a Latin word for shade.",
+"ok": true,
+"w": "Umbra means shade. The first umbrellas protected people from the sun.",
+"lv": 3,
+"n": 1
+},
+{
+"c": "Misc",
+"t": "The number 13 is considered unlucky all over the world.",
+"ok": false,
+"w": "China and Japan avoid 4, and Italy avoids 17.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Misc",
+"t": "Opposite sides of a die add up to seven.",
+"ok": true,
+"w": "Six is across from one, five from two, and four from three.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Misc",
+"t": "The Olympic flag has six rings.",
+"ok": false,
+"w": "It has five, for the five inhabited parts of the world.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Misc",
+"t": "A marathon is longer than 26 miles.",
+"ok": true,
+"w": "The distance of 26.2 miles goes back to the 1908 Games in London.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Misc",
+"t": "A piano has as many black keys as white ones.",
+"ok": false,
+"w": "It has 52 white keys and 36 black ones.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Misc",
+"t": "In French, the word \"champignon\" simply means \"mushroom.\"",
+"ok": true,
+"w": "To a French speaker, chanterelles and porcini are champignons too.",
+"lv": 2,
+"n": 1
+},
+{
+"c": "Misc",
+"t": "There's a leap year every three years.",
+"ok": false,
+"w": "It comes every four years, except for some round years such as 1900.",
+"lv": 1,
+"n": 1
+},
+{
+"c": "Misc",
+"t": "White chocolate is made without cocoa powder.",
+"ok": true,
+"w": "It contains cocoa butter, milk, and sugar.",
+"lv": 2,
+"n": 1
+}
+]
+}

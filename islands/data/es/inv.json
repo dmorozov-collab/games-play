@@ -1,0 +1,2929 @@
+{
+ "lessons": [
+  {
+   "title": "Inventos antiguos",
+   "items": [
+    {
+     "id": "wheel",
+     "e": "☸️",
+     "name": "Rueda",
+     "fact": "La rueda se inventó hace unos 5500 años en Mesopotamia, y al principio fue un torno de alfarero. Las civilizaciones de América conocían la rueda, pero la usaban sobre todo en juguetes.",
+     "qs": [
+      {
+       "q": "¿Dónde apareció la rueda por primera vez?",
+       "a": "En Mesopotamia",
+       "w": [
+        "En Egipto",
+        "En China",
+        "En Grecia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo usaban la rueda los antiguos pueblos de América?",
+       "a": "Sobre todo en juguetes",
+       "w": [
+        "En carros",
+        "En molinos",
+        "No la conocían"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Qué rueda usaban los artesanos ya antes de los carros?",
+       "a": "El torno de alfarero",
+       "w": [
+        "La piedra de afilar",
+        "El volante",
+        "El molino de agua"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 0
+    },
+    {
+     "id": "writing",
+     "e": "✍️",
+     "name": "Escritura cuneiforme",
+     "fact": "La escritura cuneiforme es una de las primeras del mundo, de más de 5000 años. Las tablillas más antiguas no son poemas, sino cuentas: cuánto grano y cuántas ovejas.",
+     "qs": [
+      {
+       "q": "¿Qué se escribía en las primeras tablillas cuneiformes?",
+       "a": "Cuentas",
+       "w": [
+        "Poemas",
+        "Leyes",
+        "Oraciones"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Sobre qué se escribía la escritura cuneiforme?",
+       "a": "Tablillas de arcilla",
+       "w": [
+        "Papiro",
+        "Corteza de abedul",
+        "Cuero"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Con qué se escribía en las tablillas de arcilla?",
+       "a": "Con un palito afilado",
+       "w": [
+        "Con una pluma de ganso",
+        "Con un pincel",
+        "Con tiza"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 1
+    },
+    {
+     "id": "paper",
+     "e": "📄",
+     "name": "Papel",
+     "fact": "El papel se inventó en China hacia el año 105; se considera su inventor al funcionario Cai Lun. El secreto de fabricarlo llegó a Europa unos mil años después.",
+     "qs": [
+      {
+       "q": "¿Quién se considera el inventor del papel?",
+       "a": "Cai Lun",
+       "w": [
+        "Confucio",
+        "Marco Polo",
+        "Gutenberg"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Dónde se inventó el papel?",
+       "a": "En China",
+       "w": [
+        "En Egipto",
+        "En la India",
+        "En Persia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué se hace hoy la mayor parte del papel?",
+       "a": "De madera",
+       "w": [
+        "De seda",
+        "De arcilla",
+        "De algas"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 2
+    },
+    {
+     "id": "compass2",
+     "e": "🧭",
+     "name": "Brújula",
+     "fact": "La brújula se inventó en China: el primer «señalador del sur» era una cuchara de magnetita sobre una placa lisa.",
+     "qs": [
+      {
+       "q": "¿Cómo era la primera brújula china?",
+       "a": "Una cuchara de magnetita",
+       "w": [
+        "Una aguja en agua",
+        "Una bola con un hilo",
+        "Una cruz de hierro"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Hacia dónde apuntaba la primera brújula china?",
+       "a": "Al sur",
+       "w": [
+        "Al norte",
+        "Al este",
+        "Al Sol"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Para qué usaban los chinos la cuchara magnética antes de navegar con ella?",
+       "a": "Para adivinar",
+       "w": [
+        "Para cazar",
+        "Para cocinar",
+        "Para curar"
+       ],
+       "x": "Ayudaba a colocar bien una casa o una tumba. En el mar los chinos empezaron a usar la brújula hacia el siglo XI.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 3
+    },
+    {
+     "id": "clock",
+     "e": "🕰️",
+     "name": "Relojes",
+     "fact": "Antes de los relojes mecánicos se medía el tiempo con relojes de sol, de agua, de arena y de fuego, que eran velas con marcas.",
+     "qs": [
+      {
+       "q": "¿Qué eran los «relojes de fuego»?",
+       "a": "Velas con marcas",
+       "w": [
+        "Hogueras",
+        "Volcanes",
+        "Antorchas de faros"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué marcaba la hora en un reloj de sol?",
+       "a": "Una sombra",
+       "w": [
+        "Una aguja con muelle",
+        "Unas gotas",
+        "La arena"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Quién inventó en 1656 el reloj de péndulo?",
+       "a": "Christiaan Huygens",
+       "w": [
+        "Galileo Galilei",
+        "Isaac Newton",
+        "Leonardo da Vinci"
+       ],
+       "x": "Galileo estudió el péndulo y pensó en un reloj así, pero el que funcionaba lo construyó el holandés Huygens.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 4
+    },
+    {
+     "id": "glass",
+     "e": "🪟",
+     "name": "Vidrio",
+     "fact": "En Mesopotamia ya se sabía hacer vidrio hace unos 4500 años. La caña de soplar vidrio se inventó mucho después, en el Imperio romano.",
+     "qs": [
+      {
+       "q": "¿Dónde se inventó la caña de soplar vidrio?",
+       "a": "En el Imperio romano",
+       "w": [
+        "En Venecia en el siglo XV",
+        "En China",
+        "En Inglaterra"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿De qué se hace sobre todo el vidrio?",
+       "a": "De arena",
+       "w": [
+        "De hielo",
+        "De sal",
+        "De arcilla"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué isla junto a Venecia se guardaron durante siglos los secretos del vidrio?",
+       "a": "En Murano",
+       "w": [
+        "En Capri",
+        "En Sicilia",
+        "En Malta"
+       ],
+       "x": "En 1291 trasladaron a los maestros a Murano, y revelar los secretos se castigaba con dureza.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 5
+    }
+   ]
+  },
+  {
+   "title": "Comunicación e imprenta",
+   "items": [
+    {
+     "id": "printing",
+     "e": "🖨️",
+     "name": "Imprenta",
+     "fact": "Hacia 1450 Johannes Gutenberg construyó una imprenta de tipos móviles. Su libro más famoso es la Biblia de Gutenberg; se conservan menos de cincuenta ejemplares.",
+     "qs": [
+      {
+       "q": "¿Cuál fue la gran novedad de Gutenberg?",
+       "a": "Los tipos móviles",
+       "w": [
+        "El papel",
+        "La tinta",
+        "La encuadernación"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuántas Biblias de Gutenberg se conservan?",
+       "a": "Menos de cincuenta",
+       "w": [
+        "Una",
+        "Unas mil",
+        "Ninguna"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿En qué ciudad funcionó en 1539 la primera imprenta de América?",
+       "a": "En Ciudad de México",
+       "w": [
+        "En Lima",
+        "En La Habana",
+        "En Buenos Aires"
+       ],
+       "lv": 3,
+       "x": "La llevó el impresor Juan Pablos, enviado por el taller de los Cromberger de Sevilla.",
+       "n": 1
+      }
+     ],
+     "pi": 6
+    },
+    {
+     "id": "telegraph",
+     "e": "📡",
+     "name": "Telégrafo",
+     "fact": "Samuel Morse envió en 1844 el primer mensaje por su línea de telégrafo de Washington a Baltimore. Era una frase de la Biblia: «Lo que Dios ha hecho».",
+     "qs": [
+      {
+       "q": "¿Quién envió en 1844 el primer mensaje por telégrafo de Washington a Baltimore?",
+       "a": "Samuel Morse",
+       "w": [
+        "Alexander Graham Bell",
+        "Thomas Edison",
+        "Benjamin Franklin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se enviaban los mensajes con el telégrafo de Morse?",
+       "a": "Con puntos y rayas",
+       "w": [
+        "Con la voz",
+        "Con dibujos",
+        "Con luces de colores"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué señal en código morse pide ayuda?",
+       "a": "SOS",
+       "w": [
+        "OK",
+        "HELP",
+        "WWW"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 7
+    },
+    {
+     "id": "phone",
+     "e": "☎️",
+     "name": "Teléfono",
+     "fact": "Alexander Graham Bell obtuvo su patente del teléfono en 1876, unas horas antes de la solicitud de Elisha Gray. El propio Bell proponía contestar al teléfono con «¡Ahoy!».",
+     "qs": [
+      {
+       "q": "¿Cómo proponía Alexander Graham Bell contestar al teléfono?",
+       "a": "«¡Ahoy!»",
+       "w": [
+        "«¡Hola!»",
+        "«¡Diga!»",
+        "«¡Buenos días!»"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Quién pidió una patente del teléfono casi a la vez que Bell?",
+       "a": "Elisha Gray",
+       "w": [
+        "Thomas Edison",
+        "Nikola Tesla",
+        "Guglielmo Marconi"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿A quién daba clase Alexander Graham Bell antes de inventar el teléfono?",
+       "a": "A alumnos sordos",
+       "w": [
+        "A cantantes de ópera",
+        "A marineros",
+        "A actores"
+       ],
+       "x": "Su madre y su mujer no oían, y él enseñaba en escuelas para personas sordas.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 8
+    },
+    {
+     "id": "radio",
+     "e": "📻",
+     "name": "Radio",
+     "fact": "Alexander Popov mostró su receptor de radio en 1895, y Guglielmo Marconi patentó la radio en 1896. El Premio Nobel se lo llevó Marconi.",
+     "qs": [
+      {
+       "q": "¿Quién ganó el Premio Nobel por la radio?",
+       "a": "Marconi",
+       "w": [
+        "Popov",
+        "Tesla",
+        "Bell"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuándo mostró Alexander Popov su receptor de radio?",
+       "a": "En 1895",
+       "w": [
+        "En 1855",
+        "En 1925",
+        "En 1905"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué señal de socorro mandaron los radistas del Titanic además de SOS?",
+       "a": "CQD",
+       "w": [
+        "OK",
+        "QWE",
+        "WWW"
+       ],
+       "x": "CQD era una señal más antigua de la compañía Marconi. El radista Phillips envió las dos.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 9
+    },
+    {
+     "id": "tv",
+     "e": "📺",
+     "name": "Televisión",
+     "fact": "La televisión electrónica debe mucho a dos inventores en Estados Unidos: Philo Farnsworth transmitió la primera imagen totalmente electrónica en 1927, y Vladimir Zworykin construyó en RCA el tubo de cámara iconoscopio.",
+     "qs": [
+      {
+       "q": "¿Quién construyó en RCA el tubo de cámara iconoscopio?",
+       "a": "Vladimir Zworykin",
+       "w": [
+        "Philo Farnsworth",
+        "Thomas Edison",
+        "Igor Sikorsky"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo eran los primeros televisores?",
+       "a": "En blanco y negro",
+       "w": [
+        "En color y planos",
+        "Holográficos",
+        "Táctiles"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué suceso de 1969 vieron por televisión cientos de millones de personas?",
+       "a": "La llegada a la Luna",
+       "w": [
+        "La apertura de la Torre Eiffel",
+        "El primer vuelo de los Wright",
+        "La botadura del Titanic"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 10
+    },
+    {
+     "id": "post",
+     "e": "✉️",
+     "name": "Sello de correos",
+     "fact": "El primer sello, el Penny Black, salió en Inglaterra en 1840. El sello más caro del mundo, el «1 centavo magenta» de la Guayana Británica, se vendió por casi 10 millones de dólares.",
+     "qs": [
+      {
+       "q": "¿Cómo se llamaba el primer sello de correos?",
+       "a": "Penny Black",
+       "w": [
+        "Chelín Rojo",
+        "Mauricio Azul",
+        "Centavo Azul"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Dónde apareció el primer sello de correos?",
+       "a": "En Inglaterra",
+       "w": [
+        "En Francia",
+        "En Estados Unidos",
+        "En Rusia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué aparece en el primer sello de correos del mundo?",
+       "a": "La reina Victoria",
+       "w": [
+        "Un velero",
+        "El puente de Londres",
+        "Una paloma mensajera"
+       ],
+       "x": "El Penny Black salió en 1840. No llevaba el nombre del país, y los sellos británicos siguen sin llevarlo.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 11
+    }
+   ]
+  },
+  {
+   "title": "Transporte",
+   "items": [
+    {
+     "id": "bicycle",
+     "e": "🚲",
+     "name": "Bicicleta",
+     "fact": "La primera bicicleta, la «máquina andante» de Karl Drais de 1817, no tenía pedales. Los pedales se pusieron en la rueda delantera en los años 1860.",
+     "qs": [
+      {
+       "q": "¿Cómo era la primera bicicleta?",
+       "a": "No tenía pedales",
+       "w": [
+        "Tenía motor",
+        "Tenía tres ruedas",
+        "Tenía cadena"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Quién inventó la primera bicicleta?",
+       "a": "Karl Drais",
+       "w": [
+        "Karl Benz",
+        "Gottlieb Daimler",
+        "Los hermanos Wright"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Cómo se llama la bicicleta antigua con una rueda delantera enorme?",
+       "a": "Biciclo",
+       "w": [
+        "Tándem",
+        "Patinete",
+        "Triciclo"
+       ],
+       "x": "Los ingleses la llamaban «penny-farthing», por dos monedas, una grande y otra pequeña, como sus ruedas.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 12
+    },
+    {
+     "id": "peral",
+     "e": "⚓",
+     "name": "Submarino Peral",
+     "fact": "En 1888 el marino Isaac Peral botó en Cádiz uno de los primeros submarinos eléctricos del mundo. Navegaba con baterías y podía lanzar torpedos bajo el agua.",
+     "qs": [
+      {
+       "q": "¿Cómo se movía el submarino de Isaac Peral?",
+       "a": "Con motores eléctricos y baterías",
+       "w": [
+        "A vela",
+        "A remo",
+        "Con carbón y vapor"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué ciudad nació Isaac Peral y se exhibe hoy su submarino?",
+       "a": "Cartagena",
+       "w": [
+        "Bilbao",
+        "Barcelona",
+        "Santander"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué arma llevaba el submarino de Isaac Peral?",
+       "a": "Un tubo lanzatorpedos",
+       "w": [
+        "Un cañón de bronce",
+        "Una catapulta",
+        "Un arpón gigante"
+       ],
+       "lv": 3,
+       "x": "Fue de los primeros que podían lanzar un torpedo bajo el agua. Aun así, la Armada abandonó el proyecto.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En qué año se botó el submarino Peral?",
+      "a": "1888",
+      "w": [
+       "1788",
+       "1938",
+       "1958"
+      ],
+      "lv": 3,
+      "x": "El submarino superó sus pruebas en 1890, pero el Gobierno no quiso seguir con el proyecto. Hoy se puede ver en el Museo Naval de Cartagena."
+     }
+    },
+    {
+     "id": "car",
+     "e": "🚗",
+     "name": "Automóvil",
+     "fact": "Karl Benz construyó el primer coche de gasolina en 1885, y tenía tres ruedas. El primer viaje largo en él lo hizo su mujer, Bertha.",
+     "qs": [
+      {
+       "q": "¿Quién hizo el primer viaje largo en el coche de Benz?",
+       "a": "Su mujer Bertha",
+       "w": [
+        "El propio Benz",
+        "Henry Ford",
+        "Su hijo piloto"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuántas ruedas tenía el primer coche de Benz?",
+       "a": "Tres",
+       "w": [
+        "Dos",
+        "Cuatro",
+        "Seis"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Con qué combustible andaba el primer automóvil de Karl Benz?",
+       "a": "Con gasolina",
+       "w": [
+        "Con carbón",
+        "Con leña",
+        "Con electricidad"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 14
+    },
+    {
+     "id": "plane",
+     "e": "✈️",
+     "name": "Avión",
+     "fact": "El primer vuelo de los hermanos Wright, en 1903 en Kitty Hawk (Carolina del Norte), duró 12 segundos y recorrió 37 metros, menos que las alas de un avión de pasajeros actual.",
+     "qs": [
+      {
+       "q": "¿Cuánto duró el primer vuelo de los hermanos Wright?",
+       "a": "12 segundos",
+       "w": [
+        "12 minutos",
+        "2 horas",
+        "1 segundo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué año fue el primer vuelo de un avión a motor?",
+       "a": "1903",
+       "w": [
+        "1873",
+        "1913",
+        "1927"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿A qué se dedicaban los hermanos Wright antes de los aviones?",
+       "a": "A arreglar y hacer bicicletas",
+       "w": [
+        "A construir barcos",
+        "A hacer pan",
+        "A vender relojes"
+       ],
+       "x": "Con el dinero de su taller de Dayton pagaron los ensayos, y unas cadenas como las de bicicleta movían las hélices.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 15
+    },
+    {
+     "id": "helicopter",
+     "e": "🚁",
+     "name": "Helicóptero",
+     "fact": "El primer helicóptero fabricado en serie lo construyó Igor Sikorsky, un emigrante de Kiev, en Connecticut. Leonardo da Vinci ya dibujó bocetos de un helicóptero en el siglo XV.",
+     "qs": [
+      {
+       "q": "¿Quién construyó el primer helicóptero fabricado en serie?",
+       "a": "Igor Sikorsky",
+       "w": [
+        "Andréi Túpolev",
+        "Mijaíl Mil",
+        "Los hermanos Wright"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quién dibujó bocetos de un helicóptero en el siglo XV?",
+       "a": "Leonardo da Vinci",
+       "w": [
+        "Galileo",
+        "Miguel Ángel",
+        "Copérnico"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama un dron con cuatro hélices?",
+       "a": "Cuadricóptero",
+       "w": [
+        "Dirigible",
+        "Planeador",
+        "Biplano"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 16
+    },
+    {
+     "id": "rocket",
+     "e": "🚀",
+     "name": "Cohete",
+     "fact": "Konstantín Tsiolkovski dedujo la ecuación del cohete cuando era maestro de escuela en Kaluga, Rusia. También fue el primero en proponer cohetes de varias etapas.",
+     "qs": [
+      {
+       "q": "¿Qué trabajo tenía Tsiolkovski en Kaluga?",
+       "a": "Maestro",
+       "w": [
+        "Ingeniero de fábrica",
+        "Médico",
+        "Cartero"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué propuso Tsiolkovski por primera vez?",
+       "a": "Cohetes de varias etapas",
+       "w": [
+        "Cohetes de pólvora",
+        "El avión a reacción",
+        "El paracaídas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué país se lanzaron los primeros cohetes de pólvora?",
+       "a": "En China",
+       "w": [
+        "En Inglaterra",
+        "En Egipto",
+        "En México"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 17
+    }
+   ]
+  },
+  {
+   "title": "Casa y vida diaria",
+   "items": [
+    {
+     "id": "bulb",
+     "e": "💡",
+     "name": "Bombilla",
+     "fact": "Otros, como Joseph Swan en Inglaterra, hicieron lámparas incandescentes antes que Edison. Edison logró que la bombilla durara: probó miles de materiales para el filamento.",
+     "qs": [
+      {
+       "q": "¿Quién hizo en Inglaterra una lámpara incandescente antes que Edison?",
+       "a": "Joseph Swan",
+       "w": [
+        "Michael Faraday",
+        "Alexander Graham Bell",
+        "Nikola Tesla"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué mejoró Edison en la bombilla?",
+       "a": "Cuánto duraba el filamento",
+       "w": [
+        "El color del cristal",
+        "La forma del casquillo",
+        "La hizo 100 veces más brillante"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué metal, el que se funde a mayor temperatura, fue el filamento de las bombillas?",
+       "a": "El wolframio",
+       "w": [
+        "El hierro",
+        "El aluminio",
+        "La plata"
+       ],
+       "x": "Se funde a unos 3400 °C y también se llama tungsteno. Antes los filamentos eran de carbón.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 18
+    },
+    {
+     "id": "microwave",
+     "e": "📦",
+     "name": "Microondas",
+     "fact": "El ingeniero Percy Spencer notó que un radar le había derretido una chocolatina en el bolsillo. El primer horno microondas, de 1947, pesaba unos 340 kg.",
+     "qs": [
+      {
+       "q": "¿Qué se derritió en el bolsillo de Percy Spencer?",
+       "a": "Una chocolatina",
+       "w": [
+        "Un helado",
+        "Mantequilla",
+        "Una vela"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuánto pesaba el primer horno microondas?",
+       "a": "Unos 340 kg",
+       "w": [
+        "Unos 3 kg",
+        "Unos 34 kg",
+        "Unas 3 toneladas"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué no se debe meter en el microondas?",
+       "a": "Una cuchara de metal",
+       "w": [
+        "Una taza de vidrio",
+        "Un plato de cerámica",
+        "Una servilleta de papel"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 19
+    },
+    {
+     "id": "fridge",
+     "e": "🧊",
+     "name": "Frigorífico",
+     "fact": "El frigorífico no fabrica frío: saca el calor de dentro hacia fuera, por eso la rejilla de atrás está caliente. El congelador suele estar a −18 °C.",
+     "qs": [
+      {
+       "q": "¿Adónde lleva el frigorífico el calor de su interior?",
+       "a": "Afuera, por la rejilla de atrás",
+       "w": [
+        "Lo convierte en electricidad",
+        "Lo disuelve en el hielo",
+        "Lo guarda en una batería"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿A qué temperatura suele estar un congelador doméstico?",
+       "a": "−18 °C",
+       "w": [
+        "0 °C",
+        "−5 °C",
+        "−40 °C"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Con qué se enfriaba la comida en casa antes de la nevera?",
+       "a": "Con hielo de ríos, lagos y montañas",
+       "w": [
+        "Con arena caliente",
+        "Con papel mojado",
+        "Con pintura fresca y mucha sal"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 20
+    },
+    {
+     "id": "zipper",
+     "e": "🤐",
+     "name": "Cremallera",
+     "fact": "La cremallera moderna la inventó Gideon Sundback en 1913. Su nombre en inglés, «zipper», lo puso la empresa B. F. Goodrich, que la usaba en botas de goma.",
+     "qs": [
+      {
+       "q": "¿Quién inventó la cremallera moderna?",
+       "a": "Gideon Sundback",
+       "w": [
+        "Levi Strauss",
+        "Coco Chanel",
+        "Thomas Edison"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿En qué producto se popularizó el nombre inglés «zipper»?",
+       "a": "En unas botas de goma",
+       "w": [
+        "En una canción",
+        "En el nombre de la mujer del inventor",
+        "En el sonido del trueno"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Cómo se llamaba el broche con que los romanos sujetaban la capa?",
+       "a": "Fíbula",
+       "w": [
+        "Velcro",
+        "Corchete",
+        "Clip"
+       ],
+       "x": "Es un broche de metal parecido a un imperdible. Sujetaba capas y túnicas.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 21
+    },
+    {
+     "id": "velcro",
+     "e": "🌿",
+     "name": "Velcro",
+     "fact": "El velcro lo inventó el ingeniero suizo George de Mestral tras mirar al microscopio los cardos pegados al pelo de su perro.",
+     "qs": [
+      {
+       "q": "¿Qué inspiró al inventor del velcro?",
+       "a": "Los cardos",
+       "w": [
+        "Una tela de araña",
+        "La pata de un geco",
+        "Las ventosas del pulpo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué país era el inventor del velcro?",
+       "a": "Suiza",
+       "w": [
+        "Japón",
+        "Estados Unidos",
+        "Italia"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿De qué dos partes se compone el velcro?",
+       "a": "Ganchos y bucles",
+       "w": [
+        "Imanes y hierro",
+        "Pegamento y papel",
+        "Botones y agujeros"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 22
+    },
+    {
+     "id": "vacuum",
+     "e": "🧹",
+     "name": "Aspiradora",
+     "fact": "La primera aspiradora potente de Hubert Booth, en 1901, era tan grande como un coche de caballos: se aparcaba ante la casa y las mangueras entraban por las ventanas.",
+     "qs": [
+      {
+       "q": "¿Cómo era la primera aspiradora potente?",
+       "a": "Tan grande como un carruaje",
+       "w": [
+        "Tan pequeña como una tetera",
+        "De mano",
+        "Empotrada en la pared"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo limpiaba Hubert Booth una casa con su primera aspiradora?",
+       "a": "Metía mangueras por las ventanas",
+       "w": [
+        "La llevaba de habitación en habitación",
+        "Iba sola",
+        "Estaba en el tejado"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Por qué la aspiradora se traga el polvo?",
+       "a": "Dentro hay menos presión",
+       "w": [
+        "Dentro hay un imán",
+        "Dentro hay pegamento",
+        "Dentro hace más frío"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 23
+    }
+   ]
+  },
+  {
+   "title": "Energía y ciencia",
+   "items": [
+    {
+     "id": "battery",
+     "e": "🔋",
+     "name": "Pila",
+     "fact": "Alessandro Volta hizo la primera pila hacia 1800 con discos de zinc y cobre. Su idea nació de una discusión con Galvani sobre la «electricidad animal» de las ranas.",
+     "qs": [
+      {
+       "q": "¿De qué estaba hecha la primera pila?",
+       "a": "De zinc y cobre",
+       "w": [
+        "De litio",
+        "De plomo",
+        "De grafito"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Con quién discutió Alessandro Volta?",
+       "a": "Con Galvani",
+       "w": [
+        "Con Newton",
+        "Con Faraday",
+        "Con Franklin"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se llaman las pilas que se pueden usar muchas veces?",
+       "a": "Recargables",
+       "w": [
+        "Desechables",
+        "Inalámbricas",
+        "Impermeables"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 24
+    },
+    {
+     "id": "lightningrod",
+     "e": "⚡",
+     "name": "Pararrayos",
+     "fact": "Benjamin Franklin inventó el pararrayos y, según la leyenda, hizo volar una cometa en una tormenta. También ayudó a redactar la Declaración de Independencia de EE. UU.",
+     "qs": [
+      {
+       "q": "¿Qué inventó Benjamin Franklin?",
+       "a": "El pararrayos",
+       "w": [
+        "El motor eléctrico",
+        "La bombilla",
+        "La dinamo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Según la leyenda, ¿cómo estudió Franklin los rayos?",
+       "a": "Hizo volar una cometa en una tormenta",
+       "w": [
+        "Los cazó en un frasco",
+        "Subió a un campanario",
+        "Disparó a las nubes"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué el rayo baja por el pararrayos y no por la casa?",
+       "a": "El metal conduce mejor",
+       "w": [
+        "El metal está más frío",
+        "Al rayo le gusta el brillo",
+        "La casa pesa demasiado"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 25
+    },
+    {
+     "id": "acdc",
+     "e": "🔌",
+     "name": "Guerra de las corrientes",
+     "fact": "En la «guerra de las corrientes», Edison defendía la corriente continua, y Tesla y Westinghouse, la alterna. Ganó la alterna: es la que sigue llegando a nuestros enchufes.",
+     "qs": [
+      {
+       "q": "¿Qué corriente ganó la «guerra de las corrientes»?",
+       "a": "La alterna",
+       "w": [
+        "La continua",
+        "Hubo empate",
+        "La pulsada"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quién defendía la corriente continua en la «guerra de las corrientes»?",
+       "a": "Edison",
+       "w": [
+        "Tesla",
+        "Westinghouse",
+        "Marconi"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Las cataratas de qué río dieron corriente a la ciudad de Búfalo en 1896?",
+       "a": "Las del Niágara",
+       "w": [
+        "Las del Nilo",
+        "Las del Misisipi",
+        "Las del Támesis"
+       ],
+       "x": "La central usaba corriente alterna, el sistema de Tesla y Westinghouse, y eso zanjó la discusión.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 26
+    },
+    {
+     "id": "telescope",
+     "e": "🔭",
+     "name": "Telescopio",
+     "fact": "Galileo no inventó el telescopio, pero en 1609 fue el primero en apuntarlo al cielo, y descubrió cuatro lunas de Júpiter.",
+     "qs": [
+      {
+       "q": "¿Qué descubrió Galileo con su telescopio?",
+       "a": "Lunas de Júpiter",
+       "w": [
+        "Los anillos completos de Saturno",
+        "Plutón",
+        "Agujeros negros"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Inventó Galileo el telescopio?",
+       "a": "No, pero fue el primero en apuntarlo al cielo",
+       "w": [
+        "Sí, fue el primero",
+        "Sí, con Newton",
+        "No, nunca usó uno"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama el telescopio que reúne la luz con un espejo y no con una lente?",
+       "a": "Reflector",
+       "w": [
+        "Refractor",
+        "Periscopio",
+        "Barómetro"
+       ],
+       "x": "El primero que funcionó lo construyó Newton en 1668. En el refractor la luz la reúne una lente.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 27
+    },
+    {
+     "id": "periodic",
+     "e": "⚗️",
+     "name": "Tabla periódica",
+     "fact": "Dmitri Mendeléyev dejó casillas vacías en su tabla periódica y predijo las propiedades de elementos aún no descubiertos. La leyenda de que vio la tabla en sueños es probablemente inventada.",
+     "qs": [
+      {
+       "q": "¿Qué hizo Mendeléyev con los elementos desconocidos?",
+       "a": "Predijo sus propiedades",
+       "w": [
+        "Los sacó de la tabla",
+        "Les puso nombres latinos",
+        "Dijo que eran imposibles"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Es verdad que Mendeléyev vio la tabla periódica en sueños?",
+       "a": "Probablemente es una leyenda",
+       "w": [
+        "Sí, está demostrado",
+        "No, la inventó su alumno",
+        "Sí, pero 10 años después"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué elemento lleva el nombre de Mendeléyev?",
+       "a": "El mendelevio",
+       "w": [
+        "El curio",
+        "El dubnio",
+        "El nobelio"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 28
+    },
+    {
+     "id": "laser",
+     "e": "🔦",
+     "name": "Láser",
+     "fact": "En 1964 el Premio Nobel por la ciencia básica del láser fue para el estadounidense Charles Townes y los científicos soviéticos Nikolái Básov y Aleksandr Prójorov.",
+     "qs": [
+      {
+       "q": "¿Qué estadounidense compartió el Nobel de 1964 por la ciencia básica del láser?",
+       "a": "Charles Townes",
+       "w": [
+        "Richard Feynman",
+        "Enrico Fermi",
+        "Max Planck"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Dónde se usan hoy los láseres?",
+       "a": "En los lectores de códigos de barras",
+       "w": [
+        "En los hornos",
+        "En los frigoríficos",
+        "En las pilas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Hasta qué astro se mide la distancia haciendo rebotar un láser?",
+       "a": "Hasta la Luna",
+       "w": [
+        "Hasta el Sol",
+        "Hasta la estrella Polar",
+        "Hasta Júpiter"
+       ],
+       "x": "Astronautas y robots soviéticos dejaron allí reflectores. La distancia se mide con precisión de centímetros.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 29
+    }
+   ]
+  },
+  {
+   "title": "El mundo digital",
+   "items": [
+    {
+     "id": "computer",
+     "e": "💻",
+     "name": "Los primeros ordenadores",
+     "fact": "ENIAC, construido en 1946 en la Universidad de Pensilvania, pesaba unas 30 toneladas y llenaba una sala entera. Un smartphone actual es miles de millones de veces más potente.",
+     "qs": [
+      {
+       "q": "¿Cuánto pesaba ENIAC?",
+       "a": "Unas 30 toneladas",
+       "w": [
+        "Unos 30 kg",
+        "Unos 300 kg",
+        "Unas 3 toneladas"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuántas veces más potente que ENIAC es un smartphone?",
+       "a": "Miles de millones",
+       "w": [
+        "10",
+        "1000",
+        "Es más débil"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué dos cifras usa por dentro un ordenador?",
+       "a": "0 y 1",
+       "w": [
+        "1 y 2",
+        "5 y 10",
+        "7 y 9"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 30
+    },
+    {
+     "id": "bug",
+     "e": "🪲",
+     "name": "El «bug» informático",
+     "fact": "La palabra «bug» (bicho) en programación se hizo famosa por una polilla de verdad que se quedó atrapada en un relé del ordenador Harvard Mark II en 1947. El equipo de Grace Hopper la pegó con cinta en el cuaderno de registro.",
+     "qs": [
+      {
+       "q": "¿De dónde viene la palabra informática «bug»?",
+       "a": "De una polilla en un relé del ordenador",
+       "w": [
+        "Del nombre de un programador",
+        "De la palabra «baggage»",
+        "Del sonido de un error"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué se hizo con la polilla que dio nombre al «bug»?",
+       "a": "Se pegó con cinta en el cuaderno de registro",
+       "w": [
+        "La soltaron",
+        "Le pusieron su nombre a un lenguaje",
+        "Se convirtió en un logotipo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama buscar y corregir los errores de un programa?",
+       "a": "Depurar",
+       "w": [
+        "Reiniciar",
+        "Descargar",
+        "Compartir"
+       ],
+       "x": "En inglés se dice «debugging», algo así como «quitar los bichos».",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 31
+    },
+    {
+     "id": "internet",
+     "e": "🌐",
+     "name": "Internet",
+     "fact": "El primer mensaje de la red ARPANET en 1969 iba a ser LOGIN, pero el sistema se colgó tras dos letras: LO.",
+     "qs": [
+      {
+       "q": "¿Cuál fue el primer mensaje enviado por ARPANET?",
+       "a": "«LO»",
+       "w": [
+        "«HELLO»",
+        "«LOGIN»",
+        "«TEST»"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Por qué se cortó el primer mensaje de ARPANET?",
+       "a": "El sistema se colgó",
+       "w": [
+        "Se acabó el tiempo",
+        "Se fue la luz",
+        "Estaba previsto"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama el aparato que da wifi en casa?",
+       "a": "Router",
+       "w": [
+        "Impresora",
+        "Escáner",
+        "Monitor"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 32
+    },
+    {
+     "id": "www",
+     "e": "🕸️",
+     "name": "World Wide Web",
+     "fact": "Tim Berners-Lee inventó la World Wide Web en 1989 en el CERN y no la patentó, para que fuera gratis para todos.",
+     "qs": [
+      {
+       "q": "¿Dónde se inventó la World Wide Web?",
+       "a": "En el CERN",
+       "w": [
+        "En Silicon Valley",
+        "En el MIT",
+        "En Microsoft"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué Tim Berners-Lee no patentó la World Wide Web?",
+       "a": "Para que fuera gratis",
+       "w": [
+        "No le dio tiempo",
+        "Le rechazaron la patente",
+        "Estaba prohibido"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama el programa para ver páginas web?",
+       "a": "Navegador",
+       "w": [
+        "Antivirus",
+        "Calculadora",
+        "Archivador"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 33
+    },
+    {
+     "id": "tetris",
+     "e": "🧩",
+     "name": "Tetris",
+     "fact": "El Tetris lo creó el programador soviético Alekséi Pázhitnov en 1984. Es uno de los juegos más vendidos de la historia.",
+     "qs": [
+      {
+       "q": "¿Quién creó el Tetris?",
+       "a": "Alekséi Pázhitnov",
+       "w": [
+        "Shigeru Miyamoto",
+        "Steve Jobs",
+        "Bill Gates"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué año apareció el Tetris?",
+       "a": "1984",
+       "w": [
+        "1974",
+        "1994",
+        "2004"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿De cuántos cuadraditos está hecha cada pieza del Tetris?",
+       "a": "De cuatro",
+       "w": [
+        "De tres",
+        "De cinco",
+        "De seis"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 34
+    },
+    {
+     "id": "robot",
+     "e": "🤖",
+     "name": "Robots",
+     "fact": "La palabra «robot» la inventó Josef Čapek, hermano del escritor checo Karel Čapek, para la obra de teatro R.U.R. de 1920. Viene del checo «robota», que significa trabajo forzado.",
+     "qs": [
+      {
+       "q": "¿Quién inventó la palabra «robot»?",
+       "a": "Josef Čapek",
+       "w": [
+        "Isaac Asimov",
+        "Julio Verne",
+        "Karl Marx"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Qué significa la palabra checa «robota», que dio origen a «robot»?",
+       "a": "Trabajo forzado",
+       "w": [
+        "Cortar",
+        "Rompecabezas",
+        "Rotor"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llamaba el primer robot que rodó por la Luna, soviético?",
+       "a": "Lunojod 1",
+       "w": [
+        "Sputnik 1",
+        "Vostok 1",
+        "Mir 1"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 35
+    }
+   ]
+  },
+  {
+   "title": "Inventores del mundo hispano",
+   "items": [
+    {
+     "id": "chupachups",
+     "e": "🍭",
+     "name": "Chupa Chups",
+     "fact": "El Chupa Chups lo creó el barcelonés Enric Bernat en 1958: un caramelo con palo para que los niños no se mancharan las manos. Su logotipo lo dibujó Salvador Dalí.",
+     "qs": [
+      {
+       "q": "¿Por qué el Chupa Chups lleva un palo?",
+       "a": "Para no mancharse las manos",
+       "w": [
+        "Para remover el café",
+        "Para colgarlo del árbol de Navidad",
+        "Para que dure menos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué pintor diseñó el logotipo de Chupa Chups?",
+       "a": "Salvador Dalí",
+       "w": [
+        "Pablo Picasso",
+        "Joan Miró",
+        "Francisco de Goya"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quién fundó la marca Chupa Chups?",
+       "a": "Enric Bernat",
+       "w": [
+        "Salvador Dalí",
+        "Amancio Ortega",
+        "Isaac Peral"
+       ],
+       "lv": 3,
+       "x": "El empresario catalán contaba que los niños se manchaban al sacarse el caramelo de la boca, y le puso un palo.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En qué año salió a la venta el Chupa Chups?",
+      "a": "1958",
+      "w": [
+       "1928",
+       "1978",
+       "1898"
+      ],
+      "lv": 3,
+      "x": "Dalí dibujó la margarita amarilla del logotipo en 1969, según se cuenta en una sola tarde. Desde entonces se vende en todo el mundo con un diseño casi igual."
+     }
+    },
+    {
+     "id": "fregona",
+     "e": "🧹",
+     "name": "Fregona",
+     "fact": "El ingeniero aeronáutico Manuel Jalón inventó en Zaragoza en 1956 la fregona con cubo escurridor. Así ya no había que fregar el suelo de rodillas.",
+     "qs": [
+      {
+       "q": "¿Qué inventó Manuel Jalón en 1956?",
+       "a": "La fregona con cubo escurridor",
+       "w": [
+        "La aspiradora",
+        "La lavadora",
+        "La escoba"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué trabajo tenía Manuel Jalón?",
+       "a": "Ingeniero aeronáutico",
+       "w": [
+        "Cocinero",
+        "Fontanero",
+        "Maestro"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se fregaba el suelo antes de la fregona?",
+       "a": "De rodillas, con un trapo",
+       "w": [
+        "Con una aspiradora",
+        "Con un robot",
+        "Con una manguera a presión"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En qué ciudad española nació la fregona?",
+      "a": "Zaragoza",
+      "w": [
+       "Sevilla",
+       "Bilbao",
+       "Valencia"
+      ],
+      "lv": 3,
+      "x": "El cubo tenía un escurridor que permitía retorcer la bayeta sin tocarla con las manos. Jalón también diseñó una de las primeras jeringuillas desechables de España."
+     }
+    },
+    {
+     "id": "talgo",
+     "e": "🚆",
+     "name": "Talgo",
+     "fact": "El Talgo es un tren articulado ligero que inventó el ingeniero Alejandro Goicoechea en 1942. Sus vagones son cortos y se apoyan unos en otros, así que el tren es más ligero y toma mejor las curvas.",
+     "qs": [
+      {
+       "q": "¿Qué es el Talgo?",
+       "a": "Un tren articulado ligero",
+       "w": [
+        "Un avión",
+        "Un coche eléctrico",
+        "Un barco"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Quién inventó el Talgo?",
+       "a": "Alejandro Goicoechea",
+       "w": [
+        "Isaac Peral",
+        "Juan de la Cierva",
+        "Leonardo Torres Quevedo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué truco hacen algunos trenes Talgo al cruzar de España a Francia?",
+       "a": "Cambian el ancho de sus ruedas",
+       "w": [
+        "Cambian de color",
+        "Pasan a rodar por carretera",
+        "Flotan sobre imanes"
+       ],
+       "lv": 3,
+       "x": "Las vías españolas tradicionales son más anchas. El tren pasa despacio por un aparato que mueve las ruedas.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué significa el nombre Talgo?",
+      "a": "Tren Articulado Ligero Goicoechea Oriol",
+      "w": [
+       "Tren Andaluz de Largo Galope",
+       "Transporte Aéreo Ligero de Gran Ocupación",
+       "Tren Automático de Línea General"
+      ],
+      "lv": 4,
+      "x": "Oriol es el apellido de José Luis Oriol, que financió el proyecto. Más tarde Talgo creó ruedas que cambian de ancho, para pasar de las vías españolas a las francesas sin bajar del tren."
+     }
+    },
+    {
+     "id": "camarena",
+     "e": "📺",
+     "name": "Guillermo González Camarena",
+     "fact": "El ingeniero mexicano Guillermo González Camarena patentó en 1940, con 23 años, un sistema de televisión en color. Su sistema usaba un disco de colores que giraba ante la cámara.",
+     "qs": [
+      {
+       "q": "¿De qué país era Guillermo González Camarena?",
+       "a": "México",
+       "w": [
+        "Argentina",
+        "Colombia",
+        "España"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué inventó González Camarena?",
+       "a": "Un sistema de televisión en color",
+       "w": [
+        "La radio",
+        "El cine sonoro",
+        "El teléfono móvil"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué canal de televisión mexicano fundó González Camarena en 1952?",
+       "a": "El Canal 5",
+       "w": [
+        "El Canal Once",
+        "El Canal 13",
+        "El Canal 40"
+       ],
+       "lv": 4,
+       "x": "Sus siglas, XHGC, llevan las iniciales de sus apellidos.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En qué año patentó González Camarena su televisión en color en México?",
+      "a": "1940",
+      "w": [
+       "1910",
+       "1970",
+       "1990"
+      ],
+      "lv": 4,
+      "x": "Los colores rojo, verde y azul se captaban por turnos, tan rápido que el ojo los veía juntos. En los años sesenta su sistema llevó el color a la televisión mexicana."
+     }
+    },
+    {
+     "id": "biro",
+     "e": "🖊️",
+     "name": "Bolígrafo",
+     "fact": "El periodista húngaro László Bíró se fue a vivir a Argentina y allí patentó en 1943 el bolígrafo moderno. La idea le vino de la tinta de los periódicos, que se seca muy rápido.",
+     "qs": [
+      {
+       "q": "¿Qué inventó László Bíró?",
+       "a": "El bolígrafo",
+       "w": [
+        "La pluma estilográfica",
+        "El lápiz",
+        "El rotulador"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué país patentó Bíró su bolígrafo en 1943?",
+       "a": "Argentina",
+       "w": [
+        "Hungría",
+        "España",
+        "Estados Unidos"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿A qué se dedicaba László Bíró cuando ideó el bolígrafo?",
+       "a": "Era periodista",
+       "w": [
+        "Era marinero",
+        "Era panadero",
+        "Era torero"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llama el bolígrafo en Argentina, en honor a sus inventores?",
+      "a": "Birome",
+      "w": [
+       "Esfero",
+       "Lapicera",
+       "Boli"
+      ],
+      "lv": 3,
+      "x": "«Birome» une los apellidos de Bíró y de su socio Juan Jorge Meyne. En Colombia se dice esfero, y en España, boli. En Argentina se celebra el Día del Inventor el 29 de septiembre, el día del nacimiento de Bíró."
+     }
+    },
+    {
+     "id": "torres",
+     "e": "📡",
+     "name": "Leonardo Torres Quevedo",
+     "fact": "El ingeniero cántabro Leonardo Torres Quevedo inventó en 1903 el telekino, uno de los primeros mandos a distancia por radio. En 1912 construyó El Ajedrecista, una máquina que jugaba sola finales de ajedrez.",
+     "qs": [
+      {
+       "q": "¿Qué inventó Torres Quevedo en 1903 para manejar máquinas a distancia?",
+       "a": "El telekino, uno de los primeros mandos a distancia",
+       "w": [
+        "El teléfono",
+        "El radar",
+        "El telégrafo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué hacía El Ajedrecista, la máquina de Torres Quevedo?",
+       "a": "Jugaba sola finales de ajedrez",
+       "w": [
+        "Movía las piezas de dos personas",
+        "Fabricaba tableros",
+        "Enseñaba las reglas"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama el teleférico de Torres Quevedo en el Niágara?",
+       "a": "Spanish Aerocar",
+       "w": [
+        "Queen Victoria",
+        "Sky Tower",
+        "Golden Gate"
+       ],
+       "lv": 4,
+       "x": "Pasa sobre un remolino del río y sigue llevando viajeros más de cien años después.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Sobre qué famoso río funciona desde 1916 un teleférico de Torres Quevedo?",
+      "a": "El Niágara",
+      "w": [
+       "El Iguazú",
+       "El Amazonas",
+       "El Ebro"
+      ],
+      "lv": 4,
+      "x": "El «Spanish Aero Car» cruza el gran remolino del río Niágara, junto a las cataratas, y sigue llevando turistas más de cien años después."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Juguetes y juegos",
+   "items": [
+    {
+     "id": "rubik",
+     "e": "🧊",
+     "name": "Cubo de Rubik",
+     "fact": "El cubo de Rubik lo inventó el arquitecto húngaro Ernő Rubik en 1974 para explicar el espacio a sus alumnos. El cubo tiene más de 43 trillones de combinaciones.",
+     "qs": [
+      {
+       "q": "¿De qué país era el inventor del cubo de Rubik?",
+       "a": "Hungría",
+       "w": [
+        "Japón",
+        "Chequia",
+        "Suecia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué trabajo tenía Ernő Rubik cuando inventó el cubo?",
+       "a": "Profesor de arquitectura",
+       "w": [
+        "Juguetero",
+        "Matemático y ajedrecista",
+        "Relojero"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuántos colores tiene un cubo de Rubik corriente?",
+       "a": "Seis",
+       "w": [
+        "Cuatro",
+        "Ocho",
+        "Nueve"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "¿En cuántos movimientos se ha demostrado que se puede resolver el cubo de Rubik desde cualquier posición?",
+      "a": "20",
+      "w": [
+       "7",
+       "50",
+       "100"
+      ],
+      "x": "En 2010, con ordenadores de Google, unos investigadores demostraron que cualquier combinación se resuelve en 20 giros como mucho. A ese número lo llaman «el número de Dios».",
+      "lv": 4
+     }
+    },
+    {
+     "id": "lego",
+     "e": "🧱",
+     "name": "LEGO",
+     "fact": "LEGO se inventó en Dinamarca. El nombre viene del danés «leg godt», que significa «juega bien». Las piezas de plástico con tetones se fabrican desde 1958, y las viejas y las nuevas siguen encajando.",
+     "qs": [
+      {
+       "q": "¿En qué país se inventó LEGO?",
+       "a": "Dinamarca",
+       "w": [
+        "Alemania",
+        "Suecia",
+        "Estados Unidos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué significa el nombre LEGO?",
+       "a": "«Juega bien» en danés",
+       "w": [
+        "«Constrúyelo tú» en latín",
+        "El nombre del fundador",
+        "«Ladrillo» en sueco"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama la línea de LEGO con piezas grandes para los más pequeños?",
+       "a": "DUPLO",
+       "w": [
+        "TECHNIC",
+        "ARCHITECTURE",
+        "CITY"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "¿De qué hacía juguetes el fundador de LEGO, Ole Kirk Christiansen, antes del plástico?",
+      "a": "De madera",
+      "w": [
+       "De barro",
+       "De hojalata",
+       "De cartón"
+      ],
+      "x": "Christiansen era carpintero, y en los años treinta hacía juguetes de madera: patos, coches y yoyós. Las piezas de plástico llegaron tras la guerra, y la pieza actual con tubos por dentro se patentó en 1958.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "kaleidoscope",
+     "e": "🔮",
+     "name": "Caleidoscopio",
+     "fact": "El caleidoscopio lo inventó el físico escocés David Brewster en 1816. Dentro del tubo hay espejos y trocitos de cristal de colores que forman dibujos.",
+     "qs": [
+      {
+       "q": "¿Qué forma los dibujos en un caleidoscopio?",
+       "a": "Espejos y cristales de colores",
+       "w": [
+        "Una bombilla y lentes",
+        "Cristales de sal",
+        "Gotas de agua"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué significa en griego la palabra «caleidoscopio»?",
+       "a": "«Mirar formas bellas»",
+       "w": [
+        "«Girar el tubo»",
+        "«Cristal de colores»",
+        "«Ojo mágico»"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuántos espejos suele llevar dentro un caleidoscopio?",
+       "a": "Tres",
+       "w": [
+        "Uno",
+        "Diez",
+        "Veinte"
+       ],
+       "x": "Los tres forman un triángulo, y el dibujo se repite en todas las direcciones.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "¿Qué era David Brewster, el inventor del caleidoscopio?",
+      "a": "Un físico que estudiaba la luz",
+      "w": [
+       "Un joyero",
+       "Un vidriero",
+       "Un artista de vidrieras"
+      ],
+      "x": "Brewster estudiaba la reflexión y la polarización de la luz; la ley de Brewster lleva su nombre. Inventó el caleidoscopio casi por casualidad en sus experimentos, y en pocos meses se vendieron cientos de miles.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "monopoly",
+     "e": "🎲",
+     "name": "Monopoly",
+     "fact": "El juego de mesa Monopoly nació de un juego que inventó la estadounidense Elizabeth Magie en 1904 para mostrar el daño de los monopolios. Después Charles Darrow lo rehízo y lo hizo famoso.",
+     "qs": [
+      {
+       "q": "¿Qué compran los jugadores en el Monopoly?",
+       "a": "Calles, estaciones y compañías",
+       "w": [
+        "Barcos",
+        "Terrenos en la Luna",
+        "Equipos de fútbol"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Para qué creó su inventora el juego que se convirtió en el Monopoly?",
+       "a": "Para mostrar cómo los monopolios arruinan a la gente",
+       "w": [
+        "Para enseñar a contar a los niños",
+        "Para anunciar un banco",
+        "Para entrenar la memoria"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Qué recibe el jugador al pasar por la «Salida» en el Monopoly?",
+       "a": "Dinero",
+       "w": [
+        "Una multa",
+        "Una casa",
+        "Otro turno"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "¿Cómo se llamaba el juego de Elizabeth Magie, antepasado del Monopoly?",
+      "a": "The Landlord's Game",
+      "w": [
+       "Capital",
+       "The Banker",
+       "Big Business"
+      ],
+      "x": "Magie patentó The Landlord's Game («El juego del casero») en 1904. En los años treinta Charles Darrow vendió una versión mejorada a Parker Brothers con el nombre de Monopoly y se hizo rico.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "yoyo",
+     "e": "🪀",
+     "name": "Yoyó",
+     "fact": "El yoyó es uno de los juguetes más antiguos: en vasijas griegas de hace 2500 años ya se pintaban discos con un hilo como él. La moda mundial del yoyó la empezó Pedro Flores, de Filipinas.",
+     "qs": [
+      {
+       "q": "¿Qué antigüedad tiene el yoyó?",
+       "a": "Al menos 2500 años",
+       "w": [
+        "Unos 50 años",
+        "Unos 100 años",
+        "Unos 300 años"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Dónde se encontraron los dibujos más antiguos de un yoyó?",
+       "a": "En vasijas de la antigua Grecia",
+       "w": [
+        "En los muros de las pirámides",
+        "En sedas chinas",
+        "En piedras aztecas"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Cómo se sujeta la cuerda dentro del yoyó?",
+       "a": "Con un lazo en el eje",
+       "w": [
+        "Con una gota de pegamento",
+        "Con un imán",
+        "Con un gancho arriba"
+       ],
+       "x": "El lazo le permite «dormir», es decir, girar abajo. Con un tirón la cuerda se agarra y el yoyó sube.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "¿De qué país era el hombre que abrió una fábrica de yoyós en EE. UU. en los años veinte y desató una moda mundial?",
+      "a": "Filipinas",
+      "w": [
+       "Japón",
+       "China",
+       "México"
+      ],
+      "x": "Pedro Flores abrió su fábrica en California en 1928. Tomó el nombre «yo-yo» de la lengua tagala.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chesslock",
+     "e": "♟️",
+     "name": "Reloj de ajedrez",
+     "fact": "El reloj de ajedrez tiene dos esferas y cuenta el tiempo de cada jugador. Al pulsar el botón paras tu reloj y pones en marcha el del rival.",
+     "qs": [
+      {
+       "q": "¿Qué hace un jugador al pulsar el botón del reloj de ajedrez?",
+       "a": "Para su reloj y pone en marcha el del rival",
+       "w": [
+        "Reinicia la partida",
+        "Deshace la última jugada",
+        "Pide tablas al árbitro"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cuántas esferas tiene un reloj de ajedrez?",
+       "a": "Dos",
+       "w": [
+        "Una",
+        "Tres",
+        "Cuatro"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama el ajedrez en que se dan pocos minutos para toda la partida?",
+       "a": "Blitz o relámpago",
+       "w": [
+        "Gambito de dama",
+        "Enroque",
+        "Final de torres"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "¿Cómo llaman los ajedrecistas a perder porque se acabó el tiempo?",
+      "a": "Perder por tiempo, «cuando cae la bandera»",
+      "w": [
+       "Rey ahogado",
+       "Gambito",
+       "Zugzwang"
+      ],
+      "x": "En el reloj mecánico, una banderita roja marca el tiempo: el minutero la levanta al acercarse a las 12, y luego la bandera cae. El rey ahogado son tablas, el gambito es un sacrificio de apertura y el zugzwang, una posición en la que cualquier jugada empeora las cosas.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Comida y ropa",
+   "items": [
+    {
+     "id": "canned",
+     "e": "🥫",
+     "name": "Conservas",
+     "fact": "Las conservas las inventó el francés Nicolas Appert en 1810 para el ejército de Napoleón: la comida se cocinaba y se cerraba en frascos de vidrio. La lata apareció en Inglaterra poco después.",
+     "qs": [
+      {
+       "q": "¿Para qué ejército se inventaron las conservas?",
+       "a": "El de Napoleón",
+       "w": [
+        "El de Julio César",
+        "El de George Washington",
+        "El de Gengis Kan"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué guardaba Nicolas Appert sus primeras conservas?",
+       "a": "En botellas de vidrio",
+       "w": [
+        "En latas",
+        "En bolsas de cuero",
+        "En vasijas de barro"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué pescado pequeño y plateado se vende en latas con aceite?",
+       "a": "La sardina",
+       "w": [
+        "El lucio",
+        "La carpa",
+        "El pez espada"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "¿Qué tuvieron de incómodo durante mucho tiempo las primeras latas?",
+      "a": "No había abrelatas: se abrían con martillo y cincel",
+      "w": [
+       "Explotaban al sol",
+       "La comida se estropeaba en una semana",
+       "Pesaban más que la comida"
+      ],
+      "x": "Las latas aparecieron en la década de 1810, pero un abrelatas práctico llegó medio siglo después. Los soldados las abrían con bayonetas, cuchillos e incluso a tiros.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "jeans",
+     "e": "👖",
+     "name": "Vaqueros",
+     "fact": "Los vaqueros con remaches de metal los inventaron el sastre Jacob Davis y el comerciante de telas Levi Strauss en San Francisco. Obtuvieron la patente en 1873. Los primeros en llevarlos fueron buscadores de oro y obreros.",
+     "qs": [
+      {
+       "q": "¿Para quién se hicieron primero los vaqueros?",
+       "a": "Para obreros y buscadores de oro",
+       "w": [
+        "Para marineros",
+        "Para bailarines",
+        "Para escolares"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Para qué llevan remaches de metal los vaqueros?",
+       "a": "Para reforzar bolsillos y costuras",
+       "w": [
+        "Para adornar",
+        "Para espantar serpientes",
+        "Para contar los días de trabajo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué tela son los vaqueros?",
+       "a": "De mezclilla",
+       "w": [
+        "De seda",
+        "De terciopelo",
+        "De fieltro"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "¿De qué ciudad viene probablemente la palabra inglesa «jeans»?",
+      "a": "Génova",
+      "w": [
+       "Nimes",
+       "Nueva York",
+       "Madrás"
+      ],
+      "x": "En Francia, la tela resistente de los pantalones de los marineros genoveses se llamaba «jean», por Génova. La palabra «denim» viene del francés «de Nîmes», tela de la ciudad de Nimes.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "teabag",
+     "e": "🫖",
+     "name": "Bolsita de té",
+     "fact": "Las bolsitas de té aparecieron por casualidad hacia 1908: el comerciante estadounidense Thomas Sullivan enviaba muestras de té en saquitos de seda, y los clientes preparaban el té con ellos dentro.",
+     "qs": [
+      {
+       "q": "¿Cómo surgieron las bolsitas de té?",
+       "a": "Los clientes preparaban el té en los saquitos de muestra",
+       "w": [
+        "Se inventaron para los soldados",
+        "Se usaban para dar de comer a los caballos",
+        "Se inventaron para el té en los trenes"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿De qué tela eran los primeros saquitos de té de Thomas Sullivan?",
+       "a": "De seda",
+       "w": [
+        "De algodón",
+        "De lino",
+        "De lana"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Por qué la bolsita de té es tan rápida?",
+       "a": "La hoja va muy picada",
+       "w": [
+        "Lleva azúcar",
+        "El papel está caliente",
+        "Lleva leche en polvo"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "¿Qué país es la cuna del té?",
+      "a": "China",
+      "w": [
+       "La India",
+       "Inglaterra",
+       "Sri Lanka"
+      ],
+      "x": "Según la leyenda, el té lo descubrió el emperador chino Shennong hacia el 2737 a. C., cuando unas hojas cayeron en su agua hirviendo. Los británicos llevaron las plantaciones de té a la India y Ceilán en el siglo XIX.",
+      "lv": 1
+     }
+    },
+    {
+     "id": "icecream",
+     "e": "🍦",
+     "name": "Cucurucho de helado",
+     "fact": "El cucurucho de barquillo se hizo famoso en la Exposición Universal de San Luis de 1904: a un heladero se le acabaron los platos, y un barquillero de al lado enrolló sus barquillos en forma de cono.",
+     "qs": [
+      {
+       "q": "¿Dónde se hizo famoso el cucurucho de barquillo?",
+       "a": "En la Exposición Universal de San Luis de 1904",
+       "w": [
+        "En los Juegos de París",
+        "En una coronación en Londres",
+        "En una feria de Chicago en 1950"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Según la leyenda, ¿cómo surgió el cucurucho de helado?",
+       "a": "A un heladero se le acabaron los platos y enrollaron barquillos",
+       "w": [
+        "Se inventó para los astronautas",
+        "Lo inventó el pastelero de la reina",
+        "Se prohibieron los platos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué se echaba al hielo para hacer helado sin congelador?",
+       "a": "Sal",
+       "w": [
+        "Azúcar",
+        "Arena",
+        "Harina"
+       ],
+       "x": "La sal derrite el hielo y la mezcla baja mucho de cero. Así se hizo el helado durante siglos.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "¿Qué dulce helado inventó en 1905 Frank Epperson, con 11 años, al dejar fuera una bebida con un palito una noche fría?",
+      "a": "El polo",
+      "w": [
+       "El sándwich de helado",
+       "El granizado",
+       "La copa de helado"
+      ],
+      "x": "Epperson, de la zona de San Francisco, patentó el «Epsicle» en 1923. Sus hijos lo llamaban «Pop's 'sicle», y se quedó el nombre Popsicle. En España se llama polo.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "umbrella",
+     "e": "☂️",
+     "name": "Paraguas",
+     "fact": "Las sombrillas ya se conocían en China y Egipto hace miles de años. En el siglo XVIII el inglés Jonas Hanway fue el primero en pasear por Londres con un paraguas contra la lluvia, y la gente se reía de él.",
+     "qs": [
+      {
+       "q": "¿De qué protegían los primeros parasoles del antiguo Egipto y China?",
+       "a": "Del sol",
+       "w": [
+        "De la lluvia",
+        "De las flechas",
+        "De la nieve"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama un paraguas pequeño para el sol?",
+       "a": "Sombrilla",
+       "w": [
+        "Sombrero",
+        "Abanico",
+        "Toldo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿De qué suele ser el armazón de un paraguas moderno?",
+       "a": "De varillas de metal",
+       "w": [
+        "De cartón grueso",
+        "De ramas de sauce",
+        "De tubos de vidrio"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "¿Quién fue el primero en pasear por Londres con paraguas contra la lluvia, entre burlas?",
+      "a": "Jonas Hanway",
+      "w": [
+       "Charles Dickens",
+       "Isaac Newton",
+       "William Shakespeare"
+      ],
+      "x": "Desde la década de 1750 Hanway llevó paraguas en el lluvioso Londres durante unos 30 años. Los cocheros se enfadaban, porque la lluvia les traía clientes. Pronto el paraguas se puso de moda, e incluso lo llamaban «un Hanway».",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sewing",
+     "e": "🪡",
+     "name": "Máquina de coser",
+     "fact": "Las primeras máquinas de coser prácticas aparecieron a mediados del siglo XIX. El estadounidense Isaac Singer las convirtió en un producto de masas y las vendía a plazos.",
+     "qs": [
+      {
+       "q": "¿Quién convirtió las máquinas de coser en un producto de masas vendiéndolas a plazos?",
+       "a": "Isaac Singer",
+       "w": [
+        "Thomas Edison",
+        "Henry Ford",
+        "Samuel Morse"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde tiene el ojo la aguja de una máquina de coser?",
+       "a": "Cerca de la punta",
+       "w": [
+        "En la base, como una aguja de mano",
+        "En el medio",
+        "No tiene ojo"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Cuántos hilos necesita una máquina de coser corriente para dar una puntada?",
+       "a": "Dos",
+       "w": [
+        "Uno",
+        "Tres",
+        "Cinco"
+       ],
+       "x": "El de arriba sale de la aguja y el de abajo, de la canilla. Se enlazan dentro de la tela.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "¿Qué estadounidense patentó en 1846 la máquina de coser de pespunte y luego ganó un pleito a Singer?",
+      "a": "Elias Howe",
+      "w": [
+       "Eli Whitney",
+       "Samuel Morse",
+       "Thomas Edison"
+      ],
+      "x": "La patente de Elias Howe cubría la aguja con el ojo cerca de la punta. En 1854 el tribunal le dio la razón, y Singer tuvo que pagarle derechos.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Cosas de cada día",
+   "n": 1,
+   "items": [
+    {
+     "id": "pencil",
+     "e": "✏️",
+     "name": "Lápiz",
+     "fact": "El lápiz no lleva plomo: la mina es de grafito con arcilla. Cuanta más arcilla, más duro es el lápiz.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué está hecha la mina de un lápiz corriente?",
+       "a": "De grafito y arcilla",
+       "w": [
+        "De plomo y estaño",
+        "De carbón y resina",
+        "De tiza y pintura"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Con qué se borraba el lápiz antes de la goma?",
+       "a": "Con miga de pan",
+       "w": [
+        "Con un trapo mojado",
+        "Con arena seca",
+        "Con una pluma de ganso"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿En qué ejército sirvió Nicolas Conté, inventor de la mina de grafito y arcilla?",
+      "a": "En el francés",
+      "w": [
+       "En el ruso",
+       "En el prusiano",
+       "En el español"
+      ],
+      "lv": 4,
+      "x": "En la década de 1790 Francia estaba en guerra y sin grafito inglés. Conté mezcló polvo de grafito con arcilla y lo coció."
+     }
+    },
+    {
+     "id": "matches",
+     "e": "🔥",
+     "name": "Cerillas",
+     "fact": "Las primeras cerillas que se encendían por fricción las vendió el farmacéutico inglés John Walker en 1827. Las de seguridad se inventaron en Suecia.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué país vienen las cerillas de seguridad?",
+       "a": "De Suecia",
+       "w": [
+        "De Italia",
+        "De China",
+        "De Estados Unidos"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Contra qué se frota una cerilla de seguridad?",
+       "a": "El lado de la caja",
+       "w": [
+        "Un vidrio",
+        "Un papel",
+        "Una piedra mojada"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué sustancia lleva el lado rugoso de la caja de cerillas?",
+      "a": "Fósforo rojo",
+      "w": [
+       "Azufre amarillo",
+       "Tiza blanca",
+       "Pólvora negra"
+      ],
+      "lv": 4,
+      "x": "El fósforo blanco era venenoso y ardía solo. El rojo es más seguro, y lo pasaron de la cabeza de la cerilla a la caja."
+     }
+    },
+    {
+     "id": "toothbrush",
+     "e": "🪥",
+     "name": "Cepillo de dientes",
+     "fact": "El cepillo con cerdas se inventó en China en el siglo XV. Las cerdas eran de cerdo, y en 1938 llegaron las de nailon.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué eran las cerdas de los primeros cepillos chinos?",
+       "a": "De pelo de cerdo",
+       "w": [
+        "De crin de caballo",
+        "De espinas de pescado",
+        "De plumas de ave"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuántas veces al día hay que cepillarse los dientes como mínimo?",
+       "a": "Dos",
+       "w": [
+        "Ninguna",
+        "Seis",
+        "Diez"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué apareció antes: las medias de nailon o el cepillo de nailon?",
+      "a": "El cepillo",
+      "w": [
+       "Las medias",
+       "El mismo día",
+       "No hay cepillos de nailon"
+      ],
+      "lv": 4,
+      "x": "El cepillo de nailon salió en 1938 y fue el primer producto de ese material. Las medias se vendieron después."
+     }
+    },
+    {
+     "id": "toilet",
+     "e": "🚽",
+     "name": "Inodoro",
+     "fact": "En 1596 John Harington, ahijado de Isabel I de Inglaterra, describió un inodoro con cisterna. Tardó dos siglos en ponerse de moda.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De quién era ahijado John Harington, inventor de un inodoro con cisterna?",
+       "a": "De la reina Isabel I",
+       "w": [
+        "De Shakespeare",
+        "Del rey de Francia",
+        "Del papa"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Para qué tiene un codo con agua la tubería del lavabo?",
+       "a": "Para frenar el olor",
+       "w": [
+        "Para ahorrar agua",
+        "Para calentar el tubo",
+        "Para atrapar monedas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué añadió al inodoro el relojero Alexander Cumming en 1775?",
+      "a": "Un tubo en forma de S",
+      "w": [
+       "Toallas de papel",
+       "Un asiento de madera",
+       "Una cadena para tirar"
+      ],
+      "lv": 4,
+      "x": "En la curva siempre queda agua, que cierra el paso a los olores del desagüe."
+     }
+    },
+    {
+     "id": "elevator",
+     "e": "🛗",
+     "name": "Ascensor",
+     "fact": "Elisha Otis se subió a la plataforma de un elevador y mandó cortar la cuerda. El freno la sujetó, y la gente empezó a confiar en los ascensores.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué inventó Elisha Otis para el ascensor?",
+       "a": "Un freno por si se rompe la cuerda",
+       "w": [
+        "Un espejo en la cabina",
+        "Los botones de los pisos",
+        "La música de la cabina"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué edificios fueron cómodos gracias a los ascensores?",
+       "a": "Los rascacielos",
+       "w": [
+        "Los puentes",
+        "Las cabañas",
+        "Los estadios"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En qué torre suben los ascensores por patas inclinadas desde 1889?",
+      "a": "En la Torre Eiffel",
+      "w": [
+       "En la Torre de Pisa",
+       "En la Giralda",
+       "En el Big Ben"
+      ],
+      "lv": 3,
+      "x": "Las patas de la Torre Eiffel son curvas, así que abajo no servía un ascensor recto normal."
+     }
+    },
+    {
+     "id": "barcode",
+     "e": "🏷️",
+     "name": "Código de barras",
+     "fact": "El primer producto vendido con código de barras fue un paquete de chicles. Pasó por la caja en Estados Unidos el 26 de junio de 1974.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Con qué se lee el código de barras en la caja?",
+       "a": "Con un escáner",
+       "w": [
+        "Con un imán",
+        "Con una báscula",
+        "Con un termómetro"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué producto fue el primero en venderse con código de barras?",
+       "a": "Chicles",
+       "w": [
+        "Leche",
+        "Un periódico",
+        "Un coche"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué le dio a Norman Woodland la idea del código de barras?",
+      "a": "El código morse",
+      "w": [
+       "Las teclas del piano",
+       "Las rayas de la cebra",
+       "Una valla del jardín"
+      ],
+      "lv": 4,
+      "x": "Dibujó puntos y rayas en la arena, los alargó hacia abajo y salieron líneas finas y gruesas."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Ciudad y carretera",
+   "n": 1,
+   "items": [
+    {
+     "id": "trafficlight",
+     "e": "🚦",
+     "name": "Semáforo",
+     "fact": "El primer semáforo se instaló en Londres en 1868. Funcionaba con gas y lo cambiaba un policía.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Con qué luz del semáforo se puede cruzar?",
+       "a": "Con la verde",
+       "w": [
+        "Con la roja",
+        "Con la amarilla",
+        "Con cualquiera"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Con qué funcionaba el primer semáforo de Londres?",
+       "a": "Con gas",
+       "w": [
+        "Con pilas",
+        "Con una caldera de vapor",
+        "Con luz del sol"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué le pasó al primer semáforo de Londres a las pocas semanas?",
+      "a": "Explotó",
+      "w": [
+       "Lo robaron",
+       "Lo tiró un carruaje",
+       "Lo compró un museo"
+      ],
+      "lv": 4,
+      "x": "Una fuga de gas causó la explosión y un policía resultó herido. Después nadie pensó en semáforos durante casi medio siglo."
+     }
+    },
+    {
+     "id": "metro",
+     "e": "🚇",
+     "name": "Metro",
+     "fact": "El primer metro se abrió en Londres en 1863, y sus trenes los arrastraban locomotoras de vapor. El de Buenos Aires llegó en 1913 y el de Madrid, en 1919.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿En qué ciudad se abrió el primer metro del mundo?",
+       "a": "En Londres",
+       "w": [
+        "En París",
+        "En Madrid",
+        "En Nueva York"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué arrastraba los trenes del primer metro de Londres?",
+       "a": "Locomotoras de vapor",
+       "w": [
+        "Caballos",
+        "Locomotoras eléctricas",
+        "Cables con ancla"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿En qué ciudad de la Europa continental se abrió primero el metro, en 1896?",
+      "a": "En Budapest",
+      "w": [
+       "En Berlín",
+       "En Madrid",
+       "En Roma"
+      ],
+      "lv": 4,
+      "x": "Se construyó para los mil años de Hungría. La línea sigue funcionando y es Patrimonio de la Humanidad."
+     }
+    },
+    {
+     "id": "seatbelt",
+     "e": "🚗",
+     "name": "Cinturón de seguridad",
+     "fact": "El ingeniero de Volvo Nils Bohlin ideó en 1959 el cinturón de tres puntos. La empresa dejó que todos usaran la patente, y eso salvó muchísimas vidas.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué marca puso primero en sus coches el cinturón de tres puntos?",
+       "a": "Volvo",
+       "w": [
+        "Ford",
+        "Ferrari",
+        "Toyota"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuándo hay que abrocharse el cinturón en el coche?",
+       "a": "Siempre",
+       "w": [
+        "Solo en la autopista",
+        "Solo de noche",
+        "Solo en invierno"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué diseñaba antes Nils Bohlin, inventor del cinturón del coche?",
+      "a": "Asientos eyectables de avión",
+      "w": [
+       "Submarinos",
+       "Bicicletas de carreras",
+       "Máquinas de coser"
+      ],
+      "lv": 4,
+      "x": "En Saab, Bohlin trabajó en asientos que lanzan al piloto fuera de la cabina, y sabía bien qué sujeta el cuerpo en un tirón."
+     }
+    },
+    {
+     "id": "parachute",
+     "e": "🪂",
+     "name": "Paracaídas",
+     "fact": "André-Jacques Garnerin hizo en París en 1797 el primer salto desde gran altura, desde un globo. En 1911 Gleb Kotélnikov creó el paracaídas de mochila.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Para qué sirve un paracaídas?",
+       "a": "Para frenar la caída",
+       "w": [
+        "Para caer más rápido",
+        "Para calentar el aire",
+        "Para dirigir un avión"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Desde qué saltó Garnerin con paracaídas en 1797?",
+       "a": "Desde un globo",
+       "w": [
+        "Desde un avión",
+        "Desde un helicóptero",
+        "Desde la Torre Eiffel"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué profesión tenía Gleb Kotélnikov cuando inventó el paracaídas de mochila?",
+      "a": "Actor",
+      "w": [
+       "Piloto",
+       "Médico",
+       "Marinero"
+      ],
+      "lv": 4,
+      "x": "Actuaba en el teatro. En 1910 vio morir en una caída al piloto Lev Matsiévich y decidió inventar una mochila salvavidas."
+     }
+    },
+    {
+     "id": "gps",
+     "e": "📍",
+     "name": "Navegación por satélite",
+     "fact": "El móvil sabe dónde está gracias a los satélites. Compara cuánto ha tardado la señal de cada uno y calcula el punto.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De dónde recibe señales el móvil para saber dónde está?",
+       "a": "De los satélites",
+       "w": [
+        "De la Luna",
+        "De las nubes",
+        "De los aviones"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Cómo se llama el sistema europeo de navegación por satélite?",
+       "a": "Galileo",
+       "w": [
+        "GPS",
+        "GLONASS",
+        "BeiDou"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Las señales de cuántos satélites hacen falta para hallar el lugar y la altura exactos?",
+      "a": "De cuatro",
+      "w": [
+       "De uno",
+       "De dos",
+       "De veinte"
+      ],
+      "lv": 4,
+      "x": "Tres dan la posición, y el cuarto hace falta para corregir el reloj del propio receptor."
+     }
+    },
+    {
+     "id": "tire",
+     "e": "🛞",
+     "name": "Neumático",
+     "fact": "En 1888 el veterinario John Dunlop puso tubos con aire en el triciclo de su hijo. Rodaba mucho mejor, y así empezó la empresa Dunlop.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Con qué se inflan los neumáticos de la bicicleta?",
+       "a": "Con aire",
+       "w": [
+        "Con agua",
+        "Con arena",
+        "Con aceite"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Para qué hizo John Dunlop sus primeros neumáticos?",
+       "a": "Para el triciclo de su hijo",
+       "w": [
+        "Para su carruaje",
+        "Para un tren",
+        "Para un avión"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Quién ideó la vulcanización, que hizo resistente el caucho?",
+      "a": "Charles Goodyear",
+      "w": [
+       "Henry Ford",
+       "Karl Benz",
+       "Robert Thomson"
+      ],
+      "lv": 4,
+      "x": "En 1839 Goodyear calentó caucho con azufre. La empresa Goodyear tomó su nombre después de su muerte."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

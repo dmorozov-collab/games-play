@@ -1,0 +1,2998 @@
+{
+ "lessons": [
+  {
+   "title": "Itália e o Mediterrâneo",
+   "items": [
+    {
+     "id": "pizza",
+     "e": "🍕",
+     "name": "Pizza",
+     "fact": "A pizza moderna nasceu em Nápoles. A clássica Margherita leva tomate, muçarela e manjericão, as cores da bandeira italiana.",
+     "qs": [
+      {
+       "q": "Que cidade é considerada o berço da pizza?",
+       "a": "Nápoles",
+       "w": [
+        "Roma",
+        "Milão",
+        "Veneza"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que leva uma pizza Margherita clássica?",
+       "a": "Tomate, muçarela e manjericão",
+       "w": [
+        "Presunto e champignon",
+        "Salame e azeitonas",
+        "Abacaxi e frango"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Em que forno se faz a verdadeira pizza napolitana?",
+       "a": "A lenha",
+       "w": [
+        "Solar",
+        "De micro-ondas",
+        "A vapor"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "Que parte da pizza napolitana entrou na lista de patrimônio da UNESCO em 2017?",
+      "a": "A arte do pizzaiolo napolitano",
+      "w": [
+       "A receita da Margherita",
+       "O forno a lenha",
+       "A pizza como prato"
+      ],
+      "x": "A UNESCO reconheceu como patrimônio imaterial o ofício do pizzaiolo: sovar, abrir a massa à mão e assar no forno a lenha. O prato em si não está na lista.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pasta",
+     "e": "🍝",
+     "name": "Massa",
+     "fact": "Os italianos têm centenas de formatos de massa. Eles a cozinham al dente, «no dente»: um pouco firme por dentro.",
+     "qs": [
+      {
+       "q": "O que significa «al dente»?",
+       "a": "Um pouco firme, «no dente»",
+       "w": [
+        "Bem mole",
+        "Cozida no caldo",
+        "Frita depois de cozida"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De que farinha se faz a massa seca clássica?",
+       "a": "De trigo duro",
+       "w": [
+        "De arroz",
+        "De milho",
+        "De trigo-sarraceno"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que macarrão parece borboletas?",
+       "a": "Farfalle",
+       "w": [
+        "Penne",
+        "Espaguete",
+        "Rigatoni"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "O que NÃO leva uma carbonara romana clássica?",
+      "a": "Creme de leite",
+      "w": [
+       "Gemas de ovo",
+       "Queijo pecorino",
+       "Pimenta-do-reino"
+      ],
+      "x": "O molho carbonara é feito com gemas, pecorino ralado, pimenta e a gordura do guanciale, a papada curada do porco. O creme de leite é acrescentado fora da Itália; em Roma é considerado um erro.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "olive",
+     "e": "🫒",
+     "name": "Azeite de oliva",
+     "fact": "O azeite de oliva é a base da cozinha mediterrânea. A Espanha é o país que mais produz.",
+     "qs": [
+      {
+       "q": "Que país produz mais azeite de oliva?",
+       "a": "Espanha",
+       "w": [
+        "Itália",
+        "Grécia",
+        "Turquia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como se chama o azeite de melhor qualidade, obtido só por meios mecânicos?",
+       "a": "Extravirgem",
+       "w": [
+        "Refinado",
+        "De bagaço",
+        "Lampante"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De que cor é uma azeitona bem madura?",
+       "a": "Preta ou roxa",
+       "w": [
+        "Amarela viva",
+        "Branca",
+        "Azul"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "Em que país se consome mais azeite de oliva por pessoa?",
+      "a": "Grécia",
+      "w": [
+       "Espanha",
+       "Itália",
+       "Estados Unidos"
+      ],
+      "x": "Os gregos são os que mais consomem no mundo: mais de 10 litros de azeite por pessoa por ano. Eles o põem em quase todos os pratos.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "paella",
+     "e": "🥘",
+     "name": "Paella",
+     "fact": "A paella é de Valência, na Espanha. É feita numa frigideira larga e rasa que também se chama paella.",
+     "qs": [
+      {
+       "q": "De que região da Espanha é a paella?",
+       "a": "Valência",
+       "w": [
+        "Catalunha",
+        "Andaluzia",
+        "Madri"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que especiaria dá à paella sua cor dourada?",
+       "a": "O açafrão",
+       "w": [
+        "O curry",
+        "A canela",
+        "O gengibre"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que significa «paella» na língua de Valência?",
+       "a": "Frigideira",
+       "w": [
+        "Arroz",
+        "Festa",
+        "Fogo"
+       ],
+       "x": "Vem do latim «patella». É feita numa frigideira larga e rasa para o arroz ficar numa camada fina.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "O que leva a paella valenciana tradicional?",
+      "a": "Frango, coelho e vagem",
+      "w": [
+       "Camarão, mexilhão e lula",
+       "Chouriço e pimentão",
+       "Bacalhau e cebola"
+      ],
+      "x": "A paella era comida de camponeses: arroz com o que houvesse à mão. A paella de frutos do mar é outro prato, e os valencianos consideram um erro pôr chouriço nela.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "tiramisu",
+     "e": "🍰",
+     "name": "Tiramisu",
+     "fact": "O tiramisu é uma sobremesa de biscoitos champanhe, café, creme de mascarpone e cacau. Seu nome significa «me levanta».",
+     "qs": [
+      {
+       "q": "O que significa «tiramisu»?",
+       "a": "«Me levanta»",
+       "w": [
+        "«Doce sonho»",
+        "«Nuvem de café»",
+        "«Torta da mamãe»"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que queijo leva o tiramisu?",
+       "a": "Mascarpone",
+       "w": [
+        "Muçarela",
+        "Ricota",
+        "Parmesão"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que se molham os biscoitos do tiramisu?",
+       "a": "No café",
+       "w": [
+        "No leite",
+        "Em xarope de rosas",
+        "Em chá com limão"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "Em que região da Itália o tiramisu provavelmente foi inventado?",
+      "a": "Vêneto",
+      "w": [
+       "Sicília",
+       "Toscana",
+       "Lácio"
+      ],
+      "x": "Seu berço costuma ser apontado num restaurante de Treviso, no Vêneto, nos anos 1960 ou 1970. A região vizinha do Friul também reivindica a receita.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "parmesan",
+     "e": "🧀",
+     "name": "Parmesão",
+     "fact": "O autêntico Parmigiano-Reggiano matura pelo menos 12 meses, e uma roda pesa cerca de 40 kg.",
+     "qs": [
+      {
+       "q": "De que leite se faz o parmesão?",
+       "a": "De vaca",
+       "w": [
+        "De cabra",
+        "De ovelha",
+        "De búfala"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quanto pesa mais ou menos uma roda de parmesão?",
+       "a": "Cerca de 40 kg",
+       "w": [
+        "Cerca de 4 kg",
+        "Um quilo",
+        "Cerca de 200 kg"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quanto tempo no mínimo amadurece o verdadeiro parmesão italiano?",
+       "a": "12 meses",
+       "w": [
+        "12 dias",
+        "3 meses",
+        "10 anos"
+       ],
+       "x": "O comum são dois ou três anos. Um especialista testa cada peça batendo nela com um martelinho.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "O que o banco italiano Credem aceita como garantia de empréstimo?",
+      "a": "Rodas de parmesão",
+      "w": [
+       "Garrafas de azeite",
+       "Presuntos",
+       "Barris de vinagre balsâmico"
+      ],
+      "x": "Os queijeiros pegam um empréstimo enquanto o queijo termina de maturar na câmara do banco. Lá ficam guardadas centenas de milhares de rodas.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "França e Europa",
+   "items": [
+    {
+     "id": "croissant",
+     "e": "🥐",
+     "name": "Croissant",
+     "fact": "O croissant virou símbolo da França, mas seu antepassado é um pãozinho austríaco, o kipferl. Os franceses o deixaram folhado e amanteigado.",
+     "qs": [
+      {
+       "q": "Que país deu ao croissant seu antepassado, o kipferl?",
+       "a": "Áustria",
+       "w": [
+        "Alemanha",
+        "Polônia",
+        "Turquia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que significa a palavra francesa «croissant»?",
+       "a": "«Crescente», como a lua",
+       "w": [
+        "«Caracol»",
+        "«Coroa»",
+        "«Manhã»"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que massa leva um croissant?",
+       "a": "Folhada",
+       "w": [
+        "Podre",
+        "De panqueca",
+        "De macarrão"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "Como muitas padarias de Paris distinguem o croissant de pura manteiga?",
+      "a": "Ele é reto, e o comum é curvo",
+      "w": [
+       "É mais escuro",
+       "Pesa mais",
+       "Tem mais camadas"
+      ],
+      "x": "Por um velho costume, o croissant de pura manteiga é feito reto, e o mais barato, «comum», em forma de meia-lua. Não é lei, mas muitos padeiros fazem assim.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baguette",
+     "e": "🥖",
+     "name": "Baguete",
+     "fact": "Em 2022 a UNESCO incluiu o ofício e a cultura da baguete francesa na sua lista de patrimônio.",
+     "qs": [
+      {
+       "q": "Que organização reconheceu a baguete como patrimônio em 2022?",
+       "a": "A UNESCO",
+       "w": [
+        "A FIFA",
+        "A União Europeia",
+        "A FAO"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quantas baguetes se comem mais ou menos na França por ano?",
+       "a": "Cerca de 6 bilhões",
+       "w": [
+        "Cerca de 6 milhões",
+        "Cerca de 60 milhões",
+        "Cerca de 600 bilhões"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que significa em francês «baguette»?",
+       "a": "Varinha",
+       "w": [
+        "Tora",
+        "Pão",
+        "Casca"
+       ],
+       "x": "A mesma palavra vale para a batuta do maestro, a varinha mágica e os pauzinhos de comer.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "O que pode levar o «pão tradicional francês» segundo um decreto de 1993?",
+      "a": "Farinha, água, sal e fermento",
+      "w": [
+       "Um pouco de açúcar e manteiga",
+       "Leite e ovos",
+       "Qualquer aditivo"
+      ],
+      "x": "O decreto do pão só permite farinha, água, sal e fermento ou massa-madre nesse pão, sem aditivos e sem congelar.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "fondue",
+     "e": "🫕",
+     "name": "Fondue",
+     "fact": "O fondue é um prato suíço: numa panela comum com queijo derretido e vinho, mergulham-se pedaços de pão.",
+     "qs": [
+      {
+       "q": "De que país é o fondue?",
+       "a": "Suíça",
+       "w": [
+        "França",
+        "Áustria",
+        "Países Baixos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que se mergulha no fondue de queijo?",
+       "a": "Pedaços de pão",
+       "w": [
+        "Biscoitos",
+        "Maçãs do amor",
+        "Panquecas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Com que se faz a fondue de queijo, além do queijo?",
+       "a": "Com vinho branco",
+       "w": [
+        "Com suco de tomate",
+        "Com cerveja",
+        "Com caldo"
+       ],
+       "x": "O ácido do vinho evita que o queijo empelote e o deixa cremoso.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "Como se chama a casquinha de queijo no fundo da panela de fondue?",
+      "a": "La religieuse",
+      "w": [
+       "Raclette",
+       "Gruyère",
+       "Rösti"
+      ],
+      "x": "Os suíços chamam a casquinha do fundo de «la religieuse», a freira, e a consideram uma delícia. A raclette e o rösti são outros pratos suíços, e o gruyère é um queijo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "fishchips",
+     "e": "🐟",
+     "name": "Fish and chips",
+     "fact": "O peixe empanado com batata frita é a comida de rua número um da Inglaterra. Come-se com sal e vinagre.",
+     "qs": [
+      {
+       "q": "Que peixe é mais usado no fish and chips?",
+       "a": "Bacalhau",
+       "w": [
+        "Salmão",
+        "Cavala",
+        "Truta"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que se põe tradicionalmente no fish and chips na Inglaterra?",
+       "a": "Vinagre de malte",
+       "w": [
+        "Molho shoyu",
+        "Xarope de limão",
+        "Azeite de oliva"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que são os «chips» do fish and chips inglês?",
+       "a": "Batatas fritas em palitos",
+       "w": [
+        "Batatinhas de pacote",
+        "Torradinhas",
+        "Anéis de cebola"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "O que a Grã-Bretanha fez com o fish and chips na Segunda Guerra Mundial?",
+      "a": "Não o racionou, para manter o moral",
+      "w": [
+       "Proibiu para poupar óleo",
+       "Só vendia a soldados",
+       "Trocou por feijão"
+      ],
+      "x": "O fish and chips nunca foi racionado: o governo achava que ele era importante para o moral das pessoas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chocolate",
+     "e": "🍫",
+     "name": "Chocolate ao leite",
+     "fact": "O chocolate ao leite foi inventado pelo chocolateiro suíço Daniel Peter em 1875. Ajudou-o o leite condensado do seu vizinho Henri Nestlé.",
+     "qs": [
+      {
+       "q": "Em que país foi inventado o chocolate ao leite?",
+       "a": "Suíça",
+       "w": [
+        "Bélgica",
+        "França",
+        "Inglaterra"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que tornou possível o chocolate ao leite?",
+       "a": "O leite condensado",
+       "w": [
+        "O queijo de cabra",
+        "O mel",
+        "O ovo em pó"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem primeiro juntou leite condensado ao chocolate, em 1875?",
+       "a": "Daniel Peter",
+       "w": [
+        "Rodolphe Lindt",
+        "Milton Hershey",
+        "Philippe Suchard"
+       ],
+       "x": "Seu vizinho Henri Nestlé fazia produtos de leite. Do trabalho deles cresceu uma empresa famosa.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "O que Rodolphe Lindt inventou em 1879?",
+      "a": "A conchagem do chocolate",
+      "w": [
+       "A barra de chocolate",
+       "O chocolate branco",
+       "O chocolate ao leite"
+      ],
+      "x": "Segundo a lenda, Lindt esqueceu de desligar sua máquina, que mexeu o chocolate por dias. Ficou liso e derretia na boca; antes o chocolate era arenoso.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "bliny",
+     "e": "🥞",
+     "name": "Blinis",
+     "fact": "Os blinis são panquecas finas russas, um prato eslavo muito antigo. Na Máslenitsa, uma festa de uma semana, são feitos todos os dias para despedir o inverno.",
+     "qs": [
+      {
+       "q": "Em que festa russa se fazem blinis a semana toda?",
+       "a": "A Máslenitsa",
+       "w": [
+        "A noite de Ivan Kupala",
+        "A Páscoa",
+        "O Natal"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Segundo a crença popular, com o que se parece um blini redondo e quente?",
+       "a": "Com o Sol",
+       "w": [
+        "Com a Lua",
+        "Com uma roda",
+        "Com uma moeda"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Com que se costumam rechear os blinis numa mesa de festa?",
+       "a": "Com caviar",
+       "w": [
+        "Com macarrão",
+        "Com pipoca",
+        "Com lentilha"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "De que farinha eram feitos muitas vezes os antigos blinis russos?",
+      "a": "De trigo-sarraceno",
+      "w": [
+       "De milho",
+       "De arroz",
+       "De grão-de-bico"
+      ],
+      "x": "Os blinis antigos costumavam ser feitos com farinha de trigo-sarraceno e fermento, grossos e fofos. Os finos de trigo se espalharam depois.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Ásia",
+   "items": [
+    {
+     "id": "sushi",
+     "e": "🍣",
+     "name": "Sushi",
+     "fact": "O sushi nasceu de um velho método de conservar peixe em arroz fermentado. O niguiri, arroz com peixe por cima, virou comida de rua rápida em Edo, hoje Tóquio, no século XIX.",
+     "qs": [
+      {
+       "q": "Qual é o ingrediente-chave do sushi?",
+       "a": "O arroz com vinagre de arroz",
+       "w": [
+        "O peixe cru",
+        "A alga nori",
+        "O molho shoyu"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chama o sushi com peixe sobre um bolinho de arroz?",
+       "a": "Niguiri",
+       "w": [
+        "Maki",
+        "Sashimi",
+        "Tempurá"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chama a pasta verde e ardida do sushi?",
+       "a": "Wasabi",
+       "w": [
+        "Missô",
+        "Curry",
+        "Guacamole"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "Por que se deve molhar o niguiri no shoyu pelo lado do peixe?",
+      "a": "O arroz absorveria demais e se desmancharia",
+      "w": [
+       "Exige um costume antigo",
+       "O arroz já é salgado",
+       "Senão se perde o sabor do wasabi"
+      ],
+      "x": "O arroz do niguiri é pouco apertado e já leva vinagre. Se for molhado no molho, absorve demais e se desmancha, e o sabor do peixe se perde.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "ramen",
+     "e": "🍜",
+     "name": "Lámen",
+     "fact": "O lámen chegou ao Japão vindo da China. Hoje cada região tem seu caldo: de porco, de shoyu ou de missô.",
+     "qs": [
+      {
+       "q": "De onde o lámen chegou ao Japão?",
+       "a": "Da China",
+       "w": [
+        "Da Coreia",
+        "Da Tailândia",
+        "Do Vietnã"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quem inventou o macarrão instantâneo?",
+       "a": "Momofuku Ando",
+       "w": [
+        "Akio Morita",
+        "Soichiro Honda",
+        "Kiichiro Toyoda"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "O que há sempre numa tigela de ramen?",
+       "a": "Macarrão e caldo",
+       "w": [
+        "Arroz e peixe",
+        "Pão e queijo",
+        "Batata e cebola"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "Por que não é preciso ferver o macarrão instantâneo?",
+      "a": "Ele é pré-cozido, frito e seco",
+      "w": [
+       "É de papel de arroz",
+       "É congelado",
+       "Leva fermento químico"
+      ],
+      "x": "Em 1958 Ando teve a ideia de fritar o macarrão: a água sai e deixa poros minúsculos. A água fervente os enche depressa, e o macarrão fica pronto em três minutos.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "kimchi",
+     "e": "🥬",
+     "name": "Kimchi",
+     "fact": "O kimchi é acelga chinesa fermentada com pimenta, alho e gengibre. Na Coreia se come quase todo dia.",
+     "qs": [
+      {
+       "q": "De que país é o kimchi?",
+       "a": "Coreia",
+       "w": [
+        "China",
+        "Japão",
+        "Vietnã"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como se faz o kimchi?",
+       "a": "Fermentam-se legumes com pimenta e alho",
+       "w": [
+        "Cozinham-se legumes no caldo",
+        "Fritam-se legumes no óleo",
+        "Secam-se legumes ao sol"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que verdura se usa mais para o kimchi?",
+       "a": "Acelga chinesa",
+       "w": [
+        "Couve-flor",
+        "Couve-de-bruxelas",
+        "Repolho roxo"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "Como se chama a tradição de outono de fazer kimchi em família?",
+      "a": "Kimjang",
+      "w": [
+       "Chuseok",
+       "Seollal",
+       "Hanbok"
+      ],
+      "x": "No kimjang, parentes e vizinhos preparam juntos o kimchi de todo o inverno. A UNESCO o incluiu na lista de patrimônio em 2013. Chuseok e Seollal são festas, e o hanbok é uma roupa.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pelmeni",
+     "e": "🥟",
+     "name": "Pastéis cozidos do mundo",
+     "fact": "Muitos povos têm pastéis de massa cozidos: jiaozi na China, khinkali na Geórgia, ravióli na Itália, pierogi na Polônia e pelmeni na Rússia, que vieram dos Urais e da Sibéria.",
+     "qs": [
+      {
+       "q": "Como se chama o prato georgiano que parece um grande pastel cozido cheio de caldo?",
+       "a": "Khinkali",
+       "w": [
+        "Khachapuri",
+        "Chakhokhbili",
+        "Satsivi"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De onde se espalharam os pelmeni russos?",
+       "a": "Dos Urais e da Sibéria",
+       "w": [
+        "Do Cáucaso",
+        "Da Crimeia",
+        "Da costa do Báltico"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como se chama a massa recheada italiana de forma quadrada?",
+       "a": "Ravióli",
+       "w": [
+        "Guioza",
+        "Empanada",
+        "Wonton"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "O que significa a palavra «pelmeni» nas línguas komi e udmurte?",
+      "a": "«Orelha de pão»",
+      "w": [
+       "«Bola de carne»",
+       "«Comida de inverno»",
+       "«Saquinho»"
+      ],
+      "x": "A palavra vem das línguas pérmicas: «pel» significa orelha e «nian», pão. Um pelmeni de verdade parece uma orelha.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "curry",
+     "e": "🍛",
+     "name": "Curry",
+     "fact": "A palavra «curry» foi inventada pelos europeus: na Índia cada prato com molho tem seu próprio nome e sua própria mistura de especiarias.",
+     "qs": [
+      {
+       "q": "Que especiaria dá ao curry sua cor amarela?",
+       "a": "A cúrcuma",
+       "w": [
+        "A páprica",
+        "O cardamomo",
+        "A canela"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como se chama na Índia uma mistura de especiarias moídas?",
+       "a": "Masala",
+       "w": [
+        "Chutney",
+        "Tandur",
+        "Paneer"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que país o curry com arroz se chama «kare raisu» e é servido nas escolas?",
+       "a": "No Japão",
+       "w": [
+        "No Egito",
+        "Na China",
+        "Na Turquia"
+       ],
+       "x": "Marinheiros britânicos o levaram no século XIX. Hoje é um dos pratos caseiros mais comuns do Japão.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "De onde vem provavelmente a palavra «curry»?",
+      "a": "Da palavra tâmil «kari», molho",
+      "w": [
+       "Do nome de um cozinheiro britânico",
+       "Do nome de uma cidade",
+       "Da palavra hindi para «picante»"
+      ],
+      "x": "Os portugueses e os britânicos ouviram a palavra tâmil «kari», um molho servido com arroz, e passaram a usá-la para todos os pratos indianos com molho.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tea",
+     "e": "🍵",
+     "name": "Chá",
+     "fact": "Na China se bebe chá há milhares de anos. O chá preto, o verde e o branco saem das folhas da mesma planta.",
+     "qs": [
+      {
+       "q": "De onde vem o chá?",
+       "a": "Da China",
+       "w": [
+        "Da Índia",
+        "Do Japão",
+        "Do Sri Lanka"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Em que o chá preto difere do verde?",
+       "a": "Suas folhas são deixadas oxidar",
+       "w": [
+        "É outra planta",
+        "É colhido no inverno",
+        "Cresce na sombra"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Onde os colonos jogaram centenas de caixas de chá na Festa do Chá de Boston?",
+       "a": "No mar",
+       "w": [
+        "Na fogueira",
+        "Num poço",
+        "Na neve"
+       ],
+       "x": "Em 1773 eles lançaram 342 caixas em protesto contra um imposto britânico.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "Em que país se bebe mais chá por pessoa?",
+      "a": "Turquia",
+      "w": [
+       "China",
+       "Reino Unido",
+       "Índia"
+      ],
+      "x": "Os turcos bebem cerca de 3 kg de chá por pessoa por ano, mais que qualquer outro povo. Tomam o dia todo em copinhos em forma de tulipa.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Presentes da América e da África",
+   "items": [
+    {
+     "id": "potato",
+     "e": "🥔",
+     "name": "Batata",
+     "fact": "A batata foi domesticada nos Andes há cerca de 8000 anos. Chegou à Europa no século XVI, primeiro à Espanha.",
+     "qs": [
+      {
+       "q": "Onde fica o berço da batata?",
+       "a": "Nos Andes",
+       "w": [
+        "Na Índia",
+        "No México",
+        "Na África"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quantas variedades de batata se cultivam mais ou menos no Peru?",
+       "a": "Cerca de 3000",
+       "w": [
+        "Cerca de 30",
+        "Cerca de 300",
+        "Cerca de 300 000"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quem ensinou os franceses a comer batata pondo soldados para vigiar um campo?",
+       "a": "Antoine Parmentier",
+       "w": [
+        "Luís XIV",
+        "Auguste Escoffier",
+        "Napoleão"
+       ],
+       "x": "À noite a guarda ia embora. Os camponeses pensaram que ali crescia algo valioso e levavam as batatas.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "Como os povos andinos guardavam batatas por anos?",
+      "a": "Liofilizavam com a geada e o sol",
+      "w": [
+       "Salgavam em barris",
+       "Enterravam no sal",
+       "Defumavam no fogo"
+      ],
+      "x": "À noite as batatas congelam, e de dia são pisadas e secas ao sol. O resultado é o chuño, leve e seco, que dura anos.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "tomato",
+     "e": "🍅",
+     "name": "Tomate",
+     "fact": "O tomate vem da América. Na Europa, por muito tempo se achou que era venenoso, e ele era cultivado só como enfeite.",
+     "qs": [
+      {
+       "q": "De onde vem o tomate?",
+       "a": "Da América",
+       "w": [
+        "Da Itália",
+        "Da Índia",
+        "Do Egito"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Por que no início os europeus temiam os tomates?",
+       "a": "Muitos de seus parentes, as solanáceas, são venenosos",
+       "w": [
+        "Seu suco manchava a roupa",
+        "Eram vistos como comida de pobre e de gado",
+        "A Igreja os proibiu"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em italiano o tomate é «pomodoro». O que isso significa?",
+       "a": "Maçã de ouro",
+       "w": [
+        "Coração vermelho",
+        "Sol de verão",
+        "Fruta do mar"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "O que a Suprema Corte dos EUA decidiu sobre o tomate em 1893?",
+      "a": "Tratá-lo como legume",
+      "w": [
+       "Tratá-lo como baga",
+       "Tratá-lo como fruta",
+       "Proibir sua importação"
+      ],
+      "x": "Na botânica, o tomate é uma baga. Mas o tribunal decidiu tratá-lo como legume, porque os legumes importados pagavam imposto e as frutas não.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cocoa",
+     "e": "🫘",
+     "name": "Cacau",
+     "fact": "Os maias e os astecas davam muito valor ao cacau: faziam com ele uma bebida amarga com especiarias e usavam as sementes como dinheiro.",
+     "qs": [
+      {
+       "q": "O que os astecas faziam com o cacau?",
+       "a": "Uma bebida amarga",
+       "w": [
+        "Barras doces",
+        "Farinha para tortilhas",
+        "Óleo para lamparinas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Para que mais as sementes de cacau serviam aos astecas?",
+       "a": "Como dinheiro",
+       "w": [
+        "Como joias",
+        "Como dados",
+        "Como comida de passarinho"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Onde crescem os frutos do cacau?",
+       "a": "Direto no tronco",
+       "w": [
+        "Debaixo da terra",
+        "No capim",
+        "Nos cipós"
+       ],
+       "x": "Os frutos grandes pendem do tronco e dos galhos grossos. Cada um tem de 20 a 60 sementes.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "Que país cultiva hoje mais cacau?",
+      "a": "Costa do Marfim",
+      "w": [
+       "México",
+       "Brasil",
+       "Suíça"
+      ],
+      "x": "Quase 40% do cacau do mundo cresce na Costa do Marfim, e muito em Gana. O berço do cacau é a América, mas as grandes plantações hoje estão na África Ocidental.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "corn",
+     "e": "🌽",
+     "name": "Milho",
+     "fact": "O milho foi obtido no México a partir de um capim selvagem chamado teosinto, há cerca de 9000 anos.",
+     "qs": [
+      {
+       "q": "De que planta foi obtido o milho?",
+       "a": "De um capim selvagem, o teosinto",
+       "w": [
+        "Do arroz selvagem",
+        "Do trigo",
+        "Do bambu"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como se chama o disco fino de massa de milho do México?",
+       "a": "Tortilha",
+       "w": [
+        "Lavash",
+        "Pita",
+        "Naan"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chama o angu italiano de fubá?",
+       "a": "Polenta",
+       "w": [
+        "Risoto",
+        "Nhoque",
+        "Lasanha"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "Por que o milho das tortilhas é cozido com cal?",
+      "a": "Libera a vitamina B3 para o corpo absorver",
+      "w": [
+       "Para ficar mais doce",
+       "Para mudar de cor",
+       "Para durar mais"
+      ],
+      "x": "Esse processo, a nixtamalização, libera a niacina, a vitamina B3. Quando o milho chegou à Europa sem essa etapa, os pobres que comiam quase só milho adoeciam de pelagra.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "vanilla",
+     "e": "🍦",
+     "name": "Baunilha",
+     "fact": "A baunilha vem das vagens de uma orquídea mexicana. É a segunda especiaria mais cara, depois do açafrão.",
+     "qs": [
+      {
+       "q": "A baunilha é o fruto de que planta?",
+       "a": "De uma orquídea",
+       "w": [
+        "De uma palmeira",
+        "De um feijão",
+        "De uma trepadeira de pimenta"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que especiaria é mais cara que a baunilha?",
+       "a": "O açafrão",
+       "w": [
+        "A canela",
+        "O cravo",
+        "A pimenta-do-reino"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "De que cor é a fava de baunilha já curada?",
+       "a": "Marrom-escura",
+       "w": [
+        "Amarela viva",
+        "Branca",
+        "Vermelha"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "Quem descobriu como polinizar à mão as flores de baunilha?",
+      "a": "Edmond Albius, um menino escravizado de 12 anos",
+      "w": [
+       "O botânico Carl Lineu",
+       "Monges de Madagascar",
+       "Um rei espanhol"
+      ],
+      "x": "Em 1841, na ilha da Reunião, Edmond Albius, de 12 anos, mostrou como polinizar a flor com um palito. Desde então a baunilha pôde ser cultivada longe do México, onde é polinizada por abelhas locais.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "coffee",
+     "e": "☕",
+     "name": "Café",
+     "fact": "O café é da Etiópia. Segundo a lenda, um pastor de cabras chamado Kaldi viu suas cabras dançarem depois de comer umas frutinhas vermelhas.",
+     "qs": [
+      {
+       "q": "Que país é o berço do café?",
+       "a": "Etiópia",
+       "w": [
+        "Brasil",
+        "Colômbia",
+        "Indonésia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que país cultiva mais café?",
+       "a": "Brasil",
+       "w": [
+        "Colômbia",
+        "Etiópia",
+        "Vietnã"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que se junta ao espresso para fazer um cappuccino?",
+       "a": "Leite com espuma",
+       "w": [
+        "Suco de limão",
+        "Água gelada",
+        "Sorvete"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "O que é o café kopi luwak?",
+      "a": "Grãos tirados das fezes de um animal, a civeta",
+      "w": [
+       "Café da ilha de Luwak",
+       "Café torrado num vulcão",
+       "A variedade de grão mais pequeno"
+      ],
+      "x": "As civetas comem os frutos do café, e os grãos saem sem ser digeridos. São recolhidos, lavados e torrados. É um dos cafés mais caros do mundo. No Brasil existe algo parecido: o café do jacu, uma ave.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Especiarias, sal e mel",
+   "items": [
+    {
+     "id": "pepper",
+     "e": "🫙",
+     "name": "Pimenta-do-reino",
+     "fact": "A pimenta-do-reino cresce numa trepadeira da Índia. Na Idade Média era tão valiosa que com ela se pagavam impostos e resgates.",
+     "qs": [
+      {
+       "q": "Onde fica o berço da pimenta-do-reino?",
+       "a": "Na Índia",
+       "w": [
+        "No México",
+        "Na China",
+        "No Egito"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que é a pimenta-branca?",
+       "a": "Os mesmos grãos sem a casca escura",
+       "w": [
+        "Outra planta",
+        "Pimenta clareada com vinagre",
+        "Pimenta misturada com sal"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que navegador chegou à Índia pelo mar em 1498 em busca de pimenta?",
+       "a": "Vasco da Gama",
+       "w": [
+        "Pedro Álvares Cabral",
+        "Cristóvão Colombo",
+        "Fernão de Magalhães"
+       ],
+       "x": "A viagem abriu a Portugal a rota das especiarias. Cabral saiu logo depois pelo mesmo caminho e chegou ao Brasil.",
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "Quanta pimenta o rei godo Alarico exigiu como resgate por Roma no ano 408?",
+      "a": "Cerca de 1400 kg",
+      "w": [
+       "Cerca de 14 kg",
+       "Cerca de 140 kg",
+       "Cerca de 14 toneladas"
+      ],
+      "x": "Alarico levou de Roma ouro, prata, seda e 3000 libras, cerca de 1400 kg, de pimenta. A pimenta era então valorizada quase como uma pedra preciosa.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "saffron",
+     "e": "🌸",
+     "name": "Açafrão",
+     "fact": "O açafrão são os estigmas da flor de um croco. Para um quilo são necessárias mais de 150 000 flores colhidas à mão.",
+     "qs": [
+      {
+       "q": "De que parte da planta vem o açafrão?",
+       "a": "Dos estigmas da flor de um croco",
+       "w": [
+        "Da raiz",
+        "Das sementes",
+        "Das pétalas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Por que o açafrão é tão caro?",
+       "a": "É colhido à mão de muitíssimas flores",
+       "w": [
+        "Só cresce num vale",
+        "É feito de conchas",
+        "A planta quase foi extinta"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Quantas flores são precisas mais ou menos para um grama de açafrão?",
+       "a": "Umas 150",
+       "w": [
+        "Umas 5",
+        "Umas 20",
+        "Umas 10.000"
+       ],
+       "x": "Cada flor tem só três fios vermelhos. Por isso o açafrão custa quase como metal precioso.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "Que país produz cerca de 90% do açafrão do mundo?",
+      "a": "Irã",
+      "w": [
+       "Espanha",
+       "Índia",
+       "Marrocos"
+      ],
+      "x": "O Irã cultiva cerca de 90% do açafrão do mundo. No Brasil, o «açafrão» vendido no mercado muitas vezes é a cúrcuma, outra planta.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cinnamon",
+     "e": "🪵",
+     "name": "Canela",
+     "fact": "A canela é a casca seca de uma árvore. A canela-do-ceilão, do Sri Lanka, é considerada a melhor.",
+     "qs": [
+      {
+       "q": "O que é a canela?",
+       "a": "Casca seca de uma árvore",
+       "w": [
+        "Sementes moídas",
+        "A raiz de uma planta",
+        "Uma flor seca"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Onde cresce a canela-do-ceilão?",
+       "a": "No Sri Lanka",
+       "w": [
+        "No México",
+        "No Marrocos",
+        "Em Madagascar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que doce brasileiro costuma ser servido com canela por cima?",
+       "a": "Arroz-doce",
+       "w": [
+        "Quindim",
+        "Paçoca",
+        "Cocada"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "Em que a canela-cássia, mais barata, difere da do Ceilão?",
+      "a": "Sua casca é mais grossa e tem mais cumarina",
+      "w": [
+       "É feita de folhas",
+       "É sintética",
+       "Não é seca"
+      ],
+      "x": "A cássia cresce na China e na Indonésia; seus paus são grossos e duros. Tem muita cumarina, que em grandes quantidades faz mal ao fígado.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "chili",
+     "e": "🌶️",
+     "name": "Pimenta",
+     "fact": "As pimentas picantes vêm da América. Sua ardência é medida na escala Scoville.",
+     "qs": [
+      {
+       "q": "Como se chama a escala que mede a ardência das pimentas?",
+       "a": "Escala Scoville",
+       "w": [
+        "Escala Beaufort",
+        "Escala de Mohs",
+        "Escala Richter"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que substância faz a pimenta arder?",
+       "a": "A capsaicina",
+       "w": [
+        "A cafeína",
+        "O mentol",
+        "O tanino"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que alivia melhor o ardor da pimenta?",
+       "a": "Leite",
+       "w": [
+        "Água",
+        "Chá",
+        "Refrigerante"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "Por que os pássaros podem comer pimentas ardidas sem problema?",
+      "a": "Seus receptores não sentem a capsaicina",
+      "w": [
+       "Não têm língua",
+       "Engolem sem mastigar",
+       "Só comem as doces"
+      ],
+      "x": "Os receptores das aves não reagem à capsaicina. Isso é bom para a pimenta: os pássaros espalham as sementes inteiras, e os animais que as esmagariam ficam longe.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "salt",
+     "e": "🧂",
+     "name": "Sal",
+     "fact": "Durante séculos o sal foi muito valioso. Da palavra latina sal vêm as palavras «salada», «salsicha» e «salário».",
+     "qs": [
+      {
+       "q": "De que palavra vem «salário»?",
+       "a": "Da palavra latina para «sal»",
+       "w": [
+        "De «soldado»",
+        "De «sol»",
+        "De «prata»"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se obtém o sal marinho?",
+       "a": "Evaporando água do mar",
+       "w": [
+        "Em minas",
+        "Cozinhando algas",
+        "Moendo conchas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que mar de Israel e da Jordânia é famoso pelo sal?",
+       "a": "O Mar Morto",
+       "w": [
+        "O Mar Vermelho",
+        "O Mar Negro",
+        "O Mar Báltico"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "Que famosa marcha de protesto de 1930 na Índia, liderada por Gandhi, foi contra um imposto sobre o sal?",
+      "a": "A Marcha do Sal",
+      "w": [
+       "A Longa Marcha",
+       "A Marcha sobre Roma",
+       "A Marcha Verde"
+      ],
+      "x": "Gandhi e seus seguidores caminharam cerca de 390 km até o mar para fazer seu próprio sal, desobedecendo à lei britânica. A marcha foi um momento-chave na luta da Índia pela independência.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "honey",
+     "e": "🍯",
+     "name": "Mel",
+     "fact": "O mel quase nunca estraga: em túmulos egípcios foi encontrado mel de milhares de anos.",
+     "qs": [
+      {
+       "q": "Por que o mel dura tanto?",
+       "a": "Tem pouca água e muito açúcar",
+       "w": [
+        "Tem álcool",
+        "As abelhas acrescentam sal",
+        "É grosso demais para o ar"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que as abelhas recolhem das flores para fazer mel?",
+       "a": "Néctar",
+       "w": [
+        "Pólen",
+        "Cera",
+        "Seiva dos caules"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como a abelha mostra às outras onde estão as flores?",
+       "a": "Com uma dança",
+       "w": [
+        "Com cheiro de mel",
+        "Com uma canção",
+        "Voando bem alto"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "Por que não se deve dar mel a bebês com menos de um ano?",
+      "a": "Pode ter esporos de botulismo",
+      "w": [
+       "É doce demais",
+       "Provoca tosse",
+       "Não pode ser digerido"
+      ],
+      "x": "Os esporos de botulismo não fazem mal a adultos, mas podem crescer no intestino de um bebê. Por isso os médicos aconselham esperar até um ano.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Cozinha do Brasil",
+   "items": [
+    {
+     "id": "feijoada",
+     "e": "🍲",
+     "name": "Feijoada",
+     "fact": "A feijoada é um cozido de feijão-preto com carnes de porco e de boi. É servida com arroz, couve refogada, farofa e laranja, e no Rio é tradição de sábado.",
+     "qs": [
+      {
+       "q": "De que feijão se faz a feijoada clássica?",
+       "a": "Feijão-preto",
+       "w": [
+        "Feijão-branco",
+        "Feijão-carioca",
+        "Grão-de-bico"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que fruta costuma acompanhar a feijoada?",
+       "a": "Laranja",
+       "w": [
+        "Banana",
+        "Abacaxi",
+        "Manga"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que acompanhamento de farinha vai com a feijoada?",
+       "a": "Farofa",
+       "w": [
+        "Pirão",
+        "Tapioca",
+        "Polenta"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "De que país vem o cozido com feijão e carnes de porco considerado um parente da feijoada?",
+      "a": "Portugal",
+      "w": [
+       "Itália",
+       "Angola",
+       "Holanda"
+      ],
+      "lv": 3,
+      "x": "A feijoada lembra os cozidos de Portugal, como a feijoada à transmontana. A história de que nasceu nas senzalas com as sobras do senhor é popular, mas os historiadores a consideram um mito."
+     }
+    },
+    {
+     "id": "paodequeijo",
+     "e": "🧀",
+     "name": "Pão de queijo",
+     "fact": "O pão de queijo é de Minas Gerais. É feito com polvilho, o amido da mandioca, ovos, leite e queijo, e por isso fica elástico por dentro.",
+     "qs": [
+      {
+       "q": "De que estado brasileiro é o pão de queijo?",
+       "a": "Minas Gerais",
+       "w": [
+        "Bahia",
+        "Rio Grande do Sul",
+        "Pará"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que farinha é a base do pão de queijo?",
+       "a": "Polvilho, de mandioca",
+       "w": [
+        "Farinha de trigo",
+        "Fubá de milho",
+        "Farinha de arroz"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que dá ao pão de queijo o seu sabor além do polvilho?",
+       "a": "Queijo",
+       "w": [
+        "Coco",
+        "Canela",
+        "Presunto"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Por que o pão de queijo é naturalmente sem glúten?",
+      "a": "O polvilho vem da mandioca, não do trigo",
+      "w": [
+       "O queijo destrói o glúten",
+       "Assa em forno muito quente",
+       "Leva bicarbonato"
+      ],
+      "x": "O glúten é uma proteína do trigo, da cevada e do centeno. O polvilho é amido puro de mandioca, por isso o pão de queijo serve para quem não pode comer glúten.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "brigadeiro",
+     "e": "🍫",
+     "name": "Brigadeiro",
+     "fact": "O brigadeiro é um docinho de leite condensado, chocolate e manteiga, enrolado no granulado. Não falta em festa de aniversário no Brasil.",
+     "qs": [
+      {
+       "q": "Qual é a base do brigadeiro?",
+       "a": "Leite condensado",
+       "w": [
+        "Creme de leite",
+        "Doce de leite",
+        "Leite em pó"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Em que o brigadeiro é enrolado?",
+       "a": "No granulado de chocolate",
+       "w": [
+        "No coco ralado",
+        "No açúcar de confeiteiro",
+        "Na farinha de rosca"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que forminha o brigadeiro é servido nas festas?",
+       "a": "De papel",
+       "w": [
+        "De barro",
+        "De ferro",
+        "De vidro"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Segundo a versão mais conhecida, o brigadeiro ganhou o nome de quem?",
+      "a": "Do brigadeiro Eduardo Gomes, candidato em 1945",
+      "w": [
+       "De um general da Guerra do Paraguai",
+       "De um confeiteiro do Rio",
+       "De uma brigada de bombeiros"
+      ],
+      "x": "Em 1945 o brigadeiro da Aeronáutica Eduardo Gomes concorreu à Presidência, e suas eleitoras vendiam o doce para a campanha. Ele perdeu a eleição, mas o docinho ficou com o nome.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "acai",
+     "e": "🫐",
+     "name": "Açaí",
+     "fact": "O açaí é o fruto roxo de uma palmeira da Amazônia. No Pará se toma com farinha de mandioca e peixe; no resto do país virou sobremesa gelada com banana e granola.",
+     "qs": [
+      {
+       "q": "Onde cresce a palmeira do açaí?",
+       "a": "Na Amazônia",
+       "w": [
+        "No Pantanal",
+        "Nos pampas",
+        "Na caatinga"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que estado brasileiro é o maior produtor de açaí?",
+       "a": "Pará",
+       "w": [
+        "Bahia",
+        "São Paulo",
+        "Paraná"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que cor tem o açaí?",
+       "a": "Roxo-escuro",
+       "w": [
+        "Laranja",
+        "Verde-claro",
+        "Branco"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Como o açaí é comido tradicionalmente no Pará?",
+      "a": "Sem açúcar, com farinha de mandioca e peixe",
+      "w": [
+       "Com leite condensado e morango",
+       "Só como suco gelado",
+       "Em forma de pão"
+      ],
+      "x": "Para os paraenses o açaí é comida do dia a dia, sem açúcar, junto com o almoço. A tigela doce e gelada, com granola, ficou popular no Rio e em São Paulo nos anos 1980 e 1990.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "coxinha",
+     "e": "🍗",
+     "name": "Coxinha",
+     "fact": "A coxinha é um salgado de massa recheada com frango desfiado, empanada e frita. Tem o formato de uma coxa de galinha.",
+     "qs": [
+      {
+       "q": "Qual é o recheio clássico da coxinha?",
+       "a": "Frango desfiado",
+       "w": [
+        "Carne moída",
+        "Queijo",
+        "Camarão"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Por que a coxinha se chama assim?",
+       "a": "Tem o formato de uma coxa de frango",
+       "w": [
+        "Foi inventada em Coxim",
+        "É frita em panela pequena",
+        "Era servida a soldados"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que cidade paulista tem uma lenda sobre a origem da coxinha?",
+       "a": "Limeira",
+       "w": [
+        "Santos",
+        "Campinas",
+        "Ribeirão Preto"
+       ],
+       "lv": 4,
+       "x": "Conta-se que ali, na Fazenda Morro Azul, a cozinheira trocou a coxa por frango desfiado na massa.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Segundo uma lenda, para quem a coxinha teria sido inventada?",
+      "a": "Para um filho da princesa Isabel",
+      "w": [
+       "Para Dom Pedro I",
+       "Para os operários de São Paulo",
+       "Para o time do Santos"
+      ],
+      "x": "Conta a lenda que o menino só comia coxa de frango, e a cozinheira, sem coxas, desfiou um frango e moldou a massa nesse formato. É uma história sem prova; a coxinha se popularizou em São Paulo no século XX.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "moqueca",
+     "e": "🥘",
+     "name": "Moqueca",
+     "fact": "A moqueca é um ensopado de peixe. A baiana leva leite de coco e azeite de dendê; a capixaba, do Espírito Santo, é feita sem eles, em panela de barro.",
+     "qs": [
+      {
+       "q": "Que óleo dá à moqueca baiana sua cor laranja?",
+       "a": "Azeite de dendê",
+       "w": [
+        "Azeite de oliva",
+        "Óleo de soja",
+        "Óleo de coco"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que panela é feita a moqueca capixaba?",
+       "a": "Panela de barro",
+       "w": [
+        "Panela de pressão",
+        "Frigideira de ferro",
+        "Wok"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que ingrediente a moqueca baiana leva e a capixaba não?",
+       "a": "Leite de coco",
+       "w": [
+        "Tomate",
+        "Coentro",
+        "Cebola"
+       ],
+       "lv": 3,
+       "x": "A capixaba também dispensa o dendê e ganha cor com o urucum.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "De onde vem o dendê, essencial na cozinha baiana?",
+      "a": "De uma palmeira africana",
+      "w": [
+       "De uma castanha amazônica",
+       "Do coco-da-baía",
+       "De uma semente indiana"
+      ],
+      "lv": 3,
+      "x": "O dendezeiro veio da África Ocidental com os africanos escravizados, e sua cozinha marcou a Bahia: acarajé, vatapá e moqueca. As panelas de barro de Goiabeiras, em Vitória, são patrimônio do Brasil."
+     }
+    }
+   ]
+  },
+  {
+   "title": "O Cáucaso e o Oriente Médio",
+   "items": [
+    {
+     "id": "khachapuri",
+     "e": "🧀",
+     "name": "Khachapuri",
+     "fact": "O khachapuri é um pão georgiano com queijo. O mais famoso é o da Adjária: em forma de barco, com um ovo e manteiga no centro.",
+     "qs": [
+      {
+       "q": "De que país é o khachapuri?",
+       "a": "Geórgia",
+       "w": [
+        "Armênia",
+        "Azerbaijão",
+        "Turquia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que vai no centro do khachapuri da Adjária?",
+       "a": "Um ovo e manteiga",
+       "w": [
+        "Mel e nozes",
+        "Tomate e ervas",
+        "Carne moída"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que significa em georgiano «puri» em «khachapuri»?",
+       "a": "Pão",
+       "w": [
+        "Queijo",
+        "Barco",
+        "Fogo"
+       ],
+       "x": "«Khacho» é um queijo fresco, e «puri», pão.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "Segundo uma versão, por que o khachapuri da Adjária tem forma de barco?",
+      "a": "A Adjária fica junto ao mar, e o ovo é o sol sobre o mar",
+      "w": [
+       "Os pescadores o faziam nos barcos",
+       "Assim cabe melhor no forno",
+       "O primeiro padeiro de Batumi o fez assim"
+      ],
+      "x": "A Adjária fica no litoral do mar Negro. Segundo a lenda, a forma é um barco e a gema, o sol. Come-se arrancando as «bordas» e molhando no recheio.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "plov",
+     "e": "🍚",
+     "name": "Plov",
+     "fact": "O plov é um prato de arroz com carne, cenoura e cebola, feito num grande caldeirão chamado kazan. O plov uzbeque está na lista de patrimônio imaterial da UNESCO.",
+     "qs": [
+      {
+       "q": "Em que panela se faz o plov autêntico?",
+       "a": "Num kazan",
+       "w": [
+        "Numa panela de pressão",
+        "Numa frigideira",
+        "Numa caçarola de barro no forno"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que legume cortado em tiras o plov uzbeque sempre leva?",
+       "a": "Cenoura amarela",
+       "w": [
+        "Beterraba",
+        "Batata",
+        "Berinjela"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como deve ficar o arroz de um bom pilaf?",
+       "a": "Soltinho",
+       "w": [
+        "Grudento",
+        "Doce",
+        "Cru"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "Como se chama a base do plov uzbeque, a carne com cebola e cenoura sobre a qual se põe o arroz?",
+      "a": "Zirvak",
+      "w": [
+       "Kazan",
+       "Kurdiuk",
+       "Tandur"
+      ],
+      "x": "O zirvak é o coração do plov. A carne, a cebola e a cenoura são refogadas com especiarias, e depois o arroz vai por cima sem mexer. O kurdiuk é a gordura usada, e o tandur, um forno de barro para pães.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hummus",
+     "e": "🫘",
+     "name": "Homus",
+     "fact": "O homus é uma pasta de grão-de-bico com tahine, limão e alho. Come-se em todo o Oriente Médio, molhando pão sírio.",
+     "qs": [
+      {
+       "q": "De que se faz o homus?",
+       "a": "De grão-de-bico",
+       "w": [
+        "De ervilha",
+        "De feijão",
+        "De berinjela"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chama a pasta de gergelim acrescentada ao homus?",
+       "a": "Tahine",
+       "w": [
+        "Pesto",
+        "Guacamole",
+        "Tkemali"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como se costuma comer o homus?",
+       "a": "Passando pão sírio nele",
+       "w": [
+        "Com um canudo",
+        "Cortado com faca",
+        "Assado no espeto"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "O que significa a palavra «hummus» em árabe?",
+      "a": "Grão-de-bico",
+      "w": [
+       "Pasta",
+       "Pão",
+       "Azeite"
+      ],
+      "x": "Em árabe «hummus» significa simplesmente grão-de-bico, e o nome completo, «hummus bi tahina», grão-de-bico com tahine. No Brasil, a cozinha árabe chegou com os imigrantes sírios e libaneses.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "baklava",
+     "e": "🍯",
+     "name": "Baklava",
+     "fact": "A baklava é um doce de camadas finíssimas de massa com castanhas, embebido em mel ou calda. É adorada na Turquia, no Irã, no Cáucaso e nos Bálcãs.",
+     "qs": [
+      {
+       "q": "Em que a baklava é embebida?",
+       "a": "Em mel ou calda",
+       "w": [
+        "Em leite",
+        "Em café",
+        "Em geleia de cereja"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que vai entre as camadas da baklava?",
+       "a": "Castanhas picadas",
+       "w": [
+        "Uvas-passas",
+        "Requeijão",
+        "Sementes de papoula"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Que cidade turca, capital do pistache, faz a baklava mais famosa?",
+       "a": "Gaziantep",
+       "w": [
+        "Ancara",
+        "Antália",
+        "Esmirna"
+       ],
+       "x": "Foi o primeiro produto turco com nome protegido na União Europeia.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "Quantas camadas finíssimas de massa pode ter a baklava turca tradicional?",
+      "a": "Cerca de 40",
+      "w": [
+       "3",
+       "7",
+       "1000"
+      ],
+      "x": "Os mestres esticam a massa filo tão fina que daria para ler um jornal através dela. A baklava de festa tem até 40 camadas. A cidade de Gaziantep é especialmente famosa por ela.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "shashlik",
+     "e": "🍢",
+     "name": "Shashlik",
+     "fact": "O shashlik são pedaços de carne assados em espetos sobre brasas, o churrasco do Cáucaso e da Rússia. A palavra veio dos tártaros da Crimeia: «shish» significa espeto, como em «shish kebab».",
+     "qs": [
+      {
+       "q": "Sobre o que se assa o shashlik?",
+       "a": "Sobre brasas",
+       "w": [
+        "Sobre a chama de uma fogueira",
+        "No forno",
+        "No vapor"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que significa «shish», como em «shish kebab»?",
+       "a": "Espeto",
+       "w": [
+        "Carne",
+        "Fogo",
+        "Festa"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Em que fica a carne do espetinho antes de assar?",
+       "a": "Na marinada",
+       "w": [
+        "Na massa",
+        "Na farinha",
+        "No açúcar"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "Como se chama o prato caucasiano de carne moída moldada num espeto chato?",
+      "a": "Liulia kebab",
+      "w": [
+       "Dolma",
+       "Khinkali",
+       "Chebureki"
+      ],
+      "x": "O liulia kebab é carne de cordeiro moída com cebola e gordura, apertada num espeto largo. A dolma é um recheio enrolado em folhas de uva, e os khinkali, trouxinhas de massa com carne e caldo.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "churchkhela",
+     "e": "🍇",
+     "name": "Churchkhela",
+     "fact": "A churchkhela é um doce georgiano: nozes enfiadas num fio e mergulhadas várias vezes em suco de uva engrossado. Os guerreiros a levavam nas campanhas.",
+     "qs": [
+      {
+       "q": "De que se faz a churchkhela?",
+       "a": "De nozes e suco de uva",
+       "w": [
+        "De mel e papoula",
+        "De chocolate e passas",
+        "De açúcar e farinha"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De que país é a churchkhela?",
+       "a": "Geórgia",
+       "w": [
+        "Grécia",
+        "Uzbequistão",
+        "Turquia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Com que se parece a churchkhela?",
+       "a": "Com uma vela cheia de gomos",
+       "w": [
+        "Com uma panqueca redonda",
+        "Com um cubo de gelo",
+        "Com uma estrela"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "Por que a churchkhela era chamada de comida dos guerreiros georgianos?",
+      "a": "Dura meses e alimenta muito",
+      "w": [
+       "Comiam para ter coragem",
+       "Jogavam nos inimigos",
+       "Era feita com espólios de guerra"
+      ],
+      "x": "A churchkhela seca dura meses, pesa pouco e dá muita energia: as nozes trazem gordura e proteína, e o suco de uva, açúcar. Era levada nas longas campanhas.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "A ciência na cozinha",
+   "items": [
+    {
+     "id": "yeast",
+     "e": "🍞",
+     "name": "Fermento biológico",
+     "fact": "O fermento biológico é um fungo microscópico vivo, a levedura. Ele come açúcar e solta gás carbônico, cujas bolhas fazem a massa crescer.",
+     "qs": [
+      {
+       "q": "O que é a levedura do fermento biológico?",
+       "a": "Um fungo",
+       "w": [
+        "Uma bactéria",
+        "Uma alga",
+        "Um vírus"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que faz a massa com fermento crescer?",
+       "a": "O gás carbônico",
+       "w": [
+        "O calor do forno",
+        "O ar da farinha",
+        "O sal e o açúcar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que acorda mais depressa o fermento na água morna?",
+       "a": "O açúcar",
+       "w": [
+        "O sal",
+        "O vinagre",
+        "O bicarbonato"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Quem demonstrou em 1857 que a fermentação é causada pela levedura viva?",
+      "a": "Louis Pasteur",
+      "w": [
+       "Robert Koch",
+       "Antonie van Leeuwenhoek",
+       "Alexander Fleming"
+      ],
+      "x": "Antes de Pasteur, muitos achavam que a fermentação era uma simples reação química. Pasteur mostrou que ela é feita por células vivas, e seu trabalho salvou os vinicultores franceses do vinho azedo.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "popcorn",
+     "e": "🍿",
+     "name": "Pipoca",
+     "fact": "A pipoca sai de uma variedade especial de milho. Dentro de cada grão há uma gotinha de água: ao esquentar ela vira vapor e vira o grão do avesso com um estalo.",
+     "qs": [
+      {
+       "q": "Por que um grão de milho estoura e vira pipoca?",
+       "a": "A água de dentro vira vapor",
+       "w": [
+        "Junta-se ar dentro",
+        "O grão derrete no óleo",
+        "O açúcar ferve"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Onde foram achados em cavernas grãos de pipoca de milhares de anos?",
+       "a": "Na América",
+       "w": [
+        "Na China",
+        "No Egito",
+        "Na Índia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Quantas vezes o grão de milho cresce ao virar pipoca?",
+       "a": "De 20 a 50 vezes",
+       "w": [
+        "2 vezes",
+        "5 vezes",
+        "1.000 vezes"
+       ],
+       "x": "A uns 180 graus o vapor rompe a casca, e o amido endurece em forma de espuma.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Por que os cinemas começaram a vender pipoca?",
+      "a": "Era barata durante a Grande Depressão",
+      "w": [
+       "Foi inventada por atores do cinema mudo",
+       "Come-se sem fazer barulho",
+       "Os estúdios de Hollywood exigiram"
+      ],
+      "x": "Nos anos 1930 a pipoca custava poucos centavos nos EUA, e os pipoqueiros com carrinhos ficavam na porta dos cinemas. Logo os cinemas puseram suas próprias máquinas, e a pipoca dava mais lucro que os ingressos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "mayo",
+     "e": "🥚",
+     "name": "Maionese",
+     "fact": "A maionese é um molho de gema de ovo e óleo batidos até formar uma emulsão. Segundo a lenda, foi inventada pelo cozinheiro do duque de Richelieu em Mahón, na ilha de Menorca.",
+     "qs": [
+      {
+       "q": "De que se faz a maionese?",
+       "a": "De gema de ovo e óleo",
+       "w": [
+        "De creme de leite e farinha",
+        "De leite e açúcar",
+        "De queijo e água"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Como se chama uma mistura em que gotinhas de óleo se espalham na água, como na maionese?",
+       "a": "Emulsão",
+       "w": [
+        "Suspensão",
+        "Solução",
+        "Espuma"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "O que na gema une o óleo e a água da maionese?",
+       "a": "A lecitina",
+       "w": [
+        "O glúten",
+        "A cafeína",
+        "O amido"
+       ],
+       "x": "Uma ponta da molécula se prende à água, e a outra, à gordura.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "A que ilha está ligado o nome da maionese?",
+      "a": "Menorca",
+      "w": [
+       "Malta",
+       "Córsega",
+       "Sicília"
+      ],
+      "x": "Segundo a lenda, em 1756 os franceses tomaram Mahón, em Menorca, então britânica, e o cozinheiro do duque de Richelieu chamou o novo molho de «mahonnaise». Há outras teorias sobre o nome.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sugar",
+     "e": "🍬",
+     "name": "Açúcar",
+     "fact": "Por muito tempo o açúcar só era tirado da cana e era caro. No século XIX se aprendeu a tirá-lo da beterraba, e o açúcar ficou acessível a todos.",
+     "qs": [
+      {
+       "q": "De que plantas se tira o açúcar?",
+       "a": "Da cana-de-açúcar e da beterraba",
+       "w": [
+        "Do trigo e do centeio",
+        "Da batata e da cenoura",
+        "Da uva e da maçã"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "O que era o açúcar na Europa medieval?",
+       "a": "Uma especiaria cara e um remédio",
+       "w": [
+        "Comida de pobre",
+        "Um material de construção",
+        "Sal para peixe"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Como se chama o açúcar cozido até ficar dourado?",
+       "a": "Caramelo",
+       "w": [
+        "Geleia",
+        "Rapadura",
+        "Suspiro"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Quem encontrou pela primeira vez açúcar na beterraba em 1747?",
+      "a": "Andreas Marggraf",
+      "w": [
+       "Louis Pasteur",
+       "Mikhail Lomonossov",
+       "Antoine Lavoisier"
+      ],
+      "x": "Marggraf encontrou na beterraba os mesmos cristais da cana. Seu aluno Franz Achard construiu a primeira fábrica de açúcar de beterraba em 1801, e Napoleão, isolado das colônias, apoiou muito a nova indústria. Antes disso, o Nordeste do Brasil foi por um século o maior produtor de açúcar de cana do mundo.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "cheesemaking",
+     "e": "🧀",
+     "name": "Como se faz o queijo",
+     "fact": "Para fazer queijo, o leite é coalhado com uma enzima chamada coalho, o soro é escorrido, e depois o queijo é prensado e maturado de uma semana a vários anos.",
+     "qs": [
+      {
+       "q": "O que se escorre da coalhada ao fazer queijo?",
+       "a": "O soro",
+       "w": [
+        "A nata",
+        "A manteiga",
+        "O açúcar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De onde vêm os buracos do queijo suíço?",
+       "a": "Bactérias soltam bolhas de gás",
+       "w": [
+        "São feitos por uma máquina",
+        "Os ratos",
+        "O queijo seca numa grade"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De que animal é o leite da verdadeira «mozzarella di bufala»?",
+       "a": "Da búfala",
+       "w": [
+        "Da cabra",
+        "Da ovelha",
+        "Da camela"
+       ],
+       "x": "Ela é feita na Campânia, perto de Nápoles. É mais macia e gordurosa que a de vaca.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Onde é maturado o famoso queijo francês Roquefort?",
+      "a": "Nas cavernas de calcário de Combalou",
+      "w": [
+       "Nos porões do Louvre",
+       "No alto dos Alpes",
+       "Em grutas marinhas da Bretanha"
+      ],
+      "x": "O Roquefort matura nas cavernas do monte Combalou, na vila de Roquefort-sur-Soulzon. Lá é sempre fresco e úmido, e antes o mofo azul era cultivado em pão de centeio.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "jam",
+     "e": "🍓",
+     "name": "Doces de fruta",
+     "fact": "A geleia é fruta cozida com açúcar. Antes de o açúcar ficar barato, faziam-se conservas com mel ou cozinhando a fruta devagar.",
+     "qs": [
+      {
+       "q": "Por que a geleia pode durar anos?",
+       "a": "Tem tanto açúcar que os micróbios não se multiplicam",
+       "w": [
+        "Leva vinagre",
+        "É guardada no frio",
+        "As frutas não estragam sozinhas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como se chama a sobremesa brasileira de goiabada com queijo minas?",
+       "a": "Romeu e Julieta",
+       "w": [
+        "Pé de moleque",
+        "Cocada",
+        "Quindim"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Que ursinho dos livros adora geleia de laranja?",
+       "a": "Paddington",
+       "w": [
+        "Ursinho Pooh",
+        "Balu",
+        "Zé Colmeia"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Que substância natural da fruta ajuda a geleia a dar ponto?",
+      "a": "A pectina",
+      "w": [
+       "A gelatina",
+       "O amido",
+       "O colágeno"
+      ],
+      "x": "A pectina é abundante nas maçãs, nos marmelos, na goiaba e na casca das frutas cítricas. A gelatina, de origem animal, é usada em balas de goma, não na geleia clássica.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Sabores de cinco continentes",
+   "n": 1,
+   "items": [
+    {
+     "id": "tacos",
+     "e": "🌮",
+     "name": "Tacos",
+     "fact": "O taco é uma tortilha dobrada com recheio. No México já eram comidos bem antes dos espanhóis, com carne, peixe, feijão e molho.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "De que país vêm os tacos?",
+       "a": "Do México",
+       "w": [
+        "Da Itália",
+        "Da Índia",
+        "Da Grécia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De que farinha são as tortilhas tradicionais dos tacos?",
+       "a": "De milho",
+       "w": [
+        "De centeio",
+        "De trigo-sarraceno",
+        "De arroz"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que prato influenciou os tacos al pastor, com carne cortada de um espeto vertical?",
+      "a": "O shawarma árabe",
+      "w": [
+       "A porchetta italiana",
+       "O frango assado",
+       "O pato de Pequim"
+      ],
+      "lv": 4,
+      "x": "Imigrantes do Líbano levaram a técnica ao México, e lá se juntaram pimenta e abacaxi."
+     }
+    },
+    {
+     "id": "ceviche",
+     "e": "🐟",
+     "name": "Ceviche",
+     "fact": "No ceviche o peixe cru fica coberto de suco de limão. O ácido muda a proteína, e o peixe fica branco e firme, como cozido.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Em que país o ceviche é o prato nacional?",
+       "a": "No Peru",
+       "w": [
+        "Na Noruega",
+        "Na Turquia",
+        "Na Coreia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que «cozinha» o peixe do ceviche?",
+       "a": "O suco de limão",
+       "w": [
+        "A água fervente",
+        "O óleo",
+        "O leite"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Como se chama o caldo apimentado que sobra do ceviche?",
+      "a": "Leite de tigre",
+      "w": [
+       "Lágrimas de dragão",
+       "Mel do mar",
+       "Sangue de sereia"
+      ],
+      "lv": 4,
+      "x": "Em espanhol é «leche de tigre». É tomado em copinhos, e dizem que dá energia."
+     }
+    },
+    {
+     "id": "couscous",
+     "e": "🥘",
+     "name": "Cuscuz marroquino",
+     "fact": "O cuscuz marroquino são bolinhas de sêmola. No Marrocos, na Argélia e na Tunísia é cozido no vapor há uns mil anos.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Em que parte do mundo o cuscuz de sêmola é o prato principal?",
+       "a": "No norte da África",
+       "w": [
+        "No norte da Europa",
+        "Na Austrália",
+        "No Japão"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "De que é feito o cuscuz marroquino?",
+       "a": "De trigo",
+       "w": [
+        "De batata",
+        "De ervilha",
+        "De mandioca"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "De que se faz o cuscuz mais comum no Nordeste do Brasil?",
+      "a": "De milho",
+      "w": [
+       "De arroz",
+       "De trigo",
+       "De feijão"
+      ],
+      "lv": 3,
+      "x": "Os portugueses trouxeram a receita do norte da África, e no Brasil o trigo deu lugar ao flocão de milho."
+     }
+    },
+    {
+     "id": "poutine",
+     "e": "🍟",
+     "name": "Poutine",
+     "fact": "A poutine é batata frita com queijo em pedaços e molho quente por cima. O prato nasceu no interior do Quebec nos anos 1950.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "De que país é a poutine?",
+       "a": "Do Canadá",
+       "w": [
+        "Da Suíça",
+        "Da Austrália",
+        "Da Irlanda"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Qual é a base da poutine?",
+       "a": "Batata frita",
+       "w": [
+        "Macarrão",
+        "Arroz",
+        "Pão"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Que som o queijo fresco da poutine faz nos dentes?",
+      "a": "Um rangido",
+      "w": [
+       "Um estalo de vidro",
+       "Um assobio",
+       "Nenhum"
+      ],
+      "lv": 4,
+      "x": "A proteína do queijo bem fresco ainda é elástica e range na mordida. Depois de um ou dois dias o som some."
+     }
+    },
+    {
+     "id": "pavlova",
+     "e": "🍰",
+     "name": "Torta Pavlova",
+     "fact": "Esta torta de merengue crocante com creme e frutas tem o nome da bailarina russa Anna Pavlova. Ela dançou na Austrália e na Nova Zelândia nos anos 20.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Em homenagem a quem a torta Pavlova tem esse nome?",
+       "a": "A uma bailarina",
+       "w": [
+        "A uma cozinheira",
+        "A uma rainha",
+        "A uma cantora"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De que é a base da torta Pavlova?",
+       "a": "De claras batidas",
+       "w": [
+        "De massa podre",
+        "De ricota",
+        "De mel"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que dois países discutem quem inventou a torta Pavlova?",
+      "a": "Austrália e Nova Zelândia",
+      "w": [
+       "Rússia e França",
+       "Inglaterra e Escócia",
+       "EUA e Canadá"
+      ],
+      "lv": 3,
+      "x": "Os dois a fazem no Natal. Os autores do dicionário Oxford acharam uma receita antiga na Nova Zelândia."
+     }
+    },
+    {
+     "id": "maple",
+     "e": "🍁",
+     "name": "Xarope de bordo",
+     "fact": "O xarope de bordo é feito fervendo a seiva da árvore no fim do inverno. De quarenta litros de seiva sai só um de xarope.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Que país faz mais xarope de bordo?",
+       "a": "Canadá",
+       "w": [
+        "Rússia",
+        "Suécia",
+        "Japão"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Quanta seiva é preciso para um litro de xarope de bordo?",
+       "a": "Uns 40 litros",
+       "w": [
+        "Uns 2 litros",
+        "Uns 5 litros",
+        "Uns 1.000 litros"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "O que roubaram de um armazém do Quebec em 2011 e 2012?",
+      "a": "3.000 toneladas de xarope",
+      "w": [
+       "3.000 queijos inteiros",
+       "Sementes de bordo",
+       "Uma receita antiga"
+      ],
+      "lv": 4,
+      "x": "O Quebec guarda uma reserva estratégica de xarope. Durante meses os ladrões puseram água no lugar e levaram 18 milhões de dólares."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "A cozinha e seus segredos",
+   "n": 1,
+   "items": [
+    {
+     "id": "michelin",
+     "e": "⭐",
+     "name": "Estrelas Michelin",
+     "fact": "As estrelas são dadas por inspetores secretos. Eles vão como clientes comuns, pagam a conta e não dizem quem são.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Quantas estrelas Michelin um restaurante pode ter no máximo?",
+       "a": "Três",
+       "w": [
+        "Uma",
+        "Cinco",
+        "Dez"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Como os inspetores da Michelin visitam os restaurantes?",
+       "a": "Em segredo, como clientes",
+       "w": [
+        "Com uma banda de música",
+        "Com amigos cozinheiros",
+        "Só às sextas-feiras"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Que cidade do mundo tem mais restaurantes com estrela Michelin?",
+      "a": "Tóquio",
+      "w": [
+       "Londres",
+       "Roma",
+       "Nova York"
+      ],
+      "lv": 4,
+      "x": "Há muitos anos ela fica à frente até de Paris. Lá ganham estrelas até casas de oito lugares."
+     }
+    },
+    {
+     "id": "chefhat",
+     "e": "👨‍🍳",
+     "name": "Chapéu de cozinheiro",
+     "fact": "O chapéu alto e branco do chef se chama toque. Ele cobre o cabelo, e antes a altura mostrava quem mandava na cozinha.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Para que o cozinheiro usa chapéu?",
+       "a": "Para não cair cabelo na comida",
+       "w": [
+        "Para não sentir frio na cozinha",
+        "Para ser visto pelos clientes",
+        "Para guardar a colher"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De que cor é o chapéu tradicional de cozinheiro?",
+       "a": "Branco",
+       "w": [
+        "Preto",
+        "Vermelho",
+        "Verde"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Quantos jeitos de fazer ovos as pregas do chapéu de chef representam?",
+      "a": "Cem",
+      "w": [
+       "Sete",
+       "Doze",
+       "Mil"
+      ],
+      "lv": 4,
+      "x": "Pela tradição devem ser cem pregas, uma para cada receita de ovos que o chef conhece."
+     }
+    },
+    {
+     "id": "fork_table",
+     "e": "🍴",
+     "name": "Garfo",
+     "fact": "O garfo chegou tarde à Europa ocidental, vindo de Bizâncio. Por muito tempo pareceu inútil: para que, se há dedos e faca?",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Com que os europeus comiam antes do garfo?",
+       "a": "Com mãos, faca e colher",
+       "w": [
+        "Com pauzinhos de madeira",
+        "Com pinças",
+        "Com canudos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "De onde o garfo chegou à Itália?",
+       "a": "De Bizâncio",
+       "w": [
+        "Da China",
+        "Do México",
+        "Da Inglaterra"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Para que comida os italianos começaram a gostar do garfo?",
+      "a": "Para o macarrão",
+      "w": [
+       "Para a sopa",
+       "Para o queijo",
+       "Para os doces"
+      ],
+      "lv": 3,
+      "x": "Macarrão quente e escorregadio é difícil de comer com a mão, mas se enrola bem nos dentes do garfo."
+     }
+    },
+    {
+     "id": "chopsticks",
+     "e": "🥢",
+     "name": "Pauzinhos",
+     "fact": "Com pauzinhos se come na China, no Japão, na Coreia e no Vietnã. Na China são longos, no Japão curtos e pontudos, e na Coreia muitas vezes de metal.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Em que país foram inventados os pauzinhos para comer?",
+       "a": "Na China",
+       "w": [
+        "No Japão",
+        "Na Coreia",
+        "Na Tailândia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Em que país os pauzinhos costumam ser de metal?",
+       "a": "Na Coreia",
+       "w": [
+        "No Japão",
+        "Na China",
+        "No Vietnã"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Por que no Japão não se espetam os pauzinhos em pé no arroz?",
+      "a": "Isso se faz em funerais",
+      "w": [
+       "Isso estraga o arroz",
+       "Isso quer dizer «mais»",
+       "Assim se pede a conta"
+      ],
+      "lv": 4,
+      "x": "Uma tigela de arroz com os pauzinhos espetados é posta diante do altar de um falecido, por isso à mesa é mau sinal."
+     }
+    },
+    {
+     "id": "fermentation",
+     "e": "🥒",
+     "name": "Fermentação",
+     "fact": "Na fermentação as bactérias transformam açúcar em ácido, e a comida se conserva. Assim surgem o iogurte, o chucrute, o kefir e o polvilho azedo.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Quem transforma o repolho em chucrute?",
+       "a": "As bactérias",
+       "w": [
+        "As leveduras",
+        "As formigas",
+        "As abelhas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Por que o chucrute não estraga?",
+       "a": "O ácido freia o apodrecimento",
+       "w": [
+        "O repolho adormece no pote",
+        "O sal vira gelo",
+        "Ele absorve o frio"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Que bebida dos pastores do Cáucaso é feita com «grãos» de bactérias e leveduras?",
+      "a": "O kefir",
+      "w": [
+       "O caldo de cana",
+       "A sidra",
+       "O mate"
+      ],
+      "lv": 3,
+      "x": "Os grãos foram segredo por muito tempo. No começo do século XX Irina Sakharova os levou a Moscou."
+     }
+    },
+    {
+     "id": "umami",
+     "e": "🍄",
+     "name": "Umami",
+     "fact": "O umami é o quinto sabor, também chamado de saboroso. Está no queijo, no tomate, nos cogumelos e no molho de soja.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Qual é o número do umami entre os sabores básicos?",
+       "a": "O quinto",
+       "w": [
+        "O segundo",
+        "O terceiro",
+        "O décimo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "O que tem muito sabor umami?",
+       "a": "Cogumelos e queijo",
+       "w": [
+        "Açúcar",
+        "Limão",
+        "Água"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "De que o químico japonês Kikunae Ikeda tirou o sabor umami em 1908?",
+      "a": "De algas",
+      "w": [
+       "De ovas",
+       "De arroz",
+       "De chá verde"
+      ],
+      "lv": 4,
+      "x": "Ele queria saber por que o dashi, um caldo de alga kombu, era tão gostoso. Achou nele o glutamato."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

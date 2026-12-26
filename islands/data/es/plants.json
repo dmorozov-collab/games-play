@@ -1,0 +1,2962 @@
+{
+ "lessons": [
+  {
+   "title": "Gigantes y longevos",
+   "items": [
+    {
+     "id": "baobab",
+     "e": "🌳",
+     "name": "Baobab",
+     "fact": "El baobab crece en las sabanas de África, en Madagascar y en Australia. Su grueso tronco guarda toneladas de agua para la estación seca.",
+     "qs": [
+      {
+       "q": "¿Qué guarda el baobab en su grueso tronco?",
+       "a": "Agua",
+       "w": [
+        "Miel",
+        "Aire",
+        "Arena"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde crecen más especies de baobab?",
+       "a": "En Madagascar",
+       "w": [
+        "En la India",
+        "En Brasil",
+        "En México"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué animal con trompa come corteza de baobab?",
+       "a": "El elefante",
+       "w": [
+        "El tapir",
+        "El jabalí",
+        "La jirafa"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué al baobab lo llaman «el árbol plantado al revés»?",
+      "a": "Sus ramas desnudas parecen raíces",
+      "w": [
+       "Crece hacia abajo desde un acantilado",
+       "Sus raíces están sobre la tierra",
+       "Florece bajo tierra"
+      ],
+      "x": "Casi todo el año el baobab está sin hojas, y sus ramas desnudas parecen raíces. Según una leyenda africana, un dios enfadado arrancó el árbol y lo clavó en la tierra con la copa hacia abajo.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "sequoia",
+     "e": "🌲",
+     "name": "Secuoya",
+     "fact": "Las secuoyas crecen en el oeste de Estados Unidos. La secuoya roja es el árbol más alto del planeta, y la secuoya gigante, el más grande en volumen de madera.",
+     "qs": [
+      {
+       "q": "¿En qué estado de EE. UU. crecen los árboles más altos del mundo, las secuoyas?",
+       "a": "California",
+       "w": [
+        "Florida",
+        "Texas",
+        "Alaska"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué corteza ayuda a la secuoya a sobrevivir a los incendios?",
+       "a": "Gruesa y esponjosa, que casi no arde",
+       "w": [
+        "Fina y brillante",
+        "Cubierta de resina",
+        "Mojada de rocío"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama la secuoya más grande por volumen?",
+       "a": "General Sherman",
+       "w": [
+        "Hyperion",
+        "Matusalén",
+        "Viejo Tjikko"
+       ],
+       "x": "Tiene unos 1500 metros cúbicos de madera. Hyperion es más alta pero más delgada, y Matusalén es un pino muy viejo.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llama el árbol más alto conocido, una secuoya de unos 116 metros?",
+      "a": "Hyperion",
+      "w": [
+       "General Sherman",
+       "Matusalén",
+       "Goliat"
+      ],
+      "x": "Hyperion se descubrió en California en 2006, y su ubicación se mantiene en secreto. El General Sherman es el árbol más grande en volumen, y Matusalén es un pino longevo de casi 5000 años.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "oak",
+     "e": "🌰",
+     "name": "Roble",
+     "fact": "El roble vive cientos de años y su madera es dura y pesada. Sus frutos son las bellotas, que comen jabalíes, ardillas y arrendajos.",
+     "qs": [
+      {
+       "q": "¿Cómo se llaman los frutos del roble?",
+       "a": "Bellotas",
+       "w": [
+        "Piñas",
+        "Avellanas",
+        "Amentos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué árbol dedicaban los griegos a Zeus y los eslavos a Perún?",
+       "a": "El roble",
+       "w": [
+        "El abedul",
+        "El tilo",
+        "El abeto"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué ave esconde bellotas y así planta robles y encinas?",
+       "a": "El arrendajo",
+       "w": [
+        "El pájaro carpintero",
+        "El búho",
+        "El cuco"
+       ],
+       "x": "Un solo arrendajo esconde miles de bellotas en otoño. Olvida algunas y de ellas nacen árboles.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿De qué se hizo tinta durante siglos en las hojas del roble?",
+      "a": "De agallas que causan las avispas de las agallas",
+      "w": [
+       "De bellotas verdes",
+       "De hongos yesqueros",
+       "De savia endurecida"
+      ],
+      "x": "La avispa pone un huevo en la hoja del roble, y alrededor crece una bolita: una agalla. Con agallas y sulfato de hierro se hacía la tinta ferrogálica, usada en muchos manuscritos medievales.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "birch",
+     "e": "🪵",
+     "name": "Abedul",
+     "fact": "El abedul es un árbol de corteza blanca y de los primeros en crecer en talas e incendios. En primavera de su tronco brota una savia dulzona.",
+     "qs": [
+      {
+       "q": "¿Cuándo se recoge la savia del abedul?",
+       "a": "A principios de primavera",
+       "w": [
+        "En verano",
+        "A finales de otoño",
+        "En invierno"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué sustancia hace blanca la corteza del abedul?",
+       "a": "La betulina",
+       "w": [
+        "La clorofila",
+        "La tiza",
+        "El almidón"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué barcas ligeras hacían con corteza de abedul los indígenas de Norteamérica?",
+       "a": "Canoas",
+       "w": [
+        "Submarinos",
+        "Veleros",
+        "Galeras"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué han encontrado los arqueólogos en la antigua Nóvgorod (Rusia), escrito en corteza de abedul?",
+      "a": "Cartas y notas de sus habitantes",
+      "w": [
+       "Mapas de tesoros",
+       "Decretos reales",
+       "Iconos"
+      ],
+      "lv": 3,
+      "x": "Las letras se rayaban en la corteza con un punzón. Desde 1951 se han hallado en Nóvgorod más de mil cartas de abedul: mensajes, deudas e incluso los deberes de un niño llamado Onfim."
+     }
+    },
+    {
+     "id": "larch",
+     "e": "🌲",
+     "name": "Alerce",
+     "fact": "El alerce es una conífera que pierde sus agujas en invierno, como el abedul sus hojas. Así resiste heladas de hasta −60 °C.",
+     "qs": [
+      {
+       "q": "¿En qué se diferencia el alerce del pino y del abeto?",
+       "a": "Pierde sus agujas en invierno",
+       "w": [
+        "No tiene piñas",
+        "Tiene flores rosas",
+        "Solo crece en montañas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué árbol ocupa más superficie en los bosques de Rusia?",
+       "a": "El alerce",
+       "w": [
+        "El abedul",
+        "El pino",
+        "El abeto"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "¿Qué ciudad de islas lleva siglos sobre pilotes de madera, algunos de alerce?",
+       "a": "Venecia",
+       "w": [
+        "Ámsterdam",
+        "Estocolmo",
+        "Cádiz"
+       ],
+       "x": "Bajo el agua y sin aire la madera no se pudre, sino que se pone casi tan dura como la piedra.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Dónde está Ary-Mas, el bosque de alerces más septentrional del planeta?",
+      "a": "En la península de Taimyr",
+      "w": [
+       "En Chukotka",
+       "En la península de Kola",
+       "En Alaska"
+      ],
+      "x": "Ary-Mas está en la tundra de Taimyr, casi a 72° de latitud norte. Es una isla de bosque en la tundra: los alerces de Dahuria sobreviven gracias a un valle cálido junto al río.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "bamboo",
+     "e": "🎋",
+     "name": "Bambú",
+     "fact": "El bambú no es un árbol, sino una hierba gigante de la familia de las gramíneas. Algunas especies crecen casi un metro en un día.",
+     "qs": [
+      {
+       "q": "¿Qué es en realidad el bambú?",
+       "a": "Una hierba gigante",
+       "w": [
+        "Un árbol",
+        "Un arbusto",
+        "Un alga"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuánto puede crecer en un día el bambú más rápido?",
+       "a": "Casi un metro",
+       "w": [
+        "1 centímetro",
+        "10 centímetros",
+        "5 metros"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Quién come bambú casi todo el día?",
+       "a": "El panda gigante",
+       "w": [
+        "El tigre",
+        "El alce",
+        "El mono aullador"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué tiene de raro la floración de muchas especies de bambú?",
+      "a": "Todas las plantas de la especie florecen a la vez cada varias décadas y mueren",
+      "w": [
+       "Florecen cada día",
+       "Solo florecen bajo la nieve",
+       "Sus flores brillan en la oscuridad"
+      ],
+      "x": "Algunos bambúes florecen cada 60–120 años, todos a la vez en todo el mundo. Después, los cañaverales mueren, y montañas de semillas atraen a las ratas, lo que ha causado hambrunas en la India.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Flores asombrosas",
+   "items": [
+    {
+     "id": "sunflower",
+     "e": "🌻",
+     "name": "Girasol",
+     "fact": "El girasol es originario de América del Norte, donde los pueblos indígenas lo cultivaron durante miles de años. Las cabezuelas jóvenes giran siguiendo al sol.",
+     "qs": [
+      {
+       "q": "¿Por qué el girasol se llama así?",
+       "a": "Sus cabezuelas jóvenes giran siguiendo al sol",
+       "w": [
+        "Solo florece a mediodía",
+        "Brilla",
+        "Solo crece en el sur"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De dónde es originario el girasol?",
+       "a": "De América del Norte",
+       "w": [
+        "De Rusia",
+        "De la India",
+        "De Egipto"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué se saca de las pipas de girasol?",
+       "a": "Aceite",
+       "w": [
+        "Harina de pan",
+        "Pintura",
+        "Almidón"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué números se esconden en las espirales de pipas del girasol?",
+      "a": "Los números de Fibonacci",
+      "w": [
+       "Los números primos",
+       "Solo los pares",
+       "Las cifras del número pi"
+      ],
+      "x": "Las pipas forman espirales en dos sentidos, normalmente 34 y 55 o 55 y 89: números vecinos de Fibonacci. Así las semillas llenan el círculo de la forma más compacta.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "tulip",
+     "e": "🌷",
+     "name": "Tulipán",
+     "fact": "Los tulipanes llegaron a Europa desde el Imperio otomano en el siglo XVI. En Holanda causaron tal furor que un bulbo llegó a costar como una casa.",
+     "qs": [
+      {
+       "q": "¿Qué país es famoso por sus campos de tulipanes?",
+       "a": "Países Bajos",
+       "w": [
+        "Italia",
+        "Noruega",
+        "Grecia"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De dónde llegaron los tulipanes a Europa?",
+       "a": "Del Imperio otomano",
+       "w": [
+        "De China",
+        "De México",
+        "De Egipto"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué envía cada año a Canadá la familia real de los Países Bajos?",
+       "a": "Bulbos de tulipán",
+       "w": [
+        "Una cesta de rosas",
+        "Semillas de trigo",
+        "Robles jóvenes"
+       ],
+       "x": "En la guerra Canadá acogió a la princesa Juliana, y allí nació su hija. Los bulbos son una forma de dar las gracias.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué pasó en Holanda en 1637?",
+      "a": "Se desplomó el precio de los bulbos de tulipán",
+      "w": [
+       "Se creó el tulipán negro",
+       "Se prohibieron los tulipanes",
+       "El tulipán pasó a ser el escudo del país"
+      ],
+      "x": "Es la llamada tulipomanía: los precios de los bulbos raros subieron durante años, y en febrero de 1637 los compradores desaparecieron y los precios se hundieron. Se considera una de las primeras burbujas financieras.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lotus",
+     "e": "🪷",
+     "name": "Loto",
+     "fact": "El loto crece en el lodo, pero sus hojas y flores siempre están limpias. Es una flor sagrada en la India y un símbolo de pureza en el budismo.",
+     "qs": [
+      {
+       "q": "¿Qué flor es la flor nacional de la India?",
+       "a": "El loto",
+       "w": [
+        "La rosa",
+        "El tulipán",
+        "La orquídea"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué es el «efecto loto»?",
+       "a": "El agua resbala por la hoja y arrastra la suciedad",
+       "w": [
+        "La flor brilla de noche",
+        "La hoja se calienta al sol",
+        "La flor se cierra con la lluvia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Dónde crece el loto?",
+       "a": "En el agua",
+       "w": [
+        "En el desierto",
+        "En los árboles",
+        "En la nieve"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cuántos años pasaron bajo tierra unas semillas de loto que aun así germinaron?",
+      "a": "Unos 1300 años",
+      "w": [
+       "Unos 10 años",
+       "Unos 100 años",
+       "Unos 100 000 años"
+      ],
+      "x": "Los científicos hicieron germinar semillas de loto sagrado de un lago seco de China con una edad por radiocarbono de unos 1300 años. Su dura cubierta protege el embrión durante siglos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rafflesia",
+     "e": "🌺",
+     "name": "Rafflesia",
+     "fact": "La Rafflesia arnoldii crece en las selvas de Sumatra y Borneo. Su flor, de hasta un metro, es la flor individual más grande del mundo.",
+     "qs": [
+      {
+       "q": "¿A qué huele la flor de la rafflesia?",
+       "a": "A carne podrida",
+       "w": [
+        "A rosas",
+        "A miel",
+        "A vainilla"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué récord es famosa la rafflesia?",
+       "a": "La flor individual más grande",
+       "w": [
+        "La planta más alta",
+        "El fruto más dulce",
+        "Las raíces más largas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué parte del mundo crece la rafflesia?",
+       "a": "En el sudeste de Asia",
+       "w": [
+        "En África central",
+        "En Sudamérica",
+        "En el norte de Europa"
+       ],
+       "x": "Vive en las selvas de Sumatra y Borneo. El capullo tarda meses, pero la flor dura unos días.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo vive la rafflesia sin hojas, tallo ni raíces?",
+      "a": "Es parásita de una liana, la tetrastigma",
+      "w": [
+       "Caza insectos",
+       "Se alimenta del aire",
+       "Come piedras"
+      ],
+      "x": "La rafflesia vive dentro de la liana como finos hilos y solo sale al exterior como capullo. El olor a carne podrida atrae a las moscas que la polinizan.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "vanilla",
+     "e": "🍦",
+     "name": "Vainilla",
+     "fact": "La vainilla son las vainas de una orquídea trepadora de México. Cada flor se abre un solo día.",
+     "qs": [
+      {
+       "q": "La especia vainilla es el fruto de ¿qué planta?",
+       "a": "Una orquídea",
+       "w": [
+        "Una palmera",
+        "Una rosa",
+        "Un guisante"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De dónde es originaria la orquídea de la vainilla?",
+       "a": "De México",
+       "w": [
+        "De la India",
+        "De Francia",
+        "De Egipto"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuánto tiempo está abierta la flor de la vainilla?",
+       "a": "Un día",
+       "w": [
+        "Un mes",
+        "Una semana",
+        "Un año"
+       ],
+       "x": "Se abre por la mañana y por la tarde se marchita. Si no se poliniza, no hay vaina.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Quién inventó la polinización a mano de la vainilla, que aún se usa hoy?",
+      "a": "Un adolescente de la isla de Reunión",
+      "w": [
+       "Un botánico de París",
+       "Un soberano azteca",
+       "Un monje mexicano"
+      ],
+      "x": "Fuera de México la vainilla no tenía abejas que la polinizaran. En 1841 Edmond Albius, un niño esclavizado de 12 años en Reunión, ideó polinizarla con un palito y el dedo, como se hace todavía.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "victoria",
+     "e": "🍃",
+     "name": "Victoria amazónica",
+     "fact": "La Victoria amazónica es un nenúfar de los ríos de Sudamérica. Sus hojas redondas llegan a 3 metros y sostienen sobre el agua a un niño pequeño.",
+     "qs": [
+      {
+       "q": "¿En honor de quién se llama el nenúfar Victoria?",
+       "a": "De la reina Victoria",
+       "w": [
+        "De la diosa de la victoria",
+        "De su descubridora",
+        "De la ciudad de Victoria"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué puede sostener una hoja de Victoria amazónica?",
+       "a": "A un niño pequeño",
+       "w": [
+        "Solo a una rana",
+        "A un elefante adulto",
+        "Una barca con remeros"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde crece la victoria amazónica?",
+       "a": "En ríos y lagos",
+       "w": [
+        "En riscos de montaña",
+        "En dunas",
+        "En ramas de árboles"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué edificio se construyó copiando los nervios de la hoja de la Victoria?",
+      "a": "El Palacio de Cristal de Londres",
+      "w": [
+       "La torre Eiffel",
+       "La Ópera de Sídney",
+       "El puente de Brooklyn"
+      ],
+      "x": "El jardinero Joseph Paxton cultivó la Victoria en Inglaterra y vio cómo sus nervios rígidos sostenían la enorme hoja. Usó ese diseño para el techo de cristal del Palacio de Cristal en 1851.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Cazadoras y rarezas",
+   "items": [
+    {
+     "id": "flytrap",
+     "e": "🪤",
+     "name": "Venus atrapamoscas",
+     "fact": "La Venus atrapamoscas caza insectos con hojas-trampa que se cierran de golpe. En la naturaleza solo crece en los pantanos de Carolina del Norte y del Sur (EE. UU.).",
+     "qs": [
+      {
+       "q": "¿De qué se alimenta la Venus atrapamoscas?",
+       "a": "De insectos",
+       "w": [
+        "De peces",
+        "De hongos",
+        "De ratones"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde crece la Venus atrapamoscas en la naturaleza?",
+       "a": "Solo en las Carolinas (EE. UU.)",
+       "w": [
+        "En toda África",
+        "En Siberia",
+        "En Madagascar"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿A qué se parecen las hojas de la venus atrapamoscas?",
+       "a": "A mandíbulas con dientes",
+       "w": [
+        "A paraguas abiertos",
+        "A jarras",
+        "A cucharas"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué la presa debe rozar dos veces los pelos sensibles de la atrapamoscas?",
+      "a": "Para no cerrarse por gotas de lluvia o basura",
+      "w": [
+       "Para llamar a polinizadores",
+       "Para calentarse",
+       "Para contar el tiempo"
+      ],
+      "x": "La trampa solo se cierra si los pelos se tocan dos veces en 20–30 segundos. Así la planta no gasta energía en una gota y caza presas vivas que se mueven.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "sundew",
+     "e": "💧",
+     "name": "Drosera",
+     "fact": "La drosera está cubierta de pelos con gotas brillantes y pegajosas. El insecto se queda pegado, y la hoja lo envuelve despacio y lo digiere.",
+     "qs": [
+      {
+       "q": "¿Cómo atrapa insectos la drosera?",
+       "a": "Con gotas pegajosas en sus pelos",
+       "w": [
+        "Con una lengua larga",
+        "Con espinas",
+        "Con humo venenoso"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué las plantas carnívoras suelen crecer en pantanos?",
+       "a": "El suelo tiene poco nitrógeno y lo sacan de los insectos",
+       "w": [
+        "No hay luz",
+        "Hace demasiado calor",
+        "No hay agua"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Dónde se puede encontrar una drosera en la naturaleza?",
+       "a": "En turberas con musgo",
+       "w": [
+        "En dunas secas",
+        "En cuevas",
+        "En los tejados"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué científico escribió el libro «Plantas insectívoras» (1875)?",
+      "a": "Charles Darwin",
+      "w": [
+       "Carlos Linneo",
+       "Gregor Mendel",
+       "Jean-Baptiste Lamarck"
+      ],
+      "x": "Darwin alimentó droseras durante años con carne, clara de huevo y hasta queso para ver qué digerían. La llamó «la planta más maravillosa del mundo».",
+      "lv": 4
+     }
+    },
+    {
+     "id": "mimosa",
+     "e": "🌿",
+     "name": "Mimosa púdica",
+     "fact": "La mimosa púdica pliega sus hojitas si la tocas. Unos minutos después vuelven a abrirse.",
+     "qs": [
+      {
+       "q": "¿Qué hace la mimosa púdica si la tocas?",
+       "a": "Pliega sus hojas",
+       "w": [
+        "Huele",
+        "Cambia de color",
+        "Chilla"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Con qué rapidez pliega sus hojas la mimosa púdica tras un toque?",
+       "a": "En unos segundos",
+       "w": [
+        "En una hora",
+        "En un día",
+        "En una semana"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué color son las flores esponjosas de la mimosa sensitiva?",
+       "a": "Rosas",
+       "w": [
+        "Azules",
+        "Negras",
+        "Verdes"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué mostraron los experimentos en que macetas de mimosa púdica se dejaban caer muchas veces desde poca altura?",
+      "a": "Se acostumbra a los golpes inofensivos y lo recuerda semanas",
+      "w": [
+       "Empieza a brillar",
+       "Deja de crecer",
+       "Distingue colores"
+      ],
+      "x": "En 2014 la bióloga Monica Gagliano dejó caer macetas de mimosa. Pronto las plantas dejaron de plegar las hojas ante la caída inofensiva, pero seguían reaccionando al zarandeo. La «memoria» duró casi un mes.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "welwitschia",
+     "e": "🏜️",
+     "name": "Welwitschia",
+     "fact": "La welwitschia crece en el desierto del Namib y vive más de mil años. En toda su vida solo le crecen dos hojas, que no dejan de crecer.",
+     "qs": [
+      {
+       "q": "¿En qué desierto crece la welwitschia?",
+       "a": "El Namib",
+       "w": [
+        "El Sahara",
+        "El Gobi",
+        "El de Atacama"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cuánto puede vivir una welwitschia?",
+       "a": "Más de mil años",
+       "w": [
+        "Un año",
+        "Unos 10 años",
+        "Unos 50 años"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿De dónde saca agua la welwitschia en el desierto del Namib?",
+       "a": "De la niebla y del suelo",
+       "w": [
+        "De la nieve derretida",
+        "De los cactus",
+        "Del mar"
+       ],
+       "x": "Del océano llega niebla, que se posa en las hojas y baja hasta las raíces.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cuántas hojas le crecen a una welwitschia en toda su vida?",
+      "a": "Dos",
+      "w": [
+       "Ninguna",
+       "Cien",
+       "Miles"
+      ],
+      "x": "Sus dos hojas crecen desde la base toda la vida, mientras las puntas se desgastan y se rajan en tiras, por eso parece que tiene muchas. Recoge el agua de la niebla que llega del océano.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "saguaro",
+     "e": "🌵",
+     "name": "Saguaro",
+     "fact": "El saguaro es un cactus gigante del desierto de Sonora, en EE. UU. y México. Supera los 12 metros y guarda cientos de litros de agua en su tronco.",
+     "qs": [
+      {
+       "q": "¿Qué guarda en su tronco el cactus saguaro?",
+       "a": "Agua",
+       "w": [
+        "Azúcar",
+        "Aire",
+        "Arena"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué desierto crece el cactus saguaro?",
+       "a": "Sonora",
+       "w": [
+        "Sahara",
+        "Namib",
+        "Gobi"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Quién vive en los agujeros del cactus saguaro?",
+       "a": "Un búho diminuto",
+       "w": [
+        "Un coyote",
+        "Una serpiente gigante",
+        "Un zorro"
+       ],
+       "x": "Los hacen los pájaros carpinteros, y luego se instala el mochuelo de los saguaros, uno de los búhos más pequeños.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cuándo le suelen salir al saguaro sus primeros «brazos»?",
+      "a": "Hacia los 50–75 años",
+      "w": [
+       "Al año",
+       "A los 5 años",
+       "A los 500 años"
+      ],
+      "x": "El saguaro crece muy despacio: en sus primeros 10 años puede subir solo unos centímetros. Los primeros brazos salen cuando tiene medio siglo o más, y vive 150–200 años.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "titanarum",
+     "e": "🌸",
+     "name": "Aro gigante",
+     "fact": "El aro gigante (Amorphophallus titanum) crece en Sumatra. Florece cada pocos años durante solo un par de días y huele tan mal que lo llaman «flor cadáver».",
+     "qs": [
+      {
+       "q": "¿Cómo apodan al aro gigante por su olor?",
+       "a": "«Flor cadáver»",
+       "w": [
+        "«Flor de miel»",
+        "«Árbol limón»",
+        "«Flor perfume»"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cada cuánto florece el aro gigante?",
+       "a": "Cada pocos años durante 1–2 días",
+       "w": [
+        "Cada mañana",
+        "Cada primavera un mes",
+        "Solo una vez por siglo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿En qué isla crece la flor cadáver, el aro gigante?",
+       "a": "En Sumatra",
+       "w": [
+        "En Madagascar",
+        "En Cuba",
+        "En Islandia"
+       ],
+       "x": "Crece solo en las selvas de Sumatra. En los jardines botánicos hay colas para verla y olerla.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué récord tiene el aro gigante?",
+      "a": "La inflorescencia no ramificada más grande",
+      "w": [
+       "La flor individual más grande",
+       "El fruto más pesado",
+       "Las raíces más largas"
+      ],
+      "x": "Su «flor», de hasta 3 metros, es una inflorescencia de miles de florecillas en un solo eje. La flor individual más grande es la de la rafflesia, que crece en la misma isla.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Plantas que nos alimentan",
+   "items": [
+    {
+     "id": "wheat",
+     "e": "🌾",
+     "name": "Trigo",
+     "fact": "El trigo se empezó a cultivar hace unos 10 000 años en Oriente Próximo. Hoy ocupa más campos que ningún otro cereal.",
+     "qs": [
+      {
+       "q": "¿Qué se hace con harina de trigo?",
+       "a": "Pan y pasta",
+       "w": [
+        "Azúcar",
+        "Mantequilla",
+        "Chocolate"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde se empezó a cultivar el trigo?",
+       "a": "En Oriente Próximo",
+       "w": [
+        "En América",
+        "En Australia",
+        "En Escandinavia"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama la cáscara ligera que envuelve el trigo y se lleva el viento?",
+       "a": "La paja menuda",
+       "w": [
+        "Los pétalos",
+        "Las piñas",
+        "Las vainas"
+       ],
+       "x": "Al trillar, el viento separa lo ligero del grano. A eso se le llama aventar.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué cereal ocupa más tierra de cultivo en el mundo?",
+      "a": "El trigo",
+      "w": [
+       "El arroz",
+       "El maíz",
+       "La cebada"
+      ],
+      "x": "El trigo se siembra en más de 200 millones de hectáreas. Se cosecha más maíz en peso, pero el trigo tiene más campos.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rice",
+     "e": "🍚",
+     "name": "Arroz",
+     "fact": "El arroz es el alimento principal de más de la mitad de la humanidad. A menudo se cultiva en campos inundados.",
+     "qs": [
+      {
+       "q": "¿Para qué parte de la humanidad el arroz es el alimento principal?",
+       "a": "Más de la mitad",
+       "w": [
+        "Una décima parte",
+        "Una centésima parte",
+        "Casi nadie"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué se inundan los arrozales?",
+       "a": "El agua frena las malas hierbas y las plagas",
+       "w": [
+        "El arroz flota",
+        "Así el arroz sale blanco",
+        "Para criar peces para el arroz"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿En qué continente se cultiva más arroz?",
+       "a": "En Asia",
+       "w": [
+        "En Europa",
+        "En África",
+        "En Oceanía"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué es el «arroz dorado»?",
+      "a": "Un arroz al que los científicos dieron provitamina A",
+      "w": [
+       "Arroz con azafrán",
+       "La variedad más cara",
+       "Arroz con polvo de oro"
+      ],
+      "x": "El arroz dorado es amarillento por el betacaroteno. Se creó para combatir la falta de vitamina A, que deja ciegos a niños en países pobres. Filipinas aprobó su cultivo en 2021.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "potato",
+     "e": "🥔",
+     "name": "Papa",
+     "fact": "La papa (patata) viene de los Andes, en Sudamérica. Los españoles la llevaron a Europa en el siglo XVI y se volvió uno de los alimentos principales del mundo.",
+     "qs": [
+      {
+       "q": "¿De qué continente es originaria la papa?",
+       "a": "De Sudamérica",
+       "w": [
+        "De Europa",
+        "De Asia",
+        "De África"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué es un tubérculo de papa desde el punto de vista botánico?",
+       "a": "Un tallo subterráneo engrosado",
+       "w": [
+        "Una raíz",
+        "Un fruto",
+        "Una semilla"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué reina de Francia llevaba flores de patata en el pelo?",
+       "a": "María Antonieta",
+       "w": [
+        "Catalina de Médici",
+        "Isabel la Católica",
+        "Cleopatra"
+       ],
+       "x": "Luis XVI las llevaba en el ojal. Querían que el pueblo probara el nuevo alimento.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué causó la Gran Hambruna de Irlanda en 1845–1849?",
+      "a": "Una enfermedad de la papa, el tizón tardío",
+      "w": [
+       "Una sequía",
+       "Una plaga de langostas",
+       "Un terremoto"
+      ],
+      "x": "Los pobres de Irlanda vivían casi solo de papas. Cuando el tizón destruyó la cosecha año tras año, murió un millón de personas y aún más emigraron, muchas a América.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "corn",
+     "e": "🌽",
+     "name": "Maíz",
+     "fact": "Los pueblos de México domesticaron el maíz a partir de una hierba silvestre hace unos 9000 años. Hoy se cosecha más maíz que ningún otro grano.",
+     "qs": [
+      {
+       "q": "¿Con los granos de qué planta se hacen las palomitas?",
+       "a": "Del maíz",
+       "w": [
+        "Del arroz",
+        "De los guisantes",
+        "Del trigo"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde se empezó a cultivar el maíz?",
+       "a": "En México",
+       "w": [
+        "En la India",
+        "En Egipto",
+        "En China"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué se hace con maíz para los coches?",
+       "a": "Combustible",
+       "w": [
+        "Neumáticos",
+        "Cristales",
+        "Pintura"
+       ],
+       "x": "Se convierte en un alcohol, el etanol. En EE. UU. se lleva más de un tercio de la cosecha.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llama la hierba silvestre de la que viene el maíz?",
+      "a": "Teosinte",
+      "w": [
+       "Sorgo",
+       "Mijo",
+       "Amaranto"
+      ],
+      "lv": 3,
+      "x": "El teosinte tiene una espiguita con una docena de granos duros. Miles de años de selección la convirtieron en una gran mazorca. Hoy el mundo cosecha más maíz que trigo o arroz."
+     }
+    },
+    {
+     "id": "cocoa",
+     "e": "🍫",
+     "name": "Cacao",
+     "fact": "El árbol del cacao crece en los trópicos, y sus mazorcas cuelgan directamente del tronco. Con las semillas de cacao se hace el chocolate.",
+     "qs": [
+      {
+       "q": "¿Qué se hace con las semillas de cacao?",
+       "a": "Chocolate",
+       "w": [
+        "Café",
+        "Vainilla",
+        "Té"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué usaban los aztecas como dinero?",
+       "a": "Semillas de cacao",
+       "w": [
+        "Granos de maíz",
+        "Plumas de colibrí",
+        "Conchas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Quién poliniza las flores del cacao?",
+       "a": "Mosquitas diminutas",
+       "w": [
+        "Colibríes",
+        "Abejas",
+        "Murciélagos"
+       ],
+       "x": "Las flores son tan pequeñas que solo cabe un insecto como una cabeza de alfiler.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué país cultiva más cacao?",
+      "a": "Costa de Marfil",
+      "w": [
+       "Suiza",
+       "Brasil",
+       "México"
+      ],
+      "x": "Casi el 40 % del cacao del mundo se cultiva en Costa de Marfil, y mucho más en la vecina Ghana. Suiza es famosa por su chocolate, pero allí no crece cacao.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "coffee",
+     "e": "☕",
+     "name": "Café",
+     "fact": "El cafeto es originario de Etiopía. Los «granos» de café son las semillas de unas bayas rojas que se tuestan.",
+     "qs": [
+      {
+       "q": "¿Qué país cultiva más café?",
+       "a": "Brasil",
+       "w": [
+        "Italia",
+        "Etiopía",
+        "Colombia"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué es en realidad un «grano» de café?",
+       "a": "La semilla de una baya del cafeto",
+       "w": [
+        "Una nuez",
+        "Una judía",
+        "Una raíz"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué color es la cereza de café madura?",
+       "a": "Roja",
+       "w": [
+        "Blanca",
+        "Negra",
+        "Azul"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Según la leyenda, ¿quién notó primero el efecto estimulante del café?",
+      "a": "Un pastor de cabras de Etiopía",
+      "w": [
+       "Un monje italiano",
+       "Un mercader veneciano",
+       "Un sultán turco"
+      ],
+      "x": "El pastor Kaldi vio que sus cabras brincaban toda la noche tras comer unas bayas rojas. La leyenda es tardía, pero el café sí llegó desde Etiopía a través de Yemen.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Cómo vive una planta",
+   "items": [
+    {
+     "id": "photosynth",
+     "e": "☀️",
+     "name": "Fotosíntesis",
+     "fact": "Con luz, las plantas convierten el dióxido de carbono y el agua en azúcar. El subproducto es el oxígeno que respiramos.",
+     "qs": [
+      {
+       "q": "¿Qué gas desprenden las plantas con la luz?",
+       "a": "Oxígeno",
+       "w": [
+        "Dióxido de carbono",
+        "Nitrógeno",
+        "Helio"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué gas toman las plantas del aire para la fotosíntesis?",
+       "a": "Dióxido de carbono",
+       "w": [
+        "Oxígeno",
+        "Nitrógeno",
+        "Hidrógeno"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué hace la planta con agua, aire y luz?",
+       "a": "Azúcar",
+       "w": [
+        "Sal",
+        "Hierro",
+        "Arena"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿De dónde sale el oxígeno que desprende la planta en la fotosíntesis?",
+      "a": "Del agua",
+      "w": [
+       "Del dióxido de carbono",
+       "Del suelo",
+       "Del azúcar"
+      ],
+      "x": "Mucha gente cree que el oxígeno viene del CO₂, pero experimentos con oxígeno marcado mostraron que la planta rompe el agua. El carbono del CO₂ va al azúcar.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chlorophyll",
+     "e": "🍂",
+     "name": "Clorofila",
+     "fact": "La clorofila es la sustancia verde de las hojas que capta la luz. En otoño se descompone y aparecen los pigmentos amarillos y rojos.",
+     "qs": [
+      {
+       "q": "¿Qué sustancia hace verdes las hojas?",
+       "a": "La clorofila",
+       "w": [
+        "El almidón",
+        "La hemoglobina",
+        "La melanina"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué amarillean las hojas en otoño?",
+       "a": "La clorofila se descompone y se ven los pigmentos amarillos",
+       "w": [
+        "Las hojas se congelan",
+        "Las pintan los insectos",
+        "El viento las seca"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué partes diminutas de la célula está la clorofila?",
+       "a": "En los cloroplastos",
+       "w": [
+        "En las mitocondrias",
+        "En los núcleos",
+        "En las vacuolas"
+       ],
+       "x": "Los cloroplastos fueron bacterias libres. Hace mucho una célula se tragó a sus antepasados y los dejó vivir dentro.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué luz casi no absorbe la clorofila y refleja?",
+      "a": "La verde",
+      "w": [
+       "La roja",
+       "La azul",
+       "La violeta"
+      ],
+      "x": "La clorofila absorbe mejor la luz azul y la roja y refleja la verde: por eso las hojas son verdes. A la sombra del bosque, a las plantas les llega justo esa luz verde «sobrante».",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rings",
+     "e": "🪵",
+     "name": "Anillos de los árboles",
+     "fact": "Cada año el árbol añade una capa nueva de madera. En el corte se ven anillos que dicen su edad y el clima de años pasados.",
+     "qs": [
+      {
+       "q": "¿Cómo se sabe la edad de un árbol talado?",
+       "a": "Contando sus anillos",
+       "w": [
+        "Midiendo su altura",
+        "Contando sus ramas",
+        "Pesando el tronco"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Por qué los anillos tienen distinto grosor?",
+       "a": "En años cálidos y húmedos el árbol crece más",
+       "w": [
+        "Por el viento",
+        "Por los pájaros",
+        "Es al azar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde crece el nuevo anillo de un árbol?",
+       "a": "Bajo la corteza",
+       "w": [
+        "Justo en el centro",
+        "En las hojas",
+        "En las raíces"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llama la ciencia que fecha por los anillos de los árboles?",
+      "a": "Dendrocronología",
+      "w": [
+       "Paleontología",
+       "Estratigrafía",
+       "Radiología"
+      ],
+      "x": "Por el dibujo de anillos anchos y estrechos se puede fechar con exactitud una viga de un edificio antiguo. Las series de anillos de robles y pinos se remontan a más de 10 000 años.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "seeds",
+     "e": "🌬️",
+     "name": "Semillas viajeras",
+     "fact": "Las semillas se dispersan de muchas formas: vuelan con el viento, flotan en el mar, se enganchan al pelo de animales o salen disparadas del fruto.",
+     "qs": [
+      {
+       "q": "¿Cómo viajan las semillas del diente de león?",
+       "a": "Con el viento, en «paracaídas» de pelusa",
+       "w": [
+        "Las llevan las hormigas",
+        "Saltan",
+        "Las llevan los peces"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué semilla puede cruzar un océano flotando y brotar en una isla lejana?",
+       "a": "El coco",
+       "w": [
+        "La bellota",
+        "La pepita de manzana",
+        "El guisante"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué árbol lanza semillas que giran como helicópteros?",
+       "a": "El arce",
+       "w": [
+        "El roble",
+        "El manzano",
+        "El castaño"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué planta dispara sus semillas si tocas un fruto maduro?",
+      "a": "El pepinillo del diablo",
+      "w": [
+       "La calabaza",
+       "La sandía",
+       "El calabacín"
+      ],
+      "x": "El fruto maduro del pepinillo del diablo está lleno de líquido a presión. Si lo rozas, se suelta del tallo y lanza semillas y babas a varios metros.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "pollination",
+     "e": "🐝",
+     "name": "Polinización",
+     "fact": "Para que haya semillas, el polen debe pasar de una flor a otra. Lo llevan el viento, los insectos, las aves y hasta los murciélagos.",
+     "qs": [
+      {
+       "q": "¿Qué llevan las abejas de flor en flor?",
+       "a": "Polen",
+       "w": [
+        "Agua",
+        "Semillas",
+        "Hojas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué ave poliniza flores mientras se mantiene en el aire sobre ellas?",
+       "a": "El colibrí",
+       "w": [
+        "El pingüino",
+        "El avestruz",
+        "El búho"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿A qué animales nocturnos atraen las flores blancas y olorosas?",
+       "a": "A polillas y murciélagos",
+       "w": [
+        "A lombrices",
+        "A topos y erizos",
+        "A búhos"
+       ],
+       "x": "El blanco se ve en la oscuridad, y el olor guía desde lejos.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo atrae a sus polinizadores la orquídea abeja (Ophrys)?",
+      "a": "Su flor parece una abeja o avispa hembra",
+      "w": [
+       "Huele a miel",
+       "Brilla de noche",
+       "Zumba"
+      ],
+      "x": "La flor de Ophrys parece y huele como una hembra de insecto. Los machos intentan «conocerla» y llevan el polen a otra flor, sin recibir néctar a cambio.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "banyan",
+     "e": "🌳",
+     "name": "Baniano",
+     "fact": "El baniano es una higuera de la India. Sus raíces aéreas cuelgan de las ramas, llegan al suelo y se vuelven troncos nuevos, y un árbol se convierte en un bosquecillo.",
+     "qs": [
+      {
+       "q": "¿De qué país es el baniano el árbol nacional?",
+       "a": "La India",
+       "w": [
+        "Egipto",
+        "Brasil",
+        "Japón"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo un solo baniano se convierte en un bosquecillo?",
+       "a": "Sus raíces aéreas llegan al suelo y se vuelven troncos",
+       "w": [
+        "Sus ramas se rompen y brotan",
+        "Sus semillas caen cerca",
+        "Lo plantan las personas"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Bajo qué pariente del baniano alcanzó Buda la iluminación, según la tradición?",
+       "a": "Bajo una higuera sagrada",
+       "w": [
+        "Bajo un cedro",
+        "Bajo un mango",
+        "Bajo una palmera"
+       ],
+       "x": "También se llama árbol de Bodhi. Un descendiente crece aún en la ciudad india de Bodh Gaya.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Dónde crece el Gran Baniano, cuya copa cubre casi 2 hectáreas?",
+      "a": "Cerca de Calcuta",
+      "w": [
+       "En Londres",
+       "En El Cairo",
+       "En Hawái"
+      ],
+      "x": "El Gran Baniano del jardín botánico de Howrah, cerca de Calcuta, tiene más de 250 años. Su tronco principal murió, pero miles de raíces aéreas sostienen la copa como un bosque aparte.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Plantas y personas",
+   "items": [
+    {
+     "id": "cotton",
+     "e": "☁️",
+     "name": "Algodón",
+     "fact": "El algodón son las fibras esponjosas que rodean las semillas del algodonero. Con ellas se hila el hilo de vaqueros, camisetas y bolas de algodón.",
+     "qs": [
+      {
+       "q": "¿Cuál de estas prendas suele hacerse con tela de algodón?",
+       "a": "Unos vaqueros",
+       "w": [
+        "Un pañuelo de seda",
+        "Un jersey de lana",
+        "Unas medias de nailon"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué parte del algodonero se usa para tela?",
+       "a": "Las fibras que rodean las semillas",
+       "w": [
+        "Las hojas",
+        "Las raíces",
+        "La corteza"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Desde cuándo se cultiva el algodón?",
+       "a": "Desde hace más de 5000 años",
+       "w": [
+        "Desde hace unos 100 años",
+        "Desde hace 500 años",
+        "Desde hace 100 000 años"
+       ],
+       "x": "Se hallaron telas antiguas en el valle del Indo y en Perú. Los dos pueblos aprendieron por su cuenta.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué invento de 1793 aceleró la limpieza de semillas del algodón?",
+      "a": "La desmotadora de Eli Whitney",
+      "w": [
+       "El telar mecánico",
+       "La locomotora",
+       "La máquina de coser"
+      ],
+      "x": "La máquina de Whitney separaba semillas y fibra decenas de veces más rápido que a mano. El algodón se convirtió en el cultivo principal del sur de EE. UU., y por desgracia eso reforzó la esclavitud.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "rubber",
+     "e": "🛞",
+     "name": "Árbol del caucho",
+     "fact": "La Hevea, el árbol del caucho, viene de la selva amazónica. Con su savia lechosa se hace el caucho natural para neumáticos.",
+     "qs": [
+      {
+       "q": "¿Con la savia de qué árbol se hace el caucho natural?",
+       "a": "La hevea",
+       "w": [
+        "El abedul",
+        "La palmera",
+        "El pino"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De dónde es originario el árbol del caucho?",
+       "a": "De la Amazonía",
+       "w": [
+        "De Siberia",
+        "De Australia",
+        "Del Sahara"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿De qué palabras indígenas, «árbol que llora», viene un nombre de la goma?",
+       "a": "Caucho",
+       "w": [
+        "Mango",
+        "Cacao",
+        "Mate"
+       ],
+       "x": "Al cortar la corteza corren gotas blancas por el tronco del árbol del caucho.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo llegaron a Asia las semillas del árbol del caucho, donde hoy crece casi todo el caucho?",
+      "a": "El inglés Henry Wickham las sacó de Brasil",
+      "w": [
+       "Las llevaron los pájaros",
+       "Las compró un emperador chino",
+       "Se hallaron en Ceilán"
+      ],
+      "x": "En 1876 Wickham envió a Londres decenas de miles de semillas. Las plántulas del jardín de Kew se plantaron en Ceilán y Malaya, y Asia superó a Brasil en producción de caucho.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tea",
+     "e": "🍵",
+     "name": "Té",
+     "fact": "El té se hace con hojas de la camelia china. El té negro y el verde salen de la misma planta; la diferencia está en cómo se procesa la hoja.",
+     "qs": [
+      {
+       "q": "¿De dónde es originario el té?",
+       "a": "De China",
+       "w": [
+        "De Inglaterra",
+        "De Brasil",
+        "De Egipto"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿En qué se diferencia el té verde del negro?",
+       "a": "En el procesado de las hojas: es la misma planta",
+       "w": [
+        "Son plantas distintas",
+        "En el color del suelo",
+        "El verde se recoge en invierno"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué hojas se recogen para los mejores tés?",
+       "a": "Las más jóvenes, de arriba",
+       "w": [
+        "Las viejas, de abajo",
+        "Las caídas al suelo",
+        "Las amarillas"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se llama la planta con cuyas hojas se hace el té?",
+      "a": "Camellia sinensis",
+      "w": [
+       "Hierbabuena",
+       "Rosa mosqueta",
+       "Jazmín"
+      ],
+      "x": "El té negro se deja oxidar mucho tiempo; el verde se calienta enseguida para evitarlo. La Camellia sinensis es un arbusto de hoja perenne que en las plantaciones se poda a la altura de la cintura.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cinchona",
+     "e": "💊",
+     "name": "Árbol de la quina",
+     "fact": "El árbol de la quina crece en los Andes. De su corteza se obtiene la quinina, el primer remedio eficaz contra la malaria.",
+     "qs": [
+      {
+       "q": "¿Contra qué enfermedad protegía la corteza de la quina?",
+       "a": "La malaria",
+       "w": [
+        "El resfriado",
+        "El sarampión",
+        "El dolor de muelas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué bebida es amarga por la quinina?",
+       "a": "La tónica",
+       "w": [
+        "La limonada",
+        "La horchata",
+        "La gaseosa"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En el escudo de qué país está el árbol de la quina?",
+       "a": "En el de Perú",
+       "w": [
+        "En el de Cuba",
+        "En el de México",
+        "En el de Chile"
+       ],
+       "x": "Junto a él hay una vicuña y un cuerno de la abundancia: plantas, animales y minerales del país.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En qué montañas crece el árbol de la quina?",
+      "a": "En los Andes",
+      "w": [
+       "En el Himalaya",
+       "En los Alpes",
+       "En los Pirineos"
+      ],
+      "lv": 2,
+      "x": "Los pueblos del Perú conocían la corteza curativa desde antes, y los jesuitas la llevaron a Europa en el siglo XVII: por eso la llamaban «polvo de los jesuitas». La quinina pura se aisló en 1820."
+     }
+    },
+    {
+     "id": "papyrus",
+     "e": "📃",
+     "name": "Papiro",
+     "fact": "El papiro es un junco alto de las orillas del Nilo. Los egipcios hacían con sus tallos hojas para escribir y, uniéndolas, largos rollos.",
+     "qs": [
+      {
+       "q": "¿Qué hacían los egipcios con el papiro?",
+       "a": "Rollos para escribir",
+       "w": [
+        "Pan",
+        "Tablillas de arcilla",
+        "Vendas de momias"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde crecía el papiro con el que se hacían rollos?",
+       "a": "A orillas del Nilo",
+       "w": [
+        "En el Atlas",
+        "En el desierto del Sahara",
+        "En las islas griegas"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Dónde se conservaron papiros durante miles de años?",
+       "a": "En arena seca",
+       "w": [
+        "En lodo de río",
+        "En hielo",
+        "En agua de mar"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo se hacía una hoja de papiro?",
+      "a": "Se cruzaban tiras del tallo y se prensaban",
+      "w": [
+       "Se hervía la corteza",
+       "Se secaban las hojas",
+       "Se cortaban las raíces"
+      ],
+      "x": "El tallo se cortaba en tiras finas, se ponían dos capas cruzadas y se prensaban. La savia pegaba las tiras en una hoja, y las hojas se unían en rollos. La palabra «papel» viene de «papiro».",
+      "lv": 3
+     }
+    },
+    {
+     "id": "flax",
+     "e": "💙",
+     "name": "Lino",
+     "fact": "El lino es una planta de flores azules. Con las fibras del tallo se teje la tela de lino, y de sus semillas se saca aceite.",
+     "qs": [
+      {
+       "q": "¿De qué color son las flores del lino?",
+       "a": "Azules",
+       "w": [
+        "Rojas",
+        "Negras",
+        "Naranjas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué envolvían a las momias los antiguos egipcios?",
+       "a": "En tela de lino",
+       "w": [
+        "En seda",
+        "En lana",
+        "En algodón"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama la semilla del lino?",
+       "a": "Linaza",
+       "w": [
+        "Sésamo",
+        "Chía",
+        "Mijo"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué revestimiento de suelos debe su nombre al aceite de linaza?",
+      "a": "El linóleo",
+      "w": [
+       "El laminado",
+       "El parqué",
+       "La baldosa"
+      ],
+      "x": "El linóleo se inventó en Inglaterra en la década de 1860: se oxidaba aceite de linaza y se mezclaba con polvo de corcho. El nombre viene del latín: linum, lino, y oleum, aceite.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Frutas, bayas y frutos secos",
+   "items": [
+    {
+     "id": "apple",
+     "e": "🍎",
+     "name": "Manzano",
+     "fact": "El antepasado de todos los manzanos de huerto es un manzano silvestre que aún crece en las montañas de Kazajistán. Hoy existen miles de variedades de manzana.",
+     "qs": [
+      {
+       "q": "¿Por qué flota una manzana en el agua?",
+       "a": "Una cuarta parte es aire",
+       "w": [
+        "Su piel tiene cera",
+        "Su pulpa tiene mucho azúcar",
+        "Su corazón está hueco"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En las montañas de qué país crece el antepasado silvestre del manzano?",
+       "a": "Kazajistán",
+       "w": [
+        "Italia",
+        "Canadá",
+        "Noruega"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué bebida asturiana se hace con manzanas?",
+       "a": "La sidra",
+       "w": [
+        "La horchata",
+        "El gazpacho",
+        "El cava"
+       ],
+       "x": "Se escancia desde lo alto para que caiga con fuerza y suelte burbujas.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué se injertan los manzanos en vez de sembrar sus semillas?",
+      "a": "De la semilla salen otras manzanas",
+      "w": [
+       "Las semillas nunca germinan",
+       "De la semilla solo sale un arbusto",
+       "Las semillas contagian plagas"
+      ],
+      "x": "Cada semilla es una mezcla nueva de dos padres, y sus manzanas casi seguro serán distintas, a menudo ácidas. Para conservar una variedad se une una ramita del árbol elegido a las raíces de otro.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "banana",
+     "e": "🍌",
+     "name": "Plátano",
+     "fact": "La planta del plátano no es un árbol, sino una hierba gigante: su «tronco» está hecho de hojas enrolladas. Para la botánica, el plátano o banana es una baya.",
+     "qs": [
+      {
+       "q": "¿En qué crecen en realidad los plátanos?",
+       "a": "En una hierba gigante",
+       "w": [
+        "En una palmera",
+        "En una liana",
+        "En un arbusto"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué es un plátano para la botánica?",
+       "a": "Una baya",
+       "w": [
+        "Un fruto seco",
+        "Una vaina",
+        "Una raíz"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cuánto puede pesar un racimo entero de plátanos en la planta?",
+       "a": "Hasta 50 kilos",
+       "w": [
+        "Hasta 1 kilo",
+        "Hasta 5 kilos",
+        "Hasta 500 kilos"
+       ],
+       "x": "Un racimo grande tiene cien plátanos o más. En la tienda solo vemos partes pequeñas, las «manos».",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué casi desapareció de las tiendas la banana Gros Michel en los años cincuenta?",
+      "a": "Un hongo arrasó las plantaciones",
+      "w": [
+       "Las manzanas gustaban más",
+       "Resultó ser venenosa",
+       "Se prohibió transportarla"
+      ],
+      "x": "El mal de Panamá, un hongo del suelo, destruyó las plantaciones de Gros Michel, y el mundo se pasó a la variedad Cavendish. Todas sus plantas son copias unas de otras, así que una nueva forma del hongo también la amenaza.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pineapple",
+     "e": "🍍",
+     "name": "Piña",
+     "fact": "Una piña son decenas de frutos unidos: cada «escama» nació de una flor distinta. Es originaria de América del Sur.",
+     "qs": [
+      {
+       "q": "¿Dónde crecen las piñas tropicales, también llamadas ananás?",
+       "a": "En plantas bajas, a ras de suelo",
+       "w": [
+        "En lo alto de las palmeras",
+        "En lianas muy largas",
+        "Bajo tierra, como las zanahorias"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué se forma una sola piña tropical?",
+       "a": "De muchas flores unidas",
+       "w": [
+        "De una sola flor grande",
+        "De una raíz",
+        "De una hoja enrollada"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué significa una piña tallada en la entrada en el sur de EE. UU.?",
+       "a": "Bienvenida",
+       "w": [
+        "Cuidado con el perro",
+        "Casa en venta",
+        "Consulta médica"
+       ],
+       "x": "Cuentan que los capitanes que volvían del trópico ponían una piña en la puerta para invitar a los vecinos.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué hacían los ricos ingleses del siglo XVIII con una piña para presumir?",
+      "a": "La alquilaban para la mesa",
+      "w": [
+       "La llevaban en el sombrero",
+       "La regalaban a los criados",
+       "La enterraban en la entrada"
+      ],
+      "x": "Una piña de invernadero costaba una fortuna. Se alquilaba por una noche para adornar la mesa, y después la compraba alguien lo bastante rico para comérsela.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "strawberry",
+     "e": "🍓",
+     "name": "Fresa",
+     "fact": "Las «semillas» de la fresa son sus verdaderos frutos, diminutos y secos. La parte roja es la base de la flor, que se hincha.",
+     "qs": [
+      {
+       "q": "¿Dónde están las «semillas» de la fresa?",
+       "a": "Por fuera",
+       "w": [
+        "En el centro",
+        "En las hojas",
+        "En las raíces"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Para la botánica, ¿qué son las «semillas» de la fresa?",
+       "a": "Frutos",
+       "w": [
+        "Yemas",
+        "Polen",
+        "Esporas"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿En qué planta crecen las bayas pequeñas del bosque parecidas a las fresas?",
+       "a": "En la fresa silvestre",
+       "w": [
+        "En la frambuesa",
+        "En el arándano",
+        "En la mora"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Quién llevó a Europa la gran fresa chilena, antepasada de la fresa de huerto?",
+      "a": "Amédée Frézier",
+      "w": [
+       "Cristóbal Colón",
+       "James Cook",
+       "Charles Darwin"
+      ],
+      "x": "Frézier, un oficial francés, estudiaba los fuertes españoles de Chile y en 1714 volvió con varias plantas. En Francia la fresa chilena se cruzó con otra de América del Norte. Por casualidad, su apellido se parece a «fraise», fresa en francés.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "peanut",
+     "e": "🥜",
+     "name": "Cacahuete",
+     "fact": "El cacahuete, o maní, parece un fruto seco, pero es pariente de los guisantes y los frijoles. Sus vainas maduran bajo tierra.",
+     "qs": [
+      {
+       "q": "¿De qué planta es pariente el cacahuete o maní?",
+       "a": "Del guisante",
+       "w": [
+        "Del roble",
+        "Del nogal",
+        "Del girasol"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Dónde maduran los cacahuetes?",
+       "a": "Bajo tierra",
+       "w": [
+        "En lo alto de la mata",
+        "En las ramas de un árbol",
+        "Bajo el agua"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué crema para untar se hace con cacahuetes?",
+       "a": "Mantequilla de cacahuete",
+       "w": [
+        "Hummus de garbanzo",
+        "Mermelada",
+        "Mostaza"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo llegan bajo tierra las vainas del cacahuete?",
+      "a": "El tallo de la flor las empuja",
+      "w": [
+       "Las entierran los ratones",
+       "Las flores se abren bajo tierra",
+       "Crecen en las raíces, como la patata"
+      ],
+      "x": "Las flores amarillas del cacahuete se abren sobre el suelo. Después, el tallito de la futura vaina se alarga, se dobla hacia abajo y la mete en la tierra, donde madura.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "avocado",
+     "e": "🥑",
+     "name": "Aguacate",
+     "fact": "El aguacate, o palta, viene de México y América Central, donde se come desde hace miles de años. Para la botánica es una baya con una sola semilla grande.",
+     "qs": [
+      {
+       "q": "¿Cuál es el ingrediente principal del guacamole?",
+       "a": "El aguacate",
+       "w": [
+        "El pepino",
+        "La espinaca",
+        "El guisante"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué país produce más aguacates?",
+       "a": "México",
+       "w": [
+        "España",
+        "China",
+        "Egipto"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué animal antiguo esparcía seguramente las semillas del aguacate?",
+       "a": "El perezoso gigante",
+       "w": [
+        "El tiranosaurio",
+        "El oso polar",
+        "El canguro"
+       ],
+       "x": "Solo un gigante podía tragar ese hueso. Los perezosos gigantes se extinguieron, pero la gente salvó el aguacate.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En qué trabajaba Rudolph Hass, en cuyo jardín nació la variedad de aguacate más popular?",
+      "a": "Era cartero",
+      "w": [
+       "Era médico",
+       "Era panadero",
+       "Era sacerdote"
+      ],
+      "x": "Hass, que vivía en California, quería cortar aquel arbolito raro, pero a sus hijos les encantó la fruta. Lo patentó en 1935, y hoy la mayoría de los aguacates que se venden en el mundo son Hass.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Récords y leyendas",
+   "items": [
+    {
+     "id": "ginkgo",
+     "e": "🍂",
+     "name": "Ginkgo",
+     "fact": "Al ginkgo lo llaman fósil viviente: sus parientes ya crecían en la Tierra antes que los dinosaurios, y solo queda él. Sus hojas parecen abanicos.",
+     "qs": [
+      {
+       "q": "¿A qué se parece la hoja del ginkgo?",
+       "a": "A un abanico",
+       "w": [
+        "A una aguja",
+        "A una estrella",
+        "A un corazón"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Por qué llaman al ginkgo «fósil viviente»?",
+       "a": "Casi no ha cambiado en millones de años",
+       "w": [
+        "Lo encontraron dentro de una cueva",
+        "Solo crece sobre rocas desnudas",
+        "Su madera es dura como un hueso"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué color se pone el ginkgo en otoño?",
+       "a": "Amarillo vivo",
+       "w": [
+        "Rojo",
+        "Azul",
+        "Sigue verde"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿A qué desastre sobrevivieron varios ginkgos que siguen en pie?",
+      "a": "A la bomba atómica de Hiroshima",
+      "w": [
+       "A la erupción del Vesubio",
+       "Al terremoto de Lisboa",
+       "Al gran incendio de Londres"
+      ],
+      "x": "La explosión de 1945 quemó ginkgos que estaban a uno o dos kilómetros del centro, pero volvieron a brotar. Hoy están protegidos y llevan placas especiales.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "wolffia",
+     "e": "💚",
+     "name": "Lenteja de agua y Wolffia",
+     "fact": "La Wolffia, pariente de la lenteja de agua, es la planta con flores más pequeña del mundo. Mide menos de un milímetro y flota en el agua.",
+     "qs": [
+      {
+       "q": "¿Dónde crece la lenteja de agua?",
+       "a": "En la superficie de los estanques",
+       "w": [
+        "En los acantilados",
+        "En los desiertos",
+        "En los troncos de los árboles"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué récord tiene la planta Wolffia?",
+       "a": "La flor más pequeña",
+       "w": [
+        "La flor más venenosa",
+        "La raíz más larga",
+        "El crecimiento más rápido"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿A quién le gusta comer lentejas de agua en el estanque?",
+       "a": "A los patos",
+       "w": [
+        "A los zorros",
+        "A los erizos",
+        "A los gorriones"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué le falta a la Wolffia, a diferencia de la lenteja de agua común?",
+      "a": "Raíces",
+      "w": [
+       "Flores",
+       "Color verde",
+       "Frutos"
+      ],
+      "x": "La Wolffia es solo una bolita verde sin raíces, hojas ni tallo. Aun así florece, y en Tailandia se come: tiene muchas proteínas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moss",
+     "e": "🌱",
+     "name": "Musgo",
+     "fact": "Los musgos aparecieron hace cientos de millones de años y viven sin raíces ni flores. Absorben el agua por toda su superficie.",
+     "qs": [
+      {
+       "q": "¿Qué no tienen los musgos?",
+       "a": "Raíces verdaderas",
+       "w": [
+        "Color verde",
+        "Hojitas",
+        "Necesidad de agua"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se reproducen los musgos?",
+       "a": "Con esporas",
+       "w": [
+        "Con bulbos",
+        "Con semillas",
+        "Con bellotas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿En qué lado del árbol crece el musgo, según el dicho popular?",
+       "a": "En el norte",
+       "w": [
+        "En el sur",
+        "En el este",
+        "En todos igual"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Para qué se recogía el musgo esfagno en la Primera Guerra Mundial?",
+      "a": "Para hacer vendajes",
+      "w": [
+       "Para dar de comer a los caballos",
+       "Para ocultar barcos",
+       "Para trenzar cuerdas"
+      ],
+      "x": "El esfagno retiene unas 20 veces su peso en agua y frena a las bacterias. Cuando faltaba el algodón, se hacían con él compresas para las heridas.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "rose",
+     "e": "🌹",
+     "name": "Rosa",
+     "fact": "La gente cultiva rosas desde hace miles de años, y existen más de 30 000 variedades. En Cataluña es tradición regalarlas el 23 de abril, día de Sant Jordi.",
+     "qs": [
+      {
+       "q": "¿Qué flor se regala en Cataluña el día de Sant Jordi, junto con un libro?",
+       "a": "La rosa",
+       "w": [
+        "El tulipán",
+        "La margarita",
+        "El clavel"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Qué país es famoso por su Valle de las Rosas y su aceite de rosas?",
+       "a": "Bulgaria",
+       "w": [
+        "Finlandia",
+        "Irlanda",
+        "Cuba"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Para qué tiene espinas la rosa?",
+       "a": "Para defenderse",
+       "w": [
+        "Para estar guapa",
+        "Para beber agua",
+        "Para dar calor"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué rosas representaban a las casas de Lancaster y York en la guerra de las Dos Rosas?",
+      "a": "Roja la de Lancaster, blanca la de York",
+      "w": [
+       "Blanca la de Lancaster, roja la de York",
+       "Blancas las dos",
+       "Rojas las dos"
+      ],
+      "x": "Las guerras por el trono inglés empezaron en 1455 y duraron unos 30 años. El vencedor, Enrique Tudor, se casó con Isabel de York, y las dos rosas se unieron en una: la rosa Tudor, roja y blanca.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "edelweiss",
+     "e": "🏔️",
+     "name": "Edelweiss",
+     "fact": "El edelweiss, o flor de las nieves, crece en lo alto de las montañas, también en los Pirineos. Sus «pétalos» blancos son hojas cubiertas de vello espeso.",
+     "qs": [
+      {
+       "q": "¿Dónde crece el edelweiss en la naturaleza?",
+       "a": "En la alta montaña",
+       "w": [
+        "En el fondo del mar",
+        "En los pantanos",
+        "En la selva"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué significa la palabra alemana «edelweiss»?",
+       "a": "Blanco noble",
+       "w": [
+        "Estrella de montaña",
+        "Rey de la nieve",
+        "Flor callada"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿De dónde sale la canción «Edelweiss» de Sonrisas y lágrimas?",
+       "a": "Se escribió para el musical",
+       "w": [
+        "Es el himno de Austria",
+        "Es una balada antigua",
+        "Es un canto de pastores"
+       ],
+       "x": "Muchos creen que es una vieja canción austriaca, pero se escribió en EE. UU. en 1959.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Para qué le sirve al edelweiss su vello blanco?",
+      "a": "Lo protege del sol y del viento",
+      "w": [
+       "Atrae a los pájaros",
+       "Atrapa insectos pequeños",
+       "Ayuda a volar a sus semillas"
+      ],
+      "x": "En la montaña hay mucha luz ultravioleta, viento y frío. Los pelitos absorben los rayos dañinos y evitan que la planta se seque.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "seedvault",
+     "e": "🏦",
+     "name": "Banco mundial de semillas",
+     "fact": "En el archipiélago noruego de Svalbard, dentro de una montaña del Ártico, está el Banco Mundial de Semillas. Guarda copias de cultivos de todo el planeta.",
+     "qs": [
+      {
+       "q": "¿Para qué se construyó el Banco Mundial de Semillas de Svalbard?",
+       "a": "Para salvar cultivos tras un desastre",
+       "w": [
+        "Para vender semillas a los granjeros",
+        "Para alimentar a las aves polares",
+        "Para cultivar flores en invierno"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Por qué se puso el Banco Mundial de Semillas en Svalbard?",
+       "a": "El suelo helado mantiene el frío sin luz",
+       "w": [
+        "Allí está la tierra más fértil",
+        "Allí viven muchos jardineros",
+        "Allí nunca se hace de noche"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿De qué animal hay que cuidarse junto a la bóveda de semillas de Svalbard?",
+       "a": "Del oso polar",
+       "w": [
+        "Del lobo",
+        "Del tigre",
+        "Del puma"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "¿La guerra de qué país obligó a sacar por primera vez semillas del banco de Svalbard?",
+      "a": "Siria",
+      "w": [
+       "Afganistán",
+       "Yugoslavia",
+       "Libia"
+      ],
+      "x": "En 2015 los científicos retiraron muestras de trigo, cebada y legumbres: su propio banco estaba en Alepo, donde había combates. Multiplicaron las semillas en el Líbano y Marruecos y devolvieron una parte a Svalbard.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "El huerto",
+   "n": 1,
+   "items": [
+    {
+     "id": "carrot",
+     "e": "🥕",
+     "name": "Zanahoria",
+     "fact": "Las primeras zanahorias eran moradas y amarillas. La naranja la cultivaron jardineros holandeses en el siglo XVII.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué parte de la zanahoria solemos comer?",
+       "a": "La raíz",
+       "w": [
+        "La hoja",
+        "La flor",
+        "La semilla"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué color eran las zanahorias antiguas?",
+       "a": "Moradas",
+       "w": [
+        "Naranjas",
+        "Azules",
+        "Negras con puntitos blancos"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Cuánto tarda una zanahoria en florecer?",
+      "a": "Dos años",
+      "w": [
+       "Un mes",
+       "Cinco años",
+       "Diez años"
+      ],
+      "lv": 4,
+      "x": "El primer año guarda azúcar en la raíz, y el segundo lo gasta en flores y semillas."
+     }
+    },
+    {
+     "id": "onion_pl",
+     "e": "🧅",
+     "name": "Cebolla y ajo",
+     "fact": "La cebolla nos hace llorar: sus células cortadas sueltan un gas que pica. Así se defiende la planta de quien quiere comérsela.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué es el bulbo de la cebolla?",
+       "a": "Hojas gruesas y jugosas",
+       "w": [
+        "Una raíz hinchada",
+        "Un fruto verde",
+        "Una semilla grande"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Cómo se llama cada parte de una cabeza de ajo?",
+       "a": "Diente",
+       "w": [
+        "Pluma",
+        "Gajo de raíz",
+        "Uña"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué toma la cebolla del suelo para ser picante y olorosa?",
+      "a": "Azufre",
+      "w": [
+       "Hierro",
+       "Potasio",
+       "Yodo"
+      ],
+      "lv": 4,
+      "x": "El gas y el olor vienen de compuestos de azufre. Donde el suelo tiene poco, la cebolla sale dulce y suave."
+     }
+    },
+    {
+     "id": "cabbage",
+     "e": "🥬",
+     "name": "Col",
+     "fact": "La col, la coliflor, el brócoli, el colinabo y la col de Bruselas son una sola especie. Durante siglos se eligieron plantas por sus hojas, brotes o flores.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué comemos de la coliflor?",
+       "a": "Flores sin abrir",
+       "w": [
+        "Raíces jóvenes",
+        "Semillas maduras",
+        "Hojas de abajo"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "¿Qué verdura es «hermana» de la col?",
+       "a": "El brócoli",
+       "w": [
+        "El rábano",
+        "La zanahoria",
+        "El pepino"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Qué verduras vienen de la col silvestre de los acantilados?",
+      "a": "Brócoli y colirrábano",
+      "w": [
+       "Lechuga y espinaca",
+       "Zanahoria y remolacha",
+       "Cebolla y ajo"
+      ],
+      "lv": 3,
+      "x": "La col silvestre crece aún en los acantilados de Inglaterra y Francia y parece una mala hierba."
+     }
+    },
+    {
+     "id": "pumpkin",
+     "e": "🎃",
+     "name": "Calabaza",
+     "fact": "Las calabazas más grandes pesan más de una tonelada, como un coche pequeño. Ningún otro fruto llega a tanto.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Cuál es el fruto más pesado del mundo?",
+       "a": "La calabaza",
+       "w": [
+        "La sandía",
+        "El melón",
+        "El coco"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Con qué fiesta se asocian los faroles de calabaza?",
+       "a": "Con Halloween",
+       "w": [
+        "Con Pascua",
+        "Con Carnaval",
+        "Con Año Nuevo"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿Con qué hacían los irlandeses faroles antes de conocer la calabaza?",
+      "a": "Con nabos",
+      "w": [
+       "Con coles",
+       "Con remolachas",
+       "Con patatas"
+      ],
+      "lv": 4,
+      "x": "La conocieron en América. Era más grande, más blanda y más fácil de tallar."
+     }
+    },
+    {
+     "id": "watermelon",
+     "e": "🍉",
+     "name": "Sandía",
+     "fact": "La sandía vino de África, y se hallaron semillas suyas en la tumba de Tutankamón. Más de nueve décimas partes son agua.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿De qué está hecha sobre todo la sandía?",
+       "a": "De agua",
+       "w": [
+        "De azúcar",
+        "De fibra",
+        "De proteína"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿De qué continente viene la sandía?",
+       "a": "De África",
+       "w": [
+        "De América",
+        "De Europa",
+        "De Oceanía"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Qué forma tienen algunas sandías que se cultivan en Japón de adorno?",
+      "a": "De cubo",
+      "w": [
+       "De estrella",
+       "De disco",
+       "De anillo"
+      ],
+      "lv": 3,
+      "x": "Se mete la sandía joven en una caja transparente y toma su forma. Son caras y casi nunca se comen."
+     }
+    },
+    {
+     "id": "cucumber",
+     "e": "🥒",
+     "name": "Pepino",
+     "fact": "El pepino creció de una liana silvestre al pie del Himalaya. Por dentro puede estar mucho más fresco que el aire de fuera.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué es el pepino para un botánico?",
+       "a": "Una baya",
+       "w": [
+        "Una raíz",
+        "Una hoja",
+        "Un tubérculo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De dónde viene el pepino?",
+       "a": "De la India",
+       "w": [
+        "De México",
+        "De Egipto",
+        "De Francia"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué a veces amargan los pepinos?",
+      "a": "Por calor y falta de agua",
+      "w": [
+       "Por la lluvia",
+       "Por la sal verde",
+       "Por la luz de la luna"
+      ],
+      "lv": 4,
+      "x": "Una planta con estrés acumula sustancias amargas, las cucurbitacinas. Así los pepinos silvestres espantaban a los animales."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Verdes asombrosos",
+   "n": 1,
+   "items": [
+    {
+     "id": "ivy",
+     "e": "🌿",
+     "name": "Lianas y hiedra",
+     "fact": "Una liana no gasta fuerzas en un tronco grueso: sube a la luz por uno ajeno. La hiedra se agarra a los muros con raicillas.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿A qué se agarran las lianas para subir hacia la luz?",
+       "a": "A otras plantas",
+       "w": [
+        "A las nubes",
+        "A los pájaros",
+        "A nada"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Con qué se pega la hiedra a la pared?",
+       "a": "Con raicillas",
+       "w": [
+        "Con espinas",
+        "Con telarañas",
+        "Con néctar pegajoso"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Dónde tiene la hiedra hojas lisas, sin lóbulos?",
+      "a": "En las ramas con flores",
+      "w": [
+       "En las raíces",
+       "Dentro del muro",
+       "Solo en los brotes"
+      ],
+      "lv": 4,
+      "x": "La hiedra joven, de hojas recortadas, trepa; la adulta, al sol, saca hojas distintas y florece."
+     }
+    },
+    {
+     "id": "mistletoe",
+     "e": "🎄",
+     "name": "Muérdago",
+     "fact": "El muérdago crece sobre las ramas de los árboles y les quita agua. En invierno sus bolas verdes destacan entre las ramas desnudas.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Dónde crece el muérdago?",
+       "a": "En las ramas de los árboles",
+       "w": [
+        "En el fondo de los estanques",
+        "En cuevas",
+        "Sobre las piedras"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo se llama la planta que vive a costa de otra?",
+       "a": "Parásita",
+       "w": [
+        "Carnívora",
+        "Mala hierba",
+        "Híbrida"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Cómo pasan las semillas de muérdago de un árbol a otro?",
+      "a": "Pegadas al pico de aves",
+      "w": [
+       "Con el viento",
+       "Con el agua",
+       "En el pelo de los lobos"
+      ],
+      "lv": 4,
+      "x": "Las aves comen las bayas y se limpian el pico pegajoso en una rama, donde la semilla queda pegada y brota."
+     }
+    },
+    {
+     "id": "fern",
+     "e": "🌱",
+     "name": "Helechos",
+     "fact": "Los helechos son más antiguos que los dinosaurios. No tienen flores y se reproducen por esporas del envés de la hoja.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Con qué se reproducen los helechos?",
+       "a": "Con esporas",
+       "w": [
+        "Con nueces",
+        "Con bayas",
+        "Con bulbos"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Tienen flores los helechos?",
+       "a": "No, nunca",
+       "w": [
+        "Sí, en primavera",
+        "Sí, cada cien años",
+        "Sí, bajo tierra"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿En qué se convirtieron los antiguos bosques de helechos?",
+      "a": "En carbón",
+      "w": [
+       "En ámbar",
+       "En mármol",
+       "En diamantes"
+      ],
+      "lv": 3,
+      "x": "Hace unos 300 millones de años los troncos cayeron en pantanos, quedaron bajo el lodo y sin aire se hicieron carbón."
+     }
+    },
+    {
+     "id": "cactus",
+     "e": "🌵",
+     "name": "Cactus",
+     "fact": "Las espinas del cactus son hojas transformadas. Casi no pierden agua, dan sombra y protegen de los animales.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Qué son en realidad las espinas del cactus?",
+       "a": "Hojas",
+       "w": [
+        "Raíces",
+        "Pelo",
+        "Ramas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿De qué parte del mundo vienen los cactus?",
+       "a": "De América",
+       "w": [
+        "De África",
+        "De Oceanía",
+        "De Asia"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "¿Por qué abren los cactus sus poros de noche y no de día?",
+      "a": "Para ahorrar agua",
+      "w": [
+       "Para ver la luna",
+       "Para calentarse",
+       "Para beber rocío"
+      ],
+      "lv": 4,
+      "x": "De noche hace más fresco y se evapora menos. Guardan dióxido de carbono y lo usan de día con los poros cerrados."
+     }
+    },
+    {
+     "id": "orchid",
+     "e": "🌸",
+     "name": "Orquídeas",
+     "fact": "Hay más de 25 000 especies de orquídeas, una de las mayores familias de flores. Muchas viven en los árboles y toman agua del aire con las raíces.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Dónde crecen muchas orquídeas tropicales?",
+       "a": "En los árboles",
+       "w": [
+        "En el mar",
+        "Bajo tierra",
+        "En el hielo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "¿Cómo son las semillas de las orquídeas?",
+       "a": "Finas como polvo",
+       "w": [
+        "Grandes como alubias",
+        "Redondas como guisantes",
+        "Con alas"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "¿Qué ayuda necesita la semilla de orquídea para brotar en la naturaleza?",
+      "a": "La de un hongo",
+      "w": [
+       "La de una hormiga",
+       "La de un pájaro",
+       "La de una abeja"
+      ],
+      "lv": 4,
+      "x": "La semilla diminuta no lleva reservas. La alimenta un hongo que vive en sus células."
+     }
+    },
+    {
+     "id": "tumbleweed",
+     "e": "🌾",
+     "name": "Planta rodadora",
+     "fact": "La planta rodadora se seca, se suelta de la raíz y rueda con el viento. Por el camino va soltando semillas.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "¿Para qué rueda la planta rodadora?",
+       "a": "Para esparcir semillas",
+       "w": [
+        "Para buscar agua",
+        "Para huir de animales",
+        "Para calentarse"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "¿Qué empuja a la planta rodadora?",
+       "a": "El viento",
+       "w": [
+        "Las raíces",
+        "Los animales",
+        "El agua"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "¿De dónde llegó la planta rodadora al Lejano Oeste?",
+      "a": "De Rusia",
+      "w": [
+       "De África",
+       "De la India",
+       "De Australia"
+      ],
+      "lv": 4,
+      "x": "Las semillas llegaron en la década de 1870 en sacos de lino de los inmigrantes. En inglés la llaman también «cardo ruso»."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

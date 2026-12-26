@@ -1,0 +1,2849 @@
+{
+ "lessons": [
+  {
+   "title": "Die Sonne und ihre Nachbarn",
+   "items": [
+    {
+     "id": "sun",
+     "e": "☀️",
+     "name": "Sonne",
+     "fact": "Die Sonne ist der Stern, um den die Erde kreist. Ihr Licht braucht etwa 8 Minuten bis zu uns.",
+     "qs": [
+      {
+       "q": "Was ist die Sonne?",
+       "a": "Ein Stern",
+       "w": [
+        "Ein Planet",
+        "Ein Komet",
+        "Ein Erdmond"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie lange braucht das Sonnenlicht ungefähr bis zur Erde?",
+       "a": "Etwa 8 Minuten",
+       "w": [
+        "Etwa 1 Sekunde",
+        "Etwa 8 Stunden",
+        "Etwa 8 Tage"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißen die dunklen, etwas kühleren Stellen auf der Sonne?",
+       "a": "Sonnenflecken",
+       "w": [
+        "Krater",
+        "Meere",
+        "Inseln"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "Welcher Anteil der Masse des Sonnensystems steckt in der Sonne?",
+      "a": "Etwa 99,8 %",
+      "w": [
+       "Etwa 75 %",
+       "Etwa 90 %",
+       "Etwa 50 %"
+      ],
+      "x": "Fast die ganze Masse des Systems steckt in der Sonne: Alle Planeten zusammen wiegen weniger als 0,2 % davon, und mehr als die Hälfte davon ist Jupiter.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "mercury",
+     "e": "🪨",
+     "name": "Merkur",
+     "fact": "Merkur ist der sonnennächste und der kleinste Planet des Sonnensystems. Ein Jahr dauert dort nur 88 Erdtage.",
+     "qs": [
+      {
+       "q": "Welcher Planet ist der Sonne am nächsten?",
+       "a": "Merkur",
+       "w": [
+        "Venus",
+        "Mars",
+        "Die Erde"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was ist der kleinste Planet des Sonnensystems?",
+       "a": "Merkur",
+       "w": [
+        "Mars",
+        "Venus",
+        "Neptun"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie lange dauert ein Jahr auf dem Merkur?",
+       "a": "88 Erdentage",
+       "w": [
+        "365 Erdentage",
+        "12 Erdentage",
+        "687 Erdentage"
+       ],
+       "x": "Merkur ist der Sonne am nächsten und der schnellste Planet. 687 Tage dauert das Jahr auf dem Mars.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "Warum hat Merkur fast keine Atmosphäre, obwohl er nahe der Sonne ist?",
+      "a": "Seine Schwerkraft ist schwach, und der Sonnenwind trägt sie fort",
+      "w": [
+       "Das Eis an den Polen hat sie aufgesaugt",
+       "Kometen haben sie verbrannt",
+       "Er dreht sich zu schnell"
+      ],
+      "x": "Merkur ist klein, also ist seine Schwerkraft schwach, und nahe der Sonne ist der Sonnenwind sehr stark. Das auf Hunderte Grad erhitzte Gas entweicht leicht ins All.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "venus",
+     "e": "🌕",
+     "name": "Venus",
+     "fact": "Venus ist der heißeste Planet: etwa 460 °C an der Oberfläche wegen der dichten Atmosphäre. Am Nachthimmel leuchtet nur der Mond heller als sie.",
+     "qs": [
+      {
+       "q": "Welcher Planet des Sonnensystems ist der heißeste?",
+       "a": "Venus",
+       "w": [
+        "Merkur",
+        "Mars",
+        "Jupiter"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum ist es auf der Venus so heiß?",
+       "a": "Die dichte Atmosphäre hält die Wärme fest",
+       "w": [
+        "Innen brennt ein Feuer",
+        "Sie ist der sonnennächste Planet",
+        "Sie besteht aus Lava"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Woraus bestehen die Wolken der Venus?",
+       "a": "Aus Schwefelsäure",
+       "w": [
+        "Aus Wasserdampf",
+        "Aus Staub und Sand",
+        "Aus Methan"
+       ],
+       "x": "Säuretropfen verhüllen den ganzen Planeten, darum haben nur Radar und Sonden die Oberfläche gesehen.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "Was ist an der Drehung der Venus seltsam?",
+      "a": "Sie dreht sich rückwärts, und ihr Tag ist länger als ihr Jahr",
+      "w": [
+       "Sie dreht sich gar nicht",
+       "Sie dreht sich schneller als jeder Planet",
+       "Ihre Achse liegt in der Bahnebene"
+      ],
+      "x": "Die Venus dreht sich rückwärts und sehr langsam: Eine Drehung dauert 243 Erdtage, ihr Jahr nur 225. Dort geht die Sonne im Westen auf.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "earth",
+     "e": "🌍",
+     "name": "Erde",
+     "fact": "Die Erde ist der dritte Planet von der Sonne aus und der einzige Ort, an dem man Leben kennt. Etwa 70 % ihrer Oberfläche sind mit Wasser bedeckt.",
+     "qs": [
+      {
+       "q": "Der wievielte Planet von der Sonne aus ist die Erde?",
+       "a": "Der dritte",
+       "w": [
+        "Der erste",
+        "Der zweite",
+        "Der vierte"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Teil der Erdoberfläche ist mit Wasser bedeckt?",
+       "a": "Etwa 70 %",
+       "w": [
+        "Etwa 10 %",
+        "Etwa 30 %",
+        "Etwa 95 %"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Schicht der Erdatmosphäre liegt direkt über dem Boden?",
+       "a": "Die Troposphäre",
+       "w": [
+        "Die Stratosphäre",
+        "Die Mesosphäre",
+        "Die Thermosphäre"
+       ],
+       "x": "In der Troposphäre entsteht das Wetter. Darüber liegt die Stratosphäre mit der Ozonschicht.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "Aus welchem Gas besteht die Erdatmosphäre größtenteils?",
+      "a": "Stickstoff",
+      "w": [
+       "Sauerstoff",
+       "Kohlendioxid",
+       "Argon"
+      ],
+      "x": "Die Luft besteht zu 78 % aus Stickstoff und zu 21 % aus Sauerstoff. Kohlendioxid macht weniger als 0,05 % aus, beeinflusst aber stark das Klima.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "mars",
+     "e": "🔴",
+     "name": "Mars",
+     "fact": "Mars heißt der rote Planet: Sein Boden enthält viel Eisenoxid, also Rost. Mars hat zwei Monde, Phobos und Deimos.",
+     "qs": [
+      {
+       "q": "Warum ist der Mars rot?",
+       "a": "Der Boden enthält viel Eisenoxid",
+       "w": [
+        "Es ist dort sehr heiß",
+        "Ein roter Stern beleuchtet ihn",
+        "Er ist mit roten Pflanzen bedeckt"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Monde hat der Mars?",
+       "a": "Zwei",
+       "w": [
+        "Keinen",
+        "Einen",
+        "Zwölf"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißen die weißen Gebiete an den Polen des Mars?",
+       "a": "Polkappen",
+       "w": [
+        "Schneefelder",
+        "Salzseen",
+        "Wolkenberge"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "Wie heißt der höchste Vulkan auf dem Mars und im Sonnensystem?",
+      "a": "Olympus Mons",
+      "w": [
+       "Mauna Kea",
+       "Tharsis",
+       "Elysium"
+      ],
+      "x": "Olympus Mons ist etwa 22 km hoch, fast 2,5-mal so hoch wie der Mount Everest. Auf dem Mars sind Vulkane riesig, weil sich keine Platten bewegen und Lava über Zeitalter an derselben Stelle austrat.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "moon",
+     "e": "🌙",
+     "name": "Mond",
+     "fact": "Der Mond ist der einzige natürliche Satellit der Erde. Er zeigt uns immer dieselbe Seite.",
+     "qs": [
+      {
+       "q": "Wie viele natürliche Satelliten hat die Erde?",
+       "a": "Einen",
+       "w": [
+        "Zwei",
+        "Keinen",
+        "Vier"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Seite des Mondes sehen wir von der Erde?",
+       "a": "Immer dieselbe",
+       "w": [
+        "Jede Nacht eine andere",
+        "Jeden Monat eine andere",
+        "Tagsüber die Rückseite"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was bedeckt die Oberfläche des Mondes?",
+       "a": "Krater und Staub",
+       "w": [
+        "Gras",
+        "Wasser",
+        "Wolken"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "Warum sehen wir immer dieselbe Seite des Mondes?",
+      "a": "Seine Drehung passt genau zu seinem Umlauf um die Erde",
+      "w": [
+       "Der Mond dreht sich nicht",
+       "Die Rückseite liegt immer im Schatten",
+       "Die Erde verdeckt sie"
+      ],
+      "x": "Über Milliarden Jahre hat die Schwerkraft der Erde den Mond „gebremst“: Eine Drehung um die eigene Achse dauert jetzt genauso lange wie ein Umlauf um die Erde. Das nennt man gebundene Rotation.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Die Riesen",
+   "items": [
+    {
+     "id": "jupiter",
+     "e": "🟠",
+     "name": "Jupiter",
+     "fact": "Jupiter ist der größte Planet des Sonnensystems, ein Gasriese. Sein Großer Roter Fleck ist ein gewaltiger Sturm, größer als die Erde.",
+     "qs": [
+      {
+       "q": "Was ist der größte Planet des Sonnensystems?",
+       "a": "Jupiter",
+       "w": [
+        "Saturn",
+        "Die Erde",
+        "Neptun"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was ist der Große Rote Fleck auf Jupiter?",
+       "a": "Ein riesiger Sturm",
+       "w": [
+        "Ein Vulkan",
+        "Ein Ozean",
+        "Der Schatten eines Mondes"
+       ],
+       "lv": 2,
+       "o": 1
+      },
+      {
+       "q": "Woraus besteht der Jupiter vor allem?",
+       "a": "Aus Wasserstoff und Helium",
+       "w": [
+        "Aus Eisen und Gestein",
+        "Aus Eis",
+        "Aus Sauerstoff und Stickstoff"
+       ],
+       "x": "Fast wie die Sonne, aber ihm fehlt die Masse zum Zünden. Eine feste Oberfläche hat er nicht.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "Was genau ist der Große Rote Fleck auf Jupiter?",
+      "a": "Ein riesiger Hochdruckwirbelsturm, größer als die Erde",
+      "w": [
+       "Ein aktiver Vulkan",
+       "Die Narbe eines Kometeneinschlags",
+       "Ein Ozean aus flüssigem Metall"
+      ],
+      "x": "Er ist ein riesiger Wirbel in Jupiters Atmosphäre, den man seit über 150 Jahren beobachtet, vielleicht seit dem 17. Jahrhundert. Heute ist er etwas breiter als die Erde und schrumpft langsam.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "saturn",
+     "e": "🪐",
+     "name": "Saturn",
+     "fact": "Saturn ist berühmt für seine glänzenden Ringe aus Eis und Gestein. Er ist für seine Größe so leicht, dass seine mittlere Dichte kleiner als die von Wasser ist.",
+     "qs": [
+      {
+       "q": "Woraus bestehen die Ringe des Saturn?",
+       "a": "Aus Eis und Gestein",
+       "w": [
+        "Aus Gold",
+        "Aus Wolken",
+        "Aus Feuer"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Planet ist für die hellsten Ringe berühmt?",
+       "a": "Saturn",
+       "w": [
+        "Mars",
+        "Venus",
+        "Merkur"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Warum sagt man, der Saturn könnte auf Wasser schwimmen?",
+       "a": "Seine Dichte ist geringer",
+       "w": [
+        "Er besteht aus Holz",
+        "Seine Ringe tragen ihn",
+        "Er ist innen hohl"
+       ],
+       "x": "Im Schnitt wiegt ein Kubikzentimeter Saturn nur rund 0,7 Gramm, weniger als Wasser.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "Welcher Saturnmond hat eine dichte Atmosphäre und Methanseen?",
+      "a": "Titan",
+      "w": [
+       "Enceladus",
+       "Io",
+       "Europa"
+      ],
+      "x": "Titan ist so kalt, dass Methan und Ethan flüssig sind: Sie fallen als Regen und sammeln sich in Seen. Die Atmosphäre des Titan ist dichter als die der Erde.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "uranus",
+     "e": "🔵",
+     "name": "Uranus",
+     "fact": "Uranus dreht sich „auf der Seite liegend“: Seine Achse ist fast 98 Grad geneigt. Er ist ein blauer Eisriese.",
+     "qs": [
+      {
+       "q": "Welcher Planet dreht sich, als läge er auf der Seite?",
+       "a": "Uranus",
+       "w": [
+        "Die Erde",
+        "Jupiter",
+        "Mars"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Uranus ist ein …",
+       "a": "Eisriese",
+       "w": [
+        "Gesteinsplanet",
+        "Zwergplanet",
+        "Stern"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer entdeckte 1781 den Uranus?",
+       "a": "Wilhelm Herschel",
+       "w": [
+        "Galileo Galilei",
+        "Isaac Newton",
+        "Johannes Kepler"
+       ],
+       "x": "Der Musiker aus Hannover hielt ihn zuerst für einen Kometen. Es war der erste mit dem Teleskop entdeckte Planet.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "Wofür ist die Neigung des Uranus berühmt?",
+      "a": "Er „liegt“ fast, etwa 98°",
+      "w": [
+       "Seine Achse ist fast senkrecht, 0°",
+       "Seine Achse ändert sich jedes Jahr",
+       "Er ist geneigt wie die Erde, 23°"
+      ],
+      "x": "Uranus ist fast 98° geneigt und rollt deshalb wie ein Fass über seine Bahn. Jeder Pol hat 42 Jahre Sonnenlicht und danach 42 Jahre Dunkelheit.",
+      "lv": 3,
+      "o": 1
+     }
+    },
+    {
+     "id": "neptune",
+     "e": "💙",
+     "name": "Neptun",
+     "fact": "Neptun ist der sonnenfernste Planet. Er wurde zuerst mit Mathematik berechnet und erst danach im Teleskop gesehen (1846).",
+     "qs": [
+      {
+       "q": "Welcher Planet ist am weitesten von der Sonne entfernt?",
+       "a": "Neptun",
+       "w": [
+        "Uranus",
+        "Saturn",
+        "Jupiter"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie wurde Neptun entdeckt?",
+       "a": "Erst berechnet, dann mit dem Teleskop gefunden",
+       "w": [
+        "Mit bloßem Auge gesehen",
+        "Ein Roboter fotografierte ihn",
+        "Astronauten entdeckten ihn"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche Farbe hat der Neptun?",
+       "a": "Blau",
+       "w": [
+        "Rot",
+        "Gelb",
+        "Schwarz"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "Wie wurde Neptun zum ersten Mal gefunden?",
+      "a": "Seine Position wurde vorher mathematisch berechnet",
+      "w": [
+       "Voyager entdeckte ihn",
+       "Galilei sah ihn 1610",
+       "Durch ein Funksignal"
+      ],
+      "x": "Uranus bewegte sich nicht so, wie er sollte. Le Verrier berechnete, wo ein verborgener Planet stehen müsste, der an ihm zieht, und 1846 fand Johann Gottfried Galle in Berlin Neptun fast genau dort.",
+      "lv": 3,
+      "o": 1
+     }
+    },
+    {
+     "id": "pluto",
+     "e": "⚪",
+     "name": "Pluto",
+     "fact": "Lange war Pluto der neunte Planet, aber seit 2006 ist er offiziell ein Zwergplanet.",
+     "qs": [
+      {
+       "q": "Was ist Pluto seit 2006?",
+       "a": "Ein Zwergplanet",
+       "w": [
+        "Der neunte Planet",
+        "Ein Stern",
+        "Ein Komet"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Planeten hat das Sonnensystem heute?",
+       "a": "Acht",
+       "w": [
+        "Sieben",
+        "Neun",
+        "Zehn"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt der größte Mond des Pluto?",
+       "a": "Charon",
+       "w": [
+        "Titan",
+        "Phobos",
+        "Europa"
+       ],
+       "x": "Charon ist halb so breit wie Pluto. Beide zeigen einander immer dieselbe Seite.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "In welchem Jahr wurde Pluto zum Zwergplaneten?",
+      "a": "2006",
+      "w": [
+       "1996",
+       "2012",
+       "1930"
+      ],
+      "x": "2006 beschloss die Internationale Astronomische Union, dass ein Planet seine Umlaufbahn freigeräumt haben muss. Pluto teilt seine Bahn mit vielen Objekten des Kuipergürtels.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "belt",
+     "e": "☄️",
+     "name": "Asteroidengürtel",
+     "fact": "Zwischen Mars und Jupiter fliegen unzählige Gesteinsbrocken: der Asteroidengürtel. Sein größter Körper ist der Zwergplanet Ceres.",
+     "qs": [
+      {
+       "q": "Wo liegt der Hauptgürtel der Asteroiden?",
+       "a": "Zwischen Mars und Jupiter",
+       "w": [
+        "Zwischen Erde und Mond",
+        "Hinter Neptun",
+        "In der Sonne"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was ist der größte Körper im Asteroidengürtel?",
+       "a": "Ceres",
+       "w": [
+        "Der Mond",
+        "Phobos",
+        "Pluto"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Woraus bestehen die Körper im Asteroidengürtel?",
+       "a": "Aus Gestein und Metall",
+       "w": [
+        "Aus Gas",
+        "Aus Feuer",
+        "Aus Wolken"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "Welche NASA-Sonde umkreiste sowohl Vesta als auch Ceres?",
+      "a": "Dawn",
+      "w": [
+       "Juno",
+       "New Horizons",
+       "Rosetta"
+      ],
+      "x": "Dawn erreichte Vesta 2011 und Ceres 2015. Sie war die erste Sonde, die zwei verschiedene Welten außer der Erde umkreiste, dank ihres sanften Ionenantriebs.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Sterne und Galaxien",
+   "items": [
+    {
+     "id": "milkyway",
+     "e": "🌌",
+     "name": "Milchstraße",
+     "fact": "Die Milchstraße ist unsere Galaxie, eine riesige Spirale. Sie hat Hunderte Milliarden Sterne, und die Sonne ist einer davon.",
+     "qs": [
+      {
+       "q": "Wie heißt unsere Galaxie?",
+       "a": "Milchstraße",
+       "w": [
+        "Andromeda",
+        "Großer Wagen",
+        "Sonnensystem"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Sterne hat unsere Galaxie ungefähr?",
+       "a": "Hunderte Milliarden",
+       "w": [
+        "Etwa tausend",
+        "Etwa eine Million",
+        "Genau acht"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Form hat unsere Galaxie?",
+       "a": "Eine Spirale",
+       "w": [
+        "Eine Kugel",
+        "Ein Würfel",
+        "Ein Ring"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "Was befindet sich im Zentrum unserer Galaxie?",
+      "a": "Das supermassereiche Schwarze Loch Sagittarius A*",
+      "w": [
+       "Der hellste Stern, Rigel",
+       "Ein leerer Raum ohne Sterne",
+       "Der Orionnebel"
+      ],
+      "x": "Sagittarius A* wiegt etwa 4 Millionen Sonnen. 2022 zeigte das Event Horizon Telescope den „Schatten“ dieses Schwarzen Lochs.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "polaris",
+     "e": "⭐",
+     "name": "Polarstern",
+     "fact": "Der Polarstern bewegt sich am Himmel fast nicht, weil er über dem Nordpol steht. Reisende auf der Nordhalbkugel fanden mit ihm den Norden. Er gehört zum Kleinen Bären.",
+     "qs": [
+      {
+       "q": "Welche Richtung hilft der Polarstern zu finden?",
+       "a": "Norden",
+       "w": [
+        "Süden",
+        "Westen",
+        "Osten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Sternbild steht der Polarstern?",
+       "a": "Kleiner Bär",
+       "w": [
+        "Orion",
+        "Großer Hund",
+        "Schwan"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie viele Sterne verbergen sich in Wahrheit hinter dem Namen Polarstern?",
+       "a": "Drei",
+       "w": [
+        "Einer",
+        "Sieben",
+        "Hundert"
+       ],
+       "x": "Ein großer gelber Stern und zwei Begleiter. Einen davon sieht man schon im kleinen Teleskop.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "Warum bewegt sich der Polarstern am Himmel fast nicht?",
+      "a": "Er steht fast genau über dem Nordpol der Erde",
+      "w": [
+       "Er ist der erdnächste Stern",
+       "Er dreht sich mit der Erde",
+       "Er ist der schwerste Stern"
+      ],
+      "x": "Die Erdachse zeigt fast genau auf den Polarstern, deshalb dreht sich der ganze Himmel um ihn. In Tausenden Jahren verschiebt sich die Achse, und ein anderer Stern wird „Polarstern“.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "sirius",
+     "e": "✨",
+     "name": "Sirius",
+     "fact": "Sirius ist der hellste Stern am Nachthimmel. Er steht im Sternbild Großer Hund.",
+     "qs": [
+      {
+       "q": "Was ist der hellste Stern am Nachthimmel?",
+       "a": "Sirius",
+       "w": [
+        "Der Polarstern",
+        "Wega",
+        "Beteigeuze"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Sternbild steht Sirius?",
+       "a": "Großer Hund",
+       "w": [
+        "Kleiner Bär",
+        "Kassiopeia",
+        "Skorpion"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer begleitet den Sirius durchs All?",
+       "a": "Ein Weißer Zwerg",
+       "w": [
+        "Ein Schwarzes Loch",
+        "Ein Planet mit Ringen",
+        "Ein Pulsar"
+       ],
+       "x": "Sirius B ist so groß wie die Erde, hat aber fast die Masse der Sonne. Gesehen wurde er zuerst 1862.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "Warum ist Sirius der hellste Stern am Nachthimmel?",
+      "a": "Er ist stark und nur 8,6 Lichtjahre entfernt",
+      "w": [
+       "Er ist der größte Stern des Universums",
+       "Er spiegelt das Sonnenlicht",
+       "Eigentlich ist er ein Planet"
+      ],
+      "x": "Sirius strahlt etwa 25-mal heller als die Sonne und ist zugleich einer der nächsten Sterne. Es gibt Sterne, die Tausende Male stärker sind, aber viel weiter weg.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "andromeda",
+     "e": "🌀",
+     "name": "Andromedagalaxie",
+     "fact": "Andromeda ist die nächste große Galaxie. Man sieht sie sogar ohne Teleskop, obwohl sie etwa 2,5 Millionen Lichtjahre entfernt ist.",
+     "qs": [
+      {
+       "q": "Welche große Galaxie ist uns am nächsten?",
+       "a": "Andromeda",
+       "w": [
+        "Sirius",
+        "Die Plejaden",
+        "Der Mond"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Kann man Andromeda ohne Teleskop sehen?",
+       "a": "Ja, in einer dunklen Nacht",
+       "w": [
+        "Nein, nie",
+        "Nur tagsüber",
+        "Nur vom Mond aus"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie lange ist das Licht der Andromedagalaxie etwa zu uns unterwegs?",
+       "a": "2,5 Millionen Jahre",
+       "w": [
+        "8 Minuten",
+        "100 Jahre",
+        "10.000 Jahre"
+       ],
+       "x": "Wir sehen sie so, wie sie war, als auf der Erde die Vorfahren der Menschen lebten.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "Was wird mit der Andromedagalaxie und der Milchstraße geschehen?",
+      "a": "Sie stoßen in etwa 4–5 Milliarden Jahren zusammen",
+      "w": [
+       "Sie entfernen sich für immer",
+       "Andromeda hat uns schon verschluckt",
+       "Sie kreisen umeinander, ohne sich zu nähern"
+      ],
+      "x": "Andromeda kommt mit etwa 110 km pro Sekunde auf uns zu. Beim Zusammenstoß werden Sterne fast nie aufeinanderprallen: Die Abstände zwischen ihnen sind zu groß.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "blackhole",
+     "e": "⚫",
+     "name": "Schwarzes Loch",
+     "fact": "Ein Schwarzes Loch zieht so stark an, dass nicht einmal Licht entkommen kann. Das erste „Foto“ eines Schwarzen Lochs wurde 2019 gezeigt.",
+     "qs": [
+      {
+       "q": "Was kann einem Schwarzen Loch nicht entkommen?",
+       "a": "Nicht einmal Licht",
+       "w": [
+        "Nur Gestein",
+        "Nur Wasser",
+        "Nur Schall"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wann wurde das erste Bild eines Schwarzen Lochs gezeigt?",
+       "a": "2019",
+       "w": [
+        "1961",
+        "1900",
+        "Es gibt noch keins"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Woraus entstehen Schwarze Löcher meistens?",
+       "a": "Aus massereichen Sternen",
+       "w": [
+        "Aus Kometen",
+        "Aus Gesteinsplaneten",
+        "Aus Mondstaub"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "Wie heißt die Grenze eines Schwarzen Lochs, aus der nicht einmal Licht herauskommt?",
+      "a": "Ereignishorizont",
+      "w": [
+       "Roche-Grenze",
+       "Singularität",
+       "Kuipergürtel"
+      ],
+      "x": "Hinter dem Ereignishorizont müsste man schneller als das Licht sein, um herauszukommen. Deshalb kann nichts, was hineinfällt, zurückkehren oder ein Signal senden.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "comet",
+     "e": "💫",
+     "name": "Komet",
+     "fact": "Ein Komet ist ein Eisbrocken. Nahe der Sonne wird das Eis zu Gas, und der Komet bekommt einen Schweif, der von der Sonne weg zeigt. Der Halleysche Komet kehrt etwa alle 76 Jahre zurück.",
+     "qs": [
+      {
+       "q": "Auf welchem Kometen landete die Sonde Philae 2014?",
+       "a": "Tschurjumow-Gerassimenko",
+       "w": [
+        "Halley",
+        "Hale-Bopp",
+        "Shoemaker-Levy"
+       ],
+       "x": "Die Mission Rosetta der Europäischen Weltraumorganisation brachte Philae zu einem Kometen, den 1969 die sowjetischen Astronomen Klim Tschurjumow und Swetlana Gerassimenko entdeckt hatten. Gesteuert wurde die Landung aus Köln und Darmstadt.",
+       "lv": 4
+      },
+      {
+       "q": "Wie oft kehrt der Halleysche Komet zurück?",
+       "a": "Etwa alle 76 Jahre",
+       "w": [
+        "Jedes Jahr",
+        "Alle 10 Jahre",
+        "Alle 1000 Jahre"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Woraus besteht der Kern eines Kometen?",
+       "a": "Aus Eis und Staub",
+       "w": [
+        "Aus Eisen",
+        "Aus Glas",
+        "Aus flüssiger Lava"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "Wohin zeigt der Schweif eines Kometen?",
+      "a": "Von der Sonne weg",
+      "w": [
+       "Immer nach hinten, entgegen der Flugrichtung",
+       "Zur Sonne",
+       "Zur Erde"
+      ],
+      "x": "Sonnenwind und Lichtdruck der Sonne schieben den Schweif, deshalb zeigt er von der Sonne weg, auch wenn sich der Komet von ihr entfernt.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Pioniere des Weltraums",
+   "items": [
+    {
+     "id": "sputnik",
+     "e": "🛰️",
+     "name": "Sputnik 1",
+     "fact": "Am 4. Oktober 1957 startete die UdSSR den ersten künstlichen Satelliten. Er sendete ein einfaches „Piep-piep“.",
+     "qs": [
+      {
+       "q": "Wann wurde der erste künstliche Satellit gestartet?",
+       "a": "1957",
+       "w": [
+        "1945",
+        "1969",
+        "1980"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Land startete den ersten Satelliten?",
+       "a": "Die UdSSR",
+       "w": [
+        "Die USA",
+        "China",
+        "Frankreich"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie sah Sputnik 1 aus?",
+       "a": "Wie eine Kugel mit Antennen",
+       "w": [
+        "Wie eine Pyramide mit Tür",
+        "Wie ein Flugzeug",
+        "Wie ein Regenschirm"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "Wie lange sendete das Funkgerät von Sputnik 1?",
+      "a": "Etwa 3 Wochen",
+      "w": [
+       "Etwa 3 Stunden",
+       "Etwa 3 Jahre",
+       "Etwa 3 Monate"
+      ],
+      "x": "Die Batterien von Sputnik 1 hielten etwa 3 Wochen, und Funkamateure in aller Welt hörten sein „Piep-piep“. Der Satellit flog noch etwa 3 Monate weiter und verglühte dann in der Atmosphäre.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "gagarin",
+     "e": "👨‍🚀",
+     "name": "Juri Gagarin",
+     "fact": "Am 12. April 1961 wurde der Sowjetbürger Juri Gagarin mit dem Raumschiff Wostok der erste Mensch im All. Der Flug dauerte 108 Minuten.",
+     "qs": [
+      {
+       "q": "Wer war der erste Mensch im All?",
+       "a": "Juri Gagarin",
+       "w": [
+        "Neil Armstrong",
+        "Alan Shepard",
+        "John Glenn"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie hieß Gagarins Raumschiff?",
+       "a": "Wostok",
+       "w": [
+        "Sojus",
+        "Apollo",
+        "Mercury"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wo landete Juri Gagarin nach dem Flug?",
+       "a": "Bei Saratow, nahe der Stadt Engels",
+       "w": [
+        "In Kasachstan bei Baikonur",
+        "Bei Moskau",
+        "Im Pazifik"
+       ],
+       "x": "Gagarin katapultierte sich hinaus und landete am Fallschirm beim Dorf Smelowka nahe Engels im Gebiet Saratow. Als Erste empfingen ihn eine Bäuerin und ihre Enkelin.",
+       "lv": 4
+      },
+      {
+       "q": "In welchem Monat flog Juri Gagarin ins All?",
+       "a": "Im April",
+       "w": [
+        "Im Mai",
+        "Im Oktober",
+        "Im Januar"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "Wie lange dauerte Gagarins Flug?",
+      "a": "108 Minuten",
+      "w": [
+       "24 Stunden",
+       "15 Minuten",
+       "3 Stunden"
+      ],
+      "x": "Am 12. April 1961 umrundete Wostok die Erde in 108 Minuten. Gagarin katapultierte sich hinaus und landete am Fallschirm getrennt von der Kapsel.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "tereshkova",
+     "e": "👩‍🚀",
+     "name": "Walentina Tereschkowa",
+     "fact": "1963 wurde die Sowjetbürgerin Walentina Tereschkowa die erste Frau im All. Ihr Rufname war „Möwe“.",
+     "qs": [
+      {
+       "q": "Wer war die erste Frau im All?",
+       "a": "Walentina Tereschkowa",
+       "w": [
+        "Sally Ride",
+        "Swetlana Sawizkaja",
+        "Mae Jemison"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie lautete Tereschkowas Rufname?",
+       "a": "„Möwe“",
+       "w": [
+        "„Zeder“",
+        "„Schwalbe“",
+        "„Stern“"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Wie viele Tage war Walentina Tereschkowa fast im All?",
+       "a": "Drei",
+       "w": [
+        "Einen",
+        "Sieben",
+        "Dreißig"
+       ],
+       "x": "Im Juni 1963 umrundete sie die Erde 48-mal. Bis heute flog keine andere Frau eine Mission ganz allein.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "Wie hieß Walentina Tereschkowas Raumschiff?",
+      "a": "Wostok 6",
+      "w": [
+       "Woschod 2",
+       "Sojus 1",
+       "Wostok 1"
+      ],
+      "x": "Im Juni 1963 umkreiste Wostok 6 fast drei Tage lang die Erde. Gleichzeitig war Wostok 5 mit Waleri Bykowski in der Umlaufbahn.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "leonov",
+     "e": "🧑‍🚀",
+     "name": "Alexei Leonow",
+     "fact": "1965 stieg Alexei Leonow als erster Mensch ins offene All aus: Er war etwa 12 Minuten außerhalb des Raumschiffs.",
+     "qs": [
+      {
+       "q": "Wer machte den ersten Weltraumausstieg?",
+       "a": "Alexei Leonow",
+       "w": [
+        "Juri Gagarin",
+        "Neil Armstrong",
+        "Ed White"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie lange dauerte der erste Weltraumausstieg ungefähr?",
+       "a": "Etwa 12 Minuten",
+       "w": [
+        "Etwa 12 Sekunden",
+        "Etwa 12 Stunden",
+        "Etwa 12 Tage"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was malte der Kosmonaut Alexei Leonow gern?",
+       "a": "Das All und die Erde",
+       "w": [
+        "Katzen",
+        "Bilder von Königen",
+        "Schiffe im Hafen"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "Was ging bei Leonows Weltraumausstieg schief?",
+      "a": "Der Anzug blähte sich auf, und er kam nicht zurück in die Luftschleuse",
+      "w": [
+       "Seine Leine riss",
+       "Der Sauerstoff ging nach 2 Minuten aus",
+       "Die Sonne blendete ihn"
+      ],
+      "x": "Im Vakuum blähte sich der Anzug so auf, dass Leonow nicht durch die Luftschleuse passte. Er ließ selbst einen Teil des Drucks ab, riskierte seine Gesundheit und kam wieder hinein.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "armstrong",
+     "e": "👣",
+     "name": "Neil Armstrong",
+     "fact": "Im Juli 1969 betrat der US-Amerikaner Neil Armstrong als erster Mensch den Mond. Die Mission hieß Apollo 11.",
+     "qs": [
+      {
+       "q": "Wer betrat als erster Mensch den Mond?",
+       "a": "Neil Armstrong",
+       "w": [
+        "Juri Gagarin",
+        "Buzz Aldrin",
+        "Alexei Leonow"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Mission brachte zuerst Menschen zum Mond?",
+       "a": "Apollo 11",
+       "w": [
+        "Wostok 1",
+        "Sojus 11",
+        "Voyager 1"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer wartete in der Mondumlaufbahn auf Armstrong und Aldrin?",
+       "a": "Michael Collins",
+       "w": [
+        "John Glenn",
+        "Alan Shepard",
+        "Jim Lovell"
+       ],
+       "x": "Collins blieb in der Columbia und umkreiste den Mond allein, während die anderen darauf spazierten.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "Wie hieß die Mondfähre von Apollo 11?",
+      "a": "Eagle (Adler)",
+      "w": [
+       "Columbia",
+       "Falcon",
+       "Aquarius"
+      ],
+      "x": "Die Eagle landete am 20. Juli 1969 auf dem Mond. „Der Adler ist gelandet“ wurde ein berühmter Satz; die Kommandokapsel hieß Columbia.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "iss",
+     "e": "🏗️",
+     "name": "ISS",
+     "fact": "Die Internationale Raumstation fliegt in etwa 400 km Höhe und umrundet die Erde in etwa 90 Minuten. Die Besatzung sieht bis zu 16 Sonnenaufgänge am Tag. Auch Alexander Gerst und Matthias Maurer arbeiteten dort.",
+     "qs": [
+      {
+       "q": "Wie lange braucht die ISS ungefähr für eine Erdumrundung?",
+       "a": "Etwa 90 Minuten",
+       "w": [
+        "Einen Tag",
+        "Eine Woche",
+        "10 Minuten"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Höhe fliegt die ISS ungefähr?",
+       "a": "In etwa 400 km",
+       "w": [
+        "In etwa 4 km",
+        "In etwa 40 000 km",
+        "In etwa 400 000 km"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt das erste Modul der Internationalen Raumstation?",
+       "a": "Sarja",
+       "w": [
+        "Mir",
+        "Columbus",
+        "Wostok"
+       ],
+       "x": "Das ist Russisch für „Morgenröte“. Es startete im November 1998. Columbus ist das europäische Labor, gebaut in Bremen.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "Wie oft umrundet die ISS ungefähr die Erde pro Tag?",
+      "a": "Etwa 16-mal",
+      "w": [
+       "Etwa 4-mal",
+       "Etwa 50-mal",
+       "Einmal"
+      ],
+      "x": "Die ISS rast mit etwa 28 000 km/h und braucht für eine Runde etwa 90 Minuten. Die Besatzung sieht etwa 16 Sonnenauf- und -untergänge am Tag.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Wunder am Himmel",
+   "items": [
+    {
+     "id": "solareclipse",
+     "e": "🌑",
+     "name": "Sonnenfinsternis",
+     "fact": "Bei einer Sonnenfinsternis schiebt sich der Mond zwischen Erde und Sonne und verdeckt sie. Trotzdem darf man nie ohne Schutz in die Sonne schauen.",
+     "qs": [
+      {
+       "q": "Was verdeckt die Sonne bei einer Sonnenfinsternis?",
+       "a": "Der Mond",
+       "w": [
+        "Die Erde",
+        "Die Wolken",
+        "Die Venus"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Kann man eine Finsternis ohne Spezialbrille ansehen?",
+       "a": "Nein, das kann den Augen schaden",
+       "w": [
+        "Ja, die Sonne ist ja verdeckt",
+        "Ja, mit zusammengekniffenen Augen",
+        "Nur in den ersten Minuten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt der Strahlenkranz der Sonne bei einer totalen Finsternis?",
+       "a": "Korona",
+       "w": [
+        "Halo",
+        "Regenbogen",
+        "Saturnkranz"
+       ],
+       "x": "Sie ist hunderte Male heißer als die Sonnenoberfläche, aber so dünn, dass man sie sonst nicht sieht.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "Wie kann der Mond die ganze Sonne verdecken, obwohl er 400-mal kleiner ist?",
+      "a": "Die Sonne ist etwa 400-mal weiter weg",
+      "w": [
+       "Der Mond leuchtet selbst",
+       "Die Sonne geht in dem Moment aus",
+       "Die Atmosphäre vergrößert den Mond"
+      ],
+      "x": "Die Sonne ist etwa 400-mal größer als der Mond und etwa 400-mal weiter weg, deshalb wirken beide am Himmel fast gleich groß. Das ist ein seltener Zufall.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lunareclipse",
+     "e": "🔴",
+     "name": "Mondfinsternis",
+     "fact": "Bei einer Mondfinsternis fällt der Schatten der Erde auf den Mond, und er wird rötlich. Man nennt ihn „Blutmond“.",
+     "qs": [
+      {
+       "q": "Was passiert bei einer Mondfinsternis?",
+       "a": "Der Erdschatten fällt auf den Mond",
+       "w": [
+        "Der Mond verdeckt die Sonne",
+        "Der Mond erlischt für immer",
+        "Die Sonne beleuchtet den Mond stärker"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Farbe hat der Mond bei einer totalen Mondfinsternis?",
+       "a": "Rötlich",
+       "w": [
+        "Grün",
+        "Hellweiß",
+        "Lila"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Bei welcher Mondphase kann es eine Mondfinsternis geben?",
+       "a": "Bei Vollmond",
+       "w": [
+        "Bei Neumond",
+        "Bei Halbmond",
+        "Bei jeder"
+       ],
+       "x": "Die Erde muss genau zwischen Sonne und Mond stehen, und dann ist eben Vollmond.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "Warum wird der Mond bei einer totalen Finsternis rot?",
+      "a": "Die Erdatmosphäre lenkt rotes Licht zu ihm",
+      "w": [
+       "Das Sonnenlicht bringt ihn zum Glühen",
+       "Er bekommt vom Mars gespiegeltes Licht",
+       "Mondgestein strahlt rotes Licht aus"
+      ],
+      "x": "Sonnenlicht geht durch die Erdatmosphäre: Blaues Licht wird gestreut, rotes wird gebeugt und erreicht den Mond. Es ist das Licht aller Sonnenauf- und -untergänge der Erde zugleich.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "meteor",
+     "e": "🌠",
+     "name": "Meteor",
+     "fact": "Eine „Sternschnuppe“ ist kein Stern, sondern ein Sandkorn oder Steinchen aus dem All, das in der Atmosphäre verglüht. Erreicht ein Gestein den Boden, ist es ein Meteorit.",
+     "qs": [
+      {
+       "q": "Was ist eine „Sternschnuppe“?",
+       "a": "Ein Steinchen aus dem All, das in der Luft verglüht",
+       "w": [
+        "Ein Stern, der auf die Erde fällt",
+        "Ein Satellit",
+        "Ein Blitz"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt ein Gestein aus dem All, das den Boden erreicht?",
+       "a": "Meteorit",
+       "w": [
+        "Komet",
+        "Astronaut",
+        "Quasar"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Über welcher russischen Stadt explodierte im Februar 2013 ein Meteor?",
+       "a": "Tscheljabinsk",
+       "w": [
+        "Moskau",
+        "Wladiwostok",
+        "Sotschi"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "Wie heißt der Meteorstrom Mitte August?",
+      "a": "Perseiden",
+      "w": [
+       "Leoniden",
+       "Geminiden",
+       "Orioniden"
+      ],
+      "x": "Die Perseiden sind Staub des Kometen Swift-Tuttle und nach dem Sternbild Perseus benannt, aus dem sie zu kommen scheinen. In Deutschland sieht man in warmen Augustnächten oft Dutzende pro Stunde.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "aurora",
+     "e": "🟢",
+     "name": "Polarlicht",
+     "fact": "Polarlichter entstehen, wenn Teilchen des Sonnenwinds nahe den Polen auf die Atmosphäre treffen. Der Himmel leuchtet grün, rosa und violett. Bei starken Sonnenstürmen sieht man sie sogar in Deutschland.",
+     "qs": [
+      {
+       "q": "Wo sieht man Polarlichter am häufigsten?",
+       "a": "Nahe den Polen",
+       "w": [
+        "Am Äquator",
+        "In der Wüste",
+        "Unter Wasser"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was verursacht Polarlichter?",
+       "a": "Teilchen von der Sonne",
+       "w": [
+        "Die Lichter der Städte",
+        "Vulkane",
+        "Der Mond"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Auf welchem Planeten außer der Erde hat man Polarlichter gesehen?",
+       "a": "Auf dem Jupiter",
+       "w": [
+        "Auf dem Merkur",
+        "Auf keinem",
+        "Auf dem Mond Phobos"
+       ],
+       "x": "Der Jupiter hat ein riesiges Magnetfeld, und seine Polarlichter leuchten ständig und heller als unsere.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "Was erzeugt ein Polarlicht?",
+      "a": "Teilchen des Sonnenwinds im Erdmagnetfeld",
+      "w": [
+       "Sonnenlicht, das vom Polareis gespiegelt wird",
+       "Wolken, die vor Frost leuchten",
+       "Blitze in der oberen Atmosphäre"
+      ],
+      "x": "Die geladenen Teilchen des Sonnenwinds wandern entlang des Magnetfelds zu den Polen und bringen Sauerstoff und Stickstoff in 100–300 km Höhe zum Leuchten.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "phases",
+     "e": "🌓",
+     "name": "Mondphasen",
+     "fact": "Der Mond leuchtet nicht selbst: Er spiegelt das Sonnenlicht. Von einem Neumond bis zum nächsten vergehen etwa 29,5 Tage.",
+     "qs": [
+      {
+       "q": "Warum leuchtet der Mond?",
+       "a": "Er spiegelt das Sonnenlicht",
+       "w": [
+        "Er hat eigenes Licht",
+        "Die Erde beleuchtet ihn",
+        "Auf ihm brennen Vulkane"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie lange dauert der Zyklus der Mondphasen?",
+       "a": "Etwa 29,5 Tage",
+       "w": [
+        "Genau 7 Tage",
+        "Etwa ein Jahr",
+        "Einen Tag"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt die Phase, in der man den ganzen Mond sieht?",
+       "a": "Vollmond",
+       "w": [
+        "Neumond",
+        "Finsternis",
+        "Halbmond"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "Wie heißt die Phase, in der man den Mond nicht sieht?",
+      "a": "Neumond",
+      "w": [
+       "Vollmond",
+       "Zunehmender Halbmond",
+       "Abnehmender Halbmond"
+      ],
+      "lv": 1
+     }
+    },
+    {
+     "id": "year",
+     "e": "🔄",
+     "name": "Tag und Jahr",
+     "fact": "Ein Tag ist eine Drehung der Erde um ihre Achse, ein Jahr ein Umlauf um die Sonne, etwa 365 Tage.",
+     "qs": [
+      {
+       "q": "Was ist ein Jahr?",
+       "a": "Ein Umlauf der Erde um die Sonne",
+       "w": [
+        "Ein Umlauf des Mondes um die Erde",
+        "Eine Drehung der Erde um ihre Achse",
+        "Ein Zyklus der Mondphasen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Warum gibt es Tag und Nacht?",
+       "a": "Die Erde dreht sich um ihre Achse",
+       "w": [
+        "Die Sonne geht nachts aus",
+        "Der Mond verdeckt die Sonne",
+        "Die Erde entfernt sich von der Sonne"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Warum gibt es auf der Erde Jahreszeiten?",
+       "a": "Die Erdachse ist geneigt",
+       "w": [
+        "Der Wind dreht sich",
+        "Der Mond zieht an ihr",
+        "Die Wolken wandern"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "Wozu gibt es Schaltjahre?",
+      "a": "Das Jahr dauert etwa 6 Stunden länger als 365 Tage",
+      "w": [
+       "Damit Feiertage aufs Wochenende fallen",
+       "Weil der Mond bremst",
+       "Das alte Ägypten beschloss es grundlos"
+      ],
+      "x": "Die Erde umrundet die Sonne in etwa 365 Tagen und 6 Stunden. Alle 4 Jahre ergeben diese Stunden einen ganzen Tag, den 29. Februar.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Teleskope und Roboter",
+   "items": [
+    {
+     "id": "hubble",
+     "e": "🔭",
+     "name": "Weltraumteleskop Hubble",
+     "fact": "Hubble arbeitet seit 1990 in der Erdumlaufbahn. Über der Atmosphäre sieht es die Sterne viel schärfer als Teleskope am Boden.",
+     "qs": [
+      {
+       "q": "Wo arbeitet das Hubble-Teleskop?",
+       "a": "In der Erdumlaufbahn",
+       "w": [
+        "Auf dem Mond",
+        "Auf dem Mars",
+        "Auf dem Meeresgrund"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Warum schickt man Teleskope ins All?",
+       "a": "Die Atmosphäre macht das Bild unscharf",
+       "w": [
+        "Im All ist es wärmer",
+        "Sie sind näher an den Sternen",
+        "Es ist billiger"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Nach wem ist das Hubble-Teleskop benannt?",
+       "a": "Nach dem Astronomen Edwin Hubble",
+       "w": [
+        "Nach einem Präsidenten der USA",
+        "Nach dem ersten Astronauten",
+        "Nach einer Stadt"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "Welchen Fehler mussten Astronauten 1993 an Hubble beheben?",
+      "a": "Einen falsch geschliffenen Hauptspiegel",
+      "w": [
+       "Eine kaputte Antenne",
+       "Ein Treibstoffleck",
+       "Defekte Solarmodule"
+      ],
+      "x": "Der Spiegel war mit einem Fehler von etwa 2 Mikrometern geschliffen, und die Bilder waren unscharf. Die Astronauten bauten eine Korrekturoptik ein, wie eine Brille.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "webb",
+     "e": "🟡",
+     "name": "Weltraumteleskop James Webb",
+     "fact": "Das James-Webb-Teleskop startete 2021. Sein 6,5 m großer goldener Spiegel besteht aus 18 Sechsecken, und es arbeitet 1,5 Millionen km von der Erde entfernt.",
+     "qs": [
+      {
+       "q": "Aus wie vielen Teilen besteht der Spiegel des Webb?",
+       "a": "18",
+       "w": [
+        "2",
+        "6",
+        "100"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Womit ist der Spiegel des Webb beschichtet?",
+       "a": "Mit Gold",
+       "w": [
+        "Mit Silber",
+        "Mit schwarzer Farbe",
+        "Er ist durchsichtig"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was schützt das James-Webb-Teleskop vor der Sonnenhitze?",
+       "a": "Ein Schild aus fünf Schichten",
+       "w": [
+        "Eine Schicht Eis",
+        "Der Schatten des Mondes",
+        "Eine Kuppel aus Eisen"
+       ],
+       "x": "Er ist so groß wie ein Tennisplatz. Auf einer Seite ist es heiß, auf der anderen kälter als minus 200 Grad.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "Welche Art von Licht sieht das James-Webb-Teleskop hauptsächlich?",
+      "a": "Infrarot",
+      "w": [
+       "Röntgenstrahlen",
+       "Ultraviolett",
+       "Radiowellen"
+      ],
+      "x": "Das Licht der ersten Galaxien wurde durch die Ausdehnung des Universums ins Infrarote „gedehnt“. Deshalb bleibt Webbs Spiegel kalt und hinter einem großen Schild vor der Sonne versteckt.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lunokhod",
+     "e": "🚙",
+     "name": "Lunochod 1",
+     "fact": "Lunochod 1 (UdSSR, 1970) war der erste Roboter der Welt, der auf einer anderen Welt herumfuhr. Er wurde von der Erde aus gesteuert.",
+     "qs": [
+      {
+       "q": "Wo fuhr Lunochod 1 herum?",
+       "a": "Auf dem Mond",
+       "w": [
+        "Auf dem Mars",
+        "Auf der Venus",
+        "In der Antarktis"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was war Lunochod 1?",
+       "a": "Das erste Planetenfahrzeug",
+       "w": [
+        "Der erste Satellit",
+        "Eine Raumstation",
+        "Eine Rakete"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie viele Räder hatte das sowjetische Mondauto Lunochod 1?",
+       "a": "Acht",
+       "w": [
+        "Vier",
+        "Sechs",
+        "Drei"
+       ],
+       "x": "Jedes Rad hatte seinen eigenen Motor, darum blieb es in zehn Monaten nicht stecken.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 32,
+     "qh": {
+      "q": "Wie wurde Lunochod 1 gesteuert?",
+      "a": "Fahrer auf der Erde schickten ihm Befehle",
+      "w": [
+       "Mit einem Autopiloten ohne Funkkontakt",
+       "Ein Kosmonaut steuerte ihn von innen",
+       "Mit einem Lochkartenprogramm"
+      ],
+      "x": "Ein Fahrerteam auf der Krim steuerte Lunochod 1 nach Fernsehbildern. Das Signal brauchte einige Sekunden zum Mond und zurück, deshalb war das Fahren sehr schwierig.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "curiosity",
+     "e": "🤖",
+     "name": "Rover Curiosity",
+     "fact": "Der Rover Curiosity, so groß wie ein Auto, erforscht seit 2012 den Mars. Er sucht nach Spuren von Wasser und lebensfreundlichen Bedingungen.",
+     "qs": [
+      {
+       "q": "Welchen Planeten erforscht Curiosity?",
+       "a": "Den Mars",
+       "w": [
+        "Die Venus",
+        "Den Jupiter",
+        "Den Merkur"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie groß ist der Rover Curiosity ungefähr?",
+       "a": "So groß wie ein Auto",
+       "w": [
+        "Wie ein Fußball",
+        "Wie ein Haus",
+        "Wie ein Flugzeug"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Womit verdampft der Marsrover Curiosity Steine aus der Ferne?",
+       "a": "Mit einem Laser",
+       "w": [
+        "Mit einem Hammer",
+        "Mit einer Lupe",
+        "Mit einer Taschenlampe"
+       ],
+       "x": "Das Gerät ChemCam schießt auf den Stein und erkennt am Lichtblitz, woraus er besteht.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "Wie landete Curiosity auf dem Mars?",
+      "a": "Ein „Himmelskran“ ließ ihn an Seilen herab",
+      "w": [
+       "Am Fallschirm direkt auf die Räder",
+       "In aufgeblasenen Airbags",
+       "Ein Pilot landete ihn"
+      ],
+      "x": "Der Rover wiegt fast eine Tonne, zu viel für Airbags. Eine Plattform mit Raketen schwebte über dem Boden, ließ den Rover an Seilen herab und flog davon.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "voyager",
+     "e": "📡",
+     "name": "Voyager 1",
+     "fact": "Voyager 1 fliegt seit 1977 und ist das entfernteste menschengemachte Objekt. Sie trägt eine Goldene Schallplatte mit Klängen und Musik der Erde.",
+     "qs": [
+      {
+       "q": "Welche Sonde ist am weitesten von der Erde entfernt?",
+       "a": "Voyager 1",
+       "w": [
+        "Hubble",
+        "Die ISS",
+        "Lunochod 1"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was trägt Voyager 1 für andere Zivilisationen mit?",
+       "a": "Eine goldene Schallplatte mit Klängen der Erde",
+       "w": [
+        "Die Flaggen aller Länder",
+        "Pflanzensamen",
+        "Einen Brief von Gagarin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Jahr startete Voyager 1?",
+       "a": "1977",
+       "w": [
+        "1957",
+        "1997",
+        "2007"
+       ],
+       "x": "Sie fliegt 17 Kilometer pro Sekunde, und ihr Signal braucht fast einen Tag zu uns.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "Was trägt Voyager für mögliche Außerirdische mit?",
+      "a": "Eine goldene Platte mit Klängen und Bildern der Erde",
+      "w": [
+       "Die Flaggen aller Länder und einen UN-Brief",
+       "Eine Kapsel mit menschlicher DNA",
+       "Eine Erdkarte mit den Hauptstädten"
+      ],
+      "x": "Die vergoldete Platte enthält Grüße in 55 Sprachen, Musik, Naturgeräusche und Bilder. Auf der Hülle steht, wie man sie abspielt und wo die Erde liegt.",
+      "lv": 2,
+      "o": 1
+     }
+    },
+    {
+     "id": "kourou",
+     "e": "🚀",
+     "name": "Weltraumbahnhof Kourou",
+     "fact": "Von Kourou in Französisch-Guayana starten die europäischen Ariane-Raketen. Der Weltraumbahnhof der ESA liegt nur rund 500 km nördlich des Äquators.",
+     "qs": [
+      {
+       "q": "In welchem Gebiet liegt der europäische Weltraumbahnhof Kourou?",
+       "a": "Französisch-Guayana",
+       "w": [
+        "Grönland",
+        "Kanarische Inseln",
+        "Island"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche europäischen Raketen starten in Kourou?",
+       "a": "Ariane",
+       "w": [
+        "Sojus-Apollo",
+        "Saturn V",
+        "Falcon 9"
+       ],
+       "x": "Französisch-Guayana in Südamerika gehört zu Frankreich und damit zur EU. Von dort startete 2021 auch das James-Webb-Teleskop auf einer Ariane 5.",
+       "lv": 2
+      },
+      {
+       "q": "Auf welchem Kontinent liegt der Weltraumbahnhof Kourou?",
+       "a": "In Südamerika",
+       "w": [
+        "In Afrika",
+        "In Europa",
+        "In Australien"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Warum starten viele Raketen in der Nähe des Äquators, etwa in Kourou?",
+      "a": "Dort gibt die Erddrehung zusätzlichen Schwung",
+      "w": [
+       "Dort scheint immer die Sonne",
+       "Dort ist die Luft dünner",
+       "Dort gibt es keine Schwerkraft"
+      ],
+      "x": "Nahe dem Äquator bewegt sich die Erdoberfläche am schnellsten, mit etwa 1600 km/h. Raketen, die nach Osten starten, bekommen diese Geschwindigkeit geschenkt und brauchen weniger Treibstoff.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Der Mond und seine Rätsel",
+   "items": [
+    {
+     "id": "farside",
+     "e": "🌗",
+     "name": "Rückseite des Mondes",
+     "fact": "Der Mond zeigt der Erde immer dieselbe Seite. Die Rückseite wurde zuerst 1959 von der sowjetischen Sonde Luna 3 fotografiert.",
+     "qs": [
+      {
+       "q": "In welchem Jahr wurde die Rückseite des Mondes zum ersten Mal fotografiert?",
+       "a": "1959",
+       "w": [
+        "1949",
+        "1969",
+        "1979"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche Sonde fotografierte zuerst die Rückseite des Mondes?",
+       "a": "Luna 3",
+       "w": [
+        "Apollo 8",
+        "Lunochod 1",
+        "Sond 5"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Warum kann man auf der Rückseite des Mondes gut ins All horchen?",
+       "a": "Funklärm der Erde fehlt dort",
+       "w": [
+        "Dort gibt es Luft",
+        "Dort ist es wärmer",
+        "Dort sind höhere Berge"
+       ],
+       "x": "Der Mond schirmt unsere Sender ab, darum träumt man dort von einem Radioteleskop.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "Welche Sonde landete als erste weich auf der Mondrückseite?",
+      "a": "Die chinesische Chang'e 4",
+      "w": [
+       "Die sowjetische Luna 24",
+       "Die amerikanische Surveyor 7",
+       "Die indische Chandrayaan-3"
+      ],
+      "x": "Chang'e 4 landete am 3. Januar 2019 auf der Rückseite und setzte den Rover Yutu-2 ab. Sie hielt Kontakt zur Erde über einen Relaissatelliten, weil man die Rückseite von der Erde nicht direkt sieht.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tides",
+     "e": "🌊",
+     "name": "Gezeiten",
+     "fact": "Die Gezeiten des Ozeans entstehen durch die Anziehung des Mondes und, schwächer, der Sonne. Die höchsten Gezeiten der Welt gibt es in der Bay of Fundy in Kanada: bis zu 16 m.",
+     "qs": [
+      {
+       "q": "Was verursacht hauptsächlich die Gezeiten?",
+       "a": "Die Anziehung des Mondes",
+       "w": [
+        "Der Wind",
+        "Der Umlauf der Erde um die Sonne",
+        "Unterwasservulkane"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie oft ist an den meisten Küsten pro Tag Flut?",
+       "a": "Zweimal",
+       "w": [
+        "Einmal",
+        "Viermal",
+        "Einmal pro Woche"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie heißt die besonders hohe Flut bei Neumond und Vollmond?",
+       "a": "Springflut",
+       "w": [
+        "Nippflut",
+        "Polarflut",
+        "Sommerflut"
+       ],
+       "x": "Sonne und Mond ziehen dann in einer Linie. Am schwächsten ist die Nipptide bei Halbmond.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "Wo gibt es die höchsten Gezeiten der Erde?",
+      "a": "In der Bay of Fundy in Kanada",
+      "w": [
+       "Im Weißen Meer",
+       "An der Küste der Bretagne",
+       "Im Cook Inlet in Alaska"
+      ],
+      "x": "In der Bay of Fundy zwischen Nova Scotia und New Brunswick beträgt der Unterschied zwischen Flut und Ebbe bis zu 16 m. Im Cook Inlet in Alaska sind es etwa 12 m. An der deutschen Nordseeküste sind es nur etwa 2–4 m, genug für das Wattenmeer.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moonwalkers",
+     "e": "👣",
+     "name": "Menschen auf dem Mond",
+     "fact": "Von 1969 bis 1972 betraten 12 Astronauten aus sechs Apollo-Missionen den Mond. Seitdem war niemand mehr dort.",
+     "qs": [
+      {
+       "q": "Wie viele Menschen waren schon auf dem Mond?",
+       "a": "12",
+       "w": [
+        "2",
+        "6",
+        "24"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welches NASA-Programm brachte Amerikaner zum Mond?",
+       "a": "Apollo",
+       "w": [
+        "Gemini",
+        "Mercury",
+        "Skylab"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Womit fuhren die Astronauten von Apollo 15 über den Mond?",
+       "a": "Mit einem Elektroauto",
+       "w": [
+        "Mit einem Fahrrad",
+        "Mit einem Schlitten",
+        "Mit einem Panzer"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "Wer war der letzte Mensch auf dem Mond?",
+      "a": "Eugene Cernan",
+      "w": [
+       "Buzz Aldrin",
+       "Alan Shepard",
+       "Jim Lovell"
+      ],
+      "x": "Der Kommandant von Apollo 17, Eugene Cernan, verließ als Letzter den Mond, am 14. Dezember 1972. Er schrieb die Initialen seiner Tochter in den Mondstaub. Lovell flog zweimal zum Mond, landete aber nie.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moonorigin",
+     "e": "💥",
+     "name": "Wie der Mond entstand",
+     "fact": "Nach der wichtigsten Theorie entstand der Mond vor 4,5 Milliarden Jahren, als ein marsgroßer Planet auf die junge Erde prallte. Dieser Planet heißt Theia.",
+     "qs": [
+      {
+       "q": "Wie entstand der Mond nach der wichtigsten Theorie?",
+       "a": "Aus den Trümmern eines Planeten, der mit der Erde zusammenstieß",
+       "w": [
+        "Die Erde fing ihn aus dem Asteroidengürtel",
+        "Er löste sich von der Sonne",
+        "Ein Komet brachte ihn"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie groß ist der Mond im Vergleich zur Erde?",
+       "a": "Etwa ein Viertel",
+       "w": [
+        "Etwa die Hälfte",
+        "Etwa ein Zehntel",
+        "Fast gleich groß"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was geschieht mit dem Abstand zwischen Erde und Mond?",
+       "a": "Er wächst 4 cm im Jahr",
+       "w": [
+        "Er sinkt 1 m im Jahr",
+        "Er bleibt gleich",
+        "Er wächst 1 km im Jahr"
+       ],
+       "x": "Die Gezeiten bremsen die Erde und schieben den Mond weg. Gemessen wird mit Lasern.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "Wie heißt der Planet, der auf die Erde geprallt sein und den Mond erschaffen haben soll?",
+      "a": "Theia",
+      "w": [
+       "Gaia",
+       "Phaeton",
+       "Nemesis"
+      ],
+      "x": "Im griechischen Mythos war Theia eine Titanin, die Mutter der Mondgöttin Selene. Phaeton war ein erdachter Planet, der zum Asteroidengürtel zerbrochen sein sollte, und Nemesis ein vermuteter Begleitstern der Sonne.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "moonlight",
+     "e": "🌕",
+     "name": "Mondlicht",
+     "fact": "Der Mond leuchtet nicht selbst: Er spiegelt das Sonnenlicht. Seine Oberfläche ist eigentlich so dunkel wie Asphalt und wirft nur etwa 12 % des Lichts zurück.",
+     "qs": [
+      {
+       "q": "Was ist nach dem Mond das hellste Objekt am Nachthimmel?",
+       "a": "Die Venus",
+       "w": [
+        "Sirius",
+        "Jupiter",
+        "Der Polarstern"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche Farbe hat die Mondoberfläche aus der Nähe?",
+       "a": "Dunkelgrau wie Asphalt",
+       "w": [
+        "Hellweiß wie Schnee",
+        "Gelb wie Sand",
+        "Rot wie der Mars"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Kann man nachts einen Regenbogen vom Mondlicht sehen?",
+       "a": "Ja, aber er ist blass",
+       "w": [
+        "Nein, nie",
+        "Ja, heller als am Tag",
+        "Nur auf dem Mond"
+       ],
+       "x": "Mondregenbögen sieht man an Wasserfällen bei Vollmond. Dem Auge erscheinen sie fast weiß.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "Wie heißt das schwache Leuchten des dunklen Mondteils, das vom Erdlicht kommt?",
+      "a": "Aschgraues Mondlicht (Erdschein)",
+      "w": [
+       "Zodiakallicht",
+       "Halo",
+       "Leuchtende Nachtwolken"
+      ],
+      "x": "Ist der Mond eine schmale Sichel, schimmert der Rest der Scheibe schwach: Ihn erreicht Sonnenlicht, das die Erde zurückwirft. Leonardo da Vinci erklärte das schon vor Jahrhunderten.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "lunar_water",
+     "e": "🧊",
+     "name": "Wasser auf dem Mond",
+     "fact": "Auf dem Mond gibt es keine Flüsse und Meere, aber in immer dunklen Kratern nahe den Polen liegt Wassereis. Die dunklen „Mondmeere“ sind erstarrte Lava.",
+     "qs": [
+      {
+       "q": "Was sind die dunklen „Meere“ des Mondes?",
+       "a": "Ebenen aus erstarrter Lava",
+       "w": [
+        "Ausgetrocknete Ozeane",
+        "Staubstürme",
+        "Schatten von Bergen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo fand man Wassereis auf dem Mond?",
+       "a": "In dunklen Kratern nahe den Polen",
+       "w": [
+        "Auf Berggipfeln",
+        "Im Meer der Ruhe",
+        "Unter den Fußspuren der Astronauten"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Woher kommt das Eis in den dunklen Mondkratern?",
+       "a": "Zum Teil von Kometen",
+       "w": [
+        "Aus Mondflüssen",
+        "Aus Wolken",
+        "Menschen brachten es"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "Wo landete Apollo 11 auf dem Mond?",
+      "a": "Im Meer der Ruhe",
+      "w": [
+       "Im Ozean der Stürme",
+       "Im Meer der Heiterkeit",
+       "Im Meer der Gefahren"
+      ],
+      "x": "Am 20. Juli 1969 landete die Eagle im Meer der Ruhe. Armstrong funkte: „Houston, hier Basis Tranquility. Der Adler ist gelandet.“",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Planeten aus der Nähe",
+   "items": [
+    {
+     "id": "marinervalley",
+     "e": "🏜️",
+     "name": "Valles Marineris",
+     "fact": "Valles Marineris auf dem Mars ist der größte Canyon des Sonnensystems: etwa 4000 km lang und bis zu 7 km tief.",
+     "qs": [
+      {
+       "q": "Auf welchem Planeten liegt Valles Marineris, der größte Canyon des Sonnensystems?",
+       "a": "Mars",
+       "w": [
+        "Merkur",
+        "Venus",
+        "Mond"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wievielmal länger als der Grand Canyon ist Valles Marineris?",
+       "a": "Etwa 10-mal",
+       "w": [
+        "Etwa 2-mal",
+        "Gleich lang",
+        "Etwa 100-mal"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie tief sind die Valles Marineris auf dem Mars?",
+       "a": "Rund 7 Kilometer",
+       "w": [
+        "Rund 100 Meter",
+        "Rund 70 Kilometer",
+        "Rund 1 Kilometer"
+       ],
+       "x": "Das ist fast viermal so tief wie der Grand Canyon.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Warum heißt Valles Marineris so?",
+      "a": "Nach der Sonde Mariner 9, die ihn entdeckte",
+      "w": [
+       "Nach den Seeleuten des Kolumbus",
+       "Nach dem römischen Meeresgott",
+       "Nach einem Astronomen namens Mariner"
+      ],
+      "x": "1971 umkreiste Mariner 9 als erste Sonde einen anderen Planeten und fotografierte fast den ganzen Mars. Der Canyon, den sie fand, bekam ihren Namen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "redplanet",
+     "e": "🟥",
+     "name": "Roter Mars",
+     "fact": "Mars ist rot wegen des Rosts: Sein Staub enthält viel Eisenoxid. Mars hat zwei kleine Monde, Phobos und Deimos.",
+     "qs": [
+      {
+       "q": "Wie lange dauert ein Tag auf dem Mars?",
+       "a": "Etwa 24 Stunden und 40 Minuten",
+       "w": [
+        "Etwa 10 Stunden",
+        "Etwa drei Erdtage",
+        "Etwa zwei Wochen"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie heißen die Marsmonde?",
+       "a": "Phobos und Deimos",
+       "w": [
+        "Io und Europa",
+        "Titan und Rhea",
+        "Charon und Nix"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was würde eine Waage von der Erde auf dem Mars bei einem 60 Kilo schweren Menschen anzeigen?",
+       "a": "Rund 23 Kilo",
+       "w": [
+        "Rund 60 Kilo",
+        "Rund 100 Kilo",
+        "Rund 5 Kilo"
+       ],
+       "x": "Die Schwerkraft auf dem Mars beträgt 38 Prozent der irdischen.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Was bedeuten die griechischen Namen der Marsmonde Phobos und Deimos?",
+      "a": "Furcht und Schrecken",
+      "w": [
+       "Licht und Dunkel",
+       "Tag und Nacht",
+       "Krieg und Frieden"
+      ],
+      "x": "Im Mythos waren Phobos und Deimos Söhne des Kriegsgottes Ares, den die Römer Mars nannten. Ihre Namen bedeuten „Furcht“ und „Schrecken“. Der US-Astronom Asaph Hall entdeckte sie 1877.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "venusday",
+     "e": "🔄",
+     "name": "Ein Tag auf der Venus",
+     "fact": "Die Venus dreht sich sehr langsam und rückwärts. Ihr Tag ist länger als ihr Jahr, und die Sonne geht dort im Westen auf.",
+     "qs": [
+      {
+       "q": "Auf welcher Seite geht auf der Venus die Sonne auf?",
+       "a": "Im Westen",
+       "w": [
+        "Im Osten",
+        "Im Norden",
+        "Gar nicht"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welcher Planet kommt der Erde am nächsten?",
+       "a": "Venus",
+       "w": [
+        "Mars",
+        "Merkur",
+        "Jupiter"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche sowjetischen Sonden landeten als erste auf der Venus und schickten Fotos?",
+       "a": "Die Venera-Sonden",
+       "w": [
+        "Die Vega-Sonden",
+        "Die Luna-Sonden",
+        "Die Mars-Sonden"
+       ],
+       "x": "1970 funkte Venera 7 als erste Sonde vom Boden, und 1975 schickte Venera 9 ein Bild.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Wie viele Erdtage dauert eine Drehung der Venus um ihre Achse?",
+      "a": "Etwa 243",
+      "w": [
+       "Etwa 24",
+       "Etwa 58",
+       "Etwa 365"
+      ],
+      "x": "Die Venus dreht sich in 243 Erdtagen um ihre Achse und umrundet die Sonne in 225. Ihr Tag ist länger als ihr Jahr. Merkur dreht sich in 58 Tagen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "io",
+     "e": "🌋",
+     "name": "Io",
+     "fact": "Io, ein Jupitermond, hat über 400 aktive Vulkane. Er ist der vulkanreichste Körper des Sonnensystems.",
+     "qs": [
+      {
+       "q": "Um welchen Planeten kreist der Vulkanmond Io?",
+       "a": "Jupiter",
+       "w": [
+        "Saturn",
+        "Mars",
+        "Neptun"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wofür ist der Jupitermond Io berühmt?",
+       "a": "Für Hunderte aktive Vulkane",
+       "w": [
+        "Für einen Ozean unter dem Eis",
+        "Für Ringe",
+        "Für Methanseen"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "An welches Essen erinnert der gefleckte Jupitermond Io?",
+       "a": "An eine Pizza",
+       "w": [
+        "An eine Melone",
+        "An einen Pfannkuchen",
+        "An einen Donut"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Was heizt das Innere des Jupitermonds Io?",
+      "a": "Jupiters Gezeiten, die ihn quetschen und dehnen",
+      "w": [
+       "Die Strahlung der nahen Sonne",
+       "Zerfallendes Uran im Inneren",
+       "Häufige Meteoriteneinschläge"
+      ],
+      "x": "Ios Bahn ist leicht gestreckt, deshalb wird die Anziehung des riesigen Jupiter ständig stärker und schwächer. Der Mond wird geknetet wie ein Ball in der Hand, und sein Inneres erhitzt sich durch Reibung.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "saturnmoons",
+     "e": "🪐",
+     "name": "Saturnmonde",
+     "fact": "Saturn hat über 270 bekannte Monde, mehr als jeder andere Planet. Aus Spalten des eisigen Enceladus schießt Wasser, und die Sonde Huygens landete 2005 auf Titan.",
+     "qs": [
+      {
+       "q": "Was schießt aus den Spalten des Saturnmonds Enceladus?",
+       "a": "Wasserdampf und Eis",
+       "w": [
+        "Lava",
+        "Flüssiges Methan",
+        "Sand"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welcher Planet hat die meisten bekannten Monde?",
+       "a": "Saturn",
+       "w": [
+        "Jupiter",
+        "Die Erde",
+        "Mars"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welcher Saturnmond sieht wegen eines Riesenkraters wie der Todesstern aus?",
+       "a": "Mimas",
+       "w": [
+        "Titan",
+        "Enceladus",
+        "Iapetus"
+       ],
+       "x": "Der Krater Herschel ist ein Drittel so breit wie Mimas. Das Foto entstand 1980, nach dem Film.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Auf welchem Saturnmond landete 2005 die Sonde Huygens?",
+      "a": "Titan",
+      "w": [
+       "Enceladus",
+       "Rhea",
+       "Mimas"
+      ],
+      "x": "Die europäische Sonde Huygens löste sich von der NASA-Sonde Cassini und landete am 14. Januar 2005 auf Titan. Es ist die fernste Landung der Geschichte.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "europa",
+     "e": "🧊",
+     "name": "Europa",
+     "fact": "Europa ist ein eisiger Jupitermond. Forscher vermuten unter dem dicken Eis einen Salzwasserozean, in dem es Leben geben könnte.",
+     "qs": [
+      {
+       "q": "Was verbirgt sich nach Ansicht der Forscher unter dem Eis des Jupitermonds Europa?",
+       "a": "Ein Ozean aus flüssigem Wasser",
+       "w": [
+        "Ein Kern aus flüssiger Lava",
+        "Ein leerer Hohlraum",
+        "Ein Methansumpf"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer entdeckte 1610 die vier großen Jupitermonde?",
+       "a": "Galileo Galilei",
+       "w": [
+        "Johannes Kepler",
+        "Nikolaus Kopernikus",
+        "Isaac Newton"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was bedeckt den Jupitermond Europa?",
+       "a": "Eis",
+       "w": [
+        "Lava",
+        "Sand",
+        "Wald"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Welcher Jupitermond ist der größte des Sonnensystems, größer als Merkur?",
+      "a": "Ganymed",
+      "w": [
+       "Europa",
+       "Kallisto",
+       "Io"
+      ],
+      "x": "Ganymed misst etwa 5270 km im Durchmesser, mehr als Merkur. Der Saturnmond Titan ist etwas kleiner. Ganymed ist der einzige Mond mit eigenem Magnetfeld.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Die Sterne und ihr Schicksal",
+   "items": [
+    {
+     "id": "redgiant",
+     "e": "🔴",
+     "name": "Roter Riese",
+     "fact": "Sterne altern. In 5 Milliarden Jahren wird sich die Sonne zu einem Roten Riesen aufblähen und dann zu einem kleinen Weißen Zwerg schrumpfen.",
+     "qs": [
+      {
+       "q": "Wozu wird die Sonne am Ende ihres Lebens nach Ansicht der Astronomen?",
+       "a": "Zu einem Weißen Zwerg",
+       "w": [
+        "Zu einem Schwarzen Loch",
+        "Zu einem Neutronenstern",
+        "Zu einer Supernova"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie alt ist die Sonne ungefähr?",
+       "a": "4,6 Milliarden Jahre",
+       "w": [
+        "46 Millionen Jahre",
+        "460 000 Jahre",
+        "46 Milliarden Jahre"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum sind Rote Riesen rot?",
+       "a": "Ihre Oberfläche ist kühler",
+       "w": [
+        "Sie sind verrostet",
+        "Sie sind uns nah",
+        "Sie sind sehr jung"
+       ],
+       "x": "Die Farbe eines Sterns hängt von der Temperatur ab: Rote sind am kühlsten, blaue am heißesten.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 48,
+     "qh": {
+      "q": "Welcher Rote Überriese im Orion könnte als Supernova explodieren?",
+      "a": "Beteigeuze",
+      "w": [
+       "Rigel",
+       "Aldebaran",
+       "Antares"
+      ],
+      "x": "Beteigeuze ist die Schulter des Orion. Er ist Hunderte Male größer als die Sonne und wurde 2019–2020 deutlich dunkler. Er könnte in den nächsten hunderttausend Jahren explodieren.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "supernova",
+     "e": "🎆",
+     "name": "Supernova",
+     "fact": "Eine Supernova ist die Explosion eines riesigen Sterns. Einige Wochen lang leuchtet sie heller als eine ganze Galaxie. 1054 sah man so einen Blitz am Taghimmel, heute ist dort der Krebsnebel.",
+     "qs": [
+      {
+       "q": "Was ist eine Supernova?",
+       "a": "Die Explosion eines riesigen Sterns",
+       "w": [
+        "Die Geburt eines Planeten",
+        "Ein neuer Komet",
+        "Ein abstürzender Satellit"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was blieb dort, wo 1054 eine Supernova explodierte?",
+       "a": "Der Krebsnebel",
+       "w": [
+        "Der Orionnebel",
+        "Die Andromedagalaxie",
+        "Ein Saturnring"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welches Metall entsteht vermutlich, wenn Neutronensterne zusammenstoßen?",
+       "a": "Gold",
+       "w": [
+        "Lithium",
+        "Aluminium",
+        "Natrium"
+       ],
+       "x": "2017 beobachtete man so einen Zusammenstoß und fand Spuren schwerer Elemente.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 49,
+     "qh": {
+      "q": "Was bleibt nach der Explosion eines sehr massereichen Sterns außer einer Gaswolke übrig?",
+      "a": "Ein Neutronenstern oder ein Schwarzes Loch",
+      "w": [
+       "Ein Weißer Zwerg oder ein Roter Riese",
+       "Ein neues Planetensystem",
+       "Ein Doppelstern oder ein Komet"
+      ],
+      "x": "Der Kern der massereichsten Sterne stürzt zu einem stadtgroßen Neutronenstern oder zu einem Schwarzen Loch zusammen. Weiße Zwerge entstehen aus Sternen wie der Sonne, die nicht explodieren.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "proxima",
+     "e": "⭐",
+     "name": "Proxima Centauri",
+     "fact": "Proxima Centauri ist der sonnennächste Stern. Er ist 4,2 Lichtjahre entfernt: Sein Licht braucht über vier Jahre bis zu uns.",
+     "qs": [
+      {
+       "q": "Welcher Stern ist der Erde am nächsten?",
+       "a": "Die Sonne",
+       "w": [
+        "Proxima Centauri",
+        "Sirius",
+        "Der Polarstern"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt der sonnennächste Stern?",
+       "a": "Proxima Centauri",
+       "w": [
+        "Sirius",
+        "Wega",
+        "Beteigeuze"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie viele Lichtjahre ist der Stern Proxima Centauri etwa entfernt?",
+       "a": "Gut vier",
+       "w": [
+        "Knapp eins",
+        "Rund vierzig",
+        "Rund tausend"
+       ],
+       "x": "Unsere schnellsten Raumsonden bräuchten für so eine Strecke Zehntausende Jahre.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 50,
+     "qh": {
+      "q": "Was ist ein Lichtjahr?",
+      "a": "Die Strecke, die Licht in einem Jahr zurücklegt",
+      "w": [
+       "Die Zeit, die die Erde für einen Sonnenumlauf braucht",
+       "Ein Jahr auf dem hellsten Stern",
+       "Das Alter des Sonnenlichts"
+      ],
+      "x": "Ein Lichtjahr misst eine Entfernung, keine Zeit: etwa 9,5 Billionen km. Sonnenlicht erreicht die Erde in 8 Minuten, das von Proxima Centauri in 4,2 Jahren.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "constellations",
+     "e": "✨",
+     "name": "Sternbilder",
+     "fact": "Der Himmel ist in 88 Sternbilder eingeteilt. Das bekannteste Muster am Nordhimmel ist der Große Wagen: sieben Sterne im Großen Bären.",
+     "qs": [
+      {
+       "q": "Welche Gruppe aus sieben Sternen am Nordhimmel sieht wie ein Wagen aus?",
+       "a": "Der Große Wagen im Großen Bären",
+       "w": [
+        "Orion",
+        "Kassiopeia",
+        "Leier"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Sternbilder hat die moderne Himmelskarte?",
+       "a": "88",
+       "w": [
+        "12",
+        "48",
+        "100"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welcher Jäger trägt am Winterhimmel einen Gürtel aus drei Sternen?",
+       "a": "Orion",
+       "w": [
+        "Perseus",
+        "Herkules",
+        "Kassiopeia"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Auf welchen Stern zeigen die beiden hinteren Kastensterne des Großen Wagens?",
+      "a": "Auf den Polarstern",
+      "w": [
+       "Auf Sirius",
+       "Auf Wega",
+       "Auf Arktur"
+      ],
+      "x": "Zieh eine Linie durch die beiden hinteren Kastensterne (Dubhe und Merak) und verlängere sie etwa fünfmal: Du landest beim Polarstern, der den Norden zeigt.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "pulsar",
+     "e": "💫",
+     "name": "Pulsar",
+     "fact": "Pulsare sind Neutronensterne, die sich sehr schnell drehen. Sie senden Strahlen aus wie ein Leuchtturm. Den ersten Pulsar entdeckte 1967 die Doktorandin Jocelyn Bell.",
+     "qs": [
+      {
+       "q": "Was ist ein Pulsar?",
+       "a": "Ein sehr schnell rotierender Neutronenstern",
+       "w": [
+        "Ein pulsierender Komet",
+        "Ein Stern, der einmal im Jahr wächst und schrumpft",
+        "Das Herz einer Galaxie"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welchen Scherznamen bekam der erste Pulsar, als man an Außerirdische dachte?",
+       "a": "LGM-1, „Kleine grüne Männchen“",
+       "w": [
+        "ET-1, „Außerirdischer“",
+        "X-1, „Unbekannt“",
+        "WOW-1, „das Wow!-Signal“"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Mit welchem Bauwerk am Meer vergleicht man einen Pulsar?",
+       "a": "Mit einem Leuchtturm",
+       "w": [
+        "Mit einem Bootssteg",
+        "Mit einem Anker",
+        "Mit einem Staudamm"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 52,
+     "qh": {
+      "q": "Wer entdeckte 1967 den ersten Pulsar?",
+      "a": "Die Doktorandin Jocelyn Bell",
+      "w": [
+       "Stephen Hawking",
+       "Carl Sagan",
+       "Edwin Hubble"
+      ],
+      "x": "Jocelyn Bell bemerkte seltsame regelmäßige Pulse in den Aufzeichnungen eines Radioteleskops. Den Nobelpreis 1974 für die Entdeckung bekam ihr Doktorvater Antony Hewish, was viele ungerecht fanden.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "exoplanet",
+     "e": "🪐",
+     "name": "Exoplaneten",
+     "fact": "Exoplaneten sind Planeten, die um andere Sterne kreisen. Der erste um einen sonnenähnlichen Stern wurde 1995 gefunden. Heute kennt man über fünftausend.",
+     "qs": [
+      {
+       "q": "Wie heißen Planeten, die um andere Sterne kreisen?",
+       "a": "Exoplaneten",
+       "w": [
+        "Asteroiden",
+        "Zwerge",
+        "Quasare"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie viele Exoplaneten kannte man in den 2020er-Jahren ungefähr?",
+       "a": "Über fünftausend",
+       "w": [
+        "Etwa zehn",
+        "Etwa hundert",
+        "Keinen"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie findet man Planeten bei anderen Sternen am häufigsten?",
+       "a": "Das Sternenlicht wird schwächer",
+       "w": [
+        "Durch Funksprüche von dort",
+        "An der Farbe des Himmels ringsum",
+        "An ihren Vulkanen"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Um welchen Stern fand man 1995 den ersten Planeten eines sonnenähnlichen Sterns?",
+      "a": "51 Pegasi",
+      "w": [
+       "Alpha Centauri",
+       "Sirius",
+       "Wega"
+      ],
+      "x": "Michel Mayor und Didier Queloz fanden einen Planeten um den Stern 51 Pegasi und bekamen 2019 den Nobelpreis. Es war ein heißer Gasriese, der seinen Stern in 4 Tagen umrundet.",
+      "lv": 4
+     }
+    }
+   ]
+  }
+ ]
+}

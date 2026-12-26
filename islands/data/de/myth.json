@@ -1,0 +1,3008 @@
+{
+ "lessons": [
+  {
+   "title": "Götter des Olymp",
+   "items": [
+    {
+     "id": "zeus",
+     "e": "⚡",
+     "name": "Zeus",
+     "fact": "Zeus war der König der griechischen Götter, Herr über Himmel und Donner. Er lebte auf dem Olymp und stürzte seinen Vater, den Titanen Kronos.",
+     "qs": [
+      {
+       "q": "Welche Waffe benutzte Zeus?",
+       "a": "Den Blitz",
+       "w": [
+        "Einen Dreizack",
+        "Einen Bogen",
+        "Einen Hammer"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wen stürzte Zeus, um König der Götter zu werden?",
+       "a": "Seinen Vater Kronos",
+       "w": [
+        "Seinen Bruder Hades",
+        "Den Riesen Typhon",
+        "Den Kriegsgott Ares"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie hieß die Frau des Zeus?",
+       "a": "Hera",
+       "w": [
+        "Aphrodite",
+        "Demeter",
+        "Artemis"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "Wie wollte Kronos seine Kinder loswerden?",
+      "a": "Er verschlang sie gleich nach der Geburt",
+      "w": [
+       "Er warf sie ins Meer",
+       "Er versteckte sie unter der Erde",
+       "Er verwandelte sie in Stein"
+      ],
+      "x": "Kronos hörte, dass ein Sohn ihn stürzen würde, und verschlang darum seine Kinder. Seine Frau Rhea gab ihm statt Zeus einen in Tuch gewickelten Stein, und der erwachsene Zeus zwang den Vater, die Geschwister wieder herauszugeben.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "poseidon",
+     "e": "🔱",
+     "name": "Poseidon",
+     "fact": "Poseidon, der Bruder des Zeus, war der Gott des Meeres. Mit einem Schlag seines Dreizacks löste er Stürme und Erdbeben aus.",
+     "qs": [
+      {
+       "q": "Welche Waffe benutzte Poseidon?",
+       "a": "Einen Dreizack",
+       "w": [
+        "Einen Blitz",
+        "Einen Speer",
+        "Einen Tarnhelm"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie nannten die Römer Poseidon?",
+       "a": "Neptun",
+       "w": [
+        "Jupiter",
+        "Pluto",
+        "Mars"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Tier schuf Poseidon den Mythen nach?",
+       "a": "Das Pferd",
+       "w": [
+        "Den Delfin",
+        "Den Stier",
+        "Den Adler"
+       ],
+       "x": "Darum opferte man ihm Pferde. Delfine waren seine Boten.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "Was schenkte Poseidon den Athenern im Wettstreit mit Athene?",
+      "a": "Eine Salzwasserquelle",
+      "w": [
+       "Ein Pferd",
+       "Ein Schiff",
+       "Eine Perle"
+      ],
+      "x": "Die Götter stritten, wem die Stadt gehören sollte. Poseidon schlug mit dem Dreizack auf den Fels der Akropolis, und eine Salzwasserquelle sprudelte; Athene ließ einen Ölbaum wachsen. Das Volk wählte den Ölbaum. In anderen Fassungen schenkte Poseidon ein Pferd.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "athena",
+     "e": "🦉",
+     "name": "Athene",
+     "fact": "Athene war die Göttin der Weisheit und des gerechten Krieges. Sie entsprang dem Kopf des Zeus, schon in voller Rüstung.",
+     "qs": [
+      {
+       "q": "Woraus wurde Athene geboren?",
+       "a": "Aus dem Kopf des Zeus",
+       "w": [
+        "Aus dem Meeresschaum",
+        "Aus einer Eiche",
+        "Aus einer Wolke"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher Vogel ist das Symbol der Athene?",
+       "a": "Die Eule",
+       "w": [
+        "Der Adler",
+        "Der Pfau",
+        "Die Taube"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was schenkte Athene den Athenern und gewann damit den Wettstreit?",
+       "a": "Einen Ölbaum",
+       "w": [
+        "Ein Pferd",
+        "Eine Quelle",
+        "Ein Schwert"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "Wie heißt der Haupttempel der Athene auf der Akropolis?",
+      "a": "Parthenon",
+      "w": [
+       "Pantheon",
+       "Akropolis",
+       "Kolosseum"
+      ],
+      "x": "Der Parthenon, „Tempel der Jungfrau“, wurde im 5. Jahrhundert v. Chr. für Athena Parthenos erbaut. Darin stand eine riesige Statue der Göttin aus Gold und Elfenbein, ein Werk des Phidias.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "hermes",
+     "e": "🪽",
+     "name": "Hermes",
+     "fact": "Hermes war der Götterbote mit geflügelten Sandalen. Er beschützte Reisende, Händler und Schlitzohren.",
+     "qs": [
+      {
+       "q": "Was trug Hermes an den Füßen?",
+       "a": "Geflügelte Sandalen",
+       "w": [
+        "Goldene Stiefel",
+        "Eiserne Schuhe",
+        "Nichts, er ging barfuß"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wen beschützte Hermes?",
+       "a": "Reisende und Händler",
+       "w": [
+        "Schmiede",
+        "Seeleute",
+        "Ärzte"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie hieß Hermes bei den Römern?",
+       "a": "Merkur",
+       "w": [
+        "Mars",
+        "Jupiter",
+        "Vulcanus"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "Was erfand Hermes an seinem ersten Lebenstag?",
+      "a": "Eine Leier aus einem Schildkrötenpanzer",
+      "w": [
+       "Die erste Münze",
+       "Das Alphabet",
+       "Das Schiffssegel"
+      ],
+      "x": "Der kleine Hermes kletterte aus der Wiege, spannte Saiten über einen Schildkrötenpanzer und baute eine Leier. Am selben Tag stahl er Apollons Rinder und schenkte ihm zur Versöhnung die Leier.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hades",
+     "e": "💀",
+     "name": "Hades",
+     "fact": "Hades, der Bruder des Zeus, herrschte über die Unterwelt. Sein Reich bewachte Kerberos, ein dreiköpfiger Hund.",
+     "qs": [
+      {
+       "q": "Wie hieß der Hund, der die Unterwelt bewachte?",
+       "a": "Kerberos",
+       "w": [
+        "Orthos",
+        "Ladon",
+        "Pegasus"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welchen Fluss mussten die Seelen überqueren, um in die Unterwelt zu gelangen?",
+       "a": "Den Styx",
+       "w": [
+        "Den Nil",
+        "Den Euphrat",
+        "Den Rubikon"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was machte Hades unsichtbar?",
+       "a": "Ein Helm",
+       "w": [
+        "Ein Mantel",
+        "Ein Ring",
+        "Ein Schwert"
+       ],
+       "x": "Die Zyklopen schenkten ihn ihm. Perseus lieh ihn sich, um den Gorgonen zu entkommen.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "Wer brachte die Seelen über den Fluss, und was verlangte er?",
+      "a": "Charon, eine Münze",
+      "w": [
+       "Hermes, ein Stück Brot",
+       "Kerberos, einen Knochen",
+       "Hades, eine Haarlocke"
+      ],
+      "x": "Der Fährmann Charon wurde mit einem Obolus bezahlt, einer kleinen Münze, die man dem Toten in den Mund legte. Ohne Bezahlung irrte die Seele Hunderte Jahre am Ufer umher.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "prometheus",
+     "e": "🔥",
+     "name": "Prometheus",
+     "fact": "Der Titan Prometheus stahl den Göttern das Feuer und gab es den Menschen. Dafür ließ Zeus ihn an einen Felsen schmieden.",
+     "qs": [
+      {
+       "q": "Was stahl Prometheus den Göttern für die Menschen?",
+       "a": "Das Feuer",
+       "w": [
+        "Das Wasser",
+        "Das Gold",
+        "Die Unsterblichkeit"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie bestrafte Zeus den Prometheus?",
+       "a": "Er ließ ihn an einen Felsen ketten, wo ein Adler ihn heimsuchte",
+       "w": [
+        "Er verwandelte ihn in Stein",
+        "Er warf ihn ins Meer",
+        "Er verbannte ihn ans Ende der Welt"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer befreite Prometheus?",
+       "a": "Herakles",
+       "w": [
+        "Theseus",
+        "Hermes",
+        "Jason"
+       ],
+       "x": "Er erschoss den Adler und zerbrach die Ketten. Zeus ließ es zu, weil es den Ruhm seines Sohnes mehrte.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "Wo wurde Prometheus laut Mythos angekettet?",
+      "a": "Im Kaukasus",
+      "w": [
+       "Auf dem Olymp",
+       "Auf Kreta",
+       "In den Alpen"
+      ],
+      "x": "Prometheus wurde an einen Felsen im Kaukasus gekettet, und jeden Tag fraß ein Adler von seiner Leber, die nachts nachwuchs. Herakles befreite ihn.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Helden Griechenlands",
+   "items": [
+    {
+     "id": "heracles",
+     "e": "🦁",
+     "name": "Herakles",
+     "fact": "Herakles, bei den Römern Herkules, war ein Sohn des Zeus und der stärkste aller Helden. Für König Eurystheus vollbrachte er zwölf Arbeiten.",
+     "qs": [
+      {
+       "q": "Wie viele Arbeiten vollbrachte Herakles?",
+       "a": "Zwölf",
+       "w": [
+        "Sieben",
+        "Zehn",
+        "Dreizehn"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wessen Fell trug Herakles?",
+       "a": "Das des Nemeischen Löwen",
+       "w": [
+        "Das des Kalydonischen Ebers",
+        "Das des Kretischen Stiers",
+        "Das der Lernäischen Hydra"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was erwürgte Herakles schon in der Wiege?",
+       "a": "Zwei Schlangen",
+       "w": [
+        "Zwei Wölfe",
+        "Einen Skorpion",
+        "Einen Adler"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "Wie reinigte Herakles die Ställe des Augias an einem einzigen Tag?",
+      "a": "Er leitete zwei Flüsse hindurch",
+      "w": [
+       "Er zündete sie an",
+       "Er rief die Kentauren zu Hilfe",
+       "Er brachte die Pferde woandershin"
+      ],
+      "x": "Herakles brach Lücken in die Mauern und leitete die Flüsse Alpheios und Peneios durch die Ställe. Das Wasser schwemmte dreißig Jahre Mist fort.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "odysseus",
+     "e": "⛵",
+     "name": "Odysseus",
+     "fact": "Odysseus, bei den Römern Ulixes, war der listige König von Ithaka. Er hatte die Idee mit dem Trojanischen Pferd und brauchte zehn Jahre für die Heimreise.",
+     "qs": [
+      {
+       "q": "Wie viele Jahre brauchte Odysseus für die Heimreise von Troja?",
+       "a": "Zehn",
+       "w": [
+        "Zwei",
+        "Vierzig",
+        "Hundert"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was ersann Odysseus, um Troja einzunehmen?",
+       "a": "Ein hölzernes Pferd",
+       "w": [
+        "Einen Tunnel unter den Mauern",
+        "Einen Belagerungsturm auf Rädern",
+        "Die Brunnen der Stadt zu vergiften"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Von welcher Insel war Odysseus König?",
+       "a": "Von Ithaka",
+       "w": [
+        "Von Kreta",
+        "Von Rhodos",
+        "Von Lesbos"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 7,
+     "qh": {
+      "q": "Welchen Namen nannte Odysseus dem Zyklopen Polyphem?",
+      "a": "„Niemand“",
+      "w": [
+       "„Sohn des Zeus“",
+       "„Wanderer“",
+       "„Hirte“"
+      ],
+      "x": "Als der geblendete Polyphem schrie: „Niemand tut mir etwas!“, dachten die anderen Zyklopen, alles sei in Ordnung, und kamen nicht.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "theseus",
+     "e": "🐂",
+     "name": "Theseus",
+     "fact": "Theseus tötete den Minotaurus im Labyrinth auf Kreta und fand mit dem Faden der Ariadne den Ausgang.",
+     "qs": [
+      {
+       "q": "Wen tötete Theseus im Labyrinth?",
+       "a": "Den Minotaurus",
+       "w": [
+        "Die Medusa",
+        "Die Hydra",
+        "Die Chimäre"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was half Theseus aus dem Labyrinth?",
+       "a": "Der Faden der Ariadne",
+       "w": [
+        "Ein Plan des Daidalos",
+        "Ein Glühwürmchen",
+        "Die Stimme seines Vaters"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Segel vergaß Theseus auf der Heimfahrt zu setzen?",
+       "a": "Das weiße",
+       "w": [
+        "Das schwarze",
+        "Das rote",
+        "Das goldene"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 8,
+     "qh": {
+      "q": "Warum heißt die Ägäis laut Mythos so?",
+      "a": "König Aigeus stürzte sich hinein, als er ein schwarzes Segel sah",
+      "w": [
+       "Dort sank das Schiff des Aigeus",
+       "Aigeus überquerte sie als Erster",
+       "So hieß ihr Gott"
+      ],
+      "x": "Theseus versprach dem Vater, bei glücklicher Heimkehr ein weißes Segel zu hissen, vergaß es aber. Aigeus sah das schwarze Segel und stürzte sich vor Kummer ins Meer.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "perseus",
+     "e": "🪞",
+     "name": "Perseus",
+     "fact": "Perseus schlug der Gorgone Medusa den Kopf ab, während er ihr Spiegelbild im Schild betrachtete.",
+     "qs": [
+      {
+       "q": "Wessen Blick verwandelte Menschen in Stein?",
+       "a": "Der der Gorgone Medusa",
+       "w": [
+        "Der einer Sirene",
+        "Der der Sphinx",
+        "Der einer Harpyie"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie entging Perseus dem Blick der Medusa?",
+       "a": "Er sah ihr Spiegelbild im Schild an",
+       "w": [
+        "Er verband sich die Augen",
+        "Er griff nachts an",
+        "Er blendete sie mit einer Fackel"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wen rettete Perseus vor einem Meeresungeheuer?",
+       "a": "Andromeda",
+       "w": [
+        "Ariadne",
+        "Helena",
+        "Medea"
+       ],
+       "x": "Sie war an einen Felsen gekettet, weil ihre Mutter Kassiopeia geprahlt hatte. Heute sind alle drei Sternbilder.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 9,
+     "qh": {
+      "q": "Wer entstand laut Mythos aus dem Blut der Medusa?",
+      "a": "Das Flügelpferd Pegasus",
+      "w": [
+       "Kerberos",
+       "Der Phönix",
+       "Der Kentaur Chiron"
+      ],
+      "x": "Als Perseus der Medusa den Kopf abschlug, entsprangen ihrem Blut das Flügelpferd Pegasus und der Riese Chrysaor.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "achilles",
+     "e": "🛡️",
+     "name": "Achilles",
+     "fact": "Achilles war der größte Krieger des Trojanischen Krieges. Seine Mutter tauchte ihn in den Styx und machte ihn am ganzen Körper unverwundbar, außer an der Ferse.",
+     "qs": [
+      {
+       "q": "Wo lag die einzige verwundbare Stelle des Achilles?",
+       "a": "An der Ferse",
+       "w": [
+        "Im Nacken",
+        "Unter dem linken Arm",
+        "Am Knie"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Krieg kämpfte Achilles?",
+       "a": "Im Trojanischen Krieg",
+       "w": [
+        "Im Peloponnesischen Krieg",
+        "Im Krieg gegen Persien",
+        "Im Kampf der Götter gegen die Titanen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie wollte die Mutter Achilles vor dem Krieg verstecken?",
+       "a": "Sie kleidete ihn als Mädchen",
+       "w": [
+        "Sie brachte ihn in eine Höhle",
+        "Sie machte ihn zum Fisch",
+        "Sie ließ ihn schlafen"
+       ],
+       "x": "Odysseus legte den Mädchen Schmuck und ein Schwert hin. Achilles griff zum Schwert und verriet sich.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "Wessen Pfeil tötete laut Mythos Achilles?",
+      "a": "Der des Paris",
+      "w": [
+       "Der des Hektor",
+       "Der des Odysseus",
+       "Der des Ajax"
+      ],
+      "x": "Achilles tötete Hektor, und dessen Bruder Paris traf ihn mit einem von Apollon gelenkten Pfeil in die Ferse. Homers Ilias endet vor dem Tod des Achilles.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "jason",
+     "e": "🐏",
+     "name": "Jason",
+     "fact": "Jason und die Argonauten segelten auf der Suche nach dem Goldenen Vlies nach Kolchis am Ostufer des Schwarzen Meeres.",
+     "qs": [
+      {
+       "q": "Was suchten die Argonauten?",
+       "a": "Das Goldene Vlies",
+       "w": [
+        "Die Äpfel der Hesperiden",
+        "Den Heiligen Gral",
+        "Das Feuer der Götter"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie hieß Jasons Schiff?",
+       "a": "Argo",
+       "w": [
+        "Pegasus",
+        "Nautilus",
+        "Odyssee"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Zauberin half Jason?",
+       "a": "Medea",
+       "w": [
+        "Kirke",
+        "Kassandra",
+        "Pythia"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 11,
+     "qh": {
+      "q": "Wo lag Kolchis, wohin Jason segelte?",
+      "a": "Im heutigen Georgien",
+      "w": [
+       "Auf Kreta",
+       "In Ägypten",
+       "Auf Sizilien"
+      ],
+      "x": "Kolchis war ein antikes Königreich am Ostufer des Schwarzen Meeres, im Westen des heutigen Georgien. Dort herrschte König Aietes, der Vater der Zauberin Medea.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Skandinavien",
+   "items": [
+    {
+     "id": "odin",
+     "e": "👁️",
+     "name": "Odin",
+     "fact": "Odin war der oberste Gott der Nordgermanen. Er gab ein Auge für einen Schluck aus dem Brunnen der Weisheit.",
+     "qs": [
+      {
+       "q": "Was gab Odin für die Weisheit hin?",
+       "a": "Ein Auge",
+       "w": [
+        "Eine Hand",
+        "Seinen Hammer",
+        "Sein Pferd"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie hießen Odins zwei Raben?",
+       "a": "Hugin und Munin",
+       "w": [
+        "Freyr und Freyja",
+        "Geri und Freki",
+        "Sköll und Hati"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie erfuhr Odin das Geheimnis der Runen?",
+       "a": "Er hing neun Nächte an einem Baum",
+       "w": [
+        "Er stahl sie einem Drachen",
+        "Er las sie im Buch der Riesen",
+        "Er gewann sie beim Schach"
+       ],
+       "x": "Er verletzte sich mit dem Speer und hing ohne Essen und Trinken an Yggdrasil, bis sich die Runen zeigten.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "Wie viele Beine hatte Sleipnir, Odins Pferd?",
+      "a": "Acht",
+      "w": [
+       "Vier",
+       "Sechs",
+       "Zwölf"
+      ],
+      "x": "Sleipnir war das schnellste Pferd aller Welten; es galoppierte durch den Himmel und bis ins Totenreich. Geri und Freki waren Odins Wölfe, Hugin und Munin seine Raben.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "thor",
+     "e": "🔨",
+     "name": "Thor",
+     "fact": "Thor war der Donnergott mit dem Hammer Mjölnir. Der Hammer kehrte immer in seine Hand zurück.",
+     "qs": [
+      {
+       "q": "Wie hieß Thors Hammer?",
+       "a": "Mjölnir",
+       "w": [
+        "Gungnir",
+        "Gram",
+        "Tyrfing"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher deutsche Wochentag ist nach Thor, auf Deutsch Donar, benannt?",
+       "a": "Donnerstag",
+       "w": [
+        "Dienstag",
+        "Freitag",
+        "Samstag"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was geschah mit Thors Hammer nach dem Wurf?",
+       "a": "Er kehrte in die Hand zurück",
+       "w": [
+        "Er verschwand für immer",
+        "Er schmolz",
+        "Er explodierte"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "Was zog Thors Wagen?",
+      "a": "Zwei Ziegenböcke",
+      "w": [
+       "Zwei Wölfe",
+       "Ein achtbeiniges Pferd",
+       "Zwei Katzen"
+      ],
+      "x": "Thors Wagen wurde von Böcken gezogen. Er konnte sie abends essen und morgens mit dem Hammer aus den Knochen wieder lebendig machen. Katzen zogen den Wagen der Göttin Freyja.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "loki",
+     "e": "🦊",
+     "name": "Loki",
+     "fact": "Loki war der listige Gott, der den Göttern mal half und mal schadete. Er konnte sich in jedes Tier verwandeln.",
+     "qs": [
+      {
+       "q": "Wofür ist Loki berühmt?",
+       "a": "Für List und Streiche",
+       "w": [
+        "Für seine Kraft",
+        "Für seine Weisheit",
+        "Für seine schöne Stimme"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie war der Riesenwolf Fenrir mit Loki verwandt?",
+       "a": "Er war sein Sohn",
+       "w": [
+        "Sein Bruder",
+        "Sein Vater",
+        "Sein Diener"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Worin verwandelte sich Loki, um ein achtbeiniges Pferd zu gebären?",
+       "a": "In eine Stute",
+       "w": [
+        "In eine Wölfin",
+        "In einen Lachs",
+        "In eine Krähe"
+       ],
+       "x": "Er lockte den Hengst eines Baumeisters weg, damit eine Mauer nicht rechtzeitig fertig wurde. So kam Sleipnir zur Welt.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "Wie brachte Loki den lichten Gott Balder zu Tode?",
+      "a": "Er gab einem blinden Gott einen Mistelpfeil",
+      "w": [
+       "Er vergiftete ihn mit Met",
+       "Er stieß ihn von der Regenbogenbrücke",
+       "Er schickte ihm eine Schlange"
+      ],
+      "x": "Alle Lebewesen schworen, Balder nicht zu verletzen, nur die junge Mistel nicht. Loki machte daraus einen Pfeil und gab ihn dem blinden Gott Höd, der schoss.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "yggdrasil",
+     "e": "🌳",
+     "name": "Yggdrasil",
+     "fact": "Yggdrasil ist der Weltenbaum der Nordgermanen. Seine Äste und Wurzeln verbinden neun Welten.",
+     "qs": [
+      {
+       "q": "Was ist Yggdrasil?",
+       "a": "Der Weltenbaum",
+       "w": [
+        "Das Schiff der Götter",
+        "Odins Schwert",
+        "Ein Eisriese"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie viele Welten verbindet Yggdrasil?",
+       "a": "Neun",
+       "w": [
+        "Drei",
+        "Sieben",
+        "Zwölf"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was für ein Baum ist der Weltenbaum Yggdrasil?",
+       "a": "Eine Esche",
+       "w": [
+        "Eine Eiche",
+        "Eine Birke",
+        "Eine Fichte"
+       ],
+       "x": "Unter den Wurzeln liegen drei Quellen, in den Zweigen sitzt ein Adler, und der Drache Nidhögg nagt an den Wurzeln.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "Welches Tier läuft an Yggdrasil auf und ab und überbringt Beleidigungen?",
+      "a": "Das Eichhörnchen Ratatöskr",
+      "w": [
+       "Der Hirsch Eikthyrnir",
+       "Die Schlange Nidhögg",
+       "Ein namenloser Adler"
+      ],
+      "x": "Das Eichhörnchen Ratatöskr flitzt zwischen dem Adler im Wipfel und dem Drachen Nidhögg an den Wurzeln hin und her und trägt die Beleidigungen des einen zum anderen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "valhalla",
+     "e": "🏛️",
+     "name": "Walhall",
+     "fact": "Walhall ist Odins Halle, in die die Walküren die im Kampf gefallenen Helden bringen.",
+     "qs": [
+      {
+       "q": "Wer bringt gefallene Krieger nach Walhall?",
+       "a": "Die Walküren",
+       "w": [
+        "Die Raben",
+        "Die Zwerge",
+        "Die Riesen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Womit ist das Dach von Walhall laut Mythos gedeckt?",
+       "a": "Mit Schilden",
+       "w": [
+        "Mit Gold",
+        "Mit Blättern",
+        "Mit Fellen"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wessen Halle war Walhall?",
+       "a": "Die von Odin",
+       "w": [
+        "Die von Thor",
+        "Die von Loki",
+        "Die von Freya"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "Was essen die Krieger in Walhall jeden Abend?",
+      "a": "Einen Eber, der am nächsten Tag wieder lebt",
+      "w": [
+       "Goldenes Weizenbrot",
+       "Äpfel der Jugend",
+       "Fische aus dem Fluss der Zeit"
+      ],
+      "x": "Der Koch kocht den Eber Sæhrímnir, und am Morgen ist er wieder heil. Tagsüber kämpfen die Krieger gegeneinander, abends feiern sie mit Met und warten auf die letzte Schlacht.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "ragnarok",
+     "e": "🐺",
+     "name": "Ragnarök",
+     "fact": "Ragnarök ist die letzte Schlacht der Götter und Ungeheuer. Danach wird eine neue Welt aus dem Meer auftauchen.",
+     "qs": [
+      {
+       "q": "Was ist Ragnarök?",
+       "a": "Das Ende der Götter und der Welt",
+       "w": [
+        "Ein Erntefest",
+        "Odins Hochzeit",
+        "Thors Geburt"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer wird laut Mythos Odin bei Ragnarök verschlingen?",
+       "a": "Der Wolf Fenrir",
+       "w": [
+        "Die Midgardschlange",
+        "Der Riese Surt",
+        "Der Drache Nidhögg"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer bläst zu Beginn von Ragnarök ins Horn?",
+       "a": "Heimdall",
+       "w": [
+        "Balder",
+        "Freyr",
+        "Tyr"
+       ],
+       "x": "Er bewacht die Regenbogenbrücke Bifröst und hört sogar das Gras wachsen.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "Welcher Winter kommt laut Mythen vor Ragnarök?",
+      "a": "Der Fimbulwinter: drei Winter ohne Sommer",
+      "w": [
+       "Eine weiße Nacht",
+       "Eine lange Polarnacht",
+       "Ein Winter ohne Schnee"
+      ],
+      "x": "Vor dem Weltende kommt der Fimbulwinter, der „große Winter“: drei Winter hintereinander ohne Sommer, mit Kriegen und Streit.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Ägypten",
+   "items": [
+    {
+     "id": "ra",
+     "e": "☀️",
+     "name": "Re",
+     "fact": "Re war der Sonnengott. Tagsüber fuhr er in einem Boot über den Himmel, nachts durch die Unterwelt.",
+     "qs": [
+      {
+       "q": "Wofür war Re der Gott?",
+       "a": "Für die Sonne",
+       "w": [
+        "Für den Mond",
+        "Für den Nil",
+        "Für den Krieg"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Worin fuhr Re über den Himmel?",
+       "a": "In einer Sonnenbarke",
+       "w": [
+        "In einem Wagen",
+        "Auf einem geflügelten Stier",
+        "Auf einer Wolke"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Mit welchem Vogelkopf zeigte man Ra?",
+       "a": "Mit dem eines Falken",
+       "w": [
+        "Mit dem eines Ibis",
+        "Mit dem einer Eule",
+        "Mit dem einer Ente"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "Welche Schlange griff jede Nacht Res Boot an?",
+      "a": "Apophis",
+      "w": [
+       "Ouroboros",
+       "Nidhögg",
+       "Quetzalcoatl"
+      ],
+      "x": "Jede Nacht versuchte die Schlange Apophis in der Unterwelt, die Sonne zu verschlingen. Die Götter wehrten sie ab, und morgens ging die Sonne wieder auf.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "osiris",
+     "e": "🌾",
+     "name": "Osiris",
+     "fact": "Osiris war der Gott des Jenseits und der Wiedergeburt. Sein Bruder Seth tötete ihn, und seine Frau Isis gab ihm das Leben zurück.",
+     "qs": [
+      {
+       "q": "Wer tötete Osiris?",
+       "a": "Sein Bruder Seth",
+       "w": [
+        "Sein Sohn Horus",
+        "Der Gott Re",
+        "Die Schlange Apophis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was gab Isis dem Osiris zurück?",
+       "a": "Das Leben",
+       "w": [
+        "Die Krone",
+        "Die Augen",
+        "Das Gedächtnis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Herrscher welches Reiches wurde Osiris?",
+       "a": "Des Totenreichs",
+       "w": [
+        "Des Reichs der Winde",
+        "Des Meeres",
+        "Des Himmels"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "Warum wurde Osiris mit grüner Haut gemalt?",
+      "a": "Grün ist die Farbe der Wiedergeburt und der sprießenden Pflanzen",
+      "w": [
+       "Er war krank",
+       "Es ist die Farbe des Nils",
+       "So malte man alle Toten"
+      ],
+      "x": "Grün stand für Pflanzen und neues Leben. Wie das Korn stirbt Osiris und sprießt wieder, darum war er Gott der Toten und der Ernte.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "anubis",
+     "e": "🐕",
+     "name": "Anubis",
+     "fact": "Anubis war ein Gott mit Schakalkopf, Beschützer der Einbalsamierung und Führer der Seelen.",
+     "qs": [
+      {
+       "q": "Welchen Tierkopf hatte Anubis?",
+       "a": "Einen Schakalkopf",
+       "w": [
+        "Einen Falkenkopf",
+        "Einen Katzenkopf",
+        "Einen Krokodilkopf"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wovon war Anubis der Beschützer?",
+       "a": "Von Einbalsamierung und Begräbnis",
+       "w": [
+        "Vom Handel",
+        "Von der Nilschifffahrt",
+        "Vom Pyramidenbau"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Farbe malte man den Kopf des Anubis?",
+       "a": "Schwarz",
+       "w": [
+        "Weiß",
+        "Rot",
+        "Blau"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "Was wog Anubis beim Totengericht?",
+      "a": "Das Herz gegen die Feder der Wahrheit",
+      "w": [
+       "Gold gegen die Seele",
+       "Sünden gegen gute Taten",
+       "Den Körper gegen einen Stein"
+      ],
+      "x": "Das Herz des Toten kam auf eine Waage, gegen die Feder der Göttin Maat. War es schwerer, fraß es das Ungeheuer Ammit.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "horus",
+     "e": "🦅",
+     "name": "Horus",
+     "fact": "Horus war ein Gott mit Falkenkopf, Sohn von Osiris und Isis. Man glaubte, der Pharao sei seine Gestalt auf Erden.",
+     "qs": [
+      {
+       "q": "Welchen Vogelkopf hatte Horus?",
+       "a": "Einen Falkenkopf",
+       "w": [
+        "Einen Ibiskopf",
+        "Einen Eulenkopf",
+        "Einen Storchenkopf"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer galt als Horus auf Erden?",
+       "a": "Der Pharao",
+       "w": [
+        "Ein Priester",
+        "Ein Schreiber",
+        "Ein Krieger"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer war die Mutter des Horus?",
+       "a": "Isis",
+       "w": [
+        "Bastet",
+        "Hathor",
+        "Nut"
+       ],
+       "x": "Isis versteckte den kleinen Horus im Papyrus vor dem bösen Seth. Später besiegte er ihn und wurde König.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "Wofür steht das „Horusauge“, das Udjat?",
+      "a": "Für Schutz und Heilung",
+      "w": [
+       "Für den Tod",
+       "Für Reichtum",
+       "Für die Morgendämmerung"
+      ],
+      "x": "Seth riss Horus im Kampf ein Auge aus, und der Gott Thot heilte es. Das geheilte Auge wurde zum Amulett für Schutz und Gesundheit.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "thoth",
+     "e": "🪶",
+     "name": "Thot",
+     "fact": "Thot war der Gott der Weisheit und der Schrift, mit einem Ibiskopf. Die Ägypter glaubten, er habe ihnen die Hieroglyphen geschenkt.",
+     "qs": [
+      {
+       "q": "Welchen Vogelkopf hatte Thot?",
+       "a": "Einen Ibiskopf",
+       "w": [
+        "Einen Falkenkopf",
+        "Einen Gänsekopf",
+        "Einen Reiherkopf"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was schenkte Thot laut Mythos den Menschen?",
+       "a": "Die Schrift",
+       "w": [
+        "Das Feuer",
+        "Das Rad",
+        "Den Pflug"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wessen Schutzgott war Thot?",
+       "a": "Der Schreiber",
+       "w": [
+        "Der Krieger",
+        "Der Fischer",
+        "Der Bäcker"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "Welche Rolle hatte Thot beim Totengericht?",
+      "a": "Er schrieb das Ergebnis der Herzwägung auf",
+      "w": [
+       "Er war der Ankläger",
+       "Er bewachte das Tor",
+       "Er brachte die Seelen über den Fluss"
+      ],
+      "x": "Thot stand mit seiner Schreibtafel an der Waage und notierte das Urteil. Er war der Schreiber der Götter und Hüter des Wissens.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "bastet",
+     "e": "🐈",
+     "name": "Bastet",
+     "fact": "Bastet war eine Katzengöttin, Beschützerin des Hauses, der Freude und der Mutterschaft.",
+     "qs": [
+      {
+       "q": "Als welches Tier wurde Bastet dargestellt?",
+       "a": "Als Katze",
+       "w": [
+        "Als geflügelte Löwin",
+        "Als Kuh",
+        "Als Schlange"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wovon war Bastet die Beschützerin?",
+       "a": "Von Haus und Freude",
+       "w": [
+        "Vom Krieg",
+        "Von den Toten",
+        "Vom Meer"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Rassel hält Bastet oft in der Hand?",
+       "a": "Ein Sistrum",
+       "w": [
+        "Eine Maraca",
+        "Ein Tamburin",
+        "Kastagnetten"
+       ],
+       "x": "Es erklang bei den Tänzen auf ihrem Fest. Herodot schrieb, Hunderttausende seien nach Bubastis gekommen.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "Was fanden Archäologen beim Bastet-Tempel in Bubastis?",
+      "a": "Tausende Katzenmumien",
+      "w": [
+       "Goldmasken der Pharaonenkatzen",
+       "Lebende heilige Katzen",
+       "Katzenhalsbänder mit Namen"
+      ],
+      "x": "In Ägypten wurden Katzen verehrt und mumifiziert. Bei den Bastet-Tempeln fand man ganze Friedhöfe mit Hunderttausenden Katzenmumien.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Sagen der Welt",
+   "items": [
+    {
+     "id": "siegfried",
+     "e": "🗡️",
+     "name": "Siegfried",
+     "fact": "Siegfried ist der Held des Nibelungenliedes, eines deutschen Heldenepos aus der Zeit um 1200. Er tötete einen Drachen, badete in dessen Blut und wurde dadurch fast unverwundbar.",
+     "qs": [
+      {
+       "q": "Was machte Siegfried fast unverwundbar?",
+       "a": "Ein Bad im Drachenblut",
+       "w": [
+        "Ein Zaubertrank",
+        "Eine goldene Rüstung",
+        "Ein Kuss der Göttin"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wo blieb Siegfried verwundbar?",
+       "a": "Zwischen den Schultern, wo ein Lindenblatt lag",
+       "w": [
+        "An der Ferse",
+        "Am Hals",
+        "An der rechten Hand"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt Siegfrieds berühmtes Schwert?",
+       "a": "Balmung",
+       "w": [
+        "Excalibur",
+        "Mimung",
+        "Durendal"
+       ],
+       "lv": 3,
+       "x": "In Wagners Opern heißt es Notung. Excalibur gehörte König Artus.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wer tötete Siegfried im Nibelungenlied?",
+      "a": "Hagen von Tronje",
+      "w": [
+       "König Gunther",
+       "König Etzel",
+       "Dietrich von Bern"
+      ],
+      "lv": 3,
+      "x": "Hagen erfuhr von Kriemhild, Siegfrieds Frau, wo die verwundbare Stelle lag, und stach ihn an einer Quelle nieder. Den Nibelungenschatz versenkte er im Rhein. Richard Wagner machte aus der Sage den „Ring des Nibelungen“."
+     }
+    },
+    {
+     "id": "ruebezahl",
+     "e": "⛰️",
+     "name": "Rübezahl",
+     "fact": "Rübezahl ist ein Berggeist aus deutschen Sagen. Er herrscht über das Riesengebirge, belohnt arme und ehrliche Leute und spielt Hochmütigen üble Streiche.",
+     "qs": [
+      {
+       "q": "In welchem Gebirge haust der Berggeist Rübezahl?",
+       "a": "Im Riesengebirge",
+       "w": [
+        "In den Alpen",
+        "Im Harz",
+        "Im Schwarzwald"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wen bestraft Rübezahl in den Sagen?",
+       "a": "Hochmütige und Spötter",
+       "w": [
+        "Arme Leute",
+        "Kinder",
+        "Tiere"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Märchendichter machte Rübezahl mit seinen Legenden bekannt?",
+       "a": "Johann Karl August Musäus",
+       "w": [
+        "Wilhelm Hauff",
+        "Ludwig Bechstein",
+        "Theodor Storm"
+       ],
+       "lv": 4,
+       "x": "Seine „Volksmärchen der Deutschen“ erschienen ab 1782. Ältere Geschichten sammelte Johannes Praetorius.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Woher hat Rübezahl laut Sage seinen Spottnamen?",
+      "a": "Er zählte Rüben, während ihm eine entführte Prinzessin entwischte",
+      "w": [
+       "Er aß nur Rüben",
+       "Er verwandelte Menschen in Rüben",
+       "Er bezahlte mit Rüben statt mit Gold"
+      ],
+      "lv": 3,
+      "x": "Der Berggeist hatte eine Prinzessin entführt und sollte für sie die Rüben auf einem Feld zählen. Währenddessen floh sie. Wer ihn „Rübezahl“ ruft, den bestraft er. Berühmt wurde er durch die „Volksmärchen der Deutschen“ von Johann Karl August Musäus (1783). Heute liegt das Riesengebirge an der Grenze von Polen und Tschechien."
+     }
+    },
+    {
+     "id": "yaga",
+     "e": "🧹",
+     "name": "Baba Jaga",
+     "fact": "Baba Jaga ist eine Hexe aus russischen Märchen. Sie wohnt in einer Hütte auf Hühnerbeinen und fliegt in einem Mörser statt auf einem Besen.",
+     "qs": [
+      {
+       "q": "Worin fliegt Baba Jaga?",
+       "a": "In einem Mörser",
+       "w": [
+        "Auf einem Besen",
+        "Auf einem Teppich",
+        "Auf einem Ofen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Worauf steht die Hütte der Baba Jaga?",
+       "a": "Auf Hühnerbeinen",
+       "w": [
+        "Auf Baumstümpfen",
+        "Auf Steinen",
+        "Auf einer Wolke"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Womit verwischt Baba Jaga ihre Spur?",
+       "a": "Mit einem Besen",
+       "w": [
+        "Mit dem Schwanz",
+        "Mit einem Fächer",
+        "Mit einem Tuch"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "Was sind laut einer Theorie die „Hühnerbeine“ der Hütte der Baba Jaga?",
+      "a": "Gegen Fäulnis geräucherte Pfähle",
+      "w": [
+       "Echte Hühnerbeine",
+       "Sehr kurze Beine",
+       "Baumwurzeln"
+      ],
+      "x": "Laut einer Theorie hing das altrussische Wort mit „geräuchert“ zusammen: mit Rauch behandelte Pfähle. Auf solche Pfähle stellte man kleine Hütten für die Toten.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "gilgamesh",
+     "e": "🏺",
+     "name": "Gilgamesch",
+     "fact": "Gilgamesch war König der sumerischen Stadt Uruk und Held eines der ältesten Epen, geschrieben auf Tontafeln.",
+     "qs": [
+      {
+       "q": "Worauf wurde das Gilgamesch-Epos geschrieben?",
+       "a": "Auf Tontafeln",
+       "w": [
+        "Auf Papyrus",
+        "Auf Pergament",
+        "Auf Leder"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was suchte Gilgamesch nach dem Tod seines Freundes?",
+       "a": "Die Unsterblichkeit",
+       "w": [
+        "Einen Schatz",
+        "Eine neue Frau",
+        "Eine verlorene Stadt"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie hieß der beste Freund des Gilgamesch?",
+       "a": "Enkidu",
+       "w": [
+        "Patroklos",
+        "Humbaba",
+        "Sancho"
+       ],
+       "x": "Die Götter formten den wilden Enkidu aus Lehm. Erst kämpften die beiden, dann waren sie unzertrennlich.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "Was stahl eine Schlange dem Gilgamesch?",
+      "a": "Ein Kraut der ewigen Jugend",
+      "w": [
+       "Die Krone von Uruk",
+       "Sein Schwert",
+       "Seinen Freund"
+      ],
+      "x": "Gilgamesch holte das Kraut der Jugend vom Meeresgrund, doch während er badete, fraß es eine Schlange und häutete sich. Darum, sagt der Mythos, erneuern sich Schlangen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "quetzal",
+     "e": "🐍",
+     "name": "Quetzalcoatl",
+     "fact": "Quetzalcoatl, die „gefiederte Schlange“, war ein Gott der Azteken und anderer Völker Mexikos, Beschützer des Windes, des Wissens und der Menschen. Die Maya nannten ihn Kukulcán.",
+     "qs": [
+      {
+       "q": "Was bedeutet der Name „Quetzalcoatl“?",
+       "a": "„Gefiederte Schlange“",
+       "w": [
+        "„Feuerjaguar“",
+        "„Himmelsadler“",
+        "„Steingott“"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Völker kannten Quetzalcoatl?",
+       "a": "Die Azteken und die Maya",
+       "w": [
+        "Die Inka",
+        "Die Ägypter",
+        "Die Wikinger"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Getränk brachte Quetzalcoatl dem Mythos nach den Menschen?",
+       "a": "Schokolade",
+       "w": [
+        "Tee",
+        "Kaffee",
+        "Met"
+       ],
+       "x": "Er holte den Kakao vom Himmel. Forscher nannten den Baum Theobroma, „Speise der Götter“.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "Welches riesige Urzeittier trägt den Namen des Gottes Quetzalcoatl?",
+      "a": "Ein Flugsaurier",
+      "w": [
+       "Ein Raubdinosaurier",
+       "Ein Riesenhai",
+       "Ein Mammut"
+      ],
+      "x": "Der Quetzalcoatlus ist einer der größten Flugsaurier; seine Flügelspannweite betrug etwa 10–11 m. Er wurde in Texas gefunden und nach der gefiederten Schlange benannt.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "phoenix",
+     "e": "🐦‍🔥",
+     "name": "Phönix",
+     "fact": "Der Phönix ist ein Zaubervogel, der in Flammen aufgeht und aus seiner eigenen Asche wiederaufersteht.",
+     "qs": [
+      {
+       "q": "Was tut der Phönix am Ende seines Lebens?",
+       "a": "Er verbrennt und ersteht aus der Asche neu",
+       "w": [
+        "Er wird zum Stern",
+        "Er überfliegt das Meer",
+        "Er schläft hundert Jahre"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wofür ist der Phönix ein Symbol?",
+       "a": "Für die Wiedergeburt",
+       "w": [
+        "Für den Krieg",
+        "Für Reichtum",
+        "Für Weisheit"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher reiherähnliche Vogel der Ägypter gilt als Vorbild des Phönix?",
+       "a": "Benu",
+       "w": [
+        "Ibis",
+        "Wiedehopf",
+        "Rock"
+       ],
+       "x": "Er saß auf dem ersten Hügel, der aus dem Urwasser stieg, und gehörte zur Sonne.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "Wie oft kam der Phönix laut Herodot nach Ägypten?",
+      "a": "Alle 500 Jahre",
+      "w": [
+       "Jedes Jahr",
+       "Alle 12 Jahre",
+       "Alle tausend Tage"
+      ],
+      "x": "Herodot schreibt, der Phönix komme alle 500 Jahre nach Heliopolis und bringe den in Myrrhe gehüllten Leichnam seines Vaters. Er selbst sagte, er glaube das nicht.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Weitere Götter des Olymp",
+   "items": [
+    {
+     "id": "apollo",
+     "e": "🎵",
+     "name": "Apollon",
+     "fact": "Apollon war der Gott des Sonnenlichts, der Musik, der Dichtkunst und der Heilkunst. Sein Heiligtum in Delphi war das wichtigste Orakel Griechenlands. Seine Zwillingsschwester war Artemis.",
+     "qs": [
+      {
+       "q": "Wofür war Apollon der Gott?",
+       "a": "Für Musik, Dichtkunst und Licht",
+       "w": [
+        "Für Krieg und Zerstörung",
+        "Für Meer und Schiffe",
+        "Für Wein und Vergnügen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo lag das berühmte Orakel des Apollon?",
+       "a": "In Delphi",
+       "w": [
+        "In Athen",
+        "In Sparta",
+        "Auf Kreta"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Woraus war der Kranz des Apollon?",
+       "a": "Aus Lorbeer",
+       "w": [
+        "Aus Eichenlaub",
+        "Aus Ölzweigen",
+        "Aus Weide"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 30,
+     "qh": {
+      "q": "Wie hieß die Priesterin des Orakels von Delphi, durch deren Mund Apollon sprach?",
+      "a": "Pythia",
+      "w": [
+       "Sibylle",
+       "Medea",
+       "Kassandra"
+      ],
+      "x": "Die Pythia saß auf einem Dreifuß über einer Felsspalte und sprach in Trance wirre Worte, die die Priester deuteten. Sibyllen waren andere Seherinnen, Kassandra eine trojanische Prinzessin.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "artemis",
+     "e": "🏹",
+     "name": "Artemis",
+     "fact": "Artemis war die Göttin der Jagd und des Mondes, Beschützerin der Wälder und Tiere. Sie war Apollons Zwillingsschwester. Ihr Tempel in Ephesos gehörte zu den Sieben Weltwundern.",
+     "qs": [
+      {
+       "q": "Wofür war Artemis die Göttin?",
+       "a": "Für Jagd und Mond",
+       "w": [
+        "Für die Liebe",
+        "Für die Weisheit",
+        "Für die Fruchtbarkeit"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wessen Zwillingsschwester war Artemis?",
+       "a": "Die des Apollon",
+       "w": [
+        "Die des Ares",
+        "Die des Hermes",
+        "Die des Dionysos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Womit war Artemis bewaffnet?",
+       "a": "Mit Pfeil und Bogen",
+       "w": [
+        "Mit einem Hammer",
+        "Mit einem Dreizack",
+        "Mit Schild und Speer"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "Wer brannte den Artemistempel von Ephesos nieder, um berühmt zu werden?",
+      "a": "Herostratos",
+      "w": [
+       "Nero",
+       "Caligula",
+       "Xerxes"
+      ],
+      "x": "356 v. Chr. steckte Herostratos den Tempel, eines der Sieben Weltwunder, in Brand, damit sein Name in Erinnerung bliebe. Ephesos verbot, seinen Namen auszusprechen, doch er ist bis heute bekannt.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "aphrodite",
+     "e": "🌹",
+     "name": "Aphrodite",
+     "fact": "Aphrodite war die Göttin der Liebe und der Schönheit. Laut Mythos entstieg sie bei Zypern dem Meeresschaum. Ihr Sohn Eros schoss Liebespfeile in die Herzen.",
+     "qs": [
+      {
+       "q": "Woraus wurde Aphrodite laut Mythos geboren?",
+       "a": "Aus dem Meeresschaum",
+       "w": [
+        "Aus dem Kopf des Zeus",
+        "Aus einer Rose",
+        "Aus einem goldenen Ei"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie hieß Aphrodites Sohn, der Liebespfeile verschoss?",
+       "a": "Eros",
+       "w": [
+        "Hermes",
+        "Ares",
+        "Pan"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Vögel zogen den Wagen der Aphrodite?",
+       "a": "Tauben",
+       "w": [
+        "Adler",
+        "Pfauen",
+        "Eulen"
+       ],
+       "x": "Sie waren ihre heiligen Vögel. Der Pfau gehörte Hera, die Eule Athene.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 32,
+     "qh": {
+      "q": "Wie nannten die Römer Aphrodite?",
+      "a": "Venus",
+      "w": [
+       "Minerva",
+       "Juno",
+       "Diana"
+      ],
+      "x": "Die Römer setzten ihre Götter den griechischen gleich: Aphrodite wurde Venus, Athene Minerva, Hera Juno und Artemis Diana. Der zweite Planet von der Sonne trägt den Namen der Venus.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "hephaestus",
+     "e": "🔨",
+     "name": "Hephaistos",
+     "fact": "Hephaistos war der Gott des Feuers und der Schmiede, der einzige hinkende und unschöne Gott des Olymp. In seiner Schmiede fertigte er die Rüstung des Achilles und die Ketten des Prometheus.",
+     "qs": [
+      {
+       "q": "Welches Handwerk hatte der Gott Hephaistos?",
+       "a": "Schmied",
+       "w": [
+        "Jäger",
+        "Bauer",
+        "Seemann"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was fertigte Hephaistos für den Helden Achilles?",
+       "a": "Eine Rüstung und einen Schild",
+       "w": [
+        "Pfeil und Bogen",
+        "Einen Streitwagen",
+        "Eine Krone"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie war Hephaistos nach seinem Sturz vom Olymp?",
+       "a": "Lahm",
+       "w": [
+        "Blind",
+        "Stumm",
+        "Taub"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 33,
+     "qh": {
+      "q": "Mit wem war Hephaistos zur Verwunderung des ganzen Olymp verheiratet?",
+      "a": "Mit Aphrodite",
+      "w": [
+       "Mit Athene",
+       "Mit Artemis",
+       "Mit Demeter"
+      ],
+      "x": "Zeus gab die schöne Aphrodite dem hinkenden Schmied zur Frau. Sie betrog ihn mit Ares, und Hephaistos fing die beiden in einem unsichtbaren Netz und zeigte sie den Göttern, die über sie lachten.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "demeter",
+     "e": "🌾",
+     "name": "Demeter und Persephone",
+     "fact": "Demeter war die Göttin der Ernte. Als Hades ihre Tochter Persephone entführte, ließ Demeter vor Kummer kein Korn mehr wachsen. Nun verbringt Persephone einen Teil des Jahres unter der Erde, und dann kommt der Winter.",
+     "qs": [
+      {
+       "q": "Wie erklärt der Mythos von Demeter und Persephone den Winter?",
+       "a": "Demeter trauert, solange die Tochter in der Unterwelt ist",
+       "w": [
+        "Zeus löscht die Sonne, um die Menschen zu strafen",
+        "Poseidon lässt vor Wut die Meere gefrieren",
+        "Hades stiehlt jedes Jahr die Wärme der Erde"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer entführte Persephone?",
+       "a": "Hades",
+       "w": [
+        "Zeus",
+        "Poseidon",
+        "Ares"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was lehrte Demeter die Menschen?",
+       "a": "Den Ackerbau",
+       "w": [
+        "Die Seefahrt",
+        "Das Schreiben",
+        "Das Schmieden"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 34,
+     "qh": {
+      "q": "Warum muss Persephone jedes Jahr zu Hades zurück?",
+      "a": "Sie aß in der Unterwelt Granatapfelkerne",
+      "w": [
+       "Sie schwor beim Styx",
+       "Sie wurde angekettet",
+       "Das Los entschied es"
+      ],
+      "x": "Wer im Totenreich etwas aß, musste dorthin zurück. Persephone aß Granatapfelkerne, also entschied Zeus, dass sie einen Teil des Jahres bei Hades und einen bei der Mutter verbringt.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "dionysus",
+     "e": "🍇",
+     "name": "Dionysos",
+     "fact": "Dionysos war der Gott des Weins, des Festes und des Theaters. Aus den Festen zu seinen Ehren in Athen entstand das griechische Theater mit Tragödie und Komödie.",
+     "qs": [
+      {
+       "q": "Wofür war Dionysos der Gott?",
+       "a": "Für Wein und Fest",
+       "w": [
+        "Für Weisheit",
+        "Für Krieg",
+        "Für Handel"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Kunst entstand bei den Festen des Dionysos?",
+       "a": "Das Theater",
+       "w": [
+        "Die Bildhauerei",
+        "Die Malerei",
+        "Die Olympischen Spiele"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Aus welcher Pflanze flochten die Gefährten des Dionysos Kränze?",
+       "a": "Aus Efeu",
+       "w": [
+        "Aus Lorbeer",
+        "Aus Gänseblümchen",
+        "Aus Eichenlaub"
+       ],
+       "x": "Efeu und Wein waren seine Pflanzen. Lorbeer gehörte Apollon, die Eiche Zeus.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 35,
+     "qh": {
+      "q": "Was bedeutet das griechische Wort „Tragödie“?",
+      "a": "„Bocksgesang“",
+      "w": [
+       "„Klage des Helden“",
+       "„Traurige Geschichte“",
+       "„Stimme der Götter“"
+      ],
+      "x": "„Tragödie“ kommt von „tragos“, Bock, und „ode“, Gesang. Wahrscheinlich sang der Chor beim Dionysosfest in Bocksfellen, oder um einen Bock als Preis.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Der Trojanische Krieg",
+   "items": [
+    {
+     "id": "discord",
+     "e": "🍎",
+     "name": "Der Zankapfel",
+     "fact": "Eris, die Göttin der Zwietracht, warf bei einem Hochzeitsmahl einen goldenen Apfel mit der Aufschrift „Der Schönsten“ unter die Gäste. Der Streit zwischen Hera, Athene und Aphrodite führte zum Trojanischen Krieg.",
+     "qs": [
+      {
+       "q": "Was stand auf dem Zankapfel?",
+       "a": "„Der Schönsten“",
+       "w": [
+        "„Der Weisesten“",
+        "„Der Stärksten“",
+        "„Der Götterkönigin“"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher Göttin gab Paris den Zankapfel?",
+       "a": "Aphrodite",
+       "w": [
+        "Hera",
+        "Athene",
+        "Artemis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Göttin warf den Zankapfel?",
+       "a": "Eris",
+       "w": [
+        "Hera",
+        "Nike",
+        "Themis"
+       ],
+       "x": "Man hatte sie nicht zur Hochzeit von Peleus und Thetis geladen, und sie rächte sich.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 36,
+     "qh": {
+      "q": "Was versprach Aphrodite dem Paris für den Apfel?",
+      "a": "Die Liebe der schönsten Frau, Helena",
+      "w": [
+       "Macht über Asien",
+       "Sieg in jedem Krieg",
+       "Unsterblichkeit"
+      ],
+      "x": "Hera bot Paris Macht, Athene Kriegsruhm und Aphrodite die Liebe Helenas, der Frau des Spartanerkönigs Menelaos. Paris wählte Aphrodite und entführte Helena, und der Krieg begann.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "helen",
+     "e": "👸",
+     "name": "Helena von Troja",
+     "fact": "Helena war die schönste Frau Griechenlands, Gattin des Menelaos, König von Sparta. Ihre Entführung durch den Trojaner Paris löste den Trojanischen Krieg aus.",
+     "qs": [
+      {
+       "q": "Wegen wem begann laut Mythos der Trojanische Krieg?",
+       "a": "Wegen Helena von Troja",
+       "w": [
+        "Wegen Penelope",
+        "Wegen Medea",
+        "Wegen Andromache"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wessen Frau war Helena vor der Entführung?",
+       "a": "Die des Menelaos, König von Sparta",
+       "w": [
+        "Die des Odysseus, König von Ithaka",
+        "Die des Agamemnon, König von Mykene",
+        "Die des Priamos, König von Troja"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer entführte die schöne Helena?",
+       "a": "Paris",
+       "w": [
+        "Achilles",
+        "Hektor",
+        "Odysseus"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 37,
+     "qh": {
+      "q": "Wie lange dauerte laut Mythos die Belagerung Trojas?",
+      "a": "Zehn Jahre",
+      "w": [
+       "Drei",
+       "Sieben",
+       "Vierzig"
+      ],
+      "x": "Die Griechen belagerten Troja zehn Jahre und nahmen es erst mit der List des hölzernen Pferdes ein. Homers Ilias erzählt eine Episode aus dem zehnten Kriegsjahr.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "hector",
+     "e": "🛡️",
+     "name": "Hektor",
+     "fact": "Hektor, der älteste Sohn des Königs Priamos, war der tapferste Verteidiger Trojas. Er fiel im Zweikampf mit Achilles, der seinen Freund Patroklos rächte.",
+     "qs": [
+      {
+       "q": "Wer tötete den trojanischen Helden Hektor?",
+       "a": "Achilles",
+       "w": [
+        "Odysseus",
+        "Agamemnon",
+        "Menelaos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wen rächte Achilles, als er Hektor tötete?",
+       "a": "Seinen Freund Patroklos",
+       "w": [
+        "Seinen Vater Peleus",
+        "Seinen Bruder Ajax",
+        "König Agamemnon"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie hieß Hektors Frau?",
+       "a": "Andromache",
+       "w": [
+        "Penelope",
+        "Hekabe",
+        "Briseis"
+       ],
+       "x": "Hektors Abschied von ihr und dem kleinen Sohn ist eine der rührendsten Szenen der Ilias.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 38,
+     "qh": {
+      "q": "Wie hieß Hektors Vater, der König von Troja, der nachts zu Achilles ging, um den Leichnam seines Sohnes auszulösen?",
+      "a": "Priamos",
+      "w": [
+       "Agamemnon",
+       "Nestor",
+       "Laertes"
+      ],
+      "x": "Der alte Priamos schlich sich ins griechische Lager, küsste die Hände des Mörders seines Sohnes und flehte um den Leichnam. Achilles dachte an seinen eigenen Vater, weinte und willigte ein. Fast mit dieser Szene endet die Ilias.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "cassandra",
+     "e": "🔮",
+     "name": "Kassandra",
+     "fact": "Kassandra war eine trojanische Prinzessin und Seherin. Apollon gab ihr die Gabe der Weissagung, verfluchte sie aber: Niemand glaubte ihr. Vergeblich warnte sie vor dem Fall Trojas.",
+     "qs": [
+      {
+       "q": "Was war Kassandras Fluch?",
+       "a": "Niemand glaubte ihren Weissagungen",
+       "w": [
+        "Sie sah nur die Vergangenheit",
+        "Sie konnte nicht sprechen",
+        "Ihre Weissagungen erfüllten sich umgekehrt"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer gab Kassandra die Gabe der Weissagung?",
+       "a": "Apollon",
+       "w": [
+        "Zeus",
+        "Athene",
+        "Hermes"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wessen Tochter war Kassandra?",
+       "a": "Die von König Priamos",
+       "w": [
+        "Die von König Minos",
+        "Die von Zeus",
+        "Die von Agamemnon"
+       ],
+       "x": "Sie war eine Prinzessin von Troja, Schwester von Paris und Hektor.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 39,
+     "qh": {
+      "q": "Wie nennt man jemanden, auf dessen richtige Warnungen niemand hört?",
+      "a": "Eine Kassandra",
+      "w": [
+       "Eine Pythia",
+       "Eine Sibylle",
+       "Eine Karyatide"
+      ],
+      "x": "„Kassandrarufe“ sind berechtigte Warnungen, auf die niemand hört. Eine Karyatide ist eine Frauenstatue, die ein Dach trägt, wie am Erechtheion in Athen.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "laocoon",
+     "e": "🐍",
+     "name": "Laokoon",
+     "fact": "Der Priester Laokoon riet den Trojanern, das hölzerne Pferd nicht in die Stadt zu holen. Da kamen Schlangen aus dem Meer und erwürgten ihn und seine Söhne.",
+     "qs": [
+      {
+       "q": "Wovor warnte der Priester Laokoon die Trojaner?",
+       "a": "Das Pferd nicht in die Stadt zu holen",
+       "w": [
+        "Keinen Krieg mit den Griechen zu beginnen",
+        "Helena nicht zu entführen",
+        "Den Feind nicht übers Meer zu verfolgen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was geschah mit Laokoon und seinen Söhnen?",
+       "a": "Seeschlangen erwürgten sie",
+       "w": [
+        "Die Griechen nahmen sie gefangen",
+        "Sie wurden zu Stein",
+        "Sie flohen per Schiff aus Troja"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie nennt man ein Geschenk, das nur Unglück bringt?",
+       "a": "Danaergeschenk",
+       "w": [
+        "Gastgeschenk",
+        "Trostpreis",
+        "Mitbringsel"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 40,
+     "qh": {
+      "q": "Wo steht die berühmte antike Skulptur Laokoon und seine Söhne?",
+      "a": "In den Vatikanischen Museen",
+      "w": [
+       "Im Louvre",
+       "Im British Museum",
+       "In der Eremitage"
+      ],
+      "x": "Die Skulptur wurde 1506 in Rom ausgegraben, und Michelangelo kam, um sie zu sehen. Papst Julius II. kaufte sie, und das war der Anfang der Vatikanischen Museen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "penelope",
+     "e": "🧶",
+     "name": "Penelope",
+     "fact": "Penelope war die treue Frau des Odysseus. 20 Jahre wartete sie und wies die Freier ab: Sie versprach, einen zu wählen, wenn sie ein Leichentuch fertig gewebt hätte, trennte es aber jede Nacht wieder auf.",
+     "qs": [
+      {
+       "q": "Wie viele Jahre wartete Penelope auf Odysseus?",
+       "a": "20",
+       "w": [
+        "3",
+        "7",
+        "50"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche List wandte Penelope bei den Freiern an?",
+       "a": "Sie webte am Tag und trennte nachts wieder auf",
+       "w": [
+        "Sie stellte ihnen Rätsel",
+        "Sie verlangte unmögliche Taten",
+        "Sie stellte sich krank"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie hieß der Sohn von Penelope und Odysseus?",
+       "a": "Telemach",
+       "w": [
+        "Astyanax",
+        "Orest",
+        "Patroklos"
+       ],
+       "x": "Er wuchs ohne Vater auf und half ihm dann, die Freier zu vertreiben.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 41,
+     "qh": {
+      "q": "An welchem Zeichen erkannte Penelope Odysseus schließlich?",
+      "a": "Am Geheimnis ihres Ehebetts",
+      "w": [
+       "An einer Narbe am Bein",
+       "Am alten Bogen",
+       "Am Bellen des Hundes Argos"
+      ],
+      "x": "Penelope ließ das Bett aus dem Zimmer tragen. Odysseus protestierte, es lasse sich nicht bewegen: Er hatte es selbst aus einem lebenden Ölbaum geschnitzt. Das wussten nur die beiden. Die alte Amme Eurykleia erkannte ihn an der Narbe.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Mythen der Welt",
+   "items": [
+    {
+     "id": "ganesha",
+     "e": "🐘",
+     "name": "Ganesha",
+     "fact": "Ganesha ist der hinduistische Gott der Weisheit und des Glücks, mit einem Elefantenkopf. Bevor man in Indien etwas Wichtiges beginnt, bittet man ihn, Hindernisse aus dem Weg zu räumen.",
+     "qs": [
+      {
+       "q": "Welchen Tierkopf hat Ganesha?",
+       "a": "Einen Elefantenkopf",
+       "w": [
+        "Einen Affenkopf",
+        "Einen Tigerkopf",
+        "Einen Stierkopf"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Worum bittet man Ganesha vor einem Neuanfang?",
+       "a": "Hindernisse zu beseitigen",
+       "w": [
+        "Feinde zu bestrafen",
+        "Regen zu schicken",
+        "Vieh zu heilen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was fehlt Ganesha?",
+       "a": "Ein Stoßzahn",
+       "w": [
+        "Ein Ohr",
+        "Der Rüssel",
+        "Der Schwanz"
+       ],
+       "x": "Einer Legende nach brach er ihn ab, um damit ohne Pause das Mahabharata aufzuschreiben.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Auf welchem Tier reitet Ganesha?",
+      "a": "Auf einer Ratte",
+      "w": [
+       "Auf einem Löwen",
+       "Auf einem Pfau",
+       "Auf einem Pferd"
+      ],
+      "x": "Ganeshas Reittier ist eine Maus oder Ratte. Die Erklärung: Eine Ratte kommt durch jeden Spalt, so wie Ganeshas Weisheit in jedes Problem eindringt.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "amaterasu",
+     "e": "☀️",
+     "name": "Amaterasu",
+     "fact": "Amaterasu ist die japanische Sonnengöttin. Einmal war sie beleidigt und versteckte sich in einer Höhle, und die Welt wurde dunkel. Man glaubte, die Kaiser Japans stammten von ihr ab.",
+     "qs": [
+      {
+       "q": "Wofür war Amaterasu die Göttin?",
+       "a": "Für die Sonne",
+       "w": [
+        "Für das Meer",
+        "Für den Mond",
+        "Für den Reis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Von wem stammten die japanischen Kaiser laut Glauben ab?",
+       "a": "Von der Göttin Amaterasu",
+       "w": [
+        "Vom Drachen Ryujin",
+        "Vom Großen Buddha",
+        "Vom Berg Fuji"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welcher Gegenstand der Amaterasu gilt als heiliges Zeichen der japanischen Kaiser?",
+       "a": "Ein Spiegel",
+       "w": [
+        "Ein Fächer",
+        "Ein Kamm",
+        "Eine Lampe"
+       ],
+       "x": "Spiegel, Schwert und Juwel sind Japans drei Schätze. Mit dem Spiegel lockte man die Göttin aus einer Höhle.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Wie lockten die Götter Amaterasu aus der Höhle?",
+      "a": "Mit einem lustigen Tanz und Gelächter",
+      "w": [
+       "Mit Vogelgesang und Geschenken",
+       "Mit Feuer am Eingang",
+       "Mit Drohungen und Donner"
+      ],
+      "x": "Die Göttin Ame-no-Uzume tanzte einen albernen Tanz, und die Götter brachen in Gelächter aus. Amaterasu spähte hinaus, sah sich in einem Spiegel und wurde herausgezogen. Dieser Spiegel ist einer der drei Reichsinsignien Japans.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "maui",
+     "e": "🎣",
+     "name": "Maui",
+     "fact": "Maui ist ein Held der polynesischen Mythen. Er zog mit einem Angelhaken Inseln aus dem Ozean und fing die Sonne mit einer Schlinge, damit der Tag länger wurde.",
+     "qs": [
+      {
+       "q": "Womit zog Maui laut polynesischen Mythen Inseln aus dem Ozean?",
+       "a": "Mit einem Angelhaken",
+       "w": [
+        "Mit einem Netz",
+        "Mit den Händen",
+        "Mit einem Anker"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum fing Maui die Sonne mit einer Schlinge?",
+       "a": "Damit sie langsamer zieht und die Tage länger werden",
+       "w": [
+        "Um sie zu verstecken",
+        "Um ein Feuer zu entzünden",
+        "Um sie seiner Mutter zu schenken"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In welchem Zeichentrickfilm kommt der Halbgott Maui vor?",
+       "a": "Vaiana",
+       "w": [
+        "Lilo & Stitch",
+        "Rio",
+        "Mulan"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Welche Insel ist laut Maori-Mythen der Fisch, den Maui angelte?",
+      "a": "Die Nordinsel Neuseelands",
+      "w": [
+       "Hawaii",
+       "Tahiti",
+       "Die Osterinsel"
+      ],
+      "x": "Die Maori nennen die Nordinsel Te Ika-a-Māui, „Mauis Fisch“, und die Südinsel nach seinem Kanu. Auch die Hawaii-Insel Maui trägt seinen Namen, und er kommt im Disney-Film „Vaiana“ vor.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "loreley",
+     "e": "🧜",
+     "name": "Loreley",
+     "fact": "Die Loreley ist eine Sagengestalt vom Rhein. Auf einem hohen Felsen kämmt sie ihr goldenes Haar und singt, und die Schiffer schauen nur noch nach oben und zerschellen an den Riffen.",
+     "qs": [
+      {
+       "q": "An welchem Fluss liegt der Loreley-Felsen?",
+       "a": "Am Rhein",
+       "w": [
+        "An der Elbe",
+        "An der Donau",
+        "An der Weser"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie bringt die Loreley die Schiffer ins Verderben?",
+       "a": "Mit ihrem Gesang und ihrer Schönheit",
+       "w": [
+        "Mit Goldmünzen im Wasser",
+        "Mit falschen Leuchtfeuern",
+        "Mit einem Sturm"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was kämmt die Loreley in Heines Gedicht?",
+       "a": "Ihr goldenes Haar",
+       "w": [
+        "Ihren langen Fischschwanz",
+        "Eine Katze",
+        "Ein Schaffell"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welcher Dichter schrieb das Loreley-Gedicht „Ich weiß nicht, was soll es bedeuten“?",
+      "a": "Heinrich Heine",
+      "w": [
+       "Johann Wolfgang von Goethe",
+       "Friedrich Schiller",
+       "Joseph von Eichendorff"
+      ],
+      "lv": 3,
+      "x": "Die Figur erfand Clemens Brentano 1801 in einer Ballade, Heinrich Heine machte sie mit seinem Gedicht berühmt, und Friedrich Silcher vertonte es 1837. Am Loreley-Felsen ist der Rhein eng und tief, dort verunglückten früher viele Schiffe."
+     }
+    },
+    {
+     "id": "firebird",
+     "e": "🔥",
+     "name": "Der Feuervogel",
+     "fact": "Der Feuervogel ist ein Zaubervogel aus russischen Märchen. Seine Feuerfedern leuchten im Dunkeln. Er pickte die goldenen Äpfel im Garten des Zaren. Strawinsky schrieb über ihn ein berühmtes Ballett.",
+     "qs": [
+      {
+       "q": "Was pickte der Feuervogel im Garten des Zaren?",
+       "a": "Goldene Äpfel",
+       "w": [
+        "Weizen",
+        "Kirschen",
+        "Perlen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Märchen fängt Zarewitsch Iwan den Feuervogel mit Hilfe eines Wolfes?",
+       "a": "Iwan Zarewitsch, der Feuervogel und der graue Wolf",
+       "w": [
+        "Das bucklige Pferdchen",
+        "Die Froschprinzessin",
+        "Wie der Hecht es will"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was leuchtet am Feuervogel?",
+       "a": "Seine Federn",
+       "w": [
+        "Sein Schnabel",
+        "Seine Füße",
+        "Seine Augen"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Welcher Komponist schrieb 1910 ein berühmtes Ballett über den Feuervogel?",
+      "a": "Igor Strawinsky",
+      "w": [
+       "Pjotr Tschaikowsky",
+       "Sergei Prokofjew",
+       "Nikolai Rimski-Korsakow"
+      ],
+      "x": "Strawinsky schrieb „Der Feuervogel“ für Djagilews Ballets Russes in Paris und wurde über Nacht berühmt. Darin hilft der Feuervogel Iwan Zarewitsch, den bösen Zauberer Kaschtschei zu besiegen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "dragon_cn",
+     "e": "🐉",
+     "name": "Chinesischer Drache",
+     "fact": "In China ist der Drache kein böses Ungeheuer, sondern ein weiser, gütiger Geist des Wassers und des Regens. Er ist ein Symbol kaiserlicher Macht und des Glücks.",
+     "qs": [
+      {
+       "q": "Worin unterscheidet sich der chinesische Drache vom europäischen?",
+       "a": "Er ist ein gütiger Geist des Wassers und Regens",
+       "w": [
+        "Er ist immer böse",
+        "Er speit Feuer",
+        "Er lebt in Höhlen voller Schätze"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wofür war der Drache in China ein Symbol?",
+       "a": "Für kaiserliche Macht",
+       "w": [
+        "Für Armut",
+        "Für den Tod",
+        "Für Krieg mit den Nachbarn"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Tier wird einer chinesischen Sage nach zum Drachen, wenn es einen Wasserfall hinaufkommt?",
+       "a": "Ein Karpfen",
+       "w": [
+        "Ein Frosch",
+        "Ein Aal",
+        "Eine Schildkröte"
+       ],
+       "x": "Wer das Drachentor überspringt, wird zum Drachen. So spricht man über Schüler, die eine schwere Prüfung schaffen.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Wie viele Klauen hat der kaiserliche Drache auf den Gewändern chinesischer Kaiser?",
+      "a": "Fünf",
+      "w": [
+       "Drei",
+       "Vier",
+       "Sieben"
+      ],
+      "x": "Nur Dinge des Kaisers durften einen fünfklauigen Drachen tragen. Adligen waren vierklauige Drachen erlaubt. In Japan zeichnete man Drachen mit drei Klauen.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Ungeheuer und Wunderwesen",
+   "n": 1,
+   "items": [
+    {
+     "id": "minotaur",
+     "e": "🐂",
+     "name": "Der Minotauros",
+     "fact": "Der Minotauros hatte den Körper eines Mannes und den Kopf eines Stiers. König Minos hielt ihn auf Kreta in einem Labyrinth.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wessen Kopf hatte der Minotauros?",
+       "a": "Den eines Stiers",
+       "w": [
+        "Den eines Löwen",
+        "Den eines Adlers",
+        "Den eines Pferdes"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Auf welcher Insel lebte der Minotauros?",
+       "a": "Auf Kreta",
+       "w": [
+        "Auf Rhodos",
+        "Auf Zypern",
+        "Auf Sizilien"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wer baute das Labyrinth für den Minotauros?",
+      "a": "Dädalus",
+      "w": [
+       "Hephaistos",
+       "Ikarus",
+       "Prometheus"
+      ],
+      "lv": 3,
+      "x": "Später floh Dädalus mit seinem Sohn Ikarus aus Kreta, auf Flügeln aus Federn und Wachs."
+     }
+    },
+    {
+     "id": "sphinx_gr",
+     "e": "🦁",
+     "name": "Die Sphinx und ihr Rätsel",
+     "fact": "Vor der Stadt Theben saß ein Ungeheuer, die Sphinx, und gab Reisenden ein Rätsel auf. Wer es nicht löste, musste sterben. Ödipus löste es.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was verlangte die Sphinx vor Theben von den Reisenden?",
+       "a": "Ein Rätsel zu lösen",
+       "w": [
+        "Mit Gold zu zahlen",
+        "Ein Lied zu singen",
+        "Ein Rennen zu gewinnen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer geht morgens auf vier Beinen, mittags auf zwei und abends auf drei?",
+       "a": "Der Mensch",
+       "w": [
+        "Der Hund",
+        "Die Schildkröte",
+        "Der Kranich"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Wessen Gesicht hatte die griechische Sphinx?",
+      "a": "Das einer Frau",
+      "w": [
+       "Das eines Greises",
+       "Das eines Widders",
+       "Das eines Falken"
+      ],
+      "lv": 4,
+      "x": "Bei den Griechen war sie eine geflügelte Löwin mit Frauengesicht. Die ägyptische Sphinx ist meist ein Pharao ohne Flügel."
+     }
+    },
+    {
+     "id": "centaur",
+     "e": "🏹",
+     "name": "Die Kentauren",
+     "fact": "Kentauren waren halb Mensch, halb Pferd. Die meisten waren wild, aber der weise Cheiron erzog viele Helden.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Woraus besteht ein Kentaur?",
+       "a": "Aus Mensch und Pferd",
+       "w": [
+        "Aus Löwe und Adler",
+        "Aus Fisch und Ziege",
+        "Aus Stier und Schlange"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie hieß der weise Kentaur, der Helden unterrichtete?",
+       "a": "Cheiron",
+       "w": [
+        "Charon",
+        "Nestor",
+        "Proteus"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welchen dieser Helden erzog der Kentaur Cheiron?",
+      "a": "Achilles",
+      "w": [
+       "Odysseus",
+       "Hektor",
+       "Ödipus"
+      ],
+      "lv": 4,
+      "x": "Er lehrte ihn Jagd, Musik und Heilkunst. Charon mit dem ähnlichen Namen fährt die Seelen über den Fluss der Unterwelt."
+     }
+    },
+    {
+     "id": "sirens",
+     "e": "🎶",
+     "name": "Die Sirenen",
+     "fact": "Die Sirenen sangen so schön, dass Seeleute alles vergaßen und an den Klippen zerschellten. Odysseus ließ sich an den Mast binden, um sie zu hören.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Womit stürzten die Sirenen Seeleute ins Verderben?",
+       "a": "Mit ihrem Gesang",
+       "w": [
+        "Mit Giftrauch",
+        "Mit Feuer",
+        "Mit Netzen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Womit verschloss Odysseus seinen Gefährten die Ohren, damit sie die Sirenen nicht hörten?",
+       "a": "Mit Wachs",
+       "w": [
+        "Mit Lehm",
+        "Mit Moos",
+        "Mit Brot"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie sahen die Sirenen für die alten Griechen aus?",
+      "a": "Vögel mit Frauenköpfen",
+      "w": [
+       "Mädchen mit Fischschwanz",
+       "Riesige Kraken",
+       "Weiße Schwäne"
+      ],
+      "lv": 4,
+      "x": "Den Fischschwanz bekamen sie erst im Mittelalter, seitdem verwechselt man sie mit Meerjungfrauen."
+     }
+    },
+    {
+     "id": "kraken",
+     "e": "🦑",
+     "name": "Der Krake der Seefahrer",
+     "fact": "Norwegische Fischer erzählten von einem Kraken, so groß wie eine Insel. Wahrscheinlich hatten sie Riesenkalmare gesehen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welchen Gewässern lebte der sagenhafte Riesenkrake?",
+       "a": "Vor Norwegen",
+       "w": [
+        "Im Schwarzen Meer",
+        "Im Nil",
+        "Im Bodensee"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Tier steckt wohl hinter der Sage vom Riesenkraken?",
+       "a": "Der Riesenkalmar",
+       "w": [
+        "Der Blauwal",
+        "Die Meeresschildkröte",
+        "Der Weiße Hai"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wieso war der Riesenkrake laut Sage sogar beim Abtauchen gefährlich?",
+      "a": "Sein Strudel zog Schiffe hinab",
+      "w": [
+       "Er ließ das Meer gefrieren",
+       "Er setzte Segel in Brand",
+       "Er schickte dichten Nebel"
+      ],
+      "lv": 4,
+      "x": "Bischof Pontoppidan schrieb um 1750, der Strudel sei schlimmer als die Arme."
+     }
+    },
+    {
+     "id": "griffin",
+     "e": "🦅",
+     "name": "Der Greif",
+     "fact": "Der Greif verband den König der Vögel und den König der Tiere: Kopf und Flügel vom Adler, Körper vom Löwen. In Sagen bewacht er Gold.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchen Tieren besteht ein Greif?",
+       "a": "Aus Adler und Löwe",
+       "w": [
+        "Aus Ziege und Fisch",
+        "Aus Schlange und Hahn",
+        "Aus Pferd und Mensch"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was bewachten Greife in den Sagen?",
+       "a": "Gold",
+       "w": [
+        "Einen Wald",
+        "Die Jugend",
+        "Eine Brücke"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Bei welchem alten Steppenvolk war der Greif ein beliebter Schmuck?",
+      "a": "Bei den Skythen",
+      "w": [
+       "Bei den Wikingern",
+       "Bei den Inka",
+       "Bei den Maya"
+      ],
+      "lv": 4,
+      "x": "Auf einem berühmten skythischen Goldschmuck aus dem 4. Jahrhundert v. Chr. greifen Greife Pferde an."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Sagen aus vielen Ländern",
+   "n": 1,
+   "items": [
+    {
+     "id": "kingarthur",
+     "e": "👑",
+     "name": "König Artus",
+     "fact": "Artus zog ein Schwert aus einem Stein und wurde König von Britannien. Seine Ritter saßen an einem runden Tisch, damit keiner über den anderen stand.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Warum war der Tisch der Ritter von König Artus rund?",
+       "a": "Damit alle gleich waren",
+       "w": [
+        "Um Holz zu sparen",
+        "Damit mehr Essen passte",
+        "Damit er rollen konnte"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie hieß der Zauberer, der König Artus half?",
+       "a": "Merlin",
+       "w": [
+        "Gandalf",
+        "Dumbledore",
+        "Saruman"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Wer gab Artus nach einer Sage das Schwert Excalibur?",
+      "a": "Die Dame vom See",
+      "w": [
+       "Königin Guinevere",
+       "Der Papst",
+       "Lancelot"
+      ],
+      "lv": 4,
+      "x": "Eine Hand mit dem Schwert hob sich aus dem Wasser. Vor seinem Tod ließ Artus die Klinge in den See zurückbringen."
+     }
+    },
+    {
+     "id": "robinhood",
+     "e": "🏹",
+     "name": "Robin Hood",
+     "fact": "Robin Hood lebte mit seinen Freunden im Sherwood Forest. Er nahm den Reichen Geld und gab es den Armen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welchem Wald lebte Robin Hood?",
+       "a": "Im Sherwood Forest",
+       "w": [
+        "Im Schwarzwald",
+        "In den Ardennen",
+        "Im Spessart"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Waffe beherrschte Robin Hood am besten?",
+       "a": "Den Bogen",
+       "w": [
+        "Die Axt",
+        "Den Degen",
+        "Den Speer"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie war Robin Hoods Freund Little John in Wahrheit?",
+      "a": "Riesig",
+      "w": [
+       "Winzig",
+       "Noch ein Kind",
+       "Sehr alt"
+      ],
+      "lv": 3,
+      "x": "Der Name war ein Scherz: Little John war ein Riese. Er lernte Robin beim Kampf auf einer schmalen Brücke kennen."
+     }
+    },
+    {
+     "id": "mulan",
+     "e": "🐎",
+     "name": "Mulan",
+     "fact": "In einer chinesischen Ballade verkleidete sich das Mädchen Mulan als Mann und ging für den alten Vater zur Armee. Zwölf Jahre merkten es die Kameraden nicht.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Für wen ging Mulan zur Armee?",
+       "a": "Für ihren Vater",
+       "w": [
+        "Für ihren Mann",
+        "Für ihren Onkel",
+        "Für ihren Lehrer"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Aus welchem Land stammt die Sage von Mulan?",
+       "a": "Aus China",
+       "w": [
+        "Aus Japan",
+        "Aus Korea",
+        "Aus der Mongolei"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Was erbat Mulan vom Kaiser als Lohn?",
+      "a": "Ein Pferd für den Heimweg",
+      "w": [
+       "Einen Sack Gold",
+       "Einen Palast",
+       "Den Rang eines Generals"
+      ],
+      "lv": 4,
+      "x": "Man bot ihr ein hohes Amt an, aber sie wollte zu ihren Eltern zurück. In manchen Fassungen wünscht sie sich ein schnelles Kamel."
+     }
+    },
+    {
+     "id": "anansi",
+     "e": "🕷️",
+     "name": "Anansi",
+     "fact": "Die Spinne Anansi ist ein Held westafrikanischer Märchen. Er ist schwach, überlistet aber alle, und einmal kaufte er dem Himmelsgott alle Geschichten ab.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was für ein Tier war der schlaue Anansi?",
+       "a": "Eine Spinne",
+       "w": [
+        "Ein Fuchs",
+        "Ein Rabe",
+        "Ein Hase"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was kaufte Anansi dem Himmelsgott ab?",
+       "a": "Alle Geschichten",
+       "w": [
+        "Die Sonne",
+        "Den Regen",
+        "Das Gold"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Wie kamen die Geschichten von Anansi in die Karibik?",
+      "a": "Mit versklavten Afrikanern",
+      "w": [
+       "In Büchern aus London",
+       "Man fand sie in einer Höhle",
+       "Kolumbus erzählte sie"
+      ],
+      "lv": 4,
+      "x": "Man erzählte sie mündlich weiter, und auf Jamaika steht Anansi dafür, dass Klugheit Kraft besiegt."
+     }
+    },
+    {
+     "id": "thunderbird2",
+     "e": "🌩️",
+     "name": "Der Donnervogel",
+     "fact": "Viele Ureinwohner Nordamerikas erzählten vom Donnervogel. Schlägt er mit den Flügeln, donnert es, und aus seinen Augen kommen Blitze.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was geschieht, wenn der Donnervogel mit den Flügeln schlägt?",
+       "a": "Es donnert",
+       "w": [
+        "Die Sonne geht auf",
+        "Es schneit",
+        "Die Bäume blühen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Völker erzählten vom Donnervogel?",
+       "a": "Ureinwohner Nordamerikas",
+       "w": [
+        "Die Bewohner Indiens",
+        "Die Wikinger",
+        "Die alten Ägypter"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Worauf schnitzte man an der Nordwestküste Amerikas den Donnervogel?",
+      "a": "Auf Totempfähle",
+      "w": [
+       "Auf Pyramiden",
+       "Auf Münzen",
+       "Auf Steinkreise"
+      ],
+      "lv": 3,
+      "x": "Auf den Pfählen aus rotem Zedernholz sitzt er oft ganz oben mit ausgebreiteten Flügeln."
+     }
+    },
+    {
+     "id": "piper",
+     "e": "🐀",
+     "name": "Der Rattenfänger von Hameln",
+     "fact": "Ein bunt gekleideter Pfeifer befreite Hameln von den Ratten. Als man ihm den Lohn verweigerte, spielte er wieder, und die Kinder folgten ihm aus der Stadt.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Womit lockte der Rattenfänger von Hameln die Ratten an?",
+       "a": "Mit einer Flöte",
+       "w": [
+        "Mit Käse",
+        "Mit einer Trommel",
+        "Mit einer Glocke"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer folgte dem Rattenfänger beim zweiten Mal?",
+       "a": "Die Kinder",
+       "w": [
+        "Die Katzen",
+        "Die Ratsherren",
+        "Die Gänse"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "In welchem Jahr sollen die Kinder aus Hameln verschwunden sein?",
+      "a": "1284",
+      "w": [
+       "984",
+       "1517",
+       "1748"
+      ],
+      "lv": 4,
+      "x": "Die alte Überlieferung spricht von 130 Kindern. Manche Forscher denken, junge Leute zogen damals als Siedler nach Osten."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

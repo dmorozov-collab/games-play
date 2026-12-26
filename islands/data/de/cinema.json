@@ -1,0 +1,2993 @@
+{
+ "lessons": [
+  {
+   "title": "Die Geburt des Kinos",
+   "items": [
+    {
+     "id": "lumiere",
+     "e": "🎞️",
+     "name": "Die Brüder Lumière",
+     "fact": "Am 28. Dezember 1895 zeigten die Brüder Lumière in Paris die erste bezahlte Kinovorstellung. Dieser Tag gilt als Geburtstag des Kinos. Schon wenige Wochen vorher hatten die Brüder Skladanowsky in Berlin bewegte Bilder vorgeführt.",
+     "qs": [
+      {
+       "q": "Wo fand die erste bezahlte Vorstellung der Brüder Lumière statt?",
+       "a": "Paris",
+       "w": [
+        "London",
+        "Berlin",
+        "New York"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Jahr fand die erste bezahlte Vorstellung der Lumières statt?",
+       "a": "1895",
+       "w": [
+        "1885",
+        "1905",
+        "1912"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was brachten die Brüder Lumière außer dem Kino der Fotografie?",
+       "a": "Farbfotos",
+       "w": [
+        "Unterwasserfotos",
+        "Fotos aus Flugzeugen",
+        "Sofortbilder"
+       ],
+       "x": "1907 brachten sie die Autochrom-Platten mit gefärbter Kartoffelstärke heraus, das erste bequeme Verfahren für Farbfotos.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 0,
+     "qh": {
+      "q": "Wo genau fand die erste bezahlte Vorstellung der Lumières statt?",
+      "a": "Im Grand Café in Paris",
+      "w": [
+       "In der Pariser Oper",
+       "Im Louvre",
+       "Im Théâtre des Variétés"
+      ],
+      "x": "Die Lumières zeigten 10 kurze Filme im „Indischen Salon“ im Keller des Grand Café. Es kamen etwa 30 Leute, doch nach wenigen Wochen standen Schlangen auf der Straße.",
+      "lv": 4,
+      "o": 1
+     }
+    },
+    {
+     "id": "train",
+     "e": "🚂",
+     "name": "Ankunft eines Zuges",
+     "fact": "Ein kurzer Film der Lumières zeigt einen Zug, der in einen Bahnhof einfährt. Der Legende nach rannte das Publikum erschrocken aus dem Saal.",
+     "qs": [
+      {
+       "q": "Welcher Lumière-Film soll der Legende nach das Publikum erschreckt haben?",
+       "a": "Die Ankunft eines Zuges",
+       "w": [
+        "Der begossene Gärtner",
+        "Arbeiter verlassen die Fabrik",
+        "Das Frühstück des Babys"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Stimmt es, dass das Publikum beim Zugfilm der Lumières in Panik floh?",
+       "a": "Wahrscheinlich eine Legende",
+       "w": [
+        "Ja, Polizeiberichte belegen es",
+        "Ja, die Vorstellung musste abgebrochen werden",
+        "Der Film wurde nie öffentlich gezeigt"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie lang war der Film Ankunft eines Zuges ungefähr?",
+       "a": "Eine Minute",
+       "w": [
+        "Eine Stunde",
+        "Fünf Sekunden",
+        "Zwei Stunden"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 1,
+     "qh": {
+      "q": "In welchem Bahnhof filmten die Lumières die Ankunft eines Zuges?",
+      "a": "La Ciotat",
+      "w": [
+       "Lyon",
+       "Marseille",
+       "Le Havre"
+      ],
+      "x": "Der Zug wurde im Bahnhof von La Ciotat in Südfrankreich gefilmt, wo die Lumières ein Haus hatten. Zeitzeugenberichte bestätigen keine fliehenden Zuschauer; es gilt als schöne Legende.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "melies",
+     "e": "🌙",
+     "name": "Georges Méliès",
+     "fact": "Der Zauberkünstler Georges Méliès drehte als Erster Märchen und Science-Fiction. Seine „Reise zum Mond“ kam 1902 heraus.",
+     "qs": [
+      {
+       "q": "Was war Georges Méliès, bevor er Filme machte?",
+       "a": "Zauberkünstler",
+       "w": [
+        "Maler",
+        "Ingenieur",
+        "Fotograf"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wohin reisen die Helden in Méliès’ Film von 1902?",
+       "a": "Zum Mond",
+       "w": [
+        "Zum Mars",
+        "Zum Mittelpunkt der Erde",
+        "Auf den Meeresgrund"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche Panne brachte Méliès auf den Verschwindetrick?",
+       "a": "Die Kamera klemmte",
+       "w": [
+        "Das Licht ging aus",
+        "Die Kulisse fiel um",
+        "Ein Kostüm riss"
+       ],
+       "x": "Er erzählte, die Kamera sei auf einem Pariser Platz stehen geblieben. Im Film wurde dann aus einem Pferdebus plötzlich ein Leichenwagen.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 2,
+     "qh": {
+      "q": "Wo landet die Rakete in der berühmtesten Szene von Méliès’ „Reise zum Mond“?",
+      "a": "Im Auge des Mondes",
+      "w": [
+       "Im Krater eines Vulkans",
+       "In den Saturnringen",
+       "Auf der Sonne"
+      ],
+      "x": "Méliès zeichnete den Mond mit Menschengesicht, und die Kapsel der Astronomen bohrt sich genau in sein Auge. Dieses Bild wurde zum Symbol des frühen Kinos.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "sound",
+     "e": "🎙️",
+     "name": "Der Tonfilm",
+     "fact": "„Der Jazzsänger“ von 1927 gilt als erster abendfüllender Film mit synchronem Dialog. Vorher war das Kino stumm.",
+     "qs": [
+      {
+       "q": "Welcher Film von 1927 gilt als erster Tonfilm in Spielfilmlänge?",
+       "a": "Der Jazzsänger",
+       "w": [
+        "Lichter der Großstadt",
+        "Vom Winde verweht",
+        "Metropolis"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie nannte man das Kino vor dem Ton?",
+       "a": "Stummfilm",
+       "w": [
+        "Handfilm",
+        "Stillkino",
+        "Lichtschrift"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher Beruf verschwand mit dem Tonfilm aus den Kinos?",
+       "a": "Klavierspieler",
+       "w": [
+        "Kartenverkäufer",
+        "Filmvorführer",
+        "Platzanweiser"
+       ],
+       "x": "Musiker begleiteten die Stummfilme. Als der Ton auf dem Filmstreifen war, brauchte man sie nicht mehr.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 3,
+     "qh": {
+      "q": "Wie klang Musik bei Stummfilmvorführungen?",
+      "a": "Ein Pianist oder ein Orchester spielte im Saal",
+      "w": [
+       "Sie war auf dem Film aufgenommen",
+       "Es gab keine Musik",
+       "Das Publikum sang"
+      ],
+      "x": "Der Stummfilm war fast nie still: Im Saal spielte ein Pianist, und große Kinos hatten ein ganzes Orchester. Chaplins „Lichter der Großstadt“ kam 1931 heraus, noch ohne Dialog.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "color",
+     "e": "🌈",
+     "name": "Der Farbfilm",
+     "fact": "Die ersten Farbfilme wurden Bild für Bild von Hand koloriert. Echte Farbe kam in den 1930er-Jahren mit Technicolor.",
+     "qs": [
+      {
+       "q": "Wie entstanden die ersten Farbfilme?",
+       "a": "Der Film wurde von Hand bemalt",
+       "w": [
+        "Man filmte mit Farbbrillen",
+        "Man bemalte die Kulissen stärker",
+        "Sie wurden auf Farbpapier gedruckt"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie hieß das berühmte amerikanische Farbverfahren der 1930er-Jahre?",
+       "a": "Technicolor",
+       "w": [
+        "CinemaScope",
+        "Dolby",
+        "IMAX"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche Farbe haben Dorothys Schuhe im Film Der Zauberer von Oz?",
+       "a": "Rubinrot",
+       "w": [
+        "Silber",
+        "Durchsichtig",
+        "Gold"
+       ],
+       "x": "Im Buch sind sie silbern, aber Rot sah auf Farbfilm besser aus.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 4,
+     "qh": {
+      "q": "Welcher Film von 1939 ist für den Wechsel von Sepia zu Farbe berühmt?",
+      "a": "Der Zauberer von Oz",
+      "w": [
+       "Vom Winde verweht",
+       "Schneewittchen und die sieben Zwerge",
+       "Casablanca"
+      ],
+      "x": "Der Anfang von „Der Zauberer von Oz“ ist in Sepiatönen gedreht, und das Zauberland Oz explodiert in Technicolor. So „betritt“ das Publikum mit Dorothy das Märchen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "oscar",
+     "e": "🏆",
+     "name": "Der Oscar",
+     "fact": "Der Oscar ist der Preis der Academy of Motion Picture Arts and Sciences in Hollywood. Die erste Verleihung fand 1929 statt.",
+     "qs": [
+      {
+       "q": "Wie heißt der Oscar offiziell?",
+       "a": "Academy Award",
+       "w": [
+        "Golden Globe",
+        "Preis der Regiegilde",
+        "Kritikerpreis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Jahr wurden die ersten Oscars verliehen?",
+       "a": "1929",
+       "w": [
+        "1919",
+        "1939",
+        "1950"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In welcher Stadt werden die Oscars verliehen?",
+       "a": "In Los Angeles",
+       "w": [
+        "In New York",
+        "In London",
+        "In Cannes"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 5,
+     "qh": {
+      "q": "Was hält die Oscar-Statuette in den Händen?",
+      "a": "Ein Schwert",
+      "w": [
+       "Eine Filmkamera",
+       "Eine Fackel",
+       "Einen Lorbeerkranz"
+      ],
+      "x": "Die Statuette ist ein Ritter mit Schwert auf einer Filmrolle. Die fünf Speichen der Rolle stehen für die fünf ursprünglichen Sparten der Academy: Schauspieler, Regisseure, Produzenten, Autoren und Techniker.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Filmklassiker",
+   "items": [
+    {
+     "id": "potemkin",
+     "e": "⚓",
+     "name": "Panzerkreuzer Potemkin",
+     "fact": "Dieser sowjetische Film von Sergei Eisenstein aus dem Jahr 1925 handelt von einer Matrosenmeuterei. Seine Kinderwagen-Szene auf der Treppe von Odessa wird bis heute kopiert, etwa in „Die Unbestechlichen“.",
+     "qs": [
+      {
+       "q": "Wer drehte Panzerkreuzer Potemkin?",
+       "a": "Sergei Eisenstein",
+       "w": [
+        "Andrei Tarkowski",
+        "Dsiga Wertow",
+        "Wsewolod Pudowkin"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo spielt die berühmte Kinderwagen-Szene aus Panzerkreuzer Potemkin?",
+       "a": "Auf der Treppe von Odessa",
+       "w": [
+        "Auf dem Schlossplatz",
+        "An einem Kai in Sewastopol",
+        "Auf einer Brücke in Sankt Petersburg"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Farbe hatte die handbemalte Fahne im schwarz-weißen Panzerkreuzer Potemkin?",
+       "a": "Rot",
+       "w": [
+        "Blau",
+        "Gelb",
+        "Grün"
+       ],
+       "x": "Rot war auf Schwarz-Weiß-Film nicht zu erkennen, also wurden die Bilder mit der Fahne von Hand gefärbt.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 6,
+     "qh": {
+      "q": "Wofür ist Eisenstein am berühmtesten?",
+      "a": "Für die Montage",
+      "w": [
+       "Für lange Einstellungen ohne Schnitt",
+       "Für die Handkamera",
+       "Für farbige Spezialeffekte"
+      ],
+      "x": "Eisenstein setzte Einstellungen so zusammen, dass die Kombination ein Gefühl erzeugte, das in keiner einzelnen steckte. Seine Montagetheorie wird an allen Filmschulen gelehrt.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "metropolis",
+     "e": "🤖",
+     "name": "Metropolis",
+     "fact": "„Metropolis“ von Fritz Lang aus dem Jahr 1927 ist ein Stummfilm über eine Stadt der Zukunft, in der die Reichen oben und die Arbeiter unter der Erde leben. Berühmt ist die Maschinenfrau, ein Roboter, der aussieht wie ein Mensch.",
+     "qs": [
+      {
+       "q": "Wer drehte den Film Metropolis?",
+       "a": "Fritz Lang",
+       "w": [
+        "Friedrich Wilhelm Murnau",
+        "Billy Wilder",
+        "Ernst Lubitsch"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo leben in Metropolis die Arbeiter?",
+       "a": "Unter der Erde",
+       "w": [
+        "In den höchsten Türmen",
+        "Auf dem Land",
+        "Auf Schiffen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wessen Aussehen bekommt der Maschinenmensch in Metropolis?",
+       "a": "Das von Maria",
+       "w": [
+        "Das von Freder",
+        "Das des Erfinders Rotwang",
+        "Das einer Königin"
+       ],
+       "lv": 4,
+       "x": "Brigitte Helm spielte Mensch und Maschine. Das Kostüm war so hart und schwer, dass sie blaue Flecken bekam.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was erkannte die UNESCO 2001 als ersten Film überhaupt an?",
+      "a": "Metropolis als Weltdokumentenerbe",
+      "w": [
+       "Den Ton der Lumières",
+       "Die Oscar-Statuette",
+       "Das Filmstudio Babelsberg"
+      ],
+      "lv": 4,
+      "x": "Metropolis wurde im Studio Babelsberg bei Potsdam gedreht und war einer der teuersten Filme seiner Zeit. Lange fehlte ein Viertel des Films; 2008 fand man in Buenos Aires eine fast vollständige Kopie."
+     }
+    },
+    {
+     "id": "caligari",
+     "e": "🖼️",
+     "name": "Das Cabinet des Dr. Caligari",
+     "fact": "„Das Cabinet des Dr. Caligari“ von 1920 ist der berühmteste Film des deutschen Expressionismus. Ein Jahrmarktsgaukler lässt darin einen Schlafwandler für sich morden.",
+     "qs": [
+      {
+       "q": "Welche Kunstrichtung prägt den Film Das Cabinet des Dr. Caligari?",
+       "a": "Der Expressionismus",
+       "w": [
+        "Der Impressionismus",
+        "Der Kubismus",
+        "Die Pop-Art"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wen lässt Dr. Caligari im Film für sich handeln?",
+       "a": "Einen Schlafwandler",
+       "w": [
+        "Einen Roboter",
+        "Einen Hund",
+        "Einen Vampir"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt der Schlafwandler in Das Cabinet des Dr. Caligari?",
+       "a": "Cesare",
+       "w": [
+        "Orlok",
+        "Faust",
+        "Mabuse"
+       ],
+       "lv": 4,
+       "x": "Conrad Veidt spielte ihn. Später war er der deutsche Major Strasser in Casablanca.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was ist das Besondere an den Kulissen von Caligari?",
+      "a": "Schiefe, gemalte Häuser und Schatten",
+      "w": [
+       "Sie sind echte Straßen in Berlin",
+       "Sie bestehen nur aus Spiegeln",
+       "Es gibt gar keine Kulissen"
+      ],
+      "lv": 3,
+      "x": "Licht und Schatten sind in Caligari oft direkt auf die Kulissen gemalt, und die Häuser stehen schief wie in einem Albtraum. Der Stil beeinflusste später Horrorfilme und den Film noir in Hollywood."
+     }
+    },
+    {
+     "id": "nosferatu",
+     "e": "🧛",
+     "name": "Nosferatu",
+     "fact": "„Nosferatu – Eine Symphonie des Grauens“ von Friedrich Wilhelm Murnau aus dem Jahr 1922 ist einer der ersten Vampirfilme. Der Vampir Graf Orlok ist ein kahlköpfiges Wesen mit langen Krallen.",
+     "qs": [
+      {
+       "q": "Was ist Graf Orlok im Film Nosferatu?",
+       "a": "Ein Vampir",
+       "w": [
+        "Ein Werwolf",
+        "Ein Zauberer",
+        "Ein Roboter"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer drehte Nosferatu?",
+       "a": "Friedrich Wilhelm Murnau",
+       "w": [
+        "Fritz Lang",
+        "Wim Wenders",
+        "Leni Riefenstahl"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Tiere kommen im Film Nosferatu mit dem Schiff in die Stadt?",
+       "a": "Ratten",
+       "w": [
+        "Schlangen",
+        "Wölfe",
+        "Raben"
+       ],
+       "lv": 3,
+       "x": "Mit ihnen bringt Graf Orlok die Pest. Gedreht wurde unter anderem in Wismar und Lübeck.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Warum sollten nach einem Gerichtsurteil fast alle Kopien von Nosferatu vernichtet werden?",
+      "a": "Der Film übernahm ohne Erlaubnis die Geschichte von „Dracula“",
+      "w": [
+       "Er war zu gruselig",
+       "Er zeigte echte Verbrechen",
+       "Der Hauptdarsteller verklagte das Studio"
+      ],
+      "lv": 4,
+      "x": "Die Witwe von Bram Stoker, dem Autor von „Dracula“, gewann den Prozess. Einige Kopien überlebten trotzdem, und heute gilt Nosferatu als Meisterwerk. Seine Schatten-Szenen sind berühmt."
+     }
+    },
+    {
+     "id": "dasboot",
+     "e": "⚓",
+     "name": "Das Boot",
+     "fact": "„Das Boot“ von Wolfgang Petersen aus dem Jahr 1981 zeigt die Enge und Angst an Bord eines deutschen U-Boots im Zweiten Weltkrieg. Der Film wurde für sechs Oscars nominiert.",
+     "qs": [
+      {
+       "q": "Wo spielt fast der ganze Film Das Boot?",
+       "a": "In einem U-Boot",
+       "w": [
+        "In einem Flugzeug",
+        "In einem Bunker",
+        "Auf einem Segelschiff"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer drehte Das Boot?",
+       "a": "Wolfgang Petersen",
+       "w": [
+        "Tom Tykwer",
+        "Rainer Werner Fassbinder",
+        "Werner Herzog"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer spielte den Kapitän in Das Boot?",
+       "a": "Jürgen Prochnow",
+       "w": [
+        "Herbert Grönemeyer",
+        "Götz George",
+        "Mario Adorf"
+       ],
+       "lv": 3,
+       "x": "An Bord nennt man ihn „den Alten“. Der Sänger Herbert Grönemeyer spielte den Leutnant Werner.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Für wie viele Oscars wurde Das Boot nominiert?",
+      "a": "Sechs",
+      "w": [
+       "Einen",
+       "Elf",
+       "Keinen"
+      ],
+      "lv": 3,
+      "x": "So viele Nominierungen hatte kein deutscher Film vorher bekommen, darunter für Regie und Drehbuch. Petersen drehte danach in Hollywood Filme wie „Air Force One“ und „Troja“."
+     }
+    },
+    {
+     "id": "solaris",
+     "e": "🪐",
+     "name": "Solaris",
+     "fact": "„Solaris“ ist ein sowjetischer Film von 1972 von Andrei Tarkowski nach einem Roman von Stanisław Lem. Er gewann den Großen Preis der Jury in Cannes.",
+     "qs": [
+      {
+       "q": "Auf welchem Roman basiert der Film Solaris?",
+       "a": "Auf einem von Stanisław Lem",
+       "w": [
+        "Auf einem von Isaac Asimov",
+        "Auf einem der Brüder Strugazki",
+        "Auf einem von Ray Bradbury"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer drehte den Film Solaris von 1972?",
+       "a": "Andrei Tarkowski",
+       "w": [
+        "Andrei Kontschalowski",
+        "Sergei Eisenstein",
+        "Georgi Danelija"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Land wurden die Straßen der Zukunft für Tarkowskis Solaris gefilmt?",
+       "a": "In Japan",
+       "w": [
+        "In den USA",
+        "In der DDR",
+        "In Brasilien"
+       ],
+       "x": "Das Team filmte die Hochstraßen und Tunnel von Tokio. 1971 sahen sie wie eine Stadt der Zukunft aus.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 10,
+     "qh": {
+      "q": "Was ist Solaris?",
+      "a": "Ein Planet mit einem denkenden Ozean",
+      "w": [
+       "Eine Raumstation",
+       "Ein Riesenstern",
+       "Ein außerirdisches Raumschiff"
+      ],
+      "x": "Solaris ist ein Planet, bedeckt von einem Ozean, der sich als denkendes Wesen erweist. Er lässt die Erinnerungen der Menschen auf der Station lebendig werden, und das ist das große Rätsel des Films.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Klassiker der Welt",
+   "items": [
+    {
+     "id": "kane",
+     "e": "🛷",
+     "name": "Citizen Kane",
+     "fact": "Orson Welles’ Film von 1941 handelt von einem Pressezaren. Er wird oft als bester Film aller Zeiten bezeichnet.",
+     "qs": [
+      {
+       "q": "Was bedeutet „Rosebud“ in Citizen Kane?",
+       "a": "Der Name eines Schlittens aus der Kindheit",
+       "w": [
+        "Der Name der ersten Frau",
+        "Der Name einer Jacht",
+        "Der Name eines Pferdes"
+       ],
+       "lv": 4
+      },
+      {
+       "q": "Wer führte Regie und spielte die Hauptrolle in Citizen Kane?",
+       "a": "Orson Welles",
+       "w": [
+        "Charlie Chaplin",
+        "Alfred Hitchcock",
+        "Frank Capra"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was war der Held von Citizen Kane?",
+       "a": "Ein Zeitungsmagnat",
+       "w": [
+        "Ein Boxer",
+        "Ein Astronaut",
+        "Ein Detektiv"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 12,
+     "qh": {
+      "q": "Wie alt war Orson Welles, als er Citizen Kane drehte?",
+      "a": "Etwa 25",
+      "w": [
+       "Etwa 40",
+       "Etwa 18",
+       "Etwa 60"
+      ],
+      "x": "Welles war 25, und es war sein erster Spielfilm. Er schrieb das Drehbuch mit Herman Mankiewicz und spielte Kane vom jungen bis zum alten Mann.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "chaplin",
+     "e": "🎩",
+     "name": "Charlie Chaplin",
+     "fact": "Charlie Chaplin war der große Komiker des Stummfilms. Sein Tramp mit Spazierstock ist auf der ganzen Welt bekannt.",
+     "qs": [
+      {
+       "q": "Wie heißt Chaplins berühmte Figur?",
+       "a": "Der Tramp",
+       "w": [
+        "Der Junge",
+        "Der Diktator",
+        "Der Clown"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Gegenstand gehört NICHT zum Aussehen des Tramps?",
+       "a": "Ein Zylinder",
+       "w": [
+        "Eine Melone",
+        "Ein Spazierstock",
+        "Riesige Schuhe"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Film gerät Chaplin als Arbeiter in die Zahnräder?",
+       "a": "Moderne Zeiten",
+       "w": [
+        "Goldrausch",
+        "Der Vagabund und das Kind",
+        "Lichter der Großstadt"
+       ],
+       "x": "Der Film von 1936 verspottete das Fließband. Es wird kaum gesprochen, obwohl es längst Tonfilme gab.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 13,
+     "qh": {
+      "q": "In welchem Film sprach Chaplin zum ersten Mal echte Dialoge?",
+      "a": "Der große Diktator",
+      "w": [
+       "Moderne Zeiten",
+       "Lichter der Großstadt",
+       "Goldrausch"
+      ],
+      "x": "In „Moderne Zeiten“ (1936) sang Chaplin nur ein Lied in einer Fantasiesprache. Echte Dialoge hörte man erst in „Der große Diktator“ (1940), in dem er Hitler verspottete.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hitchcock",
+     "e": "🔪",
+     "name": "Alfred Hitchcock",
+     "fact": "Alfred Hitchcock war der Meister der Spannung. Sein Film „Psycho“ von 1960 veränderte das Horrorkino.",
+     "qs": [
+      {
+       "q": "Für welches Genre wurde Alfred Hitchcock berühmt?",
+       "a": "Thriller",
+       "w": [
+        "Musical",
+        "Western",
+        "Komödie"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was tat Hitchcock in fast all seinen Filmen?",
+       "a": "Er tauchte kurz selbst auf",
+       "w": [
+        "Er sprach den Bösewicht",
+        "Er spielte die Hauptrolle",
+        "Er schrieb die Musik"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Tiere greifen in Hitchcocks Film von 1963 Menschen an?",
+       "a": "Vögel",
+       "w": [
+        "Ratten",
+        "Bienen",
+        "Haie"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 14,
+     "qh": {
+      "q": "Was benutzte man in der Duschszene von Psycho als Blut?",
+      "a": "Schokoladensirup",
+      "w": [
+       "Tomatensaft",
+       "Rote Farbe",
+       "Kirschmarmelade"
+      ],
+      "x": "Der Film ist schwarz-weiß, und dicker Schokoladensirup wirkte auf der Leinwand echter als Kunstblut. Die Szene dauert weniger als eine Minute, der Dreh aber eine Woche.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "samurai",
+     "e": "🗡️",
+     "name": "Die sieben Samurai",
+     "fact": "Akira Kurosawas Film von 1954 erzählt, wie arme Samurai ein Dorf gegen Banditen verteidigen.",
+     "qs": [
+      {
+       "q": "Wer drehte Die sieben Samurai?",
+       "a": "Akira Kurosawa",
+       "w": [
+        "Takeshi Kitano",
+        "Hayao Miyazaki",
+        "Yasujirō Ozu"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher Western ist eine Neuverfilmung von Die sieben Samurai?",
+       "a": "Die glorreichen Sieben",
+       "w": [
+        "Zwei glorreiche Halunken",
+        "Ringo",
+        "Zwölf Uhr mittags"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche Waffe tragen die Samurai in Kurosawas Filmen?",
+       "a": "Katana-Schwerter",
+       "w": [
+        "Degen",
+        "Äxte",
+        "Keulen"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 15,
+     "qh": {
+      "q": "Wen beschützen die Samurai in Die sieben Samurai?",
+      "a": "Ein Bauerndorf vor Banditen",
+      "w": [
+       "Den Kaiser",
+       "Die Burg eines Shoguns",
+       "Eine Händlerkarawane"
+      ],
+      "x": "Die Bauern heuern arme Samurai gegen Essen an, um gegen die Banditen zu kämpfen. Die Handlung „ein Team für eine Mission zusammenstellen“ wurde später in Hunderten Filmen wiederholt.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "godfather",
+     "e": "🍊",
+     "name": "Der Pate",
+     "fact": "Francis Ford Coppolas Film von 1972 nach dem Roman von Mario Puzo handelt von der Mafiafamilie Corleone.",
+     "qs": [
+      {
+       "q": "Auf welchem Roman basiert Der Pate?",
+       "a": "Auf dem von Mario Puzo",
+       "w": [
+        "Auf einem von Stephen King",
+        "Auf einem von John Grisham",
+        "Auf einem von Truman Capote"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer drehte Der Pate?",
+       "a": "Francis Ford Coppola",
+       "w": [
+        "Martin Scorsese",
+        "Steven Spielberg",
+        "Brian De Palma"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer spielte Don Corleone im ersten Teil von Der Pate?",
+       "a": "Marlon Brando",
+       "w": [
+        "Robert De Niro",
+        "Al Pacino",
+        "Sean Connery"
+       ],
+       "x": "De Niro spielte den jungen Corleone im zweiten Teil. Beide gewannen für dieselbe Rolle einen Oscar.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 16,
+     "qh": {
+      "q": "Wie viele Filme der Pate-Trilogie gewannen den Oscar als bester Film?",
+      "a": "Zwei",
+      "w": [
+       "Einer",
+       "Drei",
+       "Keiner"
+      ],
+      "x": "Der erste (1972) und der zweite Teil (1974) gewannen den Oscar als bester Film. Der dritte wurde nominiert, gewann aber nicht.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "titanic",
+     "e": "🚢",
+     "name": "Titanic",
+     "fact": "James Camerons Film von 1997 war lange der erfolgreichste Film der Welt.",
+     "qs": [
+      {
+       "q": "Wie viele Oscars gewann Titanic?",
+       "a": "11",
+       "w": [
+        "7",
+        "9",
+        "14"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer drehte den Film Titanic von 1997?",
+       "a": "James Cameron",
+       "w": [
+        "Steven Spielberg",
+        "Ridley Scott",
+        "Robert Zemeckis"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer spielte Jack im Film Titanic von 1997?",
+       "a": "Leonardo DiCaprio",
+       "w": [
+        "Brad Pitt",
+        "Tom Cruise",
+        "Johnny Depp"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 17,
+     "qh": {
+      "q": "Welche Filme teilen mit Titanic den Oscar-Rekord?",
+      "a": "Ben Hur und Die Rückkehr des Königs",
+      "w": [
+       "Vom Winde verweht und Casablanca",
+       "Avatar und Star Wars",
+       "Der Pate und Forrest Gump"
+      ],
+      "x": "Alle drei gewannen 11 Oscars. Und 14 ist die Zahl der Nominierungen von Titanic, ebenfalls ein Rekord; darum verwechselt man es so leicht.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Wie ein Film entsteht",
+   "items": [
+    {
+     "id": "clapper",
+     "e": "🎬",
+     "name": "Filmklappe",
+     "fact": "Vor jeder Aufnahme schlägt ein Assistent die Filmklappe. Darauf stehen die Nummern von Szene und Take.",
+     "qs": [
+      {
+       "q": "Wozu schlägt man beim Dreh die Filmklappe?",
+       "a": "Um Ton und Bild zu synchronisieren",
+       "w": [
+        "Um die Schauspieler zu wecken",
+        "Um Vögel zu verscheuchen",
+        "Um das Licht einzuschalten"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was steht auf der Filmklappe?",
+       "a": "Die Nummern von Szene und Take",
+       "w": [
+        "Der Name des Hauptdarstellers",
+        "Die Texte der Schauspieler",
+        "Das Budget des Films"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt ein einzelner Versuch, eine Szene zu drehen?",
+       "a": "Take",
+       "w": [
+        "Titel",
+        "Akt",
+        "Pause"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 18,
+     "qh": {
+      "q": "Wer ist beim Dreh für die Filmklappe zuständig?",
+      "a": "Der Kameraassistent",
+      "w": [
+       "Der Regisseur",
+       "Der Produzent",
+       "Der Maskenbildner"
+      ],
+      "x": "Die Klappe hat der zweite Kameraassistent. Der trockene Schlag setzt eine Marke im Ton, und im Bild sieht man, wann die Hölzer aufeinandertreffen. Der Cutter nutzt das, um Ton und Bild anzulegen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "fps",
+     "e": "🎞️",
+     "name": "24 Bilder pro Sekunde",
+     "fact": "Ein Film ist eine Folge stehender Bilder, die sehr schnell wechseln. Der Standard des Tonfilms sind 24 Bilder pro Sekunde.",
+     "qs": [
+      {
+       "q": "Wie viele Bilder pro Sekunde hat der Kinostandard?",
+       "a": "24",
+       "w": [
+        "12",
+        "30",
+        "60"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum sehen wir im Film Bewegung statt einzelner Bilder?",
+       "a": "Das Gehirn verbindet schnell wechselnde Bilder",
+       "w": [
+        "Die Bilder verkleben zu einem",
+        "Der Film läuft ohne Pause",
+        "Der Projektor zeichnet mit einem Strahl"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie entsteht Zeitlupe?",
+       "a": "Man dreht mehr Bilder pro Sekunde",
+       "w": [
+        "Man senkt die Helligkeit",
+        "Man rückt die Leinwand weg",
+        "Man lässt jedes zweite Bild weg"
+       ],
+       "x": "Dreht man 120 Bilder pro Sekunde und zeigt 24, dauert die Bewegung fünfmal so lang.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 19,
+     "qh": {
+      "q": "Warum wurden 24 Bilder pro Sekunde zum Standard?",
+      "a": "Es war das Minimum, damit der Filmton gut klingt",
+      "w": [
+       "Thomas Edison bestimmte es",
+       "Es entspricht den Stunden des Tages",
+       "Es war am billigsten zu kopieren"
+      ],
+      "x": "Mit dem Ton musste der Film mit gleichmäßiger Geschwindigkeit laufen. 24 Bilder pro Sekunde waren das Minimum, bei dem die Tonspur klar blieb, ohne zu viel Film zu verbrauchen.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "chroma",
+     "e": "🟩",
+     "name": "Greenscreen",
+     "fact": "Schauspieler werden vor einem einfarbigen Hintergrund gefilmt, und später ersetzt ein Computer diesen Hintergrund durch einen beliebigen anderen. Der Trick heißt Chroma Key.",
+     "qs": [
+      {
+       "q": "Warum filmt man Schauspieler vor einem grünen Hintergrund?",
+       "a": "Um den Hintergrund später auszutauschen",
+       "w": [
+        "Damit die Augen nicht ermüden",
+        "Grüne Farbe ist billiger",
+        "Damit die Kamera nicht blendet"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt das Filmen vor Grün mit späterem Austausch des Hintergrunds?",
+       "a": "Chroma Key",
+       "w": [
+        "Rotoskopie",
+        "Steadicam",
+        "Motion Capture"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was passiert, wenn man vor einem Greenscreen ein grünes Hemd trägt?",
+       "a": "Das Hemd verschwindet",
+       "w": [
+        "Das Licht geht aus",
+        "Das Hemd wird rot",
+        "Nichts ändert sich"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 20,
+     "qh": {
+      "q": "Warum ist der Hintergrund meist grün und nicht rot?",
+      "a": "In Haut und Haaren gibt es kaum Grün",
+      "w": [
+       "Rote Farbe ist teurer",
+       "Das Gesetz schreibt es vor",
+       "Rot stört die Schauspieler"
+      ],
+      "x": "Der Computer schneidet alles in einer Farbe aus. In Haut und Haaren gibt es kaum Grün, und Digitalkameras sind dafür besonders empfindlich. Auch Blau wird benutzt, etwa bei Nachtszenen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "gaffer",
+     "e": "💡",
+     "name": "Das Filmteam",
+     "fact": "An einem Film arbeiten Hunderte Menschen: Kameraleute, Szenenbildner, Maskenbildner, Beleuchter und Stuntleute.",
+     "qs": [
+      {
+       "q": "Wer dreht gefährliche Szenen anstelle eines Schauspielers?",
+       "a": "Ein Stuntman",
+       "w": [
+        "Ein Komparse",
+        "Ein Souffleur",
+        "Ein Oberbeleuchter"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was ist ein Körperdouble?",
+       "a": "Jemand, der den Schauspieler in manchen Einstellungen ersetzt",
+       "w": [
+        "Ein zweiter Regisseur",
+        "Jemand, der den Film übersetzt",
+        "Ein Cutter für Wiederholungen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer ist beim Dreh für die Kamera und die Wirkung des Lichts zuständig?",
+       "a": "Kameramann oder Kamerafrau",
+       "w": [
+        "Souffleur oder Souffleuse",
+        "Maskenbildner",
+        "Kostümbildner"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 21,
+     "qh": {
+      "q": "Was ist der „Gaffer“ bei einem Dreh?",
+      "a": "Der Oberbeleuchter",
+      "w": [
+       "Der Chef der Stuntleute",
+       "Der Tontechniker",
+       "Der Regieassistent"
+      ],
+      "x": "Der Gaffer ist beim Dreh für das Licht verantwortlich. Das Wort stammt von einem alten englischen Ausdruck für „der Älteste“ oder „der Chef“. Sein Name steht immer im Abspann.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "foley",
+     "e": "👣",
+     "name": "Geräuschemacher",
+     "fact": "Die meisten Geräusche eines Films werden nach dem Dreh aufgenommen: Schritte, Rascheln von Kleidung, zuschlagende Türen. Das machen Geräuschemacher.",
+     "qs": [
+      {
+       "q": "Wie erzeugen Geräuschemacher den Hufschlag eines Pferdes?",
+       "a": "Mit zwei Kokosnusshälften",
+       "w": [
+        "Mit leeren Flaschen",
+        "Mit Absätzen auf einem Tisch",
+        "Mit Hämmern auf einem Amboss"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wann werden die meisten Geräusche eines Films aufgenommen?",
+       "a": "Nach dem Dreh im Studio",
+       "w": [
+        "Nur beim Dreh",
+        "Vor dem Dreh",
+        "Die Kamera macht sie selbst"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Nach wem heißen Geräuschemacher im Englischen „Foley Artists“?",
+       "a": "Nach Jack Foley",
+       "w": [
+        "Nach Georges Méliès",
+        "Nach John Foliot",
+        "Nach Martha Foll"
+       ],
+       "x": "Ab Ende der 1920er nahm Jack Foley bei Universal Schritte und Rascheln auf, während er auf die Leinwand schaute.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 22,
+     "qh": {
+      "q": "Wie erzeugen Geräuschemacher das Knirschen von Schnee?",
+      "a": "Durch Drücken eines Beutels mit Maisstärke",
+      "w": [
+       "Durch Zerreißen von Papier",
+       "Durch Reiben von Salz",
+       "Durch Zerbrechen von Keksen"
+      ],
+      "x": "Maisstärke in einem Beutel knirscht beim Drücken fast wie frisch gefallener Schnee. Geräuschemacher sammeln solche „Rezepte“ jahrelang. Im Englischen heißt der Beruf nach Jack Foley, einem Tonpionier aus Hollywood.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "dubbing",
+     "e": "🎧",
+     "name": "Synchronisation",
+     "fact": "Bei der Synchronisation werden die Stimmen der Schauspieler durch Stimmen in einer anderen Sprache ersetzt. Die Wörter werden so gewählt, dass sie zu den Lippenbewegungen passen. In Deutschland werden fast alle ausländischen Filme synchronisiert.",
+     "qs": [
+      {
+       "q": "Was ist Synchronisation?",
+       "a": "Das Ersetzen der Stimmen durch eine andere Sprache",
+       "w": [
+        "Das Neudrehen einer Szene",
+        "Untertitel",
+        "Das Aufnehmen der Musik"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Worin unterscheidet sich ein Voice-over von einer Synchronisation?",
+       "a": "Die Originalstimmen bleiben leise hörbar",
+       "w": [
+        "Es gibt es nur bei Zeichentrick",
+        "Nur die Lieder werden übersetzt",
+        "Es gibt keinen Unterschied"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt der übersetzte Text unten im Bild?",
+       "a": "Untertitel",
+       "w": [
+        "Filmplakat",
+        "Drehbuch",
+        "Abspann"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "Was ist „Lippensynchronität“ bei der Synchronisation?",
+      "a": "Die Wörter an die Lippenbewegungen anpassen",
+      "w": [
+       "Das Sprechen beschleunigen",
+       "Im Chor aufnehmen",
+       "Untertitel laut vorlesen"
+      ],
+      "x": "Der Dialogautor wählt Wörter, deren Laute zu den Mundbewegungen des Schauspielers passen. Darum weichen synchronisierte Sätze oft deutlich von einer wörtlichen Übersetzung ab.",
+      "lv": 2
+     }
+    }
+   ]
+  },
+  {
+   "title": "Genres und Animation",
+   "items": [
+    {
+     "id": "snowwhite",
+     "e": "🍎",
+     "name": "Disneys erster Spielfilm",
+     "fact": "„Schneewittchen und die sieben Zwerge“ (1937) war Disneys erster abendfüllender Zeichentrickfilm. Die Geschichte stammt aus den Märchen der Brüder Grimm.",
+     "qs": [
+      {
+       "q": "Was war das Besondere an Schneewittchen und die sieben Zwerge (1937)?",
+       "a": "Es war Disneys erster abendfüllender Zeichentrickfilm",
+       "w": [
+        "Der erste Zeichentrick mit Ton",
+        "Der erste Computerfilm",
+        "Der letzte handgezeichnete Film"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie viele Zwerge gibt es in Disneys Schneewittchen?",
+       "a": "Sieben",
+       "w": [
+        "Fünf",
+        "Sechs",
+        "Neun"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welchen besonderen Oscar bekam Disney für Schneewittchen?",
+       "a": "Einen großen und sieben kleine",
+       "w": [
+        "Einen aus Glas",
+        "Acht gleich große",
+        "Einen aus Schokolade"
+       ],
+       "x": "Kinderstar Shirley Temple überreichte ihn 1939: eine normale Figur und sieben winzige.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "Wie nannte Hollywood Schneewittchen, während Disney daran arbeitete?",
+      "a": "„Disneys Torheit“",
+      "w": [
+       "„Disneys Traum“",
+       "„Projekt X“",
+       "„Der goldene Apfel“"
+      ],
+      "x": "Skeptiker glaubten nicht, dass das Publikum anderthalb Stunden Zeichentrick aushält, darum nannten sie das Projekt „Disney’s Folly“. Der Film wurde ein Erfolg und spielte seine Kosten vielfach ein.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "hedgehog",
+     "e": "🦔",
+     "name": "Der Igel im Nebel",
+     "fact": "„Der Igel im Nebel“ ist ein sowjetischer Animationskurzfilm von 1975 von Juri Norstein. Er gilt oft als einer der besten Animationsfilme aller Zeiten.",
+     "qs": [
+      {
+       "q": "Wer schuf den Animationsfilm Der Igel im Nebel?",
+       "a": "Juri Norstein",
+       "w": [
+        "Fjodor Chitruk",
+        "Garri Bardin",
+        "Hayao Miyazaki"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo verirrt sich der Igel in Juri Norsteins berühmtem Kurzfilm?",
+       "a": "Im Nebel",
+       "w": [
+        "Im Schneesturm",
+        "In einer Höhle",
+        "In einer Stadt"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wen wollte der Igel in Der Igel im Nebel besuchen?",
+       "a": "Einen kleinen Bären",
+       "w": [
+        "Einen Hasen",
+        "Eine alte Eule",
+        "Ein weißes Pferd"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "Wie wurde Der Igel im Nebel gemacht?",
+      "a": "Mit Scherenschnitten auf mehreren Glasebenen",
+      "w": [
+       "Mit Knetfiguren",
+       "Am Computer",
+       "Mit Sandzeichnungen"
+      ],
+      "x": "Norstein bewegte flache Ausschnitte auf mehreren Glasebenen und machte den Nebel mit Pauspapier. Darum wirkt das Bild so tief und flirrend.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "toystory",
+     "e": "🧸",
+     "name": "Der erste Computerfilm",
+     "fact": "„Toy Story“ (1995) von Pixar war der erste vollständig am Computer erstellte Spielfilm.",
+     "qs": [
+      {
+       "q": "Welcher Animationsfilm war der erste vollständig am Computer gemachte?",
+       "a": "Toy Story",
+       "w": [
+        "Shrek",
+        "Madagascar",
+        "Die Monster AG"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Studio machte Toy Story?",
+       "a": "Pixar",
+       "w": [
+        "DreamWorks",
+        "Blue Sky",
+        "Illumination"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt der Cowboy in Toy Story?",
+       "a": "Woody",
+       "w": [
+        "Buzz",
+        "Rex",
+        "Andy"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 26,
+     "qh": {
+      "q": "In welchem Jahr kam Toy Story ins Kino?",
+      "a": "1995",
+      "w": [
+       "1989",
+       "1999",
+       "2001"
+      ],
+      "x": "Toy Story kam 1995 heraus. Die Computer waren so langsam, dass die Berechnung eines einzigen Bildes Stunden dauern konnte.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "western",
+     "e": "🤠",
+     "name": "Western",
+     "fact": "Ein Western ist ein Film über den Wilden Westen: Cowboys, Sheriffs und Schießereien. In den 1960er-Jahren drehte Italien eigene „Italowestern“. In Deutschland waren die Karl-May-Filme mit Winnetou Kassenschlager.",
+     "qs": [
+      {
+       "q": "Wovon handelt ein Western?",
+       "a": "Vom Wilden Westen",
+       "w": [
+        "Von Rittern",
+        "Vom Weltall",
+        "Von Seeleuten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Warum hießen italienische Western auf Englisch „Spaghetti-Western“?",
+       "a": "Italiener drehten sie",
+       "w": [
+        "Die Helden aßen immer Spaghetti",
+        "Der Film war sehr dünn",
+        "Sie wurden in einer Nudelfabrik gedreht"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer spielte den namenlosen Revolverhelden in Zwei glorreiche Halunken?",
+       "a": "Clint Eastwood",
+       "w": [
+        "John Wayne",
+        "Charles Bronson",
+        "Henry Fonda"
+       ],
+       "x": "Drei Filme von Sergio Leone machten ihn zum Star, und später führte er selbst Regie.",
+       "lv": 3,
+       "n": 1
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "Wer ist der berühmteste Regisseur von Italowestern?",
+      "a": "Sergio Leone",
+      "w": [
+       "Federico Fellini",
+       "John Ford",
+       "Bernardo Bertolucci"
+      ],
+      "x": "Sergio Leone drehte die „Dollar-Trilogie“ mit Clint Eastwood als schweigsamem Einzelgänger. John Ford war ebenfalls ein großer Westernregisseur, aber der klassischen amerikanischen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "noir",
+     "e": "🕵️",
+     "name": "Film noir",
+     "fact": "Film noir sind die düsteren amerikanischen Krimis der 1940er- und 1950er-Jahre, mit harten Schatten, Regen und Femmes fatales. Viele Regisseure waren aus Deutschland geflohen, etwa Billy Wilder und Fritz Lang.",
+     "qs": [
+      {
+       "q": "Was ist Film noir?",
+       "a": "Düstere Krimis mit harten Schatten",
+       "w": [
+        "Komödien über Paris",
+        "Stummfilme",
+        "Vampirfilme"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was bedeutet „noir“ auf Französisch?",
+       "a": "Schwarz",
+       "w": [
+        "Nacht",
+        "Geheimnis",
+        "Angst"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wann spielt ein Film noir am häufigsten?",
+       "a": "In einer Regennacht",
+       "w": [
+        "An einem Sonnenmorgen",
+        "An einem Schneetag",
+        "An einem heißen Mittag"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 28,
+     "qh": {
+      "q": "Wer erfand die Bezeichnung „Film noir“?",
+      "a": "Französische Kritiker",
+      "w": [
+       "Hollywood-Produzenten",
+       "Die Regisseure selbst",
+       "Die Polizei von Los Angeles"
+      ],
+      "x": "1946 bemerkte der französische Kritiker Nino Frank, wie düster amerikanische Krimis geworden waren, und nannte sie „film noir“. Hollywood selbst benutzte den Namen damals nicht.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "odyssey",
+     "e": "🛰️",
+     "name": "2001: Odyssee im Weltraum",
+     "fact": "„2001: Odyssee im Weltraum“ von Stanley Kubrick kam 1968 heraus, noch bevor Menschen den Mond betraten.",
+     "qs": [
+      {
+       "q": "Wie heißt der Bordcomputer in 2001: Odyssee im Weltraum?",
+       "a": "HAL 9000",
+       "w": [
+        "Skynet",
+        "JARVIS",
+        "Matrix"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer drehte 2001: Odyssee im Weltraum?",
+       "a": "Stanley Kubrick",
+       "w": [
+        "Steven Spielberg",
+        "George Lucas",
+        "Ridley Scott"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was wirft der Affenmensch am Anfang von 2001: Odyssee im Weltraum in die Luft?",
+       "a": "Einen Knochen",
+       "w": [
+        "Einen Stein",
+        "Einen Speer",
+        "Eine Fackel"
+       ],
+       "x": "Der Knochen fliegt hoch, und im nächsten Bild schwebt dort ein Raumschiff. Das ist einer der berühmtesten Schnitte der Filmgeschichte.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "Welche Musik erklingt in der berühmten Eröffnung von 2001: Odyssee im Weltraum?",
+      "a": "Also sprach Zarathustra von Richard Strauss",
+      "w": [
+       "Der Walkürenritt von Wagner",
+       "Boléro von Ravel",
+       "Die Mondscheinsonate von Beethoven"
+      ],
+      "x": "Kubrick nahm klassische Musik statt einer neuen Filmmusik. Die Fanfare von Richard Strauss und der Walzer „An der schönen blauen Donau“ von Johann Strauss sind seitdem untrennbar mit dem Film verbunden.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Kino aus Deutschland",
+   "items": [
+    {
+     "id": "marlene",
+     "e": "🎤",
+     "name": "Marlene Dietrich",
+     "fact": "Marlene Dietrich aus Berlin wurde 1930 mit dem Film „Der blaue Engel“ ein Weltstar. Danach ging sie nach Hollywood und weigerte sich, für das NS-Regime Filme zu drehen.",
+     "qs": [
+      {
+       "q": "Mit welchem Film wurde Marlene Dietrich 1930 berühmt?",
+       "a": "Der blaue Engel",
+       "w": [
+        "Metropolis",
+        "Nosferatu",
+        "M – Eine Stadt sucht einen Mörder"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt wurde Marlene Dietrich geboren?",
+       "a": "Berlin",
+       "w": [
+        "Wien",
+        "München",
+        "Hamburg"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Kleidungsstück machte Marlene Dietrich für Frauen berühmt?",
+       "a": "Den Hosenanzug",
+       "w": [
+        "Den Minirock",
+        "Den Bikini",
+        "Das Dirndl"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welches Lied singt Marlene Dietrich in Der blaue Engel?",
+      "a": "„Ich bin von Kopf bis Fuß auf Liebe eingestellt“",
+      "w": [
+       "„Lili Marleen“",
+       "„Sag mir, wo die Blumen sind“",
+       "„Ein Freund, ein guter Freund“"
+      ],
+      "lv": 4,
+      "x": "Der blaue Engel wurde im Studio Babelsberg bei Potsdam gedreht, dem ältesten Großatelier-Filmstudio der Welt. Dietrich wurde 1939 Amerikanerin und sang im Krieg für die alliierten Soldaten, auch „Lili Marleen“."
+     }
+    },
+    {
+     "id": "lola",
+     "e": "🏃‍♀️",
+     "name": "Lola rennt",
+     "fact": "In Tom Tykwers Film „Lola rennt“ von 1998 hat die rothaarige Lola nur 20 Minuten, um 100.000 Mark für ihren Freund aufzutreiben. Die Geschichte wird dreimal erzählt, jedes Mal mit anderem Ausgang.",
+     "qs": [
+      {
+       "q": "Wie viel Zeit hat Lola, um das Geld zu besorgen?",
+       "a": "20 Minuten",
+       "w": [
+        "2 Stunden",
+        "Einen Tag",
+        "Eine Woche"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie oft wird Lolas Lauf im Film erzählt?",
+       "a": "Dreimal",
+       "w": [
+        "Einmal",
+        "Zweimal",
+        "Zehnmal"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Haarfarbe hat Lola in Lola rennt?",
+       "a": "Rot",
+       "w": [
+        "Blau",
+        "Schwarz",
+        "Grün"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wer führte bei Lola rennt Regie?",
+      "a": "Tom Tykwer",
+      "w": [
+       "Wolfgang Petersen",
+       "Fatih Akin",
+       "Wim Wenders"
+      ],
+      "lv": 3,
+      "x": "Franka Potente spielt Lola, die fast den ganzen Film über durch Berlin rennt. Der schnelle Techno-Soundtrack schrieb Tykwer zum Teil selbst. Der Film wurde auch in den USA ein Erfolg."
+     }
+    },
+    {
+     "id": "goodbye",
+     "e": "🚗",
+     "name": "Good Bye, Lenin!",
+     "fact": "In „Good Bye, Lenin!“ von 2003 fällt eine überzeugte DDR-Bürgerin ins Koma und verschläft den Mauerfall. Ihr Sohn Alex will sie schonen und spielt ihr vor, die DDR gebe es noch.",
+     "qs": [
+      {
+       "q": "Was verheimlicht Alex seiner Mutter in Good Bye, Lenin!?",
+       "a": "Dass die DDR untergegangen ist",
+       "w": [
+        "Dass er geheiratet hat",
+        "Dass er umgezogen ist",
+        "Dass sein Vater zurück ist"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was verschläft die Mutter im Koma?",
+       "a": "Den Fall der Berliner Mauer",
+       "w": [
+        "Die Mondlandung",
+        "Die Fußball-WM 1954",
+        "Die Erfindung des Internets"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer spielte Alex in Good Bye, Lenin!?",
+       "a": "Daniel Brühl",
+       "w": [
+        "Til Schweiger",
+        "Moritz Bleibtreu",
+        "Elyas M'Barek"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Nach welchen DDR-Gurken sucht Alex im Film verzweifelt?",
+      "a": "Spreewaldgurken",
+      "w": [
+       "Thüringer Gurken",
+       "Harzgurken",
+       "Rügener Gurken"
+      ],
+      "lv": 3,
+      "x": "Alex dreht sogar gefälschte DDR-Nachrichtensendungen, damit die Mutter nichts merkt. Der Film von Wolfgang Becker wurde ein großer Erfolg und machte „Ostalgie“, die Sehnsucht nach DDR-Alltagsdingen, zum Thema."
+     }
+    },
+    {
+     "id": "leben",
+     "e": "🎧",
+     "name": "Das Leben der Anderen",
+     "fact": "„Das Leben der Anderen“ von 2006 erzählt von einem Stasi-Offizier, der in Ost-Berlin einen Schriftsteller abhört und dabei selbst ein anderer Mensch wird. 2007 gewann der Film den Oscar als bester fremdsprachiger Film.",
+     "qs": [
+      {
+       "q": "Was macht der Stasi-Offizier im Film?",
+       "a": "Er hört einen Schriftsteller ab",
+       "w": [
+        "Er baut eine Mauer",
+        "Er flieht in den Westen",
+        "Er schreibt Musik"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welchen Preis gewann Das Leben der Anderen 2007?",
+       "a": "Den Oscar als bester fremdsprachiger Film",
+       "w": [
+        "Die Goldene Palme",
+        "Den Goldenen Bären",
+        "Einen Grammy"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer spielte den Stasi-Hauptmann in Das Leben der Anderen?",
+       "a": "Ulrich Mühe",
+       "w": [
+        "Sebastian Koch",
+        "Bruno Ganz",
+        "Armin Mueller-Stahl"
+       ],
+       "lv": 4,
+       "x": "Mühe war selbst Schauspieler in der DDR gewesen. Sebastian Koch spielte den abgehörten Schriftsteller.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wer führte bei Das Leben der Anderen Regie?",
+      "a": "Florian Henckel von Donnersmarck",
+      "w": [
+       "Tom Tykwer",
+       "Wolfgang Becker",
+       "Christian Petzold"
+      ],
+      "lv": 4,
+      "x": "Die Stasi war die Geheimpolizei der DDR und überwachte Hunderttausende Menschen. Der Hauptdarsteller Ulrich Mühe war selbst in der DDR bespitzelt worden."
+     }
+    },
+    {
+     "id": "westen",
+     "e": "🪖",
+     "name": "Im Westen nichts Neues",
+     "fact": "Die Verfilmung von Erich Maria Remarques Antikriegsroman „Im Westen nichts Neues“ aus dem Jahr 2022 gewann vier Oscars, darunter den für den besten internationalen Film.",
+     "qs": [
+      {
+       "q": "Von welchem Krieg erzählt Im Westen nichts Neues?",
+       "a": "Vom Ersten Weltkrieg",
+       "w": [
+        "Vom Dreißigjährigen Krieg",
+        "Vom Zweiten Weltkrieg",
+        "Vom Kalten Krieg"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie viele Oscars gewann die Verfilmung von 2022?",
+       "a": "Vier",
+       "w": [
+        "Einen",
+        "Keinen",
+        "Elf"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie heißt der junge Soldat, dem Im Westen nichts Neues folgt?",
+       "a": "Paul Bäumer",
+       "w": [
+        "Hans Castorp",
+        "Emil Tischbein",
+        "Franz Biberkopf"
+       ],
+       "lv": 3,
+       "x": "Er meldet sich mit seinen Schulfreunden freiwillig. Die anderen drei sind Helden von Thomas Mann, Kästner und Döblin.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wer schrieb den Roman Im Westen nichts Neues?",
+      "a": "Erich Maria Remarque",
+      "w": [
+       "Thomas Mann",
+       "Ernst Jünger",
+       "Erich Kästner"
+      ],
+      "lv": 2,
+      "x": "Remarques Roman von 1928 erzählt von jungen Soldaten an der Westfront und wurde weltberühmt. Die Nationalsozialisten verbrannten ihn 1933. Den Film von 2022 drehte Edward Berger."
+     }
+    },
+    {
+     "id": "berlinale",
+     "e": "🐻",
+     "name": "Berlinale",
+     "fact": "Die Berlinale ist eines der größten Filmfestivals der Welt und findet jedes Jahr im Februar in Berlin statt. Der Hauptpreis ist der Goldene Bär.",
+     "qs": [
+      {
+       "q": "Wie heißt der Hauptpreis der Berlinale?",
+       "a": "Der Goldene Bär",
+       "w": [
+        "Die Goldene Palme",
+        "Der Goldene Löwe",
+        "Der Oscar"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Monat findet die Berlinale meist statt?",
+       "a": "Im Februar",
+       "w": [
+        "Im Juli",
+        "Im Oktober",
+        "Im Dezember"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Warum ist der Preis der Berlinale ein Bär?",
+       "a": "Der Bär ist Berlins Wappentier",
+       "w": [
+        "Der Gründer hieß Bär",
+        "Der erste Siegerfilm zeigte Bären",
+        "Im Kino lebte ein Bär"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In welchem Jahr fand die erste Berlinale statt?",
+      "a": "1951",
+      "w": [
+       "1929",
+       "1971",
+       "1990"
+      ],
+      "lv": 4,
+      "x": "Der Bär ist das Wappentier Berlins. Die Goldene Palme vergibt Cannes, den Goldenen Löwen Venedig. Bei der Berlinale kann das Publikum viele Filme selbst sehen, sie gilt als größtes Publikumsfestival der Welt."
+     }
+    },
+    {
+     "id": "coco",
+     "e": "💀",
+     "name": "Coco – Lebendiger als das Leben!",
+     "fact": "„Coco“ (2017) von Pixar spielt am mexikanischen Tag der Toten. Der Junge Miguel träumt davon, Musiker zu werden, und landet im Land der Toten, wo er seine Vorfahren trifft.",
+     "qs": [
+      {
+       "q": "Welches mexikanische Fest steht im Mittelpunkt von Coco?",
+       "a": "Der Tag der Toten",
+       "w": [
+        "Weihnachten",
+        "Karneval",
+        "Der Unabhängigkeitstag"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was möchte Miguel, der Held von Coco, werden?",
+       "a": "Musiker",
+       "w": [
+        "Fußballspieler",
+        "Maler",
+        "Astronaut"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Woraus ist die Brücke, über die Miguel in Coco geht?",
+       "a": "Aus orangen Blütenblättern",
+       "w": [
+        "Aus blauem Eis",
+        "Aus alten Gitarren",
+        "Aus buntem Papier"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welcher Rasse gehört Dante, der Hund aus Coco, an?",
+      "a": "Xoloitzcuintle",
+      "w": [
+       "Chihuahua",
+       "Mops",
+       "Dalmatiner"
+      ],
+      "lv": 3,
+      "x": "Der Xoloitzcuintle ist ein fast haarloser mexikanischer Hund, und die Azteken glaubten, er führe die Seelen ins Totenreich. Der Film gewann den Oscar für den besten Animationsfilm und den besten Song, „Remember Me“."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Berühmte Zeichentrickfilme",
+   "items": [
+    {
+     "id": "steamboat",
+     "e": "🐭",
+     "name": "Steamboat Willie",
+     "fact": "„Steamboat Willie“ (1928) machte Micky Maus zum Star. Es war einer der ersten Zeichentrickfilme mit synchronem Ton. Seit 2024 ist er in den USA gemeinfrei.",
+     "qs": [
+      {
+       "q": "Welche berühmte Figur wurde mit Steamboat Willie zum Star?",
+       "a": "Micky Maus",
+       "w": [
+        "Bugs Bunny",
+        "Donald Duck",
+        "Popeye"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was war 1928 neu an Steamboat Willie?",
+       "a": "Synchroner Ton",
+       "w": [
+        "Farbe",
+        "Computeranimation",
+        "3D"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was macht Micky am Steuer zu Beginn von Steamboat Willie?",
+       "a": "Er pfeift ein Lied",
+       "w": [
+        "Er schläft",
+        "Er isst eine Möhre",
+        "Er liest eine Karte"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In welchem Jahr wurde Steamboat Willie in den USA gemeinfrei?",
+      "a": "2024",
+      "w": [
+       "1998",
+       "2010",
+       "2030"
+      ],
+      "x": "Das Urheberrecht an Werken von 1928 lief in den USA am 1. Januar 2024 aus. Frei wurde nur die erste Micky aus Steamboat Willie; spätere Versionen bleiben geschützt, und Micky ist weiterhin eine Disney-Marke.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "tomjerry",
+     "e": "🐱",
+     "name": "Tom und Jerry",
+     "fact": "Tom und Jerry, eine Katze und eine Maus, die nie aufhören zu streiten, erfanden 1940 William Hanna und Joseph Barbera im Studio MGM. Ihre Kurzfilme gewannen sieben Oscars.",
+     "qs": [
+      {
+       "q": "Wer ist wer bei Tom und Jerry?",
+       "a": "Tom ist eine Katze, Jerry eine Maus",
+       "w": [
+        "Tom ist eine Maus, Jerry eine Katze",
+        "Beide sind Katzen",
+        "Tom ist ein Hund, Jerry eine Katze"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Oscars gewannen die klassischen Tom-und-Jerry-Kurzfilme?",
+       "a": "Sieben",
+       "w": [
+        "Keinen",
+        "Einen",
+        "Zwölf"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welche Rasse hat Spike, der Hund, der Tom Angst macht?",
+       "a": "Bulldogge",
+       "w": [
+        "Pudel",
+        "Dackel",
+        "Husky"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welches Duo erfand Tom und Jerry und später Familie Feuerstein?",
+      "a": "William Hanna und Joseph Barbera",
+      "w": [
+       "Walt Disney und Ub Iwerks",
+       "Chuck Jones und Tex Avery",
+       "Matt Groening und Sam Simon"
+      ],
+      "x": "Hanna und Barbera machten Tom und Jerry 17 Jahre lang bei MGM. Dann gründeten sie ihr eigenes Studio und schufen Familie Feuerstein, Scooby-Doo und Yogi Bär.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "simpsons",
+     "e": "🍩",
+     "name": "Die Simpsons",
+     "fact": "„Die Simpsons“ von Matt Groening laufen seit 1989. Sie sind die am längsten laufende Zeichentrickserie im US-Fernsehen. Die Familie lebt in Springfield.",
+     "qs": [
+      {
+       "q": "In welcher Stadt leben die Simpsons?",
+       "a": "Springfield",
+       "w": [
+        "Shelbyville",
+        "Bedrock",
+        "South Park"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer erfand Die Simpsons?",
+       "a": "Matt Groening",
+       "w": [
+        "Seth MacFarlane",
+        "Walt Disney",
+        "Trey Parker"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie viele Finger haben die Simpsons an jeder Hand?",
+       "a": "Vier",
+       "w": [
+        "Drei",
+        "Fünf",
+        "Sechs"
+       ],
+       "lv": 3,
+       "x": "Trickfilmzeichner lassen seit Langem einen Finger weg: Das geht schneller und sieht besser aus. Gott hat in der Serie fünf.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Woher nahm Matt Groening viele Namen der Familie Simpson?",
+      "a": "Aus seiner eigenen Familie",
+      "w": [
+       "Von US-Präsidenten",
+       "Aus Stücken von Shakespeare",
+       "Aus einem Telefonbuch"
+      ],
+      "x": "Groenings Eltern hießen Homer und Margaret, seine Schwestern Lisa und Maggie. Bart ist ein Anagramm von „brat“, englisch für „Gör“.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "shrek",
+     "e": "🧅",
+     "name": "Shrek",
+     "fact": "„Shrek“ (2001) von DreamWorks handelt von einem grünen, mürrischen Oger, der Prinzessin Fiona rettet. Er gewann den allerersten Oscar für den besten Animationsfilm.",
+     "qs": [
+      {
+       "q": "Was für ein Wesen ist Shrek?",
+       "a": "Ein Oger",
+       "w": [
+        "Ein Troll",
+        "Ein Drache",
+        "Eine Riesenkröte"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welchen Preis gewann Shrek vor allen anderen Filmen?",
+       "a": "Den Oscar für den besten Animationsfilm",
+       "w": [
+        "Den Golden Globe für Komödie",
+        "Die Goldene Palme",
+        "Einen Grammy"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welches sprechende Tier begleitet Shrek auf seiner Reise?",
+       "a": "Ein Esel",
+       "w": [
+        "Ein Pferd",
+        "Eine Gans",
+        "Ein Schwein"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Womit vergleicht Shrek Oger, weil sie Schichten haben?",
+      "a": "Mit Zwiebeln",
+      "w": [
+       "Mit Torten",
+       "Mit Sahnekuchen",
+       "Mit Kohlköpfen"
+      ],
+      "x": "Shrek erklärt: „Oger sind wie Zwiebeln“, und der Esel schlägt Torten vor, weil die jeder mag. Im Original sprach Eddie Murphy den Esel und Mike Myers den Shrek.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "frozen",
+     "e": "❄️",
+     "name": "Die Eiskönigin",
+     "fact": "„Die Eiskönigin – Völlig unverfroren“ (2013) von Disney handelt von zwei Schwestern, Elsa und Anna. Elsa hat Eiskräfte. Ihr Lied „Lass jetzt los“ („Let It Go“) gewann einen Oscar.",
+     "qs": [
+      {
+       "q": "Wie heißen die Schwestern in Die Eiskönigin?",
+       "a": "Elsa und Anna",
+       "w": [
+        "Belle und Arielle",
+        "Vaiana und Mulan",
+        "Rapunzel und Merida"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Lied aus Die Eiskönigin gewann einen Oscar?",
+       "a": "Lass jetzt los",
+       "w": [
+        "Hakuna Matata",
+        "Willst du einen Schneemann bauen?",
+        "Ein Traum wird wahr"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt der Schneemann in Die Eiskönigin?",
+       "a": "Olaf",
+       "w": [
+        "Sven",
+        "Hans",
+        "Kristoff"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Von welchem Märchen von Hans Christian Andersen ließ sich Die Eiskönigin inspirieren?",
+      "a": "Die Schneekönigin",
+      "w": [
+       "Die kleine Meerjungfrau",
+       "Das hässliche Entlein",
+       "Däumelinchen"
+      ],
+      "x": "Disney versuchte jahrzehntelang, „Die Schneekönigin“ zu verfilmen. Im fertigen Film wurde die „Schneekönigin“ Elsa von der Schurkin zur Heldin.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Hollywood",
+   "items": [
+    {
+     "id": "starwars",
+     "e": "🌌",
+     "name": "Star Wars",
+     "fact": "Das erste „Star Wars“ von George Lucas kam 1977 heraus, in Deutschland als „Krieg der Sterne“. Es veränderte das Kino mit seinen Spezialeffekten und begann eine der größten Sagas der Filmgeschichte.",
+     "qs": [
+      {
+       "q": "Wer drehte das erste Star Wars?",
+       "a": "George Lucas",
+       "w": [
+        "Steven Spielberg",
+        "James Cameron",
+        "Ridley Scott"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Jahr kam das erste Star Wars heraus?",
+       "a": "1977",
+       "w": [
+        "1967",
+        "1987",
+        "1999"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Womit entstand das Summen der Lichtschwerter?",
+       "a": "Mit dem Brummen eines Projektors",
+       "w": [
+        "Mit dem Knattern eines Motorrads",
+        "Mit dem Rauschen eines Wasserfalls",
+        "Mit dem Klirren eines Glases"
+       ],
+       "x": "Ben Burtt mischte das Brummen eines alten Projektors mit den Störgeräuschen eines Fernsehers.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 42,
+     "qh": {
+      "q": "Welche Episodennummer bekam der erste Film von 1977 offiziell?",
+      "a": "Episode IV",
+      "w": [
+       "Episode I",
+       "Episode III",
+       "Episode VI"
+      ],
+      "x": "Lucas benannte ihn später in „Episode IV – Eine neue Hoffnung“ um. Die Vorgeschichte, Episoden I–III, kam erst 1999–2005.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "backfuture",
+     "e": "⏱️",
+     "name": "Zurück in die Zukunft",
+     "fact": "In „Zurück in die Zukunft“ (1985) von Robert Zemeckis reist der Teenager Marty McFly mit einer Zeitmaschine aus einem DeLorean-Auto ins Jahr 1955.",
+     "qs": [
+      {
+       "q": "Woraus ist die Zeitmaschine in Zurück in die Zukunft gebaut?",
+       "a": "Aus einem DeLorean-Sportwagen",
+       "w": [
+        "Aus einer Telefonzelle",
+        "Aus einem Kühlschrank",
+        "Aus einem Zug"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welches Jahr reist Marty McFly im ersten Teil?",
+       "a": "1955",
+       "w": [
+        "1885",
+        "1925",
+        "2015"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer baute die Zeitmaschine in Zurück in die Zukunft?",
+       "a": "Doc Brown",
+       "w": [
+        "Marty McFly",
+        "Biff Tannen",
+        "George McFly"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 43,
+     "qh": {
+      "q": "Wie schnell muss der DeLorean für die Zeitreise fahren?",
+      "a": "88 Meilen pro Stunde",
+      "w": [
+       "100 Meilen pro Stunde",
+       "60 Meilen pro Stunde",
+       "141 Meilen pro Stunde"
+      ],
+      "x": "88 Meilen pro Stunde sind etwa 141 km/h. Die 1,21 Gigawatt für den „Fluxkompensator“ kamen aus Plutonium und 1955 aus einem Blitz, der in den Uhrturm einschlägt.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "lotr",
+     "e": "💍",
+     "name": "Der Herr der Ringe",
+     "fact": "Peter Jackson drehte in Neuseeland die Trilogie „Der Herr der Ringe“ nach Tolkien. Der letzte Film, „Die Rückkehr des Königs“ (2003), gewann alle 11 Oscars, für die er nominiert war.",
+     "qs": [
+      {
+       "q": "In welchem Land wurde die Herr-der-Ringe-Trilogie gedreht?",
+       "a": "Neuseeland",
+       "w": [
+        "Irland",
+        "Norwegen",
+        "Kanada"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer drehte die Herr-der-Ringe-Trilogie?",
+       "a": "Peter Jackson",
+       "w": [
+        "Steven Spielberg",
+        "Ridley Scott",
+        "Christopher Nolan"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt der Hobbit, der den Ring nach Mordor trägt?",
+       "a": "Frodo",
+       "w": [
+        "Bilbo",
+        "Merry",
+        "Pippin"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 44,
+     "qh": {
+      "q": "Wie viele Oscars gewann Der Herr der Ringe: Die Rückkehr des Königs?",
+      "a": "11",
+      "w": [
+       "5",
+       "7",
+       "14"
+      ],
+      "x": "Die Rückkehr des Königs gewann alle 11 Oscars, für die er nominiert war, und stellte den Rekord von Ben Hur und Titanic ein.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "jaws",
+     "e": "🦈",
+     "name": "Der weiße Hai",
+     "fact": "„Der weiße Hai“ (1975) von Steven Spielberg gilt als erster großer Sommer-Blockbuster. Der mechanische Hai ging beim Dreh ständig kaputt, darum ist er nur selten zu sehen, und das machte den Film noch gruseliger.",
+     "qs": [
+      {
+       "q": "Wer drehte Der weiße Hai?",
+       "a": "Steven Spielberg",
+       "w": [
+        "George Lucas",
+        "Alfred Hitchcock",
+        "James Cameron"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Warum sieht man den Hai in Der weiße Hai so selten?",
+       "a": "Der mechanische Hai ging ständig kaputt",
+       "w": [
+        "Man vergaß, ihn vor der Premiere zu filmen",
+        "Die Zensur verbot die Gruselszenen",
+        "Die Schauspieler wollten nicht mit ihm drehen"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was sagt der Held in Der weiße Hai, als er das Tier aus der Nähe sieht?",
+       "a": "Dass sie ein größeres Boot brauchen",
+       "w": [
+        "Dass sie einen neuen Haken brauchen",
+        "Dass er sofort nach Hause will",
+        "Dass es nur ein Delfin ist"
+       ],
+       "x": "Der Satz fiel dem Schauspieler Roy Scheider selbst ein und wurde einer der bekanntesten der Filmgeschichte.",
+       "lv": 4,
+       "n": 1
+      }
+     ],
+     "pi": 45,
+     "qh": {
+      "q": "Wer komponierte die berühmte Zwei-Ton-Musik aus Der weiße Hai?",
+      "a": "John Williams",
+      "w": [
+       "Hans Zimmer",
+       "Ennio Morricone",
+       "Howard Shore"
+      ],
+      "x": "John Williams gewann für Der weiße Hai einen Oscar. Er komponierte auch die Musik zu Star Wars, Indiana Jones und den ersten Harry-Potter-Filmen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "lionking",
+     "e": "🦁",
+     "name": "Der König der Löwen",
+     "fact": "„Der König der Löwen“ (1994) von Disney erzählt vom Löwenjungen Simba, dessen Onkel Scar den Thron raubt. Die Lieder schrieb Elton John, die Filmmusik der Deutsche Hans Zimmer.",
+     "qs": [
+      {
+       "q": "Wie heißt das Löwenjunge in Der König der Löwen?",
+       "a": "Simba",
+       "w": [
+        "Nala",
+        "Mufasa",
+        "Scar"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer schrieb die Lieder von Der König der Löwen?",
+       "a": "Elton John",
+       "w": [
+        "Michael Jackson",
+        "Freddie Mercury",
+        "Paul McCartney"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie heißt Simbas böser Onkel?",
+       "a": "Scar",
+       "w": [
+        "Mufasa",
+        "Rafiki",
+        "Timon"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 46,
+     "qh": {
+      "q": "Mit welchem Stück von Shakespeare wird Der König der Löwen oft verglichen?",
+      "a": "Hamlet",
+      "w": [
+       "Romeo und Julia",
+       "Macbeth",
+       "König Lear"
+      ],
+      "x": "Wie in Hamlet tötet ein Onkel den König und nimmt den Thron, und der Geist des Vaters erscheint dem Sohn. Die Macher gaben zu, sich davon inspirieren zu lassen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "avatar",
+     "e": "🌿",
+     "name": "Avatar",
+     "fact": "„Avatar“ (2009) von James Cameron spielt auf dem Mond Pandora beim blauhäutigen Volk der Na’vi. Er wurde mit über 2,9 Milliarden Dollar der erfolgreichste Film der Geschichte.",
+     "qs": [
+      {
+       "q": "Wer drehte Avatar?",
+       "a": "James Cameron",
+       "w": [
+        "Steven Spielberg",
+        "Peter Jackson",
+        "George Lucas"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt die Welt, auf der Avatar spielt?",
+       "a": "Pandora",
+       "w": [
+        "Tatooine",
+        "Arrakis",
+        "Solaris"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Farbe hat die Haut der Na'vi in Avatar?",
+       "a": "Blau",
+       "w": [
+        "Grün",
+        "Rot",
+        "Gelb"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 47,
+     "qh": {
+      "q": "Welcher Film von James Cameron war vor Avatar der erfolgreichste der Geschichte?",
+      "a": "Titanic",
+      "w": [
+       "Terminator 2",
+       "Aliens – Die Rückkehr",
+       "Abyss"
+      ],
+      "x": "Titanic (1997) hielt den Einspielrekord 12 Jahre lang, bis Camerons eigener Avatar ihn übertraf. 2019 überholte Avengers: Endgame Avatar kurzzeitig, doch eine Wiederaufführung brachte Avatar zurück an die Spitze.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Kino aus aller Welt",
+   "n": 1,
+   "items": [
+    {
+     "id": "bollywood",
+     "e": "💃",
+     "name": "Bollywood",
+     "fact": "Bollywood nennt man die Filmstudios von Mumbai. Indien dreht mehr Filme im Jahr als jedes andere Land, und fast in jedem wird gesungen und getanzt.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welchem Land liegt Bollywood?",
+       "a": "In Indien",
+       "w": [
+        "In den USA",
+        "In China",
+        "In Ägypten"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Ohne was kann man sich einen indischen Film kaum vorstellen?",
+       "a": "Ohne Lieder und Tänze",
+       "w": [
+        "Ohne Schnee",
+        "Ohne Roboter",
+        "Ohne Dinosaurier"
+       ],
+       "lv": 1
+      }
+     ],
+     "qh": {
+      "q": "Aus welchen zwei Wörtern besteht der Name „Bollywood“?",
+      "a": "Bombay und Hollywood",
+      "w": [
+       "Bolero und Hollywood",
+       "Bolivien und Hollywood",
+       "Ball und Wald"
+      ],
+      "lv": 3,
+      "x": "Bombay ist der alte Name von Mumbai, dem Zentrum des Kinos in der Sprache Hindi."
+     }
+    },
+    {
+     "id": "miyazaki",
+     "e": "🐉",
+     "name": "Hayao Miyazaki",
+     "fact": "Hayao Miyazaki hat das Studio Ghibli mitgegründet und bis ins Alter von Hand gezeichnet. Sein Film Chihiros Reise ins Zauberland gewann einen Oscar.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchem Land kommt der Trickfilmer Hayao Miyazaki?",
+       "a": "Aus Japan",
+       "w": [
+        "Aus Südkorea",
+        "Aus China",
+        "Aus Frankreich"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt der Waldgeist, der zum Zeichen von Studio Ghibli wurde?",
+       "a": "Totoro",
+       "w": [
+        "Pikachu",
+        "Godzilla",
+        "Naruto"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was bedeutete das Wort „Ghibli“, nach dem Miyazaki sein Studio nannte?",
+      "a": "Ein heißer Wüstenwind",
+      "w": [
+       "Ein altes Haus",
+       "Ein Geist des Waldes",
+       "Ein weißes Papier"
+      ],
+      "lv": 4,
+      "x": "So heißt der Wind in Libyen, und ein italienisches Flugzeug trug seinen Namen. Miyazaki liebt die Fliegerei."
+     }
+    },
+    {
+     "id": "fellini",
+     "e": "🎪",
+     "name": "Federico Fellini",
+     "fact": "Der Italiener Federico Fellini liebte Zirkus, Träume und Karneval. Vier seiner Filme gewannen den Oscar als bester fremdsprachiger Film.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchem Land kam der Regisseur Federico Fellini?",
+       "a": "Aus Italien",
+       "w": [
+        "Aus Spanien",
+        "Aus Frankreich",
+        "Aus Griechenland"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Brunnen in Rom badet die Heldin von Das süße Leben?",
+       "a": "Im Trevi-Brunnen",
+       "w": [
+        "Im Neptunbrunnen",
+        "Im Tritonenbrunnen",
+        "Im Schildkrötenbrunnen"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Welches Wort kam durch eine Figur aus Das süße Leben in die Sprachen der Welt?",
+      "a": "Paparazzi",
+      "w": [
+       "Drehbuch",
+       "Statist",
+       "Pizza"
+      ],
+      "lv": 4,
+      "x": "Ein Fotograf im Film heißt Paparazzo. So nennt man seitdem alle, die Fotos von Stars jagen."
+     }
+    },
+    {
+     "id": "godzilla",
+     "e": "🦖",
+     "name": "Godzilla",
+     "fact": "Godzilla stieg zum ersten Mal 1954 in einem japanischen Film aus dem Meer. Das Ungeheuer erinnerte an die Angst vor Atomtests.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welchem Land wurde Godzilla erfunden?",
+       "a": "In Japan",
+       "w": [
+        "In den USA",
+        "In China",
+        "In Südkorea"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie wurde Godzilla im ersten Film dargestellt?",
+       "a": "Ein Mann im Kostüm zertrat Modelle",
+       "w": [
+        "Er wurde am Computer gezeichnet",
+        "Man filmte eine echte Echse",
+        "Er war aus Knete"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Aus welchen zwei Wörtern besteht Godzillas japanischer Name „Gojira“?",
+      "a": "Gorilla und Wal",
+      "w": [
+       "Berg und Echse",
+       "Donner und Meer",
+       "Feuer und Drache"
+      ],
+      "lv": 4,
+      "x": "Auf Japanisch heißt „gorira“ Gorilla und „kujira“ Wal. Erst später kam die Idee, das Ungeheuer zum Dinosaurier zu machen."
+     }
+    },
+    {
+     "id": "brucelee",
+     "e": "🥋",
+     "name": "Bruce Lee",
+     "fact": "Bruce Lee machte Kung-Fu-Filme auf der ganzen Welt berühmt. Er bewegte sich so schnell, dass man seine Schläge im Film kaum sah.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wodurch wurde der Schauspieler Bruce Lee berühmt?",
+       "a": "Durch Kampfkunst",
+       "w": [
+        "Durch Operngesang",
+        "Durch Stummfilmkomödien",
+        "Durch Trickfilmstimmen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt der Kampfstil, den Bruce Lee schuf?",
+       "a": "Jeet Kune Do",
+       "w": [
+        "Sumo",
+        "Taekwondo",
+        "Capoeira"
+       ],
+       "lv": 4
+      }
+     ],
+     "qh": {
+      "q": "In welchem Tanz war der junge Bruce Lee Meister?",
+      "a": "Im Cha-Cha-Cha",
+      "w": [
+       "Im Walzer",
+       "Im Tango",
+       "In der Polka"
+      ],
+      "lv": 4,
+      "x": "1958 wurde er in Hongkong Cha-Cha-Cha-Meister. Die flinken Füße halfen ihm später beim Kung-Fu."
+     }
+    },
+    {
+     "id": "amelie",
+     "e": "🍒",
+     "name": "Die fabelhafte Welt der Amélie",
+     "fact": "Der Film von Jean-Pierre Jeunet erzählt von einer Pariser Kellnerin, die heimlich Gutes tut. Das Café aus dem Film gibt es noch.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welcher Stadt lebt die Filmheldin Amélie?",
+       "a": "In Paris",
+       "w": [
+        "In Lyon",
+        "In Brüssel",
+        "In Genf"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was arbeitet die Filmheldin Amélie?",
+       "a": "Sie ist Kellnerin",
+       "w": [
+        "Sie ist Lehrerin",
+        "Sie ist Malerin",
+        "Sie ist Schauspielerin"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was reist in Die fabelhafte Welt der Amélie um die Welt und schickt Fotos?",
+      "a": "Ein Gartenzwerg",
+      "w": [
+       "Ein Teddybär",
+       "Ein roter Schirm",
+       "Ein Vogel aus Ton"
+      ],
+      "lv": 4,
+      "x": "Amélie gab den Zwerg ihres Vaters einer Stewardess mit, um ihm Lust aufs Reisen zu machen."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Geheimnisse der Leinwand",
+   "n": 1,
+   "items": [
+    {
+     "id": "bond",
+     "e": "🕴️",
+     "name": "James Bond",
+     "fact": "Agent 007 kam 1962 mit dem Film James Bond jagt Dr. No ins Kino. Seitdem haben ihn mehrere Schauspieler gespielt.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welche Nummer hat James Bond?",
+       "a": "007",
+       "w": [
+        "001",
+        "013",
+        "100"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer spielte Bond im ersten Kinofilm, James Bond jagt Dr. No?",
+       "a": "Sean Connery",
+       "w": [
+        "Roger Moore",
+        "Pierce Brosnan",
+        "Daniel Craig"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Von wem lieh sich der Autor Ian Fleming den Namen James Bond?",
+      "a": "Von einem Vogelkundler",
+      "w": [
+       "Von seinem Arzt",
+       "Von einem König Englands",
+       "Von einem Kapitän"
+      ],
+      "lv": 4,
+      "x": "Der Vogelforscher James Bond schrieb ein Buch über die Vögel der Karibik. Es stand bei Fleming im Regal, und der Name gefiel ihm, weil er so schlicht war."
+     }
+    },
+    {
+     "id": "stopmotion",
+     "e": "🧸",
+     "name": "Stop-Motion",
+     "fact": "Man bewegt eine Puppe ein winziges Stück und macht ein Bild, wieder und wieder. Eine Sekunde so eines Films kann einen ganzen Tag dauern.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was macht man bei Stop-Motion zwischen zwei Bildern mit der Puppe?",
+       "a": "Man bewegt sie ein Stück",
+       "w": [
+        "Man malt sie neu an",
+        "Man wäscht sie",
+        "Man tauscht sie aus"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Woraus sind Wallace und Gromit?",
+       "a": "Aus Knetmasse",
+       "w": [
+        "Aus Holz",
+        "Aus Papier",
+        "Aus Glas"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was nahm Ladislas Starewitsch in den 1910er-Jahren als Puppen für seine Trickfilme?",
+      "a": "Getrocknete Insekten",
+      "w": [
+       "Kleine Zinnsoldaten",
+       "Porzellanpuppen",
+       "Alte Socken"
+      ],
+      "lv": 4,
+      "x": "Seine Käfer wirkten so lebendig, dass manche Zuschauer glaubten, sie seien dressiert."
+     }
+    },
+    {
+     "id": "storyboard",
+     "e": "📝",
+     "name": "Storyboard",
+     "fact": "Vor dem Dreh wird der Film wie ein Comic gezeichnet. Das ist das Storyboard: Es hilft, Kamera, Licht und Stunts zu planen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wie sieht ein Storyboard aus?",
+       "a": "Wie ein Comic",
+       "w": [
+        "Wie eine Landkarte",
+        "Wie ein Notenblatt",
+        "Wie ein Kreuzworträtsel"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wann zeichnet man das Storyboard?",
+       "a": "Vor dem Dreh",
+       "w": [
+        "Nach der Premiere",
+        "Während der Vorstellung",
+        "Vor dem Abspann"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "In welchem Studio wurden Storyboards in den 1930ern üblich?",
+      "a": "Bei Walt Disney",
+      "w": [
+       "Bei den Brüdern Lumière",
+       "Bei der UFA",
+       "Bei Studio Ghibli"
+      ],
+      "lv": 3,
+      "x": "Die Zeichner hängten Blätter an die Wand und tauschten sie aus. Später plante man auch Spielfilme so."
+     }
+    },
+    {
+     "id": "cannes",
+     "e": "🌴",
+     "name": "Filmfestspiele von Cannes",
+     "fact": "Jedes Frühjahr laufen in Cannes in Südfrankreich neue Filme. Der Hauptpreis heißt Goldene Palme.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welchem Land finden die Filmfestspiele von Cannes statt?",
+       "a": "In Frankreich",
+       "w": [
+        "In Italien",
+        "In Spanien",
+        "In Deutschland"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt der Hauptpreis von Cannes?",
+       "a": "Goldene Palme",
+       "w": [
+        "Goldener Löwe",
+        "Goldener Bär",
+        "Goldener Globus"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Für welchen Film bekam Volker Schlöndorff 1979 die Goldene Palme?",
+      "a": "Die Blechtrommel",
+      "w": [
+       "Die Ehe der Maria Braun",
+       "Paris, Texas",
+       "Das weiße Band"
+      ],
+      "lv": 4,
+      "x": "Er teilte sie mit Apocalypse Now von Francis Ford Coppola. Der Film nach dem Roman von Günter Grass gewann danach auch einen Oscar."
+     }
+    },
+    {
+     "id": "threed",
+     "e": "🥽",
+     "name": "3D-Kino",
+     "fact": "Im 3D-Kino sieht jedes Auge ein eigenes Bild, und die Brille hält sie auseinander. Das Gehirn setzt daraus ein räumliches Bild zusammen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was bekommt man im 3D-Kino?",
+       "a": "Eine Brille",
+       "w": [
+        "Kopfhörer",
+        "Einen Helm",
+        "Eine Taschenlampe"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Warum wirkt ein 3D-Film räumlich?",
+       "a": "Jedes Auge sieht ein anderes Bild",
+       "w": [
+        "Die Leinwand ist gewölbt",
+        "Die Sitze bewegen sich",
+        "Das Licht ist heller als sonst"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Welche Farbe hatten die Gläser der alten 3D-Brillen aus Pappe?",
+      "a": "Rot und Blau",
+      "w": [
+       "Schwarz und Weiß",
+       "Gelb und Grün",
+       "Rosa und Grau"
+      ],
+      "lv": 3,
+      "x": "Jedes farbige Glas ließ nur sein eigenes Bild durch. Heutige Brillen trennen das Licht anders, und die Farben bleiben echt."
+     }
+    },
+    {
+     "id": "trailer",
+     "e": "🎞️",
+     "name": "Trailer",
+     "fact": "Ein kurzer Clip mit den besten Momenten eines Films heißt Trailer. Vor dem Film laufen meist mehrere hintereinander.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wozu dient ein Trailer?",
+       "a": "Um Zuschauer anzulocken",
+       "w": [
+        "Um den Schauspielern zu danken",
+        "Um den Ton zu testen",
+        "Um eine Pause zu füllen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt ein ganz kurzer Clip, der nur neugierig machen soll?",
+       "a": "Teaser",
+       "w": [
+        "Abspann",
+        "Klappe",
+        "Remake"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Warum heißt der Clip „Trailer“, also „der Hinterherkommende“?",
+      "a": "Er lief nach dem Film",
+      "w": [
+       "Er kam auf einem Anhänger",
+       "Er wurde zuletzt gedreht",
+       "Er lief in Dauerschleife"
+      ],
+      "lv": 4,
+      "x": "Früher lief er am Ende der Vorstellung, aber da gingen die Leute schon. Man zog ihn nach vorn, und der Name blieb."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}

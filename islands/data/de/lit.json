@@ -1,0 +1,3280 @@
+{
+ "lessons": [
+  {
+   "title": "Bücher für Kinder",
+   "items": [
+    {
+     "id": "alice",
+     "e": "🐇",
+     "name": "Alice im Wunderland",
+     "fact": "In Lewis Carrolls Buch (1865) fällt Alice in einen Kaninchenbau und landet im Wunderland. Dort trifft sie die Grinsekatze, den verrückten Hutmacher und die Herzkönigin.",
+     "qs": [
+      {
+       "q": "Wem folgt Alice durch den Bau ins Wunderland?",
+       "a": "Einem weißen Kaninchen",
+       "w": [
+        "Einer schwarzen Katze",
+        "Einer Raupe",
+        "Einer Spielkarte"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Figur aus „Alice im Wunderland“ kann verschwinden, bis nur ihr Grinsen bleibt?",
+       "a": "Die Grinsekatze",
+       "w": [
+        "Der verrückte Hutmacher",
+        "Der Märzhase",
+        "Die Haselmaus"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer schreit in „Alice im Wunderland“ ständig „Kopf ab!“?",
+       "a": "Die Herzkönigin",
+       "w": [
+        "Der verrückte Hutmacher",
+        "Die Herzogin",
+        "Das weiße Kaninchen"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 29,
+     "qh": {
+      "q": "Welchen Beruf hatte Lewis Carroll, der Autor von „Alice im Wunderland“, wirklich?",
+      "a": "Mathematikdozent in Oxford",
+      "w": [
+       "Arzt",
+       "Schiffskapitän",
+       "Buchhändler"
+      ],
+      "x": "Lewis Carroll war das Pseudonym von Charles Dodgson, Mathematikdozent in Oxford. Er erfand die Geschichte für Alice Liddell, die Tochter des Dekans seines Colleges.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "pinocho",
+     "e": "🤥",
+     "name": "Pinocchio",
+     "fact": "„Die Abenteuer des Pinocchio“ (1883) des Italieners Carlo Collodi erzählen von einer Holzpuppe, die der Tischler Geppetto schnitzt. Jedes Mal, wenn Pinocchio lügt, wächst seine Nase.",
+     "qs": [
+      {
+       "q": "Was passiert mit Pinocchio, wenn er lügt?",
+       "a": "Seine Nase wächst",
+       "w": [
+        "Seine Ohren fallen ab",
+        "Er wird grün",
+        "Er wird stumm"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Woraus ist Pinocchio gemacht?",
+       "a": "Aus Holz",
+       "w": [
+        "Aus Stoff",
+        "Aus Porzellan",
+        "Aus Eisen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Aus welchem Land kommt die Geschichte von Pinocchio?",
+       "a": "Aus Italien",
+       "w": [
+        "Aus Spanien",
+        "Aus Griechenland",
+        "Aus Deutschland"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welchen Beruf hat Geppetto, Pinocchios Vater?",
+      "a": "Tischler",
+      "w": [
+       "Schuster",
+       "Bäcker",
+       "Uhrmacher"
+      ],
+      "lv": 2,
+      "x": "Geppetto schnitzt Pinocchio aus einem sprechenden Holzscheit. Collodi veröffentlichte die Geschichte von 1881 bis 1883 in Fortsetzungen in einer Kinderzeitschrift in Florenz."
+     }
+    },
+    {
+     "id": "andersen",
+     "e": "🧜",
+     "name": "Hans Christian Andersen",
+     "fact": "Der Däne Hans Christian Andersen (1805–1875) schrieb „Das hässliche Entlein“, „Die kleine Meerjungfrau“ und „Des Kaisers neue Kleider“. Der wichtigste Preis für Kinderliteratur trägt seinen Namen.",
+     "qs": [
+      {
+       "q": "Wer schrieb „Das hässliche Entlein“ und „Die kleine Meerjungfrau“?",
+       "a": "Hans Christian Andersen",
+       "w": [
+        "Die Brüder Grimm",
+        "Charles Perrault",
+        "Carlo Collodi"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was wird aus dem hässlichen Entlein in Andersens Märchen?",
+       "a": "Ein Schwan",
+       "w": [
+        "Eine goldene Ente",
+        "Ein Adler",
+        "Ein Prinz"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Aus welchem Metall war Andersens standhafter Soldat?",
+       "a": "Aus Zinn",
+       "w": [
+        "Aus Gold",
+        "Aus Silber",
+        "Aus Kupfer"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "pi": 23,
+     "qh": {
+      "q": "In welcher Stadt steht die berühmte Statue von Andersens kleiner Meerjungfrau?",
+      "a": "Kopenhagen",
+      "w": [
+       "Oslo",
+       "Stockholm",
+       "Amsterdam"
+      ],
+      "lv": 3,
+      "x": "Die Bronzestatue sitzt seit 1913 im Hafen von Kopenhagen. Sie ist nur 1,25 Meter groß, und viele Touristen staunen, wie klein sie ist. Den Hans-Christian-Andersen-Preis bekamen auch Erich Kästner und James Krüss."
+     }
+    },
+    {
+     "id": "grimm",
+     "e": "📕",
+     "name": "Die Brüder Grimm",
+     "fact": "Jacob und Wilhelm Grimm aus Hanau sammelten Märchen und gaben 1812 den ersten Band der „Kinder- und Hausmärchen“ heraus: mit Rotkäppchen, Hänsel und Gretel, Aschenputtel und Schneewittchen.",
+     "qs": [
+      {
+       "q": "Welches Märchen stammt aus der Sammlung der Brüder Grimm?",
+       "a": "Hänsel und Gretel",
+       "w": [
+        "Die kleine Meerjungfrau",
+        "Pinocchio",
+        "Das hässliche Entlein"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt die Märchensammlung der Brüder Grimm?",
+       "a": "Kinder- und Hausmärchen",
+       "w": [
+        "Tausendundeine Nacht",
+        "Märchen aus aller Welt",
+        "Gutenachtgeschichten"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt studierten die Brüder Grimm und begannen, Märchen zu sammeln?",
+       "a": "In Marburg",
+       "w": [
+        "In Köln",
+        "In München",
+        "In Dresden"
+       ],
+       "lv": 4,
+       "x": "Sie studierten dort Jura. Geboren wurden sie in Hanau.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welches riesige Werk begannen die Brüder Grimm, das erst 1961 fertig wurde?",
+      "a": "Das Deutsche Wörterbuch",
+      "w": [
+       "Eine Bibelübersetzung",
+       "Ein Atlas Europas",
+       "Eine Geschichte Hessens"
+      ],
+      "lv": 3,
+      "x": "Die Brüder hörten die Märchen oft von Erzählerinnen wie Dorothea Viehmann. Sie waren Sprachforscher; ihr Wörterbuch vollendeten andere über hundert Jahre später. Die Märchen sind Weltdokumentenerbe der UNESCO."
+     }
+    },
+    {
+     "id": "struwwelpeter",
+     "e": "🧒",
+     "name": "Der Struwwelpeter",
+     "fact": "Der Frankfurter Arzt Heinrich Hoffmann schrieb und zeichnete den „Struwwelpeter“ 1844 als Weihnachtsgeschenk für seinen dreijährigen Sohn. Das Buch erschien 1845 und erzählt von Kindern, die nicht folgen.",
+     "qs": [
+      {
+       "q": "Was lässt sich der Struwwelpeter nie schneiden?",
+       "a": "Haare und Fingernägel",
+       "w": [
+        "Nur den Bart",
+        "Seine Brotrinde",
+        "Seine Wurst"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Womit spielt Paulinchen im Struwwelpeter, obwohl sie es nicht darf?",
+       "a": "Mit Streichhölzern",
+       "w": [
+        "Mit einer Schere",
+        "Mit einem Messer",
+        "Mit einem Ball"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer will im „Struwwelpeter“ seine Suppe nicht essen?",
+       "a": "Der Kaspar",
+       "w": [
+        "Der Konrad",
+        "Der Robert",
+        "Der Friederich"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welchen Beruf hatte Heinrich Hoffmann, der Autor des Struwwelpeters?",
+      "a": "Arzt",
+      "w": [
+       "Lehrer",
+       "Pfarrer",
+       "Bürgermeister"
+      ],
+      "lv": 3,
+      "x": "Hoffmann fand in den Läden kein gutes Bilderbuch für seinen Sohn und machte selbst eins. Darin sind auch der Suppen-Kaspar, der Zappel-Philipp und Hans Guck-in-die-Luft."
+     }
+    },
+    {
+     "id": "maxmoritz",
+     "e": "🐓",
+     "name": "Max und Moritz",
+     "fact": "Wilhelm Busch erzählte 1865 in Versen und Bildern von den zwei Lausbuben Max und Moritz und ihren sieben Streichen.",
+     "qs": [
+      {
+       "q": "Wie viele Streiche spielen Max und Moritz?",
+       "a": "Sieben",
+       "w": [
+        "Drei",
+        "Zehn",
+        "Zwölf"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer schrieb und zeichnete „Max und Moritz“?",
+       "a": "Wilhelm Busch",
+       "w": [
+        "Heinrich Hoffmann",
+        "Erich Kästner",
+        "Die Brüder Grimm"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Tiere stecken Max und Moritz Onkel Fritz ins Bett?",
+       "a": "Maikäfer",
+       "w": [
+        "Mäuse",
+        "Frösche",
+        "Hühner"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was machen Max und Moritz mit der Pfeife von Lehrer Lämpel?",
+      "a": "Sie füllen sie mit Schießpulver",
+      "w": [
+       "Sie verstecken sie im Ofen",
+       "Sie werfen sie in den Bach",
+       "Sie geben sie dem Hund"
+      ],
+      "lv": 3,
+      "x": "Am Ende werden die beiden in der Mühle zu Schrot gemahlen und von den Enten gefressen. Buschs Bildergeschichten gelten als Vorläufer der Comics."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Kinderbuchklassiker",
+   "items": [
+    {
+     "id": "emil",
+     "e": "🕵️",
+     "name": "Emil und die Detektive",
+     "fact": "In Erich Kästners Roman (1929) fährt Emil Tischbein allein nach Berlin. Im Zug wird ihm Geld gestohlen, und mit vielen Berliner Kindern jagt er den Dieb.",
+     "qs": [
+      {
+       "q": "In welche Stadt fährt Emil Tischbein?",
+       "a": "Berlin",
+       "w": [
+        "Hamburg",
+        "München",
+        "Leipzig"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was wird Emil im Zug gestohlen?",
+       "a": "Sein Geld für die Großmutter",
+       "w": [
+        "Sein Koffer",
+        "Seine Mütze",
+        "Sein Fahrrad"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer schrieb „Emil und die Detektive“?",
+       "a": "Erich Kästner",
+       "w": [
+        "Otfried Preußler",
+        "Michael Ende",
+        "James Krüss"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Mit welcher Losung erkennen sich die Kinder in „Emil und die Detektive“?",
+      "a": "„Parole Emil“",
+      "w": [
+       "„Alle für einen“",
+       "„Achtung, Dieb“",
+       "„Emil ist der Größte“"
+      ],
+      "lv": 3,
+      "x": "Der Dieb heißt Herr Grundeis. Erich Kästner schrieb auch „Das doppelte Lottchen“ und „Das fliegende Klassenzimmer“. 1933 musste er zusehen, wie die Nazis seine Bücher verbrannten."
+     }
+    },
+    {
+     "id": "momo",
+     "e": "⏳",
+     "name": "Momo",
+     "fact": "In Michael Endes Roman „Momo“ (1973) stehlen die grauen Herren den Menschen ihre Zeit. Das Mädchen Momo, das wunderbar zuhören kann, holt sie zurück.",
+     "qs": [
+      {
+       "q": "Was stehlen die grauen Herren in „Momo“?",
+       "a": "Die Zeit der Menschen",
+       "w": [
+        "Ihre Träume",
+        "Ihr Geld",
+        "Ihre Farben"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt die Schildkröte, die Momo hilft?",
+       "a": "Kassiopeia",
+       "w": [
+        "Fuchur",
+        "Kassandra",
+        "Galileo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was kann Momo besonders gut?",
+       "a": "Zuhören",
+       "w": [
+        "Singen",
+        "Rechnen",
+        "Kochen"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Woraus bestehen die Zigarren der grauen Herren in „Momo“?",
+      "a": "Aus getrockneten Stundenblumen",
+      "w": [
+       "Aus Tabak",
+       "Aus Zeitungspapier",
+       "Aus Uhrenzeigern"
+      ],
+      "lv": 3,
+      "x": "Ohne ihre Zeit-Zigarren lösen sich die grauen Herren in nichts auf. Meister Hora, der Verwalter der Zeit, schickt jedem Menschen seine Lebenszeit."
+     }
+    },
+    {
+     "id": "neverending",
+     "e": "📖",
+     "name": "Die unendliche Geschichte",
+     "fact": "In Michael Endes „Die unendliche Geschichte“ (1979) liest der Junge Bastian ein Buch über das Land Phantásien, bis er selbst hineingerät.",
+     "qs": [
+      {
+       "q": "Wie heißt der Junge, der „Die unendliche Geschichte“ liest?",
+       "a": "Bastian",
+       "w": [
+        "Emil",
+        "Atréju",
+        "Moritz"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt der Glücksdrache in „Die unendliche Geschichte“?",
+       "a": "Fuchur",
+       "w": [
+        "Smaug",
+        "Grisu",
+        "Nepomuk"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt der junge Jäger, der Phantásien retten soll?",
+       "a": "Atréju",
+       "w": [
+        "Bastian",
+        "Artax",
+        "Gmork"
+       ],
+       "lv": 3,
+       "x": "Artax ist sein Pferd und Gmork der Werwolf, der ihn verfolgt.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was ist das Besondere am Druck der „Unendlichen Geschichte“?",
+      "a": "Sie ist in zwei Farben gedruckt, Rot und Grün",
+      "w": [
+       "Sie hat keine Seitenzahlen",
+       "Sie ist von hinten nach vorn zu lesen",
+       "Jede Seite hat ein Loch"
+      ],
+      "lv": 3,
+      "x": "Was in der Menschenwelt geschieht, ist rot gedruckt, was in Phantásien geschieht, grün. Bastian hat das Buch aus dem Antiquariat von Herrn Koreander mitgenommen."
+     }
+    },
+    {
+     "id": "hotzenplotz",
+     "e": "🔫",
+     "name": "Der Räuber Hotzenplotz",
+     "fact": "In Otfried Preußlers „Der Räuber Hotzenplotz“ (1962) stiehlt ein Räuber der Großmutter ihre Kaffeemühle. Kasperl und Seppel wollen sie zurückholen.",
+     "qs": [
+      {
+       "q": "Was stiehlt der Räuber Hotzenplotz der Großmutter?",
+       "a": "Ihre Kaffeemühle",
+       "w": [
+        "Ihren Hut",
+        "Ihre Brille",
+        "Ihren Kuchen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer jagt den Räuber Hotzenplotz?",
+       "a": "Kasperl und Seppel",
+       "w": [
+        "Max und Moritz",
+        "Hänsel und Gretel",
+        "Emil und Gustav"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Lied spielt die gestohlene Kaffeemühle im „Räuber Hotzenplotz“?",
+       "a": "„Alles neu macht der Mai“",
+       "w": [
+        "„Hänschen klein“",
+        "„Der Mond ist aufgegangen“",
+        "„Alle Vögel sind schon da“"
+       ],
+       "lv": 4,
+       "x": "Kasperl und Seppel hatten sie der Großmutter zum Geburtstag geschenkt und selbst erfunden.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie heißt der Zauberer im „Räuber Hotzenplotz“?",
+      "a": "Petrosilius Zwackelmann",
+      "w": [
+       "Merlin",
+       "Meister Hora",
+       "Zackarias Zwiebel"
+      ],
+      "lv": 3,
+      "x": "Die Kaffeemühle spielt beim Drehen „Alles neu macht der Mai“. Preußler schrieb auch „Die kleine Hexe“, „Das kleine Gespenst“ und „Krabat“."
+     }
+    },
+    {
+     "id": "sams",
+     "e": "🔵",
+     "name": "Das Sams",
+     "fact": "In Paul Maars „Eine Woche voller Samstage“ (1973) taucht bei dem schüchternen Herrn Taschenbier ein freches Wesen auf: das Sams. Es kommt an einem Samstag.",
+     "qs": [
+      {
+       "q": "An welchem Tag kommt das Sams zu Herrn Taschenbier?",
+       "a": "Am Samstag",
+       "w": [
+        "Am Montag",
+        "Am Mittwoch",
+        "Am Sonntag"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt der Mann, bei dem das Sams wohnt?",
+       "a": "Herr Taschenbier",
+       "w": [
+        "Herr Lämpel",
+        "Herr Koreander",
+        "Herr Grundeis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was erfüllt das Sams, solange es blaue Punkte hat?",
+       "a": "Wünsche",
+       "w": [
+        "Hausaufgaben",
+        "Verträge",
+        "Bestellungen"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was hat das Sams im Gesicht?",
+      "a": "Blaue Punkte",
+      "w": [
+       "Rote Streifen",
+       "Grüne Sterne",
+       "Einen Schnurrbart"
+      ],
+      "lv": 2,
+      "x": "Das Sams isst fast alles, auch Holz und Glas, und reimt gern. In späteren Büchern erfüllt jeder blaue Punkt einen Wunsch."
+     }
+    },
+    {
+     "id": "pippi",
+     "e": "🐴",
+     "name": "Pippi Langstrumpf",
+     "fact": "Pippi Langstrumpf der Schwedin Astrid Lindgren (1945) ist das stärkste Mädchen der Welt. Sie wohnt allein in der Villa Kunterbunt mit einem Pferd und einem Affen.",
+     "qs": [
+      {
+       "q": "Wie heißt das Haus von Pippi Langstrumpf?",
+       "a": "Villa Kunterbunt",
+       "w": [
+        "Villa Sonnenschein",
+        "Haus am See",
+        "Burg Langstrumpf"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was kann Pippi Langstrumpf mit bloßen Händen hochheben?",
+       "a": "Ihr Pferd",
+       "w": [
+        "Ein Haus",
+        "Ein Schiff",
+        "Einen Berg"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welches Tier steht bei Pippi Langstrumpf auf der Veranda?",
+       "a": "Ein Pferd",
+       "w": [
+        "Eine Kuh",
+        "Ein Hund",
+        "Ein Schaf"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie heißt der Affe von Pippi Langstrumpf?",
+      "a": "Herr Nilsson",
+      "w": [
+       "Kleiner Onkel",
+       "Herr Taschenbier",
+       "Kassiopeia"
+      ],
+      "lv": 2,
+      "x": "Kleiner Onkel ist Pippis Pferd. Ihr Vater ist Kapitän und König auf einer Südseeinsel. Lindgrens Bücher sind in Deutschland besonders beliebt."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Goethe, Schiller und Heine",
+   "items": [
+    {
+     "id": "goethe",
+     "e": "🖋️",
+     "name": "Johann Wolfgang von Goethe",
+     "fact": "Johann Wolfgang von Goethe (1749–1832) ist der berühmteste deutsche Dichter. Er wurde in Frankfurt am Main geboren und lebte über 50 Jahre in Weimar.",
+     "qs": [
+      {
+       "q": "In welcher Stadt wurde Goethe geboren?",
+       "a": "Frankfurt am Main",
+       "w": [
+        "Weimar",
+        "Berlin",
+        "Leipzig"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher Stadt lebte Goethe über 50 Jahre?",
+       "a": "Weimar",
+       "w": [
+        "Wien",
+        "Rom",
+        "Hamburg"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt Goethes Gedicht über einen Vater, der mit seinem Kind durch die Nacht reitet?",
+       "a": "„Erlkönig“",
+       "w": [
+        "„Der Handschuh“",
+        "„Die Bürgschaft“",
+        "„Loreley“"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welchen Knochen wies Goethe 1784 als Naturforscher auch beim Menschen nach?",
+      "a": "Den Zwischenkieferknochen",
+      "w": [
+       "Den Steigbügel",
+       "Das Schlüsselbein",
+       "Das Nasenbein"
+      ],
+      "lv": 4,
+      "x": "Goethe war auch Minister in Weimar, Theaterdirektor und Naturforscher. Er schrieb eine eigene Farbenlehre. Nach ihm ist das Goethe-Institut benannt, das weltweit Deutsch lehrt."
+     }
+    },
+    {
+     "id": "faust",
+     "e": "😈",
+     "name": "Faust",
+     "fact": "In Goethes Drama „Faust“ schließt der Gelehrte Heinrich Faust einen Pakt mit dem Teufel Mephisto. Der erste Teil erschien 1808.",
+     "qs": [
+      {
+       "q": "Mit wem schließt Faust einen Pakt?",
+       "a": "Mit Mephisto",
+       "w": [
+        "Mit Zeus",
+        "Mit einem Drachen",
+        "Mit dem Kaiser"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wonach fragt Gretchen Faust mit der berühmten „Gretchenfrage“?",
+       "a": "Nach seiner Religion",
+       "w": [
+        "Nach seinem Alter",
+        "Nach seinem Geld",
+        "Nach seinem Namen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Tier folgt Faust nach Hause und wird zu Mephisto?",
+       "a": "Ein Pudel",
+       "w": [
+        "Eine Katze",
+        "Ein Rabe",
+        "Ein Fuchs"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wann erschien der zweite Teil von Goethes „Faust“?",
+      "a": "1832, nach Goethes Tod",
+      "w": [
+       "1790",
+       "1808, zusammen mit dem ersten",
+       "1900"
+      ],
+      "lv": 3,
+      "x": "„Nun sag, wie hast du's mit der Religion?“ fragt Gretchen. Goethe arbeitete etwa 60 Jahre am Faust. Eine Szene spielt in Auerbachs Keller in Leipzig, den es bis heute gibt."
+     }
+    },
+    {
+     "id": "werther",
+     "e": "💛",
+     "name": "Die Leiden des jungen Werthers",
+     "fact": "In Goethes Briefroman „Die Leiden des jungen Werthers“ (1774) verliebt sich Werther unglücklich in Lotte, die mit einem anderen verlobt ist. Das Buch machte Goethe über Nacht berühmt.",
+     "qs": [
+      {
+       "q": "In wen verliebt sich Werther?",
+       "a": "In Lotte",
+       "w": [
+        "In Gretchen",
+        "In Effi",
+        "In Luise"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher Form ist der „Werther“ geschrieben?",
+       "a": "In Briefen",
+       "w": [
+        "In Reimen",
+        "Als Theaterstück",
+        "Als Tagebuch eines Hundes"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Mit wem ist Lotte im „Werther“ verlobt?",
+       "a": "Mit Albert",
+       "w": [
+        "Mit Faust",
+        "Mit Wilhelm",
+        "Mit Egmont"
+       ],
+       "lv": 3,
+       "x": "Wilhelm ist der Freund, dem Werther seine Briefe schreibt.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welche Mode löste der „Werther“ bei jungen Männern aus?",
+      "a": "Blauer Frack und gelbe Weste",
+      "w": [
+       "Rote Mützen",
+       "Lange Bärte",
+       "Schwarze Umhänge"
+      ],
+      "lv": 3,
+      "x": "Ganz Europa erlebte ein „Werther-Fieber“. Sogar Napoleon soll das Buch mehrmals gelesen haben und sprach 1808 mit Goethe darüber."
+     }
+    },
+    {
+     "id": "schiller",
+     "e": "🎭",
+     "name": "Friedrich Schiller",
+     "fact": "Friedrich Schiller (1759–1805) aus Marbach am Neckar war Dichter, Dramatiker und Goethes enger Freund. Sein Gedicht „An die Freude“ vertonte Beethoven in der Neunten Sinfonie.",
+     "qs": [
+      {
+       "q": "Welches Gedicht von Schiller vertonte Beethoven in seiner Neunten Sinfonie?",
+       "a": "„An die Freude“",
+       "w": [
+        "„Der Erlkönig“",
+        "„Die Loreley“",
+        "„Stille Nacht“"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie hieß Schillers erstes Drama, das 1782 in Mannheim uraufgeführt wurde?",
+       "a": "Die Räuber",
+       "w": [
+        "Wilhelm Tell",
+        "Faust",
+        "Nathan der Weise"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welcher berühmte Dichter war mit Friedrich Schiller befreundet?",
+       "a": "Goethe",
+       "w": [
+        "Heine",
+        "Brecht",
+        "Fontane"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wo steht das berühmte Denkmal von Goethe und Schiller?",
+      "a": "In Weimar vor dem Nationaltheater",
+      "w": [
+       "In Berlin vor dem Reichstag",
+       "In Frankfurt am Römer",
+       "In Leipzig am Hauptbahnhof"
+      ],
+      "lv": 3,
+      "x": "Bei der Uraufführung der „Räuber“ fielen sich Zuschauer weinend in die Arme. Goethe und Schiller arbeiteten in Weimar zehn Jahre eng zusammen; man nennt diese Zeit die Weimarer Klassik."
+     }
+    },
+    {
+     "id": "tell",
+     "e": "🍎",
+     "name": "Wilhelm Tell",
+     "fact": "In Schillers Drama „Wilhelm Tell“ (1804) muss der Schweizer Tell mit der Armbrust einen Apfel vom Kopf seines Sohnes schießen.",
+     "qs": [
+      {
+       "q": "Was muss Wilhelm Tell vom Kopf seines Sohnes schießen?",
+       "a": "Einen Apfel",
+       "w": [
+        "Eine Birne",
+        "Einen Hut",
+        "Eine Nuss"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welchem Land spielt Schillers „Wilhelm Tell“?",
+       "a": "In der Schweiz",
+       "w": [
+        "In Österreich",
+        "In Bayern",
+        "In Italien"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was antwortet Tell auf die Frage, wozu er einen zweiten Pfeil einsteckte?",
+       "a": "Er war für den Landvogt",
+       "w": [
+        "Er war für den Apfel",
+        "Er war ein Geschenk",
+        "Er war für ein Reh"
+       ],
+       "lv": 3,
+       "x": "Hätte er seinen Sohn getroffen, hätte er auf Gessler geschossen. Für diese ehrliche Antwort wird er verhaftet.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie heißt der grausame Landvogt in „Wilhelm Tell“?",
+      "a": "Gessler",
+      "w": [
+       "Mephisto",
+       "Wallenstein",
+       "Fiesco"
+      ],
+      "lv": 3,
+      "x": "Gessler lässt einen Hut auf eine Stange hängen, den alle grüßen müssen. Tell tut es nicht und muss zur Strafe auf den Apfel schießen. Später lauert er Gessler in der „hohlen Gasse“ bei Küssnacht auf."
+     }
+    },
+    {
+     "id": "heine",
+     "e": "🌙",
+     "name": "Heinrich Heine",
+     "fact": "Heinrich Heine (1797–1856) aus Düsseldorf schrieb Liebesgedichte und spöttische Verse. Ab 1831 lebte er in Paris, wo er auch starb.",
+     "qs": [
+      {
+       "q": "In welcher Stadt lebte Heinrich Heine ab 1831?",
+       "a": "Paris",
+       "w": [
+        "London",
+        "Rom",
+        "Wien"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Werk schrieb Heinrich Heine?",
+       "a": "„Deutschland. Ein Wintermärchen“",
+       "w": [
+        "„Die Räuber“",
+        "„Faust“",
+        "„Effi Briest“"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Sagengestalt am Rhein machte ein Gedicht von Heine berühmt?",
+       "a": "Die Loreley",
+       "w": [
+        "Die Undine",
+        "Die Frau Holle",
+        "Die Kriemhild"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie geht Heines Vers weiter: „Denk ich an Deutschland in der Nacht, …“?",
+      "a": "„… dann bin ich um den Schlaf gebracht“",
+      "w": [
+       "„… dann schlaf ich tief und gut“",
+       "„… seh ich die Sterne leuchten“",
+       "„… so ist mein Herz erwacht“"
+      ],
+      "lv": 3,
+      "x": "Heine verließ Deutschland wegen der Zensur. In Paris lag er seine letzten Jahre krank in der „Matratzengruft“, schrieb aber weiter. Seine Mutter in Hamburg vermisste er sehr, davon handeln die „Nachtgedanken“."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Romantik und 19. Jahrhundert",
+   "items": [
+    {
+     "id": "hoffmann",
+     "e": "🐭",
+     "name": "E. T. A. Hoffmann",
+     "fact": "E. T. A. Hoffmann (1776–1822) schrieb unheimliche und fantastische Geschichten. Aus seinem Märchen „Nussknacker und Mausekönig“ (1816) wurde später Tschaikowskys Ballett.",
+     "qs": [
+      {
+       "q": "Welches Ballett beruht auf einem Märchen von E. T. A. Hoffmann?",
+       "a": "Der Nussknacker",
+       "w": [
+        "Schwanensee",
+        "Dornröschen",
+        "Giselle"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welchen Hauptberuf hatte E. T. A. Hoffmann?",
+       "a": "Richter",
+       "w": [
+        "Bäcker",
+        "Kapitän",
+        "Arzt"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In welcher Erzählung von E. T. A. Hoffmann verliebt sich Nathanael in einen Automaten?",
+       "a": "„Der Sandmann“",
+       "w": [
+        "„Der goldne Topf“",
+        "„Kater Murr“",
+        "„Das Fräulein von Scuderi“"
+       ],
+       "lv": 4,
+       "x": "Die schöne Olimpia ist nur eine mechanische Puppe, und Nathanael merkt es zu spät.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wofür steht das A in E. T. A. Hoffmann, das er aus Verehrung für Mozart wählte?",
+      "a": "Amadeus",
+      "w": [
+       "August",
+       "Anton",
+       "Albert"
+      ],
+      "lv": 3,
+      "x": "Eigentlich hieß er Ernst Theodor Wilhelm Hoffmann. Er war Richter am Berliner Kammergericht, komponierte Opern und zeichnete Karikaturen. Auch „Der Sandmann“ stammt von ihm."
+     }
+    },
+    {
+     "id": "fontane",
+     "e": "🍐",
+     "name": "Theodor Fontane",
+     "fact": "Theodor Fontane (1819–1898) schrieb den Roman „Effi Briest“ und die „Wanderungen durch die Mark Brandenburg“. Seine Ballade erzählt von Herrn von Ribbeck, der Kindern Birnen schenkt.",
+     "qs": [
+      {
+       "q": "Welchen Roman schrieb Theodor Fontane?",
+       "a": "„Effi Briest“",
+       "w": [
+        "„Buddenbrooks“",
+        "„Der Steppenwolf“",
+        "„Die Blechtrommel“"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was wächst auf dem Grab des Herrn von Ribbeck in Fontanes Ballade?",
+       "a": "Ein Birnbaum",
+       "w": [
+        "Eine Rose",
+        "Ein Apfelbaum",
+        "Eine Eiche"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welchen Beruf lernte Theodor Fontane zuerst?",
+       "a": "Apotheker",
+       "w": [
+        "Lehrer",
+        "Pfarrer",
+        "Bäcker"
+       ],
+       "lv": 4,
+       "x": "Schon sein Vater hatte eine Apotheke in Neuruppin. Romane schrieb Fontane erst mit fast sechzig.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welche Landschaft beschrieb Fontane in vielen Bänden seiner „Wanderungen“?",
+      "a": "Die Mark Brandenburg",
+      "w": [
+       "Den Schwarzwald",
+       "Die Alpen",
+       "Die Nordseeküste"
+      ],
+      "lv": 3,
+      "x": "Fontane war zuerst Apotheker, dann Journalist. „Effi Briest“ schrieb er mit über 70 Jahren. Die Geschichte des Ribbeck, der sich eine Birne mit ins Grab geben lässt, damit die Kinder weiter Birnen bekommen, lernen viele in der Schule."
+     }
+    },
+    {
+     "id": "droste",
+     "e": "🌳",
+     "name": "Annette von Droste-Hülshoff",
+     "fact": "Annette von Droste-Hülshoff (1797–1848) aus dem Münsterland gilt als größte deutsche Dichterin des 19. Jahrhunderts. Ihre Novelle „Die Judenbuche“ (1842) ist ein früher Kriminalfall.",
+     "qs": [
+      {
+       "q": "Welche Novelle schrieb Annette von Droste-Hülshoff?",
+       "a": "„Die Judenbuche“",
+       "w": [
+        "„Der Schimmelreiter“",
+        "„Die Verwandlung“",
+        "„Michael Kohlhaas“"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Auf welchem Geldschein war Annette von Droste-Hülshoff abgebildet?",
+       "a": "Auf dem 20-DM-Schein",
+       "w": [
+        "Auf dem 5-Euro-Schein",
+        "Auf dem 1.000-DM-Schein",
+        "Auf keinem"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wovor fürchtet sich der Junge in der berühmten Ballade der Droste?",
+       "a": "Vor dem Moor",
+       "w": [
+        "Vor dem Meer",
+        "Vor dem Berg",
+        "Vor dem Feuer"
+       ],
+       "lv": 4,
+       "x": "„Der Knabe im Moor“ beginnt: „O schaurig ist’s, übers Moor zu gehn“.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In welchem Ort am Bodensee lebte und starb die Droste?",
+      "a": "Meersburg",
+      "w": [
+       "Lindau",
+       "Konstanz",
+       "Friedrichshafen"
+      ],
+      "lv": 3,
+      "x": "Sie wuchs auf der Burg Hülshoff bei Münster auf. In Meersburg wohnte sie auf der Burg ihres Schwagers, und dort schrieb sie viele Gedichte."
+     }
+    },
+    {
+     "id": "karlmay",
+     "e": "🪶",
+     "name": "Karl May",
+     "fact": "Karl May (1842–1912) schrieb Abenteuerromane über den Wilden Westen und den Orient. Am bekanntesten sind der Apachenhäuptling Winnetou und sein Blutsbruder Old Shatterhand.",
+     "qs": [
+      {
+       "q": "Wie heißt der Apachenhäuptling in Karl Mays Romanen?",
+       "a": "Winnetou",
+       "w": [
+        "Sitting Bull",
+        "Geronimo",
+        "Tecumseh"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer ist Winnetous Blutsbruder?",
+       "a": "Old Shatterhand",
+       "w": [
+        "Old Surehand",
+        "Kara Ben Nemsi",
+        "Hadschi Halef Omar"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt gibt es seit 1952 die Karl-May-Spiele?",
+       "a": "In Bad Segeberg",
+       "w": [
+        "In Bad Hersfeld",
+        "In Oberammergau",
+        "In Bayreuth"
+       ],
+       "lv": 3,
+       "x": "Sie finden in einem Freilichttheater am Kalkberg statt, mit echten Pferden.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wann reiste Karl May zum ersten Mal nach Amerika?",
+      "a": "1908, lange nach seinen Winnetou-Büchern, und nie in den Wilden Westen",
+      "w": [
+       "Als Kind mit seinen Eltern",
+       "Nie",
+       "Jedes Jahr"
+      ],
+      "lv": 3,
+      "x": "Karl May beschrieb Prärie und Wüste nur nach Büchern und Karten. Im Sommer werden seine Geschichten bei den Karl-May-Spielen in Bad Segeberg aufgeführt."
+     }
+    },
+    {
+     "id": "muenchhausen",
+     "e": "💣",
+     "name": "Baron Münchhausen",
+     "fact": "Baron Münchhausen aus Bodenwerder an der Weser erzählte unglaubliche Geschichten. Er ritt angeblich auf einer Kanonenkugel und zog sich am eigenen Zopf aus dem Sumpf.",
+     "qs": [
+      {
+       "q": "Worauf ritt der Baron Münchhausen angeblich?",
+       "a": "Auf einer Kanonenkugel",
+       "w": [
+        "Auf einem Drachen",
+        "Auf einem Wal",
+        "Auf einem Besen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie zog sich Münchhausen mit seinem Pferd aus dem Sumpf?",
+       "a": "Am eigenen Zopf",
+       "w": [
+        "Mit einem Seil",
+        "Mit einem Kran",
+        "Mit einem Zauberspruch"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Woran band Münchhausen im Schnee sein Pferd fest?",
+       "a": "An eine Kirchturmspitze",
+       "w": [
+        "An einen Bären",
+        "An einen Leuchtturm",
+        "An ein Schiff"
+       ],
+       "lv": 3,
+       "x": "Der Schnee lag so hoch, dass nur die Spitze herausschaute. Am Morgen war er geschmolzen, und das Pferd hing oben.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In welcher Sprache erschienen Münchhausens Geschichten zuerst als Buch?",
+      "a": "Auf Englisch",
+      "w": [
+       "Auf Deutsch",
+       "Auf Französisch",
+       "Auf Latein"
+      ],
+      "lv": 4,
+      "x": "Den Baron gab es wirklich (1720–1797). Rudolf Erich Raspe veröffentlichte die Geschichten 1785 in London, Gottfried August Bürger übersetzte und erweiterte sie 1786. Der Baron selbst ärgerte sich darüber."
+     }
+    },
+    {
+     "id": "buechner",
+     "e": "✊",
+     "name": "Georg Büchner",
+     "fact": "Georg Büchner (1813–1837) starb mit nur 23 Jahren, schrieb aber „Woyzeck“, „Dantons Tod“ und „Leonce und Lena“. Der wichtigste deutsche Literaturpreis ist nach ihm benannt.",
+     "qs": [
+      {
+       "q": "Wie heißt der wichtigste deutsche Literaturpreis?",
+       "a": "Georg-Büchner-Preis",
+       "w": [
+        "Goethe-Preis",
+        "Grimm-Preis",
+        "Fontane-Preis"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie alt wurde Georg Büchner?",
+       "a": "23 Jahre",
+       "w": [
+        "50 Jahre",
+        "70 Jahre",
+        "90 Jahre"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Theaterstück von Georg Büchner handelt von einem armen Soldaten?",
+       "a": "„Woyzeck“",
+       "w": [
+        "„Dantons Tod“",
+        "„Leonce und Lena“",
+        "„Lenz“"
+       ],
+       "lv": 4,
+       "x": "Es blieb unvollendet. Alban Berg machte daraus die Oper „Wozzeck“.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Mit welcher Losung rief Büchners Flugschrift „Der Hessische Landbote“ zum Aufstand auf?",
+      "a": "„Friede den Hütten! Krieg den Palästen!“",
+      "w": [
+       "„Freiheit, Gleichheit, Brüderlichkeit!“",
+       "„Einigkeit und Recht und Freiheit!“",
+       "„Proletarier aller Länder, vereinigt euch!“"
+      ],
+      "lv": 3,
+      "x": "Nach der Flugschrift von 1834 wurde Büchner gesucht und floh nach Straßburg und Zürich. Er war auch Naturforscher und starb in Zürich an Typhus."
+     }
+    }
+   ]
+  },
+  {
+   "title": "20. Jahrhundert",
+   "items": [
+    {
+     "id": "metamorfosis",
+     "e": "🪲",
+     "name": "Die Verwandlung",
+     "fact": "In „Die Verwandlung“ (1915) von Franz Kafka erwacht Gregor Samsa eines Morgens als riesiges Ungeziefer. Kafka lebte in Prag und schrieb auf Deutsch.",
+     "qs": [
+      {
+       "q": "Was ist Gregor Samsa in „Die Verwandlung“ eines Morgens?",
+       "a": "Ein riesiges Ungeziefer",
+       "w": [
+        "Ein Wolf",
+        "Ein Vogel",
+        "Eine Statue"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer schrieb „Die Verwandlung“?",
+       "a": "Franz Kafka",
+       "w": [
+        "Thomas Mann",
+        "Hermann Hesse",
+        "Stefan Zweig"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt wurde Franz Kafka geboren?",
+       "a": "In Prag",
+       "w": [
+        "In Berlin",
+        "In Paris",
+        "In Warschau"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Worum bat Franz Kafka seinen Freund Max Brod vor seinem Tod?",
+      "a": "Alle seine Schriften zu verbrennen",
+      "w": [
+       "Alles sofort zu veröffentlichen",
+       "Seine Romane zu beenden",
+       "Seine Bücher zu übersetzen"
+      ],
+      "lv": 3,
+      "x": "Brod tat es nicht und veröffentlichte „Der Process“ und „Das Schloss“. Darum ist Kafka heute einer der meistgelesenen Schriftsteller des 20. Jahrhunderts. Etwas Undurchschaubares nennt man „kafkaesk“."
+     }
+    },
+    {
+     "id": "thomasmann",
+     "e": "🏠",
+     "name": "Thomas Mann",
+     "fact": "Thomas Mann (1875–1955) aus Lübeck erzählte in „Buddenbrooks“ (1901) vom Niedergang einer Lübecker Kaufmannsfamilie. 1929 bekam er den Nobelpreis für Literatur.",
+     "qs": [
+      {
+       "q": "In welcher Stadt spielt der Roman „Buddenbrooks“?",
+       "a": "Lübeck",
+       "w": [
+        "Hamburg",
+        "München",
+        "Bremen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Jahr bekam Thomas Mann den Nobelpreis für Literatur?",
+       "a": "1929",
+       "w": [
+        "1901",
+        "1955",
+        "1972"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie hieß der Bruder von Thomas Mann, der „Der Untertan“ schrieb?",
+       "a": "Heinrich",
+       "w": [
+        "Klaus",
+        "Golo",
+        "Erika"
+       ],
+       "lv": 3,
+       "x": "Klaus, Golo und Erika waren Thomas Manns Kinder, und auch sie schrieben Bücher.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wo spielt Thomas Manns Roman „Der Zauberberg“?",
+      "a": "In einem Sanatorium in Davos",
+      "w": [
+       "Auf einem Schiff",
+       "In einem Kloster in Tibet",
+       "In einem Hotel in Venedig"
+      ],
+      "lv": 3,
+      "x": "Thomas Mann ging 1933 ins Exil, erst in die Schweiz, dann in die USA. Im Radio sprach er von dort gegen die Nazis. In Lübeck kann man das Buddenbrookhaus besuchen."
+     }
+    },
+    {
+     "id": "hesse",
+     "e": "🐺",
+     "name": "Hermann Hesse",
+     "fact": "Hermann Hesse (1877–1962) aus Calw im Schwarzwald schrieb „Siddhartha“, „Der Steppenwolf“ und „Das Glasperlenspiel“. 1946 bekam er den Nobelpreis für Literatur.",
+     "qs": [
+      {
+       "q": "In welchem Land spielt Hesses „Siddhartha“?",
+       "a": "In Indien",
+       "w": [
+        "In Japan",
+        "In Ägypten",
+        "In Mexiko"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Nach welchem Roman von Hesse benannte sich die Rockband von „Born to Be Wild“?",
+       "a": "„Der Steppenwolf“",
+       "w": [
+        "„Siddhartha“",
+        "„Demian“",
+        "„Unterm Rad“"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Welches Zitat aus einem Gedicht von Hesse kennt fast jeder?",
+       "a": "„Jedem Anfang wohnt ein Zauber inne“",
+       "w": [
+        "„Sein oder Nichtsein“",
+        "„Wer reitet so spät durch Nacht“",
+        "„Es irrt der Mensch“"
+       ],
+       "lv": 4,
+       "x": "Es steht in „Stufen“ von 1941. Hesse schrieb das Gedicht nach langer Krankheit.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In welchem Jahr bekam Hermann Hesse den Nobelpreis?",
+      "a": "1946",
+      "w": [
+       "1912",
+       "1929",
+       "1972"
+      ],
+      "lv": 3,
+      "x": "Hesse lebte ab 1919 im Tessin in der Schweiz und wurde Schweizer Bürger. In den USA wurden seine Bücher in den 1960er Jahren bei jungen Leuten Kult."
+     }
+    },
+    {
+     "id": "brecht",
+     "e": "🦈",
+     "name": "Bertolt Brecht",
+     "fact": "Bertolt Brecht (1898–1956) aus Augsburg schrieb Theaterstücke wie „Die Dreigroschenoper“ und „Mutter Courage und ihre Kinder“. 1949 gründete er in Berlin das Berliner Ensemble.",
+     "qs": [
+      {
+       "q": "Welches Tier hat in Brechts „Moritat von Mackie Messer“ Zähne?",
+       "a": "Der Haifisch",
+       "w": [
+        "Der Wolf",
+        "Der Tiger",
+        "Das Krokodil"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer komponierte die Musik zur „Dreigroschenoper“?",
+       "a": "Kurt Weill",
+       "w": [
+        "Richard Wagner",
+        "Johann Strauss",
+        "Beethoven"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In welcher Stadt wurde Bertolt Brecht geboren?",
+       "a": "In Augsburg",
+       "w": [
+        "In Leipzig",
+        "In Bremen",
+        "In Berlin"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welches Theater gründete Brecht 1949 in Ost-Berlin?",
+      "a": "Das Berliner Ensemble",
+      "w": [
+       "Die Volksbühne",
+       "Das Deutsche Theater",
+       "Die Schaubühne"
+      ],
+      "lv": 3,
+      "x": "„Und der Haifisch, der hat Zähne“ wurde als „Mack the Knife“ ein Welthit, gesungen von Louis Armstrong und Bobby Darin. Brecht wollte, dass das Publikum im Theater mitdenkt, statt nur mitzufühlen."
+     }
+    },
+    {
+     "id": "grass",
+     "e": "🥁",
+     "name": "Günter Grass",
+     "fact": "Günter Grass (1927–2015) aus Danzig schrieb „Die Blechtrommel“ (1959). Ihr Held Oskar Matzerath hört mit drei Jahren auf zu wachsen und trommelt auf einer Blechtrommel. 1999 bekam Grass den Nobelpreis.",
+     "qs": [
+      {
+       "q": "Mit wie vielen Jahren hört Oskar Matzerath auf zu wachsen?",
+       "a": "Mit drei",
+       "w": [
+        "Mit zehn",
+        "Mit sechzehn",
+        "Er wächst immer weiter"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was kann Oskar in der „Blechtrommel“ mit seiner Stimme?",
+       "a": "Glas zersingen",
+       "w": [
+        "Tiere rufen",
+        "Gedanken lesen",
+        "Unsichtbar werden"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welche Farben hat die Blechtrommel von Oskar Matzerath?",
+       "a": "Weiß und Rot",
+       "w": [
+        "Blau und Gelb",
+        "Schwarz und Gold",
+        "Grün und Weiß"
+       ],
+       "lv": 4,
+       "x": "Es sind auch die Farben Polens. Der Roman spielt in Danzig.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In welchem Jahr bekam Günter Grass den Nobelpreis für Literatur?",
+      "a": "1999",
+      "w": [
+       "1959",
+       "1972",
+       "2009"
+      ],
+      "lv": 3,
+      "x": "Grass war auch Bildhauer und Grafiker und zeichnete seine Buchumschläge selbst. Die Verfilmung der „Blechtrommel“ von Volker Schlöndorff gewann 1980 den Oscar."
+     }
+    },
+    {
+     "id": "anafrank",
+     "e": "📔",
+     "name": "Das Tagebuch der Anne Frank",
+     "fact": "Das jüdische Mädchen Anne Frank schrieb ein Tagebuch, während sie sich 1942 bis 1944 mit ihrer Familie in Amsterdam vor den Nazis versteckte. Ihr Vater veröffentlichte es 1947.",
+     "qs": [
+      {
+       "q": "In welcher Stadt versteckte sich Anne Frank mit ihrer Familie?",
+       "a": "Amsterdam",
+       "w": [
+        "Berlin",
+        "Paris",
+        "Wien"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wo versteckte sich die Familie von Anne Frank?",
+       "a": "In geheimen Zimmern hinter einem Büro",
+       "w": [
+        "Im Keller einer Kirche",
+        "Auf einem Boot",
+        "Auf einem Bauernhof"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer veröffentlichte Anne Franks Tagebuch nach dem Krieg?",
+       "a": "Ihr Vater",
+       "w": [
+        "Ihre Schwester",
+        "Ihre Lehrerin",
+        "Ihr Nachbar"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welchen Namen gab Anne Frank ihrem Tagebuch?",
+      "a": "Kitty",
+      "w": [
+       "Anne",
+       "Margot",
+       "Mein Freund"
+      ],
+      "lv": 3,
+      "x": "Anne wurde 1929 in Frankfurt am Main geboren; die Familie floh 1934 in die Niederlande. Sie bekam das Tagebuch zum 13. Geburtstag im Juni 1942 und schrieb es als Briefe an eine erdachte Freundin, Kitty. Das Haus in Amsterdam ist heute ein Museum."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Englische Klassiker",
+   "items": [
+    {
+     "id": "shakespeare",
+     "e": "🎭",
+     "name": "William Shakespeare",
+     "fact": "William Shakespeare (1564–1616) schrieb etwa 37 Theaterstücke, etwa „Romeo und Julia“, „Hamlet“ und „Macbeth“. Viele wurden im Globe Theatre in London gespielt.",
+     "qs": [
+      {
+       "q": "Wer schrieb „Romeo und Julia“?",
+       "a": "William Shakespeare",
+       "w": [
+        "Charles Dickens",
+        "Jane Austen",
+        "Christopher Marlowe"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welche Figur Shakespeares sagt „Sein oder Nichtsein“?",
+       "a": "Hamlet",
+       "w": [
+        "Macbeth",
+        "Romeo",
+        "König Lear"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wessen Geist erscheint Hamlet?",
+       "a": "Der seines Vaters",
+       "w": [
+        "Der seines Bruders",
+        "Der von Julia",
+        "Der von Ophelia"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 24,
+     "qh": {
+      "q": "Wie hieß das Londoner Theater, in dem viele Stücke Shakespeares Premiere hatten?",
+      "a": "Das Globe",
+      "w": [
+       "Die Royal Albert Hall",
+       "Das Old Vic",
+       "Das Lyceum"
+      ],
+      "x": "Das Globe öffnete 1599 und brannte 1613 ab: Ein Kanonenschuss während einer Aufführung setzte das Strohdach in Brand. Ein Nachbau, Shakespeare's Globe, öffnete 1997. Die deutschen Übersetzungen von Schlegel und Tieck machten Shakespeare in Deutschland fast zu einem deutschen Klassiker.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "dickens",
+     "e": "🎄",
+     "name": "Charles Dickens",
+     "fact": "Charles Dickens schrieb „Oliver Twist“, „Große Erwartungen“ und „Eine Weihnachtsgeschichte“ (1843), in der der Geizhals Ebenezer Scrooge Besuch von drei Geistern bekommt.",
+     "qs": [
+      {
+       "q": "Was hält Scrooge in „Eine Weihnachtsgeschichte“ von Weihnachten?",
+       "a": "Humbug",
+       "w": [
+        "Das schönste Fest",
+        "Man muss viel schenken",
+        "Es sollte einen Monat dauern"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Geister besuchen Scrooge nach dem Geist von Marley?",
+       "a": "Drei",
+       "w": [
+        "Einer",
+        "Zwei",
+        "Sieben"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt der kranke Junge in „Eine Weihnachtsgeschichte“?",
+       "a": "Tiny Tim",
+       "w": [
+        "Oliver",
+        "David",
+        "Pip"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 51,
+     "qh": {
+      "q": "Welches Waisenkind von Dickens sagt: „Bitte, Sir, ich möchte noch etwas“?",
+      "a": "Oliver Twist",
+      "w": [
+       "David Copperfield",
+       "Pip",
+       "Tiny Tim"
+      ],
+      "x": "Oliver bittet im Waisenhaus um mehr Haferbrei und wird dafür hinausgeworfen. Dickens musste als Kind selbst in einer Fabrik arbeiten, nachdem sein Vater wegen Schulden ins Gefängnis kam.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "austen",
+     "e": "💌",
+     "name": "Jane Austen",
+     "fact": "Jane Austen schrieb „Stolz und Vorurteil“ (1813), die Geschichte von Elizabeth Bennet und dem stolzen Mr. Darcy.",
+     "qs": [
+      {
+       "q": "Wer schrieb „Stolz und Vorurteil“?",
+       "a": "Jane Austen",
+       "w": [
+        "Charlotte Brontë",
+        "Mary Shelley",
+        "Emily Dickinson"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welchen Herrn mag Elizabeth Bennet am Anfang von „Stolz und Vorurteil“ gar nicht?",
+       "a": "Mr. Darcy",
+       "w": [
+        "Mr. Rochester",
+        "Mr. Knightley",
+        "Heathcliff"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie viele Romane vollendete Jane Austen?",
+       "a": "Sechs",
+       "w": [
+        "Zwei",
+        "Dreizehn",
+        "Zwanzig"
+       ],
+       "lv": 4,
+       "x": "Zwei davon erschienen erst nach ihrem Tod. Sie wurde nur 41 Jahre alt.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie waren Jane Austens Romane bei der ersten Veröffentlichung unterschrieben?",
+      "a": "„Von einer Dame“",
+      "w": [
+       "Mit ihrem vollen Namen",
+       "Mit einem Männernamen",
+       "Mit den Initialen J. A."
+      ],
+      "x": "Viele Schriftstellerinnen verbargen ihren Namen. „Stolz und Vorurteil“ erschien „von der Verfasserin von Verstand und Gefühl“. Heute ist Austen auf der britischen 10-Pfund-Note.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "holmes",
+     "e": "🔍",
+     "name": "Sherlock Holmes",
+     "fact": "Arthur Conan Doyle erfand 1887 den Detektiv Sherlock Holmes. Holmes wohnt in der Baker Street 221B in London mit seinem Freund Dr. Watson.",
+     "qs": [
+      {
+       "q": "Unter welcher Adresse wohnt Sherlock Holmes?",
+       "a": "Baker Street 221B",
+       "w": [
+        "Downing Street 10",
+        "Grimmauldplatz 12",
+        "Ligusterweg 4"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher Freund von Sherlock Holmes erzählt fast alle seine Geschichten?",
+       "a": "Dr. Watson",
+       "w": [
+        "Inspektor Lestrade",
+        "Professor Moriarty",
+        "Mycroft Holmes"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer ist der größte Feind von Sherlock Holmes?",
+       "a": "Professor Moriarty",
+       "w": [
+        "Inspektor Lestrade",
+        "Dr. Watson",
+        "Mrs. Hudson"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wo ließ Conan Doyle Sherlock Holmes 1893 „sterben“, bevor er ihn zurückholte?",
+      "a": "An den Reichenbachfällen",
+      "w": [
+       "In der Themse",
+       "Auf der Titanic",
+       "Bei einem Brand in London"
+      ],
+      "x": "Doyle hatte Holmes satt und ließ ihn im Kampf mit Moriarty in die Reichenbachfälle in der Schweiz stürzen. Die Leser protestierten so sehr, dass er ihn 1903 zurückholte.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "tolkien",
+     "e": "💍",
+     "name": "J. R. R. Tolkien",
+     "fact": "J. R. R. Tolkien, Professor in Oxford, schrieb „Der Hobbit“ (1937) und „Der Herr der Ringe“. Für seine Elben erfand er ganze Sprachen.",
+     "qs": [
+      {
+       "q": "Was für ein Wesen ist Bilbo Beutlin?",
+       "a": "Ein Hobbit",
+       "w": [
+        "Ein Elb",
+        "Ein Zwerg",
+        "Ein Zauberer"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welchen Beruf hatte J. R. R. Tolkien?",
+       "a": "Professor in Oxford",
+       "w": [
+        "Soldat",
+        "Buchhändler",
+        "Arzt"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was erfand J. R. R. Tolkien für seine Elben?",
+       "a": "Ganze Sprachen",
+       "w": [
+        "Ein Brettspiel",
+        "Ein echtes Schwert",
+        "Einen Tanz"
+       ],
+       "lv": 3,
+       "x": "Er war Sprachforscher und sagte, die Geschichten seien aus den Sprachen entstanden, nicht umgekehrt.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welchen Satz schrieb Tolkien auf ein leeres Prüfungsblatt, aus dem dann „Der Hobbit“ wurde?",
+      "a": "„In einer Höhle in der Erde, da lebte ein Hobbit“",
+      "w": [
+       "„Ein Ring, sie zu knechten“",
+       "„Nicht alle, die wandern, sind verloren“",
+       "„Es war einmal ein Drache“"
+      ],
+      "x": "Tolkien korrigierte Prüfungen, als er ein leeres Blatt fand und diesen Satz schrieb. Danach, erzählte er, musste er herausfinden, was ein Hobbit ist.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "frankenstein",
+     "e": "⚡",
+     "name": "Frankenstein",
+     "fact": "Mary Shelley begann „Frankenstein“ (1818) mit 18 Jahren bei einem Gespensterwettbewerb mit Lord Byron am Genfer See. Victor Frankenstein erweckt ein Geschöpf zum Leben.",
+     "qs": [
+      {
+       "q": "Wer ist Frankenstein in Mary Shelleys Roman?",
+       "a": "Der Wissenschaftler, der das Geschöpf erschafft",
+       "w": [
+        "Das Monster",
+        "Ein Dorfarzt",
+        "Ein Graf aus Transsilvanien"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie alt war Mary Shelley, als sie mit „Frankenstein“ begann?",
+       "a": "18",
+       "w": [
+        "12",
+        "35",
+        "60"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Was verlangt das Geschöpf in Mary Shelleys Roman von Frankenstein?",
+       "a": "Eine Gefährtin",
+       "w": [
+        "Ein Schloss",
+        "Eine Maske",
+        "Ein Flugschiff"
+       ],
+       "lv": 3,
+       "x": "Es ist einsam, weil alle es fürchten. Frankenstein beginnt damit, zerstört das Werk aber wieder.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welcher Wettbewerb brachte Mary Shelley dazu, „Frankenstein“ zu schreiben?",
+      "a": "Lord Byron forderte seine Freunde auf, Gespenstergeschichten zu schreiben",
+      "w": [
+       "Ein Zeitungspreis",
+       "Eine Wette mit ihrem Vater",
+       "Ein Schulaufsatz"
+      ],
+      "x": "Im verregneten Sommer 1816 schlug Byron am Genfer See vor, dass jeder eine Gespenstergeschichte schreibt. Mary kam die Idee im Traum. Victor Frankenstein studiert im Roman an der Universität Ingolstadt. „Frankenstein“ gilt als erster Science-Fiction-Roman.",
+      "lv": 3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Abenteuergeschichten",
+   "items": [
+    {
+     "id": "treasure",
+     "e": "🏴‍☠️",
+     "name": "Die Schatzinsel",
+     "fact": "In „Die Schatzinsel“ (1883) von Robert Louis Stevenson segelt der junge Jim Hawkins auf der Suche nach einem Piratenschatz. Der Schiffskoch Long John Silver mit dem Papagei auf der Schulter ist heimlich der Anführer der Piraten.",
+     "qs": [
+      {
+       "q": "Welcher Pirat aus „Die Schatzinsel“ hat einen Papagei und nur ein Bein?",
+       "a": "Long John Silver",
+       "w": [
+        "Käpt'n Hook",
+        "Blackbeard",
+        "Kapitän Flint"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie heißt der junge Held aus „Die Schatzinsel“?",
+       "a": "Jim Hawkins",
+       "w": [
+        "Tom Sawyer",
+        "Peter Pan",
+        "David Balfour"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer erzählt fast die ganze Geschichte in „Die Schatzinsel“?",
+       "a": "Der Junge Jim",
+       "w": [
+        "Kapitän Smollett",
+        "Der Papagei",
+        "Ben Gunn"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "pi": 31,
+     "qh": {
+      "q": "Was ruft Long John Silvers Papagei immer wieder?",
+      "a": "„Piaster! Piaster!“",
+      "w": [
+       "„Lora will Keks!“",
+       "„Blitz und Donner!“",
+       "„Land in Sicht!“"
+      ],
+      "x": "Piaster, auf Englisch „pieces of eight“, waren spanische Silbermünzen im Wert von acht Reales. Der Papagei heißt Kapitän Flint, wie Silvers früherer Piratenkapitän.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "verne",
+     "e": "🐙",
+     "name": "Jules Verne",
+     "fact": "Der Franzose Jules Verne erträumte U-Boote und Reisen zum Mond. In „20.000 Meilen unter dem Meer“ (1870) reist Kapitän Nemo im U-Boot Nautilus.",
+     "qs": [
+      {
+       "q": "Wie heißt das U-Boot von Kapitän Nemo?",
+       "a": "Nautilus",
+       "w": [
+        "Pequod",
+        "Hispaniola",
+        "Krake"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In wie vielen Tagen reist Phileas Fogg in Jules Vernes Roman um die Welt?",
+       "a": "80",
+       "w": [
+        "8",
+        "30",
+        "365"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Roman von Jules Verne beginnt mit einer Flasche im Bauch eines Hais?",
+       "a": "„Die Kinder des Kapitän Grant“",
+       "w": [
+        "„Die geheimnisvolle Insel“",
+        "„Fünf Wochen im Ballon“",
+        "„Reise um den Mond“"
+       ],
+       "lv": 4,
+       "x": "Der Zettel nannte den Ort, aber Wasser hatte den Längengrad gelöscht. Darum mussten die Helden um die Erde reisen.",
+       "n": 1
+      }
+     ],
+     "pi": 27,
+     "qh": {
+      "q": "Was bedeutet der Name „Nemo“ auf Latein?",
+      "a": "„Niemand“",
+      "w": [
+       "„Kapitän“",
+       "„Fisch“",
+       "„Versteckt“"
+      ],
+      "x": "Wie Odysseus, der sich „Niemand“ nannte, verbirgt Nemo, wer er ist. Das erste Atom-U-Boot, die USS Nautilus (1954), wurde nach Vernes Boot benannt.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "crusoe",
+     "e": "🏝️",
+     "name": "Robinson Crusoe",
+     "fact": "„Robinson Crusoe“ (1719) von Daniel Defoe erzählt von einem schiffbrüchigen Seemann, der 28 Jahre auf einer Insel lebt. Seinen Gefährten nennt er Freitag.",
+     "qs": [
+      {
+       "q": "Wie nennt Robinson Crusoe seinen Gefährten auf der Insel?",
+       "a": "Freitag",
+       "w": [
+        "Sonntag",
+        "Montag",
+        "Samstag"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie viele Jahre verbringt Robinson Crusoe auf der Insel?",
+       "a": "28",
+       "w": [
+        "2",
+        "8",
+        "50"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wer schrieb „Robinson Crusoe“?",
+       "a": "Daniel Defoe",
+       "w": [
+        "Jonathan Swift",
+        "Jules Verne",
+        "Jack London"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Welcher echte Seemann könnte „Robinson Crusoe“ angeregt haben?",
+      "a": "Alexander Selkirk",
+      "w": [
+       "James Cook",
+       "Francis Drake",
+       "Henry Hudson"
+      ],
+      "x": "Der Schotte Selkirk lebte über vier Jahre allein auf einer Insel vor Chile. Heute heißt eine der Juan-Fernández-Inseln Robinson-Crusoe-Insel. Joachim Heinrich Campe schrieb 1779 eine deutsche Fassung für Kinder, „Robinson der Jüngere“.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "gulliver",
+     "e": "🧭",
+     "name": "Gullivers Reisen",
+     "fact": "In „Gullivers Reisen“ (1726) von Jonathan Swift strandet Lemuel Gulliver in Liliput, wo die Menschen etwa 15 Zentimeter groß sind.",
+     "qs": [
+      {
+       "q": "Wie groß sind die Bewohner von Liliput?",
+       "a": "Etwa 15 Zentimeter",
+       "w": [
+        "Etwa 2 Meter",
+        "Etwa 20 Meter",
+        "So groß wie Gulliver"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was machen die Liliputaner mit Gulliver, als er aufwacht?",
+       "a": "Sie fesseln ihn mit Seilen an den Boden",
+       "w": [
+        "Sie machen ihn zum König",
+        "Sie sperren ihn in einen Käfig",
+        "Sie werfen ihn ins Meer"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer lebt in Brobdingnag, wohin Gulliver auch reist?",
+       "a": "Riesen",
+       "w": [
+        "Winzlinge",
+        "Piraten",
+        "Nixen"
+       ],
+       "lv": 3,
+       "x": "Dort ist Gulliver klein wie eine Puppe, und ein Bauer zeigt ihn gegen Geld.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Worüber streiten Liliput und Blefuscu in „Gullivers Reisen“?",
+      "a": "Darüber, wie man Eier aufschlägt",
+      "w": [
+       "Um eine entführte Prinzessin",
+       "Um die Farbe der Flagge",
+       "Um eine Goldmine"
+      ],
+      "x": "Die einen schlugen Eier am breiten Ende auf, die anderen am spitzen. Swift verspottete sinnlose religiöse und politische Streitereien.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "mobydick",
+     "e": "🐋",
+     "name": "Moby Dick",
+     "fact": "„Moby Dick“ (1851) von Herman Melville beginnt mit „Nennt mich Ismael“. Kapitän Ahab jagt den weißen Wal, der ihm ein Bein abgerissen hat.",
+     "qs": [
+      {
+       "q": "Welches Tier ist Moby Dick?",
+       "a": "Ein weißer Wal",
+       "w": [
+        "Ein Riesenkalmar",
+        "Ein Hai",
+        "Eine Seeschlange"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie beginnt der Roman „Moby Dick“?",
+       "a": "„Nennt mich Ismael“",
+       "w": [
+        "„Es war eine dunkle, stürmische Nacht“",
+        "„Es war einmal“",
+        "„Alle glücklichen Familien gleichen einander“"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Was verlor Kapitän Ahab durch Moby Dick?",
+       "a": "Ein Bein",
+       "w": [
+        "Ein Auge",
+        "Einen Bruder",
+        "Ein Schiff"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie heißt das Schiff von Kapitän Ahab in „Moby Dick“?",
+      "a": "Pequod",
+      "w": [
+       "Nautilus",
+       "Mayflower",
+       "Hispaniola"
+      ],
+      "x": "Die Pequod läuft von der Insel Nantucket aus. Ihr Erster Steuermann Starbuck gab viel später einer berühmten Kaffeehauskette den Namen.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "quixote",
+     "e": "🐴",
+     "name": "Don Quijote",
+     "fact": "In „Don Quijote von der Mancha“ (1605) von Miguel de Cervantes liest ein Landadliger so viele Ritterbücher, dass er selbst fahrender Ritter wird, begleitet von seinem Knappen Sancho Panza.",
+     "qs": [
+      {
+       "q": "Was greift Don Quijote an, weil er sie für Riesen hält?",
+       "a": "Windmühlen",
+       "w": [
+        "Bäume",
+        "Burgen",
+        "Schafe"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer ist der Knappe von Don Quijote?",
+       "a": "Sancho Panza",
+       "w": [
+        "Rosinante",
+        "Dulcinea",
+        "Pancho Villa"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt die Dame, von der Don Quijote träumt?",
+       "a": "Dulcinea",
+       "w": [
+        "Carmen",
+        "Isabella",
+        "Beatrix"
+       ],
+       "lv": 3,
+       "x": "So nannte er ein einfaches Bauernmädchen, Aldonza Lorenzo.",
+       "n": 1
+      }
+     ],
+     "pi": 25,
+     "qh": {
+      "q": "Wie heißt das alte Pferd von Don Quijote?",
+      "a": "Rosinante",
+      "w": [
+       "Bukephalos",
+       "Babieca",
+       "Clavileño"
+      ],
+      "x": "Der Name kommt von „rocín“, einem mageren, wertlosen Gaul auf Spanisch. Dulcinea von Toboso ist die Bäuerin, die Don Quijote sich als seine edle Dame vorstellt. Der Ausdruck „gegen Windmühlen kämpfen“ stammt aus diesem Buch.",
+      "lv": 4
+     }
+    }
+   ]
+  },
+  {
+   "title": "Romane des 20. Jahrhunderts",
+   "items": [
+    {
+     "id": "orwell",
+     "e": "👁️",
+     "name": "1984",
+     "fact": "„1984“ (1949) von George Orwell zeigt ein Land, in dem die Partei alle überwacht. Plakate warnen: „Der Große Bruder sieht dich“.",
+     "qs": [
+      {
+       "q": "Was steht auf den Plakaten im Roman „1984“?",
+       "a": "„Der Große Bruder sieht dich“",
+       "w": [
+        "„Ruhe bewahren und weitermachen“",
+        "„Der Winter naht“",
+        "„Keine Panik“"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer schrieb „1984“?",
+       "a": "George Orwell",
+       "w": [
+        "Aldous Huxley",
+        "Ray Bradbury",
+        "H. G. Wells"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wodurch ersetzen die Schweine in „Farm der Tiere“ am Ende alle Regeln?",
+       "a": "Durch einen Satz über Gleichheit",
+       "w": [
+        "Durch ein Lied über Freiheit",
+        "Durch ein Bild des Bauern",
+        "Durch eine Zeichnung der Mühle"
+       ],
+       "lv": 4,
+       "x": "„Alle Tiere sind gleich, aber manche sind gleicher“ ist einer der bekanntesten Sätze Orwells.",
+       "n": 1
+      }
+     ],
+     "pi": 53,
+     "qh": {
+      "q": "Welches andere Buch von Orwell ist eine Fabel über Tiere eines Bauernhofs, die sich auflehnen?",
+      "a": "„Farm der Tiere“",
+      "w": [
+       "„Wilbur und Charlotte“",
+       "„Black Beauty“",
+       "„Das Dschungelbuch“"
+      ],
+      "x": "In „Farm der Tiere“ (1945) übernehmen die Schweine die Macht und erklären: „Alle Tiere sind gleich, aber manche sind gleicher als andere.“",
+      "lv": 2
+     }
+    },
+    {
+     "id": "littleprince",
+     "e": "🌹",
+     "name": "Der kleine Prinz",
+     "fact": "In „Der kleine Prinz“ (1943) von Antoine de Saint-Exupéry trifft ein in der Sahara notgelandeter Flieger einen Jungen von einem winzigen Asteroiden, der eine einzige Rose liebt.",
+     "qs": [
+      {
+       "q": "Was liebt der kleine Prinz auf seinem kleinen Planeten?",
+       "a": "Eine Rose",
+       "w": [
+        "Ein Schaf",
+        "Einen Fuchs",
+        "Einen Affenbrotbaum"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wo trifft der Flieger den kleinen Prinzen?",
+       "a": "In der Wüste Sahara",
+       "w": [
+        "In Paris",
+        "Auf dem Mond",
+        "Auf dem Meer"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welches Tier sagt dem kleinen Prinzen, dass man nur mit dem Herzen gut sieht?",
+       "a": "Der Fuchs",
+       "w": [
+        "Das Schaf",
+        "Die Schlange",
+        "Der Elefant"
+       ],
+       "lv": 1,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In welcher Stadt erschien „Der kleine Prinz“ zuerst?",
+      "a": "New York",
+      "w": [
+       "Paris",
+       "London",
+       "Montreal"
+      ],
+      "x": "Saint-Exupéry schrieb das Buch im Zweiten Weltkrieg in den USA. Er war selbst Flieger und stürzte einmal in der Sahara ab. „Man sieht nur mit dem Herzen gut“, sagt der Fuchs.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "fahrenheit",
+     "e": "🔥",
+     "name": "Fahrenheit 451",
+     "fact": "In „Fahrenheit 451“ (1953) von Ray Bradbury löscht die Feuerwehr keine Brände: Sie verbrennt Bücher, die verboten sind.",
+     "qs": [
+      {
+       "q": "Was tut die Feuerwehr in „Fahrenheit 451“?",
+       "a": "Sie verbrennt Bücher",
+       "w": [
+        "Sie löscht Brände",
+        "Sie bewacht Bibliotheken",
+        "Sie kämpft gegen Roboter"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was bedeutet der Titel „Fahrenheit 451“?",
+       "a": "Die Temperatur, bei der Papier Feuer fängt",
+       "w": [
+        "Das Jahr der Handlung",
+        "Eine Adresse",
+        "Die Dienstnummer eines Feuerwehrmanns"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt der Feuerwehrmann, der in „Fahrenheit 451“ zu lesen beginnt?",
+       "a": "Guy Montag",
+       "w": [
+        "Winston Smith",
+        "Holden Caulfield",
+        "Hauptmann Beatty"
+       ],
+       "lv": 4,
+       "x": "Beatty ist sein Chef. Winston Smith ist der Held von „1984“.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was tun die „Büchermenschen“ am Ende von „Fahrenheit 451“?",
+      "a": "Sie lernen ganze Bücher auswendig",
+      "w": [
+       "Sie vergraben Bücher",
+       "Sie drucken neue Bücher",
+       "Sie schreiben Bücher in Geheimschrift"
+      ],
+      "x": "Jedes Mitglied der Gruppe lernt ein Buch auswendig, damit es nicht verloren geht. Bradbury schrieb den ersten Entwurf auf einer gemieteten Schreibmaschine im Keller einer Bibliothek, für 10 Cent pro halbe Stunde.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "oldman",
+     "e": "🎣",
+     "name": "Der alte Mann und das Meer",
+     "fact": "„Der alte Mann und das Meer“ (1952) von Ernest Hemingway erzählt von Santiago, einem alten kubanischen Fischer, der tagelang mit einem riesigen Marlin kämpft.",
+     "qs": [
+      {
+       "q": "Welchen riesigen Fisch fängt Santiago in „Der alte Mann und das Meer“?",
+       "a": "Einen Marlin",
+       "w": [
+        "Einen Hai",
+        "Einen Thunfisch",
+        "Einen Wal"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Land spielt „Der alte Mann und das Meer“?",
+       "a": "Kuba",
+       "w": [
+        "Spanien",
+        "Mexiko",
+        "USA"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Seit wie vielen Tagen hat Santiago am Anfang von „Der alte Mann und das Meer“ nichts gefangen?",
+       "a": "Seit 84",
+       "w": [
+        "Seit 7",
+        "Seit 30",
+        "Seit 365"
+       ],
+       "lv": 4,
+       "x": "Am 85. Tag fährt er weit hinaus, und der größte Fisch seines Lebens beißt an.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was geschieht mit Santiagos Fisch auf dem Rückweg zur Küste?",
+      "a": "Haie fressen ihn",
+      "w": [
+       "Er entkommt",
+       "Er verkauft ihn auf See",
+       "Er lässt ihn frei"
+      ],
+      "x": "Nur das Skelett kommt am Strand an. Das Buch bekam 1953 den Pulitzerpreis, und Hemingway, der viele Jahre in Kuba lebte, 1954 den Nobelpreis.",
+      "lv": 2
+     }
+    },
+    {
+     "id": "parfum",
+     "e": "👃",
+     "name": "Das Parfum",
+     "fact": "In Patrick Süskinds Roman „Das Parfum“ (1985) hat Jean-Baptiste Grenouille im Paris des 18. Jahrhunderts die beste Nase der Welt, aber selbst keinen eigenen Geruch.",
+     "qs": [
+      {
+       "q": "Was ist das Besondere an Grenouille in „Das Parfum“?",
+       "a": "Er riecht alles, hat aber selbst keinen Geruch",
+       "w": [
+        "Er kann fliegen",
+        "Er ist unsichtbar",
+        "Er kann nicht sprechen"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Jahrhundert spielt „Das Parfum“?",
+       "a": "Im 18. Jahrhundert",
+       "w": [
+        "Im 12. Jahrhundert",
+        "Im 20. Jahrhundert",
+        "In der Zukunft"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer schrieb „Das Parfum“?",
+       "a": "Patrick Süskind",
+       "w": [
+        "Günter Grass",
+        "Daniel Kehlmann",
+        "Siegfried Lenz"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In welche Stadt der Provence geht Grenouille, um die Kunst der Duftgewinnung zu lernen?",
+      "a": "Grasse",
+      "w": [
+       "Marseille",
+       "Nizza",
+       "Avignon"
+      ],
+      "lv": 3,
+      "x": "Grasse gilt bis heute als Hauptstadt des Parfums. „Das Parfum“ wurde in fast 50 Sprachen übersetzt und ist einer der erfolgreichsten deutschen Romane."
+     }
+    },
+    {
+     "id": "herta",
+     "e": "🌬️",
+     "name": "Herta Müller",
+     "fact": "Herta Müller wurde 1953 im Banat in Rumänien geboren, in einem deutschsprachigen Dorf. Sie schreibt über Angst und Leben in der Diktatur. 2009 bekam sie den Nobelpreis für Literatur.",
+     "qs": [
+      {
+       "q": "In welchem Land wurde Herta Müller geboren?",
+       "a": "In Rumänien",
+       "w": [
+        "In Österreich",
+        "In Polen",
+        "In der Schweiz"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welchem Jahr bekam Herta Müller den Nobelpreis?",
+       "a": "2009",
+       "w": [
+        "1999",
+        "1972",
+        "2019"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "In welcher Stadt lebt Herta Müller seit den späten 1980er-Jahren?",
+       "a": "In Berlin",
+       "w": [
+        "In Wien",
+        "In Zürich",
+        "In Hamburg"
+       ],
+       "lv": 4,
+       "x": "1987 durfte sie aus Rumänien ausreisen, wo der Geheimdienst sie verfolgt hatte.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wovon erzählt Herta Müllers Roman „Atemschaukel“?",
+      "a": "Von der Verschleppung Rumäniendeutscher in sowjetische Arbeitslager",
+      "w": [
+       "Von einer Weltumsegelung",
+       "Von einer Kindheit in Berlin",
+       "Von einem Zirkus"
+      ],
+      "lv": 4,
+      "x": "Herta Müller wurde in Rumänien vom Geheimdienst bedrängt und kam 1987 nach Deutschland. Auch ihre Mutter war nach dem Krieg fünf Jahre in einem Arbeitslager."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Weltliteratur",
+   "items": [
+    {
+     "id": "miserables",
+     "e": "🥖",
+     "name": "Die Elenden",
+     "fact": "„Die Elenden“ (1862) von Victor Hugo folgt Jean Valjean, der 19 Jahre im Gefängnis saß, weil er ein Brot gestohlen hatte, und dem Polizisten Javert, der ihn verfolgt.",
+     "qs": [
+      {
+       "q": "Was stahl Jean Valjean, sodass er ins Gefängnis kam?",
+       "a": "Ein Brot",
+       "w": [
+        "Ein Pferd",
+        "Silberne Leuchter",
+        "Eine Uhr"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer schrieb „Die Elenden“?",
+       "a": "Victor Hugo",
+       "w": [
+        "Alexandre Dumas",
+        "Jules Verne",
+        "Gustave Flaubert"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welcher Polizeiinspektor jagt Jean Valjean jahrelang?",
+       "a": "Javert",
+       "w": [
+        "Marius",
+        "Poirot",
+        "Lestrade"
+       ],
+       "lv": 2,
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was schenkt der Bischof Jean Valjean, nachdem Valjean sein Silber gestohlen hat?",
+      "a": "Auch noch die silbernen Leuchter",
+      "w": [
+       "Eine Strafe",
+       "Eine Arbeit",
+       "Nichts"
+      ],
+      "x": "Der Bischof sagt der Polizei, das Silber sei ein Geschenk, und gibt noch die Leuchter dazu. Diese Geste verändert Valjeans Leben. Victor Hugo schrieb auch „Der Glöckner von Notre-Dame“.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "warpeace",
+     "e": "⚔️",
+     "name": "Krieg und Frieden",
+     "fact": "„Krieg und Frieden“ (1869) von Lew Tolstoi folgt mehreren russischen Familien während Napoleons Feldzug gegen Russland 1812. Es ist einer der längsten berühmten Romane.",
+     "qs": [
+      {
+       "q": "Welcher Feldzug gegen Russland steht im Mittelpunkt von „Krieg und Frieden“?",
+       "a": "Der Napoleons",
+       "w": [
+        "Der Hitlers",
+        "Der Dschingis Khans",
+        "Der Karls XII."
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer schrieb „Krieg und Frieden“?",
+       "a": "Lew Tolstoi",
+       "w": [
+        "Fjodor Dostojewski",
+        "Anton Tschechow",
+        "Alexander Puschkin"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer schrieb Tolstois Entwürfe von „Krieg und Frieden“ mit der Hand ab?",
+       "a": "Seine Frau",
+       "w": [
+        "Sein Bruder",
+        "Ein Mönch",
+        "Ein Schreiber des Zaren"
+       ],
+       "lv": 4,
+       "x": "Sofja Tolstaja schrieb den riesigen Roman mehrmals ab, weil er ihn ständig änderte.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie viele Figuren kommen ungefähr in „Krieg und Frieden“ vor?",
+      "a": "Über 500",
+      "w": [
+       "Etwa 20",
+       "Etwa 50",
+       "Etwa 5.000"
+      ],
+      "x": "„Krieg und Frieden“ hat über 500 Figuren, viele nach echten Menschen. Tolstois Frau schrieb das riesige Manuskript mehrmals von Hand ab.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "crime",
+     "e": "🪓",
+     "name": "Schuld und Sühne",
+     "fact": "In „Schuld und Sühne“ (1866) von Fjodor Dostojewski begeht der arme Student Raskolnikow in Sankt Petersburg einen Mord und wird von Schuldgefühlen gequält.",
+     "qs": [
+      {
+       "q": "Wer schrieb „Schuld und Sühne“?",
+       "a": "Fjodor Dostojewski",
+       "w": [
+        "Lew Tolstoi",
+        "Nikolai Gogol",
+        "Iwan Turgenjew"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt spielt „Schuld und Sühne“?",
+       "a": "Sankt Petersburg",
+       "w": [
+        "Moskau",
+        "Paris",
+        "Wien"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt der schlaue Ermittler in „Schuld und Sühne“?",
+       "a": "Porfirij",
+       "w": [
+        "Javert",
+        "Watson",
+        "Karamasow"
+       ],
+       "lv": 4,
+       "x": "Er hat keine Beweise und spielt mit den Nerven von Raskolnikow.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Wie heißt der Student, der in „Schuld und Sühne“ das Verbrechen begeht?",
+      "a": "Raskolnikow",
+      "w": [
+       "Karamasow",
+       "Oblomow",
+       "Onegin"
+      ],
+      "x": "Rodion Raskolnikow glaubt, außergewöhnliche Menschen dürften für ein höheres Ziel Regeln brechen. Der Ermittler Porfiri Petrowitsch überführt ihn nicht mit Beweisen, sondern mit Psychologie. Neuere Übersetzungen heißen „Verbrechen und Strafe“.",
+      "lv": 3
+     }
+    },
+    {
+     "id": "dante",
+     "e": "🔥",
+     "name": "Die Göttliche Komödie",
+     "fact": "„Die Göttliche Komödie“ (Anfang des 14. Jahrhunderts) von Dante Alighieri beschreibt eine Reise durch Hölle, Fegefeuer und Paradies. Der römische Dichter Vergil führt Dante durch die Hölle.",
+     "qs": [
+      {
+       "q": "Wer führt Dante in der „Göttlichen Komödie“ durch die Hölle?",
+       "a": "Der Dichter Vergil",
+       "w": [
+        "Homer",
+        "Julius Caesar",
+        "Petrus"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie viele Kreise hat Dantes Hölle?",
+       "a": "Neun",
+       "w": [
+        "Drei",
+        "Sieben",
+        "Zwölf"
+       ],
+       "lv": 3
+      },
+      {
+       "q": "Wie heißt die Frau, die Dante durch das Paradies führt?",
+       "a": "Beatrice",
+       "w": [
+        "Julia",
+        "Laura",
+        "Penelope"
+       ],
+       "lv": 3,
+       "x": "Dante liebte sie seit seiner Kindheit. Laura war die Liebe eines anderen Dichters, Petrarca.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In welcher Sprache schrieb Dante die „Göttliche Komödie“, was damals ungewöhnlich war?",
+      "a": "Auf Italienisch",
+      "w": [
+       "Auf Latein",
+       "Auf Griechisch",
+       "Auf Französisch"
+      ],
+      "x": "Ernste Bücher schrieb man auf Latein, doch Dante nahm das Toskanische, die Sprache des Volkes. Sein Gedicht machte diese Sprache zur Grundlage des heutigen Italienisch.",
+      "lv": 4
+     }
+    },
+    {
+     "id": "odisea",
+     "e": "⛵",
+     "name": "Die Odyssee",
+     "fact": "Die „Odyssee“, die Homer zugeschrieben wird, erzählt von der langen Heimreise des Odysseus nach dem Trojanischen Krieg zu seiner Insel Ithaka. Zu Hause warten seine Frau Penelope und sein Sohn Telemachos.",
+     "qs": [
+      {
+       "q": "Auf welche Insel will Odysseus in der „Odyssee“ zurück?",
+       "a": "Nach Ithaka",
+       "w": [
+        "Nach Kreta",
+        "Nach Sizilien",
+        "Nach Rhodos"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt die Frau des Odysseus, die in der „Odyssee“ auf ihn wartet?",
+       "a": "Penelope",
+       "w": [
+        "Helena",
+        "Andromache",
+        "Kirke"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wie heißt der Zyklop, den Odysseus überlistet?",
+       "a": "Polyphem",
+       "w": [
+        "Minotaurus",
+        "Zerberus",
+        "Poseidon"
+       ],
+       "lv": 3,
+       "x": "Odysseus nannte sich „Niemand“. Als der Zyklop rief „Niemand tut mir weh!“, kam keiner zu Hilfe.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "Was macht Penelope in der „Odyssee“ jede Nacht, um keinen anderen heiraten zu müssen?",
+      "a": "Sie trennt das Tuch auf, das sie tagsüber webt",
+      "w": [
+       "Sie versteckt die Palastschlüssel",
+       "Sie singt die Freier in den Schlaf",
+       "Sie reist heimlich Odysseus nach"
+      ],
+      "lv": 3,
+      "x": "Penelope verspricht, einen Mann zu wählen, wenn sie das Leichentuch für ihren Schwiegervater fertig hat, doch nachts trennt sie es wieder auf. Als Erster erkennt Odysseus sein alter Hund Argos. Eine lange Irrfahrt nennt man bis heute „Odyssee“."
+     }
+    },
+    {
+     "id": "lessing",
+     "e": "💍",
+     "name": "Nathan der Weise",
+     "fact": "In Gotthold Ephraim Lessings Drama „Nathan der Weise“ (1779) erzählt der Jude Nathan in Jerusalem zur Zeit der Kreuzzüge die Ringparabel: eine Geschichte über Toleranz.",
+     "qs": [
+      {
+       "q": "Wofür stehen die drei Ringe in Lessings Ringparabel?",
+       "a": "Für Judentum, Christentum und Islam",
+       "w": [
+        "Für drei Könige",
+        "Für drei Brüder im Krieg",
+        "Für Gold, Silber und Bronze"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "In welcher Stadt spielt „Nathan der Weise“?",
+       "a": "Jerusalem",
+       "w": [
+        "Rom",
+        "Konstantinopel",
+        "Kairo"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Wer ist der Herrscher, der Nathan in Lessings Stück nach der wahren Religion fragt?",
+       "a": "Sultan Saladin",
+       "w": [
+        "König Salomo",
+        "Kaiser Barbarossa",
+        "Herodes"
+       ],
+       "lv": 4,
+       "x": "Nathan antwortet ihm mit der Geschichte von den drei Ringen.",
+       "n": 1
+      }
+     ],
+     "qh": {
+      "q": "In welcher Stadt arbeitete Lessing als Bibliothekar?",
+      "a": "Wolfenbüttel",
+      "w": [
+       "Weimar",
+       "Göttingen",
+       "Leipzig"
+      ],
+      "lv": 4,
+      "x": "Ein Vater hat drei Söhne und einen echten Ring, lässt zwei genaue Kopien machen und gibt jedem einen. Welcher echt ist, kann keiner sagen; jeder soll sich durch gute Taten als würdig zeigen. Lessing schrieb das Stück, als ihm Streitschriften verboten wurden."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Geschichtenerzähler der Welt",
+   "n": 1,
+   "items": [
+    {
+     "id": "perrault",
+     "e": "👠",
+     "name": "Charles Perrault",
+     "fact": "1697 gab der Franzose Charles Perrault die „Märchen meiner Mutter Gans“ heraus, mit Aschenputtel, dem gestiefelten Kater und Rotkäppchen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wer schrieb die berühmte französische Fassung vom gestiefelten Kater?",
+       "a": "Charles Perrault",
+       "w": [
+        "Wilhelm Busch",
+        "Lewis Carroll",
+        "Jules Verne"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie endet „Rotkäppchen“ bei Charles Perrault?",
+       "a": "Der Wolf frisst das Mädchen",
+       "w": [
+        "Der Jäger kommt",
+        "Der Wolf läuft weg",
+        "Die Oma verjagt den Wolf"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Unter wessen Namen erschienen Perraults Märchen?",
+      "a": "Unter dem seines Sohnes",
+      "w": [
+       "Unter dem des Königs",
+       "Unter dem seiner Großmutter",
+       "Unter dem von La Fontaine"
+      ],
+      "lv": 4,
+      "x": "Einem wichtigen Mann am Hof war es peinlich, Märchen zu schreiben. Darum stand der Name des jüngsten Sohnes Pierre darauf."
+     }
+    },
+    {
+     "id": "nights1001",
+     "e": "🪔",
+     "name": "Tausendundeine Nacht",
+     "fact": "Jede Nacht erzählte Scheherazade dem König eine Geschichte und brach an der spannendsten Stelle ab. So rettete sie ihr Leben.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wer erzählt die Geschichten in „Tausendundeine Nacht“?",
+       "a": "Scheherazade",
+       "w": [
+        "Däumelinchen",
+        "Aschenputtel",
+        "Kleopatra"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welcher Seefahrer macht in arabischen Märchen sieben Reisen?",
+       "a": "Sindbad",
+       "w": [
+        "Aladin",
+        "Ali Baba",
+        "Gulliver"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wer brachte „Tausendundeine Nacht“ im 18. Jahrhundert mit einer Übersetzung nach Europa?",
+      "a": "Antoine Galland",
+      "w": [
+       "Charles Perrault",
+       "Voltaire",
+       "Jean Racine"
+      ],
+      "lv": 4,
+      "x": "Der Franzose Galland gab sie von 1704 bis 1717 heraus. Aladin und Ali Baba standen nicht in seiner Handschrift, die erzählte ihm der Syrer Hanna Diyab."
+     }
+    },
+    {
+     "id": "hauff",
+     "e": "🧙",
+     "name": "Wilhelm Hauff",
+     "fact": "Der Schwabe Wilhelm Hauff schrieb „Zwerg Nase“, „Der kleine Muck“ und „Kalif Storch“. Viele seiner Märchen spielen im Orient, den er nie sah.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "In welchen Vogel verwandelt sich der Kalif in Hauffs Märchen?",
+       "a": "In einen Storch",
+       "w": [
+        "In einen Adler",
+        "In einen Pfau",
+        "In eine Eule"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Was macht den kleinen Muck so schnell?",
+       "a": "Seine Pantoffeln",
+       "w": [
+        "Ein Pferd",
+        "Ein Zaubertrank",
+        "Ein Teppich"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie alt wurde der Märchendichter Wilhelm Hauff?",
+      "a": "24 Jahre",
+      "w": [
+       "50 Jahre",
+       "71 Jahre",
+       "92 Jahre"
+      ],
+      "lv": 4,
+      "x": "Er starb 1827 an einem Fieber, kurz nach der Geburt seiner Tochter. In nur drei Jahren schrieb er drei Märchenbände und einen Roman."
+     }
+    },
+    {
+     "id": "barrie",
+     "e": "🧚",
+     "name": "Peter Pan",
+     "fact": "Der Schotte J. M. Barrie erfand einen Jungen, der nicht erwachsen werden will. Peter Pan lebt auf der Insel Nimmerland.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was will Peter Pan nicht?",
+       "a": "Erwachsen werden",
+       "w": [
+        "Fliegen",
+        "Spielen",
+        "Süßes essen"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wovor hat Kapitän Hook, der Feind von Peter Pan, Angst?",
+       "a": "Vor einem Krokodil",
+       "w": [
+        "Vor Wasser",
+        "Vor Mäusen",
+        "Vor der Dunkelheit"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wem schenkte J. M. Barrie die Rechte an „Peter Pan“?",
+      "a": "Einem Kinderkrankenhaus",
+      "w": [
+       "Der Königin",
+       "Seiner Schule",
+       "Einem Theater"
+      ],
+      "lv": 4,
+      "x": "Seit 1929 geht das Geld von „Peter Pan“ an das Krankenhaus in der Londoner Great Ormond Street."
+     }
+    },
+    {
+     "id": "kleinehexe",
+     "e": "🧹",
+     "name": "Die kleine Hexe",
+     "fact": "Otfried Preußler erzählte 1957 von einer kleinen Hexe, die unbedingt auf dem Blocksberg mittanzen will. Dafür muss sie eine gute Hexe werden.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wie heißt der Rabe der kleinen Hexe?",
+       "a": "Abraxas",
+       "w": [
+        "Hugin",
+        "Hans Huckebein",
+        "Socke"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wie alt ist die kleine Hexe von Otfried Preußler?",
+       "a": "127 Jahre",
+       "w": [
+        "7 Jahre",
+        "30 Jahre",
+        "1.000 Jahre"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Was verbrennt die kleine Hexe am Ende?",
+      "a": "Besen und Bücher der großen Hexen",
+      "w": [
+       "Ihr eigenes Haus",
+       "Den ganzen Blocksberg",
+       "Den Hut des Raben"
+      ],
+      "lv": 3,
+      "x": "Sie hat das Jahr über nur Gutes gehext, und das war für die großen Hexen falsch. Nun können die nicht mehr hexen."
+     }
+    },
+    {
+     "id": "janosch",
+     "e": "🐯",
+     "name": "Oh, wie schön ist Panama",
+     "fact": "Bei Janosch ziehen der kleine Bär und der kleine Tiger los, um das Land ihrer Träume zu finden. Das Buch erschien 1978.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Welche zwei Freunde suchen bei Janosch nach Panama?",
+       "a": "Bär und Tiger",
+       "w": [
+        "Hase und Igel",
+        "Fuchs und Gans",
+        "Maus und Elefant"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wonach riecht die Kiste aus Panama bei Janosch?",
+       "a": "Nach Bananen",
+       "w": [
+        "Nach Fisch",
+        "Nach Kaffee",
+        "Nach Rosen"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wo kommen Bär und Tiger am Ende ihrer Reise nach Panama an?",
+      "a": "Wieder zu Hause",
+      "w": [
+       "In Amerika",
+       "Am Nordpol",
+       "Auf einem Schiff"
+      ],
+      "lv": 3,
+      "x": "Sie sind im Kreis gelaufen und erkennen ihr altes Haus nicht wieder. Für sie ist es nun das schönste Land der Welt."
+     }
+    }
+   ],
+   "difficulty": 3
+  },
+  {
+   "title": "Fantastik und Geheimnisse",
+   "n": 1,
+   "items": [
+    {
+     "id": "wells",
+     "e": "👽",
+     "name": "H. G. Wells",
+     "fact": "Der Engländer H. G. Wells erfand „Die Zeitmaschine“, „Der Unsichtbare“ und „Krieg der Welten“. Er gilt als ein Vater der Science-Fiction.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wer schrieb den Roman „Der Unsichtbare“?",
+       "a": "H. G. Wells",
+       "w": [
+        "Jules Verne",
+        "Ray Bradbury",
+        "Mark Twain"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Woher kommen die Angreifer in „Krieg der Welten“?",
+       "a": "Vom Mars",
+       "w": [
+        "Vom Mond",
+        "Von der Venus",
+        "Von der Sonne"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Woran sterben die Marsianer in „Krieg der Welten“?",
+      "a": "An Keimen der Erde",
+      "w": [
+       "An Kanonen",
+       "An strengem Frost",
+       "An Meerwasser"
+      ],
+      "lv": 4,
+      "x": "Die Menschen haben sich in Millionen Jahren an Keime gewöhnt, die Marsianer hatten keinen Schutz."
+     }
+    },
+    {
+     "id": "bradbury",
+     "e": "🔥",
+     "name": "Ray Bradbury",
+     "fact": "Ray Bradbury schrieb über den Mars, Raketen und Sommer in der Kleinstadt. Er ging nie zur Universität, sondern lernte in der Bibliothek.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wo lernte Ray Bradbury statt an einer Universität?",
+       "a": "In der Bibliothek",
+       "w": [
+        "In der Armee",
+        "Auf See",
+        "Auf einer Farm"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Welchen Planeten besiedeln die Menschen in Ray Bradburys „Chroniken“?",
+       "a": "Den Mars",
+       "w": [
+        "Den Jupiter",
+        "Die Venus",
+        "Den Saturn"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie heißt Bradburys Buch über den Sommer des zwölfjährigen Douglas?",
+      "a": "„Löwenzahnwein“",
+      "w": [
+       "„Der Fänger im Roggen“",
+       "„Herr der Fliegen“",
+       "„Moby Dick“"
+      ],
+      "lv": 3,
+      "x": "Darin erinnerte er sich an seine Kindheit in Waukegan, Illinois. Im Buch heißt der Ort Green Town."
+     }
+    },
+    {
+     "id": "jekyll",
+     "e": "🧪",
+     "name": "Dr. Jekyll und Mr. Hyde",
+     "fact": "In Robert Louis Stevensons Erzählung von 1886 wird aus einem freundlichen Londoner Arzt nachts ein grausamer Fremder. Beide sind derselbe Mann.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Wie verwandelt sich Dr. Jekyll in Mr. Hyde?",
+       "a": "Er trinkt ein Mittel",
+       "w": [
+        "Er setzt eine Maske auf",
+        "Er sieht den Mond",
+        "Er sagt einen Spruch"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Wer ist Mr. Hyde in Stevensons Erzählung?",
+       "a": "Die böse Seite von Jekyll",
+       "w": [
+        "Der Zwilling von Jekyll",
+        "Ein Detektiv",
+        "Ein Gespenst"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Woher hatte Stevenson die Idee zu Jekyll und Hyde?",
+      "a": "Aus einem Albtraum",
+      "w": [
+       "Aus der Zeitung",
+       "Von seinem Arzt",
+       "Von einer alten Karte"
+      ],
+      "lv": 4,
+      "x": "Seine Frau weckte ihn, weil er schrie, und er beschwerte sich, sie habe eine schöne Gruselgeschichte unterbrochen."
+     }
+    },
+    {
+     "id": "dracula",
+     "e": "🧛",
+     "name": "Dracula",
+     "fact": "1897 schrieb der Ire Bram Stoker einen Roman über einen Grafen, der ein Vampir ist. Den Namen nahm er vom rumänischen Fürsten Vlad, genannt Dracula.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was ist Graf Dracula in Stokers Roman?",
+       "a": "Ein Vampir",
+       "w": [
+        "Ein Werwolf",
+        "Ein Zauberer",
+        "Ein Ritter"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "In welcher Gegend steht das Schloss von Dracula?",
+       "a": "In Transsilvanien",
+       "w": [
+        "In Schottland",
+        "In Bayern",
+        "In der Provence"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wo arbeitete Bram Stoker, der Autor von „Dracula“?",
+      "a": "In einem Theater",
+      "w": [
+       "In einem Krankenhaus",
+       "In einer Bank",
+       "Auf einem Friedhof"
+      ],
+      "lv": 4,
+      "x": "Fast dreißig Jahre leitete er das Lyceum Theatre in London, an dem der berühmte Henry Irving spielte."
+     }
+    },
+    {
+     "id": "lem",
+     "e": "🪐",
+     "name": "Stanisław Lem",
+     "fact": "Der Pole Stanisław Lem erdachte den denkenden Ozean von Solaris und lustige Robotermärchen. Seine Bücher wurden in Dutzende Sprachen übersetzt.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Aus welchem Land kam der Science-Fiction-Autor Stanisław Lem?",
+       "a": "Aus Polen",
+       "w": [
+        "Aus Tschechien",
+        "Aus Ungarn",
+        "Aus Bulgarien"
+       ],
+       "lv": 2
+      },
+      {
+       "q": "Von wem handeln die Geschichten in Lems „Kyberiade“?",
+       "a": "Von Robotern",
+       "w": [
+        "Von Zwergen",
+        "Von Drachen",
+        "Von Rittern"
+       ],
+       "lv": 3
+      }
+     ],
+     "qh": {
+      "q": "Was studierte Stanisław Lem als junger Mann?",
+      "a": "Medizin",
+      "w": [
+       "Luftfahrt",
+       "Jura",
+       "Maschinenbau"
+      ],
+      "lv": 4,
+      "x": "Er studierte in Lemberg und Krakau, verzichtete aber auf den Abschluss, weil Absolventen als Ärzte zur Armee mussten."
+     }
+    },
+    {
+     "id": "tintenherz",
+     "e": "📖",
+     "name": "Tintenherz",
+     "fact": "In Cornelia Funkes Roman von 2003 kann Meggies Vater Mo so gut vorlesen, dass Figuren aus Büchern lebendig werden. Leider auch die bösen.",
+     "n": 1,
+     "qs": [
+      {
+       "q": "Was passiert in „Tintenherz“, wenn Mo laut vorliest?",
+       "a": "Figuren kommen aus dem Buch",
+       "w": [
+        "Alle schlafen ein",
+        "Es fängt an zu regnen",
+        "Die Bücher fliegen weg"
+       ],
+       "lv": 1
+      },
+      {
+       "q": "Welchen Beruf hat Mo, der Vater von Meggie in „Tintenherz“?",
+       "a": "Buchbinder",
+       "w": [
+        "Lehrer",
+        "Bäcker",
+        "Polizist"
+       ],
+       "lv": 2
+      }
+     ],
+     "qh": {
+      "q": "Wie heißt der Feuerspucker, den Mo in „Tintenherz“ herausgelesen hat?",
+      "a": "Staubfinger",
+      "w": [
+       "Capricorn",
+       "Basta",
+       "Fenoglio"
+      ],
+      "lv": 4,
+      "x": "Staubfinger sehnt sich nach seiner Welt zurück. Capricorn ist der Bösewicht, und Fenoglio schrieb das Buch im Buch."
+     }
+    }
+   ],
+   "difficulty": 3
+  }
+ ]
+}
