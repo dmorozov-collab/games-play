@@ -508,7 +508,7 @@ window.I18N_KO = {
 " событий.": "개",
 " · рекорд ": " · 최고 ",
 "нужно ": "필요한 점수: ",
-" очков на уровне «": "점 (난이도 ‘",
+" очков на уровне «": "점, 난이도 ‘",
 "<button class=\"lesson-row\" data-y=\"1\"><span class=\"num\">🎯</span><span class=\"flags\"><span class=\"ltitle\">Угадай год</span><small>двигай ползунок: чем ближе, тем больше очков": "<button class=\"lesson-row\" data-y=\"1\"><span class=\"num\">🎯</span><span class=\"flags\"><span class=\"ltitle\">몇 년의 일?</span><small>슬라이더를 움직여요. 가까울수록 점수가 높아요",
 "</div><div class=\"pill\">рекорд ": "</div><div class=\"pill\">최고 ",
 "<button class=\"btn primary\">Начать</button>": "<button class=\"btn primary\">시작</button>",

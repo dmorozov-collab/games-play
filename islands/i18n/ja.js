@@ -508,7 +508,7 @@ window.I18N_JA = {
 " событий.": " 件",
 " · рекорд ": " · 最高 ",
 "нужно ": "必要：",
-" очков на уровне «": " 点（レベル「",
+" очков на уровне «": " 点、レベル「",
 "<button class=\"lesson-row\" data-y=\"1\"><span class=\"num\">🎯</span><span class=\"flags\"><span class=\"ltitle\">Угадай год</span><small>двигай ползунок: чем ближе, тем больше очков": "<button class=\"lesson-row\" data-y=\"1\"><span class=\"num\">🎯</span><span class=\"flags\"><span class=\"ltitle\">何年のできごと？</span><small>スライダーを動かそう。近いほど高得点",
 "</div><div class=\"pill\">рекорд ": "</div><div class=\"pill\">最高 ",
 "<button class=\"btn primary\">Начать</button>": "<button class=\"btn primary\">スタート</button>",
