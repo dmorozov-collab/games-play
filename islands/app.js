@@ -829,6 +829,7 @@
       if (growing.length) setTimeout(() => growing.forEach(([el, v]) => { el.classList.add('grow'); el.style.transform = 'scale(' + v + ')'; }), 450);
     }
     app.appendChild(hud());
+    towerIcon();
     const ev = eventNow();
     if (ev) {
       const done = islandDone(ev.id), got = (state.ach || {})[ev.ach];
@@ -1213,6 +1214,8 @@
     const scr = sky($('<div class="screen"><div class="result"><img class="owl" alt="" src="' + ART.owl + '"><div class="title">' + title + '</div>' + (run.review || run.daily ? '' : '<div class="big-stars">' + starsHtml(stars) + '</div>') + '<div class="card statrow"><div><b>' + Math.round(acc * 100) + _t('%</b>точность</div><div><b>+') + run.xp + _t('</b>опыта</div></div>') + goalLine + '<div class="sub">' + esc(msg) + _t('</div><button class="btn c2" data-x2>x2 опыта за рекламу <small>(AD)</small></button><button class="btn primary">Дальше</button></div></div>')));
     const x2 = scr.querySelector('[data-x2]');
     x2.onclick = () => rewarded(_t('Удваиваем опыт'), () => { const l2 = addXp(run.xp); x2.remove(); toast('+' + run.xp + _t(' опыта')); if (l2.after > l2.before) levelUp(l2.after); });
+    const tw = !run.review && !run.daily && towerCard();
+    if (tw) { const box = scr.querySelector('.result'); box.classList.add('has-tw'); box.appendChild(tw); }
     scr.querySelector('.btn.primary').onclick = () => { lessonExit = true; maybeInterstitial(() => (run.isl && !run.review ? renderIsland(run.isl) : renderMap())); };
     show(scr);
     let delay = 400;
@@ -2651,14 +2654,40 @@
     legal.querySelectorAll('a').forEach((a) => (a.onclick = (e) => { e.preventDefault(); openSite(a.dataset.site); }));
     scr.querySelector('.profile').appendChild(legal);
     scr.querySelector('[data-reset]').onclick = () => { const m = $(_t('<div class="modal-bg"><div class="modal"><div class="title" style="font-size:20px">Сбросить прогресс?</div><div class="sub">Уровень, звёзды и карточки удалятся.</div><button class="btn c1">Сбросить</button><button class="btn">Отмена</button></div></div>')); const [ok, no] = m.querySelectorAll('.btn'); ok.onclick = () => { state = fresh(); save(); m.remove(); mapScroll = null; renderMap(); }; no.onclick = () => m.remove(); app.appendChild(m); };
+    const tw = towerCard(); if (tw) scr.querySelector('[data-noads]').before(tw);
     show(scr);
     app.appendChild(navbar('profile'));
   }
 
   function openSite(page) {
-    const url = 'https://dmorozov-collab.github.io/knowledge-islands/' + (LANG === 'ru' ? 'ru' : 'en') + '/' + page + '/';
+    openUrl('https://dmorozov-collab.github.io/knowledge-islands/' + (LANG === 'ru' ? 'ru' : 'en') + '/' + page + '/');
+  }
+  function openUrl(url) {
     const h = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.islands;
     if (window.ISLANDS_NATIVE && h) h.postMessage({ cmd: 'open', id: '', url: url }); else window.open(url, '_blank', 'noopener');
+  }
+
+  // ---------- our other game: «Башня логики» / Logic Tower ----------
+  // TOWER_LIVE is the only switch: turn it on after Logic Tower is out in the App Store, before that the link leads nowhere.
+  // iPhone only (there is no Android version). The country of the player's App Store comes from the iOS shell
+  // (window.ISLANDS_STORE); Logic Tower is not sold in mainland China and Vietnam. While the country is unknown, nothing is shown.
+  // No reward for opening the link: App Store rules.
+  const TOWER_LIVE = false;
+  const TOWER_URL = 'https://apps.apple.com/app/id6852063108';
+  const towerOn = () => TOWER_LIVE && /^iOS /.test(window.ISLANDS_APP_VERSION || '') && !!window.ISLANDS_STORE && !['CHN', 'VNM'].includes(window.ISLANDS_STORE);
+  function towerCard() { // null when the card must not be shown
+    if (!towerOn()) return null;
+    const el = $('<button class="twcard"><img alt="" src="img/tower.jpg"><span><small>' + _t('Ещё одна наша игра') + '</small><b>' + _t('Башня логики') + '</b><span>' + _t('IQ-тест и пять минут логики в день. Бесплатно в App Store.') + '</span></span></button>');
+    el.onclick = () => openUrl(TOWER_URL);
+    return el;
+  }
+  function towerIcon() { // small icon in the top row of the map
+    const hd = app.querySelector('.hud');
+    if (!hd || !towerOn() || hd.querySelector('.twicon')) return;
+    const el = $('<button class="twicon" aria-label="' + _t('Башня логики') + '. ' + _t('Ещё одна наша игра') + '"><img alt="" src="img/tower.jpg"></button>');
+    el.onclick = () => openUrl(TOWER_URL);
+    hd.querySelector('.goal').after(el);
+    hd.classList.add('with-tw');
   }
 
   // ---------- ads: AppLovin MAX via the iOS shell (window.ISLANDS_ADS), stubs on the web ----------
@@ -2669,12 +2698,14 @@
   window.islandsNative = {
     onRewarded: (id, ok) => { const cb = takeCb(id); if (cb) cb(ok); },
     onInterDone: (id, shown) => { const cb = takeCb(id); if (cb) cb(shown); }, // shown === false: no ad was ready
+    onStore: (code) => { window.ISLANDS_STORE = code; towerIcon(); }, // country of the player's App Store, three letters
     onPrice: (id, price) => { const cb = takeCb(id); if (cb) cb(price); },
     onNoAds: (id, owned, msg) => {
       if (owned && !state.noAds) { state.noAds = true; save(); }
       const cb = takeCb(id); if (cb) cb(owned, msg && _t(msg)); // native texts are Russian; the English set translates them
     },
   };
+  if (TOWER_LIVE && NATIVE_ADS) window.webkit.messageHandlers.islands.postMessage({ cmd: 'store', id: '' }); // the answer comes to onStore
   // App Store price of «Убрать рекламу», asked once at launch so the Buy button shows it at once
   let noAdsPrice = '';
   if (NATIVE_ADS) setTimeout(() => callNative('price', (p) => { if (p) noAdsPrice = p; }), 0);
@@ -2757,7 +2788,7 @@
     seenAt, seenHit, seenTask, resetSeen: () => { SEEN.n = 0; SEEN.m = {}; }, taskKey, freshFirst, freshPick, freshKeys, keySeen, SK, withCore, get CORE() { return CORE; },
     taskLv, keysLv, tasksAt, byLevel, cardLvs, keyLv, baseKey, splitKey, statHit, genLv, LV_NAMES, TOURN_LEVELS, TRIAL_LVS, DAILY_LVS, LADDER_LVS, buildTasks, masterTasks, qBase, cleanTasks, openDecks,
     FLAG_SAME, get COUNTRIES() { return COUNTRIES; }, weekStartDate, dkey, maybeInterstitial, whyOf, renderTourn, tournRow, rewarded, flag, nm, TEST, LESSONS, DECKS, ISL, T, FACTS, RIVALS, ACH, MT,
-    isOpen, unlockLv, HUB_UNLOCK, yearStr,
+    isOpen, unlockLv, HUB_UNLOCK, yearStr, towerCard,
     // content of the mini-game islands, for mixed games with friends (compete.js)
     get MIXDATA() { return { RIDDLES, EVENTS, TRUTH, QUOTES }; },
     get ART() { return ART; },

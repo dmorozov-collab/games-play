@@ -13,7 +13,9 @@ import AdSupport
 //   price    {id}  -> islandsNative.onPrice(id, displayPrice)
 //   buyNoAds {id}  -> islandsNative.onNoAds(id, owned, message)
 //   restore  {id}  -> islandsNative.onNoAds(id, owned, message)
-// At page start native sets window.ISLANDS_ADS = true and window.ISLANDS_NOADS = <owned>.
+//   store         -> islandsNative.onStore(code), three-letter country of the player's App Store
+// At page start native sets window.ISLANDS_ADS = true and window.ISLANDS_NOADS = <owned>,
+// window.ISLANDS_STORE = <three-letter App Store country remembered from the last launch, '' on the first one>.
 final class Monetization: NSObject, WKScriptMessageHandler, MARewardedAdDelegate, MAAdDelegate {
     static let shared = Monetization()
     static let noAdsProduct = "com.myriddle.knowledgeislands.noads"
@@ -32,6 +34,15 @@ final class Monetization: NSObject, WKScriptMessageHandler, MARewardedAdDelegate
 
     private func info(_ key: String) -> String {
         (Bundle.main.object(forInfoDictionaryKey: key) as? String ?? "").trimmingCharacters(in: .whitespaces)
+    }
+
+    // MARK: App Store country
+    // Three-letter country of the player's App Store. The page asks for it when it is ready; the last one is remembered for the next page start.
+    static var store: String { UserDefaults.standard.string(forKey: "islands.store") ?? "" }
+    private func refreshStore() async {
+        guard let code = await Storefront.current?.countryCode else { return }
+        UserDefaults.standard.set(code, forKey: "islands.store")
+        js("window.ISLANDS_STORE = \(q(code)); window.islandsNative && islandsNative.onStore(\(q(code)))")
     }
 
     // MARK: start
@@ -89,6 +100,7 @@ final class Monetization: NSObject, WKScriptMessageHandler, MARewardedAdDelegate
         case "buyNoAds": Task { await buyNoAds(id) }
         case "restore": Task { await restore(id) }
         case "price": Task { await price(id) }
+        case "store": Task { await refreshStore() }
         case "open": openExternal(body["url"] as? String)
         default: break
         }

@@ -1175,4 +1175,7 @@ window.I18N_EN = {
 "факты": "facts",
 "острова": "islands",
 "<div class=\"sub\" style=\"text-align:left;margin-top:14px\">Цель дня</div><div class=\"goals\">": "<div class=\"sub\" style=\"text-align:left;margin-top:14px\">Daily goal</div><div class=\"goals\">",
+"Ещё одна наша игра": "Another game of ours",
+"Башня логики": "Logic Tower",
+"IQ-тест и пять минут логики в день. Бесплатно в App Store.": "An IQ test and five minutes of logic a day. Free on the App Store.",
 };

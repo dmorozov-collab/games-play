@@ -32,7 +32,7 @@ struct GameView: UIViewRepresentable {
         let m = Monetization.shared
         let info = Bundle.main.infoDictionary ?? [:]
         let ver = (info["CFBundleShortVersionString"] as? String ?? "?") + " (" + (info["CFBundleVersion"] as? String ?? "?") + ")"
-        let flag = WKUserScript(source: "window.ISLANDS_NATIVE = true; window.ISLANDS_ADS = true; window.ISLANDS_NOADS = \(m.noAds); window.ISLANDS_APP_VERSION = 'iOS \(ver)';",
+        let flag = WKUserScript(source: "window.ISLANDS_NATIVE = true; window.ISLANDS_ADS = true; window.ISLANDS_NOADS = \(m.noAds); window.ISLANDS_STORE = '\(Monetization.store)'; window.ISLANDS_APP_VERSION = 'iOS \(ver)';",
                                 injectionTime: .atDocumentStart, forMainFrameOnly: true)
         cfg.userContentController.addUserScript(flag)
         cfg.userContentController.add(m, name: "islands")

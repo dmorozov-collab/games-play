@@ -370,6 +370,7 @@
     if (go) go.onclick = () => { const set = qotdSet(day); playSet({ keys: set.keys, seed: set.seed, onQuit: renderQotdIntro }, (r) => qotdEnd(day, set, r)); };
     const sh = scr.querySelector('[data-share]'); if (sh) sh.onclick = () => qotdShare(day);
     const du = scr.querySelector('[data-duel]'); if (du) du.onclick = () => askName((name) => { const set = qotdSet(day); sendDuel({ v: 1, id: randSeed(), k: set.keys, s: set.seed, t: _t('Вопросы дня ') + ruDate(day), a: { n: name, r: res.r, L: I.leagueTier() } }); });
+    const tw = res && I.towerCard(); if (tw) scr.querySelector('.arena-intro').appendChild(tw);
     show(scr);
   }
   function qotdHistory() {
