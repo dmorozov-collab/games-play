@@ -85,6 +85,25 @@ for lang, (pw, gw, okw) in LX.items():
                     if any(s in low for s in stems_x(it['name'])) or f'{deck}:{it["id"]}:{k}' in GENERAL_X:
                         continue
                     bad.append(f'{deck}:{it["id"]}:{k}  [{it["name"]}]  {q["q"]}')
+# Japanese and Korean have no spaces to split on, so the rule looks for the pointing word anywhere in the question
+LCJK = {
+    'ja': r"(?<!ど)この|その(?!ほか|まま|年)|あの|これ(?!ら?まで|から)|それ(?!ぞれ)|あれ|ここ(?!ろ)|(?<!あ)そこ(?!なし)|あそこ|彼女|彼(?!岸)|かれら",
+    'ko': r"(?<![가-힣])(이|그|저)(?= )|이것|그것|저것|이곳|그곳|저곳|여기|거기|저기|그녀|그는|그가|그의|그를|이들|그들",
+}
+GENERAL_CJK = set('''ja/art:mikaeri:h ja/body:reflex:1 ja/body:cochlear:h ja/cook:miso:0 ja/cook:natto:h ja/dino:birds:h ja/earth:mohs:h ja/hist:heian:h ja/lit:ise:2 ja/lit:issa:1 ja/myth:sphinx_gr:1 ja/plants:banyan:2 ja/science:rainbow:h ja/science:mouse:1 ja/science:yukawa:2 ja/science:kitasato:h ja/space:andromeda:h ja/space:blackhole:h ja/sport:olympia:h ja/sport:basketball:h ja/words:languages:h ja/words:cyrillic:2 ja/words:drums:2 ja/words:drums:h ja/words:latin:1 ja/words:palindrome:0 ja/words:palindrome:2 ja/words:vandal:h'''.split())
+for lang, pw in LCJK.items():
+    P = re.compile(pw)
+    for f in sorted(glob.glob(os.path.join(ROOT, 'data', lang, '*.json'))):
+        d = json.load(open(f, encoding='utf-8'))
+        if not isinstance(d, dict) or 'lessons' not in d:
+            continue
+        deck = lang + '/' + os.path.basename(f)[:-5]
+        for L in d['lessons']:
+            for it in L.get('items', []):
+                qs = [(str(i), q) for i, q in enumerate(it['qs'])] + ([('h', it['qh'])] if it.get('qh') else [])
+                for k, q in qs:
+                    if P.search(q['q']) and f'{deck}:{it["id"]}:{k}' not in GENERAL_CJK:
+                        bad.append(f'{deck}:{it["id"]}:{k}  [{it["name"]}]  {q["q"]}')
 for f in sorted(glob.glob(os.path.join(ROOT, 'data', '*.json'))):
     d = json.load(open(f, encoding='utf-8'))
     if not isinstance(d, dict) or 'lessons' not in d:

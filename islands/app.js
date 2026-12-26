@@ -2766,7 +2766,7 @@
     LIST = c.countries; LIST.forEach((x) => (COUNTRIES[x.id] = x));
     // English set: same countries, same questions; disputed capitals stay out as in the Russian set
     if (XL) LIST.forEach((x) => { x.continent = _t(x.continent); x.sub = _t(x.sub); if (!x.capital.ru) x.capital[LANG] = null; });
-    l.islands.forEach((i) => (LESSONS[i.id] = i.lessons.map((x) => ({ items: x.countries, difficulty: x.difficulty, title: x.title }))));
+    l.islands.forEach((i) => (LESSONS[i.id] = i.lessons.map((x) => ({ items: x.countries, difficulty: x.difficulty, title: x.title && _t(x.title) }))));
     const extra = await Promise.all(FACT_FILES.slice(11).map((d) => get(dataPath(d)).catch(() => null)));
     [['space', sp], ['animals', an], ['lit', li], ['hist', hi], ['art', ar], ['science', sc], ['dino', dn], ['sport', spo], ['ocean', oc], ['body', bo], ['inv', iv]].concat(FACT_FILES.slice(11).map((d, i) => [d, extra[i]])).forEach(([d, data]) => {
       if (!data) return;
