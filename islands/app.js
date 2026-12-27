@@ -455,9 +455,10 @@
     return '<span class="pic real ' + cls + '" style="background-image:url(' + ART.cards_real + ');background-size:600% 600%;background-position:' + (i % 6) / 5 * 100 + '% ' + Math.floor(i / 6) / 5 * 100 + '%"></span>';
   }
   // shared cards without a drawn picture: a real one from data/common.json ({ deck: { sheet, cols, items } }), the same in every set
+  // unless the set has its own under 'lang/deck:id'
   let COMMON = null;
   function commonPic(key, cls) {
-    const c = COMMON && COMMON[key.split(':')[0]], u = c && c.items[key];
+    const c = COMMON && COMMON[key.split(':')[0]], u = c && (c.items[LANG + '/' + key] ?? c.items[key]); // 'ja/deck:id': a set whose card with this id is about something else
     if (u == null) return null;
     const n = c.cols, k = n > 1 ? n - 1 : 1;
     return '<span class="pic real ' + cls + '" style="background-image:url(' + c.sheet + ');background-size:' + n * 100 + '% ' + n * 100 + '%;background-position:' + (u % n) / k * 100 + '% ' + Math.floor(u / n) / k * 100 + '%"></span>';
