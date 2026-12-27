@@ -1,0 +1,63 @@
+# Pictures of shared cards, deck plants (img/common/plants.webp)
+
+- 0 plants:apple: Tree with red apples in Barkedal 4.jpg, W.carter, CC0
+- 1 plants:avocado: Persea americana fruit 2.JPG, B.navez, CC BY-SA 3.0
+- 2 plants:bamboo: Bamboo forest.jpg, Kamakura, CC BY-SA 3.0
+- 3 plants:banana: Bananavarieties.jpg, TimothyPilgrim, CC BY-SA 3.0
+- 4 plants:banyan: Big Banyan Tree at Bangalore.jpg, Kiran Gopi, CC BY-SA 2.5 in
+- 5 plants:baobab: Baobab and elephant, Tanzania.jpg, Ferdinand Reus from Arnhem, Holland, CC BY-SA 2.0
+- 6 plants:birch: Betula pendula Finland.jpg, Percita at Flickr, CC BY-SA 2.0
+- 7 plants:cabbage: A halved head of white cabbage.jpg, Marc-Lautenbacher, CC BY-SA 4.0
+- 8 plants:cactus: Various Cactaceae.jpg, G. Mütrel, Leipzig ; Berlin ; Wien : F.A. Brockhaus, Public domain
+- 9 plants:carrot: Vegetable-Carrot-Bundle-wStalks.jpg, Evan-Amos, Public domain
+- 10 plants:chlorophyll: Mélisse Feuilles FR 2013b.jpg, JLPC, CC BY-SA 3.0
+- 11 plants:cinchona: Starr 020501-0057 Cinchona pubescens.jpg, Forest &amp; Kim Starr, CC BY 3.0
+- 12 plants:cocoa: Cocoa Pods.JPG, Photo by Medicaster., Public domain
+- 13 plants:coffee: Coffee Flowers.JPG, Marcelo Corrêa, CC BY-SA 3.0
+- 14 plants:corn: Zea mays - Köhler–s Medizinal-Pflanzen-283.jpg, Franz Eugen Köhler, Köhler's Medizinal-Pflanzen, Public domain
+- 15 plants:cotton: CottonPlant.JPG, unknown author, Public domain
+- 16 plants:cucumber: ARS cucumber.jpg, Stephen Ausmus, USDA ARS, Public domain
+- 17 plants:edelweiss: Alpen Edelweiß, Leontopodium alpinum 2.JPG, Böhringer Friedrich, CC BY-SA 2.5
+- 18 plants:fern: The ferns of Great Britain, and their allies the club-mosses, pepperworts, and horsetails (Pl. 2) (8515393495).jpg, Pratt, Anne; Pratt, Anne; Society for Promoting Christian Knowledge (Great Britain), Public domain
+- 19 plants:flax: Köhler's Medizinal-Pflanzen in naturgetreuen Abbildungen mit kurz erläuterndem Texte (Plate 16) BHL303594.jpg, Brandt, Wilhelm; Gürke, M.; Köhler, F. E.; Pabst, G.; Schellenberg, G.; Vogtherr, Max., Public domain
+- 20 plants:flytrap: Venus Flytrap showing trigger hairs.jpg, Noah Elhardt, CC BY-SA 2.5
+- 21 plants:ginkgo: GINKGOBAUM-2.jpg, EecherplazGinkgo06.jpg: Cayambe
+derivative work: Ginkgotree (talk), CC BY-SA 3.0
+- 22 plants:ivy: Hedera algeriensis kz01.jpg, Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0
+- 23 plants:larch: Larix decidua Aletschwald.jpg, Sciadopitys from UK, CC BY-SA 2.0
+- 24 plants:lotus: Sacred lotus Nelumbo nucifera.jpg, T.Voekler, CC BY-SA 3.0
+- 25 plants:mimosa: Mimosa pudica in September month.jpg, Suyash.dwivedi, CC BY-SA 4.0
+- 26 plants:mistletoe: Viscum album 2026 G1.jpg, George Chernilevsky, CC BY 4.0
+- 27 plants:moss: Tionesta-ac-moss2.jpg, IvoShandor, CC BY 2.5
+- 28 plants:oak: Quercus robur.jpg, unknown author, CC BY-SA 3.0
+- 29 plants:onion_pl: Mixed onions.jpg, Colin, CC BY-SA 3.0
+- 30 plants:orchid: Plant Orchid Cymbidium aloifolium P1110661 05 - cropped.jpg, Rohit Naniwadekar, CC BY-SA 4.0
+- 31 plants:papyrus: Papyrus (Cyperus papyrus) (7079191471).jpg, Bernard DUPONT from FRANCE, CC BY-SA 2.0
+- 32 plants:peanut: Arachis hypogaea - Köhler–s Medizinal-Pflanzen-163.jpg, Franz Eugen Köhler, Köhler's Medizinal-Pflanzen, Public domain
+- 33 plants:photosynth: Lisc lipy.jpg, Krzysztof P. Jasiutowicz, CC BY-SA 3.0
+- 34 plants:pineapple: കൈതച്ചക്ക.jpg, Suniltg at Malayalam Wikipedia, CC BY 3.0
+- 35 plants:pollination: Bee pollinating a rose.jpg, Debivort, CC BY-SA 3.0
+- 36 plants:potato: Patates.jpg, Scott Bauer, USDA ARS, Public domain
+- 37 plants:pumpkin: FrenchMarketPumpkinsB.jpg, Infrogmation of New Orleans, CC BY-SA 3.0
+- 38 plants:rafflesia: Rafflesia arnoldii, Sumatra.jpg, LukeTriton, CC BY-SA 4.0
+- 39 plants:rice: 20201102.Hengnan.Hybrid rice Sanyou-1.6.jpg, China News Service, CC BY 3.0
+- 40 plants:rings: Tree.ring.arp.jpg, Arpingstone, Public domain
+- 41 plants:rose: Rosa rubiginosa 1.jpg, Stan Shebs, CC BY-SA 3.0
+- 42 plants:rubber: Hevea brasiliensis - Köhler–s Medizinal-Pflanzen-071.jpg, Franz Eugen Köhler, Köhler's Medizinal-Pflanzen, Public domain
+- 43 plants:saguaro: Carnegiea gigantea in Saguaro National Park near Tucson, Arizona during November (58).jpg, WClarke, CC BY-SA 3.0
+- 44 plants:seeds: Taraxacum officinale - Köhler–s Medizinal-Pflanzen-135.jpg, Walther Otto Müller, Public domain
+- 45 plants:seedvault: Svalbard Global Seed Vault is well guarded.jpg, Dag Endresen, CC BY 3.0
+- 46 plants:sequoia: Sequoia sempervirens Big Basin Redwoods State Park 4.jpg, Allie_Caulfield from Germany, CC BY 2.0
+- 47 plants:strawberry: Garden strawberry (Fragaria × ananassa) single2.jpg, Ivar Leidus, CC BY-SA 4.0
+- 48 plants:sundew: Drosera spatulata KansaiHabit.jpg, Jan Wieneke, CC BY-SA 3.0
+- 49 plants:sunflower: Dülmen, Weddern, Sonnenblumen -- 2026 -- 2005.jpg, Dietmar Rabich, CC BY-SA 4.0
+- 50 plants:tea: Csinensis.jpg, AxelBoldt at en.wikipedia, Public domain
+- 51 plants:titanarum: Amorphophallus titanum (corpse flower) - 2.jpg, Sailing moose, CC BY-SA 4.0
+- 52 plants:tulip: צבעונים.JPG, Dina L, CC0
+- 53 plants:tumbleweed: Starr 070313-5636 Salsola tragus.jpg, Forest &amp; Kim Starr, CC BY 3.0
+- 54 plants:vanilla: Vanilla planifolia (6998639597).jpg, Malcolm Manners from Lakeland FL, USA, CC BY 2.0
+- 55 plants:victoria: Victoria amazonica edit 1.jpg, Bilby, CC BY 3.0
+- 56 plants:watermelon: Taiwan 2009 Tainan City Organic Farm Watermelon FRD 7962.jpg, Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia), CC BY-SA 3.0
+- 57 plants:welwitschia: Welwitschia mirabilis(2).jpg, Thomas Schoch, CC BY-SA 3.0
+- 58 plants:wheat: Vehnäpelto 6.jpg, kallerna, CC BY-SA 4.0
+- 59 plants:wolffia: WolffiaArrhiza2.jpg, Christian Fischer, CC BY-SA 3.0
