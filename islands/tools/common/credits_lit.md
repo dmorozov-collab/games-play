@@ -1,0 +1,72 @@
+# Pictures of shared cards, deck lit (img/common/lit.webp)
+
+- 0 lit:akhmatova: Анна Ахматова (cropped).png, Pavel Nikolaevič Luknickij, Public domain
+- 1 lit:alencar: Jose de Alencar.png, Alberto Henschel, Public domain
+- 2 lit:asimov: Isaac.Asimov01.jpg, Phillip Leonian [1] from New York World-Telegram &amp; Sun.[2], Public domain
+- 3 lit:barrie: The Peter Pan statue in Kensington Gardens - geograph.org.uk - 4760313.jpg, Rod Allday, CC BY-SA 2.0
+- 4 lit:belyaev: Alexander Belayev.jpg, Unknown authorUnknown author, Public domain
+- 5 lit:bioy: Adolfo Bioy Casares 1968.png, Alicia D'Amico, Public domain
+- 6 lit:blok: Alexander Blok.jpeg, Unknown authorUnknown author, Public domain
+- 7 lit:bradbury: Ray Bradbury (1975) -cropped-.jpg, Alan Light, CC BY 2.0
+- 8 lit:bulgakov: Михаил-Булгаков.jpg, Moisej Nappelbaum, Public domain
+- 9 lit:celestina: Celestina.jpg, unknown author, Public domain
+- 10 lit:charlotte: EB White and his dog Minnie.png, Unknown authorUnknown author, CC BY-SA 3.0
+- 11 lit:christie: Agatha Christie in Nederland (detectiveschrijfster), bij aankomst op Schiphol me, Bestanddeelnr 916-8898 (cropped).jpg, Joop van Bilsen for Anefo, CC0
+- 12 lit:dickens: Dickens Gurney head.jpg, Jeremiah Gurney, Public domain
+- 13 lit:doyle: Arthur Conan Doyle by Walter Benington, 1914.png, Walter Benington, Public domain
+- 14 lit:dracula: Dracula-First-Edition-1897.jpg, British Library Board, Public domain
+- 15 lit:emil: Erich Kästner 1961.jpg, Basch, [...] / Opdracht Anefo, CC0
+- 16 lit:eomseokdae: Yi Munyeol.jpg, Marco Del Corona, CC BY-SA 4.0
+- 17 lit:goncharov: Ivan Goncharov, portrait and signature.jpg, Scanning Dmitry Makeev, scan date - 2020 year., Public domain
+- 18 lit:grass: Europese conferentie van schrijvers Haagse Treffen in Kurhaus te Scheveningen, Bestanddeelnr 932-1798.jpg, Marcel Antonisse / Anefo, CC0
+- 19 lit:griboedov: Ivan Nikolayevich Kramskoi - Portrait of Alexander Sergeyevich Griboyedov, 1873.jpg, Ivan Kramskoi, Public domain
+- 20 lit:grimm: Grimm.jpg, Elisabeth Baumann, Public domain
+- 21 lit:gureumppang: GoldenMedows.jpg, PiccoloNamek, CC BY-SA 3.0
+- 22 lit:guri: ApodemusSylvaticus.jpg, Christian Fischer, CC BY-SA 4.0
+- 23 lit:hauff: Behringer - Wilhelm Hauff 1826.jpg, J. Behringer, Public domain
+- 24 lit:herta: Herta Müller Brucknerhaus Linz 2025 BHO-4188.jpg, Bernhard Holub, CC BY-SA 4.0
+- 25 lit:hoffmann: E. T. A. Hoffmann, autorretrato.jpg, E. T. A. Hoffmann, Public domain
+- 26 lit:hoshi: Hoshi Shinichi.jpg, 早川書房　撮影者不明, Public domain
+- 27 lit:hotzenplotz: Otfried Preußler Foto Markus Schlaf honorarfrei.jpg, Markus Schlaf, CC BY-SA 4.0
+- 28 lit:hugo: Victor Hugo by Étienne Carjat 1876 - full.jpg, Étienne Carjat, Public domain
+- 29 lit:hungergames: Suzanne Collins David Shankbone 2010.jpg, David Shankbone, CC BY 2.0
+- 30 lit:janosch: Janosch 2002-11.jpg, Dieter Schnöpf, CC BY-SA 3.0
+- 31 lit:jekyll: Jekyll and Hyde Title.jpg, Robert Louis Stevenson, Public domain
+- 32 lit:jeongjiyong: 정지용 문학관 설명.JPG, Jocelyndurrey, CC BY-SA 4.0
+- 33 lit:kiki: Gems from Mother Goose (1899) (14566447439).jpg, Internet Archive Book Images, No restrictions
+- 34 lit:kimnaeseong: 김내성 작가.jpg, 동아일보, Public domain
+- 35 lit:kleinehexe: Gems from Mother Goose (1899) (14566447439).jpg, Internet Archive Book Images, No restrictions
+- 36 lit:kokoro: Natsume Soseki photo.jpg, Ogawa Kazumasa, Public domain
+- 37 lit:lem: St Lem resize.jpg, Courtesy of Lem's secretary, Wojciech Zemek. Resize and digital processing by Masur., CC BY-SA 3.0
+- 38 lit:littleprince: Antoine de Saint-Euxpery (1920).jpg, Unknown authorUnknown author, Public domain
+- 39 lit:mandelstam: Mandelshtam17.jpg, Unknown authorUnknown author, Public domain
+- 40 lit:mayakovsky: Mayakovsky 1918.jpg, Unknown authorUnknown author, Public domain
+- 41 lit:momo: A. gigantea Aldabra Giant Tortoise.jpg, Childzy at en.wikipedia, CC BY-SA 3.0
+- 42 lit:mongsil: A village thatched church, Korea, (s.d.) (Taylor box45num44).jpg, Methodist Episcopal Church, Public domain
+- 43 lit:moomin: Tove Jansson with flower crown 001.tiff, Per Olov Jansson, CC BY 3.0
+- 44 lit:murakami: Conversatorio Haruki Murakami (12 de 12) (45747009452) (cropped).jpg, Ministerio Cultura y Patrimonio from Quito, Ecuador, Public domain
+- 45 lit:narnia: CS Lewis photo on dust jacket.jpg, John S. Murray, Public domain
+- 46 lit:nekrasov: Nikolay Nekrasov 2cr.jpg, Vezenberg &amp; Co., Public domain
+- 47 lit:neverending: Garmisch Michael-Ende-Kurpark - Uralte Morla.jpg, Corradox, CC BY-SA 4.0
+- 48 lit:nights1001: Cassim.jpg, Maxfield Parrish, Public domain
+- 49 lit:nobel_ja: Yasunari Kawabata 1938.jpg, Unknown authorUnknown author, Public domain
+- 50 lit:orwell: George Orwell press photo.jpg, Branch of the National Union of Journalists (BNUJ)., Public domain
+- 51 lit:ostrovsky: Перов Островский.jpg, Vasily Perov, Public domain
+- 52 lit:parfum: Bottle of L'Aimant perfume - Coty -1927-1.jpg, DDupard, CC BY-SA 4.0
+- 53 lit:pasternak: Boris Pasternak 1958 photo.jpg, Владимир Савостьянов / ТАСС, Public domain
+- 54 lit:perrault: Portrait de Charles Perrault par Charles Le Brun (détail).jpg, Charles Le Brun, Public domain
+- 55 lit:pippi: Astrid Lindgren (cropped).jpg, Unknown authorUnknown author, Public domain
+- 56 lit:remarque: Bundesarchiv Bild 183-R04034, Erich Maria Remarque (cropped).jpg, Unknown authorUnknown author, CC BY-SA 3.0 de
+- 57 lit:sams: Paul maar frankfurter buchmesse 2025.jpg, Alexander Altenhof, CC BY 4.0
+- 58 lit:shelley: Mary Wollstonecraft Shelley Rothwell.tif, Richard Rothwell, Public domain
+- 59 lit:sholokhov: Mikhail Sholokhov 1960.jpg, Unknown authorUnknown author, Public domain
+- 60 lit:singa: Park Wanso.jpg, LTI Korea, CC BY-SA 3.0
+- 61 lit:struwwelpeter: H Hoffmann Struwwel 03.jpg, Heinrich Hoffmann, Public domain
+- 62 lit:tintenherz: Cornelia Funke, Frankfurter Buchmesse 2023.jpg, Elena Ternovaja, CC BY-SA 3.0
+- 63 lit:toji: Park Kyung-ni.jpg, LTI Korea, CC BY-SA 3.0
+- 64 lit:totto: Img20200115 02c (cropped).jpg, 文部科学省, CC BY 4.0
+- 65 lit:tsvetaeva: Марина Цветаева (1925) (cropped).jpg, Pierre Choumoff, Public domain
+- 66 lit:wells: H.G. Wells by Beresford.jpg, George Charles Beresford, Public domain
+- 67 lit:wonka: Roald Dahl (1982).jpg, Hans van Dijk for Anefo, CC BY-SA 3.0
+- 68 lit:wrinkle: 8-cell-simple.gif, JasonHise at English Wikipedia, Public domain
+- 69 lit:yumejuya: Natsume Soseki photo.jpg, Ogawa Kazumasa, Public domain
