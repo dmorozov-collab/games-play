@@ -1,0 +1,38 @@
+# Pictures of shared cards, deck inv (img/common/inv.webp)
+
+- 0 inv:barcode: UPC-A-036000291452.svg, toguro, CC0
+- 1 inv:canned: FMIB 34482 Making Salmon Cans.jpeg, John Nathan Cobb, Public domain
+- 2 inv:chesslock: Schachuhr mechanisch.jpg, Michael Hofmann, Kitzingen., CC BY-SA 3.0
+- 3 inv:chupachups: Farbenfrohe Lollipops, Austria.jpg, Naturpuur, CC BY-SA 4.0
+- 4 inv:duebel: Dübel und Schraube 01 (fcm).jpg, Photograph:  Frank C. Müller, Frankfurt am Main, CC BY-SA 4.0
+- 5 inv:elevator: Spalding Building, Portland, Oregon (2012) - 15.JPG, Another Believer, CC BY-SA 3.0
+- 6 inv:ermak: Yermak icebreaker.jpg, Unknown authorUnknown author, Public domain
+- 7 inv:gps: GPS Block IIIA.jpg, U.S. Air Force, Public domain
+- 8 inv:icecream: Strawberry ice cream cone (5076899310).jpg, TheCulinaryGeek from Chicago, USA, CC BY 2.0
+- 9 inv:jeans: Jeans.jpg, uploaded by Juanmak, Public domain
+- 10 inv:kaleidoscope: Kaleidoscope tube 1.jpg, Kaleidoscope_tube.jpg: BetacommandBot
+derivative work: Bobek, CC BY-SA 3.0
+- 11 inv:kulibin: Kulibin I P.jpg, Веденецкий, Пётр Афанасьевич, Public domain
+- 12 inv:lebedev: Sergey Lebedev.jpg, Unknown authorUnknown authorcopyright holder Mondadori publishers, Public domain
+- 13 inv:lego: Clics Toys fabriek.jpg, Lore Van Aert, CC BY-SA 4.0
+- 14 inv:matches: Friction d'une allumette.jpg, Yann SEGALEN, CC BY-SA 4.0
+- 15 inv:metro: Metropolitan Underground Railway stations.jpg, Unknown (illegible), Public domain
+- 16 inv:monopoly: Landlords board game cover.jpg, Unknown authorUnknown author, Public domain
+- 17 inv:mozhaysky: Mozhaysky airplane.jpg, Галин Владимир Петрович at Russian Wikipedia, Public domain
+- 18 inv:orelhao: Orelhão em São Paulo.png, Clovis Silveira, Public domain
+- 19 inv:parachute: Bangladesh Air Force (BAF) paratroopers jump from a U.S. Air Force C-130 Hercules aircraft over Bangladesh during exercise Cope South 14 Nov. 10, 2013 131110-F-SI013-240.jpg, Capt Raymond Geoffroy, Public domain
+- 20 inv:pencil: Pencils hb.jpg, Original uploader was Dmgerman at en.wikipedia, CC BY 3.0
+- 21 inv:qrcode: QR code desktop Japanese Wikipedia.svg, Momiji-Penguin, CC0
+- 22 inv:rubik: Rubiks cube solved.jpg, Mike Gonzalez (TheCoffee), CC BY-SA 3.0
+- 23 inv:seatbelt: Female driver buckling seatbelt.jpg, State Farm, CC BY 2.0
+- 24 inv:sewing: Sewingmachine1.jpg, Unknown authorUnknown author, Public domain
+- 25 inv:stereobelt: Sony WM-75 Sports walkman blue.jpg, Joost J. Bakker from IJmuiden, CC BY 2.0
+- 26 inv:teabag: Tea bags.jpg, André Karwath aka Aka, CC BY-SA 2.5
+- 27 inv:tire: Large tyre.jpg, Anselm Schüler, CC BY-SA 4.0
+- 28 inv:toilet: Toilet photo.jpg, Amin, CC BY-SA 4.0
+- 29 inv:toothbrush: Toothbrush 20050716 004.jpg, Jonas Bergsten, Public domain
+- 30 inv:trafficlight: Modern British LED Traffic Light.jpg, Unisouth, CC BY 3.0
+- 31 inv:tupolev: CCCP-42403 Tu-104B Aeroflot MAN 03AUG74 (6936264991).jpg, Ken Fielding, CC BY-SA 3.0
+- 32 inv:umbrella: M0354 000727-005 1.jpg, MONNIN Jacques, CC BY-SA 3.0
+- 33 inv:yablochkov: Yablochkov 1.jpg, Valip, Public domain
+- 34 inv:yoyo: Yo-Yo-Plastic-Toy-Green.jpg, Evan-Amos, Public domain
