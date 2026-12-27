@@ -14,7 +14,7 @@
 - 11 newyear:daiku: The Premiere of Symphony No. 9.jpg, Carl Offterdinger, Public domain
 - 12 newyear:eggnog: Eggnog2.jpg, Dinner Series, CC BY 2.0
 - 13 newyear:fireworks: New Year's Eve on Sydney Harbour.jpg, Rob Chandler, CC BY-SA 2.0
-- 14 newyear:frost: Почтовая открытка СССР "С Новым годом", худ. В. Павлова, 1990, лицевая сторона.png, Ministry of Communications of the Soviet Union, Public domain
+- 14 newyear:frost: Ded Moroz (Matorin).jpg, Matorin Nikolay Vasilyevich, Public domain
 - 15 newyear:germany: Berlin, Brandenburg Tor - S. Silvester 2010.jpg, Ricky7524, CC BY-SA 3.0
 - 16 newyear:grapes: Real Casa de Correos - 03.jpg, Carlos Delgado, CC BY-SA 3.0
 - 17 newyear:grinch: House decorated for Christmas, Dordogne (1).jpg, Cjp24, CC BY-SA 4.0
