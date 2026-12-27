@@ -1,0 +1,35 @@
+# Pictures of shared cards, deck animals (img/common/animals.webp)
+
+- 0 animals:axolotl: Axolotl ganz.jpg, LoKiLeCh, CC BY-SA 3.0
+- 1 animals:ayeaye: Wild aye aye.jpg, nomis-simon, CC BY 2.0
+- 2 animals:bat: Big-eared-townsend-fledermaus.jpg, PD-USGov, exact author unknown, Public domain
+- 3 animals:beaver: American Beaver.jpg, Steve from Washington, DC, USA, CC BY-SA 2.0
+- 4 animals:bowerbird: Satin Bowerbird JCB.jpg, Joseph C Boone, CC BY-SA 4.0
+- 5 animals:capybara: Capybaracropped.jpg, Giles Laurent, CC BY-SA 4.0
+- 6 animals:cat: Siam lilacpoint.jpg, Karin Langner-Bahmann, upload von Martin Bahmann, CC BY-SA 3.0
+- 7 animals:chameleon: Panther Chameleon 738367 (cropped).jpg, Rod Waddington, CC BY-SA 2.0
+- 8 animals:chicken: Male and female chicken sitting together.jpg, Andrei Niemimäki from Turku, Finland, CC BY-SA 2.0
+- 9 animals:cow: Cow (Fleckvieh breed) Oeschinensee Slaunger 2009-07-07.jpg, Kim Hansen, CC BY-SA 3.0
+- 10 animals:crow: Corvus corone -near Canford Cliffs, Poole, England-8.jpg, Ian Kirk from Broadstone, Dorset, UK, CC BY 2.0
+- 11 animals:dog: Lengthy body Kanni.jpg, Crkuberan, CC BY-SA 4.0
+- 12 animals:firefly: Photuris lucicrescens.jpg, Bruce Marlin, CC BY-SA 2.5
+- 13 animals:flamingo: Flamingos Laguna Colorada.jpg, Valdiney Pimenta, CC BY 2.0
+- 14 animals:horse: Nokota Horses cropped.jpg, Nokota_Horses.jpg: François Marchal
+derivative work: Dana boomer (talk), CC BY-SA 3.0
+- 15 animals:komodo: 202306 Varanus komodoensis.jpg, James Jolokia (james1203), CC BY 4.0
+- 16 animals:mole: Talpa europaea I.jpg, bristolian, CC BY 4.0
+- 17 animals:molerat: Webs180130-rat.jpg, Kein keen, CC BY-SA 4.0
+- 18 animals:okapi: Saint-Aignan (Loir-et-Cher). Okapi.jpg, Daniel Jolivet, CC BY 2.0
+- 19 animals:owl: Bubo bubo sibiricus - 01.JPG, Carlos Delgado, CC BY-SA 4.0
+- 20 animals:pangolin: Manis temminckii (29645803646).jpg, U.S. Fish and Wildlife Service Headquarters, CC BY 2.0
+- 21 animals:platypus: Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale.jpg, Charles J. Sharp, CC BY-SA 4.0
+- 22 animals:poisonfrog: Blue-poison.dart.frog.and.Yellow-banded.dart.frog.arp.jpg, Pixeltoo, Public domain
+- 23 animals:prairiedog: Black-Tailed Prairie Dog.jpg, Joe Ravi, CC BY-SA 3.0
+- 24 animals:raccoon: Raccoon in Central Park (35264).jpg, Rhododendrites, CC BY-SA 4.0
+- 25 animals:stork: White stork (Ciconia ciconia) Białowieza.jpg, Charles J. Sharp, CC BY-SA 4.0
+- 26 animals:tasdevil: Sarcophilus harrisii taranna.jpg, JJ Harrison (https://www.jjharrison.com.au/), CC BY-SA 3.0
+- 27 animals:termite: Coptotermes formosanus shiraki USGov k8204-7.jpg, Photo by Scott Bauer., Public domain
+- 28 animals:tortoise: A. gigantea Aldabra Giant Tortoise.jpg, Childzy at en.wikipedia, CC BY-SA 3.0
+- 29 animals:wasp: Wasp colony.jpg, Alvesgaspar, CC BY-SA 3.0
+- 30 animals:weaver: Black-headed weaver (Ploceus cucullatus bohndorffi) male nest building.jpg, Charles J. Sharp, CC BY-SA 4.0
+- 31 animals:woodpecker: PileatedWoodpeckerFeedingonTree, crop.jpg, Joshlaymon, CC BY-SA 3.0
