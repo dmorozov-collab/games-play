@@ -1,0 +1,65 @@
+# Pictures of shared cards, deck cook (img/common/cook.webp)
+
+- 0 cook:arepas: Arepitas Food Macro.jpg, Steven Depolo from Grand Rapids, MI, USA, CC BY 2.0
+- 1 cook:baguette: Baguettes, Paris, France - panoramio.jpg, Nick Thweatt, CC BY-SA 3.0
+- 2 cook:baklava: Baklava(1).png, Sakaman, CC BY-SA 4.0
+- 3 cook:bliny: 50 блінкоў на талерцы 240 мм.jpg, Maksim L., CC BY-SA 4.0
+- 4 cook:borscht: Borscht served.jpg, liz west from Boxborough, MA, CC BY 2.0
+- 5 cook:brezel: BrezelnSalz02 (cropped).JPG, Sundar1, CC BY-SA 3.0
+- 6 cook:ceviche: Cebiche de corvina.JPG, Picanteria karol, CC BY-SA 4.0
+- 7 cook:cheesemaking: Production of cheese 1.jpg, No machine-readable author provided. MatthiasKabel assumed (based on copyright claims)., CC BY-SA 3.0
+- 8 cook:chefhat: William Orpen Le Chef de l'Hôtel Chatham, Paris.jpg, William Orpen, Public domain
+- 9 cook:chili: Madame Jeanette and other chillies.jpg, Takeaway, CC BY-SA 4.0
+- 10 cook:chocolate: Three Bars (1).jpg, Lynnereal, CC BY-SA 4.0
+- 11 cook:chopsticks: Many-chopsticks.jpg, FiveRings at English Wikipedia, CC BY-SA 3.0
+- 12 cook:churchkhela: Kakheti, Georgia — Churchkhela.jpg, Levan Gokadze (uploaded by Giorgi Balakhadze), CC BY-SA 2.0
+- 13 cook:cinnamon: Cinnamomum verum spices.jpg, Simon A. Eugster, CC BY-SA 3.0
+- 14 cook:cocoa: After The St. Patrick's Parade Late Lunch @ Lemon, Dawson Street, Dublin, Rep. Of Ireland A Fine Tradition! (6992614913).jpg, || UggBoy♥UggGirl || PHOTO || WORLD || TRAVEL ||, CC BY 2.0
+- 15 cook:coffee: Latte and dark coffee.jpg, Bex Walton, CC BY 2.0
+- 16 cook:corn: CookedCornOnTheCob.JPG, Jonathunder, CC BY-SA 3.0
+- 17 cook:couscous: Moroccan cuscus, from Casablanca, September 2018.jpg, Lmmima, CC BY-SA 4.0
+- 18 cook:croissant: Croissant-Petr Kratochvil.jpg, Petr Kratochvil, CC0
+- 19 cook:curry: Taj Mahal - Lamb Curry Madras.jpg, Francesc Fort, CC BY-SA 4.0
+- 20 cook:feijoada: Feijoada à transmontada.jpg, Adrião, CC BY 3.0
+- 21 cook:fermentation: Fourchette avec choucroute.jpg, Annakareninerussie, CC BY-SA 4.0
+- 22 cook:fishchips: Fish and chips blackpool.jpg, Matthias Meckel, CC BY-SA 4.0
+- 23 cook:fondue: Fondue dish.jpg, Juliano Mendes, CC BY 2.0
+- 24 cook:fork_table: Assorted forks.jpg, unknown author, CC BY-SA 3.0 us
+- 25 cook:honey: Runny hunny.jpg, Scott Bauer, USDA ARS, Public domain
+- 26 cook:hummus: Lebanese style hummus.jpg, Beyrouthhh at English Wikipedia, CC BY 3.0
+- 27 cook:jam: Fruits jam variants.jpg, 毒島みるく, CC0
+- 28 cook:kasha: Гречневая каша.jpg, Laitr Keiows, CC BY-SA 3.0
+- 29 cook:khachapuri: Old Tbilisi, Georgian khachapuri, Georgia.jpg, Vyacheslav Argenberg, CC BY 4.0
+- 30 cook:kimchi: Various kimchi.jpg, 국립국어원, CC BY-SA 2.0 kr
+- 31 cook:maple: Maple syrup.jpg, User:Miguel Andrade, Public domain
+- 32 cook:mayo: Mayonnaise (1).jpg, jules, CC BY 2.0
+- 33 cook:michelin: Barbieri - ViaSophia25668.jpg, Mcg2132, CC BY-SA 4.0
+- 34 cook:okroshka: Готовая окрошка.jpg, Pannet, CC BY-SA 4.0
+- 35 cook:olive: Oliven V1.jpg, Poyraz 72, CC BY-SA 4.0
+- 36 cook:olivier: Салат Оливье 03.jpg, Pannet, CC BY-SA 4.0
+- 37 cook:paella: 01 Paella Valenciana original.jpg, Jan Harenburg, CC BY-SA 4.0
+- 38 cook:parmesan: Parmigiano Reggiano, Italien, Europäische Union.jpg, Naturpuur, CC BY-SA 4.0
+- 39 cook:pasta: (Pasta) by David Adam Kess (pic.2).jpg, David Adam Kess, CC BY-SA 4.0
+- 40 cook:pavlova: Pavlova dessert.JPG, Hazel Fowler, Public domain
+- 41 cook:pelmeni: Pelmeni Russian.jpg, Eugene Kim @ Flickr, CC BY 2.0
+- 42 cook:pepper: Piper nigrum - Köhler–s Medizinal-Pflanzen-107.jpg, Franz Eugen Köhler, Köhler's Medizinal-Pflanzen, Public domain
+- 43 cook:pizza: Pizza-3007395.jpg, igorovsyannykov, CC0
+- 44 cook:plov: Afghan Palo.jpg, Jost Wagner, CC BY-SA 1.0
+- 45 cook:popcorn: Popcorn - Studio - 2011.jpg, Bill Ebbesen, CC BY-SA 3.0
+- 46 cook:potato: French Fries.JPG, StockSnap, CC0
+- 47 cook:poutine: Food at WIkimanian 2017 02.jpg, Camelia.boban, CC BY-SA 4.0
+- 48 cook:ramen: Shoyu Ramen（Tokyo Ramen） - 01.jpg, Quercus acuta, CC BY-SA 4.0
+- 49 cook:saffron: Saffron - premium spice.jpg, Shaharbano, CC BY 4.0
+- 50 cook:salt: Salt evaporation pond in Manaure.jpg, Anfecaro, CC0
+- 51 cook:shashlik: Shashlik.jpg, Игоревич, Public domain
+- 52 cook:shchi: Schi.jpg, Шнапс, Public domain
+- 53 cook:sugar: Sucre blanc cassonade complet rapadura.jpg, Romain Behar, Public domain
+- 54 cook:sushi: Sushi platter.jpg, chidorian from Japan, CC BY-SA 2.0
+- 55 cook:tacos: 001 Tacos de carnitas, carne asada y al pastor.jpg, Larry Miller, CC BY-SA 2.0
+- 56 cook:tea: Longjing tea steeping in gaiwan.jpg, Difference engine, CC BY-SA 4.0
+- 57 cook:tiramisu: Tiramisu - Raffaele Diomede.jpg, Raffaele Diomede from Pordenone, ITALIA, CC BY 2.0
+- 58 cook:tomato: Tomato je.jpg, Softeis, CC BY-SA 3.0
+- 59 cook:tulagingerbread: Пряник Тульский.jpg, Шалин, CC BY-SA 3.0
+- 60 cook:umami: Kombu.jpg, Alice Wiegand, (Lyzzy), CC BY-SA 3.0
+- 61 cook:vanilla: Vanilla planifolia (6998639597).jpg, Malcolm Manners from Lakeland FL, USA, CC BY 2.0
+- 62 cook:yeast: Korb mit Brötchen.JPG, 3268zauber, CC BY-SA 3.0
