@@ -1,0 +1,49 @@
+# Pictures of shared cards, deck hist (img/common/hist.webp)
+
+- 0 hist:adenauer: Bundesarchiv B 145 Bild-F005630-0005, Konrad Adenauer.jpg, Unknown authorUnknown author, CC BY-SA 3.0 de
+- 1 hist:alexander: Alexander Mosaic detail of Alexander the Great (3x4 cropped).jpg, Unknown authorUnknown author, Public domain
+- 2 hist:alfonsox: Alfonso X el Sabio en El libro de los juegos.jpg, Unknown authorUnknown author, Public domain
+- 3 hist:anita: Anita Garibaldi 1849.jpg, Gerolamo Induno, Public domain
+- 4 hist:anthony: SB Anthony from RoRaWW.jpg, Unknown authorUnknown author, Public domain
+- 5 hist:balhae: History of Korea-Inter-country Age-830 CE.gif, KJS615, CC BY-SA 3.0
+- 6 hist:berlinwall: Berlinermauer.jpg, Noir, CC BY-SA 3.0
+- 7 hist:blockade: RIAN archive 907 Leningradians queueing up for water.jpg, Boris Kudoyarov / Борис Кудояров, CC BY-SA 3.0
+- 8 hist:caesar: Retrato de Julio César (26724093101) (cropped).jpg, Ángel M. Felicísimo from Mérida, España, Public domain
+- 9 hist:calendar: Inter-grav.jpg, Gregory XIII, Public domain
+- 10 hist:campoamor: Clara Campoamor-2.jpg, Virgilio Muro (1891-1967), Public domain
+- 11 hist:catherine: Catherine II after Roslin, Rokotov (1780s, Kunsthistorisches Museum).jpg, After Alexander Roslin, Public domain
+- 12 hist:cleopatra: Bust of Cleopatra VII - Altes Museum - Berlin - Germany 2017.jpg, José Luiz, Public domain
+- 13 hist:coins: Kiloware.JPG, Michael Sander, CC BY-SA 4.0
+- 14 hist:cuneiform: Cuneiform tablet with ritual to counteract witchcraft.jpg, Superraptor123, CC BY-SA 4.0
+- 15 hist:douglass: Frederick Douglass (circa 1879) (cropped).jpg, George Kendall Warren, Public domain
+- 16 hist:elizabeth1: Darnley stage 3.jpg, Unidentified painter, Public domain
+- 17 hist:gandhi: Mahatma-Gandhi, studio, 1931.jpg, Elliott &amp; Fry, Public domain
+- 18 hist:genghis: YuanEmperorAlbumGenghisPortrait.jpg, Unknown authorUnknown author, Public domain
+- 19 hist:gladiator: Gladiators from the Zliten mosaic 3.JPG, Unknown authorUnknown author, Public domain
+- 20 hist:hannibal: Hannibal Barca bust from Capua photo.jpg, Fratelli Alinari, Public domain
+- 21 hist:henrique: Henry the Navigator1.jpg, Nuno Gonçalves, Public domain
+- 22 hist:inca: Machu Picchu, 2023 (012).jpg, Draceane, CC BY-SA 4.0
+- 23 hist:ivan4: Ivan grozny frame.jpg, Unknown authorUnknown author, Public domain
+- 24 hist:joan: Joan of Arc miniature graded.jpg, unknown author, Public domain
+- 25 hist:kimmandeok: Jeju Island.jpg, Robert Simmon, using Landsat data provided by the United States Geological Survey., Public domain
+- 26 hist:leetaeseok: Fr LeeTaeSeok SDB.jpg, 살레시오회, CC BY-SA 4.0
+- 27 hist:lincoln: Abraham Lincoln O-77 matte collodion print.jpg, Alexander Gardner, Public domain
+- 28 hist:mandela: Nelson Mandela 1994.jpg, Kingkongphoto &amp; www.celebrity-photos.com from Laurel, CC BY-SA 2.0
+- 29 hist:maya: Chichen Itza 3.jpg, Daniel Schwen, CC BY-SA 4.0
+- 30 hist:napoleon: Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg, Jacques-Louis David, Public domain
+- 31 hist:onfim: Онфим (200).gif, Onfim of Novgorod, copy by http://www.gramoty.ru, CC BY-SA 3.0
+- 32 hist:plague: 1346-1353 spread of the Black Death in Europe map.svg, Flappiefh, CC BY-SA 4.0
+- 33 hist:queenvictoria: Queen Victoria by Bassano.jpg, Alexander Bassano, Public domain
+- 34 hist:revolution: Парад революционных войск на Красной площади.jpg, Журнал Нива, Public domain
+- 35 hist:rosetta: Rosetta Stone.JPG, Hans Hillewaert, CC BY-SA 4.0
+- 36 hist:samurai: Samurai on horseback0.jpg, Unknown authorUnknown author, Public domain
+- 37 hist:sisi: Elisabeth of Austria, by Franz Xaver Winterhalter.jpg, Franz Xaver Winterhalter, Public domain
+- 38 hist:sparta: Helmed Hoplite Sparta.JPG, de:Benutzer:Ticinese, CC BY-SA 3.0
+- 39 hist:stalingrad: Фонтан «Детский хоровод».jpg, Sergey Strunnikov, Public domain
+- 40 hist:teddyroosevelt: Theodore Roosevelt by the Pach Bros (4x5 cropped) (3).jpg, Adam Cuerden, Public domain
+- 41 hist:thermae: Baths of Caracalla, facing Caldarium.jpg, Ethan Doyle White, CC BY-SA 4.0
+- 42 hist:ussr: Changes in national boundaries after the end of the Cold War.jpg, Gabriel Ziegler, CC BY-SA 4.0
+- 43 hist:weisserose: Scholl-Denkmal, München.jpg, Gryffindor, Public domain
+- 44 hist:ww1: Bataille de Verdun 1916.jpg, Collection DocAnciens/docpix.fr, Public domain
+- 45 hist:yuilhan: Portrait of Kim Yushin in the famous portrait photo book of Joseon.jpg, Unknown authorUnknown author, Public domain
+- 46 hist:zapata: Emiliano Zapata4.jpg, Agustín Casasola, Public domain
