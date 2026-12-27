@@ -1,0 +1,33 @@
+# Pictures of shared cards, deck dino (img/common/dino.webp)
+
+- 0 dino:allosaurus: WLA hmns Allosaurus White Background.jpg, The_Wookies, CC BY 2.5
+- 1 dino:anomalocaris: Anomalocaris canadensis (TMP 2023.003.0003), Royal Tyrrell Museum, Drumheller, Alberta, 2025-07-13.jpg, Chris Woodrich, CC BY-SA 4.0
+- 2 dino:baryonyx: Baryonyx walkeri mount NMNS.jpg, ★Kumiko★, CC BY-SA 2.0
+- 3 dino:bonewars: Othniel Charles Marsh & Edward Drinker Cope bw.jpg, Frederick Gutekunst, Public domain
+- 4 dino:carnotaurus: Carnotaurus, Chlupáč Museum, Prague-2.jpg, Carnotaurus, Chlupáč Museum, Prague-2.jpg: Czech Wikipedia user Packa
+derivative work: Hic et nunc, CC BY-SA 3.0
+- 5 dino:cavebear: Teufelshöhle-Höhlenbär-Dreiviertelprofil.jpg, Ra'ike  (see also: de:Benutzer:Ra'ike), CC BY-SA 3.0
+- 6 dino:colors: ArchaeopteryxTheUrvogelFeather.jpg, Notafly, CC BY-SA 3.0
+- 7 dino:ctscan: Drawing of CT fan beam (left) and patient in a CT imaging system.gif, Food and Drug Administration, Public domain
+- 8 dino:deinonychus: Deinonychus cast.jpg, AbstractionBlue, CC BY 4.0
+- 9 dino:dodo: Oxford Dodo display.jpg, BazzaDaRambler, CC BY 2.0
+- 10 dino:dunkleosteus: Dunkleosteus terrelli (fossil fish) (Cleveland Shale Member, Ohio Shale, Upper Devonian; Rocky River Valley, Cleveland, Ohio, USA) 21 (34001200911).jpg, James St. John, CC BY 2.0
+- 11 dino:edmontosaurus: Edmontosaurus Family Clean.png, MCDinosaurhunter, CC BY-SA 3.0
+- 12 dino:feathers: Wulong reconstruction.png, Robert Nicholls, published by Angus D. Croudace, Caizhi Shen, Junchang Lü, Stephen L. Brusatte and Jakob Vinther, CC BY 2.0
+- 13 dino:footprints: Bull Canyon Dinosaur Tracks ET5A3204 edited (26479712163).jpg, Intermountain Region US Forest Service, Public domain
+- 14 dino:growthrings: Oksoko bone histology.jpg, Gregory F. Funston, Tsogtbaatar Chinzorig, Khishigjav Tsogtbaatar, Yoshitsugu Kobayashi, Corwin Sullivan &amp; Philip J., CC BY 4.0
+- 15 dino:iguanodon: Iguanodon de Bernissart IRSNB 01.JPG, Ben2, CC BY-SA 3.0
+- 16 dino:meganeura: Meganeura monyi MNHN R51142 1.jpg, Gaëlle Doitteau &amp; Sandra DAILLIE, CC BY 4.0
+- 17 dino:megatherium: Megatherium americanum Skeleton NHM.JPG, en:User:Ballista, CC BY-SA 3.0
+- 18 dino:pachyrhino: Pachyrhinosaurus Royal Tyrrell 1.jpg, Etemenanki3, CC BY-SA 4.0
+- 19 dino:pangaea: Mollweide Paleographic Map of Earth, 225 Ma (Norian Age).png, Scotese, Christopher R.; Vérard, Christian; Burgener, Landon; Elling, Reece P.; Kocsis, Ádám T., CC BY 4.0
+- 20 dino:paraceratherium: Палеонтологический музей Орлова (20221008151051).jpg, MikSed, CC BY-SA 4.0
+- 21 dino:parasaurolophus: FMNH Parasaurolophus fossil.jpg, Zissoudisctrucker, CC BY-SA 4.0
+- 22 dino:permian: Extinction intensity.svg, unknown author, CC BY-SA 3.0
+- 23 dino:protoceratops: Andrewsi.jpg, Tadek Kurpaski from London, Poland, CC BY 2.0
+- 24 dino:tarbosaurus: Tarbosaurus bataar mount - Dinosaur Mysteries exhibit.jpg, Lwilcoxson, CC BY-SA 4.0
+- 25 dino:terrorbird: Skeleton of Titanis at the Florida Museum of Natural History.jpg, Amanda from Chicago, USA, CC BY 2.0
+- 26 dino:therizinosaurus: Therizinosaurus arms.jpg, Yuya Tamai from Gifu, Japan, CC BY 2.0
+- 27 dino:tiktaalik: Tiktaalik Chicago.JPG, Eduard Solà, CC BY-SA 3.0
+- 28 dino:titanoboa: Titanoboa paratype precloacal vertebra UF-IGM 2 edited with scale bar.jpg, Gretarsson, CC BY 4.0
+- 29 dino:utahraptor: BYU Utahraptor skeletal mount.jpg, Jaren Wilkey, CC BY-SA 4.0
