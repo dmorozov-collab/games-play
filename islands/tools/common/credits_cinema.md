@@ -1,0 +1,95 @@
+# Pictures of shared cards, deck cinema (img/common/cinema.webp)
+
+- 0 cinema:amelie: Cafe des 2 Moulins, Paris 24 August 2019.jpg, Mig Gilbert from Brighton, CC BY-SA 2.0
+- 1 cinema:avatar: China Tianzi Gebirge.JPG, Jörg Radestock, CC BY-SA 3.0
+- 2 cinema:backfuture: Delorean DMC-12 side.jpg, Kevin Abato, www.grenexmedia.com, CC BY-SA 3.0
+- 3 cinema:bollywood: Regal Cinema Mumbai.jpg, Rangan Datta Wiki, CC BY-SA 4.0
+- 4 cinema:bond: Aston Martin DB5 (Skyfall).jpg, DeFacto, CC BY-SA 4.0
+- 5 cinema:bonifacio: Circus tent top.png, Kurtkaiser, CC0
+- 6 cinema:bremen: Bremen.band.500pix.jpg, The original uploader was Arpingstone at English Wikipedia., Public domain
+- 7 cinema:brucelee: Hong kong bruce lee statue.jpg, No machine-readable author provided. Johnson Lau assumed (based on copyright claims)., CC BY-SA 2.5
+- 8 cinema:byeonsa: 1928 - Earle Theater Ad - 5 Jan MC - Allentown PA.jpg, Tiffany Productions, Public domain
+- 9 cinema:caligari: Das Cabinet des Dr. Caligari.JPG, Rudolf Ledl / Fritz Bernhard, Public domain
+- 10 cinema:campeones: Basketball.png, Reisio, Public domain
+- 11 cinema:cannes: Cannes Palais des Festivals et des Congrès.jpg, Timantha102938, Public domain
+- 12 cinema:chaplin: Charlie Chaplin portrait Getty 1739411952.jpg, Strauss-Peyton Studio, Public domain
+- 13 cinema:cheburashka: Crate of fruit and vegetables.jpg, Unknown photographer, Public domain
+- 14 cinema:chihiro: Dogo onsen honkan long exposure.jpg, Japanexperterna.se, CC BY-SA 3.0
+- 15 cinema:chroma: Green screens compare with Iman Crosson 20110524.png, Iman Crosson, CC BY-SA 3.0
+- 16 cinema:clapper: ClapperboardColor.svg, רונאלדיניו המלך, CC BY-SA 4.0
+- 17 cinema:color: "Technicolor is natural color" Paul Whiteman stars in the King of Jazz - from, The Film Daily, Jul-Dec 1930 (page 218 crop).jpg, New York, Wid's Films and Film Folks, Inc., Public domain
+- 18 cinema:dasboot: U 995 Laboe.JPG, Wiki05, CC BY-SA 3.0
+- 19 cinema:diamondarm: Purple short leg cast.JPG, Pagemaker787, CC BY-SA 4.0
+- 20 cinema:dooly: Dinosaur egg fossil sculpture.jpg, Fumikas Sagisavas, CC0
+- 21 cinema:doraemon: Dorayaki 001 (3).jpg, Ocdp, CC BY-SA 3.0
+- 22 cinema:dubbing: Queen of the Mist Cast Album recording violin cello.jpg, Sarah_Ackerman, CC BY 2.0
+- 23 cinema:fellini: Federico Fellini 010.jpg, Italiamia, Public domain
+- 24 cinema:foley: Foley Room at the Sound Design Campus (cropped).jpg, Vancouver Film SchoolRetouched version by User:Quenhitran., CC BY 2.0
+- 25 cinema:fps: 35mm movie negative.jpg, Runner1616, CC BY-SA 3.0
+- 26 cinema:frozen: Sweden Ice Hotel 4.jpg, Tom Corser, CC BY-SA 2.0 uk
+- 27 cinema:gaffer: TOMCAR Wiki Movies.jpg, Kellyharkins14, TOMCAR, CC BY-SA 4.0
+- 28 cinema:gentlemen: Corinthian helmet Denda Staatliche Antikensammlungen 4330.jpg, unknown author, CC BY-SA 3.0
+- 29 cinema:gisaengchung: Guryong Slum 01.JPG, Abasaa, Public domain
+- 30 cinema:gmo: A prototype of J7W Shinden.jpg, unknown author, Public domain
+- 31 cinema:godfather: Corleone.jpg, Michael Urso at de.wikipedia, CC BY-SA 3.0
+- 32 cinema:godzilla: Daigo Fukuryū Maru 01.JPG, carpkazu, Public domain
+- 33 cinema:goodbye: Trabant P 601 S, Bj. 1986 (Foto Sp 2016-06-05).JPG, Lothar Spurzem, CC BY-SA 2.0 de
+- 34 cinema:gwoemul: Seoul satellite map.jpg, http://www.terraprints.com, CC BY 2.5
+- 35 cinema:hedgehog: Erinaceus europaeus LC0119.jpg, Jörg Hempel, CC BY-SA 2.0 de
+- 36 cinema:hitchcock: Hitchcock, Alfred 02.jpg, Ante Brkan, Public domain
+- 37 cinema:irony: Apartment buildings in Yasenevo Moscow.jpg, Themidget17, CC BY-SA 4.0
+- 38 cinema:ivanvas: Ivan grozny frame.jpg, Unknown authorUnknown author, Public domain
+- 39 cinema:jaws: White shark.jpg, Pterantula (Terry Goss) at en.wikipedia, CC BY 2.5
+- 40 cinema:jibeuro: A village thatched church, Korea, (s.d.) (Taylor box45num44).jpg, Methodist Episcopal Church, Public domain
+- 41 cinema:kane: Hearst Castle Casa Grande September 2012 panorama 2.jpg, King of Hearts, CC BY-SA 3.0
+- 42 cinema:kiminona: Comet Hale-Bopp 1995O1.jpg, E. Kolmhofer, H. Raab; Johannes-Kepler-Observatory, Linz, Austria (https://sternwarte.at), CC BY-SA 3.0
+- 43 cinema:kindza: Karakum Desert, Turkmenistan.jpg, David Stanley, CC BY 2.0
+- 44 cinema:leben: Main entrance to the Stasi Museum October 2015.jpg, Nick-D, CC BY-SA 4.0
+- 45 cinema:lionking: 020 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent.jpg, Giles Laurent, CC BY-SA 4.0
+- 46 cinema:lola: Oberbaumbrücke mit U-Bahn.jpg, Sarah Jane at Flickr, CC BY 2.0
+- 47 cinema:lotr: Waterhouse Lake Front.jpg, Harsh.gavhane, CC BY-SA 4.0
+- 48 cinema:lumiere: Lumière brothers.jpg, Unknown authorUnknown author, Public domain
+- 49 cinema:marcelino: San Jeronimo monastery cloister Granada Andalusia Spain.jpg, Jebulon, CC0
+- 50 cinema:marlene: Marlene Dietrich in No Highway (1951) (Cropped).png, Marlene_Dietrich_in_No_Highway_(1951).jpg: Twentieth Century Fox
+derivative work: TonyPolar (talk), Public domain
+- 51 cinema:melies: Voyage dans la lune title card.png, Georges Méliès, Public domain
+- 52 cinema:metropolis: Filmstudio Babelsberg Eingang.jpg, Unify, Public domain
+- 53 cinema:minari: Oenanthe javanica iNat-153293280-4.jpg, Yung-Lun Lin, CC BY 4.0
+- 54 cinema:miyazaki: HayaoMiyazakiCCJuly09.jpg, Natasha Baucas at https://www.flickr.com/photos/sdnatasha/, CC BY 2.0
+- 55 cinema:moscow: Saint Basil's Cathedral and the Red Square.jpg, U.S. Department of State, Public domain
+- 56 cinema:myeongnyang: Navalzhugenu2.jpg, 太田天洋(1884～1946), CC BY 1.0
+- 57 cinema:noir: BigComboTrailer.jpg, Allied Artists, Public domain
+- 58 cinema:nosferatu: Nosferatu title.jpg, Jofa-Atelier Berlin-Johannisthal, Prana-Film GmbH, Public domain
+- 59 cinema:nupogodi: European hare ( Lepus europaeus).jpg, Nagusb, CC BY-SA 4.0
+- 60 cinema:odyssey: The station pictured from the SpaceX Crew Dragon 5.jpg, NASA, Public domain
+- 61 cinema:officeromance: MEK II-371.jpg, GodeNehler, CC BY-SA 4.0
+- 62 cinema:okuribito: Cello front side.png, Georg Feitscher, CC BY 3.0
+- 63 cinema:operation_y: Entrance to the Mosfilm studio.jpg, Kirill Borisenko, CC0
+- 64 cinema:oscar: Dolby Theater (September 2025).jpg, Busition, CC BY 4.0
+- 65 cinema:potemkin: Потьомкінські сходи 11.jpg, Oleksandr Malyon, CC BY-SA 4.0
+- 66 cinema:prisoner: Elbrus view on the mountains.jpg, Riadchikova, CC BY-SA 4.0
+- 67 cinema:prostokvashino: Russia-Suzdal-MWAPL-House of Poor Peasant-1.jpg, Alex Zelenko, CC BY-SA 4.0
+- 68 cinema:rashomon: 180427 Model of Rajōmon gate at Kyoto station.jpg, 名古屋太郎, CC0
+- 69 cinema:samurai: Samurai on horseback0.jpg, Unknown authorUnknown author, Public domain
+- 70 cinema:seopyeonje: Korea-Busan 3404-06 Pansori.JPG, Steve46814, CC BY-SA 3.0
+- 71 cinema:shrek: Florida freshwater swamp usgov image.jpg, unknown author, Public domain
+- 72 cinema:singin: Les Parapluies de Viborg.jpg, W.carter, Public domain
+- 73 cinema:snowwhite: Snow White and the Seven Dwarfs 2.png, unknown author, Public domain
+- 74 cinema:solaris: Neuston on the ocean’s surface.png, Rebecca R. Helm. Image by Scott Horton., CC BY-SA 4.0
+- 75 cinema:sound: Gaumont1902.jpg, L. Gaumont &amp; Co, Public domain
+- 76 cinema:starwars: Matmata, Tunisia.JPG, Damien slattery Photographed by Colin Kenworthy, CC BY-SA 3.0
+- 77 cinema:steamboat: SteamboatBenCampbellb.jpg, Unknown authorUnknown author, Public domain
+- 78 cinema:stopmotion: Claychick.jpg, User Janke on en.wikipedia, CC BY-SA 3.0
+- 79 cinema:storyboard: Storyboard for The Radio Adventures of Dr. Floyd.jpg, https://www.flickr.com/photos/tmray02/, CC BY-SA 2.0
+- 80 cinema:threed: Anaglyph glasses.png, Snaily, CC BY-SA 3.0
+- 81 cinema:titanic: RMS Titanic 3 (cropped to ship).jpg, Francis Godolphin Osbourne Stuart, Public domain
+- 82 cinema:tokyostory: Onomichi Jodoji 05.JPG, by Reggaeman, CC BY-SA 3.0
+- 83 cinema:tomjerry: Stray cat caught a mouse in Nawalpur.jpg, Prasan Shrestha, CC BY-SA 4.0
+- 84 cinema:torasan: Shibamata Taishakuten March 11 2021 various 20 44 16 882000.jpeg, Nesnad, CC BY 4.0
+- 85 cinema:toystory: Morphogenic digital art exhibition by Andy Lomas at Watermans Arts Centre, London.jpg, Jpbowen, CC BY-SA 4.0
+- 86 cinema:trailer: Tengis Movie Theater - Screen.jpg, Fred Cherrygarden, CC BY-SA 4.0
+- 87 cinema:train: Cinematograph Lumiere advertisement 1895.jpg, Henri Brispot, Public domain
+- 88 cinema:warpeace: Battle of Borodino.jpg, Louis Lejeune, Public domain
+- 89 cinema:westen: The people's war book; history, cyclopaedia and chronology of the great world war (1919) (14595116358).jpg, Internet Archive Book Images, No restrictions
+- 90 cinema:western: Monument Valley, Utah, USA (23611451292).jpg, Domenico Convertini, CC BY-SA 2.0
+- 91 cinema:winniekhitruk: Three French monofloral honey jars.jpg, Hayden Soloviev, CC BY 4.0
