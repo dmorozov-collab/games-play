@@ -1,0 +1,68 @@
+# Pictures of shared cards, deck myth (img/common/myth.webp)
+
+- 0 myth:achilles: Achilles fighting against Memnon Leiden Rijksmuseum voor Oudheden.jpg, Jona Lendering, CC0
+- 1 myth:amaterasu: Amaterasu cave crop.jpg, Utagawa Kunisada (歌川国貞; b. 1786, d. 1865), Public domain
+- 2 myth:anansi: Anansi-34.png, Pamela Colman Smith, Public domain
+- 3 myth:anubis: Statue of Anubis, Inv. 22840 (Gregorian Egyptian Museum) (original raw).tif, Wilfredo Rodríguez (Wilfredor), CC0
+- 4 myth:aphrodite: Marble head of Aphrodite (8727777987).jpg, Tilemahos from Athens, Greece, CC BY-SA 2.0
+- 5 myth:apollo: High classical Attic red figure mug - ARV extra - Apollon playing kithara - Athens NAM - 01.jpg, ArchaiOptix, CC BY-SA 4.0
+- 6 myth:artemis: Diane de Versailles - Musée du Louvre AGER Ma 589.jpg, Shonagon, CC0
+- 7 myth:athena: Mattei Athena Louvre Ma530 n2.jpg, Jastrow, Public domain
+- 8 myth:bastet: Labit - The goddess Bastet. Bronze statuette. Late Period, 665 - 330 BC.jpg, Didier Descouens, Public domain
+- 9 myth:bogatyr_myth: Vastnetsov 1914.jpg, Viktor Vasnetsov, Public domain
+- 10 myth:boto: Amazonas-Flussdelfin Orinoko3.jpg, Oceancetaceen, CC BY-SA 2.0 de
+- 11 myth:cassandra: Attic red-figure cup with Ajax and Cassandra Louvre G 458.jpg, Kodros Painter, Public domain
+- 12 myth:centaur: Terracotta lekythos (oil flask) with centaur battling a warrior MET DP161810.jpg, Creator:Painter of London B 31, CC0
+- 13 myth:demeter: Demeter Altemps Inv8546.jpg, unknown author, CC BY 2.5
+- 14 myth:dionysus: Sousse Museum in the Medina Part1 034.jpg, Yamen, CC BY-SA 4.0
+- 15 myth:discord: Turner, Joseph Mallord William - The Goddess of Discord Choosing the Apple of Contention in the Garden of the Hesperides - c. 1806.jpg, J. M. W. Turner, Public domain
+- 16 myth:dragon_cn: Azure Dragon.jpg, 沃德利成書畫院, CC BY-SA 4.0
+- 17 myth:firebird: Firebird.jpg, Ivan Bilibin, Public domain
+- 18 myth:ganesha: Ganesha Basohli miniature circa 1730 Dubost p73.jpg, anonymous, Public domain
+- 19 myth:gilgamesh: Chaos Monster and Sun God.png, editor Austen Henry Layard , drawing by L. Gruner, Public domain
+- 20 myth:griffin: Knossos fresco in throne palace.JPG, unknown author, CC BY-SA 3.0
+- 21 myth:hades: Persephone Hades BM Vase E82 (cropped).jpg, Template:Peintre Codrus, CC BY 2.5
+- 22 myth:hector: Losenko Farewell of Hector and Andromache study 1773.jpg, Anton Losenko, Public domain
+- 23 myth:helen: Helen of Sparta boards a ship for Troy fresco from the House of the Tragic Poet in Pompeii.jpg, Unknown authorUnknown author, Public domain
+- 24 myth:hephaestus: Hephaistos Thetis at Kylix by the Foundry Painter Antikensammlung Berlin F2294.jpg, Foundry Painter (name vase), Public domain
+- 25 myth:heracles: Heracles lion de Nemee vase figures noires - Musee Romanite.jpg, Zunkir, CC BY-SA 4.0
+- 26 myth:hermes: Ceramic red-figure lekythos, Classical Period, 450-425 BC (27962796254).jpg, Gary Todd from Xinzheng, China, CC0
+- 27 myth:horus: Temple of Edfu, Statue of Horus, Egypt.jpg, Vyacheslav Argenberg, CC BY 4.0
+- 28 myth:iara: Amazon River ESA387332.jpg, European Space Agency, CC BY-SA 3.0 igo
+- 29 myth:jason: Douris cup Jason Vatican 16545.jpg, Douris, Public domain
+- 30 myth:johnhenry: John Henry illustration by Roy La Grone (1942) 01.jpg, Roy LaGrone, Public domain
+- 31 myth:kingarthur: Arth tapestry2.jpg, Unknown authorUnknown author, Public domain
+- 32 myth:koschei: Viktor Vasnetsov Kashchey the Immortal.jpg, Viktor Vasnetsov, Public domain
+- 33 myth:kraken: Le Poulpe Colossal.jpg, Pierre Denys de Montfort (1766–1820) / Étienne Claude Voysard (1746–1812.), Public domain
+- 34 myth:laocoon: Laocoön and his sons group.jpg, Wilfredo Rodríguez (Wilfredor), CC0
+- 35 myth:leshy: Leshy (1906).jpg, Н. Н. Брут, Magazine «Leshy» N. N. Brut, Public domain
+- 36 myth:llorona: Estatua de la Llorona.JPG, EmyPheebs, CC BY-SA 4.0
+- 37 myth:loki: Processed SAM loki.jpg, unknown author, Public domain
+- 38 myth:maui: Te Tohunga - p49.png, Wilhelm Dittmer, Public domain
+- 39 myth:minotaur: Tondo Minotaur London E4 MAN.jpg, Painter of London E 4, CC BY 2.5
+- 40 myth:mulan: 畫麗珠萃秀 Gathering Gems of Beauty (梁木蘭) 2.jpg, Identified as He Dazi (赫達資), Public domain
+- 41 myth:odin: Georg von Rosen - Oden som vandringsman, 1886 (Odin, the Wanderer).jpg, Georg von Rosen, Public domain
+- 42 myth:odysseus: Head Odysseus MAR Sperlonga.jpg, Jastrow, Public domain
+- 43 myth:osiris: Bronze statuette of Osiris MET DP20095.jpg, unknown author, CC0
+- 44 myth:penelope: Arte romana, statua della c.d. penelope, I secolo dc (musei vaticani).jpg, Sailko, CC BY 3.0
+- 45 myth:perseus: Perseus IAU.svg, IAU and Sky &amp; Telescope magazine (Roger Sinnott &amp; Rick Fienberg), CC BY 3.0
+- 46 myth:perun: Saint George slays the dragon, Croatia, 8th century.jpg, Perunova straža, CC BY-SA 3.0
+- 47 myth:phoenix: Phoenix (1583).svg, AnonymousUnknown author, Public domain
+- 48 myth:piper: Pied piper.jpg, Creator:Augustin von Moersperg, Public domain
+- 49 myth:poseidon: Statue of Poseidon NAMA 235 (DerHexer), part 2.JPG, —DerHexer (Talk), CC BY-SA 3.0
+- 50 myth:prometheus: Prometheus and Atlas, Laconian black-figure kylix, by the Arkesilas Painter, 560-550 BC, inv. 16592 - Museo Gregoriano Etrusco - Vatican Museums - DSC01069.jpg, Daderot, Public domain
+- 51 myth:quetzal: Quetzalcóatl como la serpiente emplumada y el dios del viento Ehécatl, en el folio 19.jpg, Unknown authorUnknown author, Public domain
+- 52 myth:ra: Theban region, Deir el-Medina, TT1, tomb of Sennedjem, 1905-1914, photo 1 of 9 - Archivio fotografico Museo Egizio, Turin C00135.jpg, unknown author, CC0
+- 53 myth:ragnarok: Ragnarök by Doepler.jpg, Emil Doepler, Public domain
+- 54 myth:raven_light: Corvus corax clarionensis, Point Reyes National Seashore.jpg, Frank Schulenburg, CC BY-SA 4.0
+- 55 myth:robinhood: Robin Hood on a Horse.jpg, Unknown authorUnknown author, Public domain
+- 56 myth:sirens: WATERHOUSE - Ulises y las Sirenas (National Gallery of Victoria, Melbourne, 1891. Óleo sobre lienzo, 100.6 x 202 cm).jpg, John William Waterhouse, Public domain
+- 57 myth:sphinx_gr: Gustave Moreau - Étude tête d'Œdipe.JPG, Gustave Moreau, Public domain
+- 58 myth:theseus: Kylix Theseus Aison MNA Inv11365 n1.jpg, Aison, CC BY 2.5
+- 59 myth:thor: A painting by Max Friedrich Koch - Donar-Thor.jpg, Max Koch, Public domain
+- 60 myth:thoth: Ibis couché, le dieu Thot (Louvre, E 17380).jpg, Tangopaso, Public domain
+- 61 myth:thunderbird2: Thunderbird on Totem Pole.jpg, Dr Haggis, CC BY-SA 3.0
+- 62 myth:valhalla: Walhalla (1896) by Max Brückner.jpg, Max Brückner, Public domain
+- 63 myth:yaga: Сказка Баба-яга 3.jpg, Богатов Николай Алексеевич, Public domain
+- 64 myth:yggdrasil: Oluf Olufsen Bagge - Yggdrasil, The Mundane Tree 1847 - full page.jpg, Oluf Bagge, Public domain
+- 65 myth:zeus: Zeus Otricoli Pio-Clementino Inv257.jpg, Unknown artistUnknown artist, Public domain
