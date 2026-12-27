@@ -1,0 +1,65 @@
+# Pictures of shared cards, deck music (img/common/music.webp)
+
+- 0 music:abba: ABBA - TopPop 1974 5.png, AVRO, CC BY-SA 3.0 nl
+- 1 music:accordion: A converter free-bass piano-accordion and a Russian bayan.jpg, Necz0r, CC BY-SA 3.0
+- 2 music:anthem: California State Capitol (top), NW view up.jpg, Photograph:  Radomianin, Public domain
+- 3 music:armstrong_music: Louis Armstrong in Color (restored).jpg, Harry Warnecke / Gus Schoenbaechler, Public domain
+- 4 music:bach: Johann Sebastian Bach.jpg, Elias Gottlob Haussmann, Public domain
+- 5 music:bagpipes: Highland games bagpiper 2.JPG, L E X commons, CC0
+- 6 music:balalaika: 3 string prim balalaika.png, User:MaGz96, CC BY-SA 3.0
+- 7 music:beatles: The Beatles 1963 Dezo Hoffman Capitol Records press photo 2.jpg, Dezo Hoffmann, Distributed by Capitol Records, Public domain
+- 8 music:beethoven: Joseph Karl Stieler's Beethoven mit dem Manuskript der Missa solemnis.jpg, Joseph Karl Stieler, Public domain
+- 9 music:birthday: Delicious Birthday Cake (14346969741).jpg, Jonathan Rolande from Worthing, England, CC BY 2.0
+- 10 music:chopin: Frederic Chopin photo.jpeg, Louis-Auguste Bisson, Public domain
+- 11 music:didgeridoo: Australiandidgeridoos.jpg, Hmarin, Public domain
+- 12 music:elvis: Elvis Presley promoting Jailhouse Rock.jpg, Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG, Public domain
+- 13 music:eurovision: Beach-Please-2022-crowd-stage-lights-night-performance.jpg, PinkBeachPlanet, CC BY-SA 4.0
+- 14 music:flamenco: Dancing-Cansinos-1933.jpg, Macfadden Publications, Inc., Public domain
+- 15 music:fork: TuningFork659Hz.jpg, No machine-readable author provided. Flapdragon assumed (based on copyright claims)., Public domain
+- 16 music:gershwin: Portrait of George Gershwin LCCN2004662906.jpg, Carl Van Vechten, Public domain
+- 17 music:glinka: Michail Glinka by Brullov.jpg, С акварели, приписываемой К. П. Брюллову, Public domain
+- 18 music:handel: George Frideric Handel by Balthasar Denner.jpg, Attributed to Balthasar Denner, Public domain
+- 19 music:hibari: Misora-Hibari-4.png, 国際情報社, Public domain
+- 20 music:hiphop: DJ Q-bert in France (cropped).jpg, Sylvain Habib from Grenoble, France, CC BY-SA 2.0
+- 21 music:jackson: Michael Jackson 1983 (3x4 cropped) (contrast).jpg, Matthew Rolston; Distributed by Epic Records, Public domain
+- 22 music:katyusha: Badamwari Flower Series 2.png, Abdars, CC BY-SA 3.0
+- 23 music:kino: Electric Guitar (Superstrat based on ESP KH - vertical) - with hint lines and numbers.png, Spike78, CC BY-SA 4.0
+- 24 music:kraftwerk: Kraftwerk 1975 (cropped).jpg, Maurice Seymour Studio - New York, Public domain
+- 25 music:longest: Halberstadt St-Burchardi-Kirche.jpg, unknown author, CC BY-SA 3.0
+- 26 music:marley: Bob Marley circa 1976 (cropped).jpg, Not credited, Public domain
+- 27 music:moonlight: Beethoven Piano Sonata 14 - title page 1802.jpg, Ludwig Van Beethoven, Public domain
+- 28 music:mozart: The Mozart Family - Wolfgang Amadeus Mozart headshot.jpg, Johann Nepomuk della Croce, Public domain
+- 29 music:mussorgsky: Modest Musorgskiy, 1870.jpg, unknown author, Public domain
+- 30 music:notes: Bachlut1.png, unknown author, Public domain
+- 31 music:octave: Toetsen Johannusorgel Heilig Hartkerk Hasselt.jpg, LanderBik, CC BY-SA 4.0
+- 32 music:orchestra: National Chamber Orchestra of Armenia.jpg, Սէրուժ Ուրիշեան (Serouj Ourishian), CC BY-SA 3.0
+- 33 music:organ: Neunkirchen am Brand Kirche Orgel-20210411-RM-155230.jpg, Ermell, CC BY-SA 4.0
+- 34 music:paganini: Paganini.jpeg, John Whittle (active in Preston, early 19th century), Public domain
+- 35 music:piaf: Piaf Harcourt 1946 2.jpg, Studio Harcourt, Public domain
+- 36 music:piano: Steinway Vienna 002.JPG, Gryffindor, CC BY-SA 3.0
+- 37 music:polonaise: Zbiór najulubieńszych polonezów.jpg, Hoesick, Ferdynand Wilhelm, Public domain
+- 38 music:prokofiev: Sergei Prokofiev circa 1918 over Chair Bain.jpg, Bain News Service, publisher, Public domain
+- 39 music:queen: Queen A Night At The Opera (1975 Elektra publicity photo 02).jpg, Koh Hasebe; Distributed by Elektra Records, Public domain
+- 40 music:rachmaninoff: Sergei Rachmaninoff, pianist (SAYRE 1608) (restored).jpg, Kubey-Rembrandt Studios, Public domain
+- 41 music:rimsky: Rimsky-Korsakov Serow crop.png, Valentin Serov, Public domain
+- 42 music:samba: Originais do Samba.tif, UnknownUnknown, Public domain
+- 43 music:sax: Eight saxophone sizes smaller.png, Jonathanischoice, CC BY 4.0
+- 44 music:shostakovich: Композитор Дмитрий Дмитриевич Шостакович.jpg, Unknown authorUnknown author, Public domain
+- 45 music:silence: Berlin- Grand piano at the main hall stage in the Konzerthaus - 4189.jpg, Jorge Royan, CC BY-SA 3.0
+- 46 music:sitar: Sitar, late 19th Century.jpg, unknown, MET museum, CC0
+- 47 music:steelpan: Steelpan Instruments at Trinidad and Tobago Carnival.jpg, Kip1234, CC BY-SA 4.0
+- 48 music:strauss: Johann Strauss II by Fritz Luckhardt 3-4 crop.jpg, Fritz Luckhardt / Adam Cuerden, Public domain
+- 49 music:stravinsky: Igor Stravinsky LOC 32392u.jpg, George Grantham Bain Collection, Public domain
+- 50 music:sukiyaki: Kyu sakamoto.png, Kyu9, Public domain
+- 51 music:synthesizer: R.A.Moog minimoog 2.jpg, glacial23, CC BY-SA 2.0
+- 52 music:tango: Tango dancers in Montevideo.png, Coquimbo58, CC BY-SA 4.0
+- 53 music:tchaikovsky: Tchaikovsky by Reutlinger (cropped).jpg, Émile Reutlinger, Public domain
+- 54 music:tempo: Metronome Nikko.jpg, Vincent Quach (Invincible), CC BY-SA 3.0
+- 55 music:theremin: Etherwave Theremin Kit.jpg, Hutschi, CC BY-SA 3.0
+- 56 music:verdi: Giuseppe Verdi by Ferdinand Mulnier BW.jpg, Ferdinand Mulnier, Public domain
+- 57 music:vinyl: Vinilos distintos tamaños.jpg, Banfield, CC BY-SA 3.0
+- 58 music:violin: Violin VL100.png, Just plain Bill, CC0
+- 59 music:vivaldi: Vivaldi.jpg, Unidentified painter, Public domain
+- 60 music:vysotsky: Владимир Высоцкий - портрет (cropped).jpg, Unknown authorUnknown author, CC BY 4.0
+- 61 music:wagner: RichardWagner.jpg, Franz Hanfstaengl, Public domain
+- 62 music:waltz: Phenakistoscope 3g07690d.gif, unknown author, CC BY-SA 2.5
