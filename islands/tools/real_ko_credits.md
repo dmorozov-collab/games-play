@@ -27,6 +27,7 @@
 - 25 cook:ceviche: Ceviche peruano es inscrita en la Lista Representativa de Patrimonio Cultural Inmaterial de la Humanidad - 53381967964.jpg, MINISTERIO DE LA PRODUCCIÓN - PRODUCE, Public domain
 - 26 cook:feijoada: Feijoada à brasileira -02.jpg, Bradleyzm, CC BY-SA 4.0
 - 27 dino:goseong: GoseongJin15.jpg, Dittwjfsdgkvkdjg, CC BY-SA 3.0
+- 28 hist:gojoseon: Liaoning-type bronze dagger.National Museum of Korea.jpg, Prof. Gary Lee Todd, CC BY-SA 4.0
 - 29 hist:goindol: Dolmen at Ganghwa Island.jpg, Taewangkorea, CC BY-SA 4.0
 - 30 hist:gwanggaeto: 20230605 Stela for Gwanggaeto.jpg, Yumeto, CC BY-SA 4.0
 - 31 hist:eulji: 초등대한역사 제2편 10.jpg, Original: Jeong Inho
@@ -40,6 +41,7 @@ Transcription: History Net, National Institute of Korean History, Public domain
 - 37 hist:joan: Ingres coronation charles vii.jpg, Jean-Auguste-Dominique Ingres, Public domain
 - 38 hist:seondeok: Cheomseongdae Observatory under blue sky in Gyeongju South Korea.jpg, Basile Morin, CC BY-SA 4.0
 - 39 hist:jangbogo: Cheonghaejin jangdo.jpg, 완도군청, CC BY-SA 2.0 kr
+- 41 hist:wanggeon: Goryeo Celadon.jpg, The original uploader was Korea history at English Wikipedia., CC BY-SA 3.0
 - 42 hist:ganggamchan: 강감찬 장군 흉상.jpg, 공공누리, CC BY 4.0
 - 43 hist:palman: Tripitaka Koreana.jpg, Arian Zwegers
 derivative work: MrPanyGoff, CC BY 2.0
@@ -59,6 +61,8 @@ derivative work: MrPanyGoff, CC BY 2.0
 - 57 hist:hopae: Hopae.JPG, Eggmoon, CC BY-SA 3.0
 - 58 hist:sangpyeong: Sangpyeong Tongbo (常平通寳) - Ch'unch'on Township Military Office (春川管理營) Mother coin - Namchongcoin 01.jpg, The Ch'unch'on Township Military Office (春川管理營)., Public domain
 - 59 hist:bongsu: 함안 파산 봉수대.jpg, 문화재청 (공공누리 제1유형), CC BY-SA 4.0
+- 60 hist:amhaeng: 朝鲜青铜马牌3.jpg, 三猎, CC BY-SA 4.0
+- 61 hist:bobusang: Courant - Souvenir de Séoul, Corée-24b.jpg, Maurice Courant, Public domain
 - 62 hist:uigwe: Jinchan Uigwe about Chunaengjeon.jpg, Yearbook for Traditional Music
 
 Vol. 15, East Asian Musics (1983), pp. 71-88, Public domain
@@ -73,6 +77,7 @@ Vol. 15, East Asian Musics (1983), pp. 71-88, Public domain
 - 71 hist:yunbonggil: 尹奉吉.jpg, Unknown authorUnknown author, Public domain
 - 72 hist:hongbeomdo: Hong Beom-do 1921.jpg, Unknown authorUnknown author, Public domain
 - 73 hist:malmoi: 말의소리 (1914) - 우리 글의 가로 쓰는 익힘.jpg, 주시경 Chu Sigyŏng Ju Si-gyeong, Public domain
+- 74 hist:hamel: Hamel, Verhaal van het vergaan van het jacht de Sperwer (Hoetink, 1920) (page 28 crop).jpg, Creator:Hendrik Hamel, Public domain
 - 75 hist:munsundeuk: Korea-Heuksando Island-06.jpg, Gaël Chardon, CC BY-SA 2.0
 - 76 hist:cleopatra: Bust of Cleopatra VII - Altes Museum - Berlin - Germany 2017.jpg, José Luiz, Public domain
 - 77 hist:elizabeth1: Elizabeth I (Armada Portrait).jpg, Formerly attributed to George Gower, Public domain
@@ -105,9 +110,14 @@ Vol. 15, East Asian Musics (1983), pp. 71-88, Public domain
 - 105 lit:kongjwi: Korean traditional shoes-01.jpg, by Nicole Cho (nchoz) at Flickr, CC BY-SA 2.0
 - 106 lit:guunmong: The Cloud Dream of the Nine in museum.jpg, Salamander724, Public domain
 - 107 lit:kimsiseup: Kim Si-seup.jpg, Unknown authorUnknown author, Public domain
+- 108 lit:yeonam: Pak Chiwŏn Yeolha ilgi.jpg, Pak Chiwŏn, Public domain
 - 109 lit:samgukyusa: Memorabilia of the Three Kingdoms in museum.jpg, Salamander724, Public domain
+- 110 lit:hanjungnok: Myeongjeongjeon seen through the wooden Gate Hyehwamun at Changgyeonggung Palace in Seoul.jpg, Basile Morin, CC BY-SA 4.0
 - 111 lit:nanjung: 이순신 난중일기 및 서간첩 임진장초.jpg, Korean Cultural heritage Administration, Public domain
+- 112 lit:sijo: 청구영언(1).jpg, Jocelyndurrey, CC BY-SA 4.0
+- 113 lit:hwangjini: Pakyon Falls.jpg, John Pavelka from Austin, TX, USA, CC BY 2.0
 - 114 lit:dansimga: Jeong Mong-ju.jpg, Yi Han-cheol, Public domain
+- 115 lit:yunseondo: 세연정.jpg, 김은아, CC BY-SA 2.0 kr
 - 116 lit:jeongcheol: Geumgangjeondo.jpg, Jeong Seon, Public domain
 - 117 lit:seodongyo: Mireuksaji Stone Pagoda 20190505.png, Jjw, CC BY-SA 4.0
 - 118 lit:sonagi: Stepping stones across a stream at Taehwagang National Garden, Ulsan.jpg, Lin Xiangru, CC BY-SA 4.0
@@ -146,8 +156,10 @@ Vol. 15, East Asian Musics (1983), pp. 71-88, Public domain
 - 153 music:bts: BTS during a White House press conference May 31, 2022 (cropped).jpg, The White House, Public domain
 - 154 myth:dangun: 참성단 소사나무.jpg, Ssnm1015, CC BY-SA 4.0
 - 155 myth:dokkaebi: Ridge-end tile with demon face design, excavated from former temple site of Gapsansa temple, Gyeongju, Korea, Unified Silla dynasty, 600s-700s AD, clay - Tokyo National Museum - Tokyo, Japan - DSC08268.jpg, Daderot, Public domain
+- 156 myth:jumong: Goguryeo tomb mural.jpg, Unknown authorUnknown author, Public domain
 - 157 myth:sunmoon: Minhwa-Tiger and magpie-043.jpg, AnonymousUnknown author, Public domain
 - 158 myth:seonnyeo: Trundholm sun chariot animation.gif, National Museum of Denmark, CC BY-SA 2.5
+- 159 newyear:sebae: Korea-Bokjumeoni-01.jpg, by ~Mers, CC BY-SA 2.0
 - 160 newyear:tteokguk: Tteokguk 1.jpg, 해능, CC BY-SA 2.0 kr
 - 161 newyear:charye: Charye-sang, table setting for ancestor worship ceremony.jpg, Korea.net / Korean Culture and Information Service, CC BY-SA 2.0
 - 162 newyear:seolbim: Korea Spring of Insadong 23 (13326968084).jpg, Korea.net / Korean Culture and Information Service (Jeon Han), CC BY-SA 2.0
@@ -156,6 +168,7 @@ Vol. 15, East Asian Musics (1983), pp. 71-88, Public domain
 - 165 newyear:yut: Yut-nori.jpg, 국립국어원, CC BY-SA 2.0 kr
 - 166 newyear:yeon: Shield-shaped Kite(Bangpaeyeon) and Kite Reel, Jegi (2).jpg, 고려, CC BY 4.0
 - 167 newyear:jegi: Joie de vivre and optimism in public life.jpg, Matthias Schubert, CC BY-SA 4.0
+- 168 newyear:tti: Zodiac goat GNM Gyeongju 236.jpg, Marie-Lan Taÿ Pamart, Public domain
 - 169 newyear:yagwang: Korean jipsin, partially woven soles, 1981, rice straw - Bata Shoe Museum - DSC00385.JPG, Daderot, CC0
 - 170 newyear:daeboreum: Korea-Daeboreumnal-Full Moon Festival-05.jpg, hojusaram, CC BY-SA 2.0
 - 171 newyear:xmaskorea: Christmas Festival at Cheonggyecheon.jpg, Christian Bolz, CC BY-SA 4.0

@@ -143,9 +143,11 @@
 - 142 newyear:hatsumode: Hatsumōde in Inuyama Naritasan No - 4.jpg, KKPCW, CC BY-SA 4.0
 - 143 newyear:osechi: Japanese Osechi.jpg, unknown author, Public domain
 - 144 newyear:otoshidama: Otoshidama. (2156745461).jpg, John Nakamura Remy, CC BY-SA 2.0
+- 145 newyear:nengajo: New year greeting card with photograph of Musa basjoo in Taichu.jpg, Unknown authorUnknown author, Public domain
 - 146 newyear:kagamimochi: Kagami-mochi.jpg, Flickr.com user "tanakawho", CC BY 2.0
 - 147 newyear:kadomatsu: Kadomatsu in Tokyo area - Jan 2020 various 01 16 00 281000.jpeg, Nesnad, CC BY 4.0
 - 148 newyear:takoage: Kite Flying by Suzuki Harunobu (鈴木 春信).jpg, Suzuki Harunobu, Public domain
+- 149 newyear:hatsuyume: Takarabune by Hiroshige.png, Utagawa Hiroshige, Public domain
 - 150 newyear:shichifukujin: Shichifukujin by Minzan-Ethno BHM 1995.266.49-P6141072-gradient.jpg, Rama, CC BY-SA 3.0 fr
 - 151 newyear:nanakusa: Nanakusa gayu on Nanakusa no sekku.jpg, Blue Lotus, CC BY 2.0
 - 152 newyear:eto: Japanese Snow Monkey (Macaque) Mother Grooms Her Young.jpg, Rocktendo &amp; Adam Gman, CC BY-SA 4.0
@@ -153,6 +155,7 @@
 - 154 newyear:xmasjapan: Christmas tree illumination Yurakucho Ginza Tokyo 2021.jpg, ウィキ太郎(WikiTaro), Public domain
 - 155 newyear:timessquare: Times Square New Year's Eve 2023 Numbers Ball drop (52579475286).jpg, Anthony Quintano from Mount Laurel, United States, CC BY 2.0
 - 156 newyear:toshikoshi: Toshikosi-soba20111231.jpg, ぷいぷい, CC BY-SA 3.0
+- 157 newyear:osoji: NDL1304503 （十二月煤掃）.jpg, 一陽斎,十返舎一九, Public domain
 - 158 newyear:toji: このところ何日間かずっと柚子湯.jpg, Nori Norisa, CC BY 2.0
 - 159 newyear:namahage: Namahage.jpg, kanegen, CC BY 2.0
 - 160 newyear:kasajizo: Buddhas or Jizo sitting statues in the snow of Japan (1912 by Elstner Hilton).jpg, A.Davey from Portland, Oregon, EE UU, CC BY 2.0
