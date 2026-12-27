@@ -1,0 +1,62 @@
+# Pictures of shared cards, deck earth (img/common/earth.webp)
+
+- 0 earth:age: Zircon-dtn1a.jpg, Robert M. Lavinsky, CC BY-SA 3.0
+- 1 earth:amazon: Amazon River ESA387332.jpg, European Space Agency, CC BY-SA 3.0 igo
+- 2 earth:andes: Panoramic view Andes-Chile.jpg, Diego Delso, CC BY-SA 3.0
+- 3 earth:angel: SaltoAngel1.jpg, Rich Childs, CC BY 2.0
+- 4 earth:antarcticdesert: AA bedrock surface.4960.tif, NASA Goddard's Scientific Visualization Studio, Public domain
+- 5 earth:atacama: Atacama.png, NASA, Public domain
+- 6 earth:atoll: Tetiaroa from sky.JPG, Supertoff, CC BY-SA 3.0
+- 7 earth:baikal: Baikal.A2001296.0420.250m-NASA.jpg, Jacques Descloitres, MODIS Land Rapid Response Team, NASA/GSFC, Public domain
+- 8 earth:barringer: Meteor Crater - Arizona.jpg, National Map Seamless Server, Public domain
+- 9 earth:bogs: Lauhanvuori suo.jpg, Roquai, Public domain
+- 10 earth:caspian: Caspian Sea from orbit.jpg, Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC, Public domain
+- 11 earth:clouds: ISS-40 Thunderheads near Borneo.jpg, NASA/Expedition 40 crew member, Public domain
+- 12 earth:coal: Bituminous Coal.JPG, Amcyrus2012, CC BY 4.0
+- 13 earth:congo: Aerial view of the Congo River near Kisangani.jpg, MONUSCO/Myriam Asmani, CC BY-SA 2.0
+- 14 earth:core: Earth Inner Core.png, K12K12K12, CC BY-SA 4.0
+- 15 earth:crust: Earth Internal Structure.svg, IsadoraofIbiza, CC BY 3.0
+- 16 earth:deathvalley: Death Valley from space.JPG, NASA, Public domain
+- 17 earth:dunes: Barchan.jpg, unknown author, CC BY-SA 3.0
+- 18 earth:equator: Uganda Equator at Kikorongo equator line in Kasese District 01.jpg, B722N, CC BY-SA 4.0
+- 19 earth:fjord: Geirangerfjord (6-2007).jpg, Frédéric de Goldschmidt www.frederic.net, CC BY 2.5
+- 20 earth:fog: A drop of dew on a clover.jpg, MilkyWay's Stars, CC0
+- 21 earth:galapagos: Lobo marino (Zalophus californianus wollebaeki), Punta Pitt, isla de San Cristóbal, islas Galápagos, Ecuador, 2015-07-24, DD 11.JPG, Diego Delso, CC BY-SA 4.0
+- 22 earth:grandcanyon: Canyon River Tree (165872763).jpeg, Lennart Sikkema, CC BY 3.0
+- 23 earth:greenwich: Greenwich observatory laser.jpg, en:User:Markhamilton, Public domain
+- 24 earth:himalaya: Himalayas and allied ranges NASA Landsat showing the eight thousanders, annotated with major rivers.jpg, NASA Landsat image, Public domain
+- 25 earth:hurricane: Dramatic Views of Hurricane Florence from the International Space Station From 9 12 (42828603210) (cropped).jpg, NASA/Goddard Space Flight Center, CC BY 2.0
+- 26 earth:iceberg: Iceberg in the Arctic with its underside exposed.jpg, AWeith, CC BY-SA 4.0
+- 27 earth:iceland: Þórsmörk Eyjafjallajökull 1 Iceland (cropped).jpg, TommyBee, Public domain
+- 28 earth:jetstream: Jet stream clouds south of Cape Blanc, north Atlantic coast of Africa photographed by TIROS VIII (2268-162).jpg, NOAA, Public domain
+- 29 earth:kilimanjaro: Kilimanjaro from Amboseli.jpg, Sergey Pesterev, CC BY-SA 4.0
+- 30 earth:krakatoa: Krakatoa eruption lithograph.jpg, Lithograph: Parker &amp; Coward, Britain;, Public domain
+- 31 earth:lava: Teidepumice.jpg, User MPF on en.wikipedia, CC BY-SA 3.0
+- 32 earth:madagascar: Adansonia grandidieri Pat Hooper.jpg, Pat Hooper from Chicago, IL, USA, CC BY-SA 2.0
+- 33 earth:magfield: Aurora borealis over Eielson Air Force Base, Alaska.jpg, United States Air Force photo by Senior Airman Joshua Strang, Public domain
+- 34 earth:maunakea: Mauna Kea from the ocean.jpg, Vadim Kurland, CC BY 2.0
+- 35 earth:mercator: Gerardus Mercator 3.jpg, Frans Hogenberg, Public domain
+- 36 earth:mohs: Mohssche-haerteskala hg.jpg, Hannes Grobe, CC BY 3.0
+- 37 earth:monsoon: Monsoon clouds near Nagercoil.jpg, w:user:PlaneMad, CC BY-SA 3.0
+- 38 earth:naica: Cristales cueva de Naica.JPG, Alexander Van Driessche, CC BY 3.0
+- 39 earth:niagara: 3Falls Niagara.jpg, Saffron Blaze, CC BY-SA 3.0
+- 40 earth:opal: Opal-53714.jpg, Robert M. Lavinsky, CC BY-SA 3.0
+- 41 earth:oymyakon: Oymyakon - 190228 DSC 5642.jpg, Ilya Varlamov, CC BY-SA 4.0
+- 42 earth:paricutin: Paricutin.jpg, Karla Yannín Alcázar Quintero (photographer), CC BY 2.0
+- 43 earth:permafrost: Circum-Arctic Map of Permafrost and Ground Ice Conditions.png, Brown, J., O.J. Ferrians, Jr., J.A. Heginbottom, and E.S. Melnikov. 1998, revised February 2001. Circum-arctic map of pe, Public domain
+- 44 earth:plates: Tectonic plates (2022).svg, M.Bitton, CC BY-SA 3.0
+- 45 earth:polarnight: Aurora australis and Milky Way seen over NOAA Atmospheric Research Observatory at South Pole Station (19771223522).jpg, NOAA Photo Library, Public domain
+- 46 earth:ringoffire: Pacific Ring of Fire.svg, Gringer (talk) 23:52, 10 February 2009 (UTC), Public domain
+- 47 earth:ruby: Corundum-215330.jpg, Robert M. Lavinsky, CC BY-SA 3.0
+- 48 earth:sahara: Sahara real color.jpg, Project Apollo Archive, Public domain
+- 49 earth:seasons: ChangingSeasons NH 01.png, NOAA Office of Education, Public domain
+- 50 earth:sinkhole: 07 Imotski Crveno Jezero (1).jpg, Peter1936F, CC BY-SA 4.0
+- 51 earth:snowflake: Snowflake (lumehelves).jpg, Janek Lass, CC BY 4.0
+- 52 earth:socotra: Dragonblood tree in Socotra 2.jpg, Alex38, CC BY 4.0
+- 53 earth:sondoong: Son Doong Cave 5.jpg, Doug Knuth from Woodstock, IL, CC BY-SA 2.0
+- 54 earth:stalactite: Labeled speleothems.jpg, Dave Bunnell / Under Earth Images, CC BY-SA 2.5
+- 55 earth:surtsey: Surtsey eruption 1963.jpg, Howell Williams, NOAA, Public domain
+- 56 earth:timezones: World Time Zones Map.svg, Heitordp, Public domain
+- 57 earth:titicaca: Peruvian fishing boats.jpg, Roy &amp; Danielle, CC BY 2.0
+- 58 earth:tunguska: Tunguska Ereignis-1.jpg, Leonid Kulik, the expedition to the Tunguska event, Public domain
+- 59 earth:uyuni: 20170809 Bolivia 1521 Uyuni sRGB (37926739616).jpg, Dan Lundberg, CC BY-SA 2.0
