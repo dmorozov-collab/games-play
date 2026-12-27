@@ -1,0 +1,47 @@
+# Pictures of shared cards, deck newyear (img/common/newyear.webp)
+
+- 0 newyear:advent: Adventskranz Dettelbach3.jpg, Medusahead, CC0
+- 1 newyear:aurora: Aurora borealis over Eielson Air Force Base, Alaska.jpg, United States Air Force photo by Senior Airman Joshua Strang, Public domain
+- 2 newyear:balls: Glass christmas tree ornament steam locomotive.jpg, JanSuchy, Public domain
+- 3 newyear:bear: Ursus arctos syriacus.jpg, unknown author, CC BY-SA 3.0
+- 4 newyear:brazil: Reveillon Copacabana.jpg, ClaudinhaBR, CC BY-SA 4.0
+- 5 newyear:carnival: Venice Carnival - Masked Lovers (2010).jpg, Frank Kovalchek from Anchorage, Alaska, USA, CC BY 2.0
+- 6 newyear:charliebrown: Christmas tree in a small ring.jpg, Sasipriya Narayanaswamy, CC BY-SA 4.0
+- 7 newyear:charodei: Snowy winter forest (36038691584).jpg, Hannes Flo from Austria, CC BY 2.0
+- 8 newyear:chimes: MoscowKremlinClock.JPG, Simm, CC BY-SA 3.0
+- 9 newyear:china: Kung Hei Fat Choi! (6834861529).jpg, Michael Elleray from England, United Kingdom, CC BY 2.0
+- 10 newyear:crunch: Footprints in my front yard with fresh snow.jpg, Boeing747Pilot, CC0
+- 11 newyear:daiku: The Premiere of Symphony No. 9.jpg, Carl Offterdinger, Public domain
+- 12 newyear:eggnog: Eggnog2.jpg, Dinner Series, CC BY 2.0
+- 13 newyear:fireworks: New Year's Eve on Sydney Harbour.jpg, Rob Chandler, CC BY-SA 2.0
+- 14 newyear:frost: Почтовая открытка СССР "С Новым годом", худ. В. Павлова, 1990, лицевая сторона.png, Ministry of Communications of the Soviet Union, Public domain
+- 15 newyear:germany: Berlin, Brandenburg Tor - S. Silvester 2010.jpg, Ricky7524, CC BY-SA 3.0
+- 16 newyear:grapes: Real Casa de Correos - 03.jpg, Carlos Delgado, CC BY-SA 3.0
+- 17 newyear:grinch: House decorated for Christmas, Dordogne (1).jpg, Cjp24, CC BY-SA 4.0
+- 18 newyear:homealone: House with a Christmas wreath in winter, Vieux-Limoilou, Quebec City.jpg, Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0
+- 19 newyear:irony: Apartment buildings in Yasenevo Moscow.jpg, Themidget17, CC BY-SA 4.0
+- 20 newyear:japan: Osuzyoyanokane.jpg, まるゆ, CC BY-SA 3.0
+- 21 newyear:jinglebells: Sleigh Bells.jpg, Richard Wheeler at en.wikipedia, CC BY-SA 3.0
+- 22 newyear:joulupukki: Santa Claus Village.jpg, Floppyjb, CC BY-SA 4.0
+- 23 newyear:kohaku: NHK-Hall 2016.jpg, Kakidai, CC BY-SA 4.0
+- 24 newyear:lights: Christmas Lights and Bokeh.jpg, Thomas M Bishop, CC BY-SA 4.0
+- 25 newyear:months: Galanthus nivalis.jpg, unknown author, CC BY-SA 3.0
+- 26 newyear:morozko: Ivan Shishkin - Winter.JPG, Ivan Shishkin, Public domain
+- 27 newyear:nikolaus: Nikolausstiefel 2.jpg, HerzenSterneBrezeln, CC BY-SA 4.0
+- 28 newyear:nutcracker: Nutcrackers.jpg, Raul654, CC BY-SA 3.0
+- 29 newyear:oldny: New Year postcard (Russian Empire) 01.jpg, AnonymousUnknown author, Public domain
+- 30 newyear:olivier: Салат Оливье 03.jpg, Pannet, CC BY-SA 4.0
+- 31 newyear:oymyakon: Oymyakon - 190228 DSC 5642.jpg, Ilya Varlamov, CC BY-SA 4.0
+- 32 newyear:peter: Inconnu d'après J.-M. Nattier, Portrait de Pierre Ier (musée de l’Ermitage).jpg, Attributed to Jean-Marc Nattier, Public domain
+- 33 newyear:polarnight: Aurora australis and Milky Way seen over NOAA Atmospheric Research Observatory at South Pole Station (19771223522).jpg, NOAA Photo Library, Public domain
+- 34 newyear:santa: Merry Old Santa Claus by Thomas Nast.jpg, Thomas Nast, Public domain
+- 35 newyear:scotland: EdinburghNYE.jpg, Robbie Shade, CC BY 2.0
+- 36 newyear:scrooge: Charles Dickens-A Christmas Carol-Cloth-First Edition 1843.jpg, Charles Dickens, Photographer: Heritage Auctions, Inc. Dallas, Texas, Public domain
+- 37 newyear:seal: First Christmas Seal, Denmark, 1904.jpg, Julemærkefonden, Danish Christmas Seal Foundation, 1904, Public domain
+- 38 newyear:snowflake: SnowflakesWilsonBentley.jpg, Wilson Bentley, Public domain
+- 39 newyear:snowqueen: Rudolf Koivu - Lumikuningatar.jpg, Rudolf Koivu, Public domain
+- 40 newyear:solstice: Stonehege (2148722919) (cropped).jpg, Vicky WJ from Brighton, UK, CC BY 2.0
+- 41 newyear:tangerine: TangerineFruit.jpg, Barfooz (Brent Ramerth), CC BY-SA 3.0
+- 42 newyear:tree: A1 Christmas Tree photo.jpg, William Warby, CC BY 2.0
+- 43 newyear:xmas7: Marché de Noël de la place Rouge et magasin Goum (1).jpg, Gzen92, CC BY-SA 4.0
+- 44 newyear:yolochka: Forest in snow, Ehrenbach.jpg, Gerda Arendt, CC BY-SA 4.0

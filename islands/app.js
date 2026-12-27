@@ -454,10 +454,18 @@
     if (i === undefined || !ART.cards_real) return null;
     return '<span class="pic real ' + cls + '" style="background-image:url(' + ART.cards_real + ');background-size:600% 600%;background-position:' + (i % 6) / 5 * 100 + '% ' + Math.floor(i / 6) / 5 * 100 + '%"></span>';
   }
+  // shared cards without a drawn picture: a real one from data/common.json ({ deck: { sheet, cols, items } }), the same in every set
+  let COMMON = null;
+  function commonPic(key, cls) {
+    const c = COMMON && COMMON[key.split(':')[0]], u = c && c.items[key];
+    if (u == null) return null;
+    const n = c.cols, k = n > 1 ? n - 1 : 1;
+    return '<span class="pic real ' + cls + '" style="background-image:url(' + c.sheet + ');background-size:' + n * 100 + '% ' + n * 100 + '%;background-position:' + (u % n) / k * 100 + '% ' + Math.floor(u / n) / k * 100 + '%"></span>';
+  }
   function pic(deck, id, cls, emo) {
     const real = realPic(deck + ':' + id, cls); if (real) return real;
     const sp = SPRITES[deck], i = FIDX[deck + ':' + id];
-    if (!sp || !ART[sp.key] || i === undefined || i >= (sp.n || sp.cols * sp.rows)) return emo; // cards added after the sheet was drawn (n cells): emoji
+    if (!sp || !ART[sp.key] || i === undefined || i >= (sp.n || sp.cols * sp.rows)) return commonPic(deck + ':' + id, cls) || emo; // cards added after the sheet was drawn (n cells): a common picture or the emoji
     const x = (i % sp.cols) / (sp.cols - 1) * 100, y = Math.floor(i / sp.cols) / (sp.rows - 1) * 100;
     return '<span class="pic ' + cls + '" style="background-image:url(' + ART[sp.key] + ');background-size:' + sp.cols * 100 + '% ' + sp.rows * 100 + '%;background-position:' + x + '% ' + y + '%"></span>';
   }
@@ -2792,7 +2800,7 @@
   async function boot() {
     app.innerHTML = _t('<div class="screen" style="justify-content:center;align-items:center"><div class="title">Острова знаний</div><div class="sub">загрузка…</div></div>');
     const get = (u) => fetch(u).then((r) => r.json());
-    const [c, l, sp, an, li, hi, ar, sc, dn, spo, rd, tl, gl, oc, bo, iv, tr, qu] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get(dataPath('space')).catch(() => null), get(dataPath('animals')).catch(() => null), get(dataPath('lit')).catch(() => null), get(dataPath('hist')).catch(() => null), get(dataPath('art')).catch(() => null), get(dataPath('science')).catch(() => null), get(dataPath('dino')).catch(() => null), get(dataPath('sport')).catch(() => null), get(dataPath('riddles')).catch(() => ({ riddles: [] })), get(dataPath('timeline')).catch(() => ({ events: [] })), get(dataPath('gallery')).catch(() => ({ paintings: [] })), get(dataPath('ocean')).catch(() => null), get(dataPath('body')).catch(() => null), get(dataPath('inv')).catch(() => null), get(dataPath('truth')).catch(() => ({ facts: [] })), get(dataPath('quotes')).catch(() => ({ quotes: [] })), get(dataPath('why')).then((w) => (WHY = w.why || {})).catch(() => null), (window.XL ? get(dataPath('real')).then((r) => (REAL_EN = r)).catch(() => null) : null), resolveArt()]);
+    const [c, l, sp, an, li, hi, ar, sc, dn, spo, rd, tl, gl, oc, bo, iv, tr, qu] = await Promise.all([get('data/countries.json'), get('data/islands.json'), get(dataPath('space')).catch(() => null), get(dataPath('animals')).catch(() => null), get(dataPath('lit')).catch(() => null), get(dataPath('hist')).catch(() => null), get(dataPath('art')).catch(() => null), get(dataPath('science')).catch(() => null), get(dataPath('dino')).catch(() => null), get(dataPath('sport')).catch(() => null), get(dataPath('riddles')).catch(() => ({ riddles: [] })), get(dataPath('timeline')).catch(() => ({ events: [] })), get(dataPath('gallery')).catch(() => ({ paintings: [] })), get(dataPath('ocean')).catch(() => null), get(dataPath('body')).catch(() => null), get(dataPath('inv')).catch(() => null), get(dataPath('truth')).catch(() => ({ facts: [] })), get(dataPath('quotes')).catch(() => ({ quotes: [] })), get(dataPath('why')).then((w) => (WHY = w.why || {})).catch(() => null), (window.XL ? get(dataPath('real')).then((r) => (REAL_EN = r)).catch(() => null) : null), resolveArt(), get('data/common.json').then((r) => (COMMON = r)).catch(() => null)]);
     RIDDLES = rd.riddles; TRUTH = tr.facts; QUOTES = qu.quotes; EVENTS = tl.events; GALLERY = gl.paintings.map((x, i) => Object.assign(x, { idx: i })).filter((x) => !x.n || galCell(x)[0]);
     LIST = c.countries; LIST.forEach((x) => (COUNTRIES[x.id] = x));
     // English set: same countries, same questions; disputed capitals stay out as in the Russian set
