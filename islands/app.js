@@ -134,7 +134,7 @@
   const XP_CORRECT = 10, XP_COMBO = 5, XP_LESSON = 20, XP_DAILY = 50;
   const SRS_DAYS = [1, 3, 7, 14, 30];
   const DAY = 86400000;
-  // each content set keeps its own progress; the first start of the English set takes level, goal and purchase from the Russian one
+  // each content set keeps its own progress; the first start of a set takes over the progress of the set played most (takeOver)
   const KEY = XL ? 'islands.v1.' + LANG : 'islands.v1';
   const TEST = /test/.test(location.hash);
   const LADDER_XP = [10, 20, 30, 50, 100, 150, 200, 250, 300, 500, 600, 700, 800, 900, 1000];
@@ -148,11 +148,35 @@
   // ---------- storage ----------
   function load() {
     try {
-      let raw = localStorage.getItem(KEY);
-      if (!raw && XL) { const ru = JSON.parse(localStorage.getItem('islands.v1') || 'null'); if (ru) raw = JSON.stringify({ xp: ru.xp || 0, goal: ru.goal || 50, noAds: !!ru.noAds, lessonsDone: ru.lessonsDone || 0, days: ru.days || {}, unlockV: ru.unlockV, kept: ru.kept }); }
-      return Object.assign(fresh(), JSON.parse(raw || '{}'));
+      const raw = localStorage.getItem(KEY);
+      return Object.assign(fresh(), raw ? JSON.parse(raw) : takeOver());
     }
     catch (e) { return fresh(); }
+  }
+  // First start of a set (the phone's language got its own set after an update, or the player changed it in the Profile):
+  // everything that does not depend on the texts comes from the set with the most experience. That set's own save is
+  // only read. Lessons, cards to review and crowns wait in «carry»: they need the loaded lessons (applyCarry).
+  function takeOver() {
+    const saves = Object.keys(LANG_NAMES).filter((l) => l !== LANG).map((l) => {
+      try { return JSON.parse(localStorage.getItem(l === 'ru' ? 'islands.v1' : 'islands.v1.' + l) || 'null'); } catch (e) { return null; }
+    }).filter(Boolean);
+    if (!saves.length) return {};
+    const from = saves.reduce((a, b) => ((b.xp || 0) > (a.xp || 0) ? b : a));
+    const { stars, srs, crowns, truthSeen, linkDuels, carry, ...rest } = from;
+    return Object.assign(rest, { noAds: saves.some((x) => x.noAds), carry: carry || { stars, srs, crowns } });
+  }
+  // a lesson counts as passed in the new set when most of its cards are the ones the player has learned;
+  // lessons about the country itself (literature, history…) stay new
+  function applyCarry() {
+    const c = state.carry; if (!c) return;
+    const stars = c.stars || {}, srs = c.srs || {}, SAME = ['flags', 'capitals', 'geo', 'money', 'bigger', 'math'];
+    Object.keys(srs).forEach((k) => { if (validKey(k) && !state.srs[k]) state.srs[k] = srs[k]; });
+    Object.keys(LESSONS).forEach((d) => LESSONS[d].forEach((les, i) => {
+      const k = d + ':' + i; if (!stars[k]) return;
+      if (SAME.includes(d) || les.items.filter((id) => srs[d + ':' + id]).length * 3 >= les.items.length * 2) state.stars[k] = Math.max(state.stars[k] || 0, stars[k]);
+    }));
+    Object.keys(c.crowns || {}).forEach((d) => { if (islandDone(d)) crowns()[d] = c.crowns[d]; });
+    delete state.carry; save();
   }
   function fresh() {
     return { xp: 0, stars: {}, srs: {}, lessonsDone: 0, days: {}, goal: 50, ach: {}, daily: {}, ladderBest: 0,
@@ -841,7 +865,7 @@
     const ev = eventNow();
     if (ev) {
       const done = islandDone(ev.id), got = (state.ach || {})[ev.ach];
-      const eb = $('<button class="ev-banner"><span class="ev-e">' + ev.e + '</span><span><b>' + esc(ev.name) + '</b><small>' + (got ? _t('Образ получен ✓ · ') : '') + _t('ещё ') + eventDaysLeft(ev) + ' ' + plural(eventDaysLeft(ev), _t('день'), _t('дня'), _t('дней')) + '</small></span><i>›</i></button>');
+      const eb = $('<button class="ev-banner"><span class="ev-e">' + ev.e + '</span><span><b>' + esc(ev.name) + '</b><small>' + (got ? _t('Образ получен ✓ · ') : '') + _t('ещё ') + eventDaysLeft(ev) + (L10N.yr ? '' : ' ') + plural(eventDaysLeft(ev), _t('день'), _t('дня'), _t('дней')) + '</small></span><i>›</i></button>');
       eb.onclick = () => renderIsland(EVENT_ISL(ev));
       if (!done && !got) eb.classList.add('pulse');
       const hd = app.querySelector('.hud'); hd.classList.add('with-ev'); hd.appendChild(eb);
@@ -918,7 +942,7 @@
     let firstOpen = null;
     lessons.forEach((les, i) => {
       const done = state.stars[isl.id + ':' + i] || 0;
-      const unlocked = i === 0 || (state.stars[isl.id + ':' + (i - 1)] || 0) > 0;
+      const unlocked = i === 0 || done > 0 || (state.stars[isl.id + ':' + (i - 1)] || 0) > 0;
       const icons = les.items.map((id) => T[isl.id].icon(id)).join('');
       const title = les.title ? '<span class="ltitle">' + esc(les.title) + '</span>' : '';
       const row = $('<button class="lesson-row ' + (unlocked ? '' : 'locked') + '"><span class="num">' + (unlocked ? i + 1 : '🔒') + '</span><span class="flags">' + title + icons + '</span><span class="stars">' + starsHtml(done) + '</span></button>');
@@ -1858,22 +1882,29 @@
 
   // ---------- seasonal events (by calendar, every year) ----------
   const SEASON_EVENTS = [
-    { id: 'newyear', name: _t('Новогодний остров'), e: '🎄', from: XL ? [12, 1] : [12, 15], to: L10N.to || (XL ? [1, 6] : [1, 14]), until: L10N.until, art: 'ev_newyear', reward: 'frost', rewardName: _t('Дед Мороз'), ach: 'nyAll' },
+    { id: 'newyear', name: _t('Новогодний остров'), e: '🎄', from: XL ? [12, 1] : [12, 15], to: L10N.to || (XL ? [1, 6] : [1, 14]), get until() { return L10N.untilOf ? L10N.untilOf(eventEnd(this, new Date())) : L10N.until; }, art: 'ev_newyear', reward: 'frost', rewardName: _t('Дед Мороз'), ach: 'nyAll' },
   ];
   const FORCE_EVENT = /event/.test(location.hash);
+  // the end may differ from year to year (Seollal follows the Moon): ev.to is then a function of the year.
+  // eventEnd: last day of the event that is on, or comes next, on the date d
+  const evTo = (ev, y) => (typeof ev.to === 'function' ? ev.to(y) : ev.to);
+  function eventEnd(ev, d) {
+    const at = (y) => { const [m, n] = evTo(ev, y); return new Date(y, m - 1, n, 23, 59, 59); };
+    const end = at(d.getFullYear());
+    return end < d ? at(d.getFullYear() + 1) : end;
+  }
   function eventAt(d) {
     const v = (d.getMonth() + 1) * 100 + d.getDate();
     return SEASON_EVENTS.find((ev) => {
       if (!LESSONS[ev.id]) return false;
-      const a = ev.from[0] * 100 + ev.from[1], b = ev.to[0] * 100 + ev.to[1];
+      const to = evTo(ev, d.getFullYear()), a = ev.from[0] * 100 + ev.from[1], b = to[0] * 100 + to[1];
       return a <= b ? v >= a && v <= b : v >= a || v <= b;
     }) || null;
   }
   const eventNow = () => eventAt(new Date()) || (FORCE_EVENT ? SEASON_EVENTS.find((ev) => LESSONS[ev.id]) || null : null);
   function eventDaysLeft(ev) {
-    const now = new Date(); let end = new Date(now.getFullYear(), ev.to[0] - 1, ev.to[1], 23, 59, 59);
-    if (end < now) end = new Date(now.getFullYear() + 1, ev.to[0] - 1, ev.to[1], 23, 59, 59);
-    return Math.max(1, Math.ceil((end - now) / DAY));
+    const now = new Date();
+    return Math.max(1, Math.ceil((eventEnd(ev, now) - now) / DAY));
   }
   const EVENT_ISL = (ev) => ({ id: ev.id, name: ev.name, unlock: 1, event: ev });
 
@@ -1966,7 +1997,7 @@
     const st = SEASON_TIERS.map((x) => '<span class="' + (g.season.pts >= x[0] ? 'on' : '') + '">' + x[2] + ' ' + x[0] + '</span>').join('');
     const cups = tournCups();
     const play = g.triesLeft > 0 ? _t('<button class="btn primary" data-play>Играть · попыток сегодня: ') + g.triesLeft + '</button>' : (S.extra === today() ? _t('<div class="sub">Попытки на сегодня кончились. Возвращайся завтра!</div>') : _t('<button class="btn c2" data-extra>Ещё попытка за рекламу <small>(AD)</small></button>'));
-    const scr = sky($(_t('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">🏟️ Турнир недели</div></div><div class="league"><div class="card facts" style="font-size:15px">Тема недели: <b>') + esc(themeName(g.theme)) + _t('</b>. Уровень: <b>') + tournLevel(g.S.tier).name + _t('</b> (по твоей лиге). ') + TOURN_N + _t(' вопросов, на каждый ') + TOURN_SEC + _t(' секунд: чем быстрее верный ответ, тем больше очков. В зачёт идёт лучшая попытка. До конца недели: ') + g.daysLeft + ' ' + plural(g.daysLeft, _t('день'), _t('дня'), _t('дней')) + '.<br><small>' + _t('Призы (по твоей лиге): 🏆 ') + tournPrize(1, S.tier) + _t(' опыта, 🥈 ') + tournPrize(2, S.tier) + ', 🥉 ' + tournPrize(3, S.tier) + _t(', 4–5 место ') + tournPrize(4, S.tier) + _t(', остальным ') + tournPrize(10, S.tier) + '.</small></div>' + play + '<div class="card ltable">' + rows + _t('</div><div class="card season"><div class="sub" style="text-align:left">Сезон «') + esc(seasonName(g.season.k)) + '»: <b>' + g.season.pts + _t('</b> очков</div><div class="tiers">') + st + _t('</div><div class="sub" style="text-align:left;font-size:12px">Очки сезона дают места в турнирах: 1 место 10, 2 место 7, 3 место 5. В конце месяца — звание сезона и опыт.<br>Твои кубки: 🏆 ') + cups[0] + ' · 🥈 ' + cups[1] + ' · 🥉 ' + cups[2] + '</div></div></div></div>'));
+    const scr = sky($(_t('<div class="screen"><div class="topbar"><button class="iconbtn">‹</button><div class="title" style="flex:1;margin:0">🏟️ Турнир недели</div></div><div class="league"><div class="card facts" style="font-size:15px">Тема недели: <b>') + esc(themeName(g.theme)) + _t('</b>. Уровень: <b>') + tournLevel(g.S.tier).name + _t('</b> (по твоей лиге). ') + TOURN_N + _t(' вопросов, на каждый ') + TOURN_SEC + _t(' секунд: чем быстрее верный ответ, тем больше очков. В зачёт идёт лучшая попытка. До конца недели: ') + g.daysLeft + (L10N.yr ? '' : ' ') + plural(g.daysLeft, _t('день'), _t('дня'), _t('дней')) + '.<br><small>' + _t('Призы (по твоей лиге): 🏆 ') + tournPrize(1, S.tier) + _t(' опыта, 🥈 ') + tournPrize(2, S.tier) + ', 🥉 ' + tournPrize(3, S.tier) + _t(', 4–5 место ') + tournPrize(4, S.tier) + _t(', остальным ') + tournPrize(10, S.tier) + '.</small></div>' + play + '<div class="card ltable">' + rows + _t('</div><div class="card season"><div class="sub" style="text-align:left">Сезон «') + esc(seasonName(g.season.k)) + '»: <b>' + g.season.pts + _t('</b> очков</div><div class="tiers">') + st + _t('</div><div class="sub" style="text-align:left;font-size:12px">Очки сезона дают места в турнирах: 1 место 10, 2 место 7, 3 место 5. В конце месяца — звание сезона и опыт.<br>Твои кубки: 🏆 ') + cups[0] + ' · 🥈 ' + cups[1] + ' · 🥉 ' + cups[2] + '</div></div></div></div>'));
     scr.querySelector('.iconbtn').onclick = () => (window.Compete ? window.Compete.hub() : renderLeague());
     const pb = scr.querySelector('[data-play]'); if (pb) pb.onclick = startTourn;
     const xb = scr.querySelector('[data-extra]'); if (xb) xb.onclick = () => rewarded(_t('Ещё одна попытка в турнире'), () => { S.extra = today(); save(); renderTourn(); });
@@ -2668,7 +2699,7 @@
   }
 
   function openSite(page) {
-    openUrl('https://dmorozov-collab.github.io/knowledge-islands/' + (LANG === 'ru' ? 'ru' : 'en') + '/' + page + '/');
+    openUrl('https://dmorozov-collab.github.io/knowledge-islands/' + (['ru', 'ja', 'ko'].includes(LANG) ? LANG : 'en') + '/' + page + '/');
   }
   function openUrl(url) {
     const h = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.islands;
@@ -2779,6 +2810,7 @@
     // old saves (iteration 1) used bare country ids as SRS keys
     Object.keys(state.srs).forEach((k) => { if (!k.includes(':')) { state.srs['flags:' + k] = state.srs[k]; delete state.srs[k]; } });
     if (/reset/.test(location.hash)) { state = fresh(); save(); }
+    applyCarry();
     keepOpened();
     if (!SEEN.n && state.truthSeen) TRUTH.forEach((f) => { if (state.truthSeen[f.t]) seenHit(SK.truth(f)); });
     const m = location.hash.match(/lvl(\d+)/);

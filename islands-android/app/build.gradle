@@ -18,7 +18,7 @@ android {
         targetSdk 36
         versionCode code
         versionName env('ISLANDS_VERSION_NAME', '1.0')
-        resConfigs 'en', 'ru', 'de', 'es', 'pt'
+        resConfigs 'en', 'ru', 'de', 'es', 'pt', 'ja', 'ko'
         buildConfigField 'String', 'MAX_SDK_KEY', "\"${env('MAX_SDK_KEY')}\""
         buildConfigField 'String', 'MAX_REWARDED', "\"${env('MAX_REWARDED')}\""
         buildConfigField 'String', 'MAX_INTER', "\"${env('MAX_INTER')}\""

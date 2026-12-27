@@ -44,6 +44,9 @@
   // мелочи оформления по языку: кавычки, разделитель тысяч, где в названии валюты основное слово,
   // знак деления, конец праздничного события.
   // cjk: язык без пробелов/с иероглифами (точки, переносы и форма вопросов в app.js); bc, yr — как пишется год
+  // Соллаль (корейский Новый год по Луне), месяц и день по корейскому календарю; остров открыт до недели после него
+  const SEOLLAL = { 2027: [2, 7], 2028: [1, 27], 2029: [2, 13], 2030: [2, 3], 2031: [1, 23], 2032: [2, 11], 2033: [1, 31], 2034: [2, 19], 2035: [2, 8], 2036: [1, 28], 2037: [2, 15], 2038: [2, 4], 2039: [1, 24], 2040: [2, 12] };
+  const afterSeollal = (y) => { const [m, n] = SEOLLAL[y] || [2, 20], d = new Date(y, m - 1, n + 7); return [d.getMonth() + 1, d.getDate()]; };
   window.L10N = {
     ru: { q: ['«', '»'], sep: ' ', curLast: false, div: ' : ', until: '14 января', title: 'Острова знаний' },
     en: { q: ['“', '”'], sep: ',', curLast: true, div: ' ÷ ', until: 'January 6', title: 'Knowledge Islands' },
@@ -51,7 +54,7 @@
     pt: { q: ['“', '”'], sep: '.', curLast: false, div: ' ÷ ', until: '6 de janeiro', title: 'Ilhas do saber' },
     de: { q: ['„', '“'], sep: '.', curLast: false, div: ' : ', until: '6. Januar', title: 'Wissensinseln' },
     ja: { q: ['「', '」'], sep: ',', curBase: /^(米|CFA|スイス)/, div: ' ÷ ', until: '1月14日', to: [1, 14], bc: '紀元前', yr: '年', title: '知識の島' },
-    ko: { q: ['‘', '’'], sep: ',', curLast: true, div: ' ÷ ', until: '1월 14일', to: [1, 14], bc: '기원전 ', yr: '년', title: '지식의 섬' },
+    ko: { q: ['‘', '’'], sep: ',', curLast: true, div: ' ÷ ', to: afterSeollal, untilOf: (d) => (d.getMonth() + 1) + '월 ' + d.getDate() + '일', bc: '기원전 ', yr: '년', title: '지식의 섬' },
   }[LANG];
   document.documentElement.lang = LANG === 'pt' ? 'pt-BR' : LANG;
   window._t = function (s) {
@@ -68,5 +71,5 @@
   };
   document.title = window.L10N.title;
   // строки интерфейса нужного языка: обычный <script>, чтобы они были готовы до app.js
-  if (LANG !== 'ru') document.write('<script src="i18n/' + LANG + '.js?v=7"><\/script>');
+  if (LANG !== 'ru') document.write('<script src="i18n/' + LANG + '.js?v=8"><\/script>');
 })();
