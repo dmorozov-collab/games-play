@@ -1,0 +1,32 @@
+# Pictures of shared cards, deck art (img/common/art.webp)
+
+- 0 art:anita: Anita Malfatti jovem (1912).jpg, Unknown authorUnknown author, Public domain
+- 1 art:banjo: Latrobe, New Orleans banjo.jpg, Benjamin Henry Latrobe, Public domain
+- 2 art:banksy: Aerosol spray top luxrender (with numbers).png, Niabot, CC BY-SA 3.0
+- 3 art:bigben: Elizabeth Tower and the north front of the Palace of Westminster, London.jpg, Christian David, CC BY-SA 4.0
+- 4 art:botticelli: Sandro Botticelli - La nascita di Venere - Google Art Project - edited.jpg, Sandro Botticelli, Public domain
+- 5 art:chillida: El escultor donostiarra Eduardo Chillida (1 de 2) - Fondo Marín-Kutxa Fototeka.jpg, Paco Marí, CC BY-SA 3.0
+- 6 art:colosseum: Colosseo 2020.jpg, FeaturedPics, CC BY-SA 4.0
+- 7 art:cranach: Lucas Cranach d. Ä. 063.jpg, Lucas Cranach the Younger, Public domain
+- 8 art:dali2: Salvador Dalí 1939.jpg, Van Vechten, Carl, 1880-1964., Public domain
+- 9 art:faberge: Fifteenth Anniversary (Fabergé egg).jpg, Guy Fawkes, CC BY-SA 2.0
+- 10 art:frida2: Frida Kahlo, by Guillermo Kahlo.jpg, Guillermo Kahlo, Public domain
+- 11 art:hagiasophia: Hagia Sophia (228968325).jpeg, Adli Wahid, CC BY-SA 3.0
+- 12 art:kizhi: Церковь Преображения Господня на острове Кижи вид с вертолёта.jpg, AleksandrBorisov, CC BY-SA 4.0
+- 13 art:lascaux: Lascaux painting.jpg, EU, Public domain
+- 14 art:leejungseob: 이중섭 화백.jpg, 동아일보, Public domain
+- 15 art:masp: Vista aérea de la Avenida Paulista de São Paulo 05.jpg, ProtoplasmaKid, CC BY-SA 4.0
+- 16 art:matisse: Henri Matisse, 1913, photograph by Alvin Langdon Coburn.jpg, Alvin Langdon Coburn, Public domain
+- 17 art:mondrian: Piet Mondriaan.jpg, AnonymousUnknown author, Public domain
+- 18 art:mosaic: MosaicEpiphany-of-Dionysus.jpg, AnonymousUnknown author, Public domain
+- 19 art:nefertiti: Nofretete Neues Museum.jpg, Philip Pikart, CC BY-SA 3.0
+- 20 art:origami: Cranes made by Origami paper.jpg, Laitche, Public domain
+- 21 art:paiknamjune: Paik Nam June (cropped).jpg, 김언호, Public domain
+- 22 art:parksookeun: 박수근 화백.jpg, 동아일보, Public domain
+- 23 art:parthenon: The Parthenon in Athens.jpg, Steve Swayne, CC BY 2.0
+- 24 art:pisa: Italy - Pisa - Leaning Tower.jpg, Arne Müseler, CC BY-SA 3.0 de
+- 25 art:portinari: Cândido Portinari (1962).tif, UnknownUnknown, Public domain
+- 26 art:sagrada: Fachada de la Sagrada Familia - 2026 - a.jpg, ProtoplasmaKid, CC BY 4.0
+- 27 art:tarsila: Tarsila do Amaral, ca. 1925.jpg, Unknown authorUnknown author, Public domain
+- 28 art:terracotta: 51714-Terracota-Army.jpg, xiquinhosilva, CC BY 2.0
+- 29 art:varo: Museo de Arte Moderno DSC0023 (35557149325).jpg, Gobierno CDMX, CC0
