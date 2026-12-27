@@ -1,0 +1,21 @@
+# Pictures of shared cards, deck space (img/common/space.webp)
+
+- 0 space:constellations: Orion constellation - Prodromus astronomiae 1690 (5590584).jpg, Jan Heweliusz, Public domain
+- 1 space:europa: Europa - Perijove 45 (cropped).png, NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill, CC BY 2.0
+- 2 space:exoplanet: Hr8799 orbit hd.gif, Jason Wang (Caltech)/Christian Marois (NRC Herzberg), CC BY 4.0
+- 3 space:farside: Far side of the Moon.png, NASA, Public domain
+- 4 space:io: Io highest resolution natural color.png, NASA, Public domain
+- 5 space:lunar_water: Chandrayaan1 Spacecraft Discovery Moon Water.jpg, Credits: ISRO/NASA/JPL-Caltech/USGS/Brown Univ., Public domain
+- 6 space:marinervalley: PlanetMars-VallesMarineris-VikingOrbiter-1980.jpg, NASA/USGS, Public domain
+- 7 space:moonlight: Earthshine Moon.jpg, 阿爾特斯, CC BY-SA 3.0
+- 8 space:moonorigin: Artist's concept of collision at HD 172555.jpg, NASA/JPL-Caltech, Public domain
+- 9 space:moonwalkers: Apollo 11 bootprint.jpg, NASA / Buzz Aldrin, Public domain
+- 10 space:naro: Korea Aerospace Research Institute - 한국항공우주연구원.jpg, Rickinasia, CC BY-SA 4.0
+- 11 space:proxima: New shot of Proxima Centauri, our nearest neighbour.jpg, ESA/Hubble &amp; NASA, CC BY 4.0
+- 12 space:pulsar: PIA18848-PSRB1509-58-ChandraXRay-WiseIR-20141023.jpg, NASA/CXC/SAO (X-Ray); NASA/JPL-Caltech (Infrared), Public domain
+- 13 space:redgiant: HR-diag-no-text-2.svg, User:Spacepotato, CC BY-SA 3.0
+- 14 space:redplanet: Mars - August 30 2021 - Flickr - Kevin M. Gill.png, Kevin Gill from Los Angeles, CA, United States, CC BY 2.0
+- 15 space:saturnmoons: Saturn irregular moon orbits tilted annotated 2025.png, Nrco0e, CC BY-SA 4.0
+- 16 space:supernova: SN1994D.jpg, NASA/ESA, The Hubble Key Project Team and The High-Z Supernova Search Team, Public domain
+- 17 space:tides: Tide overview.svg, The SVG code is valid. This  vector image was created with Inkscape-default, CC BY-SA 3.0
+- 18 space:venusday: Venus Mariner 10 true color.png, Geobica, Public domain
