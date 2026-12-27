@@ -1,0 +1,70 @@
+# Pictures of shared cards, deck words (img/common/words.webp)
+
+- 0 words:algebra: Madrid - Ciudad Universitaria, Monumento a Muhammad al-Juarismi (cropped).jpg, Zarateman, CC0
+- 1 words:ampersand: Et sign.svg, 1234qwer1234qwer4, CC BY-SA 4.0
+- 2 words:arabic: Arabic-script.png, Serg!o, Public domain
+- 3 words:argentina: Flag of Argentina.svg, Manuel Belgrano, Public domain
+- 4 words:atsign: own drawing @, Knowledge Islands, CC0
+- 5 words:basque: Euskalkiak.svg, Willtron, CC BY-SA 3.0
+- 6 words:boycott: Charles Cunningham Boycott (Vanity Fair) crop.jpg, Leslie Ward, Public domain
+- 7 words:braille: Reading Braille.jpg, Stefan Malmesjö, CC BY 2.0
+- 8 words:canada: Flag of Canada (Pantone).svg, Original: George F. G. Stanley
+
+Modified by: The original uploader was Illegitimate Barrister at  Wikimedia Commons.  Th, Public domain
+- 9 words:capital: A (capital and small).svg, hYDRArgyruM, Public domain
+- 10 words:chinese: CMOC Treasures of Ancient China exhibit - calligraphy brush with dragon design.jpg, Editor at Large, CC BY-SA 2.5
+- 11 words:chocolate: Matadecacao.jpg, Luisovalles, CC BY 3.0
+- 12 words:clicks: South Africa 2011 Xhosa speakers proportion map.svg, Htonl, Public domain
+- 13 words:cyrillic: LordsPrayerRomanianCyr.svg, Гибаничар, CC0
+- 14 words:dollar: Thaler.jpg, unknown author, CC BY-SA 3.0
+- 15 words:drums: TalkingDrum.jpg, unknown author, CC BY-SA 3.0
+- 16 words:emoji: A smiley face balloon from a Gregory FUNNY-B'LOONS ad on page 20 of The Billboard March 18 1922.jpg, the Gregory Rubber Company, Akron, Ohio, Public domain
+- 17 words:english: English language distribution.svg, Source file: Canuckguy
+This file: Svenskbygderna (talk), CC BY-SA 4.0
+- 18 words:esperanto: Flag of Esperanto.svg, Richard H. Geoghegan, Public domain
+- 19 words:greenland: Flag of Greenland.svg, Jeffrey Connell (IceKarma), Public domain
+- 20 words:hangul: Hangul chosongul fontembed.svg, metalslick, CC BY-SA 4.0
+- 21 words:hebrew: SeferTorah.jpg, NYC Guru, Public domain
+- 22 words:himalaya_name: Mt. Everest from Gokyo Ri November 5, 2012.jpg, Rdevany, CC BY-SA 3.0
+- 23 words:hungarian: Idioma húngaro.PNG, Fobos92, CC BY-SA 4.0
+- 24 words:icelandic: Íslendingasögur.jpg, Gilwellian, Public domain
+- 25 words:japanese: Heibon-pp.10-11.jpg, User:Hatukanezumi, Public domain
+- 26 words:kangaroo: Forester kangaroo (Macropus giganteus tasmaniensis) juvenile hopping Esk Valley.jpg, Charles J. Sharp, CC BY-SA 4.0
+- 27 words:languages: Primary Human Languages Improved Version.png, Alumnum, CC BY-SA 4.0
+- 28 words:latin: Rome Colosseum inscription 2.jpg, Wknight94, CC BY-SA 3.0
+- 29 words:linearb: NAMA Linear B tablet of Pylos.jpg, Sharon Mollerus, CC BY 2.0
+- 30 words:longword: Llanfair Pwllgwyngyll roofscape (1) - geograph.org.uk - 1058331.jpg, Robin Drayton, CC BY-SA 2.0
+- 31 words:maya: Palenque glyphs-edit1.jpg, User:Kwamikagami, Public domain
+- 32 words:mentor: Telemachus and Mentor1.JPG, Pablo E. Fabisch, Public domain
+- 33 words:morse: Morsetaste.jpg, Hp.Baumeler, CC BY-SA 4.0
+- 34 words:okay: OK-button - Macro photography of a remote control.jpg, Maximilian Schönherr, CC BY-SA 3.0
+- 35 words:palindrome: Sator Square at Oppède.jpg, M Disdero, CC BY-SA 3.0
+- 36 words:pangram: Metal movable type.jpg, Willi Heidelbach, CC BY 2.5
+- 37 words:phoenician: Ahiram sarcophag from Biblos XIII-XBC.jpg, Matson Photo Service, photographer, published in 1936, Public domain
+- 38 words:questionmark: own drawing ?, Knowledge Islands, CC0
+- 39 words:qwerty: QWERTY keyboard.jpg, MichaelMaggs, CC BY-SA 3.0
+- 40 words:robot: Rosumovi Univerzální Roboti 1920.jpg, Unknown authorUnknown author, Public domain
+- 41 words:rongorongo: Rongorongo B-v Aruku-Kurenga (color) edit1.jpg, Rongorongo_B-v_Aruku-Kurenga_(color).jpg: unknown
+derivative work: Mfield (talk), Public domain
+- 42 words:rooster: Male and female chicken sitting together.jpg, Andrei Niemimäki from Turku, Finland, CC BY-SA 2.0
+- 43 words:runes: CodexRunicus.jpeg, Template:Asztalos Gyula, Public domain
+- 44 words:sahara_name: Sahara real color.jpg, Project Apollo Archive, Public domain
+- 45 words:sandwich: Bacon, lettuce, tomato, and avocado.jpg, Jami430, CC BY-SA 4.0
+- 46 words:sanskrit: BhagavadGita-19th-century-Illustrated-Sanskrit-Chapter 1.20.21.jpg, Unknown artistUnknown artist, Public domain
+- 47 words:shampoo: Hair wash with shampoo.jpg, thejbird, CC BY 2.0
+- 48 words:signlang: Sign language alphabet (11).png, Raziakhatun12, CC BY-SA 4.0
+- 49 words:silbo: El Silbo.jpg, Akalvin, CC BY-SA 3.0
+- 50 words:silhouette: WALDST3.jpg, unknown author, Public domain
+- 51 words:space: Vergilius Augusteus, Georgica 141.jpg, late antique copyist, Public domain
+- 52 words:spanish: Map-Hispanophone World.svg, Salvabl, CC BY-SA 4.0
+- 53 words:syllabary: Cherokee sample.svg, Kaldari, CC0
+- 54 words:tokpisin: Port Moresby Town2 Mschlauch.jpg, MSchlauch, Public domain
+- 55 words:vandal: Genseric sacking rome 456.jpg, Karl Bryullov, Public domain
+- 56 words:venezuela: Flag of Venezuela.svg, Various, see File history below for details., Public domain
+- 57 words:volcano_word: Aeolian Islands map.png, No machine-readable author provided. NormanEinstein assumed (based on copyright claims)., CC BY-SA 3.0
+- 58 words:voynich: Voynich Manuscript (32).jpg, Unknown authorUnknown author, Public domain
+- 59 words:weekdays: First Day of Week World Map.svg, Saeed.gnu, Public domain
+- 60 ja/words:algebra: Castella,made in nagasaki-city,japan.JPG, katorisi, CC BY-SA 3.0
+- 61 ko/words:algebra: Korb mit Brötchen.JPG, 3268zauber, CC BY-SA 3.0
+- 62 ja/words:vandal: FloorGoban.JPG, Goban1, Public domain
+- 63 ko/words:vandal: Mung bean sprouts.jpg, 국립국어원, CC BY-SA 2.0 kr
