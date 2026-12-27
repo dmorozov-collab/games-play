@@ -1,0 +1,35 @@
+# Pictures of shared cards, deck science (img/common/science.webp)
+
+- 0 science:atom: Helium atom QM.svg, User:Yzmo, CC BY-SA 3.0
+- 1 science:bacteria: E. coli Bacteria (7316101966).jpg, NIAID, Public domain
+- 2 science:copernicus: Nikolaus Kopernikus MOT.jpg, Unknown authorUnknown author, Public domain
+- 3 science:darwin: Charles Darwin seated crop.jpg, Charles_Darwin_seated.jpg: Henry Maull (1829–1914) and John Fox (1832–1907) (Maull &amp; Fox) [3]
+derivative work: Beao, Public domain
+- 4 science:diamond: Diamant gisements.jpg, Aurelienreys, CC BY-SA 3.0
+- 5 science:earthquake: Quake epicenters 1963-98.png, NASA, DTAM project team, Public domain
+- 6 science:faraday: Michael Faraday sitting crop.jpg, Unknown authorUnknown author, Public domain
+- 7 science:friction: Friction d'une allumette.jpg, Yann SEGALEN, CC BY-SA 4.0
+- 8 science:geyser: Yellowstone National Park (WY, USA), Old Faithful Geyser -- 2022 -- 2599.jpg, Dietmar Rabich, CC BY-SA 4.0
+- 9 science:glacier: Geikie Plateau Glacier.JPG, NASA / Christy Hansen, Public domain
+- 10 science:gold: Gold-crystals.jpg, Alchemist-hp (talk) www.pse-mendelejew.de, CC BY-SA 3.0 de
+- 11 science:helium: Early flight 02562u (3).jpg, Created/published: Paris : Romanet &amp; Cie., imp. edit.,, Public domain
+- 12 science:infrared: Ir girl.png, unknown author, CC BY-SA 3.0
+- 13 science:korolev: Нина и Сергей Королевы (cropped).jpg, Unknown authorUnknown author, CC BY 4.0
+- 14 science:kovalevskaya: Sofja Wassiljewna Kowalewskaja 1 (Remini enhanced).jpg, Madelgarius, CC BY-SA 4.0
+- 15 science:leehowang: 이호왕 박사.jpg, 매일경제, Public domain
+- 16 science:linnaeus: Carl von Linné, 1707-1778, botanist, professor (Alexander Roslin) - Nationalmuseum - 15723 (cropped).tif, Alexander Roslin, Public domain
+- 17 science:litmus: Lackmus.jpg, User:BXXXD, CC BY-SA 3.0
+- 18 science:microwave: Panasonic NN-SD69LS 20220410.jpg, Mrbeastmodeallday, CC BY-SA 4.0
+- 19 science:milk: Glass of Milk (33657535532).jpg, NIAID, CC BY 2.0
+- 20 science:oxygen: Liquid oxygen in a beaker (cropped and retouched).jpg, Staff Sgt. Nika Glover, U.S. Air Force, Public domain
+- 21 science:ozone: ISS041-E-105277 - View of the Northern Territory.jpg, Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center, Public domain
+- 22 science:periodic: Colour 18-col PT with labels.svg, Lekritz, CC BY-SA 4.0
+- 23 science:radio: Vacuum tube radio receiver Philips 680A IMG 7964.jpg, Alex P. Kok, CC BY-SA 4.0
+- 24 science:rust: Rust on iron.jpg, Laitr Keiows, CC BY-SA 3.0
+- 25 science:salt: Rock salt (halitite) (Billianwala Salt Member, Salt Range Formation, Ediacaran to Lower Cambrian; Khewra Salt Mine, Salt Range, Pakistan) 14.jpg, James St. John, CC BY 2.0
+- 26 science:soapbubble: Reflection in a soap bubble edit.jpg, Brocken Inaglory. The image was edited by user:Alvesgaspar, CC BY-SA 3.0
+- 27 science:thunder: Lightning over ESO Headquarters.jpg, ESO/P. Horálek, CC BY 4.0
+- 28 science:tornado: F5 tornado Elie Manitoba 2007.jpg, Justin Hobson (Justin1569 at English Wikipedia), CC BY-SA 3.0
+- 29 science:volcano_soda: Volcano Experiment.jpg, Silviaelzi, CC BY 4.0
+- 30 science:woojc: Woo Jang-chun as an adult man in his 40s, taken when he was in Japan.jpg, Unknown authorUnknown author, Public domain
+- 31 science:yeast: S cerevisiae under DIC microscopy.jpg, Masur, Public domain
