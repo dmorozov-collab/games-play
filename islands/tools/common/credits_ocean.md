@@ -1,0 +1,33 @@
+# Pictures of shared cards, deck ocean (img/common/ocean.webp)
+
+- 0 ocean:albatross: Short tailed Albatross1.jpg, Jlfutari at English Wikipedia, CC BY 2.5
+- 1 ocean:bermuda: Bermuda Triangle.png, Bermudan_kolmio.jpg: Alphaios
+derivative work: -Majestic- (talk), Public domain
+- 2 ocean:bigwave: Nazaré-36 (48692929098).jpg, Otávio Nogueira from Fortaleza, BR, CC BY 2.0
+- 3 ocean:blobfish: Psychrolutes marcidus.jpg, Alan Riverstone McCulloch (1885-1925), Public domain
+- 4 ocean:crab: Cancer pagurus.jpg, Hans Hillewaert, CC BY-SA 4.0
+- 5 ocean:deadsea: Dead Sea beach 00.JPG, لا روسا, CC BY-SA 4.0
+- 6 ocean:electricray: Torpedo marmorata2.jpg, Philippe Guillaume, CC BY 2.0
+- 7 ocean:giantclam: Giant clam (Tridacna gigas) Michaelmas Cay.jpg, Charles J. Sharp, CC BY-SA 4.0
+- 8 ocean:gulfstream: Golfstrom.jpg, User Sommerstoffel on de.wikipedia, Public domain
+- 9 ocean:hermitcrab: Calliactis and Dardanus 001.JPG, H. Zell, CC BY-SA 3.0
+- 10 ocean:kelp: Kelp In Freycinet Tasmania.jpg, Bjørn Christian Tørrissen, CC BY-SA 3.0
+- 11 ocean:knot: Log (PSF).png, Pearson Scott Foresman, Public domain
+- 12 ocean:lionfish: Red lionfish near Gilli Banta Island.JPG, Alexander Vasenin, CC BY-SA 3.0
+- 13 ocean:mangrove: Sonneratia alba - Manado (2).JPG, Ariefrahman, CC BY-SA 4.0
+- 14 ocean:moray: Moray eel.jpg, Mstroeck at en.wikipedia, CC BY-SA 3.0
+- 15 ocean:nautilus: Nautilus belauensis from Palau.jpg, Manuae, CC BY-SA 3.0
+- 16 ocean:nerpa: Nerpa (Pusa sibirica) (3635255975).jpg, Sergey Gabdurakhmanov from Mountain View, USA, CC BY 2.0
+- 17 ocean:nudibranch: Berghia coerulescens (Laurillard, 1830).jpg, Géry PARENT, Public domain
+- 18 ocean:panama: Locomotives Tow Container Ship through Miraflores Locks - Panama Canal.jpg, Adam Jones, CC BY-SA 2.0
+- 19 ocean:pearl: Various pearls.jpg, MASAYUKI KATO, CC BY-SA 3.0
+- 20 ocean:sargasso: Sargassum weeds closeup.jpg, Unknown authorUnknown author, Public domain
+- 21 ocean:seacucumber: Periclimenes imperator (Emperor shrimp) on Bohadschia argus (Sea cucumber).jpg, Nhobgood Nick Hobgood, CC BY-SA 3.0
+- 22 ocean:squid: Giant squid Ranheim.jpg, NTNU Vitenskapsmuseet, CC BY 2.0
+- 23 ocean:strait: STS059-238-074 Strait of Gibraltar.jpg, NASA, Public domain
+- 24 ocean:submarine: US Navy 040730-N-1234E-002 PCU Virginia (SSN 774) returns to the General Dynamics Electric Boat shipyard.jpg, U.S. Navy photo by General Dynamics Electric Boat, Public domain
+- 25 ocean:suezcanal: Iss016e019375.jpg, NASA, Public domain
+- 26 ocean:swordfish: Xiphias gladius Linnaeus, 1758 2599925021.jpg, Naturalis Biodiversity Center, CC0
+- 27 ocean:tsunami: Leaving Tsunami Hazard Zone Sign SBCA.jpg, Niranjan Arminius, CC BY-SA 4.0
+- 28 ocean:urchin: Tripneustes ventricosus (West Indian Sea Egg-top) and Echinometra viridis (Reef Urchin - bottom).jpg, Nhobgood (talk) Nick Hobgood, CC BY-SA 3.0
+- 29 ocean:whiteshark: White shark.jpg, Pterantula (Terry Goss) at en.wikipedia, CC BY 2.5
